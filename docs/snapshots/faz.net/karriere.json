@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:58+00:00",
+  "timestamp": "2026-12-31T19:10:24+00:00",
   "url": "https://www.faz.net/aktuell/karriere-hochschule/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Unworte 2026: Zeitnahe Pitches, mega Learnings",
+      "teaser": "Wenn Phrasen gedroschen werden, bleibt der Inhalt oft auf der Strecke. Über diese Begriffe und verbalen Luftnummern wollen wir uns im neuen Jahr lieber nicht mehr aufregen.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/pitchen-afk-mega-learning-zeitnah-die-buerosprache-ist-voller-unwoerter-accg-201647983.html"
+    },
+    {
       "title": "Kolumne „Mein Urteil“: Versetzungen wegen Konflikten sind möglich",
       "teaser": "Ein neues Arbeitsrechtsurteil zeigt: Arbeitgeber dürfen Arbeitnehmer versetzen, um damit Streit in der Belegschaft zu lindern. Allerdings birgt diese Rechtsprechung auch Risiken.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/mein-urteil/versetzungen-wegen-konflikten-sind-moeglich-accg-201794969.html"
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/mein-urteil/versetzungen-wegen-konflikten-sind-moeglich-accg-201794969.html",
+      "image_url": "https://media0.faz.net/image/w1200/96316485ed71/w4899h2756x0y824/202612/2f548358-7668-492e-bb39-a961c087cb82/konflikte-sind-nie-schoen-auch.webp",
+      "image_title": "Konflikte sind nie schön – auch nicht am Arbeitsplatz."
     },
     {
       "title": "FAZ+Die Karrierefrage: Wie stocke ich meine Arbeitszeit auf?",
@@ -60,7 +67,7 @@
       "title": "Urlaubsplanung 2027: Für Fans von Brückentagen ist kaum etwas zu holen",
       "teaser": "Wer sich 2027 dank geschicktem Jonglieren mit Brückentagen mehr Urlaub verschaffen wollte, wird bitter enttäuscht. Die Feiertage liegen 2027 nicht arbeitnehmerfreundlich. Wann sich ein paar freie Tage am Stück rausschlagen lassen.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/brueckentage-2027-so-viele-feiertage-fallen-aufs-wochenende-accg-201650572.html",
-      "image_url": "https://media0.faz.net/image/w1200/b4ecc98529ff/w4000h2250x0y375/202304/43600.0.1684722874/ohne-brueckentage-an-den.webp",
+      "image_url": "https://media0.faz.net/image/w1100/b4ecc98529ff/w4000h2250x0y375/202304/43600.0.1684722874/ohne-brueckentage-an-den.webp",
       "image_title": "Ohne Brückentage an den Strand: 2027 fallen viele Feiertage aufs Wochenende."
     },
     {
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/ueberforderung-von-lehrern-und-nebenbei-sollen-sie-noch-unterrichten-accg-201766470.html",
       "image_url": "https://media0.faz.net/image/w1100/84a9bf39e46d/w4725h2658x0y251/202612/14454b2b-ed60-408f-a38f-196762d7b116/deutschunterricht-an-einem.webp",
       "image_title": "Deutschunterricht an einem Gymnasium, undatiert, um 1970"
-    },
-    {
-      "title": "Archiv der Jugendkulturen: Das Gedächtnis der Subkultur",
-      "teaser": "Das Berliner Archiv der Jugendkulturen ist für die wissenschaftliche Erschließung der Subkultur unverzichtbar. Doch seine Finanzierung ist akut gefährdet.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/das-archiv-der-jugendkulturen-steht-vor-dem-aus-accg-201763244.html",
-      "image_url": "https://media0.faz.net/image/w1100/18c74eed2865/w3024h1701x0y799/202612/d8fec811-e560-4fb6-b533-a31f23778081/der-suedafrikanische-rapper.webp",
-      "image_title": "Der südafrikanische Rapper Patrick Mashegwana nutzte das Archiv zur Vorbereitung eines Culture Camps."
     },
     {
       "title": "Kolumne „Uni live“: Was bringt Gruppenarbeit an der Uni?",
@@ -123,6 +123,13 @@
       "image_title": "Markt der Möglichkeiten: Auf Karrieretagen wie hier in Saarbrücken treffen Bewerber auf Unternehmen."
     },
     {
+      "title": "Archiv der Jugendkulturen: Das Gedächtnis der Subkultur",
+      "teaser": "Das Berliner Archiv der Jugendkulturen ist für die wissenschaftliche Erschließung der Subkultur unverzichtbar. Doch seine Finanzierung ist akut gefährdet.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/das-archiv-der-jugendkulturen-steht-vor-dem-aus-accg-201763244.html",
+      "image_url": "https://media0.faz.net/image/w1100/18c74eed2865/w3024h1701x0y799/202612/d8fec811-e560-4fb6-b533-a31f23778081/der-suedafrikanische-rapper.webp",
+      "image_title": "Der südafrikanische Rapper Patrick Mashegwana nutzte das Archiv zur Vorbereitung eines Culture Camps."
+    },
+    {
       "title": "FAZ+Miteinander im Job: „Das Du kann ein Einfallstor für Übergriffigkeit sein“",
       "teaser": "Du oder Sie: Die Anreden stehen für Begriffe wie Freundschaft oder Respekt – und die Aufregung darüber ist oft groß. Ein Linguist, eine Trainerin und ein Arbeitsrechtler erläutern, warum das so ist.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/richtige-anrede-im-job-wann-darf-ich-ein-du-ablehnen-201776036.html",
@@ -135,13 +142,6 @@
       "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/die-zweifelhafte-publikationspraxis-eines-juraprofessors-accg-201697600.html",
       "image_url": "https://media0.faz.net/image/w1100/de1451cece18/w3000h1688x0y155/201906/431.0.15017560/die-stille-depublikation-von.webp",
       "image_title": "Die stille Depublikation von Fachartikeln kommt in Deutschland häufig vor, ist aber international unüblich"
-    },
-    {
-      "title": "Kolumne „Uni Live“: Mit Kränzen und Konfetti",
-      "teaser": "Während in Deutschland Studienabschlüsse eher nüchtern begangen werden, darf es in Italien etwas wilder und lauter werden. Ein Ansatz, der sich zu exportieren lohnt.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/wie-man-studienabschluesse-richtig-feiert-201696250.html",
-      "image_url": "https://media0.faz.net/image/w1100/5eec58c0c5f9/w4608h2592x0y360/202608/43601.0.2452620270/wer-in-italien-sein-studium.webp",
-      "image_title": "Wer in Italien sein Studium beendet, wird oft mit einem Lorbeerkranz gekrönt."
     },
     {
       "title": "FAZ+Verschüttetes Wissen: „Ich kann mit meinem Englisch losreden – auch vor den Geschäftsführern“",
@@ -165,10 +165,17 @@
       "image_title": "Tanzende Maschinen: Roboterpräsentation während des APEC-Gipfels im November in der chinesischen Stadt Shenzhen"
     },
     {
+      "title": "Archiv der Jugendkulturen: Das Gedächtnis der Subkultur",
+      "teaser": "Das Berliner Archiv der Jugendkulturen ist für die wissenschaftliche Erschließung der Subkultur unverzichtbar. Doch seine Finanzierung ist akut gefährdet.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/das-archiv-der-jugendkulturen-steht-vor-dem-aus-accg-201763244.html",
+      "image_url": "https://media0.faz.net/image/w920/51c17452b242/w3024h1296x0y894/202612/d8fec811-e560-4fb6-b533-a31f23778081/der-suedafrikanische-rapper.webp",
+      "image_title": "Der südafrikanische Rapper Patrick Mashegwana nutzte das Archiv zur Vorbereitung eines Culture Camps."
+    },
+    {
       "title": "IT-Sicherheit: Training für die Cyber-Verteidiger",
       "teaser": "Hacker werden immer dreister, aber an den Hochschulen bringen sich junge Abwehrspezialisten in Stellung. Dabei geht es auch um die Kernfrage in der IT-Sicherheit: Nutzt KI eher den Guten oder den Bösen?",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/cyber-verteidiger-ausbilden-wie-ki-das-hacker-duell-veraendert-accg-201784840.html",
-      "image_url": "https://media0.faz.net/image/w920/36cfd99df2ea/w5910h2532x0y272/202610/43601.0.2672039185/treffpunkt-bochum-it.webp",
+      "image_url": "https://media0.faz.net/image/w1100/d61c75821cde/w5910h3324x0y332/202610/43601.0.2672039185/treffpunkt-bochum-it.webp",
       "image_title": "Treffpunkt Bochum: IT-Sicherheitstalente auf der European Cybersecurity Challenge im Ruhr Congress"
     },
     {
@@ -177,13 +184,6 @@
       "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/historiker-werden-vom-oeffentlichen-dienst-uebergangen-accg-201762928.html",
       "image_url": "https://media0.faz.net/image/w1100/bd588cc9bd62/w3000h1687x0y146/202503/43601.0.933751663/historisch-desinteressiert-der.webp",
       "image_title": "Historisch desinteressiert: der Bundesnachrichtendienst in Berlin"
-    },
-    {
-      "title": "Hochschulen: Die Schulpädagogik schwänzt den Unterricht",
-      "teaser": "Gastbeitrag Das Fach verliert sich in abstrakten Konzepten, weil die Professoren den Unterricht nur aus dem Lehrbuch kennen. Verantwortlich für die Fehlentwickung ist die Überdehnung der Hochschulautonomie.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/kaus-zierer-ueber-die-praxisferne-der-schulpaedagogik-accg-201762884.html",
-      "image_url": "https://media0.faz.net/image/w1100/0c635901936f/w5513h3101x0y84/202609/43601.0.2550799123/rucksackparade-vor-einem.webp",
-      "image_title": "Rucksackparade vor einem Klassenzimmer in Hessen"
     },
     {
       "title": "PISA ohne Folgen: Die Demontage des Bildungsbegriffs",

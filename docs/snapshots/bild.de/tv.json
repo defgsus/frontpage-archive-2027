@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:09+00:00",
+  "timestamp": "2026-12-31T19:10:34+00:00",
   "url": "https://www.bild.de/unterhaltung/tv/tv/tv-15479870.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,60 @@
   ],
   "articles": [
     {
-      "title": "Vorschau AWZ heute auf RTL+: Charlie bekommt Konkurrenz auf dem Eis",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/awz-heute-auf-rtl-ausgerechnet-collins-ex-soll-charlie-ersetzen-6b362f39b4dce2e65c89e0ae",
-      "image_url": "https://images.bild.de/6b362f39b4dce2e65c89e0ae/fc8d8f90f15cbe303d2eb07934cfe923,a974f4ec?w=656",
-      "image_title": "AWZ heute auf RTL+: Ausgerechnet Collins Ex soll Charlie ersetzen"
-    },
-    {
-      "title": "„Bares für Rares“ am 31.12.26: Louis-Vuitton-Koffer vom Sperrmüll bringt Tausende",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/bares-fuer-rares-alter-louis-vuitton-fund-vom-sperrmuell-verbluefft-alle-6b360870f35c4bc558321dd6",
-      "image_url": "https://images.bild.de/6b360870f35c4bc558321dd6/e45933513ccb35040790cf54424d2d4e,d5723cdf?w=320",
-      "image_title": "Bares für Rares: Alter Louis-Vuitton-Fund vom Sperrmüll verblüfft alle"
+      "title": "Sie ist die Nachfolgerin von Kiwi: Silvester-Premiere für ZDF-Moderatorin",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/lena-kesting-vom-skispringen-zur-silvestershow-am-brandenburger-tor-6b27c4288046f03a1d38e7fc",
+      "image_url": "https://images.bild.de/6b27c4288046f03a1d38e7fc/01318f74b3b0e6318eca45cd29ed359b,5959b9c0?w=656",
+      "image_title": "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor"
     },
     {
       "title": "Vorschau GZSZ heute auf RTL+: Warnt Katrin Kaltenbach vor dem drohenden Desaster?",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-heute-auf-rtl-katrin-ahnt-boeses-rettet-sie-kaltenbach-6b3628a4b4dce2e65c89e014",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-heute-auf-rtl-kaltenbach-droht-ein-bitteres-erwachen-6b3628a4b4dce2e65c89e014",
       "image_url": "https://images.bild.de/6b3628a4b4dce2e65c89e014/fa74ff6c64a0ef3d3b79736929e71b47-miniSquare,7f0686e7?w=320",
-      "image_title": "GZSZ heute auf RTL+: Katrin ahnt Böses! Rettet sie Kaltenbach?"
+      "image_title": "GZSZ heute auf RTL+: Kaltenbach droht ein bitteres Erwachen"
+    },
+    {
+      "title": "Vorschau AWZ heute auf RTL+: Für Charlie wird Collins Ex zur Bedrohung",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/awz-heute-auf-rtl-charlie-muss-um-ihre-zukunft-auf-dem-eis-bangen-6b362f39b4dce2e65c89e0ae",
+      "image_url": "https://images.bild.de/6b362f39b4dce2e65c89e0ae/9ebbf5d59a1ae65f72f8e146110b57c1,a974f4ec?w=320",
+      "image_title": "AWZ heute auf RTL+: Charlie muss um ihre Zukunft auf dem Eis bangen"
+    },
+    {
+      "title": "„Bares für Rares“ am 31.12.26: Weggeworfener Louis-Vuitton-Koffer ist ein Schatz",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/bares-fuer-rares-dieser-gratis-louis-vuitton-fund-ist-tausende-euro-wert-6b360870f35c4bc558321dd6",
+      "image_url": "https://images.bild.de/6b360870f35c4bc558321dd6/e45933513ccb35040790cf54424d2d4e,d5723cdf?w=320",
+      "image_title": "Bares für Rares: Dieser gratis Louis-Vuitton-Fund ist Tausende Euro wert"
+    },
+    {
+      "title": "Alle Sendetermine im TV: Wann läuft „Dinner for One“ 2026?",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/dinner-for-one-2026-wann-und-wo-laeuft-der-silvester-klassiker-heute-676a7b9e826c293bcab81b5f",
+      "image_url": "https://images.bild.de/676a7b9e826c293bcab81b5f/e8d90f14ccb7bcac633b83d600e923b3,38d63aed?w=320",
+      "image_title": "Dinner for One 2026: Wann und wo läuft der Silvester-Klassiker heute?"
+    },
+    {
+      "title": "TV-Welt trauert: Er wurde nur 43! „Jerks“-Autor Johannes Boss gestorben",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/johannes-boss-ist-tot-jerks-autor-mit-43-jahren-gestorben-6b364485a11b8fcd3185036f",
+      "image_url": "https://images.bild.de/6b364485a11b8fcd31850370/74f187d7b440c88bef5588b66921c565,f052c2c5?w=656",
+      "image_title": "Johannes Boss ist tot: „Jerks“-Autor mit 43 Jahren gestorben"
     },
     {
       "title": "Während der Chemotherapie: Krebs! Karrenbauer lässt sich Haare abschneiden",
+      "teaser": "Katy Karrenbauer kämpft gegen Krebs. Nun hat sie sich die langen Haare abschneiden lassen.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/krebs-tv-star-katy-karrenbauer-laesst-sich-die-haare-abschneiden-6b35fea3a11b8fcd3184fec8",
-      "image_url": "https://images.bild.de/6b35fea3a11b8fcd3184fec8/181cbf68e2284138e984d126acbd0ee8,9502ff88?w=320",
+      "image_url": "https://images.bild.de/6b35fea3a11b8fcd3184fec8/b2e316cf1db779278e73a466b72e6f60,2e56536?w=320",
       "image_title": "Krebs! TV-Star Katy Karrenbauer lässt sich die Haare abschneiden"
     },
     {
       "title": "Silvester-Schlagerbooom 2027: Diese Stars feiern mit Florian Silbereisen",
+      "teaser": "Wann der Silvester-Schlagerbooom läuft und welche Stars Sie erwarten, erfahren Sie hier!",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/silvester-schlagerbooom-2027-florian-silbereisen-laeutet-das-neue-jahr-ein-6b3222abc4219ced89dc7580",
-      "image_url": "https://images.bild.de/6b3222abc4219ced89dc7580/c8c88f820f66af546472b6d99c530feb,d310882e?w=320",
+      "image_url": "https://images.bild.de/6b3222abc4219ced89dc7580/62e6f0aa2db5a59e346e472b59a0a2fb-landscape,987fbdc9?w=320",
       "image_title": "Silvester-Schlagerbooom 2027: Florian Silbereisen läutet das neue Jahr ein"
     },
     {
       "title": "„Unter uns“ auf RTL+: Hat Esma etwa das Feuer gelegt?",
+      "teaser": "Was Sie in der RTL+-Folge von „Unter uns“ am 31. Dezember 2026 erwartet, lesen Sie hier.",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/unter-uns-heute-auf-rtl-was-hat-esma-mit-dem-brand-zu-tun-6b3616275a25007e0a37263e",
-      "image_url": "https://images.bild.de/6b3616275a25007e0a37263e/89dc5eb3a9faeee76e93881de8409ab1,d7b321ce?w=656",
+      "image_url": "https://images.bild.de/6b3616275a25007e0a37263e/0ea8b2de0ea24b9f87c8214f79f3edd4,e369b0af?w=320",
       "image_title": "Unter uns heute auf RTL+: Was hat Esma mit dem Brand zu tun?"
     },
     {
@@ -163,13 +184,6 @@
       "image_title": "„Ich war in dieser Nacht sehr betrunken“: Jetzt spricht der Grabscher von „Prominent verwandt“"
     },
     {
-      "title": "Alle Sendetermine im TV: Wann läuft „Dinner for One“ 2026?",
-      "teaser": "Wann und wo Sie „Dinner for One“ am 31.12.2026 sehen können, lesen Sie hier.",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/dinner-for-one-an-silvester-2026-hier-laeuft-der-klassiker-heute-676a7b9e826c293bcab81b5f",
-      "image_url": "https://images.bild.de/676a7b9e826c293bcab81b5f/04568447e0d7a6714d167fff2c3a6592,d0f50e0e?w=320",
-      "image_title": "„Dinner for One“ an Silvester 2026: Hier läuft der Klassiker morgen"
-    },
-    {
       "title": "Netflix-Charts: Brad Pitt stürmt mit neuem Film auf Platz 1",
       "teaser": "David Fincher und Tarantino schicken „Cliff Booth“ auf Platz 1 auf Netflix. Die Top 10 hier!",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/cliff-booth-auf-netflix-fincher-und-tarantino-schlagen-die-konkurrenz-6b34ac63a11b8fcd3184e7d3",
@@ -203,20 +217,6 @@
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-heute-im-tv-platzt-die-winterhochzeit-von-alicia-und-paul-6b2a87e685328b2dcf4eae7b",
       "image_url": "https://images.bild.de/6b2a87e685328b2dcf4eae7b/e4d8b2ac09d65a6e051a911e3fd4c015-landscape,e1828b1d?w=320",
       "image_title": "GZSZ heute im TV: Platzt die Winterhochzeit von Alicia und Paul?"
-    },
-    {
-      "title": "Vorschau AWZ heute auf RTL+: Nathalie deckt Leopolds alten Fehltritt auf",
-      "teaser": "Worum geht es bei Nathalies Verdacht? Heute bei „Alles was zählt“ auf RTL+.",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/awz-heute-auf-rtl-nathalie-stoesst-auf-brisantes-familiengeheimnis-6b338c395d6457bfe9640c48",
-      "image_url": "https://images.bild.de/6b338c395d6457bfe9640c48/c05245e62095747317a5896ff0678fa2,71048787?w=320",
-      "image_title": "AWZ heute auf RTL+: Nathalie stößt auf brisantes Familiengeheimnis"
-    },
-    {
-      "title": "Vorschau für den 29. Dezember 2026: Luca liebt Nick noch, doch dann passiert es",
-      "teaser": "In „Alles was zählt“ bereut der junge Mann die Silvesternacht mit Sven.",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/awz-heute-im-tv-luca-bereut-seinen-seitensprung-nach-der-trennung-6b2a880125b94238ad838b13",
-      "image_url": "https://images.bild.de/6b2a880125b94238ad838b13/86aee039a7140454cdef1e9695ec751c,fe017937?w=320",
-      "image_title": "AWZ heute im TV: Luca bereut seinen Seitensprung nach der Trennung"
     },
     {
       "title": "Hogwarts-Fans aufgepasst!: Das erwartet Sie in der neuen Harry-Potter-Serie",

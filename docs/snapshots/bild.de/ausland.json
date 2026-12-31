@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:02+00:00",
+  "timestamp": "2026-12-31T19:10:30+00:00",
   "url": "https://www.bild.de/news/ausland/news-ausland/home-15681774.bild.html",
   "response": {
     "status": 200
@@ -50,10 +50,28 @@
   ],
   "articles": [
     {
+      "title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen",
+      "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-teenie-prahlt-mit-mega-boellern-dann-kommt-die-polizei-6b350c6da11b8fcd3184f2e5",
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/98ac6f97b3fdf214673b45b6d69a4276,c1b2647e?w=656",
+      "image_title": "Silvester 2026 im Live-Ticker: Teenie prahlt mit Mega-Böllern, dann kommt die Polizei"
+    },
+    {
+      "title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?",
+      "url": "https://www.bild.de/leben-wissen/reisen/luxus-chalet-in-den-dolomiten-wuerden-sie-hierfuer-16-000-euro-pro-nacht-zahlen-6b2f97fa68d0740077b89940",
+      "image_url": "https://images.bild.de/6b2f97fa68d0740077b89940/0bfd0187977661c957b513c3573e9d75,981e87f1?w=320",
+      "image_title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?"
+    },
+    {
       "title": "Lift-Chaos im Zillertal: Hunderte Skifahrer müssen zu Fuß auf den Berg",
       "url": "https://www.bild.de/news/ausland/lift-chaos-im-zillertal-hunderte-skifahrer-muessen-zu-fuss-auf-den-berg-6b362d8f5a25007e0a37282d",
-      "image_url": "https://images.bild.de/6b362d8f5a25007e0a37282d/4b1e8a32894b29dd5b7e3274e77fac92,e56158?w=656",
+      "image_url": "https://images.bild.de/6b362d8f5a25007e0a37282e/d50d288276f4e7c90b6342580639b6a8,c4d622d0?w=320",
       "image_title": "Lift-Chaos im Zillertal: Hunderte Skifahrer müssen zu Fuß auf den Berg"
+    },
+    {
+      "title": "Gebührenschock ab 1. Januar 2027: Urlaubsinsel Malta erhöht Touristensteuer um 567 Prozent",
+      "url": "https://www.bild.de/leben-wissen/reisen/beliebte-urlaubsinsel-erhoeht-touristensteuer-um-567-prozent-6b34d7bfc30273e51803e169",
+      "image_url": "https://images.bild.de/6b34d7bfc30273e51803e16a/a1ed546f9d68a4f2d1230ddd4984f583,8fd86c12?w=320",
+      "image_title": "Beliebte Urlaubsinsel erhöht Touristensteuer um 567 Prozent"
     },
     {
       "title": "In der Schweiz: Katze wartet täglich 9 Stunden auf Frauchen",
@@ -64,25 +82,28 @@
     {
       "title": "Armee im Einsatz: Mehr als 60 Tote bei Lawinen-Unglück in Indien",
       "url": "https://www.bild.de/news/ausland/lawine-in-indien-bis-zu-63-tote-befuerchtet-6b36146b5a25007e0a37261c",
-      "image_url": "https://images.bild.de/6b36146b5a25007e0a37261d/2f68140cb0ab696f7948d6e93fb98a12,f7f4849?w=320",
+      "image_url": "https://images.bild.de/6b36146b5a25007e0a37261d/2f68140cb0ab696f7948d6e93fb98a12,f7f4849?w=656",
       "image_title": "Lawine in Indien: Mehr als 60 Tote bestätigt"
     },
     {
-      "title": "Ein Jahr nach dem Silvester-Inferno: Unsere Liebe hat das Feuer von Crans-Montana überlebt",
+      "title": "Ein Jahr nach dem Inferno in Crans-Montana: Unsere Liebe hat das Feuer überlebt",
+      "teaser": "Leo und Sofia (beide 17), die bei dem Brand schwer verletzt wurden, sind heute ein Paar",
       "url": "https://www.bild.de/news/ausland/crans-montana-ihre-liebe-ueberlebte-das-feuer-6b2b7ebdb3e1bcbc3e3e7c9e",
-      "image_url": "https://images.bild.de/6b2b7ebdb3e1bcbc3e3e7c9f/a247c61a7a2a564e1bcfaa7b32b1ac3d,f8cfb09e?w=320",
+      "image_url": "https://images.bild.de/6b2b7ebdb3e1bcbc3e3e7c9e/defd4446fa6dbb7bc7d769865a1ead2f-landscape,fdb675d1?w=320",
       "image_title": "Crans-Montana: Ihre Liebe überlebte das Feuer"
     },
     {
-      "title": "Er war eines der ersten Gesichter der Kult-Werbung: „Marlboro Man“ Peter Walker ist tot",
+      "title": "Kult-Werbung: „Marlboro Man“ Peter Walker ist tot",
+      "teaser": "Als eines der ersten Gesichter der Marlboro-Werbung wurde Peter Walker (†99) bekannt.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/marlboro-werbegesicht-peter-walker-stirbt-mit-99-jahren-6b35f2c1a11b8fcd3184fdf3",
-      "image_url": "https://images.bild.de/6b35f2c1a11b8fcd3184fdf4/e0d7ceb76a3e2fc5b9b4215a958b58c6,32ad05e0?w=320",
+      "image_url": "https://images.bild.de/6b35f2c1a11b8fcd3184fdf3/2d8813ae3a318b349f286f7675c7545c,36cbfc2?w=320",
       "image_title": "Marlboro-Werbegesicht Peter Walker stirbt mit 99 Jahren"
     },
     {
       "title": "Horror-Nacht in der Türkei: Reisebus stürzt in Schlucht! 23 Tote, 25 Verletzte",
+      "teaser": "Bei Erzurum starben 23 Menschen, weitere 25 erlitten Verletzungen.",
       "url": "https://www.bild.de/news/ausland/tuerkei-reisebus-stuerzt-in-schlucht-23-tote-25-verletzte-6b35f72f5a25007e0a372424",
-      "image_url": "https://images.bild.de/6b35f72f5a25007e0a372425/134c33313d229d91200c1b95bccb0472,273aeabf?w=656",
+      "image_url": "https://images.bild.de/6b35f72f5a25007e0a372424/be3dc87e2fb17107fc7309616f2f3c01-landscape,bdd30548?w=320",
       "image_title": "Türkei: Reisebus stürzt in Schlucht! 23 Tote, 25 Verletzte"
     },
     {
@@ -198,43 +219,22 @@
       "image_title": "Nach Partynacht: Mann steckt zwölf Stunden in Kanalisation fest"
     },
     {
-      "title": "Rekord-El-Niño: Klima-Alarm! Im Januar droht der Höhepunkt",
-      "teaser": "Der stärkste El Niño seit Beginn der Aufzeichnungen verschärft weltweit Wetterextreme.",
-      "url": "https://www.bild.de/news/wetter/rekord-el-nino-klima-alarm-im-januar-droht-der-hoehepunkt-6b30cccf5a25007e0a36cb15",
-      "image_url": "https://images.bild.de/6b30cccf5a25007e0a36cb15/e5ffb030c3f73a5ba2377ab436907694,47097377?w=320",
-      "image_title": "Rekord-El-Niño: Klima-Alarm! Im Januar droht der Höhepunkt"
+      "title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus",
+      "url": "https://www.bild.de/news/ausland/panik-im-strassburger-muenster-mann-loest-mit-allahu-akbar-rufen-grosseinsatz-aus-6b3697d01d7a486efc5e7326",
+      "image_url": "https://images.bild.de/6b3697d01d7a486efc5e7326/cf9b4185db1e1ec8b07e247b3b99d290,e62d80f8?w=320",
+      "image_title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus"
     },
     {
-      "title": "Maschine zu schwer!: Airline zahlt bis zu 7500 Euro bei Flugverzicht",
-      "teaser": "Wegen Gegenwinds nahmen 50 Reisende einen späteren Flug – und bekamen bis zu 7500 Euro.",
-      "url": "https://www.bild.de/news/ausland/american-airlines-maschine-zu-schwer-bis-zu-7500-euro-bei-flugverzicht-6b315f8a5a25007e0a36d668",
-      "image_url": "https://images.bild.de/6b315f8a5a25007e0a36d668/c145a6ec2928ad8606df5aec4d2eb670/Kennung_Symbolfoto,df10cbf4?w=320",
-      "image_title": "Maschine zu schwer!: American Airlines zahlt Passagieren bis zu 7500 Euro bei späterem Flug"
-    },
-    {
-      "title": "100 Millionen Besucher: Rekord-Ansturm auf dieses Urlaubsland",
-      "teaser": "Dieses beliebte Urlaubsland könnte Frankreich 2026 als meistbesuchtes Land der Welt ablösen.",
-      "url": "https://www.bild.de/news/ausland/100-millionen-besucher-rekord-ansturm-auf-dieses-urlaubsland-6b2a522a66f4895ef19b8931",
-      "image_url": "https://images.bild.de/6b2a522a66f4895ef19b8931/80979e1c7550fa9d34f4d2cf70bc93c3,8da84aaa?w=320",
-      "image_title": "100 Millionen Besucher: Rekord-Ansturm auf dieses Urlaubsland"
+      "title": "Mutter rettete ihr das Leben: Schauspielerin kriegt Stromschlag unter der Dusche",
+      "url": "https://www.bild.de/news/ausland/mutter-rettete-ihr-das-leben-schauspielerin-kriegt-stromschlag-unter-der-dusche-6b3672efa11b8fcd3185066f",
+      "image_url": "https://images.bild.de/6b3672efa11b8fcd3185066f/2e7b80b65a750a407704039c2dc14f9d,f21914b6?w=320",
+      "image_title": "Mutter rettete ihr das Leben: Schauspielerin kriegt Stromschlag unter der Dusche"
     },
     {
       "title": "Überlebende schildern den Horror: „Mein Rücken brannte, ich krabbelte die Treppe hoch“",
       "url": "https://www.bild.de/news/ausland/sie-fuerchteten-selbst-eine-katastrophe-whatsapp-chats-entlarven-die-todesbar-betreiber-6b3275f4d4ca574e749cc72d",
       "image_url": "https://images.bild.de/6b3275f4d4ca574e749cc72d/2237fadc92db83dae8e1c50fe5e9128d,79ec60e0?w=320",
       "image_title": "Überlebende schildern den Horror: „Mein Rücken brannte, ich krabbelte die Treppe hoch“"
-    },
-    {
-      "title": "Illegales Feuerwerk in Italien: Polizei vernichtet tonnenweise Schmuggelböller",
-      "url": "https://www.bild.de/news/ausland/illegale-boeller-in-italien-polizei-vernichtet-tonnenweise-schmuggelboeller-6b350344c30273e51803e7dc",
-      "image_url": "https://images.bild.de/6b350344c30273e51803e7dc/f0c4b71087664918a065c9724811a763-miniSquare,96f33d73?w=320",
-      "image_title": "Illegales Feuerwerk in Italien: Polizei vernichtet tonnenweise Schmuggelböller"
-    },
-    {
-      "title": "Passagier über Bord in Florida: Frau fällt von Kreuzfahrtschiff",
-      "url": "https://www.bild.de/news/ausland/passagier-ueber-bord-in-florida-frau-faellt-von-kreuzfahrtschiff-6b34d9b4a11b8fcd3184ebd2",
-      "image_url": "https://images.bild.de/6b34d9b4a11b8fcd3184ebd2/0b7653299097912d9fe7ee5ee69140a5,d8717932?w=320",
-      "image_title": "Passagier über Bord in Florida: Frau fällt von Kreuzfahrtschiff"
     }
   ]
 }

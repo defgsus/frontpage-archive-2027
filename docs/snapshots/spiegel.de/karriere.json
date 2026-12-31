@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:03+00:00",
+  "timestamp": "2026-12-31T19:10:33+00:00",
   "url": "https://www.spiegel.de/karriere/",
   "response": {
     "status": 200
@@ -38,10 +38,23 @@
   ],
   "articles": [
     {
+      "title": "Berufseinstieg als Drohnenshowpilot »Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen«",
+      "teaser": "Jonas Kern programmiert Lichtshows mit Drohnen und bringt Menschen zum Staunen. Hier erzählt er, wie aus einer spontanen Silvesteridee sein eigenes Unternehmen wurde. Aufgezeichnet von Andrea Paarsch",
+      "url": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/c7bb2b51-0524-4936-8e46-400dfde8f52e_w488_r1.5_fpx55_fpy22.jpg",
+      "image_title": "»Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen« - DER SPIEGEL; Fotos: Privat"
+    },
+    {
+      "title": "Die wichtigsten Entscheidungen im Arbeitsrecht Wann aus freier Mitarbeit eine Anstellung werden kann",
+      "teaser": "Wer jahrelang frei für denselben Auftraggeber arbeitet, kann Arbeitnehmer sein. Und bei Dienstreisen zählt auch die Fahrt als Arbeitszeit. Diese Neuerungen im Arbeitsrecht sollten Sie kennen. Von Florian Gontek",
+      "url": "https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19",
+      "image_title": "Wann aus freier Mitarbeit eine Anstellung werden kann - Westend61 / Getty Images",
+      "author": "Florian Gontek"
+    },
+    {
       "title": "Mehr Selbstbestimmung im Job Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft",
       "teaser": "Unvereinbar mit dem Leben, schlecht planbar: Wir brauchen keine längeren, sondern bessere Arbeitszeiten, sagt Autor Stefan Boes. Warum wir dafür auf verschiedene Chronotypen achten müssen – und wie Zeitwohlstand gelingt. Ein Essay von Stefan Boes",
       "url": "https://www.spiegel.de/karriere/arbeitszeit-debatte-warum-uns-die-zeit-im-alltag-nie-zu-reichen-scheint-a-2c111259-fa66-46fc-9dde-369750b41657",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/0edc4147-057a-42dd-ae97-fe773203bdc4_w488_r1.5_fpx96_fpy52_fd76.92.jpg",
       "image_title": "Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft - Juan Moyano / Westend61 / IMAGO"
     },
     {
@@ -152,19 +165,6 @@
       "url": "https://www.spiegel.de/karriere/selbststaendige-und-offene-forderungen-welche-strategien-bei-ausbleibenden-zahlungen-helfen-a-d10b2477-7d1b-4e68-92aa-5f7f9a8ee7a5",
       "image_title": "Wenn Kunden einfach nicht zahlen: So kommen Selbstständige an ihr Geld - Francesco Carta fotografo / Moment / Getty Images",
       "author": "Teresa Stiens"
-    },
-    {
-      "title": "Rätsel der Woche Zwei Strecken, ein Kreis und eine Unbekannte",
-      "teaser": "In einen Kreis sind zwei Strecken eingezeichnet. Sie stehen senkrecht aufeinander, eine führt durch den Mittelpunkt des Kreises. Wie groß ist sein Radius? Von Holger Dambeck",
-      "url": "https://www.spiegel.de/karriere/raetsel-der-woche-zwei-strecken-ein-kreis-und-eine-unbekannte-a-f856cf10-cf2f-481e-b28e-62716324b5f9",
-      "image_title": "Zwei Strecken, ein Kreis und eine Unbekannte - DER SPIEGEL",
-      "author": "Holger Dambeck"
-    },
-    {
-      "title": "Neue Krankengeldregeln ab Januar 2027 Lohnt sich Ihr Rententrick noch, Herr Rittweger?",
-      "teaser": "Vorzeitig Rente beziehen, voll weiterarbeiten und doppelt kassieren: Das »Münchener Modell« macht es möglich. Ab Januar müssen Nutzer zwischen mehr Geld und Schutz bei Krankheit wählen. Für wen es sich trotzdem rentiert. Ein Interview von Florian Gontek",
-      "url": "https://www.spiegel.de/karriere/rente-doppelt-kassieren-vor-rentenbeginn-wann-sich-das-muenchener-modell-lohnt-a-e1ad07c0-1454-4f4d-b80d-c1a04a0cf668",
-      "image_title": "Lohnt sich Ihr Rententrick noch, Herr Rittweger? - privat"
     }
   ]
 }

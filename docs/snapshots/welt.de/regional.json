@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:05+00:00",
+  "timestamp": "2026-12-31T19:10:34+00:00",
   "url": "https://www.welt.de/regionales/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Hamburger Kaufleute warnen vor Verlust der wirtschaftlichen Freiheit",
+      "teaser": "Bei der traditionellen Silvesteransprache des Vereins Ehrbarer Kaufleute übt die Hamburger Handelskammer scharfe Kritik an der Schuldenpolitik des Bundes und fordert tiefgreifende Reformen. Im Kern gehe es um das Verhältnis von Staat und Wirtschaft.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b361b1ee383b776c4d3b770/f15aaa872982feea67855433984a1a3d-master/ci23x11-w200/dpa-com-261231-936-184444-jpg",
+      "image_title": "Mehr als 1000 Vertreter aus Wirtschaft, Gesellschaft und Politik kamen in die Hamburger Handelskammer",
+      "topic": "„Ehrbarer Kaufmann“",
+      "author": "Jörn Lauterbach"
+    },
     {
       "title": "Das Unwort des Jahres heißt „sogar“. Sollte es jedenfalls…",
       "teaser": "Das Wort „sogar“ galt lange als nützliche Steigerung. In KI-Dialogen wird es zum Dauerlob – und steht für eine Maschine, die jede Kursänderung als Fortschritt verkauft.",
@@ -74,15 +83,6 @@
       "image_title": "Cem Özdemir (Grüne)",
       "topic": "Ministerpräsident Özdemir",
       "author": "Kristian Frigelj"
-    },
-    {
-      "title": "Niederlage für Weidel im Machtkampf der NRW-AfD",
-      "teaser": "Die AfD-Chefin kassiert im Ausschlussverfahren gegen den Bundestagsabgeordneten Meyer-Soltau eine Schlappe: Ein Schiedsgericht gibt ihm seine Mitgliedsrechte zurück. Er geht jetzt in die Offensive gegen zwei Weidel-Vertraute.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b328bd6c4219ced89dc8244/1378a0f96d135446475514c7e133a970-master/ci23x11-w200/638503672-jpg",
-      "image_title": "AfD-Chefin Alice Weidel",
-      "topic": "Ausschlussverfahren",
-      "author": "Frederik Schindler"
     },
     {
       "title": "„Wie reagiert eine freie Gesellschaft, wenn sie von barbarischen, irrationalen Kräften bedroht ist?“",
@@ -182,10 +182,18 @@
       "topic": "Berlin"
     },
     {
+      "title": "Niederlage für Weidel im Machtkampf der NRW-AfD",
+      "teaser": "Die AfD-Chefin kassiert im Ausschlussverfahren gegen den Bundestagsabgeordneten Meyer-Soltau eine Schlappe: Ein Schiedsgericht gibt ihm seine Mitgliedsrechte zurück. Er geht jetzt in die Offensive gegen zwei Weidel-Vertraute.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b328bd6c4219ced89dc8244/1378a0f96d135446475514c7e133a970-master/ci16x9-w200/638503672-jpg",
+      "image_title": "AfD-Chefin Alice Weidel",
+      "topic": "Ausschlussverfahren",
+      "author": "Frederik Schindler"
+    },
+    {
       "title": "Mehr als 50 Hochzeitsgäste gehen aufeinander los – Polizei löst Feier auf",
-      "teaser": "Bei einer Hochzeitsfeier mit rund 500 Gästen eskaliert ein Streit. Eine Person wird verletzt, in der Eventhalle entsteht erheblicher Sachschaden. Die Polizei nimmt zwei syrische Verdächtige vorübergehend fest.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b3205f536c3626592f87bd8/ac01110eae5767f5ed1c98992a74c6fc/ci16x9-w200/dpa-com-261227-935-1832024-jpg",
+      "url": "https://www.welt.de/vermischtes/article6b3205f536c3626592f87bd8/gelsenkirchen-mehr-als-50-hochzeitsgaeste-gehen-aufeinander-los-polizei-loest-feier-auf.html",
+      "image_url": "https://images.welt.de/6b3205f536c3626592f87bd8/ac01110eae5767f5ed1c98992a74c6fc/ci102l-w200/dpa-com-261227-935-1832024-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Gelsenkirchen"
     },
@@ -212,14 +220,6 @@
       "image_title": "Das All lädt zum Staunen ein – und zum Glauben an das große göttliche Geheimnis, meint Astrophysiker Heino Falcke (hier ein Foto des Carinanebels).",
       "topic": "Astrophysik & Transzendenz",
       "author": "Till-Reimer Stoldt"
-    },
-    {
-      "title": "Als 20 Westfalen eine Mumie kauften",
-      "url": "https://www.welt.de/regionales/nrw/article6b21585d0a225cf940a82fc8/neue-funde-warum-die-mumie-von-hamm-die-menschen-bis-heute-beschaeftigt.html",
-      "image_url": "https://images.welt.de/6b21585d0a225cf940a82fc8/46a1de5a6fe7a835c21d7a5d175b8581-master/ci102l-w200/debee1f0-6e59-421e-aad2-bb5585fb0329-srgb",
-      "image_title": "Sah so die Tote aus? Rekonstruktionsversuch im Auftrag des Gustav-Lübcke-Museums Hamm",
-      "topic": "Geschichte",
-      "author": "Andreas Fasel"
     },
     {
       "title": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",
@@ -537,6 +537,11 @@
       "topic": "Kegelrobben-Livestream"
     },
     {
+      "title": "Als 20 Westfalen eine Mumie kauften",
+      "url": "https://www.welt.de/regionales/nrw/article6b21585d0a225cf940a82fc8/neue-funde-warum-die-mumie-von-hamm-die-menschen-bis-heute-beschaeftigt.html",
+      "topic": "Geschichte"
+    },
+    {
       "title": "Sexualstraftäter flieht bei Freigang aus forensischer Klinik – Polizei warnt Bevölkerung",
       "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2650aa8046f03a1d38d44e/koeln-sexualstraftaeter-aus-psychiatrie-geflohen-polizei-warnt-bevoelkerung.html",
       "topic": "Köln"
@@ -602,158 +607,153 @@
       "topic": "Gastspiel"
     },
     {
-      "title": "Hamburg beendet Prestigeprojekt zum autonomen Fahren",
-      "url": "https://www.welt.de/regionales/hamburg/article6b23f4152864999b0c26ab4a/hamburg-beendet-prestigeprojekt-zum-autonomen-fahren-cdu-spricht-von-blamage.html",
-      "topic": "Zwölf Millionen Euro ausgegeben"
-    },
-    {
-      "title": "Frau und Hund sterben bei Brand in Wohnhaus",
-      "url": "https://www.welt.de/regionales/bayern/article6b3640dee383b776c4d3ba0f/frau-und-hund-sterben-bei-brand-in-wohnhaus.html",
+      "title": "«Gen Z regelt» demonstriert in Nürnberg",
+      "url": "https://www.welt.de/regionales/bayern/article6b36a74a24772466002ea694/gen-z-regelt-demonstriert-in-nuernberg.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Wüst nimmt an Trauerfeier in Leverkusen teil",
-      "url": "https://www.welt.de/regionales/nrw/article6b363a8aa11b8fcd318502d8/wuest-nimmt-an-trauerfeier-in-leverkusen-teil.html",
+      "title": "Gen Z demonstriert an Silvester",
+      "url": "https://www.welt.de/regionales/hamburg/article6b36a696a11b8fcd31850926/gen-z-demonstriert-an-silvester.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Das neue Jahr beginnt mit Regen und Schnee",
-      "url": "https://www.welt.de/regionales/sachsen/article6b3639d6b4dce2e65c89e16f/das-neue-jahr-beginnt-mit-regen-und-schnee.html",
+      "title": "Staatskapelle Dresden bei Silvesterkonzert gefeiert",
+      "url": "https://www.welt.de/regionales/sachsen/article6b36a65aa11b8fcd3185091e/staatskapelle-dresden-bei-silvesterkonzert-gefeiert.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Hessen erwartet steigende Pegel zum Jahreswechsel",
-      "url": "https://www.welt.de/regionales/hessen/article6b363922a11b8fcd318502c1/hessen-erwartet-steigende-pegel-zum-jahreswechsel.html",
+      "title": "Frau stirbt an Silvester bei Autounfall im Westerwald",
+      "url": "https://www.welt.de/regionales/hessen/article6b36a61ea11b8fcd31850913/frau-stirbt-an-silvester-bei-autounfall-im-westerwald.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Özdemir rät Eltern, 2027 das Handy öfter mal wegzulegen",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b363742e383b776c4d3b95c/oezdemir-raet-eltern-2027-das-handy-oefter-mal-wegzulegen.html",
+      "title": "Kurzzeitige Stromprobleme bei Demo-Party an der Siegessäule",
+      "url": "https://www.welt.de/regionales/berlin/article6b36a52ea11b8fcd318508f6/kurzzeitige-stromprobleme-bei-demo-party-an-der-siegessaeule.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Neuer Fall von Schweinepest in Brandenburg bestätigt",
-      "url": "https://www.welt.de/regionales/berlin/article6b3634ae5a25007e0a3728a4/neuer-fall-von-schweinepest-in-brandenburg-bestaetigt.html",
+      "title": "Protest von «Gen Z regelt» in Friedrichshain",
+      "url": "https://www.welt.de/regionales/berlin/article6b36a29a5a25007e0a372f89/protest-von-gen-z-regelt-in-friedrichshain.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Fußballweltmeister Lahm spricht auf CDU-Klausur",
-      "url": "https://www.welt.de/regionales/nrw/article6b36303ae383b776c4d3b8f1/fussballweltmeister-lahm-spricht-auf-cdu-klausur.html",
+      "title": "Drei Unfälle mit sechs Verletzten auf regennasser A1",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b369f165a25007e0a372f53/drei-unfaelle-mit-sechs-verletzten-auf-regennasser-a1.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Rentner fährt mit Auto in Fitnessstudio",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b362e1ee383b776c4d3b8ad/rentner-faehrt-mit-auto-in-fitnessstudio.html",
+      "title": "Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
+      "url": "https://www.welt.de/regionales/berlin/article6b36993a5a25007e0a372ef1/mutmasslicher-cyberangriff-auf-brandenburger-landtag.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Schlechte Nachrichten? Kirchen rufen zum eigenen Handeln auf",
-      "url": "https://www.welt.de/regionales/nrw/article6b362cb6a11b8fcd318501d5/schlechte-nachrichten-kirchen-rufen-zum-eigenen-handeln-auf.html",
+      "title": "Bischof ruft zu Dialog und Hoffnung im neuen Jahr auf",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b36917e20a88fba128a3ccd/bischof-ruft-zu-dialog-und-hoffnung-im-neuen-jahr-auf.html",
       "topic": "Newsticker"
     },
     {
-      "title": "22-Jähriger in Dresden durch Schüsse schwer verletzt",
-      "url": "https://www.welt.de/regionales/sachsen/article6b3629325a25007e0a3727ce/22-jaehriger-in-dresden-durch-schuesse-schwer-verletzt.html",
+      "title": "Limburger Bischof warnt vor Folgen schwindenden Glaubens",
+      "url": "https://www.welt.de/regionales/hessen/article6b368ab15a25007e0a372e1d/limburger-bischof-warnt-vor-folgen-schwindenden-glaubens.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Frau in Hamburg von Partner verletzt – Mann festgenommen",
-      "url": "https://www.welt.de/regionales/hamburg/article6b3628065a25007e0a3727b6/frau-in-hamburg-von-partner-verletzt-mann-festgenommen.html",
+      "title": "S- und U-Bahnen halten rund ums Brandenburger Tor nicht",
+      "url": "https://www.welt.de/regionales/berlin/article6b368a765a25007e0a372e16/s-und-u-bahnen-halten-rund-ums-brandenburger-tor-nicht.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Dachstuhlbrand in Lampertheim: Kripo ermittelt zur Ursache",
-      "url": "https://www.welt.de/regionales/hessen/article6b36278ee383b776c4d3b820/dachstuhlbrand-in-lampertheim-kripo-ermittelt-zur-ursache.html",
+      "title": "Mehrere Hundert Menschen bei Silvester-Protest in Leipzig",
+      "url": "https://www.welt.de/regionales/sachsen/article6b3689860c472086b7ce89d2/mehrere-hundert-menschen-bei-silvester-protest-in-leipzig.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Gesundheitsministerin mahnt zu Vorsicht beim Böllern",
-      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b36269e5a25007e0a37279a/gesundheitsministerin-mahnt-zu-vorsicht-beim-boellern.html",
+      "title": "Alte Fässer mit gefährlichem Stoff müssen gesichert werden",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3683e65a25007e0a372dae/alte-faesser-mit-gefaehrlichem-stoff-muessen-gesichert-werden.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Minderjährige bewerfen Polizei mit Böllern und Eiern",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b3625eaaeb810d3e1b0ef0b/minderjaehrige-bewerfen-polizei-mit-boellern-und-eiern.html",
+      "title": "Fahrer streamt mutmaßlich illegales Autorennen",
+      "url": "https://www.welt.de/regionales/hessen/article6b367cdeda48cc54ae65bc54/fahrer-streamt-mutmasslich-illegales-autorennen.html",
       "topic": "Newsticker"
     },
     {
-      "title": "«Ruhe vor dem Sturm» - Nacht vor Silvester noch recht ruhig",
-      "url": "https://www.welt.de/regionales/berlin/article6b362482a11b8fcd31850122/ruhe-vor-dem-sturm-nacht-vor-silvester-noch-recht-ruhig.html",
+      "title": "Gesuchter Tatverdächtiger in den Niederlanden gefasst",
+      "url": "https://www.welt.de/regionales/nrw/article6b367c655a25007e0a372d49/gesuchter-tatverdaechtiger-in-den-niederlanden-gefasst.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Verdacht auf Wolf: Damwild in Oberfranken gerissen",
-      "url": "https://www.welt.de/regionales/bayern/article6b3622a287672aa97d28aeb5/verdacht-auf-wolf-damwild-in-oberfranken-gerissen.html",
+      "title": "Rund 400 Menschen böllern bei Berlin - aber friedlich",
+      "url": "https://www.welt.de/regionales/berlin/article6b367afea11b8fcd318506ee/rund-400-menschen-boellern-bei-berlin-aber-friedlich.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Fußgängerin wird von Bus überfahren und stirbt",
-      "url": "https://www.welt.de/regionales/bayern/article6b3622665a25007e0a37274d/fussgaengerin-wird-von-bus-ueberfahren-und-stirbt.html",
+      "title": "Wohnhaus in Frankenthal nach Brand unbewohnbar",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b367a0eda48cc54ae65bc2f/wohnhaus-in-frankenthal-nach-brand-unbewohnbar.html",
       "topic": "Newsticker"
     },
     {
-      "title": "RB-Star Baumgartner verkündet: «Unsere Familie wächst»",
-      "url": "https://www.welt.de/regionales/sachsen/article6b36222aa11b8fcd318500fb/rb-star-baumgartner-verkuendet-unsere-familie-waechst.html",
+      "title": "Landtagspräsidentin wünscht sich friedliches neues Jahr",
+      "url": "https://www.welt.de/regionales/berlin/article6b3677b6a11b8fcd318506b9/landtagspraesidentin-wuenscht-sich-friedliches-neues-jahr.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Bewölkt und nass - so startet im Nordwesten das neue Jahr",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b3621ee5a25007e0a372743/bewoelkt-und-nass-so-startet-im-nordwesten-das-neue-jahr.html",
+      "title": "Brände in Geilenkirchen - Mordkommission eingerichtet",
+      "url": "https://www.welt.de/regionales/nrw/article6b3674e65a25007e0a372cc3/braende-in-geilenkirchen-mordkommission-eingerichtet.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Noch vor Silvester: Beschädigungen durch Pyrotechnik",
-      "url": "https://www.welt.de/regionales/thueringen/article6b361f5aa11b8fcd318500bf/noch-vor-silvester-beschaedigungen-durch-pyrotechnik.html",
+      "title": "Imanizabayo und Bremm gewinnen Silvesterlauf von Trier",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b367432a11b8fcd3185068d/imanizabayo-und-bremm-gewinnen-silvesterlauf-von-trier.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Mit Schreckschusswaffe unterwegs - Polizei setzt Taser ein",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b361e6a0331062e915cae89/mit-schreckschusswaffe-unterwegs-polizei-setzt-taser-ein.html",
+      "title": "Rostock Seawolves gewinnen bei Alba Berlin",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b367215a11b8fcd31850653/rostock-seawolves-gewinnen-bei-alba-berlin.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Silvesterrakete setzt Schulfassade in Brand",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b361d3e5a25007e0a3726dc/silvesterrakete-setzt-schulfassade-in-brand.html",
+      "title": "Trotz Aufholjagd: Alba Berlin verliert gegen Rostock",
+      "url": "https://www.welt.de/regionales/berlin/article6b3670ea59a0aa6f8190702d/trotz-aufholjagd-alba-berlin-verliert-gegen-rostock.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Feuer in Freckenfeld: Eine Person leicht verletzt",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b361aaaa11b8fcd31850072/feuer-in-freckenfeld-eine-person-leicht-verletzt.html",
+      "title": "Wetterdienst: Schwere Sturmböen im Harz möglich",
+      "url": "https://www.welt.de/regionales/sachsen-anhalt/article6b3670ad5a25007e0a372c86/wetterdienst-schwere-sturmboeen-im-harz-moeglich.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Jugendliche werfen Böller auf Autobahn",
-      "url": "https://www.welt.de/regionales/bayern/article6b361a6e5a25007e0a37269b/jugendliche-werfen-boeller-auf-autobahn.html",
+      "title": "Polizei beschlagnahmt kiloweise Feuerwerk",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b366ffa59a0aa6f81907016/polizei-beschlagnahmt-kiloweise-feuerwerk.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Bischof Wilmer: Dem politischen Gegner die Hand reichen",
-      "url": "https://www.welt.de/regionales/nrw/article6b361a32a11b8fcd31850061/bischof-wilmer-dem-politischen-gegner-die-hand-reichen.html",
+      "title": "Einsatz in Magdeburger Jugendherberge - Gebäudeteil gesperrt",
+      "url": "https://www.welt.de/regionales/sachsen-anhalt/article6b36696ad6f6baf6e6e96788/einsatz-in-magdeburger-jugendherberge-gebaeudeteil-gesperrt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Weniger Zugausfälle, aber mehr Verspätungen in Thüringen",
-      "url": "https://www.welt.de/regionales/thueringen/article6b3619f65a25007e0a37268e/weniger-zugausfaelle-aber-mehr-verspaetungen-in-thueringen.html",
+      "title": "Sicherungsverwahrung nach Misshandlung: Urteil rechtskräftig",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b36687aa11b8fcd318505ca/sicherungsverwahrung-nach-misshandlung-urteil-rechtskraeftig.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Böller durch Fenster geworfen - zwei 14-Jährige verletzt",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b36188e5a25007e0a372675/boeller-durch-fenster-geworfen-zwei-14-jaehrige-verletzt.html",
+      "title": "Favoritensiege beim Silvesterlauf in Bietigheim",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3667c68c166b8c6f1f4247/favoritensiege-beim-silvesterlauf-in-bietigheim.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Susanne Holst hört bei der «Tagesschau» auf",
-      "url": "https://www.welt.de/regionales/hamburg/article6b360cd65a25007e0a372580/susanne-holst-hoert-bei-der-tagesschau-auf.html",
+      "title": "Nur verhaltene «Gen Z»-Proteste in NRW",
+      "url": "https://www.welt.de/regionales/nrw/article6b3665e6a11b8fcd318505ad/nur-verhaltene-gen-z-proteste-in-nrw.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Elektroscooter-Fahrer bei Unfall in Neubrandenburg verletzt",
-      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b360a42a11b8fcd3184ff65/elektroscooter-fahrer-bei-unfall-in-neubrandenburg-verletzt.html",
+      "title": "Pufahl und Ruppert gewinnen Silvesterlauf von Werl",
+      "url": "https://www.welt.de/regionales/nrw/article6b3663caa11b8fcd31850588/pufahl-und-ruppert-gewinnen-silvesterlauf-von-werl.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Auto prallt gegen Laternenmast – Fahrer tot",
-      "url": "https://www.welt.de/regionales/hamburg/article6b3604df5a25007e0a3724c3/auto-prallt-gegen-laternenmast-fahrer-tot.html",
+      "title": "14 Millionengewinne in Baden-Württemberg an Silvester",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3662268c166b8c6f1f4207/14-millionengewinne-in-baden-wuerttemberg-an-silvester.html",
       "topic": "Newsticker"
     },
     {
@@ -791,20 +791,20 @@
       "topic": "Weihnachtsgeschäft"
     },
     {
+      "title": "Hamburg beendet Prestigeprojekt zum autonomen Fahren",
+      "teaser": "Hamburg wollte mit selbstfahrenden Kleinbussen den öffentlichen Nahverkehr revolutionieren. Doch das Vorzeigeprojekt „ahoi“ wird vorzeitig eingestellt, weil der Hersteller die Fahrzeuge nicht liefern kann. Die CDU spricht von einer Blamage.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b23f4152864999b0c26ab4a/2fe9699e79da61096e4a0416581a90d1-master/ci23x11-w200/400667269-jpg",
+      "image_title": "Im märz 2023 stellten Volker Wissing, damals Bundesminister für Verkehr und Digitales, und Anjes Tjarks Grüne, Hamburgs Verkehrssenator, das Projekt hoffnungsvoll vor",
+      "topic": "Zwölf Millionen Euro ausgegeben"
+    },
+    {
       "title": "Start-up klagt gegen Reiches Gaskraftwerke",
       "teaser": "Elf Zuschläge, elf Gaskraftwerke, zehn davon für RWE und LEAG: Das Hamburger Cleantech-Unternehmen 1Komma5° zieht gegen die milliardenschweren Kraftwerksbeihilfen vor ein EU-Gericht. Die Klage trifft den Kern der Energiepolitik der Wirtschaftsministerin.",
       "url": "https://www.welt.de/regionales/hamburg/",
       "image_url": "https://images.welt.de/6b20f15804944194581bd521/41728989c1c20e64b12bf00c6f765f46-master/ci23x11-w200/dpa-com-261203-936-164048-jpg",
       "image_title": "Der RWE-Kraftwerksstandort Weisweiler, hier entsteht ein neues Gas- und Dampfkraftwerk. Anfang Dezember wart Spatenstich",
       "topic": "Energiepolitik"
-    },
-    {
-      "title": "Weniger Grundwasser, mehr Rohrbrüche",
-      "teaser": "Weniger Regen, sinkende Grundwasserstände und zahlreiche Rohrbrüche: Hamburg Wasser steht vor mehreren Herausforderungen. Der Versorger gibt bei den Wasserreserven Entwarnung, rechnet aber mit einer schlechteren Schadensbilanz im Leitungsnetz.",
-      "url": "https://www.welt.de/regionales/hamburg/",
-      "image_url": "https://images.welt.de/6b22986610ac5a83e014b2f5/4c90f1e5cb42241ca30eeabdd9fe83c3-master/ci23x11-w200/martin7178gerhardthamburgwasser-jpg",
-      "image_title": "Martin Gerhardt, Technischer Geschäftsführer Hamburg Wasser, hat den Wasserreport vorgestellt",
-      "topic": "Wasserreport"
     }
   ]
 }

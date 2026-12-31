@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:00+00:00",
+  "timestamp": "2026-12-31T19:10:29+00:00",
   "url": "https://web.de/magazine/wissen/",
   "response": {
     "status": 200
@@ -50,6 +50,12 @@
       "image_url": "https://i0.web.de/image/800/43063800,pd=1,f=responsive169-w450/person-schatten-zeitung.jpg"
     },
     {
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
+      "topic": "Verborgen in einer Höhle",
+      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w450/blick-see.jpg"
+    },
+    {
       "title": "Warum böllern wir an Silvester?",
       "url": "https://web.de/magazine/wissen/geschichte/ursprung-tradition-boellern-silvester-42833528",
       "topic": "Böse Geister vertreiben",
@@ -78,12 +84,6 @@
       "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
       "topic": "Video Ein Papst spielt eine Rolle",
       "image_url": "https://i0.web.de/image/678/43096678,pd=2,f=responsive169-w450/1-januar-neujahr.jpg"
-    },
-    {
-      "title": "Archäologen gelingt ein Sensationsfund",
-      "url": "https://web.de/magazine/wissen/geschichte/antike-mosaik-sensation-archaeologen-gelingt-bedeutender-durchbruch-30435420",
-      "topic": "Galerie Einmaliges Mosaik entdeckt",
-      "image_url": "https://i0.web.de/image/338/43082338,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "NASA-Astronaut filmt Polarlicht von der ISS",
@@ -116,12 +116,6 @@
       "image_url": "https://i0.web.de/image/820/43086820,pd=1,f=responsive169-w450/iss-astronauten-ausseneinsatz-weihnachten.jpg"
     },
     {
-      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/mitten-europa-groesste-unterirdische-thermalsee-welt-43096318",
-      "topic": "Verborgen in einer Höhle",
-      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w450/blick-see.jpg"
-    },
-    {
       "title": "Böllern sorgt für Feinstaub-Rekorde",
       "url": "https://web.de/magazine/wissen/videos/natur-umwelt/boellern-sorgt-feinstaub-rekorde-43098644",
       "topic": "Video Dicke Luft zu Neujahr",
@@ -144,6 +138,12 @@
       "url": "https://web.de/magazine/wissen/natur-umwelt/weihnachtsbeleuchtung-gefahr-43077340",
       "topic": "Für Tiere und Pflanzen",
       "image_url": "https://i0.web.de/image/342/43077342,pd=1,f=responsive169-w450/weihnachtsbeleuchtung-linden-eingeschaltet.jpg"
+    },
+    {
+      "title": "Naturschauspiel der Extraklasse: Die schönsten Polarlichtaufnahmen des Jahres",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/spektakulaere-natur-schoensten-polarlichtaufnahmen-2026-43032180",
+      "topic": "Galerie Fotowettbewerb",
+      "image_url": "https://i0.web.de/image/154/43032154,pd=4,f=responsive169-w450/northern-lights-photographer-of-the-year-nordlicht.jpg"
     },
     {
       "title": "Seltenes Zwergflusspferd-Baby kommt in Virginia zur Welt",
@@ -206,16 +206,16 @@
       "image_url": "https://i0.web.de/image/134/43071134,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "Klimawende: Ein Faktor wird von vielen unterschätzt",
+      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
+      "topic": "Interview Soziologin erklärt",
+      "image_url": "https://i0.web.de/image/702/43083702,pd=2,f=responsive169-w450/fridays-future-bundesweiter-klimastreik-cop31-fran.jpg"
+    },
+    {
       "title": "Internationale Wissenschaftsinitiative zieht ernüchternde Jahresbilanz",
       "url": "https://web.de/magazine/wissen/klima/einfluss-klimawandels-sichtbarer-43098332",
       "topic": "Einfluss des Klimawandels",
       "image_url": "https://i0.web.de/image/338/43098338,pd=2,f=responsive169-w450/wwa-klimabilanz.jpg"
-    },
-    {
-      "title": "Klimawende: Dieser Faktor wird von vielen unterschätzt",
-      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
-      "topic": "Interview Soziologin erklärt",
-      "image_url": "https://i0.web.de/image/702/43083702,pd=2,f=responsive169-w450/fridays-future-bundesweiter-klimastreik-cop31-fran.jpg"
     },
     {
       "title": "Wo der Klimawandel 2026 besonders zu spüren war",
@@ -237,9 +237,21 @@
     },
     {
       "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland",
-      "url": "https://web.de/magazine/wissen/psychologie/beliebteste-vornamen-jahr-2026-43094628",
+      "url": "https://web.de/magazine/wissen/psychologie/beliebtesten-vornamen-jahr-2026-43094628",
       "topic": "Zwei Aufsteiger-Namen",
       "image_url": "https://i0.web.de/image/968/43094968,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Was Menschen wirklich wichtig ist – und was kaum zählt",
+      "url": "https://web.de/magazine/wissen/psychologie/menschen-zaehlt-43099996",
+      "topic": "Wertestudie",
+      "image_url": "https://i0.web.de/image/128/43100128,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "So bleiben gute Vorsätze nicht nur Wünsche",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/vorsaetze-wuensche-43096460",
+      "topic": "Video DAK-Gesundheit erklärt",
+      "image_url": "https://i0.web.de/image/462/43096462,pd=2,f=responsive169-w450/vorsaetze-wuensche.jpg"
     },
     {
       "title": "Neue Studie räumt mit verbreiteter Annahme über Neujahrsvorsätze auf",
@@ -248,22 +260,10 @@
       "image_url": "https://i0.web.de/image/208/43099208,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Was Menschen weltweit im Leben am wichtigsten ist",
-      "url": "https://web.de/magazine/wissen/psychologie/menschen-weltweit-leben-wichtigsten-43099996",
-      "topic": "Wertestudie",
-      "image_url": "https://i0.web.de/image/128/43100128,pd=1,f=responsive169-w450.jpg"
-    },
-    {
       "title": "Raunächte: Zwischen Trend und Tradition",
       "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
       "topic": "Video Geheimnisvolle Zeit",
       "image_url": "https://i0.web.de/image/370/43100370,pd=1,f=responsive169-w450/vorproduktion-raunaechte-trend-tradition.jpg"
-    },
-    {
-      "title": "Weltbevölkerung wächst auf 8,34 Milliarden Menschen",
-      "url": "https://web.de/magazine/wissen/psychologie/weltbevoelkerung-waechst-834-milliarden-menschen-43099444",
-      "topic": "Wo die meisten leben",
-      "image_url": "https://i0.web.de/image/624/43099624,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

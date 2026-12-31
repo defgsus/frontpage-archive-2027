@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:05+00:00",
+  "timestamp": "2026-12-31T19:10:34+00:00",
   "url": "https://www.spiegel.de/auto/",
   "response": {
     "status": 200
@@ -38,10 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Ende des Tankrabatts Tankstellen-Verband spricht wegen großen Ansturms auf Zapfsäulen von »Chaos«",
+      "teaser": "Neujahr dürften die Spritpreise merklich steigen. Den Silvestertag haben viele Autofahrer genutzt, um noch einmal vollzutanken. Mancherorts musste die Polizei den Verkehr regeln.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/3bb817ff-68c6-4868-8cc0-b08f2efff5d3_w488_r1.5_fpx29.98_fpy44.98.jpg",
+      "image_title": "Tankstellen-Verband spricht wegen großen Ansturms auf Zapfsäulen von »Chaos« - Bodo Marks / dpa"
+    },
+    {
       "title": "Neuer Rekord Mehr als 800.000 neue Elektroautos 2026 zugelassen",
       "teaser": "Jedes vierte in diesem Jahr in Deutschland zugelassene Auto war rein elektrisch. Eine Umfrage enthüllt, was hinter dem Boom der E-Mobilität steckt.",
       "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/c4e71112-89c6-477e-a04a-bf03b6230569_w488_r1.5_fpx33.34_fpy50.jpg",
       "image_title": "Mehr als 800.000 neue Elektroautos 2026 zugelassen - Julian Stratenschulte / dpa"
     },
     {
@@ -158,12 +164,6 @@
       "teaser": "Die Automobilclubs sagen zum Weihnachtsfest zahlreiche Staus voraus. Als verkehrsreichste Tage machen sie Freitag und Samstag aus. Hier steht, wann es auf den Straßen ruhiger ist und was die Deutsche Bahn empfiehlt.",
       "url": "https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen-a-e33ce8bf-17ff-41b7-bb5a-04876c22484b",
       "image_title": "Wo rund um Weihnachten mit Staus zu rechnen ist - Jan Woitas / dpa-tmn / dpa"
-    },
-    {
-      "title": "Microlino-Ableger Microverdi Hier rollt ein Geländewagen für 15-Jährige an",
-      "teaser": "Klein, leicht, elektrisch – Microcars trotzen dem SUV-Trend und sind auch für Teenager ohne Autoführerschein erhältlich. Der Hersteller des Microlino plant nun ein Modell, das deutlich robuster aussieht. Ist es das auch?",
-      "url": "https://www.spiegel.de/mobilitaet/auto/microlino-neues-modell-microverdi-kommt-in-gelaendewagen-optik-a-0da1b03b-4067-4509-8590-17ff12fb763e",
-      "image_title": "Hier rollt ein Geländewagen für 15-Jährige an - Micro Mobility"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:59+00:00",
+  "timestamp": "2026-12-31T19:10:28+00:00",
   "url": "https://web.de/magazine/wirtschaft/",
   "response": {
     "status": 200
@@ -38,22 +38,22 @@
   ],
   "articles": [
     {
+      "title": "Es drohen teilweise Leerstände: Chaos an Tankstellen",
+      "url": "https://web.de/magazine/wirtschaft/tankrabatts-chaos-tankstellen-drohen-leerstaende-43102494",
+      "topic": "Tankrabatt endet",
+      "image_url": "https://i0.web.de/image/590/43102590,pd=4,f=responsive169-w950/aktuelle-entwicklung-spritpreise-leverkusen.jpg"
+    },
+    {
+      "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",
+      "url": "https://web.de/magazine/wirtschaft/videos/andrang-preissprung-tankrabatt-endet-neujahr-43102468",
+      "topic": "Video Lange Schlangen an Tankstellen",
+      "image_url": "https://i0.web.de/image/466/43102466,pd=1,f=responsive169-w450/andrang-preissprung-tankrabatt-endet-neujahr.jpg"
+    },
+    {
       "title": "China protestiert gegen neues US-Autogesetz",
       "url": "https://web.de/magazine/wirtschaft/china-protestiert-us-autogesetz-43101874",
       "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/876/43101876,pd=1,f=responsive169-w950/auto-china-2026.jpg"
-    },
-    {
-      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
-      "url": "https://web.de/magazine/wirtschaft/380-euro-deutschlandticket-teurer-43101440",
-      "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/442/43101442,pd=1,f=responsive169-w450/deutschlandticket.jpg"
-    },
-    {
-      "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
-      "url": "https://web.de/magazine/wirtschaft/2027-arbeitsmarkt-schwieriges-jahr-43101346",
-      "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/348/43101348,pd=1,f=responsive169-w450/andrea-nahles.jpg"
+      "image_url": "https://i0.web.de/image/876/43101876,pd=1,f=responsive169-w450/auto-china-2026.jpg"
     },
     {
       "title": "Mehr Zuversicht in der Wirtschaft",

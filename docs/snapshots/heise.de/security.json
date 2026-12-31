@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:46+00:00",
+  "timestamp": "2026-12-31T19:10:19+00:00",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -53,16 +53,28 @@
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
     },
     {
+      "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
+      "teaser": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!",
+      "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",
+      "image_title": "Auf einem blauen Hintergrund liegen vier Holzwürfel mit den Ziffern 2, 0, 2 und 7, darüber der Text LOADING..."
+    },
+    {
+      "title": "UpdateAuch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
+      "teaser": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Blick auf die Fassade der französischen Nationalversammlung"
+    },
+    {
+      "title": "NIST verkürzt Fristen: Aus für P-256 und Ed25519 bereits Ende 2027",
+      "teaser": "Nach ihrer ersten Liste Anfang Dezember kategorisieren US-Behörden nun, welche Verschlüsselung zuerst weg muss. NIST zieht das Aus für P-256 auf 2027 vor.",
+      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+      "image_title": "Jackie Niam"
+    },
+    {
       "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
       "teaser": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
       "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html",
       "image_title": "Eine wellenförmige Oberfläche aus leuchtenden Punkten in den Landesfarben"
-    },
-    {
-      "title": "UpdateWebsite der französischen Nationalversammlung gekapert",
-      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
-      "image_title": "Grafik der französischen Flagge"
     },
     {
       "title": "UpdateBMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
@@ -133,18 +145,6 @@
       "title": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
       "teaser": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
       "url": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html",
-      "image_title": "Logo des 40C3"
-    },
-    {
-      "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
-      "teaser": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
-      "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
-      "image_title": "Franziska Görlitz auf dem 40C3 zum Überwachungsstaat"
-    },
-    {
-      "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-      "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
-      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
       "image_title": "Logo des 40C3"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:53+00:00",
+  "timestamp": "2026-12-31T19:10:23+00:00",
   "url": "https://web.de/magazine/politik/",
   "response": {
     "status": 200
@@ -56,6 +56,12 @@
       "image_url": "https://i0.web.de/image/248/43083248,pd=1,f=responsive169-w450/krieg-symbolbild.jpg"
     },
     {
+      "title": "Großspenden an Parteien gehen stark zurück",
+      "url": "https://web.de/magazine/politik/inland/grossspenden-parteien-stark-zurueck-43102552",
+      "topic": "Inland",
+      "image_url": "https://i0.web.de/image/554/43102554,pd=1,f=responsive169-w450/parteispenden.jpg"
+    },
+    {
       "title": "In sie setzt die SPD riesige Hoffnung – doch ihr Erfolgsrezept birgt ein Dilemma",
       "url": "https://web.de/magazine/politik/inland/spd-riesige-hoffnung-erfolgsrezept-birgt-dilemma-43068226",
       "topic": "Porträt Manuela Schwesig",
@@ -86,16 +92,16 @@
       "image_url": "https://i0.web.de/image/398/43101398,pd=1,f=responsive169-w450/2027-gesetzlich-versicherte-aendert.jpg"
     },
     {
-      "title": "Das sind die politischen Auf- und Absteiger des Jahres",
-      "url": "https://web.de/magazine/politik/inland/politischen-absteiger-jahres-43097040",
-      "topic": "Galerie Wahlsiege und Rücktritte",
-      "image_url": "https://i0.web.de/image/354/43099354,pd=2,f=responsive169-w450.jpg"
+      "title": "Den Krieg erwähnt Selenskyj in seiner Neujahrsbotschaft mit keiner Silbe",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/krieg-erwaehnt-selenskyj-neujahrsbotschaft-silbe-43102742",
+      "topic": "Neujahr in der Ukraine",
+      "image_url": "https://i0.web.de/image/744/43102744,pd=2,f=responsive169-w450/ukrainischer-praesident-selenskyj.jpg"
     },
     {
-      "title": "Russland und Ukraine tauschen Gefangene aus",
+      "title": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
       "url": "https://web.de/magazine/politik/russland-krieg-ukraine/russland-ukraine-tauschen-gefangene-43102186",
       "topic": "Krieg in der Ukraine",
-      "image_url": "https://i0.web.de/image/188/43102188,pd=1,f=responsive169-w450/ukraine-krieg-gefangenenaustausch.jpg"
+      "image_url": "https://i0.web.de/image/576/43102576,pd=1,f=responsive169-w450/ukraine-krieg-gefangenenaustausch.jpg"
     },
     {
       "title": "Russland soll Elon Musk mit Angriffen auf Starlink-Satelliten gedroht haben",
@@ -122,10 +128,10 @@
       "image_url": "https://i0.web.de/image/862/43099862,pd=1,f=responsive169-w450/kurz-feuerpause-russische-angriffswelle-trifft-ukr.jpg"
     },
     {
-      "title": "Selenskyj rechnet vor Waffenruhe mit Großangriff",
-      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/selenskyj-rechnet-waffenruhe-grossangriff-43097796",
-      "topic": "Video \"Passt auf euch auf!\"",
-      "image_url": "https://i0.web.de/image/798/43097798,pd=3,f=responsive169-w450.jpg"
+      "title": "Trump verbietet Import chinesischer Autos – bis 2042",
+      "url": "https://web.de/magazine/politik/us-politik/trump-verbietet-import-chinesischer-autos-2042-43102638",
+      "topic": "Neues Gesetz",
+      "image_url": "https://i0.web.de/image/636/43102636,pd=2,f=responsive169-w450/us-praesident-trump.jpg"
     },
     {
       "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
@@ -158,12 +164,6 @@
       "image_url": "https://i0.web.de/image/964/43097964,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Hat Russland heimlich eine Atomwaffe ins Weltall gebracht?",
-      "url": "https://web.de/magazine/politik/us-politik/russland-heimlich-atomwaffe-weltall-43098096",
-      "topic": "Unruhe in der Nato",
-      "image_url": "https://i0.web.de/image/098/43098098,pd=2,f=responsive169-w450/kosmodrom-plessezk-russland.jpg"
-    },
-    {
       "title": "Kim Jong Un sichert Putin \"jede mögliche Unterstützung\" zu",
       "url": "https://web.de/magazine/politik/videos/kim-jong-un-sichert-putin-moegliche-unterstuetzung-43101544",
       "topic": "Video Zum neuen Jahr",
@@ -174,6 +174,12 @@
       "url": "https://web.de/magazine/politik/videos/inland/verbraucherschuetzer-kritisieren-hoehere-zuzahlungen-medikamente-43097974",
       "topic": "Video Sparpaket im Gesundheitswesen",
       "image_url": "https://i0.web.de/image/976/43097976,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Selenskyj rechnet vor Waffenruhe mit Großangriff",
+      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/selenskyj-rechnet-waffenruhe-grossangriff-43097796",
+      "topic": "Video \"Passt auf euch auf!\"",
+      "image_url": "https://i0.web.de/image/798/43097798,pd=3,f=responsive169-w450.jpg"
     },
     {
       "title": "Trump nennt Abgeordneten bei falschem Vornamen",

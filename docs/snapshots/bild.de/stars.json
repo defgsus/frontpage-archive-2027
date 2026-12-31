@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:07+00:00",
+  "timestamp": "2026-12-31T19:10:33+00:00",
   "url": "https://www.bild.de/unterhaltung/leute/leute/home-15684852.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,95 @@
   ],
   "articles": [
     {
-      "title": "Welche Rolle Basketball-Star Dennis Schröder spielt: Boss-Beben in der ICON League: Toni Kroos steigt aus!",
+      "title": "Jahreswechsel in Miami: Cathy Hummels ist Silvester entspannt am Strand",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/cathy-hummels-so-feiert-sie-silvester-mit-sohn-ludwig-in-miami-6b369b5f5a25007e0a372eff",
+      "image_url": "https://images.bild.de/6b369b5f5a25007e0a372eff/bc4f9dab11289fac5aaefd69110ca9f4,4c96142e?w=656",
+      "image_title": "Cathy Hummels: So feiert sie Silvester mit Sohn Ludwig in Miami"
+    },
+    {
+      "title": "Nachbarn alarmieren Polizei: Einbrecher dringen in Haus von Horst Lichter ein",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/horst-lichter-einbrecher-dringen-in-sein-haus-ein-6b3696a6a11b8fcd31850877",
+      "image_url": "https://images.bild.de/6b3696a6a11b8fcd31850878/7fd559e1c67596cc34f29353b43f0692,56016a34?w=320",
+      "image_title": "Horst Lichter: Einbrecher dringen in sein Haus ein"
+    },
+    {
+      "title": "Schauspieler im Steckbrief: Timur Ülkers steiniger Weg zum GZSZ-Star",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/timur-uelker-im-steckbrief-vom-schwierigen-start-zum-gzsz-star-672cc93018b8566df7803874",
+      "image_url": "https://images.bild.de/672cc93018b8566df7803874/c02d287c33a6be06c4b9d21a7b14ed28,a1c1d0f7?w=320",
+      "image_title": "Timur Ülker im Steckbrief: Vom schwierigen Start zum GZSZ-Star"
+    },
+    {
+      "title": "„Eigentlich ist sie im Herzen eine traurige Frau“: Uschi Glas als Luxus-Diva auf dem „Traumschiff“",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/uschi-glas-im-traumschiff-streit-um-suite-701-6b294064aa1b70b3025aa97c",
+      "image_url": "https://images.bild.de/6b294064aa1b70b3025aa97d/1bff44143846b9f000b407867279ca20,a1e55761?w=320",
+      "image_title": "Uschi Glas im „Traumschiff“: Streit um Suite 701"
+    },
+    {
+      "title": "Neue Details nach der Trennung: Nachbarn riefen die Polizei! Immer wieder Streit bei den Kusmagks",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/janni-hoenscheid-und-peer-kusmagk-nachbarn-riefen-die-polizei-neue-details-zur-trennung-6b361151a11b8fcd3184ffd5",
+      "image_url": "https://images.bild.de/6b361151a11b8fcd3184ffd6/e19bca26b02e9af8ac5cce7ee1235eaf,2c679d1c?w=320",
+      "image_title": "Janni Hönscheid und Peer Kusmagk: Nachbarn riefen die Polizei! Neue Details zur Trennung"
+    },
+    {
+      "title": "Seit einem Jahr verheiratet und Dieter Bohlen findet es toll: „Ich kann quasi machen, worauf ich Lust habe“",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/dieter-bohlen-findet-ehe-mit-carina-toll-ich-kann-quasi-machen-worauf-ich-lust-habe-6b35f8bba11b8fcd3184fe60",
+      "image_url": "https://images.bild.de/6b35f8bba11b8fcd3184fe61/cd3e50e0a6536d1f9a7049d008230596,77a90b0e?w=656",
+      "image_title": "Dieter Bohlen findet Ehe mit Carina toll: „Ich kann quasi machen, worauf ich Lust habe“"
+    },
+    {
+      "title": "Von „Narnia“ bis „Star Wars“: Diese Newcomer werden die Show-Stars von 2027",
+      "teaser": "2027 könnte für diese Schauspieler und Musiker das große Jahr werden.",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/stars-2027-von-narnia-bis-star-wars-diese-10-namen-sollten-sie-sich-merken-6b2a54e69418357c2b2fca40",
+      "image_url": "https://images.bild.de/6b2a54e69418357c2b2fca40/dd6c3586ce962a6e861124c036a93420,8b09e7c5?w=320",
+      "image_title": "Stars 2027: Von „Narnia“ bis „Star Wars“! Diese 10 Namen sollten Sie sich merken"
+    },
+    {
+      "title": "Welche Rolle Dennis Schröder spielt: Boss-Beben in der ICON League: Toni Kroos steigt aus!",
+      "teaser": "Die Fußballliga wird es in der aktuellen Form nicht mehr geben. BILD weiß, wie’s weitergeht.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/icon-league-toni-kroos-steigt-aus-neuer-plan-mit-dennis-schroeder-6b35e881a11b8fcd3184fd89",
-      "image_url": "https://images.bild.de/6b35e881a11b8fcd3184fd8a/acff6eb6a8189c706f96b051f70a289e,4f44ed46?w=656",
+      "image_url": "https://images.bild.de/6b35e881a11b8fcd3184fd89/d7b08d4c1cbe84c05e1ddc381e7b12ba,8a96b8fa?w=320",
       "image_title": "Icon League: Toni Kroos steigt aus! Neuer Plan mit Dennis Schröder"
     },
     {
+      "title": "Nackt verliebt, ständig ausgewandert: Das wilde Aussteiger-Leben der Kusmagks",
+      "teaser": "Peer Kusmagk und Janni Hönscheid suchten überall ihr Glück. Doch die Ehe ist gescheitert.",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/janni-hoenscheid-und-peer-kusmagk-zehn-wilde-jahre-vom-kennenlernen-bis-zur-trennung-6b3625c0aeb810d3e1b0ef01",
+      "image_url": "https://images.bild.de/6b3625c0aeb810d3e1b0ef01/5894284430c787b44f11317b228ffb69,a0843633?w=320",
+      "image_title": "Janni Hönscheid und Peer Kusmagk: Zehn wilde Jahre! Vom Kennenlernen bis zur Trennung"
+    },
+    {
       "title": "Mit eisernem Fitnessplan ins neue Jahr: Ben Zucker sagt seinen Kilos den Kampf an",
+      "teaser": "Der Schlagerstar will zu seinem 44. Geburtstag in Bestform sein.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/schlagerstar-ben-zucker-5-kilo-weg-so-trainiert-sich-der-saenger-fit-6b3553b7a11b8fcd3184f8b7",
-      "image_url": "https://images.bild.de/6b3553b7a11b8fcd3184f8b8/ca6f183e9ace96cb8ee7d3ba92e8101b,99d79690?w=320",
+      "image_url": "https://images.bild.de/6b3553b7a11b8fcd3184f8b7/56ae22d37cb8e80acd32956be9c8bf43-landscape,734ed4a5?w=320",
       "image_title": "Schlagerstar Ben Zucker: 5 Kilo weg! So trainiert sich der Sänger fit"
     },
     {
       "title": "Während der Chemotherapie: Krebs! Karrenbauer lässt sich Haare abschneiden",
+      "teaser": "Katy Karrenbauer kämpft gegen Krebs. Nun hat sie sich die langen Haare abschneiden lassen.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/krebs-tv-star-katy-karrenbauer-laesst-sich-die-haare-abschneiden-6b35fea3a11b8fcd3184fec8",
-      "image_url": "https://images.bild.de/6b35fea3a11b8fcd3184fec8/181cbf68e2284138e984d126acbd0ee8,9502ff88?w=320",
+      "image_url": "https://images.bild.de/6b35fea3a11b8fcd3184fec8/b2e316cf1db779278e73a466b72e6f60,2e56536?w=320",
       "image_title": "Krebs! TV-Star Katy Karrenbauer lässt sich die Haare abschneiden"
     },
     {
       "title": "Reality-Star im Steckbrief: An Matthias Mangiapane kommt niemand vorbei",
+      "teaser": "Alles über Karriere und Privatleben von Reality-Urgestein Matthias Mangiapane hier.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/matthias-mangiapane-im-steckbrief-das-macht-er-abseits-vom-tv-62b57ea73de99774d4f1e696",
-      "image_url": "https://images.bild.de/62b57ea73de99774d4f1e696/6f47035a8ed115f2f34287ca389ac821,707c93d0?w=320",
+      "image_url": "https://images.bild.de/62b57ea73de99774d4f1e696/dffe7b7884f70fae0963b4738141f49c,707c93d0?w=320",
       "image_title": "Matthias Mangiapane im Steckbrief: Das macht er abseits vom TV"
     },
     {
-      "title": "Er war eines der ersten Gesichter der Kult-Werbung: „Marlboro Man“ Peter Walker ist tot",
+      "title": "Kult-Werbung: „Marlboro Man“ Peter Walker ist tot",
+      "teaser": "Als eines der ersten Gesichter der Marlboro-Werbung wurde Peter Walker (†99) bekannt.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/marlboro-werbegesicht-peter-walker-stirbt-mit-99-jahren-6b35f2c1a11b8fcd3184fdf3",
-      "image_url": "https://images.bild.de/6b35f2c1a11b8fcd3184fdf4/e0d7ceb76a3e2fc5b9b4215a958b58c6,32ad05e0?w=320",
+      "image_url": "https://images.bild.de/6b35f2c1a11b8fcd3184fdf3/2d8813ae3a318b349f286f7675c7545c,36cbfc2?w=320",
       "image_title": "Marlboro-Werbegesicht Peter Walker stirbt mit 99 Jahren"
     },
     {
       "title": "Moderator konsumiert Heets: Silbereisens Neujahrsvorsatz? Endlich rauchfrei!",
+      "teaser": "Der Schlagerstar hofft auf ein friedlicheres Jahr 2027 und will mit dem Rauchen aufhören.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/florian-silbereisen-konsumiert-heets-moderator-will-endlich-mit-dem-rauchen-aufhoeren-6b349640a11b8fcd3184e660",
-      "image_url": "https://images.bild.de/6b349640a11b8fcd3184e661/7f729a82f2502cb51ff817c53f645a00,ab7073b9?w=656",
+      "image_url": "https://images.bild.de/6b349640a11b8fcd3184e660/ce474a7c92c954f7f36240d38cdd3e83,e9d0858c?w=320",
       "image_title": "Florian Silbereisen konsumiert Heets: Moderator will endlich mit dem Rauchen aufhören"
     },
     {
@@ -163,72 +219,16 @@
       "image_title": "Gucci-Skandal: Luca de Meo entschuldigt sich für Melkkuh-Spruch"
     },
     {
-      "title": "Schauspieler im Steckbrief: Für „Alles was zählt“ zog Florian Thunemann um",
-      "teaser": "Florian Thunemann spielt seit 2025 Dragan Petrovic bei „Alles was zählt“. Alle Infos hier!",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/florian-thunemann-was-steckt-hinter-seiner-karriere-als-awz-star-6b323be35a25007e0a36e305",
-      "image_url": "https://images.bild.de/6b323be35a25007e0a36e305/adec313f1d5793b8874c56241e7d3e48,7b752d76?w=320",
-      "image_title": "Florian Thunemann: Was steckt hinter seiner Karriere als AWZ-Star?"
-    },
-    {
-      "title": "Schock-Unfall! Lkw kracht in ihr Taxi: Nur Zentimeter trennten Evelyn Burdecki vom Tod",
-      "teaser": "Burdecki war gerade auf dem Weg zum Flughafen, als der schreckliche Zusammenprall passierte.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/evelyn-burdecki-schock-unfall-40-tonner-kracht-in-ihr-taxi-6b339d420da46a4fa150ed74",
-      "image_url": "https://images.bild.de/6b339d420da46a4fa150ed74/db642690f35cf76f08aa0128c0030925,995b364d?w=320",
-      "image_title": "Evelyn Burdecki: Schock-Unfall! 40-Tonner kracht in ihr Taxi"
-    },
-    {
-      "title": "Schauspielerin im Steckbrief: Kinderstar Féréba Koné ist heute eine AWZ-Ärztin",
-      "teaser": "Vom Nickelodeon-Liebling zum AWZ‑Star: Werdegang und Privatleben von Féréba Koné hier.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/fereba-kone-im-steckbrief-awzaerztin-war-frueher-nickelodeon-star-6b335ffa5a25007e0a36f511",
-      "image_url": "https://images.bild.de/6b335ffa5a25007e0a36f511/a7195cfa899e8da7a9700f206e2c808a-landscape,521a192?w=320",
-      "image_title": "Féréba Koné im Steckbrief: AWZ‑Ärztin war früher Nickelodeon-Star"
-    },
-    {
-      "title": "Amira Aly schimpft über Christian Düren: „Ein absoluter Klugscheißer“",
-      "teaser": "Die Moderatorin wird im Konflikt verletzend und kann sich beim Partner kaum entschuldigen.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/amira-aly-ueber-streit-mit-christian-ich-will-verletzen-aber-richtig-verletzen-6b33baad6f599241500fef58",
-      "image_url": "https://images.bild.de/6b33baad6f599241500fef58/41586a398556c5819619d07772b16339-landscape,a1a96d40?w=320",
-      "image_title": "Amira Aly über Streit mit Christian: „Ich will verletzen, aber richtig verletzen!“"
-    },
-    {
-      "title": "GZSZ-Star im Steckbrief: So lebt Felix von Jascheroff abseits von GZSZ",
-      "teaser": "25 Jahre war Felix von Jascheroff bei GZSZ. Jetzt baut er sich ein neues Leben auf.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/felix-von-jascheroff-im-steckbrief-sein-neuer-weg-nach-gzsz-659674e2c2f6ec2fd37499f7",
-      "image_url": "https://images.bild.de/659674e2c2f6ec2fd37499f7/566b2809317b8c9dc04f38bf9febf7a0,638d130d?w=320",
-      "image_title": "Felix von Jascheroff im Steckbrief: Sein neuer Weg nach GZSZ"
-    },
-    {
-      "title": "Reality-Star lässt sich Implantate entfernen: „Ich dachte, neue Brüste machen mich glücklich!“",
-      "teaser": "Christin Pawlowski bereut ihre Schönheits-OP und will ihre Implantate 2027 entfernen lassen.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/christin-pawlowski-spricht-ueber-lebenskrise-ich-dachte-neue-brueste-machen-mich-gluecklich-6b327fee5a25007e0a36eb5c",
-      "image_url": "https://images.bild.de/6b327fee5a25007e0a36eb5c/68fe4dc8a519d715b965160a1306aa52,98650862?w=320",
-      "image_title": "Reality-Star Christin Pawlowski bereut Brust-OP: „Ich wollte glücklich sein“"
-    },
-    {
-      "title": "Julian Krenn im Steckbrief: Mit diesen Hollywood-Größen drehte er vor GZSZ",
-      "teaser": "Er spielte schon in Hollywood-Filmen und ist jetzt bei GZSZ: Julian Krenn.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/julian-krenn-im-steckbrief-was-sie-zum-gzsz-neuling-wissen-muessen-6a859009e532e82cc4f2a641",
-      "image_url": "https://images.bild.de/6a859009e532e82cc4f2a641/d1d34ce8d528588d9731d083a1f32e69,1e1e43ba?w=320",
-      "image_title": "Julian Krenn im Steckbrief: Was Sie zum GZSZ-Neuling wissen müssen"
-    },
-    {
-      "title": "Seine Frau hielt bis zum Ende seine Hand: Deutschlands Labskaus-König ist tot",
-      "teaser": "Der Hamburger Promi-Gastronom Reinhard „Butsche“ Rauch ist mit 81 Jahren gestorben.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/reinhard-butsche-rauch-ist-tot-hamburg-trauert-um-labskaus-koenig-6b340ca7a11b8fcd3184e190",
-      "image_url": "https://images.bild.de/6b340ca7a11b8fcd3184e190/09c047f15779c3c13777af9e82f7e56a,7d49e5d4?w=320",
-      "image_title": "Reinhard „Butsche“ Rauch ist tot: Hamburg trauert um Labskaus-König"
+      "title": "Schutzengel für Evelyn Burdecki: „Wäre diese Leitplanke nicht, wären wir tot“",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/schutzengel-fuer-evelyn-bodecki-waere-diese-leitplanke-nicht-waeren-wir-tot-6b33b0d5a11b8fcd3184da18",
+      "image_url": "https://images.bild.de/6b33b0d5a11b8fcd3184da18/829560ca8b987df39d038d26875b15e3-miniSquare,426c515?w=320",
+      "image_title": "Schutzengel für Evelyn Burdecki: „Wäre diese Leitplanke nicht, wären wir tot“"
     },
     {
       "title": "BILD-Vize exklusiv in der Garderobe: Dieses Geheimnis verrät Silbereisen vor seiner Show",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/bild-vize-tanja-may-exklusiv-in-silbereisens-garderobe-dieses-geheimnis-verraet-florian-vor-seiner-silvestershow-6b356f03878fc1573c0710e9",
       "image_url": "https://images.bild.de/6b356f03878fc1573c0710e9/b63ddc1dc6f42b2ad921ee0ec5f2ff57,e901526f?w=320",
       "image_title": "BILD-Vize exklusiv in der Garderobe: Dieses Geheimnis verrät Silbereisen vor seiner Show"
-    },
-    {
-      "title": "Schutzengel für Evelyn Burdecki: „Wäre diese Leitplanke nicht, wären wir tot“",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/schutzengel-fuer-evelyn-bodecki-waere-diese-leitplanke-nicht-waeren-wir-tot-6b33b0d5a11b8fcd3184da18",
-      "image_url": "https://images.bild.de/6b33b0d5a11b8fcd3184da18/829560ca8b987df39d038d26875b15e3-miniSquare,426c515?w=320",
-      "image_title": "Schutzengel für Evelyn Burdecki: „Wäre diese Leitplanke nicht, wären wir tot“"
     },
     {
       "title": "Schlange stehen in New York: Laura und Pietro stecken in Touri-Wahnsinn fest",

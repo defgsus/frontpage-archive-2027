@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:51+00:00",
+  "timestamp": "2026-12-31T19:10:21+00:00",
   "url": "https://web.de/magazine/panorama/",
   "response": {
     "status": 200
@@ -38,22 +38,28 @@
   ],
   "articles": [
     {
-      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auswaertiges-amt-deutschen-busunfall-tuerkei-43102376",
-      "topic": "Unfälle und Unglücke",
-      "image_url": "https://i0.web.de/image/378/43102378,pd=1,f=responsive169-w950/tote-busunglueck-osten-tuerkei.jpg"
+      "title": "Straßburger Münster nach \"Allahu Akbar\"-Ruf evakuiert",
+      "url": "https://web.de/magazine/panorama/strassburger-muenster-allahu-akbar-ruf-evakuiert-43102786",
+      "topic": "Panorama",
+      "image_url": "https://i0.web.de/image/788/43102788,pd=1,f=responsive169-w950/silvester-strassburg-muenster-evakuiert.jpg"
+    },
+    {
+      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
+      "topic": "Galerie Von Würstchendieb bis \"Putin\"",
+      "image_url": "https://i0.web.de/image/146/43011146,pd=2,f=responsive169-w450.png"
+    },
+    {
+      "title": "Diese Ereignisse haben uns 2026 bewegt",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/jahresrueckblick-2026-ereignisse-welt-bewegt-43027326",
+      "topic": "Galerie Jahresrückblick",
+      "image_url": "https://i0.web.de/image/446/43032446,pd=6,f=responsive169-w450/isoliert-lebende-indigene-erscheinen-amazonasdorf.jpg"
     },
     {
       "title": "Wo das neue Jahr bereits begonnen hat",
       "url": "https://web.de/magazine/panorama/aus-aller-welt/jahr-43101478",
       "topic": "Hier wird schon gefeiert",
       "image_url": "https://i0.web.de/image/198/43102198,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/lawine-verschuettet-dorf-indien-28-tote-43102012",
-      "topic": "Tagelange Schneefälle",
-      "image_url": "https://i0.web.de/image/266/43102266,pd=1,f=responsive169-w450/starken-schneefaellen-indien.jpg"
     },
     {
       "title": "Italiens Polizei sprengt mehrere Tonnen illegale Pyrotechnik",
@@ -66,12 +72,6 @@
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/mongolei-elfjaehriger-buddhistischen-religionsoberhaupt-gekroent-43101742",
       "topic": "Video In der Mongolei",
       "image_url": "https://i0.web.de/image/744/43101744,pd=3,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
-      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
-      "topic": "Galerie Von Würstchendieb bis \"Putin\"",
-      "image_url": "https://i0.web.de/image/146/43011146,pd=2,f=responsive169-w450.png"
     },
     {
       "title": "Passagiermaschine in New York nach Landung evakuiert",
@@ -164,6 +164,12 @@
       "image_url": "https://i0.web.de/image/202/43098202,pd=1,f=responsive169-w450/oberstaatsanwalt-nils-leimbrock.jpg"
     },
     {
+      "title": "Strafzettel trotz medizinischen Notfalls? OB weist Vorwürfe zurück",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/strafzettel-trotz-medizinischen-notfalls-weist-vorwuerfe-zurueck-43102440",
+      "topic": "Frau starb später",
+      "image_url": "https://i0.web.de/image/712/43102712,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Gericht: Rückführung von Mutter trotz UN-Appells rechtmäßig",
       "url": "https://web.de/magazine/panorama/menschen-schicksale/gericht-rueckfuehrung-mutter-trotz-un-appells-rechtmaessig-43093514",
       "topic": "Pässe absichtlich entsorgt?",
@@ -194,16 +200,28 @@
       "image_url": "https://i0.web.de/image/322/43074322,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Eine Liebe, die der Krieg auf eine harte Probe stellt",
-      "url": "https://web.de/magazine/panorama/menschen-schicksale/liebe-krieg-harte-probe-stellt-43081380",
-      "topic": "Berührendes Schicksal",
-      "image_url": "https://i0.web.de/image/472/43081472,pd=1,f=responsive169-w450.jpg"
+      "title": "Hagel führt zu Unfällen auf A31 – Mindestens ein Toter",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/hagel-fuehrt-unfaellen-a31-toter-43102738",
+      "topic": "Autobahn gesperrt",
+      "image_url": "https://i0.web.de/image/740/43102740,pd=1,f=responsive169-w450/blaulicht.jpg"
     },
     {
-      "title": "Reisebus stürzt in der Türkei in den Abgrund – mehr als 20 Tote",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/reisebus-stuerzt-tuerkei-abgrund-20-tote-43101770",
-      "topic": "Tour über Silvester",
+      "title": "Bus stürzt in die Tiefe – Silvesterreise in Türkei endet tödlich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/bus-stuerzt-tiefe-silvesterreise-tuerkei-endet-toedlich-43101770",
+      "topic": "Mehr als 20 Tote",
       "image_url": "https://i0.web.de/image/018/43102018,pd=2,f=responsive169-w450/tote-busunglueck-osten-tuerkei.jpg"
+    },
+    {
+      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auswaertiges-amt-deutschen-busunfall-tuerkei-43102376",
+      "topic": "Unfälle und Unglücke",
+      "image_url": "https://i0.web.de/image/378/43102378,pd=1,f=responsive169-w450/tote-busunglueck-osten-tuerkei.jpg"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/lawine-verschuettet-dorf-indien-28-tote-43102012",
+      "topic": "Tagelange Schneefälle",
+      "image_url": "https://i0.web.de/image/266/43102266,pd=1,f=responsive169-w450/starken-schneefaellen-indien.jpg"
     },
     {
       "title": "\"Ein Haus kann man wieder aufbauen – aber die Menschen kommen nicht zurück\"",
@@ -216,24 +234,6 @@
       "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/verdacht-ermittler-erhaertet-43099668",
       "topic": "Hauseinsturz in Leverkusen",
       "image_url": "https://i0.web.de/image/616/43100616,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Baum kracht auf Regionalzug und durchschlägt Fenster",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/baum-kracht-regionalzug-durchschlaegt-fenster-43099332",
-      "topic": "Unfall in NRW",
-      "image_url": "https://i0.web.de/image/334/43099334,pd=1,f=responsive169-w450/baum-stuerzt-regionalbahn.jpg"
-    },
-    {
-      "title": "Letzter Vermisster tot geborgen – Ermittler haben einen Verdacht",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/letzter-vermisster-tot-geborgen-ermittler-verdacht-43097124",
-      "topic": "Haus in Leverkusen zerstört",
-      "image_url": "https://i0.web.de/image/698/43098698,pd=3,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Nahe Leipzig: 13-Jähriger beim Trainsurfing schwer verletzt",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/nahe-leipzig-13-jaehriger-trainsurfing-schwer-verletzt-43098752",
-      "topic": "Unfall in Sachsen",
-      "image_url": "https://i0.web.de/image/104/43099104,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Warum beim Feuerwerk in diesem Jahr besondere Vorsicht gilt",

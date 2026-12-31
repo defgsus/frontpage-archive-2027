@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:10+00:00",
+  "timestamp": "2026-12-31T19:10:35+00:00",
   "url": "https://m.bild.de/geld/startseite/geld/geld-15683376.bildMobile.html",
   "response": {
     "status": 200
@@ -50,9 +50,15 @@
   ],
   "articles": [
     {
+      "title": "Kurz vor Silvester: Zwei Strom-Anbieter kündigen Kunden über Nacht",
+      "url": "https://m.bild.de/leben-wissen/sparfochs/so-dreist-war-zuletzt-kein-versorger-zwei-stromanbieter-lassen-kunden-zu-silvester-sitzen-6b35036dc30273e51803e7e8",
+      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e9/40856949570ba64ff1b212228d8da328,3e2ee61c?w=992",
+      "image_title": "So dreist war zuletzt kein Versorger: Zwei Stromanbieter lassen Kunden zu Silvester sitzen"
+    },
+    {
       "title": "Mehr Geld im Alter: Zum Start des Renten-Depots! Das raten die Experten",
       "url": "https://m.bild.de/politik/inland/altersvorsorgedepot-was-rentenexperten-jetzt-wirklich-raten-6b2a7f9485328b2dcf4ead7b",
-      "image_url": "https://images.bild.de/6b2a7f9485328b2dcf4ead7b/d86bc3e8033b56dee68a8f313408872c,d39c0f1b?w=992",
+      "image_url": "https://images.bild.de/6b2a7f9485328b2dcf4ead7b/dc5edfe4987e91251beefb78f9acc4a1-miniSquare,bc2ef159?w=576",
       "image_title": "Altersvorsorgedepot: Was Rentenexperten jetzt wirklich raten"
     },
     {
@@ -60,12 +66,6 @@
       "url": "https://m.bild.de/politik/inland/altersvorsorgedepot-schon-10-euro-im-monat-bringen-foerderung-6b2a5919304ac5b55875fe7d",
       "image_url": "https://images.bild.de/6b2a5919304ac5b55875fe7d/95b29feb4de279c2056bac6556df90d4-miniSquare,47e39d34?w=576",
       "image_title": "Altersvorsorgedepot: Schon 10 Euro im Monat bringen Förderung"
-    },
-    {
-      "title": "Kurz vor Silvester: Zwei Strom-Anbieter kündigen 200.000 Kunden über Nacht",
-      "url": "https://m.bild.de/leben-wissen/sparfochs/so-dreist-war-zuletzt-kein-versorger-zwei-stromanbieter-lassen-kunden-zu-silvester-sitzen-6b35036dc30273e51803e7e8",
-      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e8/6642293ded0b84d0f80e246ba9207166-miniSquare,b8d7254e?w=576",
-      "image_title": "So dreist war zuletzt kein Versorger: Zwei Stromanbieter lassen Kunden zu Silvester sitzen"
     },
     {
       "title": "BILD-Finder zeigt, wie lange sie einkaufen können: So lange haben Aldi, Lidl und Rewe an Silvester offen",

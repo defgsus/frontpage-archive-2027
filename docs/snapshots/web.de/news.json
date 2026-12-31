@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:46+00:00",
+  "timestamp": "2026-12-31T19:10:18+00:00",
   "url": "https://web.de/magazine/news/",
   "response": {
     "status": 200
@@ -38,22 +38,252 @@
   ],
   "articles": [
     {
+      "title": "Diese Änderungen treten ab Januar in Kraft",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-43042990",
+      "topic": "Wichtig für Verbraucher",
+      "image_url": "https://i0.web.de/image/438/43045438,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Tokio Hotel und mehr: Diese deutschen Musikstars prägten 2026",
+      "url": "https://web.de/magazine/unterhaltung/musik/tokio-hotel-deutschen-musikstars-praegten-2026-43102858",
+      "topic": "Musik",
+      "image_url": "https://i0.web.de/image/860/43102860,pd=1,f=responsive169-w300/helene-fischer-tom-bill-kaulitz-musikjahr-gepraegt.jpg"
+    },
+    {
+      "title": "Prinz William: Darum sinken seine Einnahmen aus dem Herzogtum",
+      "url": "https://web.de/magazine/unterhaltung/adel/britische-royals/prinz-william-sinken-einnahmen-herzogtum-43102850",
+      "topic": "Britische Royals",
+      "image_url": "https://i0.web.de/image/852/43102852,pd=1,f=responsive169-w300/gehalts-bekommt-prinz-william-geld-herzogtum-cornw.jpg"
+    },
+    {
+      "title": "\"Noch etwas gewöhnungsbedürftig\": Katy Karrenbauer zeigt neue Frisur",
+      "url": "https://web.de/magazine/unterhaltung/stars/katy-karrenbauer-zeigt-frisur-gewoehnungsbeduerftig-43101060",
+      "topic": "Nach Chemotherapie"
+    },
+    {
+      "title": "Roland Kaiser tritt nicht im Erzgebirge auf – das steckt dahinter",
+      "url": "https://web.de/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-waldbuehne-43095140",
+      "topic": "Konzertabsage"
+    },
+    {
+      "title": "Der Serientrend 2026: Wie Eishockey die Streaming-Welt eroberte",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/serientrend-2026-eishockey-streaming-welt-eroberte-43102826",
+      "topic": "Filme und Serien"
+    },
+    {
+      "title": "Ein Jahr voller Jubiläen: Schwedische Royals waren 2026 in Feierlaune",
+      "url": "https://web.de/magazine/unterhaltung/adel/schweden-royals/schwedische-royals-2026-feierlaune-43101088",
+      "topic": "Und 2027 wird Victoria 50"
+    },
+    {
+      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-skispringer-garmisch-quali-deutlich-abgehaengt-43102810",
+      "topic": "Vierschanzentournee"
+    },
+    {
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
+      "topic": "Verborgen in einer Höhle"
+    },
+    {
+      "title": "Klimawende: Ein Faktor wird von vielen unterschätzt",
+      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
+      "topic": "Interview Soziologin erklärt"
+    },
+    {
+      "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland",
+      "url": "https://web.de/magazine/wissen/psychologie/beliebtesten-vornamen-jahr-2026-43094628",
+      "topic": "Zwei Aufsteiger-Namen"
+    },
+    {
+      "title": "Was Menschen wirklich wichtig ist – und was kaum zählt",
+      "url": "https://web.de/magazine/wissen/psychologie/menschen-zaehlt-43099996",
+      "topic": "Wertestudie"
+    },
+    {
+      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
+      "topic": "Galerie Von Würstchendieb bis \"Putin\""
+    },
+    {
+      "title": "Tochter geheiratet? Woody Allen nennt Vorwurf \"hirnlose Verleumdung\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/tochter-geheiratet-woody-nennt-vorwurf-hirnlose-verleumdung-43102684",
+      "topic": "Regisseur äußert sich zur Ehe"
+    },
+    {
+      "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
+      "topic": "Hans Sigl über seine Ehe"
+    },
+    {
+      "title": "Dreiste Foto-Anfrage an Christina Hänni auf Intensivstation",
+      "url": "https://web.de/magazine/unterhaltung/stars/dreiste-foto-anfrage-christina-haenni-intensivstation-43102760",
+      "topic": "Stars"
+    },
+    {
+      "title": "Bella Lesnik feierte Weihnachten allein",
+      "url": "https://web.de/magazine/unterhaltung/stars/bella-lesnik-weihnachtsfest-bewusst-feierte-43097638",
+      "topic": "\"Hat sich schön angefühlt\""
+    },
+    {
+      "title": "Diese Ereignisse haben uns 2026 bewegt",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/jahresrueckblick-2026-ereignisse-welt-bewegt-43027326",
+      "topic": "Galerie Jahresrückblick"
+    },
+    {
+      "title": "Den Krieg erwähnt Selenskyj in seiner Neujahrsbotschaft mit keiner Silbe",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/krieg-erwaehnt-selenskyj-neujahrsbotschaft-silbe-43102742",
+      "topic": "Neujahr in der Ukraine"
+    },
+    {
+      "title": "Hagel führt zu Unfällen auf A31 – Mindestens ein Toter",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/hagel-fuehrt-unfaellen-a31-toter-43102738",
+      "topic": "Autobahn gesperrt"
+    },
+    {
+      "title": "So empfängst du den neuen Fernsehsender Sat.2",
+      "url": "https://web.de/magazine/digital/empfaengst-free-tv-sender-sat2-43099690",
+      "topic": "Satellit, Kabel, Internet"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
+      "topic": "Recycling"
+    },
+    {
+      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/walter-sittler-abschied-figur-afd-verbotsverfahren-43099160",
+      "topic": "Interview ZDF-Krimireihe"
+    },
+    {
+      "title": "Strafzettel trotz medizinischen Notfalls? OB weist Vorwürfe zurück",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/strafzettel-trotz-medizinischen-notfalls-weist-vorwuerfe-zurueck-43102440",
+      "topic": "Frau starb später"
+    },
+    {
+      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "url": "https://web.de/magazine/politik/rassistischen-drohungen-roma-maedchen-ungarn-getoetet-43102134",
+      "topic": "Minderheiten"
+    },
+    {
+      "title": "Scharfenberg sorgt für riesige Skisprung-Überraschung",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-scharfenberg-sorgt-skisprung-ueberraschung-43102672",
+      "topic": "Vierschanzentournee"
+    },
+    {
+      "title": "Es drohen teilweise Leerstände: Chaos an Tankstellen",
+      "url": "https://web.de/magazine/wirtschaft/tankrabatts-chaos-tankstellen-drohen-leerstaende-43102494",
+      "topic": "Tankrabatt endet"
+    },
+    {
+      "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",
+      "url": "https://web.de/magazine/wirtschaft/videos/andrang-preissprung-tankrabatt-endet-neujahr-43102468",
+      "topic": "Video Lange Schlangen an Tankstellen"
+    },
+    {
+      "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?",
+      "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/unterscheidet-prosecco-sekt-champagner-co-43093140",
+      "topic": "Video Es gibt deutliche Unterschiede"
+    },
+    {
+      "title": "Trump verbietet Import chinesischer Autos – bis 2042",
+      "url": "https://web.de/magazine/politik/us-politik/trump-verbietet-import-chinesischer-autos-2042-43102638",
+      "topic": "Neues Gesetz"
+    },
+    {
+      "title": "Diese Promi-Paare haben Ja gesagt, diese haben Schluss gemacht",
+      "url": "https://web.de/magazine/unterhaltung/videos/stars/promi-paare-schluss-43092018",
+      "topic": "Video Promi-Liebe 2026"
+    },
+    {
+      "title": "Gesundheitspolitik: Brisante AfD-Pläne enthüllt",
+      "url": "https://web.de/magazine/politik/videos/gesundheitspolitik-brisante-afd-plaene-enthuellt-43102632",
+      "topic": "Video Politik"
+    },
+    {
+      "title": "So bleiben gute Vorsätze nicht nur Wünsche",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/vorsaetze-wuensche-43096460",
+      "topic": "Video DAK-Gesundheit erklärt"
+    },
+    {
+      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
+      "topic": "Kolumne 1,35 Millionen Strafe"
+    },
+    {
+      "title": "Florian Silbereisen zeigt Günther Jauch in ungewöhnlicher Aufmachung",
+      "url": "https://web.de/magazine/unterhaltung/tv-shows/florian-silbereisen-zeigt-guenther-jauch-ungewoehnlicher-aufmachung-43102604",
+      "topic": "Bei \"2026 - Das Quiz\""
+    },
+    {
+      "title": "Haftbefehl schickt Neujahrsgrüße: \"Verliert nie euer Licht\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/haftbefehl-schickt-neujahrsgruesse-verliert-licht-43102560",
+      "topic": "Botschaft auf Instagram"
+    },
+    {
+      "title": "Bus stürzt in die Tiefe – Silvesterreise in Türkei endet tödlich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/bus-stuerzt-tiefe-silvesterreise-tuerkei-endet-toedlich-43101770",
+      "topic": "Mehr als 20 Tote"
+    },
+    {
+      "title": "Johannes Boss ist tot: \"Jerks\"-Autor wurde nur 43 Jahre alt",
+      "url": "https://web.de/magazine/unterhaltung/stars/johannes-boss-tot-jerks-43-jahre-alt-43102580",
+      "topic": "Trauer um Comedy-Autor"
+    },
+    {
+      "title": "Das waren die wichtigsten Ereignisse des Jahres 2026",
+      "url": "https://web.de/magazine/politik/wichtigsten-ereignisse-jahres-2026-43066576",
+      "topic": "Politik und Wirtschaft"
+    },
+    {
+      "title": "Sven Hannawald findet klare Worte zu historisch schlechtem Tournee-Auftakt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/debakel-vierschanzentournee-hannawalds-worte-historisch-schlechtem-auftakt-43102398",
+      "topic": "Saison der DSV-Adler"
+    },
+    {
+      "title": "Snapchat stellt neue Richtlinien auf",
+      "url": "https://web.de/magazine/digital/videos/snapchat-stellt-richtlinien-43102540",
+      "topic": "Video Digitales"
+    },
+    {
+      "title": "Von diesen Stars mussten wir uns 2026 verabschieden",
+      "url": "https://web.de/magazine/unterhaltung/videos/stars/stars-2026-verabschieden-43100142",
+      "topic": "Video Bleiben in Erinnerung"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
+      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
+      "topic": "Video Neues Jahr"
+    },
+    {
+      "title": "James Middleton setzt sich im Streit um Neubau des Nachbarn durch",
+      "url": "https://web.de/magazine/unterhaltung/adel/britische-royals/james-middleton-streit-neubau-nachbarn-43102490",
+      "topic": "Britische Royals"
+    },
+    {
+      "title": "Darauf will Florian Silbereisen 2027 verzichten",
+      "url": "https://web.de/magazine/unterhaltung/musik/schlager/florian-silbereisen-2027-verzichten-43102412",
+      "topic": "Neujahrsvorsatz"
+    },
+    {
+      "title": "Diese Persönlichkeiten aus Politik und Wirtschaft sind 2026 gestorben",
+      "url": "https://web.de/magazine/politik/persoenlichkeiten-politik-wirtschaft-2026-gestorben-43068444",
+      "topic": "Galerie Tote des Jahres"
+    },
+    {
       "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück",
       "url": "https://web.de/magazine/sport/fussball/2-liga/dynamo-profi-blickt-hirnblutung-besonderen-meilenstein-zurueck-43102294",
-      "topic": "\"Der größte Sieg\"",
-      "image_url": "https://i0.web.de/image/296/43102296,pd=1,f=responsive169-w300/lars-buenning.jpg"
+      "topic": "\"Der größte Sieg\""
     },
     {
       "title": "Johnny Depp und \"Fluch der Karibik\": Comeback mit Margot Robbie?",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/johnny-depp-fluch-karibik-comeback-margot-robbie-43102346",
-      "topic": "Filme und Serien",
-      "image_url": "https://i0.web.de/image/348/43102348,pd=1,f=responsive169-w300/johnny-depp-fluch-karibik.jpg"
+      "topic": "Filme und Serien"
     },
     {
       "title": "Angeblicher Einbruch in Toskana-Villa: Gast verklagt Andrea Bocelli",
       "url": "https://web.de/magazine/unterhaltung/stars/angeblicher-einbruch-toskana-villa-gast-verklagt-andrea-bocelli-43102342",
-      "topic": "Stars",
-      "image_url": "https://i0.web.de/image/344/43102344,pd=1,f=responsive169-w300/andrea-bocelli-gast-toskana-villa-tenors-verklagt-.jpg"
+      "topic": "Stars"
     },
     {
       "title": "Wo das neue Jahr bereits begonnen hat",
@@ -146,16 +376,6 @@
       "topic": "Video In der Mongolei"
     },
     {
-      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
-      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
-      "topic": "Video Neues Jahr"
-    },
-    {
-      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-werfen-entsorgst-richtig-41910716",
-      "topic": "Recycling"
-    },
-    {
       "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
       "url": "https://web.de/magazine/politik/videos/inland/tankrabatt-miersch-bezieht-stellung-43102064",
       "topic": "Video Steigende Spritpreise"
@@ -169,16 +389,6 @@
       "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
       "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
       "topic": "Haben Sie es gewusst?"
-    },
-    {
-      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
-      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
-      "topic": "Galerie Von Würstchendieb bis \"Putin\""
-    },
-    {
-      "title": "Reisebus stürzt in der Türkei in den Abgrund – mehr als 20 Tote",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/reisebus-stuerzt-tuerkei-abgrund-20-tote-43101770",
-      "topic": "Tour über Silvester"
     },
     {
       "title": "\"Euphoria\" und mehr Serien-Enttäuschungen des Jahres",
@@ -239,11 +449,6 @@
       "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
       "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
       "topic": "Analyse \"Hinterhof Lateinamerika\""
-    },
-    {
-      "title": "So empfängst du den neuen Fernsehsender Sat.2",
-      "url": "https://web.de/magazine/digital/sat2-empfaengst-fernsehsender-43099690",
-      "topic": "Satellit, Kabel, Internet"
     },
     {
       "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einem Knall",
@@ -351,11 +556,6 @@
       "topic": "Liebe in der Seniorenresidenz"
     },
     {
-      "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
-      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-spricht-offen-43099116",
-      "topic": "Hans Sigl über seine Ehe"
-    },
-    {
       "title": "Semino Rossi über Florian Silbereisen: \"Ist nicht selbstverständlich\"",
       "url": "https://web.de/magazine/unterhaltung/musik/schlager/semino-rossi-florian-silbereisen-dankbar-43092054",
       "topic": "Voller Dankbarkeit"
@@ -374,16 +574,6 @@
       "title": "Starlink: Kreml soll Musk gedroht haben",
       "url": "https://web.de/magazine/politik/videos/starlink-kreml-musk-gedroht-43101664",
       "topic": "Video Politik"
-    },
-    {
-      "title": "Bella Lesnik feierte Weihnachten allein",
-      "url": "https://web.de/magazine/unterhaltung/stars/bella-lesnik-feierte-weihnachten-43097638",
-      "topic": "\"Hat sich schön angefühlt\""
-    },
-    {
-      "title": "Diese Ereignisse haben uns 2026 bewegt",
-      "url": "https://web.de/magazine/panorama/aus-aller-welt/jahresrueckblick-2026-ereignisse-welt-bewegt-43027326",
-      "topic": "Galerie Jahresrückblick"
     },
     {
       "title": "Schluss mit gewöhnlichem Raclette",
@@ -409,11 +599,6 @@
       "title": "Merz-Neujahrsansprache: \"Wir leben in Sicherheit.\"",
       "url": "https://web.de/magazine/politik/videos/merz-neujahrsansprache-leben-sicherheit-43101492",
       "topic": "Video Politik"
-    },
-    {
-      "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland",
-      "url": "https://web.de/magazine/wissen/psychologie/beliebteste-vornamen-jahr-2026-43094628",
-      "topic": "Zwei Aufsteiger-Namen"
     },
     {
       "title": "Achtung, Betrugsversuch: Extrem kurze Frist setzt Sparkassen-Kunden unter Druck",
@@ -466,11 +651,6 @@
       "topic": "Kognitive Ergonomie"
     },
     {
-      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/mitten-europa-groesste-unterirdische-thermalsee-welt-43096318",
-      "topic": "Verborgen in einer Höhle"
-    },
-    {
       "title": "Nato rüstet sich gegen mögliche russische Atomwaffen im All",
       "url": "https://web.de/magazine/politik/nato-ruestet-moegliche-russische-atomwaffen-all-43101184",
       "topic": "Wettrüsten im Orbit",
@@ -499,11 +679,6 @@
       "topic": "\"Mehrere Lkw-Ladungen\""
     },
     {
-      "title": "Roland Kaiser tritt nicht im Erzgebirge auf – das steckt dahinter",
-      "url": "https://web.de/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-43095140",
-      "topic": "Konzertabsage"
-    },
-    {
       "title": "Emma Heming Willis erinnert an 19 Jahre mit Bruce Willis",
       "url": "https://web.de/magazine/unterhaltung/stars/emma-heming-willis-erinnert-19-jahre-bruce-willis-43101144",
       "topic": "\"Größte Liebe meines Lebens\""
@@ -517,16 +692,6 @@
       "title": "Nur zwölf Prozent der Regie-Jobs gingen 2026 an Frauen",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/zwoelf-prozent-regie-jobs-gingen-2026-frauen-43101100",
       "topic": "Filme und Serien"
-    },
-    {
-      "title": "\"Noch etwas gewöhnungsbedürftig\": Katy Karrenbauer zeigt neue Frisur",
-      "url": "https://web.de/magazine/unterhaltung/stars/gewoehnungsbeduerftig-katy-karrenbauer-zeigt-frisur-43101060",
-      "topic": "Nach Chemotherapie"
-    },
-    {
-      "title": "Ein Jahr voller Jubiläen: Schwedische Royals waren 2026 in Feierlaune",
-      "url": "https://web.de/magazine/unterhaltung/adel/schweden-royals/jahr-voller-jubilaeen-schwedische-royals-2026-feierlaune-43101088",
-      "topic": "Und 2027 wird Victoria 50"
     },
     {
       "title": "Das sind die politischen Auf- und Absteiger des Jahres",
@@ -649,11 +814,6 @@
       "topic": "Live-Ticker Achtelfinale geht weiter"
     },
     {
-      "title": "Klimawende: Dieser Faktor wird von vielen unterschätzt",
-      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
-      "topic": "Interview Soziologin erklärt"
-    },
-    {
       "title": "FC Bayern kämpft mit Millionen um Olise",
       "url": "https://web.de/magazine/sport/videos/fussball/bundesliga/fc-bayern/fc-bayern-kaempft-millionen-olise-43100656",
       "topic": "Video Droht ein Wechsel?"
@@ -664,19 +824,9 @@
       "topic": "Galerie Bares für Rares"
     },
     {
-      "title": "Diese Änderungen treten ab Januar in Kraft",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-treten-januar-kraft-43042990",
-      "topic": "Wichtig für Verbraucher"
-    },
-    {
       "title": "Der große Überblick: Das alles ändert sich 2027",
       "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/grosse-ueberblick-aendert-2027-43059322",
       "topic": "Was Verbraucher wissen sollten"
-    },
-    {
-      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
-      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/schauspieler-walter-sittler-afd-vorwuerfe-43099160",
-      "topic": "Interview ZDF-Krimireihe"
     },
     {
       "title": "Russland nennt die ersten Länder, die es im Nato-Krieg angreifen würde",
@@ -692,11 +842,6 @@
       "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
       "url": "https://web.de/magazine/unterhaltung/videos/stars/augenhoehe-43100676",
       "topic": "Video Hans Sigl über seine Ehe"
-    },
-    {
-      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
-      "topic": "Kolumne 1,35 Millionen Strafe"
     },
     {
       "title": "Bestes Hotel Europas steht in Hamburg",
@@ -777,11 +922,6 @@
       "title": "Susan Sideropoulos besucht erstmals wieder das Grab ihrer Mutter",
       "url": "https://web.de/magazine/unterhaltung/stars/susan-sideropoulos-besucht-erstmals-grab-mutter-43100032",
       "topic": "30 Jahre nach der Beerdigung"
-    },
-    {
-      "title": "Was Menschen weltweit im Leben am wichtigsten ist",
-      "url": "https://web.de/magazine/wissen/psychologie/menschen-weltweit-leben-wichtigsten-43099996",
-      "topic": "Wertestudie"
     },
     {
       "title": "Neues Jahr: Schnee und Sturmböen bis 110 km/h",
@@ -867,11 +1007,6 @@
       "title": "Neues Münchner \"Tatort\"-Team: Erstes Treffen im Gefängnis",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/muenchner-tatort-team-erstes-treffen-gefaengnis-43100196",
       "topic": "Filme und Serien"
-    },
-    {
-      "title": "Von diesen Stars mussten wir uns 2026 verabschieden",
-      "url": "https://web.de/magazine/unterhaltung/videos/stars/stars-2026-verabschieden-43100142",
-      "topic": "Video Bleiben in Erinnerung"
     },
     {
       "title": "Tankrabatt endet zum Jahreswechsel - Warteschlangen an Tankstellen",
@@ -1411,29 +1546,29 @@
     },
     {
       "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
-      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-spricht-offen-43099116",
+      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
       "topic": "Hans Sigl über seine Ehe",
       "image_url": "https://i0.web.de/image/172/43099172,pd=1,f=responsive169-w300/hans-sigl.jpg"
     },
     {
-      "title": "So lange haben die Geschäfte an Silvester 2026 geöffnet",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/oeffnungszeiten-silvester-2026-supermaerkte-schliessen-43092594",
-      "topic": "Öffnungszeiten",
-      "image_url": "https://i0.web.de/image/300/43093300,pd=3,f=responsive169-w300/einkaufen-supermarkt.jpg"
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
+      "topic": "Recycling",
+      "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w300/kronkorken.jpg"
     },
     {
-      "title": "\"Meine Behinderung ist auch ein Geschenk\"",
-      "url": "https://web.de/magazine/sport/mehr-sport/behinderung-geschenk-43076408",
-      "topic": "Para-Star Josia Topf"
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/deutscher-biathlet-eroeffnet-hotel-heim-weltcup-ausgebucht-43101680",
+      "topic": "Abseits der Loipe"
     },
     {
       "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/mitten-europa-groesste-unterirdische-thermalsee-welt-43096318",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
       "topic": "Verborgen in einer Höhle"
     },
     {
       "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
-      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-spricht-offen-43099116",
+      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
       "topic": "Hans Sigl über seine Ehe",
       "image_url": "https://i0.web.de/image/172/43099172,pd=1,f=responsive169-w300/hans-sigl.jpg"
     },
@@ -1460,22 +1595,52 @@
       "topic": "Öffnungszeiten"
     },
     {
+      "title": "Den Krieg erwähnt Selenskyj in seiner Neujahrsbotschaft mit keiner Silbe",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/krieg-erwaehnt-selenskyj-neujahrsbotschaft-silbe-43102742",
+      "topic": "Neujahr in der Ukraine",
+      "image_url": "https://i0.web.de/image/744/43102744,pd=2,f=responsive169-w300/ukrainischer-praesident-selenskyj.jpg"
+    },
+    {
+      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "url": "https://web.de/magazine/politik/rassistischen-drohungen-roma-maedchen-ungarn-getoetet-43102134",
+      "topic": "Minderheiten",
+      "image_url": "https://i0.web.de/image/478/43102478,pd=2,f=responsive169-w300/roma-maedchen-ungarn-getoetet.jpg"
+    },
+    {
+      "title": "Trump verbietet Import chinesischer Autos – bis 2042",
+      "url": "https://web.de/magazine/politik/us-politik/trump-verbietet-import-chinesischer-autos-2042-43102638",
+      "topic": "Neues Gesetz",
+      "image_url": "https://i0.web.de/image/636/43102636,pd=2,f=responsive169-w300/us-praesident-trump.jpg"
+    },
+    {
+      "title": "Gesundheitspolitik: Brisante AfD-Pläne enthüllt",
+      "url": "https://web.de/magazine/politik/videos/gesundheitspolitik-brisante-afd-plaene-enthuellt-43102632",
+      "topic": "Video Politik"
+    },
+    {
+      "title": "Das waren die wichtigsten Ereignisse des Jahres 2026",
+      "url": "https://web.de/magazine/politik/wichtigsten-ereignisse-jahres-2026-43066576",
+      "topic": "Politik und Wirtschaft"
+    },
+    {
+      "title": "Diese Persönlichkeiten aus Politik und Wirtschaft sind 2026 gestorben",
+      "url": "https://web.de/magazine/politik/persoenlichkeiten-politik-wirtschaft-2026-gestorben-43068444",
+      "topic": "Galerie Tote des Jahres"
+    },
+    {
       "title": "Wartet Großbritanniens Premier etwa auf den Tod von Kater Larry?",
       "url": "https://web.de/magazine/politik/wartet-grossbritanniens-premier-tod-kater-larry-43101758",
-      "topic": "Finstere Gerüchte",
-      "image_url": "https://i0.web.de/image/888/43101888,pd=1,f=responsive169-w300.jpg"
+      "topic": "Finstere Gerüchte"
     },
     {
       "title": "In sie setzt die SPD riesige Hoffnung",
       "url": "https://web.de/magazine/politik/videos/spd-riesige-hoffnung-43102274",
-      "topic": "Video Manuela Schwesig",
-      "image_url": "https://i0.web.de/image/276/43102276,pd=1,f=responsive169-w300.jpg"
+      "topic": "Video Manuela Schwesig"
     },
     {
       "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
       "url": "https://web.de/magazine/politik/inland/tankrabatt-miersch-bezieht-stellung-43101768",
-      "topic": "Steigende Spritpreise",
-      "image_url": "https://i0.web.de/image/850/43101850,pd=2,f=responsive169-w300.jpg"
+      "topic": "Steigende Spritpreise"
     },
     {
       "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
@@ -1671,6 +1836,18 @@
       "topic": "Video \"Passt auf euch auf!\""
     },
     {
+      "title": "Es drohen teilweise Leerstände: Chaos an Tankstellen",
+      "url": "https://web.de/magazine/wirtschaft/tankrabatts-chaos-tankstellen-drohen-leerstaende-43102494",
+      "topic": "Tankrabatt endet",
+      "image_url": "https://i0.web.de/image/590/43102590,pd=4,f=responsive169-w300/aktuelle-entwicklung-spritpreise-leverkusen.jpg"
+    },
+    {
+      "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",
+      "url": "https://web.de/magazine/wirtschaft/videos/andrang-preissprung-tankrabatt-endet-neujahr-43102468",
+      "topic": "Video Lange Schlangen an Tankstellen",
+      "image_url": "https://i0.web.de/image/466/43102466,pd=1,f=responsive169-w300/andrang-preissprung-tankrabatt-endet-neujahr.jpg"
+    },
+    {
       "title": "Gucci-Chef lästert über Premium-Kunden - Börse reagiert",
       "url": "https://web.de/magazine/wirtschaft/gucci-chef-laestert-premium-kunden-boerse-43101076",
       "topic": "\"Verrückte\"",
@@ -1714,22 +1891,47 @@
       "topic": "Video Wirtschaft"
     },
     {
+      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
+      "topic": "Galerie Von Würstchendieb bis \"Putin\"",
+      "image_url": "https://i0.web.de/image/146/43011146,pd=2,f=responsive169-w300.png"
+    },
+    {
+      "title": "Diese Ereignisse haben uns 2026 bewegt",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/jahresrueckblick-2026-ereignisse-welt-bewegt-43027326",
+      "topic": "Galerie Jahresrückblick",
+      "image_url": "https://i0.web.de/image/446/43032446,pd=6,f=responsive169-w300/isoliert-lebende-indigene-erscheinen-amazonasdorf.jpg"
+    },
+    {
+      "title": "Hagel führt zu Unfällen auf A31 – Mindestens ein Toter",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/hagel-fuehrt-unfaellen-a31-toter-43102738",
+      "topic": "Autobahn gesperrt",
+      "image_url": "https://i0.web.de/image/740/43102740,pd=1,f=responsive169-w300/blaulicht.jpg"
+    },
+    {
+      "title": "Strafzettel trotz medizinischen Notfalls? OB weist Vorwürfe zurück",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/strafzettel-trotz-medizinischen-notfalls-weist-vorwuerfe-zurueck-43102440",
+      "topic": "Frau starb später"
+    },
+    {
+      "title": "Bus stürzt in die Tiefe – Silvesterreise in Türkei endet tödlich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/bus-stuerzt-tiefe-silvesterreise-tuerkei-endet-toedlich-43101770",
+      "topic": "Mehr als 20 Tote"
+    },
+    {
       "title": "Wo das neue Jahr bereits begonnen hat",
       "url": "https://web.de/magazine/panorama/aus-aller-welt/jahr-43101478",
-      "topic": "Hier wird schon gefeiert",
-      "image_url": "https://i0.web.de/image/198/43102198,pd=1,f=responsive169-w300.jpg"
+      "topic": "Hier wird schon gefeiert"
     },
     {
       "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote",
       "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/lawine-verschuettet-dorf-indien-28-tote-43102012",
-      "topic": "Tagelange Schneefälle",
-      "image_url": "https://i0.web.de/image/266/43102266,pd=1,f=responsive169-w300/starken-schneefaellen-indien.jpg"
+      "topic": "Tagelange Schneefälle"
     },
     {
       "title": "Italiens Polizei sprengt mehrere Tonnen illegale Pyrotechnik",
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/italiens-polizei-sprengt-tonnen-illegale-pyrotechnik-43102232",
-      "topic": "Video Feuerwerk mal anders",
-      "image_url": "https://i0.web.de/image/234/43102234,pd=3,f=responsive169-w300/feuerwerk-italiens-polizei-sprengt-tonnen-illegale.jpg"
+      "topic": "Video Feuerwerk mal anders"
     },
     {
       "title": "Warum beim Feuerwerk in diesem Jahr besondere Vorsicht gilt",
@@ -1745,16 +1947,6 @@
       "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt",
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/mongolei-elfjaehriger-buddhistischen-religionsoberhaupt-gekroent-43101742",
       "topic": "Video In der Mongolei"
-    },
-    {
-      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
-      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
-      "topic": "Galerie Von Würstchendieb bis \"Putin\""
-    },
-    {
-      "title": "Reisebus stürzt in der Türkei in den Abgrund – mehr als 20 Tote",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/reisebus-stuerzt-tuerkei-abgrund-20-tote-43101770",
-      "topic": "Tour über Silvester"
     },
     {
       "title": "Passagiermaschine in New York nach Landung evakuiert",
@@ -1775,11 +1967,6 @@
       "title": "\"Das Gewaltpotenzial ist hoch\": Polizeigewerkschaft warnt vor Silvester",
       "url": "https://web.de/magazine/panorama/verbrechen-vermisste/gewaltpotenzial-polizeigewerkschaft-warnt-silvester-43101450",
       "topic": "Angriffe auf Beamte"
-    },
-    {
-      "title": "Diese Ereignisse haben uns 2026 bewegt",
-      "url": "https://web.de/magazine/panorama/aus-aller-welt/jahresrueckblick-2026-ereignisse-welt-bewegt-43027326",
-      "topic": "Galerie Jahresrückblick"
     },
     {
       "title": "Stuttgart, Dortmund und Berlin: Unmengen an Feuerwerkskörpern beschlagnahmt",
@@ -1920,22 +2107,112 @@
       "topic": "Genf"
     },
     {
+      "title": "Tokio Hotel und mehr: Diese deutschen Musikstars prägten 2026",
+      "url": "https://web.de/magazine/unterhaltung/musik/tokio-hotel-deutschen-musikstars-praegten-2026-43102858",
+      "topic": "Musik",
+      "image_url": "https://i0.web.de/image/860/43102860,pd=1,f=responsive169-w300/helene-fischer-tom-bill-kaulitz-musikjahr-gepraegt.jpg"
+    },
+    {
+      "title": "Prinz William: Darum sinken seine Einnahmen aus dem Herzogtum",
+      "url": "https://web.de/magazine/unterhaltung/adel/britische-royals/prinz-william-sinken-einnahmen-herzogtum-43102850",
+      "topic": "Britische Royals",
+      "image_url": "https://i0.web.de/image/852/43102852,pd=1,f=responsive169-w300/gehalts-bekommt-prinz-william-geld-herzogtum-cornw.jpg"
+    },
+    {
+      "title": "\"Noch etwas gewöhnungsbedürftig\": Katy Karrenbauer zeigt neue Frisur",
+      "url": "https://web.de/magazine/unterhaltung/stars/katy-karrenbauer-zeigt-frisur-gewoehnungsbeduerftig-43101060",
+      "topic": "Nach Chemotherapie",
+      "image_url": "https://i0.web.de/image/062/43101062,pd=3,f=responsive169-w300/katy-karrenbauer-langen-maehne-verabschiedet.jpg"
+    },
+    {
+      "title": "Roland Kaiser tritt nicht im Erzgebirge auf – das steckt dahinter",
+      "url": "https://web.de/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-waldbuehne-43095140",
+      "topic": "Konzertabsage"
+    },
+    {
+      "title": "Der Serientrend 2026: Wie Eishockey die Streaming-Welt eroberte",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/serientrend-2026-eishockey-streaming-welt-eroberte-43102826",
+      "topic": "Filme und Serien"
+    },
+    {
+      "title": "Ein Jahr voller Jubiläen: Schwedische Royals waren 2026 in Feierlaune",
+      "url": "https://web.de/magazine/unterhaltung/adel/schweden-royals/schwedische-royals-2026-feierlaune-43101088",
+      "topic": "Und 2027 wird Victoria 50"
+    },
+    {
+      "title": "Tochter geheiratet? Woody Allen nennt Vorwurf \"hirnlose Verleumdung\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/tochter-geheiratet-woody-nennt-vorwurf-hirnlose-verleumdung-43102684",
+      "topic": "Regisseur äußert sich zur Ehe"
+    },
+    {
+      "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
+      "topic": "Hans Sigl über seine Ehe"
+    },
+    {
+      "title": "Dreiste Foto-Anfrage an Christina Hänni auf Intensivstation",
+      "url": "https://web.de/magazine/unterhaltung/stars/dreiste-foto-anfrage-christina-haenni-intensivstation-43102760",
+      "topic": "Stars"
+    },
+    {
+      "title": "Bella Lesnik feierte Weihnachten allein",
+      "url": "https://web.de/magazine/unterhaltung/stars/bella-lesnik-weihnachtsfest-bewusst-feierte-43097638",
+      "topic": "\"Hat sich schön angefühlt\""
+    },
+    {
+      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/walter-sittler-abschied-figur-afd-verbotsverfahren-43099160",
+      "topic": "Interview ZDF-Krimireihe"
+    },
+    {
+      "title": "Diese Promi-Paare haben Ja gesagt, diese haben Schluss gemacht",
+      "url": "https://web.de/magazine/unterhaltung/videos/stars/promi-paare-schluss-43092018",
+      "topic": "Video Promi-Liebe 2026"
+    },
+    {
+      "title": "Florian Silbereisen zeigt Günther Jauch in ungewöhnlicher Aufmachung",
+      "url": "https://web.de/magazine/unterhaltung/tv-shows/florian-silbereisen-zeigt-guenther-jauch-ungewoehnlicher-aufmachung-43102604",
+      "topic": "Bei \"2026 - Das Quiz\""
+    },
+    {
+      "title": "Haftbefehl schickt Neujahrsgrüße: \"Verliert nie euer Licht\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/haftbefehl-schickt-neujahrsgruesse-verliert-licht-43102560",
+      "topic": "Botschaft auf Instagram"
+    },
+    {
+      "title": "Johannes Boss ist tot: \"Jerks\"-Autor wurde nur 43 Jahre alt",
+      "url": "https://web.de/magazine/unterhaltung/stars/johannes-boss-tot-jerks-43-jahre-alt-43102580",
+      "topic": "Trauer um Comedy-Autor"
+    },
+    {
+      "title": "Von diesen Stars mussten wir uns 2026 verabschieden",
+      "url": "https://web.de/magazine/unterhaltung/videos/stars/stars-2026-verabschieden-43100142",
+      "topic": "Video Bleiben in Erinnerung"
+    },
+    {
+      "title": "James Middleton setzt sich im Streit um Neubau des Nachbarn durch",
+      "url": "https://web.de/magazine/unterhaltung/adel/britische-royals/james-middleton-streit-neubau-nachbarn-43102490",
+      "topic": "Britische Royals"
+    },
+    {
+      "title": "Darauf will Florian Silbereisen 2027 verzichten",
+      "url": "https://web.de/magazine/unterhaltung/musik/schlager/florian-silbereisen-2027-verzichten-43102412",
+      "topic": "Neujahrsvorsatz"
+    },
+    {
       "title": "Johnny Depp und \"Fluch der Karibik\": Comeback mit Margot Robbie?",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/johnny-depp-fluch-karibik-comeback-margot-robbie-43102346",
-      "topic": "Filme und Serien",
-      "image_url": "https://i0.web.de/image/348/43102348,pd=1,f=responsive169-w300/johnny-depp-fluch-karibik.jpg"
+      "topic": "Filme und Serien"
     },
     {
       "title": "Angeblicher Einbruch in Toskana-Villa: Gast verklagt Andrea Bocelli",
       "url": "https://web.de/magazine/unterhaltung/stars/angeblicher-einbruch-toskana-villa-gast-verklagt-andrea-bocelli-43102342",
-      "topic": "Stars",
-      "image_url": "https://i0.web.de/image/344/43102344,pd=1,f=responsive169-w300/andrea-bocelli-gast-toskana-villa-tenors-verklagt-.jpg"
+      "topic": "Stars"
     },
     {
       "title": "Susanne Holst verlässt die \"Tagesschau\"",
       "url": "https://web.de/magazine/unterhaltung/videos/stars/susanne-holst-verlaesst-tagesschau-43102238",
-      "topic": "Video Stars",
-      "image_url": "https://i0.web.de/image/240/43102240,pd=1,f=responsive169-w300.jpg"
+      "topic": "Video Stars"
     },
     {
       "title": "Das hat sich Ben Zucker für 2027 vorgenommen",
@@ -2048,11 +2325,6 @@
       "topic": "Liebe in der Seniorenresidenz"
     },
     {
-      "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
-      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-spricht-offen-43099116",
-      "topic": "Hans Sigl über seine Ehe"
-    },
-    {
       "title": "Semino Rossi über Florian Silbereisen: \"Ist nicht selbstverständlich\"",
       "url": "https://web.de/magazine/unterhaltung/musik/schlager/semino-rossi-florian-silbereisen-dankbar-43092054",
       "topic": "Voller Dankbarkeit"
@@ -2061,11 +2333,6 @@
       "title": "Maria Furtwängler will einen Klimmzug schaffen",
       "url": "https://web.de/magazine/unterhaltung/stars/fitness-ziel-maria-furtwaengler-trainiert-klimmzug-43099454",
       "topic": "Krafttraining mit 60"
-    },
-    {
-      "title": "Bella Lesnik feierte Weihnachten allein",
-      "url": "https://web.de/magazine/unterhaltung/stars/bella-lesnik-feierte-weihnachten-43097638",
-      "topic": "\"Hat sich schön angefühlt\""
     },
     {
       "title": "Prinzessin Charlotte mit Hommage an ihre Mutter",
@@ -2104,12 +2371,6 @@
       "image_url": "https://i0.web.de/image/122/43101122,pd=1,f=responsive169-w300/taylor-swift-travis-kelce-erstes-weihnachten-ehepa.jpg"
     },
     {
-      "title": "Roland Kaiser tritt nicht im Erzgebirge auf – das steckt dahinter",
-      "url": "https://web.de/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-43095140",
-      "topic": "Konzertabsage",
-      "image_url": "https://i0.web.de/image/304/43095304,pd=1,f=responsive169-w300.jpg"
-    },
-    {
       "title": "Emma Heming Willis erinnert an 19 Jahre mit Bruce Willis",
       "url": "https://web.de/magazine/unterhaltung/stars/emma-heming-willis-erinnert-19-jahre-bruce-willis-43101144",
       "topic": "\"Größte Liebe meines Lebens\"",
@@ -2118,22 +2379,13 @@
     {
       "title": "Irische Adoptionsrecht-Aktivistin Philomena Lee gestorben",
       "url": "https://web.de/magazine/unterhaltung/stars/irische-adoptionsrecht-aktivistin-philomena-lee-gestorben-43099336",
-      "topic": "Vorbild für Oscar-Film"
+      "topic": "Vorbild für Oscar-Film",
+      "image_url": "https://i0.web.de/image/114/43101114,pd=3,f=responsive169-w300/philomena-lee-93-jahren-gestorben.jpg"
     },
     {
       "title": "Nur zwölf Prozent der Regie-Jobs gingen 2026 an Frauen",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/zwoelf-prozent-regie-jobs-gingen-2026-frauen-43101100",
       "topic": "Filme und Serien"
-    },
-    {
-      "title": "\"Noch etwas gewöhnungsbedürftig\": Katy Karrenbauer zeigt neue Frisur",
-      "url": "https://web.de/magazine/unterhaltung/stars/gewoehnungsbeduerftig-katy-karrenbauer-zeigt-frisur-43101060",
-      "topic": "Nach Chemotherapie"
-    },
-    {
-      "title": "Ein Jahr voller Jubiläen: Schwedische Royals waren 2026 in Feierlaune",
-      "url": "https://web.de/magazine/unterhaltung/adel/schweden-royals/jahr-voller-jubilaeen-schwedische-royals-2026-feierlaune-43101088",
-      "topic": "Und 2027 wird Victoria 50"
     },
     {
       "title": "Das waren die Highlights der Silvesterwoche",
@@ -2179,11 +2431,6 @@
       "title": "\"Traum-Flipper\" begeistert die Händler",
       "url": "https://web.de/magazine/unterhaltung/tv-shows/bares-fuer-rares/bares-rares-traum-flipper-begeistert-haendler-43100592",
       "topic": "Galerie Bares für Rares"
-    },
-    {
-      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
-      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/schauspieler-walter-sittler-afd-vorwuerfe-43099160",
-      "topic": "Interview ZDF-Krimireihe"
     },
     {
       "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
@@ -2234,11 +2481,6 @@
       "title": "Neues Münchner \"Tatort\"-Team: Erstes Treffen im Gefängnis",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/muenchner-tatort-team-erstes-treffen-gefaengnis-43100196",
       "topic": "Filme und Serien"
-    },
-    {
-      "title": "Von diesen Stars mussten wir uns 2026 verabschieden",
-      "url": "https://web.de/magazine/unterhaltung/videos/stars/stars-2026-verabschieden-43100142",
-      "topic": "Video Bleiben in Erinnerung"
     },
     {
       "title": "Clint Eastwoods Ex-Frau nimmt Abschied",
@@ -2401,22 +2643,42 @@
       "topic": "Clemens Pig"
     },
     {
+      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-skispringer-garmisch-quali-deutlich-abgehaengt-43102810",
+      "topic": "Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/814/43102814,pd=1,f=responsive169-w300/vierschanzentournee-garmisch-partenkirchen.jpg"
+    },
+    {
+      "title": "Scharfenberg sorgt für riesige Skisprung-Überraschung",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-scharfenberg-sorgt-skisprung-ueberraschung-43102672",
+      "topic": "Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/674/43102674,pd=3,f=responsive169-w300/scharfenberg-vierschanzentournee.jpg"
+    },
+    {
+      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
+      "topic": "Kolumne 1,35 Millionen Strafe",
+      "image_url": "https://i0.web.de/image/098/43100098,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Sven Hannawald findet klare Worte zu historisch schlechtem Tournee-Auftakt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/debakel-vierschanzentournee-hannawalds-worte-historisch-schlechtem-auftakt-43102398",
+      "topic": "Saison der DSV-Adler"
+    },
+    {
       "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück",
       "url": "https://web.de/magazine/sport/fussball/2-liga/dynamo-profi-blickt-hirnblutung-besonderen-meilenstein-zurueck-43102294",
-      "topic": "\"Der größte Sieg\"",
-      "image_url": "https://i0.web.de/image/296/43102296,pd=1,f=responsive169-w300/lars-buenning.jpg"
+      "topic": "\"Der größte Sieg\""
     },
     {
       "title": "FIA-Präsident kritisiert Millionengehälter der Formel-1-Stars",
       "url": "https://web.de/magazine/sport/formel-1/fia-praesident-kritisiert-millionengehaelter-formel-1-stars-43101488",
-      "topic": "Droht eine Gehaltsobergrenze?",
-      "image_url": "https://i0.web.de/image/490/43101490,pd=1,f=responsive169-w300/mohammed-ben-sulayem-kimi-antonelli.jpg"
+      "topic": "Droht eine Gehaltsobergrenze?"
     },
     {
       "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
       "url": "https://web.de/magazine/sport/wintersport/biathlon/deutscher-biathlet-eroeffnet-hotel-heim-weltcup-ausgebucht-43101680",
-      "topic": "Abseits der Loipe",
-      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w300.jpg"
+      "topic": "Abseits der Loipe"
     },
     {
       "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
@@ -2445,11 +2707,6 @@
       "title": "FC Bayern kämpft mit Millionen um Olise",
       "url": "https://web.de/magazine/sport/videos/fussball/bundesliga/fc-bayern/fc-bayern-kaempft-millionen-olise-43100656",
       "topic": "Video Droht ein Wechsel?"
-    },
-    {
-      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
-      "topic": "Kolumne 1,35 Millionen Strafe"
     },
     {
       "title": "Vermisster Neymar-Teamkollege nach Bootsunfall tot geborgen",
@@ -2577,27 +2834,42 @@
       "topic": "Darts-WM"
     },
     {
-      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
-      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
-      "topic": "Video Neues Jahr",
-      "image_url": "https://i0.web.de/image/866/43098866,pd=1,f=responsive169-w300/orte-feiern-silvester.jpg"
+      "title": "Diese Änderungen treten ab Januar in Kraft",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-43042990",
+      "topic": "Wichtig für Verbraucher",
+      "image_url": "https://i0.web.de/image/438/43045438,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "So empfängst du den neuen Fernsehsender Sat.2",
+      "url": "https://web.de/magazine/digital/empfaengst-free-tv-sender-sat2-43099690",
+      "topic": "Satellit, Kabel, Internet",
+      "image_url": "https://i0.web.de/image/764/43099764,pd=3,f=responsive169-w300/paar-sitzt-sofa-zeigt-fernbedienung-fernseher.jpg"
     },
     {
       "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-werfen-entsorgst-richtig-41910716",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
       "topic": "Recycling",
       "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w300/kronkorken.jpg"
     },
     {
-      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
-      "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
-      "topic": "Haben Sie es gewusst?",
-      "image_url": "https://i0.web.de/image/694/41660694,pd=3,f=responsive169-w300/sektkorken.jpg"
+      "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?",
+      "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/unterscheidet-prosecco-sekt-champagner-co-43093140",
+      "topic": "Video Es gibt deutliche Unterschiede"
     },
     {
-      "title": "So empfängst du den neuen Fernsehsender Sat.2",
-      "url": "https://web.de/magazine/digital/sat2-empfaengst-fernsehsender-43099690",
-      "topic": "Satellit, Kabel, Internet"
+      "title": "Snapchat stellt neue Richtlinien auf",
+      "url": "https://web.de/magazine/digital/videos/snapchat-stellt-richtlinien-43102540",
+      "topic": "Video Digitales"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
+      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
+      "topic": "Video Neues Jahr"
+    },
+    {
+      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
+      "topic": "Haben Sie es gewusst?"
     },
     {
       "title": "So ungewöhnlich begrüßen verschiedene Länder der Welt das neue Jahr",
@@ -2656,11 +2928,6 @@
       "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/enterben-testament-eltern-duerfen-43096908",
       "topic": "Fall Cora Schumacher",
       "image_url": "https://i0.web.de/image/910/43096910,pd=1,f=responsive169-w300/haelt-umschlag-aufschrift-testament.jpg"
-    },
-    {
-      "title": "Diese Änderungen treten ab Januar in Kraft",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-treten-januar-kraft-43042990",
-      "topic": "Wichtig für Verbraucher"
     },
     {
       "title": "Der große Überblick: Das alles ändert sich 2027",
@@ -2783,27 +3050,42 @@
       "topic": "Video Ratgeber"
     },
     {
-      "title": "Warum böllern wir an Silvester?",
-      "url": "https://web.de/magazine/wissen/geschichte/ursprung-tradition-boellern-silvester-42833528",
-      "topic": "Böse Geister vertreiben",
-      "image_url": "https://i0.web.de/image/554/42833554,pd=3,f=responsive169-w300/silvester-feuerwerk.jpg"
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
+      "topic": "Verborgen in einer Höhle",
+      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w300/blick-see.jpg"
+    },
+    {
+      "title": "Klimawende: Ein Faktor wird von vielen unterschätzt",
+      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
+      "topic": "Interview Soziologin erklärt",
+      "image_url": "https://i0.web.de/image/702/43083702,pd=2,f=responsive169-w300/fridays-future-bundesweiter-klimastreik-cop31-fran.jpg"
     },
     {
       "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland",
-      "url": "https://web.de/magazine/wissen/psychologie/beliebteste-vornamen-jahr-2026-43094628",
+      "url": "https://web.de/magazine/wissen/psychologie/beliebtesten-vornamen-jahr-2026-43094628",
       "topic": "Zwei Aufsteiger-Namen",
       "image_url": "https://i0.web.de/image/968/43094968,pd=1,f=responsive169-w300.jpg"
     },
     {
-      "title": "Woher kommen eigentlich unsere Silvesterbräuche?",
-      "url": "https://web.de/magazine/wissen/geschichte/silvesterbraeuche-43093042",
-      "topic": "Traditionen zum Jahreswechsel",
-      "image_url": "https://i0.web.de/image/044/43093044,pd=2,f=responsive169-w300/bleigiessen.jpg"
+      "title": "Was Menschen wirklich wichtig ist – und was kaum zählt",
+      "url": "https://web.de/magazine/wissen/psychologie/menschen-zaehlt-43099996",
+      "topic": "Wertestudie"
     },
     {
-      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/mitten-europa-groesste-unterirdische-thermalsee-welt-43096318",
-      "topic": "Verborgen in einer Höhle"
+      "title": "So bleiben gute Vorsätze nicht nur Wünsche",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/vorsaetze-wuensche-43096460",
+      "topic": "Video DAK-Gesundheit erklärt"
+    },
+    {
+      "title": "Warum böllern wir an Silvester?",
+      "url": "https://web.de/magazine/wissen/geschichte/ursprung-tradition-boellern-silvester-42833528",
+      "topic": "Böse Geister vertreiben"
+    },
+    {
+      "title": "Woher kommen eigentlich unsere Silvesterbräuche?",
+      "url": "https://web.de/magazine/wissen/geschichte/silvesterbraeuche-43093042",
+      "topic": "Traditionen zum Jahreswechsel"
     },
     {
       "title": "Internationale Wissenschaftsinitiative zieht ernüchternde Jahresbilanz",
@@ -2818,20 +3100,10 @@
       "image_url": "https://i0.web.de/image/208/43099208,pd=2,f=responsive169-w300.jpg"
     },
     {
-      "title": "Klimawende: Dieser Faktor wird von vielen unterschätzt",
-      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
-      "topic": "Interview Soziologin erklärt",
-      "image_url": "https://i0.web.de/image/702/43083702,pd=2,f=responsive169-w300/fridays-future-bundesweiter-klimastreik-cop31-fran.jpg"
-    },
-    {
       "title": "Forscher graben gigantische alte Brot-Kugeln aus",
       "url": "https://web.de/magazine/wissen/geschichte/forscher-graben-gigantische-alte-brot-kugeln-43100464",
-      "topic": "Fund im Amazonasgebiet"
-    },
-    {
-      "title": "Was Menschen weltweit im Leben am wichtigsten ist",
-      "url": "https://web.de/magazine/wissen/psychologie/menschen-weltweit-leben-wichtigsten-43099996",
-      "topic": "Wertestudie"
+      "topic": "Fund im Amazonasgebiet",
+      "image_url": "https://i0.web.de/image/466/43100466,pd=2,f=responsive169-w300/brot-indigener-voelker.jpg"
     },
     {
       "title": "Raunächte: Zwischen Trend und Tradition",
@@ -2859,22 +3131,62 @@
       "topic": "Brauchtum"
     },
     {
+      "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",
+      "url": "https://web.de/magazine/wirtschaft/videos/andrang-preissprung-tankrabatt-endet-neujahr-43102468",
+      "topic": "Video Lange Schlangen an Tankstellen",
+      "image_url": "https://i0.web.de/image/466/43102466,pd=1,f=responsive169-w300/andrang-preissprung-tankrabatt-endet-neujahr.jpg"
+    },
+    {
+      "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?",
+      "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/unterscheidet-prosecco-sekt-champagner-co-43093140",
+      "topic": "Video Es gibt deutliche Unterschiede",
+      "image_url": "https://i0.web.de/image/142/43093142,pd=1,f=responsive169-w300/vorproduktion-unterscheidet-prosecco-sekt-champagn.jpg"
+    },
+    {
+      "title": "Diese Promi-Paare haben Ja gesagt, diese haben Schluss gemacht",
+      "url": "https://web.de/magazine/unterhaltung/videos/stars/promi-paare-schluss-43092018",
+      "topic": "Video Promi-Liebe 2026",
+      "image_url": "https://i0.web.de/image/020/43092020,pd=1,f=responsive169-w300/vorproduktion-promi-liebe-2026-paare-schluss.jpg"
+    },
+    {
+      "title": "Gesundheitspolitik: Brisante AfD-Pläne enthüllt",
+      "url": "https://web.de/magazine/politik/videos/gesundheitspolitik-brisante-afd-plaene-enthuellt-43102632",
+      "topic": "Video Politik"
+    },
+    {
+      "title": "So bleiben gute Vorsätze nicht nur Wünsche",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/vorsaetze-wuensche-43096460",
+      "topic": "Video DAK-Gesundheit erklärt"
+    },
+    {
+      "title": "Snapchat stellt neue Richtlinien auf",
+      "url": "https://web.de/magazine/digital/videos/snapchat-stellt-richtlinien-43102540",
+      "topic": "Video Digitales"
+    },
+    {
+      "title": "Von diesen Stars mussten wir uns 2026 verabschieden",
+      "url": "https://web.de/magazine/unterhaltung/videos/stars/stars-2026-verabschieden-43100142",
+      "topic": "Video Bleiben in Erinnerung"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
+      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
+      "topic": "Video Neues Jahr"
+    },
+    {
       "title": "Italiens Polizei sprengt mehrere Tonnen illegale Pyrotechnik",
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/italiens-polizei-sprengt-tonnen-illegale-pyrotechnik-43102232",
-      "topic": "Video Feuerwerk mal anders",
-      "image_url": "https://i0.web.de/image/234/43102234,pd=3,f=responsive169-w300/feuerwerk-italiens-polizei-sprengt-tonnen-illegale.jpg"
+      "topic": "Video Feuerwerk mal anders"
     },
     {
       "title": "In sie setzt die SPD riesige Hoffnung",
       "url": "https://web.de/magazine/politik/videos/spd-riesige-hoffnung-43102274",
-      "topic": "Video Manuela Schwesig",
-      "image_url": "https://i0.web.de/image/276/43102276,pd=1,f=responsive169-w300.jpg"
+      "topic": "Video Manuela Schwesig"
     },
     {
       "title": "Susanne Holst verlässt die \"Tagesschau\"",
       "url": "https://web.de/magazine/unterhaltung/videos/stars/susanne-holst-verlaesst-tagesschau-43102238",
-      "topic": "Video Stars",
-      "image_url": "https://i0.web.de/image/240/43102240,pd=1,f=responsive169-w300.jpg"
+      "topic": "Video Stars"
     },
     {
       "title": "Wartet Großbritanniens Premier auf den Tod von Kater Larry?",
@@ -2890,11 +3202,6 @@
       "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt",
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/mongolei-elfjaehriger-buddhistischen-religionsoberhaupt-gekroent-43101742",
       "topic": "Video In der Mongolei"
-    },
-    {
-      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
-      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
-      "topic": "Video Neues Jahr"
     },
     {
       "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
@@ -3068,11 +3375,6 @@
       "title": "Heißer Sommer und viele Tornados",
       "url": "https://web.de/magazine/panorama/videos/wetter/heisser-sommer-tornados-43100278",
       "topic": "Video So war das Wetter 2026"
-    },
-    {
-      "title": "Von diesen Stars mussten wir uns 2026 verabschieden",
-      "url": "https://web.de/magazine/unterhaltung/videos/stars/stars-2026-verabschieden-43100142",
-      "topic": "Video Bleiben in Erinnerung"
     },
     {
       "title": "Tankrabatt endet zum Jahreswechsel - Warteschlangen an Tankstellen",

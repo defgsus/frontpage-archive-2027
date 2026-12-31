@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:42+00:00",
+  "timestamp": "2026-12-31T19:10:15+00:00",
   "url": "https://www.t-online.de/nachrichten/",
   "response": {
     "status": 200
@@ -170,22 +170,40 @@
   ],
   "articles": [
     {
+      "title": "\"Viele werden wir nicht erreichen können\"",
+      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101584298/unicef-warnt-trumps-kuerzungen-treffen-millionen-kinder-hart.html",
+      "image_url": "https://images.t-online.de/2026/12/kB1MDOh8s6KD/0x0:5000x2813/fit-in/1920x0/christian-schneider-er-hat-eine-botschaft-an-trump.jpg",
+      "image_title": "Christian Schneider: Er hat eine Botschaft an Trump."
+    },
+    {
+      "title": "Angriff auf Kuba: CIA widerspricht Trump",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-angriff-auf-kuba-cia-widerspricht-trump.html",
+      "image_url": "https://images.t-online.de/2026/12/d2w6eKTPhtQa/0x0:1737x1158/fit-in/1737x0/image.jpg",
+      "image_title": "APTOPIX Trump"
+    },
+    {
+      "title": "Mann ruft \"Allahu akbar\" – Menschen flüchten aus Kirche",
+      "url": "https://www.t-online.de/nachrichten/ausland/id_101598700/mann-ruft-allahu-akbar-menschen-fluechten-aus-strassburger-muenster.html",
+      "image_url": "https://images.t-online.de/2026/12/Ks8913SA9kyj/0x0:2048x1365/fit-in/1920x0/franzoesischer-soldat-am-strassburger-muenster.jpg",
+      "image_title": "urn:newsml:dpa.com:20090101:261231-99-705058"
+    },
+    {
+      "title": "Israel bereitet sich auf Krieg mit Iran vor",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598444/iran-krieg-trump-erwaegt-neue-angriffe-sicherheitskabinett-tagt-in-israel.html",
+      "image_url": "https://images.t-online.de/2026/12/NhCRPVHtwWJI/0x113:1767x1178/fit-in/1767x0/der-israelische-ministerpraesident-gadi-eisenkot-versammelt-das-sicherheitskabinett-archivbild.jpg",
+      "image_title": "Regierung in Israel"
+    },
+    {
+      "title": "Russland bricht Waffenruhe: Drohne tötet Kind",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-russland-bricht-waffenruhe-drohne-toetet-kind-in-charkiw.html",
+      "image_url": "https://images.t-online.de/2026/12/ew-jX5Wnqmrh/152x138:741x494/fit-in/741x0/in-diesem-auto-in-charkiw-starb-am-donnerstag-ein-16-jaehriger-junge.jpg",
+      "image_title": "In diesem Auto in Charkiw starb am Donnerstag ein 16-jähriger Junge durch eine russische Kamikazedrohne, sein Vater und ein weiterer Jugendlicher wurden verletzt."
+    },
+    {
       "title": "Europäischem Staat drohen Stromausfälle zum Jahreswechsel",
       "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598420/ukraine-krieg-moldau-drohen-stromausfaelle-wegen-russischer-attacken.html",
-      "image_url": "https://images.t-online.de/2026/12/w2wmqXGqTyws/1978x1111:4458x2508/fit-in/1920x0/stromausfall-in-der-ukrainischen-hauptstadt-kiew-russlands-angriffe-auf-die-energieinfrastruktur-bedrohen-nun-auch-die-nachbarlaender-der-ukraine.jpg",
+      "image_url": "https://images.t-online.de/2026/12/w2wmqXGqTyws/2145x956:4224x2816/fit-in/1920x0/stromausfall-in-der-ukrainischen-hauptstadt-kiew-russlands-angriffe-auf-die-energieinfrastruktur-bedrohen-nun-auch-die-nachbarlaender-der-ukraine.jpg",
       "image_title": "Stromausfall in der ukrainischen Hauptstadt Kiew: Russlands Angriffe auf die Energieinfrastruktur bedrohen nun auch die Nachbarländer der Ukraine."
-    },
-    {
-      "title": "Ukraine soll berüchtigter Miliz vor Massaker geholfen haben",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598348/buergerkrieg-im-sudan-ukraine-unterstuetzte-wohl-rsf-miliz-vor-massaker.html",
-      "image_url": "https://images.t-online.de/2026/06/DKYsNvEbfUkM/0x0:2048x1365/fit-in/1920x0/kaempfer-der-rsf-miliz-im-sudan-voriges-jahr-massakrierten-die-truppe.jpg",
-      "image_title": "Sudan El Obeid"
-    },
-    {
-      "title": "Rekord an Verfahren gegen russische Soldaten",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598256/ukraine-krieg-russland-klagt-viele-soldaten-an-die-nicht-kaempfen-wollen.html",
-      "image_url": "https://images.t-online.de/2026/12/DoUNK-CuiteO/50x921:4578x3052/fit-in/1920x0/russische-soldaten-in-der-ukrainischen-region-sumy-symbolbild-viele-soldaten-in-der-armee-des-kreml-nehmen-lieber-gefaengnisstrafen-in-kauf-als-an-die-front-in-der-ukraine-geschickt-zu-werden.jpg",
-      "image_title": "Russische Soldaten in der ukrainischen Region Sumy (Symbolbild): Viele Soldaten in der Armee des Kreml nehmen lieber Gefängnisstrafen in Kauf, als an die Front in der Ukraine geschickt zu werden."
     },
     {
       "title": "Bundesregierung lässt AfD mit Anfrage abblitzen",
@@ -194,16 +212,10 @@
       "image_title": "Die AfD-Bundesvorsitzenden Tino Chrupalla und Alice Weidel (rechts): Die Bundesregierung hat eine kleine Anfrage der AfD-Fraktion abgewiesen."
     },
     {
-      "title": "Trump denkt wohl über neue Angriffe gegen Iran nach",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-trump-plant-wohl-neue-angriffe-auf-iran-gemeinsam-mit-israel.html",
-      "image_url": "https://images.t-online.de/2026/03/ZykYnNB0WpmU/0x0:2048x1365/fit-in/1920x0/eine-rauchwolke-steigt-nach-einer-explosion-in-teheran-auf-archivbild.jpg",
-      "image_title": "Krieg im Iran"
-    },
-    {
-      "title": "Lateinamerikaner erobern wohl drei Dörfer für die Ukraine zurück",
-      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-internationale-freiwillige-erobern-wohl-drei-doerfer.html",
-      "image_url": "https://images.t-online.de/2026/12/k0y9UBdXywN9/278x193:987x658/fit-in/987x0/freiwillige-des-23-sturmregiments-die-kaempfer-aus-lateinamerika-sollen-mehrere-doerfer-in-der-region-charkiw-fuer-die-ukraine-erobert-haben.jpg",
-      "image_title": "Freiwillige des 23. Sturmregiments: Die Kämpfer aus Lateinamerika sollen mehrere Dörfer in der Region Charkiw für die Ukraine erobert haben."
+      "title": "SPD-Politiker – \"Frau Reiche schützt die Ticket-Mafia\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598070/spd-politiker-frau-reiche-schuetzt-die-ticket-mafia-.html",
+      "image_url": "https://images.t-online.de/2026/12/uigrOd7rDsTx/6x0:5895x3930/fit-in/1920x0/bundeswirtschaftsministerin-katherina-reiche-sie-wird-von-der-spd-kritisiert-archivbild.jpg",
+      "image_title": "Bundeswirtschaftsministerin Katherina Reiche: Sie wird von der SPD kritisiert. (Archivbild)"
     },
     {
       "title": "SPD-Politiker treten aus – \"Entbehrt nicht einer gewissen Komik\"",
@@ -224,16 +236,16 @@
       "image_title": "Nach Räumung Rigaer Straße 94: Aktivisten geben Pressekonferenz"
     },
     {
-      "title": "In diesem Jahr kommt eine Herausforderung hinzu",
-      "url": "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101597210/silvester-2026-2027-das-erwartet-die-polizei-durch-boeller-in-diesem-jahr.html",
-      "image_url": "https://images.t-online.de/2026/12/pDJMQlQVEpND/0x0:2048x1365/fit-in/1920x0/silvester-feuerwerk-archivbild-auch-in-diesem-jahr-rechnen-polizei-und-feuerwehr-mit-der-einsatzreichsten-nacht-des-jahres.jpg",
-      "image_title": "Silvester-Feuerwerk (Archivbild): Auch in diesem Jahr rechnen Polizei und Feuerwehr mit der einsatzreichsten Nacht des Jahres."
+      "title": "Ukraine soll berüchtigter Miliz vor Massaker geholfen haben",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598348/buergerkrieg-im-sudan-ukraine-unterstuetzte-wohl-rsf-miliz-vor-massaker.html",
+      "image_url": "https://images.t-online.de/2026/06/DKYsNvEbfUkM/0x0:2048x1365/fit-in/1920x0/kaempfer-der-rsf-miliz-im-sudan-voriges-jahr-massakrierten-die-truppe.jpg",
+      "image_title": "Sudan El Obeid"
     },
     {
-      "title": "Anschlagsplan auf Rüstungsfirma – Generalbundesanwalt übernimmt",
-      "url": "https://www.t-online.de/nachrichten/deutschland/id_101597276/geplanter-brandanschlag-bundesanwaltschaft-ermittelt-gegen-zwei-maenner.html",
-      "image_url": "https://images.t-online.de/2026/02/rpZFn1Y0jSCZ/0x1:2048x1365/fit-in/1920x0/sek-ueberwaeltigt-40-jaehrigen-in-bielefeld-foto-illustration.jpg",
-      "image_title": "SEK"
+      "title": "Rekord an Verfahren gegen russische Soldaten",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598256/ukraine-krieg-russland-klagt-viele-soldaten-an-die-nicht-kaempfen-wollen.html",
+      "image_url": "https://images.t-online.de/2026/12/DoUNK-CuiteO/50x921:4578x3052/fit-in/1920x0/russische-soldaten-in-der-ukrainischen-region-sumy-symbolbild-viele-soldaten-in-der-armee-des-kreml-nehmen-lieber-gefaengnisstrafen-in-kauf-als-an-die-front-in-der-ukraine-geschickt-zu-werden.jpg",
+      "image_title": "Russische Soldaten in der ukrainischen Region Sumy (Symbolbild): Viele Soldaten in der Armee des Kreml nehmen lieber Gefängnisstrafen in Kauf, als an die Front in der Ukraine geschickt zu werden."
     },
     {
       "title": "Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
@@ -252,18 +264,6 @@
       "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598052/kater-larry-wartet-andy-burnham-auf-seinen-tod-.html",
       "image_url": "https://images.t-online.de/2026/12/1P0t0fCTwggE/0x33:800x533/fit-in/800x0/britischer-premier-andy-burnham-und-kater-larry.jpg",
       "image_title": "Britischer Premier Andy Burnham und Kater Larry."
-    },
-    {
-      "title": "Ungarn nennt Zeitrahmen für Einführung von Euro",
-      "url": "https://www.t-online.de/nachrichten/ausland/eu/id_101597242/nach-abwahl-von-viktor-orban-ungarn-will-euro-einfuehren.html",
-      "image_url": "https://images.t-online.de/2026/12/xaRwxdXsqsMu/257x91:4690x3127/fit-in/1920x0/peter-magyar-und-ursula-von-der-leyen-der-ungarische-ministerpraesident-moechte-in-dem-land-den-euro-einfuehren-archivfoto.jpg",
-      "image_title": "imago images 0857861149"
-    },
-    {
-      "title": "\"Für die Interessen der USA war es verheerend\"",
-      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101521236/gefahr-durch-ki-und-donald-trump-verheerend-fuer-die-interessen-der-usa-.html",
-      "image_url": "https://images.t-online.de/2026/12/uSaGKaFDBssW/152x71:2227x1485/fit-in/1920x0/donald-trump-mit-jensen-huang-die-philosophin-dorothea-winter-warnt-vor-der-gefahr-fuer-die-demokratie-durch-die-ki.jpg",
-      "image_title": "Donald Trump mit Jensen Huang: Die Philosophin Dorothea Winter warnt vor der Gefahr für die Demokratie durch die KI."
     },
     {
       "title": "Russland soll mit Angriffen auf Satelliten drohen",

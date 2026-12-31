@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:44+00:00",
+  "timestamp": "2026-12-31T19:10:17+00:00",
   "url": "https://www.heise.de/newsticker/wissen/",
   "response": {
     "status": 200
@@ -20,6 +20,12 @@
   ],
   "articles": [
     {
+      "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
+      "teaser": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
+      "url": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html",
+      "image_title": "Manuel Hofmann beim Vortragen"
+    },
+    {
       "title": "RobotikAgibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
       "teaser": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
       "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
@@ -38,12 +44,6 @@
       "image_title": "KI-Update-Logo"
     },
     {
-      "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
-      "teaser": "Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.",
-      "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html",
-      "image_title": "Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde"
-    },
-    {
       "title": "HintergrundRezension zu „Von Vibe Coding zu Agentic Engineering“ von Thomas Raffelsieper",
       "url": "https://www.heise.de/hintergrund/Rezension-zu-Von-Vibe-Coding-zu-Agentic-Engineering-von-Thomas-Raffelsieper-11562015.html",
       "image_title": "Buchcover \"Von Vibe Coding zu Agentic Engineering\" von Thomas Raffelsieper, dahinter ein blauer Raum"
@@ -56,6 +56,12 @@
       "title": "HintergrundGute Vorsätze und warum es so schwierig ist, sie einzuhalten",
       "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
       "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
+    },
+    {
+      "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
+      "teaser": "Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.",
+      "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html",
+      "image_title": "Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde"
     },
     {
       "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
@@ -137,12 +143,6 @@
       "teaser": "Beide Stufen der Starship-Riesenrakete sind unfallfrei zur Erde zurückgekehrt. Ein historischer Erfolg für SpaceX, denn bislang ging immer ein Teil verloren.",
       "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html",
       "image_title": "Starship beim Anflug auf den Startturm"
-    },
-    {
-      "title": "Fruchtfliegen: 30 Aminosäuren lenken Enzymkomplex zu Entwicklungsgenen",
-      "teaser": "Ein kurzer Abschnitt im Protein Asx verbindet PR-DUB mit dem DNA-bindenden Protein Pho. Forschende zeigen, warum das für die Genregulation wichtig ist.",
-      "url": "https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html",
-      "image_title": "Die Aufnahmen zeigen erwachsene männliche Fruchtfliegen (Drosophila melanogaster). Links ist eine normal entwickelte Fliege (Wildtyp) zu sehen. Fehlt der Asx-PHD-Finger (Mitte) oder das Partnerprotein Sba (rechts), entwickeln sich die Tiere zwar weitgehend normal, zeigen aber leichte Fehlbildungen und Pigmentierungsänderungen an einzelnen Hinterleibssegmenten (Pfeilspitzen, Stern und Pfeil)."
     },
     {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",

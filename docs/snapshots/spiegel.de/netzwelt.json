@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:01+00:00",
+  "timestamp": "2026-12-31T19:10:30+00:00",
   "url": "https://www.spiegel.de/netzwelt/",
   "response": {
     "status": 200
@@ -38,10 +38,34 @@
   ],
   "articles": [
     {
+      "title": "Marcant, Parshad, Ben Berndt Für diese zehn Internetstars war es ein besonderes Jahr",
+      "teaser": "Es geht um Themen wie die AfD, digitale Gewalt und den Kampf gegen den inneren Schweinehund: Content-Creator haben 2026 viele Debatten geprägt. Fünf Frauen und fünf Männer, die Sie kennen sollten. Von Markus Böhm und Pascal Mühle",
+      "url": "https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb",
+      "author": "Markus Böhm und Pascal Mühle"
+    },
+    {
+      "title": "Merkliche Einschränkungen für Kunden Hackerangriff macht Hanseatic Bank Probleme – offenbar bereits seit zehn Tagen",
+      "teaser": "Für Kunden der Hanseatic Bank endet das Jahr unschön: Wegen eines IT-Sicherheitsvorfalls, bei dem personenbezogene Daten erbeutet wurden, schränkt das Unternehmen seit Tagen seine Digitalservices ein.",
+      "url": "https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b",
+      "image_title": "Hackerangriff macht Hanseatic Bank Probleme – offenbar bereits seit zehn Tagen - xim.gs / picture alliance"
+    },
+    {
+      "title": "Ärger über Elektroauto Aiways U5 Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
+      "teaser": "Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club. Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
+      "image_title": "Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker - Michelle Jekel / DER SPIEGEL",
+      "author": "Torsten Kleinz"
+    },
+    {
+      "title": "Reformen bei Social-Media-App Für US-Teenager gilt auf Snapchat bald ein 90-Minuten-Tageslimit",
+      "teaser": "In einem Rechtsstreit über den Schutz von Minderjährigen hat die Snapchat-Mutterfirma Zahlungen in Höhe von bis zu 500 Millionen Dollar zugestimmt. Das Unternehmen will die Nutzung zudem zu bestimmten Uhrzeiten beschränken.",
+      "url": "https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit-a-8d458811-9499-465c-9a6a-5a4b879dc9ec",
+      "image_title": "Für US-Teenager gilt auf Snapchat bald ein 90-Minuten-Tageslimit - Ander Gillenea / AFP"
+    },
+    {
       "title": "Sorge um Internetsicherheit NSA teilt mit, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
       "teaser": "Anfang des Monats rief die NSA dazu auf, zeitnah auf sogenannte Post-Quanten-Verschlüsselung umzusteigen. Jetzt liefert der US-Geheimdienst mehr Details dazu, welche Verfahren als nicht mehr sicher genug gelten.",
       "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/919185a4-0e92-4700-bd2d-c76fab6716d8_w488_r1.5_fpx43.49_fpy50.jpg",
       "image_title": "NSA teilt mit, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind - Mark Felix / AFP"
     },
     {
@@ -139,32 +163,6 @@
       "teaser": "Das YouTube-Video »Charlie the Unicorn« begeisterte Millionen Menschen weltweit. Nun kehrt das lethargische und zynische Einhorn zurück – und spricht plötzlich von Liebe und der Schönheit des Sonnenaufgangs.",
       "url": "https://www.spiegel.de/netzwelt/charlie-the-unicorn-zynisches-einhorn-sendet-botschaft-an-junge-trans-menschen-a-0941ac91-c7b8-4118-a91b-05a9f39395c5",
       "image_title": "Das missmutige Einhorn Charlie ist zurück – mit einer Botschaft an junge trans Menschen - @filmcow / youtube"
-    },
-    {
-      "title": "Smartphone einrichten Elf Tipps für iPhone-Neulinge",
-      "teaser": "Unterm Tannenbaum lag ein neues iPhone? Dann haben Sie jetzt ein paar Dinge zu tun. Unser Smartphone-Experte erklärt, welche Einstellungen er zuerst ändert. Von Matthias Kremp",
-      "url": "https://www.spiegel.de/netzwelt/gadgets/iphone-neu-einrichten-elf-tipps-fuer-neulinge-a-bd4db982-e9e8-4456-942d-7136399585f7",
-      "image_title": "Elf Tipps für iPhone-Neulinge - Matthias Kremp / DER SPIEGEL",
-      "author": "Matthias Kremp"
-    },
-    {
-      "title": "Smartphone-Setup Mit diesen zehn Tipps richten Sie Ihr neues Android-Handy ein",
-      "teaser": "Unterm Tannenbaum lag ein Android-Smartphone? Dann empfiehlt unser Experte einige Feineinstellungen. So finden Sie Ihr Gerät im Notfall, behalten die Übersicht über Ihre Fotos – und schlafen womöglich besser. Von Matthias Kremp",
-      "url": "https://www.spiegel.de/netzwelt/gadgets/android-handy-einrichten-zehn-tipps-fuer-das-neue-smartphone-a-32c12cc1-cc01-4ec2-a657-2ab273884b50",
-      "image_title": "Mit diesen zehn Tipps richten Sie Ihr neues Android-Handy ein - Matthias Kremp / DER SPIEGEL",
-      "author": "Matthias Kremp"
-    },
-    {
-      "title": "Mobile-Gaming-Highlights 2026 Die zehn besten Spiele für Ihr Handy oder Tablet",
-      "teaser": "Es geht um Kartentaktik, Vampirjagd oder Ballgewitter: 2026 sind einige exzellente Spiele für Smartphones und Tablets erschienen. Zehn handverlesene Download-Tipps unseres Mobile-Games-Experten. Von Rainer Sigl",
-      "url": "https://www.spiegel.de/netzwelt/games/die-besten-spiele-fuer-smartphone-und-tablet-unsere-jahres-tipps-fuer-2026-a-337bd398-b377-4012-86ec-4743dbdf3957",
-      "author": "Rainer Sigl"
-    },
-    {
-      "title": "Nach Sicherheitsvorfällen »Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung",
-      "teaser": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
-      "url": "https://www.spiegel.de/netzwelt/netzpolitik/kuenstliche-intelligenz-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e",
-      "image_title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung - Evelyn Hockstein / REUTERS"
     }
   ]
 }

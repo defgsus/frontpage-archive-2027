@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:58+00:00",
+  "timestamp": "2026-12-31T19:10:27+00:00",
   "url": "https://www.t-online.de/mobilitaet/",
   "response": {
     "status": 200
@@ -170,9 +170,15 @@
   ],
   "articles": [
     {
+      "title": "ADAC beobachtet vorgezogene Preiserhöhungen an Zapfsäulen",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101598552/tankrabatt-aus-spritpreise-steigen-adac-sieht-vorgezogene-preiserhoehung.html",
+      "image_url": "https://images.t-online.de/2026/12/B3ypM-dEOuI2/0x151:2048x1152/fit-in/1920x0/morgen-wird-mit-preisspruengen-gerechnet.jpg",
+      "image_title": "Aktuelle Entwicklung der Spritpreise - Leverkusen"
+    },
+    {
       "title": "Deutschlandticket wird teurer: Für wen es sich trotzdem noch lohnt",
       "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101598138/deutschlandticket-preis-2027-so-teuer-wird-das-ticket-im-naechsten-jahr.html",
-      "image_url": "https://images.t-online.de/2026/12/Lfxodvb6l0A2/0x126:2048x1152/fit-in/1920x0/das-deutschlandticket-kostet-vom-1-januar-an-rund-6-prozent-mehr-archivbild.jpg",
+      "image_url": "https://images.t-online.de/2026/12/Lfxodvb6l0A2/0x19:2048x1365/fit-in/1920x0/das-deutschlandticket-kostet-vom-1-januar-an-rund-6-prozent-mehr-archivbild.jpg",
       "image_title": "Deutschlandticket"
     },
     {
@@ -212,12 +218,6 @@
       "image_title": "Breiter, moderner und künftig europäisch: Der Dacia Spring rollt aus Slowenien zu den Händlern."
     },
     {
-      "title": "ADAC rät: Unbedingt noch heute tanken",
-      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101595086/adac-empfiehlt-spritpreise-steigen-unbedingt-heute-tanken.html",
-      "image_url": "https://images.t-online.de/2026/12/DW5r5bQ8Mw8g/307x546:3433x2289/fit-in/1920x0/wie-ist-die-weitere-entwicklung-der-spritpreise-der-aktuelle-preis-fuer-fuer-diesel-liegt-ueber-ueber-2-euro-super-und-super-e10-liegt-unter-2-euro-ein-blaues-auto-wird-an-einer-tankstelle-betankt-die-tankpistole-befindet-sich-im-tank-eines-fahrzeuges-das-fahrzeug-wird-mit-super-e5-betankt-tankstelle-am-03-122026-in-siegen-deutschland-what-will-happen-to-gas-prices-the-current-price-for-diesel-is-over-2-euros-while-super-and-super-e10-are-under-2-euros-a-blue-car-is-being-filled-up-at-a-gas.jpg",
-      "image_title": "imago images 0887558874"
-    },
-    {
       "title": "Allrad, Front oder Heck: Welcher Antrieb passt zu wem?",
       "url": "https://www.t-online.de/mobilitaet/autos/id_100179542/allrad-front-oder-heck-welcher-antrieb-passt-zu-wem-.html",
       "image_url": "https://images.t-online.de/2021/09/79764404v4/178x198:1620x1080/fit-in/1620x0/nissan-x-trail-neuer-motor-kommt-mit-allrad-und-automatik.jpg",
@@ -236,10 +236,10 @@
       "image_title": "Chinesischer Autobauer BYD - Elektroautos"
     },
     {
-      "title": "So tauen Sie eine gefrorene Scheibenwaschanlage auf",
-      "url": "https://www.t-online.de/mobilitaet/autos/id_92342146/auto-so-tauen-sie-eine-gefrorene-auto-scheibenwaschanlage-auf.html",
-      "image_url": "https://images.t-online.de/2022/06/92342238v3/151x103:1618x1079/fit-in/1618x0/eiskalt-wenn-die-scheibe-einfriert-kann-auch-die-scheibenwaschanlage-betroffen-sein-es-sei-denn-sie-sorgen-vor.jpg",
-      "image_title": "Eiskalt: Wenn die Scheibe einfriert, kann auch die Scheibenwaschanlage betroffen sein. Es sei denn, Sie sorgen vor."
+      "title": "E10-Mythen aufgedeckt: Verträgt mein Auto den Biosprit?",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_44417454/unterschied-e5-und-e10-welches-super-benzin-tanken-auto.html",
+      "image_url": "https://images.t-online.de/2025/12/c8WpOuqox7iR/0x0:4000x2667/fit-in/1920x0/ein-auto-wird-betankt-tankpistole-im-tank-eines-gelben-fahrzeuges-tankstutzen-hand-an-der-tankpistole-tankstelle-am-17-112025-in-siegen-deutschland-a-car-is-refueled-tank-gun-in-the-tank-of-a-yellow-vehicle-tank-nozzle-hand-at-the-tank-gun-gas-station-on-17-11-2025-in-siegen-germany.jpg",
+      "image_title": "imago images 0840587890"
     },
     {
       "title": "Neuer Shell-Winterdiesel hält bis minus 30 Grad",
@@ -272,10 +272,10 @@
       "image_title": "Strom fürs E-Auto: In der Regel droht dabei kein Schlag. Experten warnen aber vor einer Ausnahme."
     },
     {
-      "title": "So lange wird Ihr E-Auto halten",
-      "url": "https://www.t-online.de/mobilitaet/e-autos/id_100070100/wie-lange-haelt-ein-elektroauto-.html",
-      "image_url": "https://images.t-online.de/2022/10/l-xKkHAhyGH1/0x530:2985x1990/fit-in/1920x0/strom-fuers-e-auto-wie-man-die-batterie-auflaedt-hat-einfluss-auf-ihre-lebenszeit.jpg",
-      "image_title": "Strom fürs E-Auto: Wie man die Batterie auflädt, hat Einfluss auf ihre Lebenszeit."
+      "title": "Mildhybrid, Vollhybrid, Plug-in: Das sind die Unterschiede",
+      "url": "https://www.t-online.de/mobilitaet/e-autos/id_87842070/mildhybrid-vollhybrid-oder-plug-in-beim-auto-was-sind-die-unterschiede-.html",
+      "image_url": "https://images.t-online.de/2021/05/87859636v3/150x47:1620x1080/fit-in/1620x0/auto-zum-einstoepseln-bei-einem-plug-in-hybrid-laesst-sich-der-akku-auch-an-der-steckdose-aufladen-um-eine-gewisse-strecke-rein-elektrisch-fahren-zu-koennen.jpg",
+      "image_title": "Auto zum Einstöpseln: Bei einem Plug-in-Hybrid lässt sich der Akku auch an der Steckdose aufladen, um eine gewisse Strecke rein elektrisch fahren zu können."
     },
     {
       "title": "So meistern Sie den Winter auf dem Rad",
@@ -308,22 +308,22 @@
       "image_title": "Sclanverand- oder auch französisches Ventil: Beim Aufpumpen sollten Sie einige Besonderheiten beachten."
     },
     {
-      "title": "Mittelspur-Schleicher: Wann das Bußgeld fällig wird",
-      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84218846/vorsicht-diese-saftige-strafe-droht-mittelspur-nervern.html",
-      "image_url": "https://images.t-online.de/2024/06/GYDnmXIJyvOE/0x242:2112x1408/fit-in/1920x0/verkehr-auf-der-autobahn-eine-panne-auf-dem-linken-fahrstreifen-ist-fuer-alle-verkehrsteilnehmer-besonders-gefaehrlich.jpg",
-      "image_title": "Verkehr auf der Autobahn: Eine Panne auf dem linken Fahrstreifen ist für alle Verkehrsteilnehmer besonders gefährlich."
+      "title": "Nach Fristende: Wer die Kfz-Versicherung noch kündigen darf",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_82802852/kfz-versicherung-sonderkuendigungsrecht-wer-im-dezember-kuendigen-darf.html",
+      "image_url": "https://images.t-online.de/2021/11/82803292v3/150x121:1620x1080/fit-in/1620x0/wechseln-und-geld-sparen-auch-nach-dem-stichtag-30-november-koennen-sie-haeufig-einen-neuen-versicherer-waehlen.jpg",
+      "image_title": "Wechseln und Geld sparen: Auch nach dem Stichtag 30. November können Sie häufig einen neuen Versicherer wählen."
+    },
+    {
+      "title": "Diese Verkehrsregel haben Sie vielleicht falsch gelernt",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84811818/stvo-diese-verkehrsregel-haben-sie-sicher-falsch-gelernt.html",
+      "image_url": "https://images.t-online.de/2025/01/CVrFA4Zf4YyT/0x0:4000x2667/fit-in/1920x0/links-abbiegen-vor-oder-hinter-dem-entgegenkommenden-linksabbieger.jpg",
+      "image_title": "Links abbiegen: vor oder hinter dem entgegenkommenden Linksabbieger?"
     },
     {
       "title": "Reservekanister: Hier ist er tabu",
       "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84349232/reservekanister-fuer-benzin-und-diesel-im-auto-hier-ist-er-verboten.html",
       "image_url": "https://images.t-online.de/2024/08/pf-Mot18U1DS/699x114:2980x1986/fit-in/1920x0/mit-kanister-ins-ausland-erkundigen-sie-sich-vor-ihrer-abreise-nach-den-jeweiligen-bestimmungen.jpg",
       "image_title": "Mit Kanister ins Ausland: Erkundigen Sie sich vor Ihrer Abreise nach den jeweiligen Bestimmungen."
-    },
-    {
-      "title": "Nach Fristende: Wer die Kfz-Versicherung noch kündigen darf",
-      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_82802852/kfz-versicherung-sonderkuendigungsrecht-wer-im-dezember-kuendigen-darf.html",
-      "image_url": "https://images.t-online.de/2021/11/82803292v3/150x121:1620x1080/fit-in/1620x0/wechseln-und-geld-sparen-auch-nach-dem-stichtag-30-november-koennen-sie-haeufig-einen-neuen-versicherer-waehlen.jpg",
-      "image_title": "Wechseln und Geld sparen: Auch nach dem Stichtag 30. November können Sie häufig einen neuen Versicherer wählen."
     },
     {
       "title": "Diese Nummernschilder sind verboten",

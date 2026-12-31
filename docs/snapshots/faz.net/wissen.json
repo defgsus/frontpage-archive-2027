@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:05+00:00",
+  "timestamp": "2026-12-31T19:10:31+00:00",
   "url": "https://www.faz.net/aktuell/wissen/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Jugendliche: PISA-Schock und psychische Probleme",
+      "teaser": "Werden Schüler schlauer, wenn sie mithilfe eines persönlichen KI-Tutors am Computer lernen? Erste Ergebnisse liegen nun vor.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/pisa-studie-im-ki-zeitalter-schueler-ohne-chatbots-lernen-besser-accg-201805004.html"
+    },
+    {
       "title": "Postliberalismus und Religion: Das Phantom der Kirche",
       "teaser": "Die intellektuelle Bewegung des Postliberalismus knüpft wie der präfaschistische Antiliberalismus um 1900 an die Staatsphilosophie der Gegenrevolution um 1800 an. Politisches Heil verspricht „das Katholische“.",
-      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/postliberalismus-und-katholizismus-accg-201712938.html"
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/postliberalismus-und-katholizismus-accg-201712938.html",
+      "image_url": "https://media0.faz.net/image/w1200/8fda927e76d7/w1152h648x0y579/202612/bd9d78ed-9e0c-4b2b-a54d-27ac5db1b655/koenig-ludwig-i-von-bayern.webp",
+      "image_title": "König Ludwig I. von Bayern fasste 1843 den Entschluss, einen der alten Dome seines Königreichs gänzlich ausmalen zu lassen. Im Dom von Speyer, der für diese Umgestaltung ausgewählt wurde, sind nach den Restaurierungen des zwanzigsten Jahrhunderts nur noch die 24 Fresken des Marienzyklus im Mittelschiff am ursprünglichen Ort erhalten. Die Geburt Christi malte 1851 Andreas Mayr."
     },
     {
       "title": "FAZ+Kolumne „Gesundheitsmythen“: „In etwa 90 Prozent der Fälle findet man eine Ursache für den Schwindel“",
@@ -60,7 +67,7 @@
       "title": "FAZ+Theologie und Gesellschaft: Der Tod des Kulturprotestantismus",
       "teaser": "Durch Anpassung der kirchlichen Botschaft an die bürgerliche Leitkultur wollten protestantische Theologen die Eliten und das Volk missionieren. Das Projekt war akademisch erfolgreich und ist praktisch gescheitert.",
       "url": "https://www.faz.net/aktuell/wissen/geist-soziales/der-kulturprotestantismus-ist-tot-accg-201710531.html",
-      "image_url": "https://media0.faz.net/image/w1200/4998ce3343c9/w5698h3205x0y146/202612/7074577c-695d-433d-ae9c-6b5f9072c6c8/den-historischen-hintergrund.webp",
+      "image_url": "https://media0.faz.net/image/w1100/4998ce3343c9/w5698h3205x0y146/202612/7074577c-695d-433d-ae9c-6b5f9072c6c8/den-historischen-hintergrund.webp",
       "image_title": "Den historischen Hintergrund darf man nach Belieben ergänzen: Die Krippe im Berliner Dom legt den Kulturprotestantismus als Universalismus aus."
     },
     {
@@ -80,8 +87,8 @@
       "title": "Zwischen den Jahren: An den Geburtstagen der Götter bleibt man besser faul",
       "teaser": "Tage „zwischen den Jahren“ gab es auch im alten Ägypten. Dort hütete man sich in dieser Zeit ebenfalls vor einem Übermaß an Aktivität.",
       "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zwischen-den-jahren-so-faulenzten-schon-die-alten-aegypter-201810324.html",
-      "image_url": "https://media0.faz.net/image/w1100/f9669c69ada1/w3466h1950x0y854/202612/373ea1f4-df71-4ade-aff0-d78977fbab04/kommt-am-letzten-tag-zu-ehren.webp",
-      "image_title": "Kommt am letzten Tag zu Ehren: Nephthys, Göttin für Fragen der Geburt und der Bestattung"
+      "image_url": "https://media0.faz.net/image/w100/7a9a686c0462/w366h366x340y97/201108/1.1126098/ulf-von-rauchhaupt.webp",
+      "image_title": "Ulf von Rauchhaupt"
     },
     {
       "title": "Fakt oder Mythos: Was sahen die Heiligen Drei Könige?",
@@ -147,13 +154,6 @@
       "image_title": "Ulf von Rauchhaupt"
     },
     {
-      "title": "Schlafforschung: Ab ins Netz",
-      "teaser": "Zu Schlaf wird zwar viel geforscht, aber hauptsächlich an Wirbeltieren. Dass auch Spinnen ähnliche Gewohnheiten haben, zeigt nun eine neue Studie. Deren Ergebnisse taugen auch als Gute-Nacht-Geschichte.",
-      "url": "https://www.faz.net/aktuell/wissen/leben-gene/schlafen-spinnen-wie-wir-forscher-der-uni-bonn-haben-antworten-201621901.html",
-      "image_url": "https://media0.faz.net/image/w100/2bdcb0803d50/w2642h2642x1180y445/202604/f525b0ed-7ec0-43f7-95fd-9e256c4f1c4c/laura-fraeulin.webp",
-      "image_title": "Laura Fräulin"
-    },
-    {
       "title": "FAZ+Botanik-Kolumne: Streber und Schmarotzer",
       "teaser": "Manche Tiere sind fleißiger, geschickter oder haben andere Vorlieben als ihre Artgenossen. Das könnte sich für bestimmte Ökosysteme, etwa den Bergwald, als Vorteil erweisen.",
       "url": "https://www.faz.net/aktuell/wissen/ab-in-die-botanik/tannenhaeher-mit-vorlieben-die-den-bergwald-retten-accg-201781795.html",
@@ -171,7 +171,7 @@
       "title": "Evolution: „Da, wo ich geboren bin, kann es nicht schlecht gewesen sein“",
       "teaser": "Auch Tiere haben ein Zuhause: Nester, Bauten, Höhlen. Aber was sind die Kriterien für ihre Wahl? Gespräch mit dem Zoologen und Evolutionsbiologen Josef Reichholf.",
       "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-tiere-ihr-zuhause-waehlen-accg-201773109.html",
-      "image_url": "https://media0.faz.net/image/w920/0161997fe3fb/w4984h2136x0y540/202605/43601.0.2157836173/zuhause-ein-sicherer-bau-fuer.webp",
+      "image_url": "https://media0.faz.net/image/w1100/310526ec8766/w4441h2498x257y326/202605/43601.0.2157836173/zuhause-ein-sicherer-bau-fuer.webp",
       "image_title": "Zuhause: ein sicherer Bau für Mensch und Tier."
     },
     {
@@ -180,13 +180,6 @@
       "url": "https://www.faz.net/aktuell/wissen/leben-gene/artenschutz-neu-gedacht-forscher-definieren-globale-hotspots-der-biodiversitaet-accg-201783649.html",
       "image_url": "https://media0.faz.net/image/w1100/bb18a7f61b95/w3400h1912x0y182/201408/431.0.37445431/neu-vorgeschlagener-hotspot.webp",
       "image_title": "Neu vorgeschlagener Hotspot: Regenwald im Kongo-Becken"
-    },
-    {
-      "title": "FAZ+Schlafende Supervulkane: Wann explodiert ein Feuerberg?",
-      "teaser": "Die Angst, dass ein Supervulkan ausbricht, ist groß. Geoforscher können mit seismischen Wellen die Eruptionsgefahren nun besser abschätzen.",
-      "url": "https://www.faz.net/aktuell/wissen/erde-klima/wann-bricht-ein-supervulkan-aus-seismische-wellen-liefern-neue-antworten-accg-201778429.html",
-      "image_url": "https://media0.faz.net/image/w1100/75ac94d31fb6/w5849h3290x0y0/202612/e2a4ad7e-23de-400f-b4d2-00f869a6b37a/truegerisches-idyll-blick.webp",
-      "image_title": "Trügerisches Idyll? Blick über die Landschaft zum Tobasee auf Sumatra"
     },
     {
       "title": "Hirnforschung: „Ich bin für eine Altersbeschränkung von KI“",

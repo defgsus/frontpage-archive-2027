@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:49+00:00",
+  "timestamp": "2026-12-31T19:10:22+00:00",
   "url": "https://www.heise.de/newsticker/netzpolitik/",
   "response": {
     "status": 200
@@ -20,6 +20,18 @@
   ],
   "articles": [
     {
+      "title": "Geheimes FISA-UrteilFBI umging erneut Datenschutzregeln bei Überwachung",
+      "teaser": "Nach monatelanger Verzögerung veröffentlicht die US-Regierung ein brisantes Gerichtsurteil zu FISA Section 702. Datenschützer wittern Vertuschung.",
+      "url": "https://www.heise.de/news/Geheimes-FISA-Urteil-FBI-umging-erneut-Datenschutzregeln-bei-der-Ueberwachung-11573683.html",
+      "image_title": "US-Flagge mit überlagerten Symbolen für E-Mails"
+    },
+    {
+      "title": "KryptowährungQuantenschutz treibt Bitcoin über 50.000 Dollar",
+      "teaser": "Wegen der Angst vor Quantencomputern war der Bitcoin Anfang Dezember deutlich gefallen. Nun stieg der Kurs wieder auf über 50.000 Dollar.",
+      "url": "https://www.heise.de/news/Bitcoin-Kurs-erholt-sich-Hoffnung-auf-Schutz-gegen-Quantencomputer-11574029.html",
+      "image_title": "Eine Bitcoin-Münze, dahinter rote Pfeile, die nach unten zeigen (Bild: FellowNeko/Shutterstock.com)"
+    },
+    {
       "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
       "teaser": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
       "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html"
@@ -29,18 +41,6 @@
       "teaser": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
       "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html",
       "image_title": "EU Kids Act vs. freies Internet"
-    },
-    {
-      "title": "Trump-Beiträge in EchtzeitRichter hält API-Zugang für wohl verfassungswidrig",
-      "teaser": "Man kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
-      "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html",
-      "image_title": "Ein Smartphone zeigt im App Store die Detailseite der App Truth Social."
-    },
-    {
-      "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
-      "teaser": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
-      "url": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html",
-      "image_title": "Eine Lupe vergrößert den Facebook-Schriftzug auf einem Bildschirm."
     },
     {
       "title": "HintergrundDigitaler Euro: Was die EU-Einigung für Verbraucher ändert",
@@ -55,6 +55,18 @@
     {
       "title": "HintergrundAustauschbare Akkus per Gesetz: Was die Batterieverordnung 2027 bringt",
       "url": "https://www.heise.de/hintergrund/Austauschbare-Akkus-per-Gesetz-Was-die-Batterieverordnung-2027-bringt-11441311.html"
+    },
+    {
+      "title": "Trump-Beiträge in Echtzeit: Richter hält API-Zugang für wohl verfassungswidrig",
+      "teaser": "Seit dem Sommer kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
+      "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html",
+      "image_title": "Ein Smartphone zeigt im App Store die Detailseite der App Truth Social."
+    },
+    {
+      "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
+      "teaser": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
+      "url": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html",
+      "image_title": "Eine Lupe vergrößert den Facebook-Schriftzug auf einem Bildschirm."
     },
     {
       "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
@@ -133,18 +145,6 @@
       "teaser": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
       "url": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html",
       "image_title": "Vortragsfolie von Bianca Kastl auf dem 40C3 zur EUDI-Wallet"
-    },
-    {
-      "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
-      "teaser": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
-      "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html",
-      "image_title": "Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3."
-    },
-    {
-      "title": "40C3: Datenschutz könnte unter den Omnibus geraten",
-      "teaser": "Der bekannte österreichische Datenschutzaktivist Max Schrems warnt beim Chaos Communication Congress vor heimlichem Aushöhlen der Datenschutzrechte.",
-      "url": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html",
-      "image_title": "Ein junger Mann mit kurzen Haaren und Hoodie steht hinter einem Rednerpult aus Karton."
     },
     {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",

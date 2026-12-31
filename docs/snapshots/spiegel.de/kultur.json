@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:02+00:00",
+  "timestamp": "2026-12-31T19:10:31+00:00",
   "url": "https://www.spiegel.de/kultur/",
   "response": {
     "status": 200
@@ -37,6 +37,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Ende von Popkolumne »Abgehört« Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre",
+      "teaser": "Die Popkritik ist tot! Es lebe die Popkritik! Ein Vierteljahrhundert lang haben wir in unserer »Abgehört«-Kolumne den neuesten Pop rezensiert. Jetzt stellen wir das Format ein – und nehmen Abschied mit den besten Platten seit 2001. Von Andreas Borcholte",
+      "url": "https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8",
+      "image_title": "Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre - DER SPIEGEL / Roc-A-Fella Records; Island Def Jam Music Group; Geffen Records; AP",
+      "author": "Andreas Borcholte"
+    },
     {
       "title": "TV-Klassiker an Silvester Hier läuft heute »Dinner for One«",
       "teaser": "Für viele Menschen ist der beschwipste Sketch »Dinner for One« ein Muss zum Jahresende. Auch für Sie? Dann finden Sie hier alle Sendetermine am Silvestertag.",
@@ -153,12 +160,6 @@
       "teaser": "Knapp zehn Millionen Menschen sahen die Show mit Tom und Bill Kaulitz. Intendant Norbert Himmler will im kommenden Jahr möglicherweise nachlegen. Wer »Wetten, dass..?« dann moderieren soll, ist noch offen.",
       "url": "https://www.spiegel.de/kultur/tv/wetten-dass-fortsetzung-koennte-laut-zdf-intendant-norbert-himmler-schon-2027-kommen-a-30b51857-ed6e-4c60-a1db-f6df92ffe13f",
       "image_title": "Fortsetzung von »Wetten, dass..?« könnte schon 2027 kommen - Hendrik Schmidt / dpa"
-    },
-    {
-      "title": "Krimi-Vote Wie gefiel Ihnen der »Tatort«-Abschied von Adele Neuhauser und Harald Krassnitzer?",
-      "teaser": "Raus aus dem Ameisenirrsinn! Bei seinem letzten Einsatz konnte das Ermittlungsduo endlich mal verhindern, dass es Tote gibt. Ein verdienter würdevoller Abschied. Oder sind Sie anderer Meinung?",
-      "url": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-dann-sind-wir-helden-mit-fellner-und-eisner-a-a77182c7-d181-4d19-9278-1c91d62ccfae",
-      "image_title": "Wie gefiel Ihnen der »Tatort«-Abschied von Adele Neuhauser und Harald Krassnitzer? - Petro Domenigg / ORF"
     }
   ]
 }

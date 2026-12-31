@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:55+00:00",
+  "timestamp": "2026-12-31T19:10:25+00:00",
   "url": "https://www.welt.de/sport/",
   "response": {
     "status": 200
@@ -26,6 +26,22 @@
   ],
   "articles": [
     {
+      "title": "„Was unser Land zusammenhält“ – Philipp Lahm hält Vortrag auf CDU-Klausur",
+      "teaser": "Der Ex-Bayern-Profi spricht während des Treffens am 8. und 9. Januar in Osnabrück zu den CDU‑Spitzenpolitikern. Neben Philipp Lahm ist auch die frühere Parteichefin Annegret Kramp-Karrenbauer zu Gast.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b368b7ea11b8fcd318507fd/88a0ca51e3bfc4c22cdcb9196a1bda66-master/ci23x11-w200/dpa-com-261231-935-1840089-jpg",
+      "image_title": "Der frühere Fußballspieler Philipp Lahm",
+      "topic": "Fußballweltmeister"
+    },
+    {
+      "title": "„Weiß gar nicht, ob das echt ist“ – 20-jährige Deutsche springt sensationell auf das Podest",
+      "teaser": "Mit ihr hatte vor der Vierschanzentournee niemand gerechnet: Die 20 Jahre alte Anna-Fay Scharfenberg holt beim Silvester-Springen in Garmisch-Partenkirchen den ersten Podestplatz ihrer Karriere – und ist überglücklich.",
+      "url": "https://www.welt.de/sport/wintersport/",
+      "image_url": "https://images.welt.de/6b366faf5a25007e0a372c5d/923095e8b79b7a5e99d819cfbec9fbfd-master/ci23x11-w200/dpa-com-261231-936-184549-jpg",
+      "image_title": "Kann es kaum glauben: Anna-Fay Scharfenberg (M.) reagiert nach ihrem Sprung. Rechts neben ihr Selina Freitag",
+      "topic": "Vierschanzentournee"
+    },
+    {
       "title": "Von der Bezirksliga in die Bundesliga – der unfassbare Aufstieg des Ralf Kettemann",
       "teaser": "Die meisten Trainer der Fußball-Bundesliga waren zuvor erfolgreiche Coaches im Nachwuchs. Anders Ralf Kettemann. Der Karriereweg des Trainers des SC Paderborn ist erstaunlich. Er kann ihn selbst kaum fassen.",
       "url": "https://www.welt.de/sport/fussball/",
@@ -50,24 +66,6 @@
       "image_title": "Markus Aerdken auf seinem Motorroller in Kenia",
       "topic": "Fußball-Auswanderer",
       "author": "André Schmidt"
-    },
-    {
-      "title": "Hätte sich van Barneveld statt der Disney-Parade lieber mal dem Training gewidmet",
-      "teaser": "Raymond van Barneveld nutzt die Spielpause bei der Darts-WM für einen Ausflug ins Disneyland. Experten sehen Unheil heraufziehen – und haben damit recht. Warteschlangen und Parade scheinen einfach zu anstrengend gewesen zu sein.",
-      "url": "https://www.welt.de/sport/darts/article6b34d85ec30273e51803e193/darts-wm-haette-sich-van-barneveld-statt-der-disney-parade-lieber-mal-dem-training-gewidmet.html",
-      "image_url": "https://images.welt.de/6b34d85ec30273e51803e193/c611b995c270acd0782dfc2f40b82fc8/ci23x11-w200/dpa-com-261229-911-015668-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Darts-Legende",
-      "author": "Luca Wiecek"
-    },
-    {
-      "title": "Darts-Wahnsinn – Joyce siegt nach unglaublichem Comeback-Krimi",
-      "teaser": "Kurz vor Jahresende kam es bei der WM zu einem Darts-Krimi. Dave Chisnall legte im Duell mit Ryan Joyce eine dramatische Aufholjagd hin, die er am Ende allerdings nicht mit einem Sieg krönen konnte.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b35b5fc5a25007e0a372205/a7b233b5d025d150cda2144be4bbd3b3/ci23x11-w200/gyi-2312323502-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Weltmeisterschaft",
-      "author": "René Walther"
     },
     {
       "title": "Klarer Sieg für Draisaitl und die Oilers gegen Sturms Boston Bruins",
@@ -293,6 +291,24 @@
       "author": "Matthias Marburg"
     },
     {
+      "title": "Hätte sich van Barneveld statt der Disney-Parade lieber mal dem Training gewidmet",
+      "teaser": "Raymond van Barneveld nutzt die Spielpause bei der Darts-WM für einen Ausflug ins Disneyland. Experten sehen Unheil heraufziehen – und haben damit recht. Warteschlangen und Parade scheinen einfach zu anstrengend gewesen zu sein.",
+      "url": "https://www.welt.de/sport/darts/article6b34d85ec30273e51803e193/darts-wm-haette-sich-van-barneveld-statt-der-disney-parade-lieber-mal-dem-training-gewidmet.html",
+      "image_url": "https://images.welt.de/6b34d85ec30273e51803e193/c611b995c270acd0782dfc2f40b82fc8/ci23x11-w200/dpa-com-261229-911-015668-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Darts-Legende",
+      "author": "Luca Wiecek"
+    },
+    {
+      "title": "Darts-Wahnsinn – Joyce siegt nach unglaublichem Comeback-Krimi",
+      "teaser": "Kurz vor Jahresende kam es bei der WM zu einem Darts-Krimi. Dave Chisnall legte im Duell mit Ryan Joyce eine dramatische Aufholjagd hin, die er am Ende allerdings nicht mit einem Sieg krönen konnte.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b35b5fc5a25007e0a372205/a7b233b5d025d150cda2144be4bbd3b3/ci23x11-w200/gyi-2312323502-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Weltmeisterschaft",
+      "author": "René Walther"
+    },
+    {
       "title": "Eine Beerdigung und Sorgen um seinen Sohn – Ross Smiths schwere Stunden vor dem Sieg",
       "teaser": "Ross Smith kam in seinem Achtelfinale bei der Darts-WM gegen Stephen Bunting erst spät auf Touren. Nach dem Sieg klärt er über die Hintergründe auf, die ihm den Schlaf raubten.",
       "url": "https://www.welt.de/sport/darts/",
@@ -483,24 +499,6 @@
       "topic": "Vierschanzentournee"
     },
     {
-      "title": "ProSieben ernennt seine Stimme des Darts",
-      "teaser": "ProSieben wird ab dem kommenden Jahr die Darts-WM übertragen. Nun steht die erste Personalie fest. Der Sender verpflichtet den Kommentator von Sport1.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b32723da11b8fcd3184c327/ca6cb640ef3f3c0bc51d042924916ffe-master/ci23x11-w200/638647516-jpg",
-      "image_title": "Basti Schwele",
-      "topic": "WM im kommenden Jahr",
-      "author": "Steven Jörgensen"
-    },
-    {
-      "title": "„Von den Toten zurückgemeldet“ – Gurney schaltet den Vizeweltmeister aus",
-      "teaser": "Die nächste Überraschung bei der Darts-WM ist perfekt. Gian van Veen schied trotz komfortabler Führung aus. Für Martin Schindler zeichnet sich hingegen ein Viertelfinalkracher ab.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b32d2145a25007e0a36f093/ace8055f4d68612dfc6caedb95f35535/ci23x11-w200/gyi-2312055737-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Weltmeisterschaft",
-      "author": "René Walther"
-    },
-    {
       "title": "Fitness-Killer Feiertage – Um in Form zu bleiben, braucht es nicht viel",
       "teaser": "Muskeln und Ausdauer verschwinden nicht über Nacht. Aber ab wann? Und wie bleibe ich halbwegs fit über die Feiertage sowie im Urlaub? Ein Sportwissenschaftler gibt Antworten.",
       "url": "https://www.welt.de/sport/fitness/plus6b1e76bf8324fcf23b742c21/fitness-an-weihnachten-so-wenig-training-reicht-aus-um-ihre-muskeln-zu-erhalten.html",
@@ -671,6 +669,16 @@
       "author": "46 Sek"
     },
     {
+      "title": "ProSieben ernennt seine Stimme des Darts",
+      "url": "https://www.welt.de/sport/darts/article6b32723da11b8fcd3184c327/darts-wm-erste-personalie-fix-wer-die-wm-naechstes-jahr-auf-prosieben-kommentiert.html",
+      "topic": "WM im kommenden Jahr"
+    },
+    {
+      "title": "„Von den Toten zurückgemeldet“ – Gurney schaltet den Vizeweltmeister aus",
+      "url": "https://www.welt.de/sport/darts/article6b32d2145a25007e0a36f093/darts-wm-von-den-toten-zurueckgemeldet-gurney-schaltet-den-vizeweltmeister-aus.html",
+      "topic": "Weltmeisterschaft"
+    },
+    {
       "title": "Zwei Olympiasieger scheitern sensationell in der Qualifikation – alle Deutschen dabei",
       "url": "https://www.welt.de/sport/wintersport/article6b329fb35a25007e0a36eddd/vierschanzentournee-zwei-stars-scheitern-sensationell-in-der-qualifikation.html",
       "topic": "Vierschanzentournee"
@@ -811,14 +819,24 @@
       "topic": "Vierschnanzentournee"
     },
     {
-      "title": "Mehr als zehn verschiedene TV-Abos – das müssen Sportfans 2027 wissen",
-      "url": "https://www.welt.de/sport/article6b28ddc4d2f7b28c0d09f099/livesport-fans-muessen-2027-aus-ueber-10-anbietern-waehlen-eine-uebersicht.html",
-      "topic": "DAZN, Sky und Co."
+      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b368aed5a25007e0a372e26/skispringer-auch-in-garmisch-quali-deutlich-abgehaengt.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "„Fußball gehört uns allen“ – Linke fordert ein Bundesliga-Spiel pro Woche im Free-TV",
-      "url": "https://www.welt.de/sport/article6b309534a11b8fcd3184a227/fraktionschef-pellmann-fussball-gehoert-uns-allen-linke-fordert-ein-bundesliga-spiel-pro-woche-im-free-tv.html",
-      "topic": "Fraktionschef Pellmann"
+      "title": "Biathletin Grotian gibt vorzeitiges Saison-Aus bekannt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3681ca5a25007e0a372d98/biathletin-grotian-gibt-vorzeitiges-saison-aus-bekannt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Skisprung-Sensation: Scharfenberg wird Dritte und weint",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3671da5a25007e0a372c99/skisprung-sensation-scharfenberg-wird-dritte-und-weint.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Co-Trainer Petrovic übernimmt bei Zweitligist Fürth",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b364d86a11b8fcd3185042e/co-trainer-petrovic-uebernimmt-bei-zweitligist-fuerth.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Nationalspielerin Lea Schüller auf Leihbasis nach Frankfurt",
@@ -951,32 +969,20 @@
       "topic": "Newsticker"
     },
     {
-      "title": "NFL-Star Kelce droht nach Mittelfinger-Geste Geldstrafe",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b320afaa11b8fcd3184b66a/nfl-star-kelce-droht-nach-mittelfinger-geste-geldstrafe.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Zverev erspielt sich Halbfinal-Duell mit Djokovic",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b317fff5a25007e0a36d8f9/zverev-erspielt-sich-halbfinal-duell-mit-djokovic.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Historischer Neun-Darter: Schindler steht im WM-Achtelfinale",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3178065a25007e0a36d87f/historischer-neun-darter-schindler-steht-im-wm-achtelfinale.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "United verlässt Tabellenende - Jubiläums-Tor für Havertz",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3158daa11b8fcd3184ae29/united-verlaesst-tabellenende-jubilaeums-tor-fuer-havertz.html",
-      "topic": "Newsticker"
-    },
-    {
       "title": "Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister",
       "teaser": "Ex-Weltmeister Thomas Häßler rettet nach dem Tod des Vorbesitzers seine Stammkneipe in Berlin. Die Eröffnung war emotional. Der 60-Jährige will gelegentlich selbst am Zapfhahn stehen.",
       "url": "https://www.welt.de/sport/fussball/",
       "image_url": "https://images.welt.de/6b21ab01f68742fe093f0f54/0ea88cd28e2c5bff973c35f27609ab77-master/ci23x11-w200/dpa-com-261204-935-1785843-jpg",
       "image_title": "ARCHIV - 28.11.2026, Berlin: Thomas Häßler , Fußballweltmeister von 1990, steht vor seiner neuen Bar \"Ickes Rumpelkiste\". Häßler hat die Eckkneipe \"Rumpelkiste\" in Charlottenburg übernommen, nachdem der Besitzer gestorben war. (zu dpa: «Kneipe gerettet: Darum liebt «Icke» Häßler die «Rumpelkiste»») Foto: Christophe Gateau/dpa +++ dpa-Bildfunk +++",
       "topic": "Ex-Weltmeister"
+    },
+    {
+      "title": "„Fußball gehört uns allen“ – Linke fordert ein Bundesliga-Spiel pro Woche im Free-TV",
+      "teaser": "Fußballfans müssen immer mehr Geld bezahlen, um ihren Verein im Fernsehen verfolgen zu können. „Lebensfreude darf kein Luxus sein“, sagt die Linke. Und will einen Ausgleich zu Arbeit und Haushalt schaffen.",
+      "url": "https://www.welt.de/sport/",
+      "image_url": "https://images.welt.de/6b309534a11b8fcd3184a227/0bb799efd4be4dc084c5bc085a8f737d/ci23x11-w200/dpa-com-20090101-260317-911-016224-jpg",
+      "image_title": "Linke-Fraktionschef Sören Pellmann",
+      "topic": "Fraktionschef Pellmann"
     },
     {
       "title": "Ronaldos trauriges Karriereende in der Wüste",
@@ -986,6 +992,14 @@
       "image_title": "Seit Januar 2023 spielt Cristiano Ronaldo für Al-Nassr aus der saudischen Hauptstadt Riad. In der Tabelle liegt der Klub punktgleich mit ­Al-Hilal auf Platz zwei",
       "topic": "Alternder Superstar",
       "author": "Lukas Dombrowski"
+    },
+    {
+      "title": "Mehr als zehn verschiedene TV-Abos – das müssen Sportfans 2027 wissen",
+      "teaser": "Bundesliga, Champions League, Boxen, Basketball, Eishockey – es wird immer unübersichtlicher auf dem Pay-TV-Markt. Fans müssen 2027 aus über zehn Anbietern für Livesport wählen. Eine Übersicht.",
+      "url": "https://www.welt.de/sport/",
+      "image_url": "https://images.welt.de/6b28ddc4d2f7b28c0d09f099/23e7dcdc3cf829d7f259722a9840ad48-master/ci23x11-w200/dpa-com-261221-935-1822424-jpg",
+      "image_title": "Es wird unübersichtlich auf dem Abomarkt – auch für Sportfans hat der Tag nur 24 Stunden",
+      "topic": "DAZN, Sky und Co."
     },
     {
       "title": "Norwegischer Außenseiter sorgt für Sensation – Die Highlights der ersten Session an Tag 14 im Video",
@@ -1004,24 +1018,6 @@
       "image_title": "Rob McElhenney (l.) and Ryan Reynolds sind Besitzer des AFC Wrexham. Sie kauften den Klub in der fünften Liga, nun klopft er an die Tür zur Premier League",
       "topic": "Wrexham AFC",
       "author": "Oliver Müller"
-    },
-    {
-      "title": "Immer mehr Profis beschweren sich – Wind-Kritik bei der Darts-WM",
-      "teaser": "William O’Connor bemängelt nach seinem frühen Aus bei der Darts-WM die Bedingungen in der neuen Great Hall. Der Ire berichtet von Zugluft auf der Bühne. Er ist mit seiner Kritik nicht allein. Die PDC hat bereits reagiert.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b2692ba7609bcda37716de3/e7b1f87366de194d5142cda488d30c56/ci23x11-w200/dpa-com-261221-911-012760-jpg",
-      "image_title": "William O'Connor",
-      "topic": "Neue Spielstätte",
-      "author": "Luca Wiecek"
-    },
-    {
-      "title": "Drama vor Portugals Küste – Deutscher Surfprofi rettet Kollegen aus Riesenwelle",
-      "teaser": "Eine mehr als 20 Meter hohe Welle verschluckt Surfer Kalani Lattanzi vor Nazaré. Weltrekordhalter Sebastian Steudtner findet ihn im Weißwasser. Hier schildert der Deutsche die dramatische Rettung.",
-      "url": "https://www.welt.de/sport/",
-      "image_url": "https://images.welt.de/6b2afefa690a1123deaaa949/5e845ad5c5b8d17adc35dadca61b3fde-master/ci23x11-w200/bildschirmfoto-2026-12-23-um-09-08-26-png",
-      "image_title": "Steudtner blutend auf seinem Jetski. Hinter ihm sitzt Kalani Lattanzi kurz nach der Rettung Foto: Sebastian Steudtner; kalanilattanzi/Instagram",
-      "topic": "Sebastian Steudtner",
-      "author": "Kilian Gaffrey"
     }
   ]
 }

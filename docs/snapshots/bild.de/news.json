@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:42+00:00",
+  "timestamp": "2026-12-31T19:10:15+00:00",
   "url": "https://www.bild.de/news/startseite/news/news-16804530.bild.html",
   "response": {
     "status": 200
@@ -50,84 +50,145 @@
   ],
   "articles": [
     {
+      "title": "Versorgungsengpass an Berliner Tankstellen: Feuerwehr geht der Sprit aus",
+      "url": "https://www.bild.de/news/versorgungsengpass-an-berliner-tankstellen-feuerwehr-geht-der-sprit-aus-6b36a2265a25007e0a372f7d",
+      "image_url": "https://images.bild.de/6b36a2265a25007e0a372f7d/7b9f9902137e4995e6361e1090cb7366,178759a1?w=656",
+      "image_title": "Versorgungsengpass an Berliner Tankstellen: Feuerwehr geht der Sprit aus"
+    },
+    {
+      "title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer",
+      "url": "https://www.bild.de/news/ausland/unter-1-million-euro-keiner-will-dieses-riesige-schloss-am-meer-6b338c23a4f50cb842f6bd60",
+      "image_url": "https://images.bild.de/6b338c23a4f50cb842f6bd61/843b16f4ac952f71b78566a15bfcff0a,b6f59055?w=320",
+      "image_title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer"
+    },
+    {
+      "title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen",
+      "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/98ac6f97b3fdf214673b45b6d69a4276,c1b2647e?w=320",
+      "image_title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen"
+    },
+    {
+      "title": "4000 Polizisten in Berliner Silvestereinsatz: Regierender Bürgermeister will Retter schützen",
+      "url": "https://www.bild.de/news/inland/4000-polizisten-in-berliner-silvestereinsatz-regierender-buergermeister-will-retter-schuetzen-6b36a1e77dd7d28513a589f9"
+    },
+    {
+      "title": "GenZ regelt: Pali-Fahnen und AntiFa-Parolen: Linksextremer Pyro-Mob zieht durch Hamburg",
+      "url": "https://www.bild.de/news/genz-regelt-pali-fahnen-und-antifa-parolen-linksextremer-pyro-mob-zieht-durch-hamburg-6b369c495a25007e0a372f0c"
+    },
+    {
+      "title": "Seit Weihnachten in Polizei-Gewahrsam: Hamburger Terror-Verdächtiger (23) wohnt noch bei Mutti",
+      "url": "https://www.bild.de/regional/hamburg/hamburg-terror-verdaechtiger-23-wohnt-noch-bei-mutti-6b326e4ca11b8fcd3184c2c7"
+    },
+    {
+      "title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus",
+      "url": "https://www.bild.de/news/ausland/panik-im-strassburger-muenster-mann-loest-mit-allahu-akbar-rufen-grosseinsatz-aus-6b3697d01d7a486efc5e7326",
+      "image_url": "https://images.bild.de/6b3697d01d7a486efc5e7326/2cf40460b7f39b06cf2ced76f16f709d-landscape,e62d80f8?w=992",
+      "image_title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus"
+    },
+    {
+      "title": "Silvester in Berlin: BILD-Reporter in der Hauptstadt unterwegs",
+      "url": "https://www.bild.de/news/silvester-in-berlin-bild-reporter-in-der-hauptstadt-unterwegs-6b369d605a25007e0a372f29",
+      "image_url": "https://images.bild.de/6b369d605a25007e0a372f29/825ae24f9b456dc18cd5dbebc2ac4c9c-landscape,41dc9399?w=304",
+      "image_title": "Silvester in Berlin: BILD-Reporter in der Hauptstadt unterwegs"
+    },
+    {
+      "title": "Reporter zittert sich zur Zapfsäule: „Die Nerven liegen blank!“ BILD im Tank-Wahnsinn",
+      "url": "https://www.bild.de/news/reporter-zittert-sich-zur-zapfsaeule-die-nerven-liegen-blank-bild-im-tank-wahnsinn-6b364fb1ef53c0d3c695f407",
+      "image_url": "https://images.bild.de/6b364fb1ef53c0d3c695f407/de6072906191614a27fdf6ac53a9f586-landscape,ae108a55?w=304",
+      "image_title": "Reporter zittert sich zur Zapfsäule: „Die Nerven liegen blank!“ BILD im Tank-Wahnsinn"
+    },
+    {
+      "title": "BILD begleitet Münchner Spezialkräfte: Mit der Polizei durch die Silvesternacht!",
+      "url": "https://www.bild.de/news/bild-begleitet-muenchner-spezialkraefte-mit-der-polizei-durch-die-silvesternacht-6b3694d05a25007e0a372ebd",
+      "image_url": "https://images.bild.de/6b3694d05a25007e0a372ebd/0ff64ce5b3622fe262655ed2170b2cce-landscape,f027b5fe?w=304",
+      "image_title": "BILD begleitet Münchner Spezialkräfte: Mit der Polizei durch die Silvesternacht!"
+    },
+    {
+      "title": "Wasserwerfer und Hunderte Polizisten: Johannes Proft berichtet aus Leipzig",
+      "url": "https://www.bild.de/news/inland/wasserwerfer-und-hunderte-polizisten-johannes-proft-berichtet-aus-leipzig-6b36835fa11b8fcd31850759",
+      "image_url": "https://images.bild.de/6b36835fa11b8fcd31850759/3283ab9c02dcb1f974b4c839a5e42023-landscape,aa37c270?w=304",
+      "image_title": "Wasserwerfer und Hunderte Polizisten: Johannes Proft berichtet aus Leipzig"
+    },
+    {
+      "title": "Erpresser verwüstet Restaurant mit Beil: Schutzgeld-Schlägerei mitten in Berlin",
+      "url": "https://www.bild.de/regional/berlin/schutzgeld-schlaegerei-in-berlin-erpresser-verwuestete-imbiss-mit-beil-6b368671a11b8fcd31850799",
+      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/5d505688e3c7629d0c8a5035b08f8dbc,af9363aa?w=656",
+      "image_title": "Schutzgeld-Schlägerei in Berlin: Erpresser verwüstete Imbiss mit Beil"
+    },
+    {
+      "title": "13 Cent Unterschied!: Wir sind Glückspilz und Pechvogel von der Tanke",
+      "teaser": "Ansturm an der Tanke: BILD traf Glückspilze, die vor 12 Uhr Sprit bekamen – und Pechvögel.",
+      "url": "https://www.bild.de/regional/muenchen/angst-vor-teuer-sprit-wer-glueck-und-pech-hat-an-der-tankstelle-6b3643bca11b8fcd31850358",
+      "image_url": "https://images.bild.de/6b3643bca11b8fcd31850358/12cde1dfc23dce7c267be962d88f0463,7c693777?w=320",
+      "image_title": "Angst vor Teuer-Sprit: Wer Glück und Pech hat an der Tankstelle"
+    },
+    {
+      "title": "Worauf sich die Polizei heute einstellt: Die gefährlichsten Silvester-Brennpunkte",
+      "teaser": "Deutschland zwischen Feuerwerk und Krawall! Wo die Polizei Ausschreitungen befürchtet.",
+      "url": "https://www.bild.de/news/inland/polizei-erwartet-das-sind-die-gefaehrlichsten-silvester-brennpunkte-6b2a46bb66f4895ef19b8716",
+      "image_url": "https://images.bild.de/6b2a46bb66f4895ef19b8716/7279db9a53f017c90c572e178041dc13,e8777564?w=320",
+      "image_title": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte"
+    },
+    {
+      "title": "So viele Jobs fallen weg: Ladenbauer für Bäckereien nach Pleite verkauft",
+      "teaser": "Das Unternehmen für Bäckerei-Design wird übernommen. Doch nicht alle Mitarbeiter bleiben.",
+      "url": "https://www.bild.de/regional/nordrhein-westfalen/deutscher-ladenbauer-fuer-baeckereien-verkauft-so-viele-jobs-fallen-weg-6b34e0bb05caf6f0d9125a3f",
+      "image_url": "https://images.bild.de/6b34e0bb05caf6f0d9125a3f/fd568982f7695c74671a5740c9a5ab78,ce0f808c?w=320",
+      "image_title": "Deutscher Ladenbauer für Bäckereien verkauft: So viele Jobs fallen weg"
+    },
+    {
+      "title": "15 Deutsche verraten: Guten Vorsätze für 2026 – und was daraus wurde",
+      "teaser": "15 Menschen berichten von Erfolgen, Rückschlägen sowie ihren Plänen für 2027.",
+      "url": "https://www.bild.de/news/inland/15-deutsche-verraten-was-aus-unseren-guten-vorsaetzen-fuer-2026-wurde-6b300315a11b8fcd31849d59",
+      "image_url": "https://images.bild.de/6b300315a11b8fcd31849d59/61bfb3634b1bb8d7f582a74c0d83beaa,f514b8ce?w=320",
+      "image_title": "15 Deutsche verraten: Was aus unseren guten Vorsätzen für 2026 wurde"
+    },
+    {
+      "title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an",
+      "teaser": "Ein international tätiges Logistik-Unternehmen steckt in finanziellen Schwierigkeiten.",
+      "url": "https://www.bild.de/regional/bremen/230-mitarbeiter-betroffen-logistikfirma-meldet-insolvenz-an-6b362db9a11b8fcd318501f7",
+      "image_url": "https://images.bild.de/6b362db9a11b8fcd318501f7/2d9c2ad54d478e6e4ef670cc610a8627,174bb3f7?w=320",
+      "image_title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an"
+    },
+    {
+      "title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?",
+      "url": "https://www.bild.de/leben-wissen/reisen/luxus-chalet-in-den-dolomiten-wuerden-sie-hierfuer-16-000-euro-pro-nacht-zahlen-6b2f97fa68d0740077b89940",
+      "image_url": "https://images.bild.de/6b2f97fa68d0740077b89940/e6368409502e496758bef3bb983f419a,8c67f910?w=656",
+      "image_title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?"
+    },
+    {
       "title": "Lift-Chaos im Zillertal: Hunderte Skifahrer müssen zu Fuß auf den Berg",
+      "teaser": "Nach einem Lift-Ausfall in Mayrhofen liefen Wintersportler selbst bis zur Piste.",
       "url": "https://www.bild.de/news/ausland/lift-chaos-im-zillertal-hunderte-skifahrer-muessen-zu-fuss-auf-den-berg-6b362d8f5a25007e0a37282d",
-      "image_url": "https://images.bild.de/6b362d8f5a25007e0a37282d/4b1e8a32894b29dd5b7e3274e77fac92,e56158?w=656",
+      "image_url": "https://images.bild.de/6b362d8f5a25007e0a37282d/0116d60cc2b6901222d71c27506ae159-landscape,ddc1b4b5?w=320",
       "image_title": "Lift-Chaos im Zillertal: Hunderte Skifahrer müssen zu Fuß auf den Berg"
     },
     {
+      "title": "Gebührenschock ab 1. Januar 2027: Urlaubsinsel erhöht Touristensteuer um 567 Prozent",
+      "teaser": "Auf dieser Urlaubsinsel müssen Touristen jetzt deutlich tiefer in die Tasche greifen.",
+      "url": "https://www.bild.de/leben-wissen/reisen/beliebte-urlaubsinsel-erhoeht-touristensteuer-um-567-prozent-6b34d7bfc30273e51803e169",
+      "image_url": "https://images.bild.de/6b34d7bfc30273e51803e169/5a8389fd10bfeee7633f3d69c6faf491,f374adf9?w=320",
+      "image_title": "Beliebte Urlaubsinsel erhöht Touristensteuer um 567 Prozent"
+    },
+    {
       "title": "In der Schweiz: Katze wartet täglich 9 Stunden auf Frauchen",
+      "teaser": "Jeden Tag wartet eine Katze an einer Schweizer Bushaltestelle auf ihre Besitzerin.",
       "url": "https://www.bild.de/news/ausland/katze-cleo-wartet-taeglich-an-der-bushaltestelle-auf-ihr-frauchen-6b3611b25a25007e0a3725de",
-      "image_url": "https://images.bild.de/6b3611b25a25007e0a3725df/6149ec6a4a09cb004966ff9bb098913b,fd95aaf8?w=320",
+      "image_url": "https://images.bild.de/6b3611b25a25007e0a3725de/4352cb8e96b62906eb1e9a724dad390b,22f76944?w=320",
       "image_title": "Katze Cleo wartet täglich an der Bushaltestelle auf ihr Frauchen"
     },
     {
-      "title": "Pünktlich vor Ende der Preisbremse: Mit 1000-Liter-Kanister! Hier tankt jemand Rabatt auf Vorrat",
-      "url": "https://www.bild.de/news/inland/vor-ende-der-preisbremse-mit-1000-liter-kanister-hier-tankt-einer-auf-vorrat-6b35fd8ca11b8fcd3184fea1",
-      "image_url": "https://images.bild.de/6b35fd8ca11b8fcd3184fea2/2cf49f721ea2cfa761e5afcd2cc6e0b0,efdd048d?w=320",
-      "image_title": "Vor Ende der Preisbremse: Mit 1000-Liter-Kanister! Hier tankt einer auf Vorrat"
-    },
-    {
       "title": "Armee im Einsatz: Mehr als 60 Tote bei Lawinen-Unglück in Indien",
-      "url": "https://www.bild.de/news/ausland/lawine-in-indien-bis-zu-63-tote-befuerchtet-6b36146b5a25007e0a37261c"
+      "teaser": "Mindestens 28 Menschen starben, nachdem Schneemassen das Dorf Gurez verschüttet hatten.",
+      "url": "https://www.bild.de/news/ausland/lawine-in-indien-bis-zu-63-tote-befuerchtet-6b36146b5a25007e0a37261c",
+      "image_url": "https://images.bild.de/6b36146b5a25007e0a37261c/91295100f4286499a44fafe5411b1988-landscape,d50df647?w=320",
+      "image_title": "Lawine in Indien: Mehr als 60 Tote bestätigt"
     },
     {
-      "title": "Silvester 2026 im Live-Ticker: Pyro bremst Tram-Fahrer aus: „Habt ihr einen Dachschaden?“",
-      "url": "https://www.bild.de/news/inland/silvester-2026-tausende-boeller-aus-dem-kinderzimmer-verkauft-6b350c6da11b8fcd3184f2e5"
-    },
-    {
-      "title": "„Ihr habt doch einen Dachschaden“: Bahn durch Feuerwerk ausgebremst",
-      "url": "https://www.bild.de/news/inland/ihr-habt-doch-einen-dachschaden-bahn-durch-feuerwerk-ausgebremst-6b3626dea11b8fcd31850157"
-    },
-    {
-      "title": "Mindestens 28 Tote in Indien: Lawinen begraben ganzes Dorf",
-      "url": "https://www.bild.de/news/lawinen-in-indien-dorf-unter-schnee-mindestens-28-tote-6b362c1ea11b8fcd318501bf",
-      "image_url": "https://images.bild.de/6b362c1ea11b8fcd318501c0/7b21155beaf3e76f3c49505f7254ff5a,d56e0865?w=992",
-      "image_title": "Lawinen in Indien: Dorf unter Schnee, mindestens 28 Tote"
-    },
-    {
-      "title": "Todespanik! Überlebende schildern die Horror-Sekunden: „Mein Rücken brannte, ich krabbelte die Treppe hoch“",
-      "url": "https://www.bild.de/news/ausland/sie-fuerchteten-selbst-eine-katastrophe-whatsapp-chats-entlarven-die-todesbar-betreiber-6b3275f4d4ca574e749cc72d",
-      "image_url": "https://images.bild.de/6b3275f4d4ca574e749cc72d/97d4eb18167b9e4abdf8d0452ac819a6-landscape,79ec60e0?w=304",
-      "image_title": "Todespanik! Überlebende schildern die Horror-Sekunden: „Mein Rücken brannte, ich krabbelte die Treppe hoch“"
-    },
-    {
-      "title": "Neue Zeugenaussagen im Fall Rebecca: „Zeugin sah Verdächtigen mit einem anderen Mann“",
-      "url": "https://www.bild.de/news/inland/fall-rebecca-reusch-neue-zeugin-und-ein-raetselhafter-zweiter-mann-6b23b121551c32674851ec1b",
-      "image_url": "https://images.bild.de/6b23b121551c32674851ec1b/9774cafb8a14de216eb720d8cc321fe9-landscape,1d3b57b?w=304",
-      "image_title": "Fall Rebecca Reusch: Neue Zeugin und ein rätselhafter zweiter Mann"
-    },
-    {
-      "title": "Illegale Aktion beim Schiefen Turm von Pisa: Dieser Sprung könnte ihn 10.000 Euro kosten",
-      "url": "https://www.bild.de/news/schiefer-turm-von-pisa-base-jumper-springt-aus-dem-siebten-stock-6b3600e95a25007e0a37248f",
-      "image_url": "https://images.bild.de/6b3600e95a25007e0a37248f/b15b5cd028b1be3f5f4ea796fed52b5f-landscape,e61398e1?w=304",
-      "image_title": "Schiefer Turm von Pisa: Base-Jumper springt aus dem siebten Stock"
-    },
-    {
-      "title": "True-Crime-Podcast „IM EINSATZ“: Fall Rebecca: Die bisher unbekannte Zeugin",
-      "url": "https://www.bild.de/news/inland/podcast-im-einsatz-die-unbekannte-zeugin-im-fall-rebecca-6b23b086551c32674851ec05",
-      "image_url": "https://images.bild.de/6b23b086551c32674851ec05/6363a4a67d194bdf53d334d7efe94aaa-landscape,e76dbb42?w=304",
-      "image_title": "Podcast „IM EINSATZ“: Die unbekannte Zeugin im Fall Rebecca"
-    },
-    {
-      "title": "True-Crime-Podcast „IM EINSATZ“: Fall Rebecca: Neue Zeugin, neue Hoffnung?",
-      "url": "https://www.bild.de/news/inland/rebecca-reusch-zeugin-will-verdaechtigen-mit-begleiter-gesehen-haben-6b23eb3d2864999b0c26a9f9",
-      "image_url": "https://images.bild.de/6b23eb3d2864999b0c26a9f9/de35b1d42cf8458d7d81dd93e1ce9dbe,b8937fbe?w=656",
-      "image_title": "Rebecca Reusch: Zeugin will Verdächtigen mit Begleiter gesehen haben"
-    },
-    {
-      "title": "Ziehung am Mittwoch, 30. Dezember 2026: Haben Sie den Lotto-Jackpot geknackt?",
-      "teaser": "Die Lottozahlen und Quoten der Ziehung am Mittwoch, dem 30.12.2026, finden Sie hier.",
-      "url": "https://www.bild.de/news/inland/lottozahlen-am-mittwoch-die-gewinnzahlen-und-quoten-vom-30-12-2026-6b349deaa11b8fcd3184e6b1",
-      "image_url": "https://images.bild.de/6b349deaa11b8fcd3184e6b1/a5614ec2be62ea609e8514262a90f12b-landscape,1978c8b?w=320",
-      "image_title": "Lottozahlen am Mittwoch: Die Gewinnzahlen und Quoten vom 30.12.2026"
-    },
-    {
-      "title": "Hauseinsturz in Leverkusen: Wie Hund Finn in den Trümmern nach Menschen suchte",
-      "teaser": "Rettungshunde suchten in den Trümmern nach Menschen und Haustieren.",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/hauseinsturz-in-leverkusen-wie-hund-finn-in-den-truemmern-nach-menschen-suchte-6b355c38a11b8fcd3184f957",
-      "image_url": "https://images.bild.de/6b355c38a11b8fcd3184f957/6a3dfe6a324837a6ac2717ec84c3efaa-landscape,51d1755f?w=320",
-      "image_title": "Hauseinsturz in Leverkusen: Wie Hund Finn in den Trümmern nach Menschen suchte"
+      "title": "Ein Jahr nach dem Silvester-Inferno: Unsere Liebe hat das Feuer von Crans-Montana überlebt",
+      "url": "https://www.bild.de/news/ausland/crans-montana-ihre-liebe-ueberlebte-das-feuer-6b2b7ebdb3e1bcbc3e3e7c9e",
+      "image_url": "https://images.bild.de/6b2b7ebdb3e1bcbc3e3e7c9f/a247c61a7a2a564e1bcfaa7b32b1ac3d,f8cfb09e?w=656",
+      "image_title": "Crans-Montana: Ihre Liebe überlebte das Feuer"
     },
     {
       "title": "Mafia-Banden drohen via WhatsApp: „Wer nicht zahlt, fliegt in die Luft“",
@@ -137,57 +198,10 @@
       "image_title": "Schutzgeld-Erpressung in Berlin: Neue Mafia-Drohungen gegen Geschäftsleute"
     },
     {
-      "title": "Abschied nach 25 Jahren: Susanne Holst hört bei der „Tagesschau“ auf",
-      "teaser": "Nach 25 Jahren verabschiedet sich die 65-Jährige aus den ARD-Nachrichten.",
-      "url": "https://www.bild.de/news/inland/abschied-nach-25-jahren-susanne-holst-hoert-bei-der-tagesschau-auf-6b35ed025a25007e0a3723ad",
-      "image_url": "https://images.bild.de/6b35ed025a25007e0a3723ad/a717e79218cabbec5b9d4cacd9563213,77af5deb?w=320",
-      "image_title": "Abschied nach 25 Jahren! Susanne Holst hört bei der „Tagesschau“ auf"
-    },
-    {
-      "title": "Feuerwerk bei Wind und Regen: So gefährlich könnte die Silvesternacht werden",
-      "teaser": "Wetter in Deutschland: Lesen Sie hier, wo es heute windig und nass wird. Sogar Schnee ist möglich.",
-      "url": "https://www.bild.de/news/wetter/feuerwerk-bei-wind-und-regen-so-gefaehrlich-koennte-die-silvesternacht-werden-6b34dea5a11b8fcd3184ecba",
-      "image_url": "https://images.bild.de/6b34dea5a11b8fcd3184ecba/b77dba73b4d9cc4683e11c18fe638e23,d8b6b88a?w=320",
-      "image_title": "Feuerwerk bei Wind und Regen: So gefährlich könnte die Silvesternacht werden"
-    },
-    {
-      "title": "Ein Jahr nach dem Silvester-Inferno: Unsere Liebe hat das Feuer von Crans-Montana überlebt",
-      "url": "https://www.bild.de/news/ausland/crans-montana-ihre-liebe-ueberlebte-das-feuer-6b2b7ebdb3e1bcbc3e3e7c9e",
-      "image_url": "https://images.bild.de/6b2b7ebdb3e1bcbc3e3e7c9f/a247c61a7a2a564e1bcfaa7b32b1ac3d,f8cfb09e?w=656",
-      "image_title": "Crans-Montana: Ihre Liebe überlebte das Feuer"
-    },
-    {
-      "title": "Kult-Werbung: „Marlboro Man“ Peter Walker ist tot",
-      "teaser": "Als eines der ersten Gesichter der Marlboro-Werbung wurde Peter Walker (†99) bekannt.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/marlboro-werbegesicht-peter-walker-stirbt-mit-99-jahren-6b35f2c1a11b8fcd3184fdf3",
-      "image_url": "https://images.bild.de/6b35f2c1a11b8fcd3184fdf3/2d8813ae3a318b349f286f7675c7545c,36cbfc2?w=320",
-      "image_title": "Marlboro-Werbegesicht Peter Walker stirbt mit 99 Jahren"
-    },
-    {
-      "title": "Horror-Nacht in der Türkei: Reisebus stürzt in Schlucht! 23 Tote, 25 Verletzte",
-      "teaser": "Bei Erzurum starben 23 Menschen, weitere 25 erlitten Verletzungen.",
-      "url": "https://www.bild.de/news/ausland/tuerkei-reisebus-stuerzt-in-schlucht-23-tote-25-verletzte-6b35f72f5a25007e0a372424",
-      "image_url": "https://images.bild.de/6b35f72f5a25007e0a372424/be3dc87e2fb17107fc7309616f2f3c01-landscape,bdd30548?w=320",
-      "image_title": "Türkei: Reisebus stürzt in Schlucht! 23 Tote, 25 Verletzte"
-    },
-    {
-      "title": "Sterbeurkunde enthüllt neue Details: Clint Eastwoods Asche kommt zu seinem Finanzberater",
-      "teaser": "Schon einen Tag nach seinem Tod wurde Eastwood eingeäschert.",
-      "url": "https://www.bild.de/news/ausland/clint-eastwood-96-hier-soll-seine-asche-bleiben-6b355de699258707017bb433",
-      "image_url": "https://images.bild.de/6b355de699258707017bb433/b5882f5c7d6be1da670cccc0d8bca817-landscape,5b5e568d?w=320",
-      "image_title": "Clint Eastwood (96): Hier soll seine Asche bleiben"
-    },
-    {
-      "title": "Hotels bitten um Hilfe: Urlauber sollen Wasser sparen, damit sie Ski fahren können!",
-      "teaser": "Das Wasser wird für die Beschneiung eines der berühmtesten Skirennen der Welt benötigt.",
-      "url": "https://www.bild.de/news/ausland/bekannter-ski-ort-ruft-urlauber-zum-wassersparen-auf-6b338db45a25007e0a36fa7c",
-      "image_url": "https://images.bild.de/6b338db45a25007e0a36fa7c/c2b55852a7e347c488d015818d6825bb-landscape,b356d926?w=320",
-      "image_title": "Bekannter Ski-Ort ruft Urlauber zum Wassersparen auf"
-    },
-    {
-      "title": "Er war schon abgeschoben: Deutschlands gefährlichster Supermarkt-Räuber kam mit gefälschtem Pass zurück",
+      "title": "Er war schon abgeschoben: Serienräuber kam mit gefälschtem Pass zurück",
+      "teaser": "Wegen 7 Überfällen bekam der Türke 10 Jahre Haft, danach machte er noch schlimmer weiter.",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/71-ueberfaelle-abgeschobener-serienraeuber-kam-mit-gefaelschtem-pass-zurueck-6b2a1628369371d2290f1427",
-      "image_url": "https://images.bild.de/6b2a1628369371d2290f1428/8c6f0c2c73847b369fb5f9b591149f40,4bc6b6ab?w=656",
+      "image_url": "https://images.bild.de/6b2a1628369371d2290f1427/760e2a675c1375080af0add41787f26e,73e85b71?w=320",
       "image_title": "71 Überfälle: Abgeschobener Serienräuber kam mit gefälschtem Pass zurück"
     },
     {
@@ -210,20 +224,6 @@
       "url": "https://www.bild.de/regional/nordrhein-westfalen/leverkusen-explosion-koennte-tat-aus-rache-gewesen-sein-6b33c5006f599241500ff0cc",
       "image_url": "https://images.bild.de/6b33c5006f599241500ff0cc/8aa5300e8ba6b3a7454a0981f4901816-landscape,a972a9fc?w=320",
       "image_title": "Leverkusen: Explosion könnte Tat aus Rache gewesen sein"
-    },
-    {
-      "title": "Hauseinsturz in Leverkusen: Ein Knall, 99 Sekunden Stille, dann die Explosion",
-      "teaser": "Was die erste kleine Detonation verursacht hat, ist für die Ermittler weiterhin unklar.",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/leverkusen-ein-knall-99-sekunden-und-dann-die-explosion-6b32d686fb395f515b000bcb",
-      "image_url": "https://images.bild.de/6b32d686fb395f515b000bcb/d43ec98133dc36492f5f2a38b55b1316,18bea0b5?w=320",
-      "image_title": "Leverkusen: Ein Knall, 99 Sekunden und dann die Explosion"
-    },
-    {
-      "title": "Hunderte Fans bei Rap-Konzerten beraubt: Protz-Fotos ließen Goldketten-Bande auffliegen",
-      "teaser": "Eine Bande klaute Goldketten u. a. bei Konzerten von Kendrick Lamar und Travis Scott.",
-      "url": "https://www.bild.de/regional/muenchen/rap-fans-beklaut-protz-fotos-liessen-goldketten-diebe-auffliegen-6b18272d6ed2cca5f41789d2",
-      "image_url": "https://images.bild.de/6b18272d6ed2cca5f41789d2/13ec736df9496709998c0db9dc610bfa,26c39eb0?w=320",
-      "image_title": "Rap-Fans beklaut: Protz-Fotos ließen Goldketten-Diebe auffliegen"
     },
     {
       "title": "25 rätselhafte Signale entdeckt!: Funken uns Aliens aus dem All an?",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:59+00:00",
+  "timestamp": "2026-12-31T19:10:29+00:00",
   "url": "https://www.spiegel.de/wirtschaft/",
   "response": {
     "status": 200
@@ -38,6 +38,18 @@
   ],
   "articles": [
     {
+      "title": "Charkiw Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+      "teaser": "Die Waffenruhe zum Jahreswechsel zwischen Angreifer Russland und der Ukraine hat weitgehend gehalten. Doch ein mutmaßlicher Verstoß endete besonders tragisch.",
+      "url": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c",
+      "image_title": "Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet - Dmytro Smolienko / Ukrinform / IMAGO"
+    },
+    {
+      "title": "Zollverordnung Donald Trump treibt die Kupferpreise nach oben",
+      "teaser": "Der US-Präsident hatte lange offengelassen, ob er seine Zolldrohung für Kupfer wahr macht. Nun kündigt er ab 1. Januar 15 Prozent an.",
+      "url": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec",
+      "image_title": "Donald Trump treibt die Kupferpreise nach oben - Jacquelyn Martin / AP"
+    },
+    {
       "title": "Folgen der verschleppten Steuerreform Die Bundesregierung beschert uns den Januar-Blues",
       "teaser": "Im neuen Jahr steigen die Sozialbeiträge teils heftig – aber die Entlastung bei der Steuer lässt auf sich warten: Vom Brutto bleibt teils viel weniger Netto als geplant. In unseren Tabellen erfahren Sie, was das für Sie bedeutet. Von Florian Diekmann",
       "url": "https://www.spiegel.de/wirtschaft/service/steuerreform-verschleppt-die-bundesregierung-beschert-uns-den-januar-blues-a-6bebc6f4-28a9-4c8c-8793-20a2162cc643",
@@ -45,10 +57,10 @@
       "author": "Florian Diekmann"
     },
     {
-      "title": "Konflikt mit Peking Trump unterzeichnet Gesetz für Verbot chinesischer Autos auf dem US-Markt",
-      "teaser": "Die Vereinigten Staaten wollen Fahrzeuge aus China vom US-Markt verbannen. US-Präsident Trump hat ein entsprechendes Gesetz nun abgesegnet. Peking reagiert empört und zitiert amerikanische Hersteller zum Gespräch.",
+      "title": "Konflikt mit Peking Trump unterzeichnet Gesetz für Importverbot chinesischer Autos",
+      "teaser": "Die Vereinigten Staaten wollen Fahrzeuge aus China vom US-Markt verbannen. US-Präsident Trump hat ein Gesetz abgesegnet, das Importe der Fahrzeuge verbietet. Peking reagiert empört und zitiert amerikanische Hersteller zum Gespräch.",
       "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db",
-      "image_title": "Trump unterzeichnet Gesetz für Verbot chinesischer Autos auf dem US-Markt - Alex Brandon / AP"
+      "image_title": "Trump unterzeichnet Gesetz für Importverbot chinesischer Autos - Mike Blake / REUTERS"
     },
     {
       "title": "Rüstungs-Start-up Uforce »Wir wollen die militärische Erfahrung der Ukraine mit der industriellen Stärke Deutschlands verbinden«",
@@ -150,18 +162,6 @@
       "teaser": "Das Handelsbilanzdefizit mit China hat sich binnen zehn Jahren fast verdoppelt. Der chinesische Exportrekord ist allerdings nicht nur ein Zeichen der Stärke.",
       "url": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899",
       "image_title": "Deutschlands Handelsbilanz mit China erreicht 2026 ein Rekorddefizit - Cheng Xin / Getty Images"
-    },
-    {
-      "title": "Trotz hoher Zinsen Wohnungen und Häuser sind überwiegend günstiger",
-      "teaser": "Höhere Zinsen machen die Finanzierung von Eigentumswohnungen teurer. In den Metropolen und im Osten sind sie trotzdem erschwinglicher als vor einem Jahr.",
-      "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a",
-      "image_title": "Wohnungen und Häuser sind überwiegend günstiger - Hauke-Christian Dittrich / dpa"
-    },
-    {
-      "title": "Reform des Gesundheitswesens Ärztechef warnt vor Terminknappheiten",
-      "teaser": "Ab Januar greift die Reform, die ausufernde Kosten im Gesundheitswesen begrenzen soll. Patienten dürften sie bei der Terminsuche zu spüren bekommen. KBV-Chef Gassen sieht das aber nicht als Drohung.",
-      "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a",
-      "image_title": "Ärztechef warnt vor Terminknappheiten - Lars Berg / IMAGO"
     }
   ]
 }

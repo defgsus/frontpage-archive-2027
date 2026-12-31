@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:56+00:00",
+  "timestamp": "2026-12-31T19:10:26+00:00",
   "url": "https://web.de/magazine/sport/",
   "response": {
     "status": 200
@@ -38,28 +38,52 @@
   ],
   "articles": [
     {
-      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück",
-      "url": "https://web.de/magazine/sport/fussball/2-liga/dynamo-profi-blickt-hirnblutung-besonderen-meilenstein-zurueck-43102294",
-      "topic": "\"Der größte Sieg\"",
-      "image_url": "https://i0.web.de/image/296/43102296,pd=1,f=responsive169-w950/lars-buenning.jpg"
+      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-skispringer-garmisch-quali-deutlich-abgehaengt-43102810",
+      "topic": "Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/814/43102814,pd=1,f=responsive169-w950/vierschanzentournee-garmisch-partenkirchen.jpg"
     },
     {
-      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
-      "url": "https://web.de/magazine/sport/wintersport/biathlon/deutscher-biathlet-eroeffnet-hotel-heim-weltcup-ausgebucht-43101680",
-      "topic": "Abseits der Loipe",
-      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
+      "title": "Scharfenberg sorgt für riesige Skisprung-Überraschung",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-scharfenberg-sorgt-skisprung-ueberraschung-43102672",
+      "topic": "Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/674/43102674,pd=3,f=responsive169-w450/scharfenberg-vierschanzentournee.jpg"
     },
     {
-      "title": "FIA-Präsident kritisiert Millionengehälter der Formel-1-Stars",
-      "url": "https://web.de/magazine/sport/formel-1/fia-praesident-kritisiert-millionengehaelter-formel-1-stars-43101488",
-      "topic": "Droht eine Gehaltsobergrenze?",
-      "image_url": "https://i0.web.de/image/490/43101490,pd=1,f=responsive169-w450/mohammed-ben-sulayem-kimi-antonelli.jpg"
+      "title": "Biathletin Grotian gibt vorzeitiges Saison-Aus bekannt",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/biathletin-grotian-vorzeitiges-saison-43102756",
+      "topic": "\"Funktionelle Auffälligkeiten\"",
+      "image_url": "https://i0.web.de/image/758/43102758,pd=2,f=responsive169-w450/selina-grotian.jpg"
     },
     {
-      "title": "Nationalspielerin Lea Schüller auf Leihbasis nach Frankfurt",
-      "url": "https://web.de/magazine/sport/fussball/nationalspielerin-lea-schueller-leihbasis-frankfurt-43102384",
+      "title": "Supertalent JJ Gabriel wechselt von England nach Spanien",
+      "url": "https://web.de/magazine/sport/fussball/international/supertalent-jj-gabriel-wechselt-england-spanien-43102846",
       "topic": "Fußball",
-      "image_url": "https://i0.web.de/image/386/43102386,pd=1,f=responsive169-w450/lea-schueller.jpg"
+      "image_url": "https://i0.web.de/image/848/43102848,pd=1,f=responsive169-w450/jj-gabriel.jpg"
+    },
+    {
+      "title": "Farke verlängert Vertrag bei Leeds United langfristig",
+      "url": "https://web.de/magazine/sport/fussball/international/farke-verlaengert-vertrag-leeds-united-langfristig-43102642",
+      "topic": "Fußball",
+      "image_url": "https://i0.web.de/image/644/43102644,pd=1,f=responsive169-w450/daniel-farke.jpg"
+    },
+    {
+      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
+      "topic": "Kolumne 1,35 Millionen Strafe",
+      "image_url": "https://i0.web.de/image/098/43100098,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Co-Trainer Petrovic übernimmt bei Zweitligist Fürth",
+      "url": "https://web.de/magazine/sport/fussball/2-liga/co-trainer-petrovic-uebernimmt-zweitligist-fuerth-43102448",
+      "topic": "Fußball",
+      "image_url": "https://i0.web.de/image/450/43102450,pd=1,f=responsive169-w450/aleksandro-petrovic.jpg"
+    },
+    {
+      "title": "Mainzer Hollerbach zieht sich erneut Achillessehnenriss zu",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/mainzer-hollerbach-achillessehnenriss-43102444",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/446/43102446,pd=1,f=responsive169-w450/benedict-hollerbach.jpg"
     },
     {
       "title": "RB-Star Baumgartner verkündet: \"Unsere Familie wächst\"",
@@ -68,22 +92,10 @@
       "image_url": "https://i0.web.de/image/088/43102088,pd=1,f=responsive169-w450/christoph-baumgartner.jpg"
     },
     {
-      "title": "Havertz baut mit Arsenal Vorsprung aus – Wirtz glänzt",
-      "url": "https://web.de/magazine/sport/fussball/international/havertz-baut-arsenal-vorsprung-wirtz-glaenzt-43101200",
-      "topic": "Fußball",
-      "image_url": "https://i0.web.de/image/202/43101202,pd=1,f=responsive169-w450/fc-fulham-fc-arsenal.jpg"
-    },
-    {
       "title": "FC Bayern kämpft mit Millionen um Olise",
       "url": "https://web.de/magazine/sport/videos/fussball/bundesliga/fc-bayern/fc-bayern-kaempft-millionen-olise-43100656",
       "topic": "Video Droht ein Wechsel?",
       "image_url": "https://i0.web.de/image/658/43100658,pd=1,f=responsive169-w450/bayern-kaempft-millionen-olise.jpg"
-    },
-    {
-      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
-      "topic": "Kolumne 1,35 Millionen Strafe",
-      "image_url": "https://i0.web.de/image/098/43100098,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Statt BVB beinahe Juventus: Götze verrät Details zu geplatztem Wechsel",
@@ -102,18 +114,6 @@
       "url": "https://web.de/magazine/sport/fussball/bundesliga/rb-leipzig-ultimatum-raum-baku-43095328",
       "topic": "Bundesliga",
       "image_url": "https://i0.web.de/image/330/43095330,pd=1,f=responsive169-w450/david-raum-ridle-baku.jpg"
-    },
-    {
-      "title": "Bundesliga-Torhüter Dahmen heiratet in Weihnachtspause",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/bundesliga-torhueter-dahmen-heiratet-weihnachtspause-43095238",
-      "topic": "Bundesliga",
-      "image_url": "https://i0.web.de/image/240/43095240,pd=1,f=responsive169-w450/finn-dahmen.jpg"
-    },
-    {
-      "title": "\"Highlight\": Matthäus hebt Zverev bei Jahresrückblick hervor",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/highlight-matthaeus-hebt-zverev-jahresrueckblick-hervor-43095084",
-      "topic": "Bundesliga",
-      "image_url": "https://i0.web.de/image/086/43095086,pd=1,f=responsive169-w450/lothar-matthaeus.jpg"
     },
     {
       "title": "Was dieser Sieg ganz deutlich zeigt",
@@ -176,10 +176,22 @@
       "image_url": "https://i0.web.de/image/300/43082300,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "Sven Hannawald findet klare Worte zu historisch schlechtem Tournee-Auftakt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/debakel-vierschanzentournee-hannawalds-worte-historisch-schlechtem-auftakt-43102398",
+      "topic": "Saison der DSV-Adler",
+      "image_url": "https://i0.web.de/image/434/43102434,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Hettich-Walz verzichtet auf Weltcup-Start in Pokljuka",
       "url": "https://web.de/magazine/sport/wintersport/hettich-walz-verzichtet-weltcup-start-pokljuka-43102356",
       "topic": "Wintersport",
       "image_url": "https://i0.web.de/image/358/43102358,pd=1,f=responsive169-w450/janina-hettich-walz.jpg"
+    },
+    {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/deutscher-biathlet-eroeffnet-hotel-heim-weltcup-ausgebucht-43101680",
+      "topic": "Abseits der Loipe",
+      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
@@ -192,18 +204,6 @@
       "url": "https://web.de/magazine/sport/wintersport/skispringen/sturz-oberstdorf-norweger-reist-tournee-43101080",
       "topic": "Skispringen",
       "image_url": "https://i0.web.de/image/082/43101082,pd=1,f=responsive169-w450/vierschanzentournee-oberstdorf.jpg"
-    },
-    {
-      "title": "Biathlon-Event auf Schalke: Deutsche Teams verpassen Sieg",
-      "url": "https://web.de/magazine/sport/wintersport/biathlon-event-schalke-deutsche-teams-verpassen-sieg-43101066",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/068/43101068,pd=1,f=responsive169-w450/biathlon-schalke.jpg"
-    },
-    {
-      "title": "Carl wappnete sich mit Mentaltrainer für Comeback-Kritik",
-      "url": "https://web.de/magazine/sport/wintersport/carl-wappnete-mentaltrainer-comeback-kritik-43101016",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/018/43101018,pd=1,f=responsive169-w450/victoria-carl.jpg"
     },
     {
       "title": "Erfolgsjahr endet enttäuschend: Zverevs heikle 0:10-Bilanz",
@@ -242,6 +242,12 @@
       "image_url": "https://i0.web.de/image/680/43090680,pd=3,f=responsive169-w450/tennis-atp-tour.jpg"
     },
     {
+      "title": "FIA-Präsident kritisiert Millionengehälter der Formel-1-Stars",
+      "url": "https://web.de/magazine/sport/formel-1/fia-praesident-kritisiert-millionengehaelter-formel-1-stars-43101488",
+      "topic": "Droht eine Gehaltsobergrenze?",
+      "image_url": "https://i0.web.de/image/490/43101490,pd=1,f=responsive169-w450/mohammed-ben-sulayem-kimi-antonelli.jpg"
+    },
+    {
       "title": "Formel 1 in Afrika: Ruandas Traum vom Wachstum",
       "url": "https://web.de/magazine/sport/formel-1/formel-1-afrika-ruandas-traum-wachstum-43094872",
       "topic": "Formel 1",
@@ -264,12 +270,6 @@
       "url": "https://web.de/magazine/sport/formel-1/michael-schumachers-frueherer-gelber-bugatti-versteigert-43085586",
       "topic": "Formel 1",
       "image_url": "https://i0.web.de/image/588/43085588,pd=1,f=responsive169-w450/schumachers-frueherer-bugatti-sportwagen-versteige.jpg"
-    },
-    {
-      "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt",
-      "url": "https://web.de/magazine/sport/formel-1/pedro-cueto-trotz-amputation-formel-1-traeumt-43081856",
-      "topic": "Formel 1",
-      "image_url": "https://i0.web.de/image/858/43081858,pd=1,f=responsive169-w450/pedro-cueto.jpg"
     },
     {
       "title": "Todesfall in Japan: Darf so ein Sport olympisch werden?",

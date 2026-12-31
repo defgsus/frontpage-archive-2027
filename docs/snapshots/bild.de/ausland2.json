@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:06+00:00",
+  "timestamp": "2026-12-31T19:10:33+00:00",
   "url": "https://www.bild.de/politik/ausland/politik-ausland/home-15683414.bild.html",
   "response": {
     "status": 200
@@ -50,40 +50,82 @@
   ],
   "articles": [
     {
-      "title": "Epstein-Skandal: Ex-Präsident Clinton wehrt sich gegen neuen Vorwurf",
+      "title": "Großeinsatz der Polizei in Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/grosseinsatz-der-polizei-in-strassburg-panik-in-kirche-nach-allahu-akbar-rufen-6b368a4fa11b8fcd318507de",
+      "image_url": "https://images.bild.de/6b368a4fa11b8fcd318507de/450cbe89a6005928b9e37e22e936a39f,5a7664ab?w=656",
+      "image_title": "Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen"
+    },
+    {
+      "title": "700 Ukrainer zurück aus Russen-Gefangenschaft: Ein Jahr des Leids endet in Freiheit",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/700-ukrainer-zurueck-aus-russen-gefangenschaft-ein-jahr-des-leids-endet-in-freiheit-6b36539ea11b8fcd31850495",
+      "image_url": "https://images.bild.de/6b36539ea11b8fcd31850496/41267962936ab59805b08a38f23934b7,74ddfd3e?w=320",
+      "image_title": "700 Ukrainer zurück aus Russen-Gefangenschaft: Ein Jahr des Leids endet in Freiheit"
+    },
+    {
+      "title": "Kongress nicht informiert: Wird der Kuba-Angriff für Trump zur Falle?",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
+      "image_url": "https://images.bild.de/6b33d84da11b8fcd3184de34/ef9d3fa60abf070c3f57d6ee27c3d710,d7133dd4?w=320",
+      "image_title": "Kongress nicht informiert: Wird der Kuba-Angriff für Trump zur Falle?"
+    },
+    {
+      "title": "Tausende Tote, Kokain-Boom: EU sagt Drogen-Kartellen für 2027 den Kampf an",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/eu-kommissar-brunner-jagd-auf-drogenbosse-ueber-grenzen-hinweg-6b36202a5a25007e0a372719",
+      "image_url": "https://images.bild.de/6b36202a5a25007e0a372719/c52595fb6d6415c457ff1422d818fe11,b1ec2fb1?w=320",
+      "image_title": "EU-Kommissar Brunner: Jagd auf Drogenbosse über Grenzen hinweg"
+    },
+    {
+      "title": "Premier Magyar bricht Urlaub ab: Brutaler Mord an Mädchen (†9) schockt Ungarn",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/brutaler-mord-an-roma-maedchen-9-schockt-ungarn-premier-magyar-bricht-urlaub-ab-6b3648ebd56e026981ee8b2e",
+      "image_url": "https://images.bild.de/6b3648ebd56e026981ee8b30/d5270dea7da861b1ad885ba62b046e34,d96e3d6c?w=320",
+      "image_title": "Brutaler Mord an Roma-Mädchen (†9) schockt Ungarn: Premier Magyar bricht Urlaub ab"
+    },
+    {
+      "title": "Neues Gesetz: Trump sperrt China-Autos aus!",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-sperrt-chinesische-autos-bis-mindestens-2042-aus-6b3653cea11b8fcd318504a1",
+      "image_url": "https://images.bild.de/6b3653cea11b8fcd318504a2/57ec118297a3f58999d4a7fa4f8d953d,6c0f9d5d?w=656",
+      "image_title": "Trump sperrt chinesische Autos bis mindestens 2042 aus"
+    },
+    {
+      "title": "Epstein-Skandal: Bill Clinton wehrt sich gegen neuen Vorwurf",
+      "teaser": "Eine Frau beschuldigt den früheren US-Präsidenten des Missbrauchs; er weist das zurück.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/epstein-skandal-ex-praesident-bill-clinton-wehrt-sich-gegen-neuen-vorwurf-6b35c749a11b8fcd3184fce0",
-      "image_url": "https://images.bild.de/6b35c749a11b8fcd3184fce1/1c2abc8e8936149405b2aad74380a12d,a5e61778?w=656",
+      "image_url": "https://images.bild.de/6b35c749a11b8fcd3184fce0/4971e7ff99a0a004036a9315dde3c5dc,8b1741?w=320",
       "image_title": "Epstein-Skandal: Ex-Präsident Bill Clinton wehrt sich gegen neuen Vorwurf"
     },
     {
       "title": "Russland will die Exklave verstärken: 4000 Soldaten mehr! Putin rüstet in Kaliningrad auf",
+      "teaser": "Russland plant, bis zu 4000 weitere Militärangehörige in Kaliningrad zu stationieren.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kaliningrad-laut-nato-general-plant-putin-bis-zu-4000-soldaten-mehr-6b35f94ea11b8fcd3184fe68",
-      "image_url": "https://images.bild.de/6b35f94ea11b8fcd3184fe6a/f13d7102df59fed9c6bd8d77e5addc3d,d6db86dc?w=320",
+      "image_url": "https://images.bild.de/6b35f94ea11b8fcd3184fe68/5576b189739c414027e10fe2d4194ce2,fcb1a751?w=320",
       "image_title": "Kaliningrad: Laut Nato-General plant Putin bis zu 4000 Soldaten mehr"
     },
     {
       "title": "Kuba-Experte behauptet: Wollte Trump Raúl Castro festnehmen?",
+      "teaser": "Experte sieht US-Angriff als Versuch zum Regimewechsel und warnt vor Eskalation.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kuba-experte-behauptet-donald-trump-erwog-festnahme-von-raul-castro-6b352c25a11b8fcd3184f640",
-      "image_url": "https://images.bild.de/6b352c25a11b8fcd3184f641/763829712bc2e0f97c091cc8621b97fd,89258c93?w=320",
+      "image_url": "https://images.bild.de/6b352c25a11b8fcd3184f640/7258936cdadce9bb64ff0ab73c587036-landscape,d3f5e20?w=320",
       "image_title": "Kuba-Experte behauptet: Trump wollte Raúl Castro festnehmen"
     },
     {
       "title": "La Isla Ernesto Thälmann: Was wurde aus der Insel, die Castro der DDR schenkte?",
+      "teaser": "Die DDR erhielt einst ein Karibik-Eiland; doch das Geschenk war nur symbolisch.",
       "url": "https://www.bild.de/politik/inland/isla-thaelmann-warum-die-ddr-nie-eine-karibikinsel-besass-6b3232cec4219ced89dc7728",
-      "image_url": "https://images.bild.de/6b3232cec4219ced89dc7729/00228fa984e24dc99dc6f3b4fab8f594,f3589d28?w=320",
+      "image_url": "https://images.bild.de/6b3232cec4219ced89dc7728/bb9bacb20336c261c4f73fa4e3d6d31d-landscape,9ef5097f?w=320",
       "image_title": "Isla Thälmann: Warum die DDR nie eine Karibikinsel besaß"
     },
     {
       "title": "Brüssel schickt Steuergeld nach Havanna: EU stützt Kubas Regime mit 200 Millionen Euro",
+      "teaser": "Für Havanna sind europäische Zuschüsse vorgesehen, auch für militärnahe Einrichtungen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/eu-gelder-fuer-kuba-millionen-trotz-us-druck-6b355a4aa11b8fcd3184f938",
-      "image_url": "https://images.bild.de/6b355a4aa11b8fcd3184f939/ff7233bf3936e29483dd773dfb9ea039,3cbe5151?w=320",
+      "image_url": "https://images.bild.de/6b355a4aa11b8fcd3184f938/0f2309a6c807d04b05372b96fe49bc1e-landscape,4f4acec7?w=320",
       "image_title": "EU-Gelder für Kuba: Millionen trotz US-Druck"
     },
     {
-      "title": "Trumps Rechtfertigung: Kuba-Angriff: Was belegen diese Fotos wirklich?",
+      "title": "Trumps Rechtfertigung: Kuba-Angriff: Was sagen diese Beweise wirklich aus?",
+      "teaser": "Trumps Angriff auf Kuba: Was die Drohnen-Fotos der USA wirklich beweisen",
       "url": "https://www.bild.de/politik/ausland-und-internationales/trumps-rechtfertigung-kuba-angriff-was-sagen-diese-beweise-wirklich-aus-6b34d4345a25007e0a371104",
-      "image_url": "https://images.bild.de/6b34d4345a25007e0a371104/ef4d9d616c3bad5c37a890e17834457a,d6efce4a?w=656",
-      "image_title": "Trumps Rechtfertigung: Kuba-Angriff: Was belegen diese Fotos wirklich?"
+      "image_url": "https://images.bild.de/6b34d4345a25007e0a371104/e0a2846b56380ddda81613a87d8b0995-landscape,61ce3980?w=320",
+      "image_title": "Trumps Rechtfertigung: Kuba-Angriff: Was sagen diese Beweise wirklich aus?"
     },
     {
       "title": "„Größte Herausforderung“ aller Zeiten: Microsofts KI-Chef prophezeit, was KI 2027 ändern wird",
@@ -175,48 +217,6 @@
       "url": "https://www.bild.de/politik/ausland-und-internationales/ihr-buero-musste-weichen-trumps-ballsaal-sorgt-fuer-aerger-mit-melania-6b33eabd5cb2b33fceb1683d",
       "image_url": "https://images.bild.de/6b33eabd5cb2b33fceb1683d/2bfc3a32cd2ab3b53d9a24da629ff25f,3a663a1c?w=320",
       "image_title": "Ihr Büro musste weichen: Trumps Ballsaal sorgt für Ärger mit Melania"
-    },
-    {
-      "title": "Elon Musk, Mark Zuckerberg, Sam Altman: Tech-Giganten müssen zu KI vor US-Kongress aussagen",
-      "teaser": "Fünf Tech-Giganten wie Musk und Zuckerberg werden zu KI befragt.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/musk-zuckerberg-altman-amodei-pichai-tech-giganten-muessen-zu-ki-vor-kongress-aussagen-6b33e6372e7f6136c9ba83cc",
-      "image_url": "https://images.bild.de/6b33e6372e7f6136c9ba83cc/a6285afa22be3d0849c1a2bcb964f6b1-landscape,584198e9?w=320",
-      "image_title": "Musk, Zuckerberg, Altman, Amodei, Pichai: Tech-Giganten müssen zu KI vor Kongress aussagen"
-    },
-    {
-      "title": "Tusk warnt vor Nato-Spaltung: Polen geht nach Drohnen-Absturz auf Putin los",
-      "teaser": "Polens Regierungschef Tusk wirft Moskau vor, die Nato gezielt zu spalten.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/tusk-warnt-vor-spaltung-der-nato-polen-geht-nach-absturz-einer-kampfdrohne-auf-putin-los-6b33cd535a25007e0a3702a9",
-      "image_url": "https://images.bild.de/6b33cd535a25007e0a3702a9/59fe519b25b919cf3989d0ac4170705f-landscape,d98a69f9?w=320",
-      "image_title": "Tusk warnt vor Spaltung der Nato: Polen geht nach Absturz einer Kampfdrohne auf Putin los"
-    },
-    {
-      "title": "Satellitenfoto aus Havanna: So sieht Trumps „Präzisionsschlag“ aus",
-      "teaser": "US-Angriff auf Kuba: Satellitenbilder zeigen die Schäden",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/us-angriff-auf-havanna-satellitenbilder-zeigen-zerstoerte-lagerhallen-6b3381655a25007e0a36f857",
-      "image_url": "https://images.bild.de/6b3381655a25007e0a36f857/0971ff6972f2c8cd836866e1698e8e49-landscape,6191d7cd?w=320",
-      "image_title": "US-Angriff auf Havanna: Satellitenbilder zeigen zerstörte Lagerhallen"
-    },
-    {
-      "title": "Minen, Kakteen und Schrott-Jets: Nicht mal eine Stunde, dann würde Kubas Militär fallen",
-      "teaser": "Eine Invasion könnte wegen rund einer Million Milizionären riskant werden.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/usa-greifen-kuba-an-so-ungleich-ist-das-militaerische-kraefteverhaeltnis-6b3379eea4f50cb842f6ba8e",
-      "image_url": "https://images.bild.de/6b3379eea4f50cb842f6ba8e/16279107e0ede9170286cae76cb39712,11e1dbba?w=320",
-      "image_title": "USA greifen Kuba an: So ungleich ist das militärische Kräfteverhältnis"
-    },
-    {
-      "title": "Putin bombardiert weiter: Sechs Tote! Selenskyj warnt vor nächster Raketenwelle",
-      "teaser": "Russische Angriffe töten in der Ukraine mehrere Menschen; Selenskyj warnt vor 70 Raketen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-krieg-sechs-tote-bei-russischen-luftangriffen-6b339a2f0da46a4fa150ed27",
-      "image_url": "https://images.bild.de/6b339a2f0da46a4fa150ed27/35c5e1cad9da6a5de5a2a08a1aa9c80f-landscape,2a7abe25?w=320",
-      "image_title": "Ukraine-Krieg: Sechs Tote bei russischen Luftangriffen"
-    },
-    {
-      "title": "Waffen sind primitiv und veraltet: Trumps Begründung für Kuba-Angriff wackelt",
-      "teaser": "US-Demokraten sehen in Geheimdienstinfos keine unmittelbare Gefahr durch Drohnen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/kuba-begruendung-fuer-angriffe-wackelt-6b32c7ffa11b8fcd3184ca9d",
-      "image_url": "https://images.bild.de/6b32c7ffa11b8fcd3184ca9d/16a311ef2e0ac64d8e566717716a6efe,59b6b884?w=320",
-      "image_title": "Kuba: Begründung für Angriffe wackelt"
     },
     {
       "title": "Waltz rechtfertigt Kuba-Angriff: „Trump tat nur seine Pflicht“",

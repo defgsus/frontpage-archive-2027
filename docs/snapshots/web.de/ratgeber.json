@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:54+00:00",
+  "timestamp": "2026-12-31T19:10:24+00:00",
   "url": "https://web.de/magazine/ratgeber/",
   "response": {
     "status": 200
@@ -39,7 +39,7 @@
   "articles": [
     {
       "title": "Diese Änderungen treten ab Januar in Kraft",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-treten-januar-kraft-43042990",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-43042990",
       "topic": "Wichtig für Verbraucher",
       "image_url": "https://i0.web.de/image/438/43045438,pd=2,f=responsive169-w950.jpg"
     },
@@ -86,6 +86,12 @@
       "image_url": "https://i0.web.de/image/298/43099298,pd=1,f=responsive169-w450/haelt-kapseln-hand.jpg"
     },
     {
+      "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?",
+      "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/unterscheidet-prosecco-sekt-champagner-co-43093140",
+      "topic": "Video Es gibt deutliche Unterschiede",
+      "image_url": "https://i0.web.de/image/142/43093142,pd=1,f=responsive169-w450/vorproduktion-unterscheidet-prosecco-sekt-champagn.jpg"
+    },
+    {
       "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
       "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
       "topic": "Haben Sie es gewusst?",
@@ -114,12 +120,6 @@
       "url": "https://web.de/magazine/ratgeber/essen-trinken/oeko-test-ewigkeitschemikalien-geprueften-weizenprodukten-43098498",
       "topic": "Worauf man achten kann",
       "image_url": "https://i0.web.de/image/318/43099318,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Gourmet oder alles mixen: Welcher Reste-Kochtyp sind Sie?",
-      "url": "https://web.de/magazine/ratgeber/essen-trinken/gourmet-mixen-reste-kochtyp-43094362",
-      "topic": "Essen & Trinken",
-      "image_url": "https://i0.web.de/image/364/43094364,pd=1,f=responsive169-w450/kontrolliert-haltbarkeit-lebensmitteln.jpg"
     },
     {
       "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
@@ -153,7 +153,7 @@
     },
     {
       "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-werfen-entsorgst-richtig-41910716",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
       "topic": "Recycling",
       "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w450/kronkorken.jpg"
     },
@@ -188,28 +188,28 @@
       "image_url": "https://i0.web.de/image/686/43087686,pd=1,f=responsive169-w450.jpg"
     },
     {
+      "title": "Mercedes 240 D 3.0 und Audi 100 5E als Pioniere: Warum musste es ein 5-Zylinder-Motor sein?",
+      "url": "https://web.de/magazine/auto/mercedes-240-d-30-audi-100-5e-pioniere-5-zylinder-motor-43102718",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/720/43102720,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Opel Corsa A GSi im Fahrbericht: Hier hat der Fahrer noch alle Hände voll zu tun",
+      "url": "https://web.de/magazine/auto/opel-corsa-a-gsi-fahrbericht-fahrer-haende-voll-43102714",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/716/43102716,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "30 Jahre Mercedes SLK 230 Kompressor: Ein Roadster zwischen Fürstenhof und Paparazzi",
+      "url": "https://web.de/magazine/auto/30-jahre-mercedes-slk-230-kompressor-roadster-fuerstenhof-paparazzi-43102544",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/546/43102546,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Toyota, Mazda und VW im Garantie-Ratgeber: Wer hilft, wenn der Neuwagen Mängel hat?",
       "url": "https://web.de/magazine/auto/toyota-mazda-vw-garantie-ratgeber-hilft-neuwagen-maengel-43102368",
       "topic": "auto motor und sport",
       "image_url": "https://i0.web.de/image/370/43102370,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Die auto motor und sport Bestenliste 2026: Das waren die 7 besten Autos im ams-Test",
-      "url": "https://web.de/magazine/auto/auto-motor-sport-bestenliste-2026-7-besten-autos-ams-test-43102120",
-      "topic": "auto motor und sport",
-      "image_url": "https://i0.web.de/image/122/43102122,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "ZF vom Soden-Getriebe zum High Revolution Drive: Wie viel Zukunft steckt im Zahnrad?",
-      "url": "https://web.de/magazine/auto/zf-soden-getriebe-high-revolution-drive-zukunft-steckt-zahnrad-43102116",
-      "topic": "auto motor und sport",
-      "image_url": "https://i0.web.de/image/118/43102118,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Winterpause? Von wegen! : Mit diesen 13 Tricks kommen Mountainbiker fit durch den Winter",
-      "url": "https://web.de/magazine/auto/winterpause-13-tricks-mountainbiker-fit-winter-43101846",
-      "topic": "Bike-X",
-      "image_url": "https://i0.web.de/image/848/43101848,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Mehr Ruhe, weniger Stress: So wird der Vorsatz Wirklichkeit",
@@ -273,7 +273,7 @@
     },
     {
       "title": "So empfängst du den neuen Fernsehsender Sat.2",
-      "url": "https://web.de/magazine/digital/sat2-empfaengst-fernsehsender-43099690",
+      "url": "https://web.de/magazine/digital/empfaengst-free-tv-sender-sat2-43099690",
       "topic": "Satellit, Kabel, Internet",
       "image_url": "https://i0.web.de/image/764/43099764,pd=3,f=responsive169-w450/paar-sitzt-sofa-zeigt-fernbedienung-fernseher.jpg"
     },
@@ -302,16 +302,22 @@
       "image_url": "https://i0.web.de/image/026/43101026,pd=1,f=responsive169-w450/app-snapchat.jpg"
     },
     {
-      "title": "Vannon PopTop Roamer (USA): Vier Fahrräder, vier Schlafplätze, alle glücklich?",
-      "url": "https://web.de/magazine/reise/vannon-poptop-roamer-usa-fahrraeder-schlafplaetze-gluecklich-43102320",
+      "title": "Camping-Ratgeber für die Saison 2027: 5 gute Vorsätze für mehr Sicherheit und Komfort",
+      "url": "https://web.de/magazine/reise/camping-ratgeber-saison-2027-5-vorsaetze-sicherheit-komfort-43102818",
       "topic": "Promobil",
-      "image_url": "https://i0.web.de/image/322/43102322,pd=1,f=responsive169-w450.jpg"
+      "image_url": "https://i0.web.de/image/820/43102820,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Diese Orte feiern Silvester zuerst und zuletzt",
       "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
       "topic": "Video Neues Jahr",
       "image_url": "https://i0.web.de/image/866/43098866,pd=1,f=responsive169-w450/orte-feiern-silvester.jpg"
+    },
+    {
+      "title": "Vannon PopTop Roamer (USA): Vier Fahrräder, vier Schlafplätze, alle glücklich?",
+      "url": "https://web.de/magazine/reise/vannon-poptop-roamer-usa-fahrraeder-schlafplaetze-gluecklich-43102320",
+      "topic": "Promobil",
+      "image_url": "https://i0.web.de/image/322/43102322,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Pikachu und Panoramablick: Schienenspaß auf Japanisch",
@@ -324,12 +330,6 @@
       "url": "https://web.de/magazine/reise/angesagtesten-reiseziele-2027-13-camping-trends-jahr-43101820",
       "topic": "Promobil",
       "image_url": "https://i0.web.de/image/822/43101822,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "So ungewöhnlich begrüßen verschiedene Länder der Welt das neue Jahr",
-      "url": "https://web.de/magazine/reise/ungewoehnlich-begruessen-verschiedene-laender-welt-jahr-43101782",
-      "topic": "Urlaub & Reise",
-      "image_url": "https://i0.web.de/image/784/43101784,pd=1,f=responsive169-w450/welt-begruessen-menschen-jahr-aussergewoehnlichen-.jpg"
     },
     {
       "title": "So schützt du ängstliche Haustiere vor Stress bei Feuerwerk",
@@ -428,6 +428,12 @@
       "image_url": "https://i0.web.de/image/876/43031876,pd=7,f=responsive169-w450.jpg"
     },
     {
+      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
+      "topic": "Kolumne 1,35 Millionen Strafe",
+      "image_url": "https://i0.web.de/image/098/43100098,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Diese Änderungen bringen dir 2027 bares Geld zurück",
       "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-2027-bares-geld-zurueck-43095730",
       "topic": "Kolumne Finanztipps",
@@ -456,12 +462,6 @@
       "url": "https://web.de/magazine/gesundheit/organspendeausweis-patientenverfuegung-besten-startest-43061856",
       "topic": "Kolumne Drei praktische Tipps",
       "image_url": "https://i0.web.de/image/122/43062122,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Wir lernen Uli Hoeneß neu kennen",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/ard-doku-lernen-uli-hoeness-kennen-43057520",
-      "topic": "Kolumne ARD-Doku",
-      "image_url": "https://i0.web.de/image/194/43059194,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

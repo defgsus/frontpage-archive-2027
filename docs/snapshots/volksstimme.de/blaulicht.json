@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:49+00:00",
+  "timestamp": "2026-12-31T19:10:22+00:00",
   "url": "https://www.volksstimme.de/blaulicht",
   "response": {
     "status": 200
@@ -43,6 +43,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Fahrradunfall in Magdeburg endet auf Intensivstation",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/fahrradunfall-in-magdeburg-endet-auf-intensivstation-4382228",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/96d14ddf-9c69-4a67-98d1-21f181659140.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "In der Magdeburger Innenstadt gab es einen schweren Fahrradunfall.",
+      "topic": "Sturz in den Innenstadt"
+    },
     {
       "title": "Autofahrt endet in Burg: Ohne Kennzeichen und Versicherung erwischt",
       "url": "https://www.volksstimme.de/blaulicht/burg/autofahrt-endet-in-burg-ohne-kennzeichen-und-versicherung-erwischt-4382169",
@@ -104,13 +111,6 @@
       "url": "https://www.volksstimme.de/blaulicht/magdeburg/dreister-coup-in-magdeburg-diebe-erbeuten-traktor-im-wert-von-mehreren-zehntausend-euro-4380795",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/2335b245-8fea-4894-832b-d8aa68d7775e.jpeg?rect=0%2C183%2C3514%2C1977&width=100",
       "image_title": "Nach dem Diebstahl eines Kompakttraktors nahe der Lübecker Straße ermittelt die Magdeburger Kriminalpolizei."
-    },
-    {
-      "title": "Illegales Autorennen in Magdeburg: Polizei beendet wilde Raserei",
-      "url": "https://www.volksstimme.de/blaulicht/magdeburg/illegales-autorennen-in-magdeburg-polizei-beendet-wilde-raserei-4380788",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/399ed7fc-f656-4b4a-8190-461b65ff23ce.jpeg?rect=0%2C205%2C4000%2C2250&width=100",
-      "image_title": "Die Polizei beendete in der Magdeburger Innenstadt ein mutmaßliches Autorennen.",
-      "topic": "Verfolgungsjagd in der Nacht"
     },
     {
       "title": "Mehrere Keller in Burg aufgebrochen: Diebe machen Beute in Mehrfamilienhaus",
@@ -288,6 +288,13 @@
       "topic": "Polizeieinsatz in Einkaufszentrum"
     },
     {
+      "title": "Illegales Autorennen in Magdeburg: Polizei beendet wilde Raserei",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/illegales-autorennen-in-magdeburg-polizei-beendet-wilde-raserei-4380788",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/399ed7fc-f656-4b4a-8190-461b65ff23ce.jpeg?rect=0%2C205%2C4000%2C2250&width=100",
+      "image_title": "Die Polizei beendete in der Magdeburger Innenstadt ein mutmaßliches Autorennen.",
+      "topic": "Verfolgungsjagd in der Nacht"
+    },
+    {
       "title": "600 Euro Geldstrafe nicht bezahlt: Mann muss in Magdeburg in Haft",
       "url": "https://www.volksstimme.de/blaulicht/magdeburg/600-euro-geldstrafe-nicht-bezahlt-mann-muss-in-magdeburg-in-haft-4380225",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/599bc0fb-0136-4bf5-a5f5-084040d6cefd.jpeg?rect=0%2C120%2C1280%2C720&width=100",
@@ -314,13 +321,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/1e61a1f8-03a1-439b-9607-0563ce4dde79.jpeg?rect=0%2C171%2C4000%2C2251&width=100",
       "image_title": "In Magdeburg sind mehrere Menschen mit einem Laserpointer geblendet worden.",
       "topic": "Strafverfahren eingeleitet"
-    },
-    {
-      "title": "Kurioser Raub in Magdeburg: Unbekannter bedroht Mann und fordert seinen Gürtel",
-      "url": "https://www.volksstimme.de/blaulicht/magdeburg/kurioser-raub-in-magdeburg-unbekannter-bedroht-mann-und-fordert-seinen-gurtel-4378968",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/62b5703b-a802-43e9-be84-913c2ccb0f56.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Die Polizei ermittelt in Magdeburg wegen einer räuberischen Erpressung.",
-      "topic": "Polizei ermittelt"
     },
     {
       "title": "Eigentliche Verkehrskontrolle in Hötensleben eskaliert: Eltern gehen auf Polizisten los",

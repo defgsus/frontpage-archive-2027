@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:12+00:00",
+  "timestamp": "2026-12-31T19:10:37+00:00",
   "url": "https://www.bild.de/lifestyle/startseite/lifestyle/lifestyle-15478526.bild.html",
   "response": {
     "status": 200
@@ -50,21 +50,25 @@
   ],
   "articles": [
     {
-      "title": "„Goethe? Ist das der mit der Faust?“: Was soll nur aus dir werden, mein Kind?",
-      "url": "https://www.bild.de/leben-wissen/erwartungen-an-kinder-warum-eltern-ihre-traeume-loslassen-sollten-6b17d8b1cdffd8080a37504d",
-      "image_url": "https://images.bild.de/6b17d8b1cdffd8080a37504d/61dd0bcf77c712c8e917d2a75780fc36,7b8ee89d?w=656",
-      "image_title": "Erwartungen an Kinder: Warum Eltern ihre Träume loslassen sollten"
+      "title": "5 Regeln für einen starken Body: „Ich baute erst mit 40 sichtbar Muskeln auf – so schaffen Sie es auch“",
+      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-muskelaufbau-das-sind-meine-wichtigsten-regeln-6a268db08d84dbd8a4ed8b7d",
+      "image_url": "https://images.bild.de/6a268db08d84dbd8a4ed8b7e/b5eedeacd712e8920c2a83b49ca653c5,a9845c86?w=656",
+      "image_title": "Muskelaufbau: Das sind meine 5 wichtigsten Regeln"
     },
     {
       "title": "Silvester 2026: Welches Land feiert zuerst Neujahr 2027?",
-      "url": "https://www.bild.de/leben-wissen/lifestyle/silvester-2026-ein-komplett-unbekanntes-land-feiert-als-erstes-2027-kennen-sie-es-677282865d60421cc7503095",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/waehrend-deutschland-wartet-hier-wird-silvester-schon-seit-11-uhr-gefeiert-677282865d60421cc7503095",
       "image_url": "https://images.bild.de/677282865d60421cc7503095/f7d8b522187f7d54981d0766c7cd4219,aa37225e?w=320",
-      "image_title": "Silvester 2026: Ein komplett unbekanntes Land feiert als Erstes 2027 – kennen Sie es?"
+      "image_title": "Während Deutschland wartet: Hier wird Silvester schon seit 11 Uhr gefeiert"
     },
     {
       "title": "Smartphone ins Klo geplumpst: So können Sie Ihr Handy (vielleicht) noch retten",
       "url": "https://hey.bild.de/x/handy-nass-was-tun-e35104a4",
       "image_url": "https://images.bild.de/689d91c80872952345bf738a/fbceeea2dc3f2f0a6d26362093fd9052,d70277f2?w=320"
+    },
+    {
+      "title": "„Goethe? Ist das der mit der Faust?“: Was soll nur aus dir werden, mein Kind?",
+      "url": "https://www.bild.de/leben-wissen/erwartungen-an-kinder-warum-eltern-ihre-traeume-loslassen-sollten-6b17d8b1cdffd8080a37504d"
     },
     {
       "title": "Das große Geld-Horoskop: Für diese Sternzeichen klingelt 2027 die Kasse",
@@ -73,10 +77,6 @@
     {
       "title": "Das große Gesundheits-Horoskop: Für wen 2027 zum absoluten Power-Jahr wird",
       "url": "https://www.bild.de/leben-wissen/lifestyle/gesundheitshoroskop-2027-wann-ihr-sternzeichen-erholung-braucht-6acf9b8b8793815072940b36"
-    },
-    {
-      "title": "Ausgepackt, enttäuscht, ausgestellt: Hier landen die hässlichsten Weihnachtsgeschenke",
-      "url": "https://www.bild.de/news/ausland/ausgepackt-enttaeuscht-ausgestellt-hier-landen-die-haesslichsten-weihnachtsgeschenke-6b338d7d5d6457bfe9640c98"
     },
     {
       "title": "Rentenexperte klärt auf:: Soll ich meinen Riester-Vertrag behalten oder wechseln?",
@@ -253,17 +253,24 @@
       "image_title": "Dino statt da Vinci: Dinosaurier sind das neue Statussymbol"
     },
     {
-      "title": "An Silvester: Warum Sie nach dem Feuerwerk die Fenster zulassen sollten",
-      "url": "https://www.bild.de/leben-wissen/wohnen-living/fenster-oeffnen-an-silvester-wann-ist-lueften-wieder-moeglich-6b2a9da425b94238ad838e35",
-      "image_url": "https://images.bild.de/6b2a9da425b94238ad838e35/489299be1fee5cdbcde9cb2350e66eb4-square,c59a19bd?w=656",
-      "image_title": "Fenster öffnen an Silvester: Wann ist Lüften wieder möglich?"
+      "title": "Kurz vor Silvester: Zwei Strom-Anbieter kündigen Kunden über Nacht",
+      "url": "https://www.bild.de/leben-wissen/sparfochs/so-dreist-war-zuletzt-kein-versorger-zwei-stromanbieter-lassen-kunden-zu-silvester-sitzen-6b35036dc30273e51803e7e8",
+      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e9/40856949570ba64ff1b212228d8da328,3e2ee61c?w=656",
+      "image_title": "So dreist war zuletzt kein Versorger: Zwei Stromanbieter lassen Kunden zu Silvester sitzen"
     },
     {
-      "title": "Kurz vor Silvester: Zwei Strom-Anbieter kündigen 200.000 Kunden über Nacht",
-      "teaser": "Plan-B Net Zero stellt kurzfristig die Belieferung von bis zu 200.000 Haushalten ein.",
-      "url": "https://www.bild.de/leben-wissen/sparfochs/so-dreist-war-zuletzt-kein-versorger-zwei-stromanbieter-lassen-kunden-zu-silvester-sitzen-6b35036dc30273e51803e7e8",
-      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e8/6642293ded0b84d0f80e246ba9207166-landscape,b8d7254e?w=320",
-      "image_title": "So dreist war zuletzt kein Versorger: Zwei Stromanbieter lassen Kunden zu Silvester sitzen"
+      "title": "Feuerwerk an Silvester: Darf ich Raketen vom Balkon starten?",
+      "teaser": "Silvesterfeuerwerk kann Nachbarn gefährden; ein grundsätzliches Verbot gibt es nicht.",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/darf-ich-raketen-vom-balkon-starten-6b33ac8b5a25007e0a36fed8",
+      "image_url": "https://images.bild.de/6b33ac8b5a25007e0a36fed8/26077d597a99da7e93fe70d3f8558dd0-landscape,9e43a233?w=320",
+      "image_title": "Darf ich Raketen vom Balkon starten?"
+    },
+    {
+      "title": "An Silvester: Warum Sie nach dem Feuerwerk die Fenster zulassen sollten",
+      "teaser": "Nach dem Feuerwerk sollte man besser nicht direkt lüften.",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/fenster-oeffnen-an-silvester-wann-ist-lueften-wieder-moeglich-6b2a9da425b94238ad838e35",
+      "image_url": "https://images.bild.de/6b2a9da425b94238ad838e35/489299be1fee5cdbcde9cb2350e66eb4-landscape,c59a19bd?w=320",
+      "image_title": "Fenster öffnen an Silvester: Wann ist Lüften wieder möglich?"
     },
     {
       "title": "57.311 Euro weg: Einbruchsserie! Nur seine Versicherung zahlt nicht",
@@ -285,13 +292,6 @@
       "url": "https://www.bild.de/leben-wissen/wohnen-living/muss-die-heizung-beim-stosslueften-aus-oder-kann-sie-an-bleiben-677bd0d5a68e5554d05ad56d",
       "image_url": "https://images.bild.de/677bd0d5a68e5554d05ad56d/e5bc02f73d353c7adb89f464c4a94c08,461de06a?w=320",
       "image_title": "Muss die Heizung beim Stoßlüften aus oder kann sie an bleiben?"
-    },
-    {
-      "title": "Richtig aufbewahren: Wohin mit Zuckerstreuseln nach dem Backen?",
-      "teaser": "Bei der Aufbewahrung süßer Backdekoration gibt es einiges zu beachten.",
-      "url": "https://www.bild.de/leben-wissen/wohnen-living/zuckerstreusel-schokostreusel-und-zuckerschrift-richtig-aufbewahren-6b3239285a25007e0a36e290",
-      "image_url": "https://images.bild.de/6b3239285a25007e0a36e290/b300ab5dff6d88cace60017a66cff8b4-landscape,6c682d27?w=320",
-      "image_title": "Zuckerstreusel, Schokostreusel und Zuckerschrift richtig aufbewahren"
     },
     {
       "title": "Zwei einfache Zutaten: Dieser Trick macht Rotkohl besonders saftig",

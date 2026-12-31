@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:41+00:00",
+  "timestamp": "2026-12-31T19:10:15+00:00",
   "url": "https://www.volksstimme.de/deutschland-und-welt",
   "response": {
     "status": 200
@@ -44,25 +44,46 @@
   ],
   "articles": [
     {
-      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-erhohte-bereitschaft-in-israel-wegen-iran-spannungen-4382172",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/a6c0fd77-8f2c-430d-acfb-e6be8a572918.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Der israelische Ministerpräsident Gadi Eisenkot versammelt das Sicherheitskabinett. (Archivbild)",
-      "topic": "Sicherheitskabinett einberufen"
+      "title": "Großspenden an Parteien gehen stark zurück",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grossspenden-an-parteien-gehen-stark-zuruck-4382219",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b303ab14-76cb-4d9e-88c8-a2167ad1fc88.jpeg?rect=0%2C10%2C2048%2C1152&width=100",
+      "image_title": "Die Einnahmen der Parteien aus Großspenden sind im zu Ende gehenden Jahr deutlich gesunken",
+      "topic": "Parteifinanzen"
     },
     {
-      "title": "Russland und Ukraine tauschen Gefangene aus",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/russland-und-ukraine-tauschen-gefangene-aus-4382053",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/78284465-0726-43f9-ac0a-11a2b2bd07e9.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
-      "image_title": "Die Ukraine und Russland haben jeweils noch einmal 350 Kriegsgefangene freigelassen und der Gegenseite übergeben. (Archivbild)",
-      "topic": "Ukraine-Krieg"
+      "title": "Tankrabatt endet - „Chaos“ an Tankstellen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/tankrabatt-endet-chaos-an-tankstellen-4382209",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/006d147a-8aab-42d0-b9e9-b54bde5ec527.jpeg?rect=0%2C151%2C2048%2C1152&width=100",
+      "image_title": "Morgen wird mit Preissprüngen gerechnet.",
+      "topic": "Benzin und Diesel"
     },
     {
       "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
       "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-rassistischen-drohungen-roma-madchen-in-ungarn-getotet-4382156",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/92d6cc53-7423-4943-bc86-355504712d7a.jpeg?rect=0%2C99%2C2048%2C1152&width=100",
-      "image_title": "Ein Mann in Ungarn soll aus rassistischen Motiven ein neunjähriges Roma-Mädchen getötet haben",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/8c1b06c7-3b02-431a-a34c-d9c8e77e781b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nachbarn trösten einen Angehörigen des mutmaßlich aus rassistischen Motiven getöteten Roma-Mädchens.",
       "topic": "Minderheiten"
+    },
+    {
+      "title": "Schüsse am Flughafen von Tel Aviv – Fahrer verletzt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/schusse-am-flughafen-von-tel-aviv-fahrer-verletzt-4382226",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1bcabb51-94a4-4f22-9a5e-cb9defc69bb6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Am internationalen Flughafen bei Tel Aviv sind Schüsse gefallen. (Archivbild)",
+      "topic": "Sicherheitsvorfall in Israel"
+    },
+    {
+      "title": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kiew-und-moskau-tauschen-gefangene-aus-waffenruhe-in-kraft-4382053",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/6cba06d4-c31f-47f7-b0be-99586436f12b.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
+      "image_title": "Die Ukraine und Russland haben jeweils noch einmal 350 Kriegsgefangene freigelassen und der Gegenseite übergeben. (Archivbild)",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-erhohte-bereitschaft-in-israel-wegen-iran-spannungen-4382172",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/3d9b8129-a27a-480d-bd75-3f09dc44e261.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der israelische Ministerpräsident Gadi Eisenkot versammelt das Sicherheitskabinett. (Archivbild)",
+      "topic": "Sicherheitskabinett einberufen"
     },
     {
       "title": "China protestiert gegen neues US-Autogesetz",
@@ -93,27 +114,6 @@
       "topic": "Jahreswechsel"
     },
     {
-      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/medikamente-zahnersatz-klinik-wo-es-2027-teurer-wird-4382052",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/52e84c9d-7317-41fc-b3cc-1052adb4a4a5.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
-      "image_title": "Für gesetzlich Krankenversicherte gibt es 2027 einige Änderungen. (Symbolbild)",
-      "topic": "Jahreswechsel"
-    },
-    {
-      "title": "Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/tanken-fliegen-fuhrerschein-das-ist-2027-neu-im-verkehr-4382046",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/82412752-d5f7-49a0-8618-b3b5d741ce97.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Ab Oktober gelten neue Rechte bei Flügen. (Archivbild)",
-      "topic": "Jahreswechsel"
-    },
-    {
-      "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/auch-2027-wird-auf-dem-arbeitsmarkt-ein-schwieriges-jahr-4382033",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/f9a92973-2d73-4684-a498-1f7a33a70cb1.jpeg?rect=0%2C37%2C2048%2C1152&width=100",
-      "image_title": "BA-Chefin Andrea Nahles sieht für 2027 keine Trendwende auf dem seit Jahren darbenden Arbeitsmarkt (Archivbild).",
-      "topic": "Arbeitsmarkt"
-    },
-    {
       "title": "Angriff auf Bus im Libanon - Israel: Waffenlieferung",
       "url": "https://www.volksstimme.de/deutschland-und-welt/politik/angriff-auf-bus-im-libanon-israel-waffenlieferung-4381823",
       "topic": "Drohnenangriff nahe Tripoli"
@@ -132,6 +132,20 @@
       "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
       "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
       "topic": "Tiere im Regierungssitz"
+    },
+    {
+      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/medikamente-zahnersatz-klinik-wo-es-2027-teurer-wird-4382052",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/52e84c9d-7317-41fc-b3cc-1052adb4a4a5.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
+      "image_title": "Für gesetzlich Krankenversicherte gibt es 2027 einige Änderungen. (Symbolbild)",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/tanken-fliegen-fuhrerschein-das-ist-2027-neu-im-verkehr-4382046",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/82412752-d5f7-49a0-8618-b3b5d741ce97.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ab Oktober gelten neue Rechte bei Flügen. (Archivbild)",
+      "topic": "Jahreswechsel"
     },
     {
       "title": "Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
@@ -188,20 +202,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/748f5cc4-2022-4e08-9bef-5af50ac1a0aa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
       "image_title": "Hält Steuererhöhungen für quasi unausweichlich: der Wirtschaftswissenschaftler Achim Truger. (Archivbild)",
       "topic": "Deutschlands Finanzlage"
-    },
-    {
-      "title": "Geheime Kanzlerwahl? Differenzen zwischen Union und SPD",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd-4380813",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/b6f6d4a6-d2ca-4dc4-8c28-1fa1842d97ee.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Die geheime Kanzlerwahl zählt zu den Errungenschaften der Demokratiegeschichte in Deutschland, sagt Unionsfraktionsvize Günter Krings. (Archivbild)",
-      "topic": "Bundestag"
-    },
-    {
-      "title": "Praxistest für das Sparpaket - werden Termine knapper?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/praxistest-fur-das-sparpaket-werden-termine-knapper-4380866",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/6b88b9e7-3e38-4893-8aea-135628707467.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Bekommen Patienten längere Wartezeiten auf Termine zu spüren? (Archivbild)",
-      "topic": "Versorgung"
     },
     {
       "title": "Kuba: Es gibt keinen formellen Dialog mit Washington",
@@ -274,6 +274,13 @@
       "topic": "Kuba-Krise"
     },
     {
+      "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/auch-2027-wird-auf-dem-arbeitsmarkt-ein-schwieriges-jahr-4382033",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/f9a92973-2d73-4684-a498-1f7a33a70cb1.jpeg?rect=0%2C37%2C2048%2C1152&width=100",
+      "image_title": "BA-Chefin Andrea Nahles sieht für 2027 keine Trendwende auf dem seit Jahren darbenden Arbeitsmarkt (Archivbild).",
+      "topic": "Arbeitsmarkt"
+    },
+    {
       "title": "Stimmung in Chinas Industrie bessert sich leicht",
       "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/stimmung-in-chinas-industrie-bessert-sich-leicht-4382027",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/d397d7a5-80e9-4b18-ab71-e0bf8c5e30c7.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
@@ -335,13 +342,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c759e8a0-4bdf-4c46-bd10-7279a7598311.jpeg?rect=0%2C122%2C2048%2C1152&width=100",
       "image_title": "Mit staatlicher Förderung an die Börse: Das Altersvorsorgedepot eröffnet neue Möglichkeiten. (Archivbild)",
       "topic": "Staatliche Förderung ab 2027"
-    },
-    {
-      "title": "Huawei warnt vor anhaltenden Engpässen bei der Chipfertigung",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/huawei-warnt-vor-anhaltenden-engpassen-bei-der-chipfertigung-4381442",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/8d792903-2021-48f9-a125-da83541cab4b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Huawei rechnet bei der Fertigung moderner Chips noch lange mit Engpässen. (Archivbild)",
-      "topic": "Technologiestreit"
     }
   ]
 }

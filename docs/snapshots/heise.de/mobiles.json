@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:46+00:00",
+  "timestamp": "2026-12-31T19:10:18+00:00",
   "url": "https://www.heise.de/newsticker/mobiles/",
   "response": {
     "status": 200
@@ -20,6 +20,12 @@
   ],
   "articles": [
     {
+      "title": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
+      "teaser": "Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen.",
+      "url": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html",
+      "image_title": "Das Bild zeigt Kinder, die auf ihre Handy starren. (Bild: BearFotos/Shutterstock.com)"
+    },
+    {
       "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
       "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
       "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
@@ -36,12 +42,6 @@
       "teaser": "Mophie hat sein klassisches Battery Case deutlich überarbeitet. Die neuen Varianten kommen mit mehr Schutz, Aufsteller und MagSafe.",
       "url": "https://www.heise.de/news/Juice-Pack-Mophie-verbessert-bekannte-Akkuhuelle-fuer-iPhone-17-Pro-und-18-Pro-11568930.html",
       "image_title": "Juice Pack Extreme für das iPhone 18 Pro und 18 Pro Max"
-    },
-    {
-      "title": "30.000 Kilometer ohne FahrerWas das Ende von Kira für den ÖPNV bedeutet",
-      "teaser": "Das Level-4-Projekt Kira in Hessen liefert Ernüchterung und Hoffnung: Fahrgäste fühlen sich sicher, fordern aber menschliche Leitstellen.",
-      "url": "https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html",
-      "image_title": "Ein SUV der Kira-Flotte steht auf einem Betriebshof."
     },
     {
       "title": "RatgeberBackup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",
@@ -62,6 +62,12 @@
       "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
       "teaser": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "30.000 Kilometer ohne Fahrer: Was das Ende von Kira für den ÖPNV bedeutet",
+      "teaser": "Das Level-4-Projekt Kira in Hessen liefert Ernüchterung und Hoffnung: Fahrgäste fühlen sich sicher, fordern im Ernstfall aber dringend menschliche Leitstellen.",
+      "url": "https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html",
+      "image_title": "Ein SUV der Kira-Flotte steht auf einem Betriebshof."
     },
     {
       "title": "Tipp: Kabelgebundene EarPods nutzen",
@@ -137,11 +143,6 @@
       "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
       "teaser": "Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.",
       "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
-    },
-    {
-      "title": "USB-Handwärmer Gaiatop HW-16 im Test: Hunden und Avocados wärmen die Hände",
-      "teaser": "Die Akku-Handwärmer von Gaiatop sehen aus wie fröhliche Hunde. Hinter dem verspielten Design steckt ausgewachsene Technik. Wir haben sie getestet.",
-      "url": "https://www.heise.de/bestenlisten/testbericht/usb-handwaermer-gaiatop-hw-16-im-test-hunden-und-avocados-waermen-die-haende/52ts8ng?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
     },
     {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",

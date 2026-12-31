@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:51+00:00",
+  "timestamp": "2026-12-31T19:10:23+00:00",
   "url": "https://www.heise.de/newsticker/wirtschaft/",
   "response": {
     "status": 200
@@ -20,6 +20,12 @@
   ],
   "articles": [
     {
+      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
+      "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
+      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
+      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
+    },
+    {
       "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
       "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
       "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
@@ -38,12 +44,6 @@
       "image_title": "Porträt von Alexandr Wang"
     },
     {
-      "title": "Satelliteninternet „Lunarlink“SpaceX bedroht mit Mond-Internet die ruhigste Funkzone",
-      "teaser": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.",
-      "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
-      "image_title": "Die Erde geht über der Mondoberfläche auf."
-    },
-    {
       "title": "HintergrundSpeicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
       "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
       "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
@@ -56,6 +56,12 @@
     {
       "title": "HintergrundKommentar: Selftracking und die Macht der Zahlen",
       "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
+      "teaser": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.",
+      "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
+      "image_title": "Die Erde geht über der Mondoberfläche auf."
     },
     {
       "title": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
@@ -140,12 +146,6 @@
       "teaser": "E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
       "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
       "image_title": "XPeng G9"
-    },
-    {
-      "title": "Contra E-Autos schnell Laden: Faszinierend, aber nur selten tatsächlich wichtig",
-      "teaser": "Rasantes Laden nimmt in vielen Debatten rund um den Antriebswandel eine zentrale Rolle ein. Dabei ist es nur selten wirklich nötig, kommentiert Martin Franz.",
-      "url": "https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html",
-      "image_title": "Xpeng X9 an einer 400 kW Ladesäule"
     },
     {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",

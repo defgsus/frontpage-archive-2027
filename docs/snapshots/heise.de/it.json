@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:43+00:00",
+  "timestamp": "2026-12-31T19:10:16+00:00",
   "url": "https://www.heise.de/newsticker/it/",
   "response": {
     "status": 200
@@ -20,28 +20,28 @@
   ],
   "articles": [
     {
+      "title": "UpdateDefacement-AttackeAuch Daten abgegriffen: Cyberangriff auf französische Nationalversammlung",
+      "teaser": "Bei der französischen Nationalversammlung wurden Daten erbeutet – womöglich auch personenbezogene.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Blick auf die Fassade der französischen Nationalversammlung"
+    },
+    {
+      "title": "NIST für schnelleren Umstieg bei VerschlüsselungAus für P-256 und Ed25519 bereits Ende 2027",
+      "teaser": "Nach ihrer ersten Liste kategorisieren US-Behörden nun, welche Verschlüsselung weg muss. Die NIST zieht das Aus für P-256 auf 2027 vor.",
+      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+      "image_title": "Jackie Niam"
+    },
+    {
+      "title": "Recht auf Reparatur ist vielen noch unbekannt",
+      "teaser": "Ein halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Dabei könnten sie viel Geld sparen.",
+      "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html",
+      "image_title": "Repairman,Is,Repairing,A,Washing,Machine,On,The,White,Background."
+    },
+    {
       "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
       "teaser": "Lernen Sie, wie Sie Anwendungen in Kubernetes mit ArgoCD deklarativ verwalten und automatisiert bereitstellen.",
       "url": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html",
       "image_title": "Orangefarbener Oktopus mit großen Augen und Kopf unter einer Glaskuppel im Wasser schwimmend, links ein gelber Kreis mit weißer Schrift: \"iX-Workshops\""
-    },
-    {
-      "title": "UpdateCyberangriff in FrankreichWebsite der Nationalversammlung gekapert",
-      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
-      "image_title": "Grafik der französischen Flagge"
-    },
-    {
-      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
-      "teaser": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
-      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
-      "image_title": "Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen."
-    },
-    {
-      "title": "OnePlus 15 wird zum FunklaborQualcomm-Modem funkt auch mit LoRa und DECT",
-      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem des OnePlus 15: Es funkt auch mit LoRa und DECT.",
-      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
-      "image_title": "Screenshot vom Vortrag auf dem 40C3"
     },
     {
       "title": "HintergrundWarum Coding-Agenten allein die Entwicklung nicht beschleunigen",
@@ -61,6 +61,18 @@
       "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
       "teaser": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+      "teaser": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
+      "image_title": "Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen."
+    },
+    {
+      "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
+      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem seines OnePlus 15: Neben Mobilfunk beherrscht das Smartphone nun auch LoRa, DECT und FM.",
+      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
+      "image_title": "Screenshot vom Vortrag auf dem 40C3"
     },
     {
       "title": "iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
@@ -130,18 +142,6 @@
       "teaser": "Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.",
       "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html",
       "image_title": "Beispiel für Apple Intelligence in China"
-    },
-    {
-      "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
-      "teaser": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
-      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html",
-      "image_title": "OpenAI-Logo und -Schriftzug auf einer Visitenkarte"
-    },
-    {
-      "title": "iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
-      "teaser": "Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.",
-      "url": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html",
-      "image_title": "Radargerät mit einem roten Punkt auf der Anzeige"
     },
     {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",

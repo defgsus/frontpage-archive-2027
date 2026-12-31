@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:00+00:00",
+  "timestamp": "2026-12-31T19:10:30+00:00",
   "url": "https://www.welt.de/kultur/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Seinen Erfolg nannte er einen Lottogewinn. Seitdem gewinnt er ständig",
+      "teaser": "Ein Trottel stolpert in die Kongo-Konferenz, und ausgerechnet Bismarck hält ihn für gerissen: Mit „Afrika“ stand Daniel Kehlmann den Advent über auf Platz eins, noch vor Sebastian Fitzek. Wen er da in Wahrheit porträtiert, verrät ein altes Interview.",
+      "url": "https://www.welt.de/kultur/article6b34f0e85a25007e0a37156c/daniel-kehlmann-warum-afrika-sogar-sebastian-fitzek-schlaegt.html",
+      "image_url": "https://images.welt.de/6b34f0e85a25007e0a37156c/9b0c9539d4974f8167ac23acd4ae22f4-master/ci23x11-w200/526739006-jpg",
+      "image_title": "Kann es sich angeblich auch nicht erklären: Daniel Kehlmann",
+      "topic": "Daniel Kehlmanns „Afrika“",
+      "author": "Jan Küveler"
+    },
     {
       "title": "Auf diese Jubilare freuen wir uns 2027",
       "teaser": "Hesse, Grass und Walser, aber auch Kleist und Beethoven, Elvis und Johanna Spyri, die Erfinderin von „Heidi“. Welche runden Geburts- oder Todestage 2027 Anlass geben, Klassiker der Hoch- und Populärkultur neu zu entdecken.",
@@ -122,15 +131,6 @@
       "image_title": "Hasswoche im „Miniwahr“? John Hurt in „1984“ von 1984",
       "topic": "„Doppeldenk“ 2026",
       "author": "Norbert Zähringer"
-    },
-    {
-      "title": "„Gut zwölf Millionen Flüchtlinge teilten sein Schicksal“",
-      "teaser": "Böhmische, schlesische oder ostpreußische Deutsche sterben aus. Doch in der Erinnerung der Enkelgeneration leben sie fort. Jetzt hat der Historiker Philipp Ther das Fluchttagebuch seiner Großeltern ausgewertet.",
-      "url": "https://www.welt.de/kultur/literarischewelt/plus6b23b2072864999b0c269fa1/deutsche-vertriebene-gut-zwoelf-millionen-fluechtlinge-teilten-sein-schicksal.html",
-      "image_url": "https://images.welt.de/6b23b2072864999b0c269fa1/a6eb1fd845ef3eb7582eebab63684851/ci23x11-w200/won-43324-01-004-ther-abb008-jpg",
-      "image_title": "WON __ Aus dem Buch: Philipp Ther: „Der Schatz“",
-      "topic": "Deutsche Vertriebene",
-      "author": "Marc Reichwein"
     },
     {
       "title": "„Zum Sterben ist es hier jedenfalls besser als in dem Shithole, in dem du wohnst“",
@@ -340,13 +340,13 @@
       "author": "Hannah Lühmann"
     },
     {
-      "title": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
-      "teaser": "Erst türmt eine Frau aus seiner Lesung, dann fehlt ihm seine Playstation und dann kommen wir endlich zu seiner Depression. Wir haben Tony Tulathimutte getroffen, der der Millennial-Generation aus der wunden Seele spricht.",
-      "url": "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-wir-kommen-an-einen-punkt-an-dem-menschen-lernen-therapie-als-waffe-einzusetzen.html",
-      "image_url": "https://images.welt.de/6b1003fcd732f4e951de62a7/30ce2a6f020c3e0f04aca48f719332c9-master/ci23x11-w200/gwe00178-jpg",
-      "image_title": "18.11.2026, Hamburg: US-amerikanischer Schriftsteller Tony Tulathimutte anlässlich eines Interviews im Hotel Reichshof. Foto: Georg Wendt/Welt",
-      "topic": "Millennial-Star Tony Tulathimutte",
-      "author": "Julian Theilen"
+      "title": "Leben wir in einer Computersimulation?",
+      "teaser": "Ob uns eine mächtige Intelligenz unsere Existenz bloß vorgaukeln könnte, ist eine dumme Frage – bis die „Königliche Astronomin von Schottland“ sie stellt. Catherine Heymans ist Spezialistin für Dunkle Materie. Und ihre Antworten sind verblüffend.",
+      "url": "https://www.welt.de/kultur/plus6b25318a34f03482bf1dac1d/leben-wir-in-einer-computersimulation-dumme-frage-bis-die-koenigliche-astronomin-von-schottland-sie-stellt.html",
+      "image_url": "https://images.welt.de/6b25318a34f03482bf1dac1d/738752f0153effc85b38259481827c3e-master/ci23x11-w200/428974771-jpg",
+      "image_title": "Keanu Reeves Characters: Neo Film: The Matrix (USA/AUS 1999) Director: The Wachowski Brothers 31 March 1999 Date: 31 March 1999 Copyright (c) Mary Evans Picture Library 2020. Credit: Mary Evans/AF Archive/Warner Bros.",
+      "topic": "Bostrom-Problem",
+      "author": "Norbert Zähringer"
     },
     {
       "title": "Harry-Potter-Serie bricht Zuschauerrekord",
@@ -549,6 +549,15 @@
       "author": "Marcus Woeller"
     },
     {
+      "title": "„Gut zwölf Millionen Flüchtlinge teilten sein Schicksal“",
+      "teaser": "Böhmische, schlesische oder ostpreußische Deutsche sterben aus. Doch in der Erinnerung der Enkelgeneration leben sie fort. Jetzt hat der Historiker Philipp Ther das Fluchttagebuch seiner Großeltern ausgewertet.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b23b2072864999b0c269fa1/deutsche-vertriebene-gut-zwoelf-millionen-fluechtlinge-teilten-sein-schicksal.html",
+      "image_url": "https://images.welt.de/6b23b2072864999b0c269fa1/a6eb1fd845ef3eb7582eebab63684851/ci23x11-w200/won-43324-01-004-ther-abb008-jpg",
+      "image_title": "WON __ Aus dem Buch: Philipp Ther: „Der Schatz“",
+      "topic": "Deutsche Vertriebene",
+      "author": "Marc Reichwein"
+    },
+    {
       "title": "Dann kam die Rechnung. 300 Euro pro Person",
       "teaser": "Mit der Deutschen Bahn zu fahren, kostet Nerven. Hat man ein Baby dabei, möchte man den zusammengeklappten Kinderwagen manchmal einfach in die Menge werfen. Bericht von einer Horrorfahrt.",
       "url": "https://www.welt.de/kultur/plus6b2a402bfdf90f269f74ba23/deutsche-bahn-familie-reist-mit-baby-im-ice-ploetzlich-werden-300-euro-pro-person-faellig.html",
@@ -592,15 +601,6 @@
       "image_title": "Young woman looking out a window, feeling worried and stressed about financial problems, depicting concepts of loneliness, sadness, depression, and debt",
       "topic": "Poverty Mindset",
       "author": "Marlen Hobrack"
-    },
-    {
-      "title": "Ist das schon narzisstisch? Leider ja",
-      "teaser": "Narzissmus ist zum Allerweltswort geworden. Wie sie sich verraten, erklärt eine neue, psychiatrisch fundierte Phänomenologie. Warum Narzissten anders schlafen und was passieren kann, wenn sie einen vollen Raum betreten.",
-      "url": "https://www.welt.de/kultur/literarischewelt/plus69a9a34563294a8952e3f0d1/narzissmus-habe-ich-das-gefuehl-dass-er-mir-ueberlegen-ist-will-ich-ihn-fertigmachen.html",
-      "image_url": "https://images.welt.de/69a9a34563294a8952e3f0d1/b328629a16c4ea70f16ee71ddd9bc51a/ci23x11-w200/gettyimages-640359629-jpg",
-      "image_title": "Young couple embracing, woman looking away",
-      "topic": "Maligne, vulnerabel, klinisch",
-      "author": "Eckart Goebel"
     }
   ]
 }

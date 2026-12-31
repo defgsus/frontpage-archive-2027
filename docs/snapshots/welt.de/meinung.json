@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:01+00:00",
+  "timestamp": "2026-12-31T19:10:31+00:00",
   "url": "https://www.welt.de/debatte/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
+      "teaser": "Deutschland befindet sich in einem Abstiegsstrudel, den Angela Merkel und ihre Nachfolger zu verantworten haben. Und die Neujahrsansprache von Friedrich Merz macht wenig Hoffnung, dass sich dies ändert. Dabei wäre es so einfach.",
+      "url": "https://www.welt.de/debatte/plus6b363152e383b776c4d3b90a/neujahrsansprache-glaubt-merz-eigentlich-noch-selbst-das-alles-was-er-da-sagt.html",
+      "image_url": "https://images.welt.de/6b363152e383b776c4d3b90a/db971651e59a4aebca30cbb88f04d626/ci23x11-w200/dwosb-ulf-poschardt-orange",
+      "image_title": "WELT-Autor Ulf Poschardt",
+      "topic": "Neujahrsansprache",
+      "author": "Ulf Poschardt"
+    },
     {
       "title": "Wie sich die Kirche von England den Islamisten anbiedert",
       "teaser": "In Mosambik enthaupten Islamisten 34 Christen. Die Erzbischöfin von Canterbury bezeichnete die Täter als „Militante“. Die Angst, „Islamisten“ zu sagen, ist bezeichnend.",
@@ -285,15 +294,6 @@
       "image_title": "Clara Herrmann (Grüne)",
       "topic": "Berliner Bezirksbürgermeister",
       "author": "Alan Posener"
-    },
-    {
-      "title": "Jesus Christus, der Zionist",
-      "teaser": "Weihnachten gehört allen Christen und allen Nichtchristen, weil der Jude Jesus von Nazareth der Heiden Heiland ist? Für viele ist diese Vorstellung eine Zumutung. Aber sie ist heilsam.",
-      "url": "https://www.welt.de/debatte/plus6b17dda131270324766e44ba/weihnachten-jesus-christus-der-zionist.html",
-      "image_url": "https://images.welt.de/6b17dda131270324766e44ba/45bef5bb25f91acdddc864aea8a32610/ci23x11-w200/30371255-jpg",
-      "image_title": "Jesus-Darstellung von Piero Della Francesca (um 1464)",
-      "topic": "Weihnachten",
-      "author": "Ralf Frisch"
     },
     {
       "title": "So lange, bis kein Mann mehr irgendwohin guckt",

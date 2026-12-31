@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:59:04+00:00",
+  "timestamp": "2026-12-31T19:10:30+00:00",
   "url": "https://www.faz.net/aktuell/technik-motor/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Votivschiffe: Segel setzen in der Kirche",
+      "teaser": "Kirchenschiffsmodelle haben in Norddeutschland eine jahrhundertalte Tradition. Eine Spurensuche in Schwarz-Weiß.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/votivschiffe-in-kirchen-eine-norddeutsche-tradition-accg-201795134.html"
+    },
+    {
       "title": "Testbilanz 2026: Währung Strom",
       "teaser": "157 Fahrzeuge sind 2026 durch die prüfenden Hände der Redaktion Technik und Motor gelaufen: Autos, Fahrräder, Motorräder und Wohnmobile. Mobilität wandelt sich. Aber sie bleibt. Ein Garant für Freiheit nämlich.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/jahresrueckblick-157-fahrzeuge-strom-als-neue-waehrung-accg-201799394.html"
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/jahresrueckblick-157-fahrzeuge-strom-als-neue-waehrung-accg-201799394.html",
+      "image_url": "https://media0.faz.net/image/w1200/9a5162c066f4/w5286h2973x0y550/202610/43601.0.2655029932/ist-noch-gar-nicht-da-hat-aber.webp",
+      "image_title": "Ist noch gar nicht da, hat aber zum Messeauftakt in Paris schon alle Aufmerksamkeit abgeräumt: die neue Ente von Citroën, künftig elektrisch"
     },
     {
       "title": "FAZ+Gläser für Spirituosen: Ein Kelch für alle Fälle",
@@ -50,17 +57,17 @@
       "image_title": "Vier nach vier: Eisch, Riedel, Zalto und Josephinenhütte"
     },
     {
-      "title": "Microlino legt nach: Das SUVli vom Zürisee",
-      "teaser": "Monteverdi? Da war doch mal was! In den 1970ern die vornehme Alternative zum edlen Range Rover, wird das Luxus-SUV zum Paten für den vermutlich kleinsten Geländewagen der Welt.",
-      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/microverdi-mini-suv-fuer-anfang-2028-geplant-accg-201781822.html",
-      "image_url": "https://media0.faz.net/image/w1200/950bf9743423/w4448h2502x923y312/202612/0e1e4676-f143-4012-84c5-98eeebae13dc/reiche-ernte-microlino-plant.webp",
-      "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
-    },
-    {
       "title": "Der F.A.Z.-Autoticker: Fahrtenschreiber",
       "teaser": "Lotus Esprit kehrt als Kleinserie zurück ++ Saab-Fahrer müssen Airbag-Rückruf selbst bezahlen ++ ZF will Abrollgeräusche mit Gegenschall dämpfen",
       "url": "https://www.faz.net/aktuell/technik-motor/auto-liveticker-neues-infotainment-fuer-porsche-faz-18137164.html",
       "image_url": "https://media0.faz.net/image/w1200/6a3620dffed8/w1600h900x0y0/202204/1.7951806/pp-1-7951806.webp"
+    },
+    {
+      "title": "Microlino legt nach: Das SUVli vom Zürisee",
+      "teaser": "Monteverdi? Da war doch mal was! In den 1970ern die vornehme Alternative zum edlen Range Rover, wird das Luxus-SUV zum Paten für den vermutlich kleinsten Geländewagen der Welt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/microverdi-mini-suv-fuer-anfang-2028-geplant-accg-201781822.html",
+      "image_url": "https://media0.faz.net/image/w1100/950bf9743423/w4448h2502x923y312/202612/0e1e4676-f143-4012-84c5-98eeebae13dc/reiche-ernte-microlino-plant.webp",
+      "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
     },
     {
       "title": "Ausbildung im Gefängnis: Die Probefahrt muss warten",
@@ -75,13 +82,6 @@
       "url": "https://www.faz.net/aktuell/technik-motor/motor/opel-fans-in-kalifornien-das-groesste-gt-ersatzteillager-accg-201736759.html",
       "image_url": "https://media0.faz.net/image/w1100/7332bcaad530/w8064h4536x0y1512/202612/4d672be5-9b77-432c-85fc-f4ceaef580c2/alles-uebersichtlich.webp",
       "image_title": "Alles übersichtlich aufgeräumt: Blick in den Opel-Shop"
-    },
-    {
-      "title": "FAZ+Im Test: DS NumÉro 7: Fern au weh",
-      "teaser": "DS meldet sich mit Numéro 7 und frischem Schwung zurück. Die Franzosen offerieren ein wohltemperiertes SUV. Mit Schwächen in der Technik.",
-      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/ds-numero-7-im-test-schickes-suv-mit-wenig-reichweite-accg-201775596.html",
-      "image_url": "https://media0.faz.net/image/w1100/101afea54f59/w3419h1923x1004y1484/202612/04204e22-73f8-43e4-aaf1-3b7fac508944/ungeplanter-zwischenstopp-auf.webp",
-      "image_title": "Ungeplanter Zwischenstopp: Auf der Autobahn steigt der Verbrauch beträchtlich."
     },
     {
       "title": "EU-Regulierung: Müssen leider draußen bleiben",
@@ -147,10 +147,17 @@
       "image_title": "Schalten und walten: Nissan beglückt Puristen. Und die Fans."
     },
     {
+      "title": "FAZ+Im Test: DS NumÉro 7: Fern au weh",
+      "teaser": "DS meldet sich mit Numéro 7 und frischem Schwung zurück. Die Franzosen offerieren ein wohltemperiertes SUV. Mit Schwächen in der Technik.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/ds-numero-7-im-test-schickes-suv-mit-wenig-reichweite-accg-201775596.html",
+      "image_url": "https://media0.faz.net/image/w920/317687ef8ef9/w3988h1709x979y1606/202612/04204e22-73f8-43e4-aaf1-3b7fac508944/ungeplanter-zwischenstopp-auf.webp",
+      "image_title": "Ungeplanter Zwischenstopp: Auf der Autobahn steigt der Verbrauch beträchtlich."
+    },
+    {
       "title": "Subaru Uncharted: Schön abgeschaut",
       "teaser": "Der Subaru Uncharted ist im Grunde ein Toyota C-HR+ mit anderer Nase. Und, wie wir finden, der schönere. Im Großen und Ganzen gibt sich der Japaner souverän.",
       "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/geprueft-subaru-uncharted-der-schoenere-toyota-c-hr-accg-201760755.html",
-      "image_url": "https://media0.faz.net/image/w920/4632875e6d09/w8034h3443x0y1510/202612/f30fc120-8d01-4c17-b700-12dbbbf73a62/seltener-und-womoeglich.webp",
+      "image_url": "https://media0.faz.net/image/w1100/af78ec57ed51/w7243h4074x357y1200/202612/f30fc120-8d01-4c17-b700-12dbbbf73a62/seltener-und-womoeglich.webp",
       "image_title": "Seltener und womöglich schöner: Subaru Uncahrted auf Basis des Toyota C-HR+"
     },
     {
@@ -159,13 +166,6 @@
       "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/vanfact-wie-viel-limousine-im-mercedes-benz-vle-steckt-201760109.html",
       "image_url": "https://media0.faz.net/image/w1100/b414e30a8811/w1404h790x55y97/202612/61327bea-11c4-48c7-80c5-b6e29c107a8a/van-der-fahrt-der-mercedes-vle.webp",
       "image_title": "Van der Fahrt: Der Mercedes VLE 300 will das Nutzfahrzeuggenre hinter sich lassen."
-    },
-    {
-      "title": "FAZ+Volvo EX 60 im Test: Form follows Fließband",
-      "teaser": "Skandinavische Gelassenheit hin oder her: Auf den Volvo EX 60 muss man lange warten. Auch wegen großer Nachfrage. Design und Ladetempo sind top, Lenkung und Bedienung ein Flop.",
-      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/volvo-ex-60-im-test-tolles-design-aber-lange-lieferzeiten-accg-201740604.html",
-      "image_url": "https://media0.faz.net/image/w1100/d785d76b1144/w1320h742x121y61/202612/c1482bb7-ee7d-4bde-b8bc-d9f0d1957ce9/der-elch-muss-aus-dem-stall.webp",
-      "image_title": "Der Elch muss aus dem Stall: Volvo EX 60 in Waldsee-Grün."
     },
     {
       "title": "FAZ+Kaminöfen: Warme Gedanken",

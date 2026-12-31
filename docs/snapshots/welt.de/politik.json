@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:50+00:00",
+  "timestamp": "2026-12-31T19:10:20+00:00",
   "url": "https://www.welt.de/politik/",
   "response": {
     "status": 200
@@ -26,46 +26,61 @@
   ],
   "articles": [
     {
-      "title": "Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
-      "teaser": "Trotz der Feuerpause zum Jahreswechsel erhebt Moskau schwere Vorwürfe gegen die Ukraine. Deren Armeeführung zieht unterdessen eine positive Kriegsbilanz für 2026. Auch der größte Gefangenenaustausch seit Kriegsbeginn ist abgeschlossen.",
+      "title": "Großspenden an Parteien brechen um 75 Prozent ein – Sieger liegt weit vor allen anderen",
+      "teaser": "Kamen CDU, CSU, SPD, Grüne, Linke, FDP, AfD und das BSW im Bundestagswahljahr 2025 zusammen noch auf Einnahmen von rund 22 Millionen Euro, waren es nun nur noch rund 5,5 Millionen Euro. Die mit Abstand größte Einzelspende ging erneut an das BSW.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b369d825a25007e0a372f35/51df49649918fc15bd2287fdde6affda-master/ci23x11-w200/2026-12-03t094649z-1333099699-rc290pahh85d-rtrmadp-3-germany-politics-jpg",
+      "image_title": "Grund zur Freude: CDU und CSU nahmen 2026 2,5 Millionen Euro an Großspenden ein",
+      "topic": "Summen ab 35.000 Euro"
+    },
+    {
+      "title": "Nach Halloween-Randalen in Frankfurt – 48 Aufenthaltsverbote für Silvester verhängt",
+      "teaser": "Nach den Halloween-Krawallen in Frankfurt greift Hessen vor Silvester durch. Innenminister Roman Poseck kündigt scharfe Kontrollen an. Zwei Tatverdächtige wurden bereits abgeschoben.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b366376a11b8fcd31850580/0f591a62bd033c0c14b51f907c1a9356-master/ci23x11-w200/dpa-com-261229-935-1834963-jpg",
+      "image_title": "Ausschreitungen an Halloween in der Frankfurter Innenstadt (Archivbild)",
+      "topic": "Sicherheit"
+    },
+    {
+      "title": "„Was unser Land zusammenhält“ – Philipp Lahm hält Vortrag auf CDU-Klausur",
+      "teaser": "Der Ex-Bayern-Profi spricht während des Treffens am 8. und 9. Januar in Osnabrück zu den CDU‑Spitzenpolitikern. Neben Philipp Lahm ist auch die frühere Parteichefin Annegret Kramp-Karrenbauer zu Gast.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b368b7ea11b8fcd318507fd/88a0ca51e3bfc4c22cdcb9196a1bda66-master/ci23x11-w200/dpa-com-261231-935-1840089-jpg",
+      "image_title": "Der frühere Fußballspieler Philipp Lahm",
+      "topic": "Fußballweltmeister"
+    },
+    {
+      "title": "„Dünnhäutige“ Kunden, Chaos an den Zapfsäulen – Autofahrer befürchten im neuen Jahr Preis-Schock",
+      "teaser": "Mit dem Jahreswechsel läuft der Rabatt aus, der die Steuern auf Benzin und Diesel um knapp 17 Cent pro Liter gesenkt hat. Viele Autofahrer wollen sich vorher noch mit Sprit eindecken. Mancherorts muss die Polizei eingreifen.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b366b25a11b8fcd318505ef/4038c911d6b74bea094984d85091aa93-master/ci23x11-w200/dpa-com-261230-936-183930-jpg",
+      "image_title": "Vor einer Tankstelle in Leipzig bildet sich eine lange Schlange",
+      "topic": "Tankrabatt endet"
+    },
+    {
+      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
+      "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
+      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
+      "image_url": "https://images.welt.de/6b365d78a11b8fcd31850537/065403000a6bb53bee39b4f8b2302073-master/ci23x11-w200/1798706155177-afp-e3pk6qe-jpg",
+      "image_title": "Iran's Foreign Minsiter Abbas Araghchi speaks during a visit to the destroyed Shajareh Taybeh primary school in Minab, in Iran's Hormozgan province on Decemer 31, 2026. In the early hours of the US and Israel's war with Iran in late February, the school in southern Iran was hit, killing at least 73 boys and 47 girls among more than 150 fatalities, Iranian officials had said. (Photo by ATTA KENARE / AFP)",
+      "topic": "Gegenseitige Drohungen",
+      "author": "Daniel-Dylan Böhmer"
+    },
+    {
+      "title": "„Hier ist eure Heimat“ – Bovenschulte sichert Zuwanderern Solidarität zu",
+      "teaser": "In seiner Neujahrsansprache stellt sich Bremens Bürgermeister demonstrativ an die Seite von Menschen mit Zuwanderungsgeschichte. Angesichts wachsender rechter Kräfte verspricht er ihnen uneingeschränkte Solidarität.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b365ac24c0bb151399da25f/219fd313131b72f175bbb197acc396d9-master/ci23x11-w200/bovenschulte-2826-jpg",
+      "image_title": "Andreas Bovenschulte (SPD), Bremer Bürgermeister im Rathaus (Archivbild)",
+      "topic": "Bremens Bürgermeister"
+    },
+    {
+      "title": "Trump erwägt neue Angriffe auf Iran – Teheran warnt: „Wir sind bereit für Krieg“",
+      "teaser": "Nach einem Krisentreffen mit seinen Sicherheitsberatern prüft US-Präsident Donald Trump offenbar neue Militärschläge gegen den Iran. Außenminister Abbas Araghtschi reagiert mit einer deutlichen Drohung. Eine Entscheidung in Washington steht noch aus.",
       "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b363669b4dce2e65c89e129/7264a6019e44ea078ee2acb2d9ac9ffc/ci23x11-w200/2026-12-31t105814z-325546901-rc2yipaqtdc8-rtrmadp-3-ukraine-crisis-prisoners-exchange-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Krieg"
-    },
-    {
-      "title": "Iran meldet 13 Schiffe, die auf Seeminen gelaufen sind – sieben sollen in Flammen stehen",
-      "teaser": "Teheran spricht von einer „eisernen Sperre aus Seeminen“ nahe der Straße von Hormus. Die USA widersprechen der Darstellung. Experten vermuten hinter den Angriffen eine andere Strategie des Iran.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b362fcfe383b776c4d3b8de/8326e8f8ba7496695c8981f31be5f33f/ci23x11-w200/dpa-com-261230-935-1838248-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Straße von Hormus"
-    },
-    {
-      "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
-      "teaser": "Lwiw liegt im Herzen Europas. Gerade deshalb ist die Geschichte der westukrainischen Stadt so blutig wie die kaum eines anderen Ortes auf dem Kontinent. Nun bringt Putins Krieg neues Leid – aber auch Chancen.",
-      "url": "https://www.welt.de/politik/ausland/plus6ae0733bdcd605c8d4cea15c/besuch-in-lwiw-hatte-nicht-realisiert-dass-mir-alle-gliedmassen-fehlten-wie-der-ukraine-krieg-in-den-westen-des-landes-kommt.html",
-      "image_url": "https://images.welt.de/6ae0733bdcd605c8d4cea15c/17524dc9a19ec0fc79571e963513eda7-master/ci23x11-w200/p1011612-jpg",
-      "image_title": "Verwundeter Soldat Mykola Shot",
-      "topic": "Ortsbesuch in Lwiw",
-      "author": "Florian Sädler"
-    },
-    {
-      "title": "„Das ist knallharter Haifisch-Imperialismus“",
-      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
-      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
-      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
-      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
-      "topic": "US-Außenpolitik",
-      "author": "Lara Jäkel"
-    },
-    {
-      "title": "23 Tote bei Busunglück im Osten der Türkei",
-      "teaser": "Bei einem schweren Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Menschen wurden verletzt. Die Straßen- und Wetterverhältnisse könnten zu dem Unfall geführt haben.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35f2c25a25007e0a3723f0/5ef61430d2026b2f83969e189445c8f9/ci23x11-w200/641764813-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Provinz Erzurum"
+      "image_url": "https://images.welt.de/6b3655bd4c0bb151399da1fa/768cacbd0270e99cfb0b6f1cde4de47e-master/ci23x11-w200/2026-12-31t052537z-1166417493-rc22hpae7n24-rtrmadp-3-cuba-crisis-usa-missiles-jpg",
+      "image_title": "Donald Trump und sein Kriegsminister Hegseth",
+      "topic": "Krisentreffen"
     },
     {
       "title": "„Diese Ungleichbehandlung ist ungerecht“ – SPD drängt auf Reform der Erbschaftssteuer",
@@ -119,20 +134,95 @@
       "author": "Janne Thomsen"
     },
     {
-      "title": "„Hört doch mit dem Geheule auf!“ – Manuel Hagel tadelt Parteikollegen für Umgang mit der AfD",
-      "teaser": "Baden-Württembergs Innenminister Manuel Hagel setzt im Umgang mit der AfD auf Gelassenheit und konkrete Ergebnisse statt Empörung. Für ihn zeige deren Erfolg das Versagen der demokratischen Parteien.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b351a5ec30273e51803ea28/4e9252f381b76df0c3d4aa6eca4f8377-master/ci23x11-w200/dpa-com-261212-935-1804437-jpg",
-      "image_title": "„Unser Land bleibt eine stabile Demokratie und ein verlässlicher Rechtsstaat“, versichert Hagel",
-      "topic": "Baden-Württemberg"
+      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
+      "teaser": "Der Lateinamerika-Experte Elliott Abrams sieht gute Gründe für den US-Angriff auf Kuba. Sogar für ein weiteres Land hielte er diese Politik für sinnvoll. Aber die Herausforderungen und Risiken für Trump sind enorm.",
+      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
+      "image_url": "https://images.welt.de/6b360a0fa11b8fcd3184ff58/c00cbd9ecd7186f7640f69bf92d0d1a1-master/ci23x11-w200/456253033-jpg",
+      "image_title": "Arbeitete schon unter Ronald Reagan: Elliott Abrams",
+      "topic": "Ex-Präsidentenberater",
+      "author": "Annett Meiritz"
     },
     {
-      "title": "Noch vor AfD-Regierungsübernahme – Pistorius entzog Sachsen-Anhalt geheime Militärpläne",
-      "teaser": "Verteidigungsminister Boris Pistorius ließ den geheimen „Operationsplan Deutschland“ schon im November aus Magdeburg abholen. Das Dokument enthält heikle Pläne für den Truppen-Transit an die Nato-Ostflanke.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b3509d205caf6f0d9125fab/6b72e4a9777af2e6dacaf4d388525195-master/ci23x11-w200/dpa-com-261217-935-1816031-jpg",
-      "image_title": "17.12.2026, Berlin: Boris Pistorius (SPD), Bundesminister der Verteidigung, nimmt an der Eröffnung des Gemeindetags 2026 des Zentralrats der Juden in Deutschland im Hotel Intercontinental teil. Auf dem Programm stehen unter anderem Diskussionen über Antisemitismusbekämpfung, Israel und die Zukunft der Erinnerungskultur. (zu dpa: «Pistorius: Weidels Worte zu jüdischem Leben «niederträchtig»») Foto: Fabian Sommer/dpa +++ dpa-Bildfunk +++",
-      "topic": "Sorge vor Abfluss nach Russland"
+      "title": "Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
+      "teaser": "Trotz der Feuerpause zum Jahreswechsel erhebt Moskau schwere Vorwürfe gegen die Ukraine. Deren Armeeführung zieht unterdessen eine positive Kriegsbilanz für 2026. Auch der größte Gefangenenaustausch seit Kriegsbeginn ist abgeschlossen.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b363669b4dce2e65c89e129/7264a6019e44ea078ee2acb2d9ac9ffc/ci23x11-w200/2026-12-31t105814z-325546901-rc2yipaqtdc8-rtrmadp-3-ukraine-crisis-prisoners-exchange-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Krieg"
+    },
+    {
+      "title": "Iran meldet 13 Schiffe, die auf Seeminen gelaufen sind – sieben sollen in Flammen stehen",
+      "teaser": "Teheran spricht von einer „eisernen Sperre aus Seeminen“ nahe der Straße von Hormus. Die USA widersprechen der Darstellung. Experten vermuten hinter den Angriffen eine andere Strategie des Iran.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b362fcfe383b776c4d3b8de/8326e8f8ba7496695c8981f31be5f33f/ci23x11-w200/dpa-com-261230-935-1838248-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Straße von Hormus"
+    },
+    {
+      "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
+      "teaser": "Lwiw liegt im Herzen Europas. Gerade deshalb ist die Geschichte der westukrainischen Stadt so blutig wie die kaum eines anderen Ortes auf dem Kontinent. Nun bringt Putins Krieg neues Leid – aber auch Chancen.",
+      "url": "https://www.welt.de/politik/ausland/plus6ae0733bdcd605c8d4cea15c/besuch-in-lwiw-hatte-nicht-realisiert-dass-mir-alle-gliedmassen-fehlten-wie-der-ukraine-krieg-in-den-westen-des-landes-kommt.html",
+      "image_url": "https://images.welt.de/6ae0733bdcd605c8d4cea15c/17524dc9a19ec0fc79571e963513eda7-master/ci23x11-w200/p1011612-jpg",
+      "image_title": "Verwundeter Soldat Mykola Shot",
+      "topic": "Ortsbesuch in Lwiw",
+      "author": "Florian Sädler"
+    },
+    {
+      "title": "„Das ist knallharter Haifisch-Imperialismus“",
+      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
+      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
+      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
+      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
+      "topic": "US-Außenpolitik",
+      "author": "Lara Jäkel"
+    },
+    {
+      "title": "23 Tote bei Busunglück im Osten der Türkei",
+      "teaser": "Bei einem schweren Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Menschen wurden verletzt. Die Straßen- und Wetterverhältnisse könnten zu dem Unfall geführt haben.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35f2c25a25007e0a3723f0/5ef61430d2026b2f83969e189445c8f9/ci23x11-w200/641764813-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Provinz Erzurum"
+    },
+    {
+      "title": "„Das ist nicht mehr der Kanzler des Aufbruchs, das ist jetzt der Kanzler der kleinen Schritte“",
+      "url": "https://www.welt.de/politik/deutschland/video6b3657d44c0bb151399da225/friedrich-merz-als-kanzler-der-kleinen-schritte-oliver-lembcke-analysiert-die-neujahrsansprache.html",
+      "image_url": "https://images.welt.de/6b3657d44c0bb151399da225/53d41084b0208400a916b3fae8e4673c/ci16x9-w200/gyi-2311256786-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Merz’ Neujahrsansprache",
+      "author": "7 Min"
+    },
+    {
+      "title": "„Der neue 1. Mai in Berlin“",
+      "url": "https://www.welt.de/politik/deutschland/video6b3654034c0bb151399da1da/silvester-in-berlin-wird-zum-neuen-1-mai-gdp-chef-stefan-weh-ueber-polizeieinsaetze-und-boellerverbote.html",
+      "image_url": "https://images.welt.de/6b3654034c0bb151399da1da/3424be7a04257c0f3b7a64d3ca9e7483-master/ci16x9-w200/dpa-com-261230-935-1839105-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Davon ist in diesem CIA-Bericht überhaupt nicht die Rede“",
+      "url": "https://www.welt.de/politik/ausland/video6b364a195a25007e0a372a40/donald-trump-unter-druck-cia-bericht-zu-kuba-widerspricht-seiner-begruendung-fuer-us-angriffe.html",
+      "image_url": "https://images.welt.de/6b364a195a25007e0a372a40/ef6aa52e94f1715e6804012df268eb6b-master/ci16x9-w200/dpa-com-261230-99-695662-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "US-Angriff auf Kuba",
+      "author": "5 Min"
+    },
+    {
+      "title": "„Auf einen Hauptpunkt geht er nicht ein“",
+      "url": "https://www.welt.de/politik/deutschland/video6b3647d1ef53c0d3c695f395/friedrich-merz-und-seine-neujahrsansprache-nikolaus-doll-ueber-die-fehlenden-antworten-des-kanzlers.html",
+      "image_url": "https://images.welt.de/6b3647d1ef53c0d3c695f395/2257e5295058205b8b38d6c638128ea7-master/ci16x9-w200/gyi-2311256935-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Merz' Neujahrsansprache",
+      "author": "5 Min"
+    },
+    {
+      "title": "Berliner Feuerwehr erwartet „die heißeste Nacht des Jahres“",
+      "url": "https://www.welt.de/politik/deutschland/video6b363af9b4dce2e65c89e179/silvester-berliner-feuerwehr-erwartet-die-heisseste-nacht-des-jahres.html",
+      "image_url": "https://images.welt.de/6b363af9b4dce2e65c89e179/bf529a5e5b1207db725a6ce7ef4202e7-master/ci16x9-w200/dpa-com-20090101-260101-911-005737-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester",
+      "author": "3 Min"
     },
     {
       "title": "Mindestens eine Affäre – Anwältin soll für China US-Diplomaten umgarnt haben",
@@ -183,44 +273,12 @@
       "topic": "Liste veröffentlicht"
     },
     {
-      "title": "„Bin nicht stolz auf die Ankündigung von Friedrich Merz, der mir eigentlich nur noch leidtut“",
-      "url": "https://www.welt.de/politik/deutschland/video6b362badb4dce2e65c89e05b/wolfgang-kubicki-kritisiert-friedrich-merz-und-sieht-bundesregierung-auf-der-intensivstation.html",
-      "image_url": "https://images.welt.de/6b362badb4dce2e65c89e05b/6def541154c950019eb0bdf1cbecde71-master/ci16x9-w200/kubicki-png",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Wolfgang Kubicki",
-      "author": "5 Min"
-    },
-    {
-      "title": "Medikamente auf Rezept werden teurer – Zuzahlung steigt auf bis zu 15 Euro",
-      "url": "https://www.welt.de/politik/deutschland/video6b362d8da11b8fcd318501f1/ab-januar-medikamente-auf-rezept-werden-teurer-zuzahlung-steigt-auf-bis-zu-15-euro.html",
-      "image_url": "https://images.welt.de/6b362d8da11b8fcd318501f1/d10ca693dc96b952bffdc235f64a4580-master/ci16x9-w200/dpa-com-261230-935-1837364-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Ab Januar",
-      "author": "28 Sek"
-    },
-    {
-      "title": "„Die Preise haben im Vergleich zu den letzten Wochen schon etwas angezogen“",
-      "url": "https://www.welt.de/politik/deutschland/video6b361f3fe383b776c4d3b7a7/spritpreise-die-preise-haben-im-vergleich-zu-den-letzten-wochen-schon-etwas-angezogen.html",
-      "image_url": "https://images.welt.de/6b361f3fe383b776c4d3b7a7/dfbcedffac021d31da6a63cd40f7ea2f-master/ci16x9-w200/dpa-com-261230-936-183910-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Spritpreise",
-      "author": "4 Min"
-    },
-    {
-      "title": "„Ruft eindeutig zu Gewalttaten auf“ – Extremismusforscher über „Gen Z regelt“",
-      "url": "https://www.welt.de/politik/deutschland/video6b361d5fa11b8fcd318500a4/zu-silvester-ruft-eindeutig-zu-gewalttaten-auf-extremismusforscher-ueber-gen-z-regelt.html",
-      "image_url": "https://images.welt.de/6b361d5fa11b8fcd318500a4/8ae28fc24f98f8ba4bb3948f2b3b6494-master/ci16x9-w200/dpa-com-261212-935-1803281-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Zu Silvester",
-      "author": "5 Min"
-    },
-    {
-      "title": "„Wir haben eine ganze Menge vor“ – Ulrich Siegmund blickt auf 2027",
-      "url": "https://www.welt.de/politik/deutschland/video6b361e5e5a25007e0a3726f1/neujahrsansprache-wir-haben-eine-ganze-menge-vor-ulrich-siegmund-blickt-auf-2027.html",
-      "image_url": "https://images.welt.de/6b361e5e5a25007e0a3726f1/8d58f8c92463c621e7cf75385125f16f-master/ci16x9-w200/2026-12-22t110255z-1208120723-rc2bapal54di-rtrmadp-3-germany-politics-afd-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Neujahrsansprache",
-      "author": "4 Min"
+      "title": "„Hört doch mit dem Geheule auf!“ – Manuel Hagel tadelt Parteikollegen für Umgang mit der AfD",
+      "teaser": "Baden-Württembergs Innenminister Manuel Hagel setzt im Umgang mit der AfD auf Gelassenheit und konkrete Ergebnisse statt Empörung. Für ihn zeige deren Erfolg das Versagen der demokratischen Parteien.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b351a5ec30273e51803ea28/4e9252f381b76df0c3d4aa6eca4f8377-master/ci23x11-w200/dpa-com-261212-935-1804437-jpg",
+      "image_title": "„Unser Land bleibt eine stabile Demokratie und ein verlässlicher Rechtsstaat“, versichert Hagel",
+      "topic": "Baden-Württemberg"
     },
     {
       "title": "„Der Krieg wird 2027 weitergehen und sich sogar ausweiten“",
@@ -230,6 +288,14 @@
       "image_title": "23. Dezember: Feuerwehrkräfte bekämpfen nach einem russischen Drohnenangriff im Zentrum von Kiew einen Brand in einem Büro des Roten Kreuzes",
       "topic": "Ukraine",
       "author": "Christoph B. Schiltz"
+    },
+    {
+      "title": "Noch vor AfD-Regierungsübernahme – Pistorius entzog Sachsen-Anhalt geheime Militärpläne",
+      "teaser": "Verteidigungsminister Boris Pistorius ließ den geheimen „Operationsplan Deutschland“ schon im November aus Magdeburg abholen. Das Dokument enthält heikle Pläne für den Truppen-Transit an die Nato-Ostflanke.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3509d205caf6f0d9125fab/6b72e4a9777af2e6dacaf4d388525195-master/ci23x11-w200/dpa-com-261217-935-1816031-jpg",
+      "image_title": "17.12.2026, Berlin: Boris Pistorius (SPD), Bundesminister der Verteidigung, nimmt an der Eröffnung des Gemeindetags 2026 des Zentralrats der Juden in Deutschland im Hotel Intercontinental teil. Auf dem Programm stehen unter anderem Diskussionen über Antisemitismusbekämpfung, Israel und die Zukunft der Erinnerungskultur. (zu dpa: «Pistorius: Weidels Worte zu jüdischem Leben «niederträchtig»») Foto: Fabian Sommer/dpa +++ dpa-Bildfunk +++",
+      "topic": "Sorge vor Abfluss nach Russland"
     },
     {
       "title": "Göring-Eckardt verlost Treffen – Grüne in Sachsen-Anhalt bitten um „Weihnachtsgeld von Omi“",
@@ -356,73 +422,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Nach US-Angriff",
       "author": "Leonhard Landes"
-    },
-    {
-      "title": "„Putin hat eine verschleierte nukleare Drohung ausgesprochen“, warnt der Ex-Geheimdienstchef",
-      "teaser": "Putin hat gegenüber Finnlands Präsident sein Bedauern über eine Luftraumverletzung ausgedrückt. Der Ex-Chef des finnischen Militärgeheimdiensts, Pekka Toveri, sieht eine andere Strategie des Kreml-Chefs.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b33cf485a25007e0a3702f4/337c47ed48137fc36cc8c729ac06fa58-master/ci23x11-w200/2026-12-28t185751z-690762937-rc25hpaur5vn-rtrmadp-3-ukraine-crisis-russia-finland-putin-jpg",
-      "image_title": "Russian President Vladimir Putin speaks during a meeting with journalists in Moscow, Russia, December 28, 2026. Sputnik/Mikhail Metzel/Pool via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY.",
-      "topic": "Telefonat mit Stubb"
-    },
-    {
-      "title": "Einst riskierte Moskau einen Atomkrieg – heute steht Kuba allein da",
-      "teaser": "Moskau und Peking verurteilen den US-Angriff auf Kuba scharf. Doch auf konkrete Unterstützung wartet Havanna vergeblich. Dahinter steckt mehr als nur die Angst vor einer Konfrontation mit Washington.",
-      "url": "https://www.welt.de/politik/ausland/plus6b337d4ba4f50cb842f6bafb/angriff-auf-havanna-einst-riskierte-moskau-einen-atomkrieg-heute-steht-kuba-allein-da.html",
-      "image_url": "https://images.welt.de/6b337d4ba4f50cb842f6bafb/44812034f23404243d3abcb0594cfa08/ci23x11-w200/126096985-jpg",
-      "image_title": "Russian President Vladimir Putin, right, and Cuban President Miguel Diaz-Canel attend their meeting at the Novo-Ogaryovo residence outside Moscow, Russia, Tuesday, Oct. 29, 2019. Putin hailed Cuba's resilience in the face of the U.S. pressure as he hosted Diaz-Canel for talks on expanding cooperation between the old allies. (Alexander Nemenov/Pool Photo via AP)",
-      "topic": "Angriff auf Havanna",
-      "author": "Pavel Lokshin"
-    },
-    {
-      "title": "Nach Telefonat mit Stubb – Tusk sieht bei Putin Strategie zur Spaltung der Nato",
-      "teaser": "Eine russische Geran-5-Kampfdrohne stürzte in Polen ab. Ministerpräsident Donald Tusk sieht Moskaus Ziel in der Spaltung der Nato – und will die Bündnispartner darüber informieren.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b33c2232e7f6136c9ba800e/32927b93c72c9ebde3b18b3fb496ca62-master/ci23x11-w200/dpa-com-261229-99-690355-jpg",
-      "image_title": "Ministerpräsident Donald Tusk erklärte am Dienstag, dass es sich bei der Drohne, die am Samstag im Osten Polens abgestürzt sei, um eine russische Drohne gehandelt habe",
-      "topic": "Absturz russischer Kampfdrohne"
-    },
-    {
-      "title": "Lawrow wirft Selenskyj vor, in Zusammenstoß zwischen Russland und Nato „seine Rettung“ zu sehen",
-      "teaser": "Moskau verschärft den Ton gegenüber der Nato. Außenminister Lawrow warnt vor einem direkten militärischen Zusammenstoß mit Russland und unterstellt dem Westen, eine Eskalation des Ukraine-Kriegs zu provozieren.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b33b668a11b8fcd3184dacc/ea6042bd2250a5deebfe84d37b1b0315-master/ci23x11-w200/dpa-com-261215-99-590797-jpg",
-      "image_title": "Der russische Außenminister Sergej Lawrow nach dem G-20-Gipfel in Miami (Archivbild)",
-      "topic": "Krieg in der Ukraine"
-    },
-    {
-      "title": "„Besteht das Risiko, dass sich das zu einem Fass ohne Boden entwickelt“ – Rubios riskante Kuba-Wette",
-      "teaser": "In Kuba scheint ein Wandel so nah wie seit Jahrzehnten nicht mehr. Ein Erfolg könnte US-Außenminister Marco Rubio den Weg ins Weiße Haus ebnen. Aber die Kritik wächst, auch in den eigenen Reihen.",
-      "url": "https://www.welt.de/politik/ausland/plus6b336d8ea11b8fcd3184d0d2/us-angriff-auf-havanna-besteht-das-risiko-dass-sich-das-zu-einem-fass-ohne-boden-entwickelt-rubios-riskante-kuba-wette.html",
-      "image_url": "https://images.welt.de/6b336d8ea11b8fcd3184d0d2/a074d0c010d8ea4925837fbc140b874c-master/ci23x11-w200/641449324-jpg",
-      "image_title": "In Little Havana in Miami genießt Marco Rubio (r.) volle Unterstützung",
-      "topic": "US-Angriff auf Havanna",
-      "author": "Meredith Lee Hill"
-    },
-    {
-      "title": "Russland plant laut Selenskyj neue Großangriffe – „Lage ist gefährlicher denn je“, warnt Ischinger",
-      "teaser": "Nach dem Abschuss eines russischen Marschflugkörpers über Finnland wächst die Sorge vor einer Ausweitung des Ukraine-Kriegs. Sicherheitsexperte Wolfgang Ischinger fordert eine gemeinsame Reaktion der Nato.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b339557a4f50cb842f6bed4/52ce51067963707fbf0c219a2eed06f7/ci23x11-w200/dpa-com-261225-99-668538-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Ukraine-Krieg"
-    },
-    {
-      "title": "„Das Verhalten des Verteidigungsministeriums ist beschämend, ehr- und würdelos“",
-      "teaser": "Verletzt und traumatisiert im Bundeswehr-Einsatz: Eigentlich sollen betroffene Soldaten besser versorgt werden. Doch in Altfällen tut sich ein riesiges Problem auf.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b293d44369371d2290f09d2/bundeswehr-veteranen-das-verhalten-des-verteidigungsministeriums-ist-beschaemend-ehr-und-wuerdelos.html",
-      "image_url": "https://images.welt.de/6b293d44369371d2290f09d2/8fc7bbdac9351ab212cd642f76c38e11-master/ci23x11-w200/255582206-jpg",
-      "image_title": "Behandlung eines Soldaten während einer Militärübung in Leipzig",
-      "topic": "Bundeswehr-Veteranen",
-      "author": "Thorsten Jungholt"
-    },
-    {
-      "title": "„Ein gewisser gläserner Deckel“ – Throm sieht AfD am Umfrage-Limit",
-      "teaser": "Der innenpolitische Sprecher der Unionsfraktion, Alexander Throm, erwartet keinen weiteren Aufstieg der Partei und verteidigt die Bilanz der Koalition.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b34e93005caf6f0d9125b9c/20fab0a60c6b959422a9f01051ff895b/ci23x11-w200/dpa-com-260923-935-1629934-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "CDU-Innenpolitiker"
     },
     {
       "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",

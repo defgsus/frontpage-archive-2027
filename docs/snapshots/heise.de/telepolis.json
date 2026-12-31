@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:54+00:00",
+  "timestamp": "2026-12-31T19:10:26+00:00",
   "url": "https://www.heise.de/tp/",
   "response": {
     "status": 200
@@ -19,6 +19,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "KI und die deutsche Kunst, keine Fehler zu machen",
+      "teaser": "Wer Fehler vermeiden will, muss manchmal welche machen dürfen. Die Forschung zur Fehlerkultur wirft ein interessantes Licht auf Deutschlands Umgang mit KI.",
+      "url": "https://www.heise.de/article/KI-und-die-deutsche-Kunst-keine-Fehler-zu-machen-11574079.html",
+      "image_title": "Mann an einem Notebook schlägt die Hände über dem Kopf zusammen. Verzweifelt."
+    },
+    {
+      "title": "Kitaplatz vorhanden? Dann dürfen Eltern im Spannungsfall nicht mehr kündigen",
+      "teaser": "Bisher durften Mütter mit Kindern unter 15 frei kündigen. Ab 2027 entscheidet die Arbeitsagentur – und ein Kitaplatz wird zum Grund für eine Verpflichtung.",
+      "url": "https://www.heise.de/article/Kitaplatz-vorhanden-Dann-duerfen-Eltern-im-Spannungsfall-nicht-mehr-kuendigen-11573983.html",
+      "image_title": "Paramedic,Wearing,Personal,Protective,Equipment,Ppe,Holding,Folder,Standing,In"
+    },
     {
       "title": "Das Pentagon lernt von den Drogenkartellen",
       "teaser": "Was Kokainschmuggler für ihre Geschäfte entwickelt haben, soll künftig amerikanische Truppen im Pazifik versorgen. Dahinter steckt ein strategisches Problem.",
@@ -119,18 +131,6 @@
       "teaser": "Mehr Vielfalt durch Zufall? Teile des Programms auszulosen, würde das Selbstverständnis der Programmmacher herausfordern. Ein Debattenbeitrag.",
       "url": "https://www.heise.de/article/Oeffentlich-rechtlicher-Rundfunk-Das-Los-ist-unbestechlich-11569775.html",
       "image_title": "Lostrommel mit Kugeln, die verschiedene Rundfunkangebote symbolisieren."
-    },
-    {
-      "title": "AfD gegen das Bauhaus: Droht der Welterbe-Stätte in Dessau der „stille Tod“?",
-      "teaser": "Die AfD will Fördermittel kürzen und eine „patriotische Kulturpolitik“ durchsetzen. Über 2.500 Unterzeichner stellen sich mit dem Bauhaus-Manifest dagegen.",
-      "url": "https://www.heise.de/article/AfD-gegen-das-Bauhaus-Droht-der-Welterbe-Staette-in-Dessau-der-stille-Tod-11572395.html",
-      "image_title": "Das Bauhausgebäude in Dessau mit der Aufschrift Bauhaus an der Fassade"
-    },
-    {
-      "title": "Entrechtet und übersehen: Obdachlosigkeit im Winter",
-      "teaser": "Wer im Winter auf der Straße lebt, riskiert sein Leben. Doch statt Schutz droht manchen EU-Bürgern der Verlust des Aufenthaltsrechts.",
-      "url": "https://www.heise.de/article/Entrechtet-und-uebersehen-Obdachlosigkeit-im-Winter-11561261.html",
-      "image_title": "Ein Mann mit einer Suppe in der Hand"
     },
     {
       "title": "Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien",

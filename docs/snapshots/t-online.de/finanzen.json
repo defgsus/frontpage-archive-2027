@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:58:51+00:00",
+  "timestamp": "2026-12-31T19:10:21+00:00",
   "url": "https://www.t-online.de/finanzen/",
   "response": {
     "status": 200
@@ -176,9 +176,15 @@
   ],
   "articles": [
     {
-      "title": "\"Dann liege ich nachts im Bett und grüble\"",
+      "title": "Luxuskonzern zerstört Zehntausende Artikel",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598656/gucci-mutterkonzern-kering-zerstoert-zehntausende-luxusartikel-.html",
+      "image_url": "https://images.t-online.de/2026/12/A36reoJnH3Hm/0x217:4200x2362/fit-in/1920x0/gucci-filiale-in-shanghai.jpg",
+      "image_title": "imago images 0891633593"
+    },
+    {
+      "title": "\"Hier ist ziemlich klar, wer den Unfall gebaut hat\"",
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101582858/saarstahl-chef-warnt-eu-wegen-co-politik-hier-arbeiten-13000-menschen-.html",
-      "image_url": "https://images.t-online.de/2026/09/gi6T90jfj3J3/0x53:2048x1152/fit-in/1920x0/im-saarland-werden-milliarden-fuer-den-umbau-der-stahlproduktion-investiert-archivbild.jpg",
+      "image_url": "https://images.t-online.de/2026/09/gi6T90jfj3J3/8x0:2019x1346/fit-in/1920x0/im-saarland-werden-milliarden-fuer-den-umbau-der-stahlproduktion-investiert-archivbild.jpg",
       "image_title": "Stahlunternehmen Dillinger Hütte"
     },
     {
@@ -204,12 +210,6 @@
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101597832/august-meschede-schinkenhersteller-im-sauerland-gibt-auf-nach-179-jahren.html",
       "image_url": "https://images.t-online.de/2026/12/A4UuSifEsZLI/0x67:960x640/fit-in/960x0/image.jpg",
       "image_title": "Sauerländer Bauern-Knochenschinken: Diese und andere Spezialitäten hat die August Meschede GmbH seit 1848 produziert. (Symbolfoto)"
-    },
-    {
-      "title": "Bitcoin-Uhr tickt: Warum Experten für 2027 optimistisch sind",
-      "url": "https://www.t-online.de/finanzen/aktuelles/kryptowaehrung/id_101590622/bitcoin-experten-glauben-trotz-krypto-crash-an-ein-comeback-2027.html",
-      "image_url": "https://images.t-online.de/2026/12/rCizi51lb1uw/0x0:1536x1024/fit-in/1536x0/image.png",
-      "image_title": "Quantensicherheit: Es ist fünf vor zwölf für Bitcoin und Co."
     },
     {
       "title": "DAX Top Aktien heute",
@@ -245,7 +245,7 @@
     },
     {
       "title": "News unserer Partner",
-      "url": "https://www.t-online.de/finanzen/boerse/ticker/hintergrund-altersvorsorge-ueber-die-boerse-mehr-chance-als-risiko-/0DBB3E00C9136DBC/"
+      "url": "https://www.t-online.de/finanzen/boerse/ticker/supertalent-jj-gabriel-wechselt-von-england-nach-spanien/0DBB3E00C46B7FB8/"
     },
     {
       "title": "Analysten erwarten steigende Kurse – doch deren Bilanz ist ernüchternd",
@@ -287,22 +287,22 @@
       "image_title": "Ältere Frau prüft ihre Finanzen: Ob sich der Wechsel ins Altersvorsorgedepot kurz vor der Rente lohnt, hängt vom alten Vertrag ab."
     },
     {
-      "title": "Das ändert sich 2027 für Minijobber",
-      "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101542068/minijob-aenderung-2027-das-aendert-sich-fuer-millionen-arbeitnehmer.html",
-      "image_url": "https://images.t-online.de/2026/10/KjMLeG43jdvH/0x0:6192x4128/fit-in/1920x0/image.jpg",
-      "image_title": "imago images 0868531208"
-    },
-    {
       "title": "Diese Krankenkassen werden 2027 teurer",
-      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-diese-krankenkassen-erhoehen-die-beitraege.html",
+      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-diese-krankenkassen-erhoehen-beitraege-fuer-versicherte.html",
       "image_url": "https://images.t-online.de/2026/12/L8b8P6mGY6Fn/0x0:4252x2835/fit-in/1920x0/gesundheitskarte-einer-krankenkasse-zahlreiche-kassen-heben-zum-jahreswechsel-ihre-zusatzbeitraege-an-bei-anderen-kassen-sinken-sie-derweil.jpg",
       "image_title": "Gesundheitskarte einer Krankenkasse: Zahlreiche Kassen heben zum Jahreswechsel ihre Zusatzbeiträge an, bei anderen Kassen sinken sie derweil."
     },
     {
-      "title": "Was jetzt auf Rentner und Arbeitnehmer zukommt",
-      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/renten-aenderungen-2027-das-aendert-sich-jetzt-bald-fuer-millionen-rentner.html",
-      "image_url": "https://images.t-online.de/2026/12/QKCvyZJXPwhb/0x0:2120x1413/fit-in/1920x0/aelteres-paar-liest-ein-schreiben-symbolbild-2027-aendern-sich-wieder-einige-regeln-bei-der-rente.jpg",
-      "image_title": "Älteres Paar liest ein Schreiben (Symbolbild): 2027 ändern sich wieder einige Regeln bei der Rente."
+      "title": "Das ändert sich 2027 für Minijobber",
+      "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101542068/minijob-aenderungen-2027-das-aendert-sich-fuer-millionen-arbeitnehmer.html",
+      "image_url": "https://images.t-online.de/2026/10/KjMLeG43jdvH/0x0:6192x4128/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0868531208"
+    },
+    {
+      "title": "Diese Produkte verschwinden aus den Supermarktregalen",
+      "url": "https://www.t-online.de/finanzen/ratgeber/leben/id_101596854/supermarkt-diese-produkte-verschwinden-aus-den-regalen.html",
+      "image_url": "https://images.t-online.de/2026/12/SSCdiswmNXKS/0x0:2048x1365/fit-in/1920x0/jedes-jahr-werden-grossen-waldflaechen-abgeholzt-symbolbild.jpg",
+      "image_title": "Abgeholzte Wälder"
     },
     {
       "title": "Inflation und Warenkorb: Grundlage zur Bestimmung der Inflationsrate",
@@ -317,10 +317,10 @@
       "image_title": "Eine Frau blickt auf ihr Laptop (Symbolbild): Viele Menschen möchten früher in Rente gehen, als es die gesetzliche Regelaltersgrenze vorsieht."
     },
     {
-      "title": "Für diese Rentner wird es besonders teuer",
-      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_46248794/krankenversicherung-in-der-rente-so-hoch-sind-die-kosten-fuer-rentner.html",
-      "image_url": "https://images.t-online.de/2021/05/88657056v2/150x85:1620x1080/fit-in/1620x0/eine-aerztin-im-gespraech-mit-einer-rentnerin-symbolbild-im-alter-sind-viele-menschen-in-der-krankenversicherung-der-rentner.jpg",
-      "image_title": "Eine Ärztin im Gespräch mit einer Rentnerin (Symbolbild): Im Alter sind viele Menschen in der Krankenversicherung der Rentner."
+      "title": "Wichtig für Rentenanspruch: Hier sollten Sie genau hinschauen",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_83780504/rentenversicherungsverlauf-pruefen-so-schliessen-sie-luecken-im-rentenkonto.html",
+      "image_url": "https://images.t-online.de/2024/01/WvWGYFnwRvS5/381x158:1742x1161/fit-in/1742x0/versicherungsverlauf-pruefen-das-erste-schreiben-erhalten-sie-zusammen-mit-ihrer-ersten-renteninformation.jpg",
+      "image_title": "Versicherungsverlauf prüfen: Das erste Schreiben erhalten Sie zusammen mit Ihrer ersten Renteninformation."
     },
     {
       "title": "Wie viele Rentenpunkte sind maximal möglich?",
@@ -329,16 +329,16 @@
       "image_title": "Glückliches älteres Paar auf einer Bank (Symbolbild): Je mehr Rentenpunkte Sie sammeln, desto üppiger fällt Ihre Rente aus."
     },
     {
+      "title": "Für diese Rentner wird es besonders teuer",
+      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_46248794/krankenversicherung-in-der-rente-so-hoch-sind-die-kosten-fuer-rentner.html",
+      "image_url": "https://images.t-online.de/2021/05/88657056v2/150x85:1620x1080/fit-in/1620x0/eine-aerztin-im-gespraech-mit-einer-rentnerin-symbolbild-im-alter-sind-viele-menschen-in-der-krankenversicherung-der-rentner.jpg",
+      "image_title": "Eine Ärztin im Gespräch mit einer Rentnerin (Symbolbild): Im Alter sind viele Menschen in der Krankenversicherung der Rentner."
+    },
+    {
       "title": "Darum ist die Beamtenpension oft höher als die gesetzliche Rente",
       "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/altersvorsorgefuerbeamte/id_89857914/pension-fuer-beamten-darum-ist-sie-oft-hoeher-als-die-gesetzliche-rente.html",
       "image_url": "https://images.t-online.de/2021/06/89889966v2/150x152:1620x1080/fit-in/1620x0/seniorenpaar-auf-der-terrasse-symbolbild-die-versorgung-von-pensionaeren-orientiert-sich-am-letzten-bruttogehalt.jpg",
       "image_title": "Seniorenpaar auf der Terrasse (Symbolbild): Die Versorgung von Pensionären orientiert sich am letzten Bruttogehalt."
-    },
-    {
-      "title": "Wichtig für Rentenanspruch: Hier sollten Sie genau hinschauen",
-      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_83780504/rentenversicherungsverlauf-pruefen-so-schliessen-sie-luecken-im-rentenkonto.html",
-      "image_url": "https://images.t-online.de/2024/01/WvWGYFnwRvS5/381x158:1742x1161/fit-in/1742x0/versicherungsverlauf-pruefen-das-erste-schreiben-erhalten-sie-zusammen-mit-ihrer-ersten-renteninformation.jpg",
-      "image_title": "Versicherungsverlauf prüfen: Das erste Schreiben erhalten Sie zusammen mit Ihrer ersten Renteninformation."
     },
     {
       "title": "Wo finde ich meine Steuer-ID?",
