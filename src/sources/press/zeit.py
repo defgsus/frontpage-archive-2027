@@ -30,6 +30,8 @@ class Zeit(Scraper):
 
 
 class ZeitSchule(Scraper):
+    # They do provide content but i am too lazy right now to fix the scraper
+    # The SUB_URLS (and the whole page) have changed a lot
     DO_SCRAPE = False
 
     ID = "zeitfuerdieschule.de"
