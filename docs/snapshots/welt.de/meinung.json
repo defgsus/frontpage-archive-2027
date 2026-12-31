@@ -1,0 +1,353 @@
+{
+  "timestamp": "2026-12-31T11:59:01+00:00",
+  "url": "https://www.welt.de/debatte/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Wie sich die Kirche von England den Islamisten anbiedert",
+      "teaser": "In Mosambik enthaupten Islamisten 34 Christen. Die Erzbischöfin von Canterbury bezeichnete die Täter als „Militante“. Die Angst, „Islamisten“ zu sagen, ist bezeichnend.",
+      "url": "https://www.welt.de/debatte/article6b3508fa5a25007e0a37189d/grossbritannien-wie-sich-die-kirche-von-england-den-islamisten-anbiedert.html",
+      "image_url": "https://images.welt.de/6b3508fa5a25007e0a37189d/00e1e7b55afd8b1d56133cab2479190d/ci23x11-w200/2026-12-25t110455z-1369376294-rc2xepacivdk-rtrmadp-3-christmas-season-britain-archbishop-jpg",
+      "image_title": "Die Erzbischöfin von Canterbury, Sarah Mullally",
+      "topic": "Großbritannien",
+      "author": "Henry Donovan"
+    },
+    {
+      "title": "Die Tücken des Erinnerns",
+      "teaser": "Wer aus der Vergangenheit die falschen Schlüsse zieht, gefährdet seine politischen Ziele in der Gegenwart. Was auch der leichtfertige Umgang mit der AfD zeigt.",
+      "url": "https://www.welt.de/debatte/plus6b34c23890300480bed20e47/afd-und-nationalsozialismus-die-tuecken-des-erinnerns.html",
+      "image_url": "https://images.welt.de/6b34c23890300480bed20e47/f6304ab0e4cd0ab178c7269095de09f8-master/ci23x11-w200/michael-wolffsohn-welt",
+      "image_title": "Michael Wolffsohn, Historiker und Publizist",
+      "topic": "AfD und Nationalsozialismus",
+      "author": "Michael Wolffsohn"
+    },
+    {
+      "title": "Die Böller des Menschen sind unantastbar",
+      "teaser": "Jeder hat das verbriefte Recht, sich knallend zu artikulieren.",
+      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b35053c5a25007e0a37182e/zippert-zappt-die-boeller-des-menschen-sind-unantastbar.html",
+      "image_url": "https://images.welt.de/6b35053c5a25007e0a37182e/bb041dbc4203365168f27768c69b0776/ci23x11-w200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg",
+      "image_title": "WELT-Kolumnist Hans Zippert",
+      "topic": "Zippert zappt",
+      "author": "Hans Zippert"
+    },
+    {
+      "title": "Echte künstliche Intelligenz beginnt mit einer Fähigkeit, die Sprachmodelle nicht beherrschen",
+      "teaser": "Wirtschaft und Politik diskutieren über die vermeintliche Superintelligenz aus den USA. Dabei verengt sich die Debatte auf die Large Language Models. Aber wie soll ein Sprach-Algorithmus ohne Augen jemals intelligent sein?",
+      "url": "https://www.welt.de/debatte/article6af589f450175c81de7a2a98/seit-ueber-20-jahren-erforsche-ich-ki-darum-habe-ich-keine-angst-vor-superintelligenz.html",
+      "image_url": "https://images.welt.de/6af589f450175c81de7a2a98/dbbc537c6422c4ac4b9f6c4e105834a6/ci23x11-w200/neu-5810c6ec-c2a5-4565-8ea7-784598a40b3b-srgb-jpg",
+      "image_title": "Bleibt der KI verschlossen: Caravaggios Narziss",
+      "topic": "Superintelligenz",
+      "author": "Daniel Cremers"
+    },
+    {
+      "title": "Der Fluch der falschen Lehren",
+      "teaser": "Neville Chamberlain wollte die Katastrophe des Ersten Weltkriegs nicht wiederholen – und bereitete die nächste vor. Darin liegt eine Warnung für Europas Umgang mit Wladimir Putin.",
+      "url": "https://www.welt.de/debatte/plus6b34e46005caf6f0d9125ac3/umgang-mit-russland-der-fluch-der-falschen-lehren.html",
+      "image_url": "https://images.welt.de/6b34e46005caf6f0d9125ac3/156a973df447206b94dd6b5ed9436575/ci23x11-w200/dwosb-jacques-schuster-blau",
+      "image_title": "Jacques Schuster, Chefredakteur WELT AM SONNTAG",
+      "topic": "Umgang mit Russland",
+      "author": "Jacques Schuster"
+    },
+    {
+      "title": "Die Deutsche Bahn will Dampfloks reaktivieren",
+      "teaser": "So kann auch auf nicht elektrifizierten Strecken gefahren werden.",
+      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b340d7e5a25007e0a370820/zippert-zappt-die-deutsche-bahn-will-dampfloks-reaktivieren.html",
+      "image_url": "https://images.welt.de/6b340d7e5a25007e0a370820/3a9f76c3159273cfd1ec5607ed652290/ci23x11-w200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg",
+      "image_title": "WELT-Kolumnist Hans Zippert",
+      "topic": "Zippert zappt",
+      "author": "Hans Zippert"
+    },
+    {
+      "title": "Wie Arbeitsminister Schweitzer den Jobabbau forciert",
+      "teaser": "Die deutsche Industrie verliert jeden Monat 15.000 Jobs. Und auch 2027 wird ein maues Jahr für den deutschen Arbeitsmarkt. Denn die Lohnkosten werden immer erdrückender, und der Mindestlohn steigt sprunghaft.",
+      "url": "https://www.welt.de/debatte/plus6b339d600da46a4fa150ed7b/mindestlohn-und-rente-wie-arbeitsminister-schweitzer-den-jobabbau-forciert.html",
+      "image_url": "https://images.welt.de/6b339d600da46a4fa150ed7b/2b75a4c8e014b32344ce3af9c9f0757c/ci23x11-w200/635754508-jpg",
+      "image_title": "Alexander Schweitzer (SPD) mit Bundeskanzler Friedrich Merz (CDU)",
+      "topic": "Mindestlohn und Rente",
+      "author": "Dorothea Siems"
+    },
+    {
+      "title": "Der Krieg wird erst enden, wenn das Putin-Regime fällt",
+      "teaser": "Krieg erfordert außergewöhnliche Maßnahmen. Die Regeln der Friedenszeit kann man nicht auf den heutigen Ausnahmezustand übertragen. Aber genau das versuchen die europäischen Entscheidungsträger.",
+      "url": "https://www.welt.de/debatte/article6b337f0c5a25007e0a36f7f9/russland-der-krieg-wird-erst-enden-wenn-das-putin-regime-faellt.html",
+      "image_url": "https://images.welt.de/6b337f0c5a25007e0a36f7f9/1bb7c09452efb5d09842a6df437b2f14/ci23x11-w200/dwosb-gastbeitrag-kasparow-aw-jpg",
+      "image_title": "DWOSB_GastBeitrag_Kasparow_aw.jpg",
+      "topic": "Russland",
+      "author": "Garri Kasparow"
+    },
+    {
+      "title": "Jetzt ist der Moment für eine engere Zusammenarbeit zwischen der EU und Israel",
+      "teaser": "Nirgendwo liegen die Vorteile einer Kooperation so deutlich auf der Hand wie im Verteidigungsbereich und bei der Terrorabwehr, schreibt der Präsident der europäischen Rabbiner in einem Gastbeitrag.",
+      "url": "https://www.welt.de/debatte/article6b337d4ba11b8fcd3184d28a/regierungswechsel-jetzt-ist-der-moment-fuer-eine-engere-zusammenarbeit-zwischen-der-eu-und-israel.html",
+      "image_url": "https://images.welt.de/6b337d4ba11b8fcd3184d28a/c58e4b58c5427473dbd56329f8aefc35/ci23x11-w200/apdpa-8825e4dd20ef43bcaa16e948bfcb1fa5-jpg",
+      "image_title": "Willkommen in Jerusalem: Die EU-Außenbeauftragte Kaja Kallas und Israels neuer Außenminister Yair Lapid",
+      "topic": "Regierungswechsel",
+      "author": "Pinchas Goldschmidt"
+    },
+    {
+      "title": "Afrikas Staatschefs sollten aufhören, den Westen für ihr eigenes Versagen verantwortlich zu machen",
+      "teaser": "Afrikas koloniale Vergangenheit wirkt bis heute nach. Doch viele afrikanische Staatschefs benutzen die Geschichte, um von Korruption und Misswirtschaft in der Gegenwart abzulenken, schreibt die Südafrikanerin Phapano Phasha.",
+      "url": "https://www.welt.de/debatte/article6aba670cd9cc0d20fc97897b/kolonialismus-erbe-afrikas-staatschefs-sollten-aufhoeren-den-westen-fuer-ihr-eigenes-versagen-verantwortlich-zu-machen.html",
+      "image_url": "https://images.welt.de/6aba670cd9cc0d20fc97897b/59fc524209fa845280243620035d50c8/ci23x11-w200/621060622-jpg",
+      "image_title": "Kenias Präsident William Ruto spricht vor der UN-Vollversammlung",
+      "topic": "Kolonialismus-Erbe",
+      "author": "Phapano Phasha"
+    },
+    {
+      "title": "Warum 2027 das Jahr der analogen Renaissance werden muss",
+      "teaser": "Der Mensch konnte Jahrtausende offline überleben. Denkt heutzutage noch jemand darüber nach, welche Vorteile es hätte, wenn wir unser Smartphone einfach mal beiseitelegen würden?",
+      "url": "https://www.welt.de/debatte/plus6b2234fbf68742fe093f13ee/ki-muell-warum-2027-das-jahr-der-analogen-renaissance-werden-muss.html",
+      "image_url": "https://images.welt.de/6b2234fbf68742fe093f13ee/27e80488c231144ca37883ab6abb18e2/ci23x11-w200/img-0096-jpeg",
+      "image_title": "WELT-Gastautorin Rebecca Brodsky",
+      "topic": "KI-Müll",
+      "author": "Rebecca Brodsky"
+    },
+    {
+      "title": "Mal sehen, ob Angela Merkel da wirklich hängt",
+      "teaser": "Das Porträt der Ex-Kanzlerin sorgt für Furore.",
+      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b327709d4ca574e749cc743/zippert-zappt-mal-sehen-ob-angela-merkel-da-wirklich-haengt.html",
+      "image_url": "https://images.welt.de/6b327709d4ca574e749cc743/36be08b4f91353db835b78b01ca6275f/ci23x11-w200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg",
+      "image_title": "WELT-Kolumnist Hans Zippert",
+      "topic": "Zippert zappt",
+      "author": "Hans Zippert"
+    },
+    {
+      "title": "Das Kalkül hinter Donald Trumps Angriff",
+      "teaser": "Eine Militäraktion zur Befreiung Kubas wäre nicht nur illegal, sondern kontraproduktiv. Es reicht ein Warnschuss der USA. Schon jetzt hat der US-Präsident in der Karibik viel erreicht.",
+      "url": "https://www.welt.de/debatte/plus6b322635a11b8fcd3184b995/kuba-das-kalkuel-hinter-donald-trumps-angriff.html",
+      "image_url": "https://images.welt.de/6b322635a11b8fcd3184b995/292101b5debea2389ce13b6455b280aa/ci23x11-w200/dpa-com-261228-99-683258-jpg",
+      "image_title": "Little Havana (Florida): Exilkubaner feiern Donald Trump",
+      "topic": "Kuba",
+      "author": "Alan Posener"
+    },
+    {
+      "title": "Diesmal hat der Rechtsstaat standgehalten",
+      "teaser": "Eine syrische Mutter und ihre vierjährige Tochter werden am Münchner Flughafen zurückgewiesen und nach Damaskus geschickt. Es gibt heftige Proteste. Doch der Staat lässt sich nicht unter Druck setzen und vollzieht geltendes Recht. Endlich mal.",
+      "url": "https://www.welt.de/debatte/plus6b3235965a25007e0a36e20a/zurueckweisung-in-muenchen-diesmal-hat-der-rechtsstaat-standgehalten.html",
+      "image_url": "https://images.welt.de/6b3235965a25007e0a36e20a/cb38f3d9e2b37a9e97ac23a0aaaff589/ci23x11-w200/dwosb-autor-fatina-keilani-gruen-jpg",
+      "image_title": "WELT-Autorin Fatina Keilani",
+      "topic": "Zurückweisung in München",
+      "author": "Fatina Keilani"
+    },
+    {
+      "title": "Wie in Deutschland private Vermieter vergrault werden",
+      "teaser": "Immer neue Vorschriften zum Mieterschutz überfordern Millionen privater Eigentümer, die nur eine oder zwei Wohnungen besitzen. Was oft der Altersvorsorge dienen sollte, wird zunehmend zum Risiko.",
+      "url": "https://www.welt.de/debatte/plus6b2a273466f4895ef19b8378/alterseinkommen-wie-in-deutschland-private-vermieter-vergrault-werden.html",
+      "image_url": "https://images.welt.de/6b2a273466f4895ef19b8378/079730d1505a3ddf655dde6bccc8cfdf/ci23x11-w200/dpa-com-261213-935-1804659-jpg",
+      "image_title": "Vermeintliches Betongold in Erfurt",
+      "topic": "Alterseinkommen",
+      "author": "Jochen Zimmermann"
+    },
+    {
+      "title": "Die Anmaßung der U-Boot-Christen",
+      "teaser": "Einmal im Jahr in der Kirche auftauchen – und dann gleich nach vorne zum Empfang der Kommunion. Dem modernen Menschen soll heute eben alles zustehen. Sogar Gott.",
+      "url": "https://www.welt.de/debatte/article6b3149a32ac8a45f3cc150c4/einmal-im-jahr-in-die-kirche-die-anmassung-der-u-boot-christen.html",
+      "image_url": "https://images.welt.de/6b3149a32ac8a45f3cc150c4/1ebfba719f095be5d7c8861618e5f73e/ci23x11-w200/114722561-jpg",
+      "image_title": "Besucher des Weihnachtsgottesdienstes im Freiburger Münster",
+      "topic": "Religion",
+      "author": "Theo Hoenhorst"
+    },
+    {
+      "title": "Trump, die deutschen Medien und die Rettung im letzten Moment",
+      "teaser": "Jahrelang haben Deutschlands Medien fast einstimmig behauptet, Donald Trump wolle die USA in eine faschistische Diktatur verwandeln. Was ist von diesen Prognosen übrig geblieben?",
+      "url": "https://www.welt.de/debatte/plus6af6d8149849eea0701e14a3/us-praesident-trump-und-die-deutschen-medien-waren-die-warnungen-vor-einer-diktatur-ueberzogen.html",
+      "image_url": "https://images.welt.de/6af6d8149849eea0701e14a3/c63b9ea83c2f74a64f80fc500ba64551-master/ci23x11-w200/c1bcdaad-b307-476f-aeca-fb838b834e0c-srgb",
+      "image_title": "Deutsches: Feindbild: Donald Trump im Oktober 2026",
+      "topic": "US-Präsident",
+      "author": "Frank Lübberding"
+    },
+    {
+      "title": "Die heikle Frage, wer für Deutschland noch den „roten Knopf“ drückt",
+      "teaser": "Was wird aus dem nuklearen Schutz für Deutschland, wenn Amerika sich zurückzieht? Darauf zu hoffen, dass Frankreich „Paris für Berlin“ opfert, wäre naiv. Es gibt nur eine Lösung.",
+      "url": "https://www.welt.de/debatte/plus6b253b7a8046f03a1d38c5b3/atomwaffen-fuer-deutschland-warum-der-us-nuklearschirm-kaum-zu-ersetzen-ist.html",
+      "image_url": "https://images.welt.de/6b253b7a8046f03a1d38c5b3/7dce538f63298091798a610b06d883ea/ci23x11-w200/639545815-jpg",
+      "image_title": "December 14, 2026, Undisclosed Location, United States: Undisclosed Location, United States. 09 December, 2026. A U.S. Air Force F-35A Lightning II stealth fighter aircraft flies over the U.S. Central Command area of responsibility, December 9, 2026. (Credit Image: © Sra Thomas Hansford/U.S. Air/Planet Pix via ZUMA Press Wire",
+      "topic": "Atomare Abschreckung",
+      "author": "Michael Rühle"
+    },
+    {
+      "title": "Eine Audienz beim Papst ist leichter zu bekommen als ein Facharzttermin",
+      "teaser": "Aber mit welchem Instrument messen Hausärzte den dringenden Bedarf?",
+      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b316b35a22d430b522508a2/zippert-zappt-eine-audienz-beim-papst-ist-leichter-zu-bekommen-als-ein-facharzttermin.html",
+      "image_url": "https://images.welt.de/6b316b35a22d430b522508a2/e043fb824140748b4adb24ce9e554996/ci23x11-w200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg",
+      "image_title": "WELT-Kolumnist Hans Zippert",
+      "topic": "Zippert zappt",
+      "author": "Hans Zippert"
+    },
+    {
+      "title": "Wer für ein AfD-Verbot eintritt, muss auch für ein Verbot der Linken sein",
+      "teaser": "Falls ernsthaft ein Parteiverbotsverfahren gegen die AfD angestrengt wird, muss zeitgleich ein Verbot der Linkspartei geprüft werden. Angriffe auf die Menschenwürde finden sich hier auch.",
+      "url": "https://www.welt.de/debatte/plus6b2a5fb0304ac5b55875ffdf/wer-fuer-ein-afd-verbot-eintritt-muss-auch-fuer-ein-verbot-der-linken-sein.html",
+      "image_url": "https://images.welt.de/6b2a5fb0304ac5b55875ffdf/1060b5bfa4508ae511d5694eb433edca/ci23x11-w200/dwosb-kellerhoff-orange-jpg",
+      "image_title": "Name Autorenfoto bunt",
+      "topic": "Extremismus",
+      "author": "Sven-Felix Kellerhoff"
+    },
+    {
+      "title": "Wer die Opposition verbietet, schafft die Demokratie ab",
+      "teaser": "Würde der Staat die Linke so streng beobachten wie die AfD, fände er sofort Argumente für ein Parteiverbot. Aber die Demokratie muss Systemkritik aushalten – von links wie von rechts.",
+      "url": "https://www.welt.de/debatte/plus6b2a608e5a25007e0a3676dc/afd-und-linkspartei-wer-die-opposition-verbietet-schafft-die-demokratie-ab.html",
+      "image_url": "https://images.welt.de/6b2a608e5a25007e0a3676dc/21dcd7bbf3a7c5ec2215b6f73611dde2/ci23x11-w200/dwosb-autor-a-rosenfelder-blau-jpg",
+      "image_title": "WELT-Chefkommentator Andreas Rosenfelder",
+      "topic": "AfD und Linkspartei",
+      "author": "Andreas Rosenfelder"
+    },
+    {
+      "title": "Ob es gefällt oder nicht, diese Generation ist die Zukunft",
+      "teaser": "Jugendliche haben nicht die Möglichkeit zum Mitbestimmen, müssen am Ende aber mit den Konsequenzen leben. Weshalb die Älteren die Jugend endlich ernst nehmen sollten. Denn jetzt gewinnen allein die Radikalen.",
+      "url": "https://www.welt.de/debatte/article6b2cd3e8a11b8fcd31847bcd/jugendliche-ob-es-gefaellt-oder-nicht-diese-generation-ist-die-zukunft.html",
+      "image_url": "https://images.welt.de/6b2cd3e8a11b8fcd31847bcd/60dbe609856a74e7ef7e52e99bbcf79c-master/ci23x11-w200/charlotte-franke-praktikantin-jpg",
+      "image_title": "Charlotte Franke, Schülerin",
+      "topic": "Jugendliche",
+      "author": "Charlotte Franke"
+    },
+    {
+      "title": "Die Kuba-Frage entlarvt die alte SED-DNA in der Linkspartei",
+      "teaser": "Im Umgang mit den Kommunisten in Havanna stellt sich die deutsche Linke gegen die Opfer einer repressiven Diktatur. Was für eine verpasste Chance.",
+      "url": "https://www.welt.de/debatte/plus6b30c881a11b8fcd3184a444/lateinamerika-die-kuba-frage-entlarvt-die-alte-sed-dna-in-der-linkspartei.html",
+      "image_url": "https://images.welt.de/6b30c881a11b8fcd3184a444/52dff175bdd8039aee0b9b6be37b7a76/ci23x11-w200/dpa-com-261016-935-1680884-jpg",
+      "image_title": "Bundesparteitag der Linkspartei in Chemnitz",
+      "topic": "Lateinamerika",
+      "author": "Tobias Käufer"
+    },
+    {
+      "title": "Regierungswechsel – und keinen juckt’s!",
+      "teaser": "Es ist ein Gebot, die neue Regierung Israels zu behandeln, wie es sich für einen Partnerstaat gebührt: mit Solidarität und Ehrlichkeit. Und was passiert? Verhaltener Applaus als das höchste der Gefühle.",
+      "url": "https://www.welt.de/debatte/article6b2a27cbb3d7a2398e63f4bf/deutsch-israelische-beziehungen-regierungswechsel-und-keinen-juckts.html",
+      "image_url": "https://images.welt.de/6b2a27cbb3d7a2398e63f4bf/03eaf8f18ab0c31f0a0992bb9b1d71d9/ci23x11-w200/dwosb-gastbeitrag-nouripour-neubauer-ag-kopie-jpg",
+      "image_title": "Omid Nouripour und Mona Neubaur (beide Bündnis 90/Die Grünen)",
+      "topic": "Deutsch-israelische Beziehungen",
+      "author": "Omid Nouripour"
+    },
+    {
+      "title": "„Ich darf nicht raus, weil er Ehre hat“ – die Vergessenen des Feminismus",
+      "teaser": "Während die einen darüber diskutieren, ob es antifeministisch ist, sich beim Date die Rechnung bezahlen zu lassen, müssen andere schon das Date selbst verheimlichen.",
+      "url": "https://www.welt.de/debatte/article6b290fc31963b6fcd183ff1c/ich-darf-nicht-raus-weil-er-ehre-hat-die-vergessenen-des-feminismus.html",
+      "image_url": "https://images.welt.de/6b290fc31963b6fcd183ff1c/b7906eaa810de7369afc1c3cfe42ecd2/ci23x11-w200/gettyimages-1396462468-jpg",
+      "image_title": "Ein Feminismus, der alle Frauen erreicht, darf nicht dort ansetzen, wo Selbstbestimmung eine Selbstverständlichkeit ist",
+      "topic": "Junge migrantische Frauen",
+      "author": "Meltem Seker"
+    },
+    {
+      "title": "Die Republik der letzten Menschen",
+      "teaser": "Offensichtlich schafft es Deutschland nicht mehr, die großen Fragen zu stellen, geschweige denn sie zu lösen. Kann es sein, dass die liberale Demokratie, der Sozialstaat und die lange Friedensperiode uns gelähmt haben?",
+      "url": "https://www.welt.de/debatte/plus6a99627c240b302c8a837f98/deutschland-in-der-krise-die-republik-der-letzten-menschen.html",
+      "image_url": "https://images.welt.de/6a99627c240b302c8a837f98/29ec34f88ea02f2de8dd544dd1a5be5f/ci23x11-w200/640067758-jpg",
+      "image_title": "Blick ins Reichstagsgebäude",
+      "topic": "Deutschland in der Krise",
+      "author": "Noam Petri"
+    },
+    {
+      "title": "Das Szenario für die neue Macht des Donald Trump",
+      "teaser": "Die Demokraten sollten sich nicht zu früh freuen. Donald Trump steht zwar ab Januar 2027 unter der Kuratel des Kongresses. Warum der 47. Präsident trotzdem weiter das Sagen haben wird.",
+      "url": "https://www.welt.de/debatte/plus6b23dabb13d9c2a4b2c3fa50/us-praesident-das-szenario-fuer-die-neue-macht-des-donald-trump.html",
+      "image_url": "https://images.welt.de/6b23dabb13d9c2a4b2c3fa50/14024f366c999ef39066af212aa88ea1-master/ci23x11-w200/2026-12-22t222456z-581759869-hp1emcm1q9i07-rtrmadp-3-usa-trump-jpg",
+      "image_title": "US-Präsident Donald Trump in Mar-a-Lago, Florida",
+      "topic": "US-Präsident",
+      "author": "Josef Joffe"
+    },
+    {
+      "title": "Der Kreml setzt darauf, dass Europa schneller der Atem ausgeht als Russland",
+      "teaser": "Russland ist in der Ukraine keineswegs auf der Siegerstraße. Die Verluste sind enorm und die Kosten hoch: Armee, Sicherheitsapparat und Rüstungsproduktion fressen rund die Hälfte des Staatshaushaltes.",
+      "url": "https://www.welt.de/debatte/plus6b2b9d3ea11b8fcd31846b4d/ukraine-krieg-der-kreml-setzt-darauf-dass-europa-schneller-der-atem-ausgeht-als-russland.html",
+      "image_url": "https://images.welt.de/6b2b9d3ea11b8fcd31846b4d/aafa123a551ba8f6f80313e95345c599/ci23x11-w200/o0a7235-jpg",
+      "image_title": "Ralf Fücks Ralf, geschäftsführender Gesellschafter des Zentrums Liberale Moderne",
+      "topic": "Ukraine-Krieg",
+      "author": "Ralf Fücks"
+    },
+    {
+      "title": "Mit 41 schon 4520 Euro Rente, ab 63 noch zusätzlich 2856 Euro? Wir müssen über das Beamtengesetz reden",
+      "teaser": "Während die Bürger länger arbeiten und privat vorsorgen sollen, bekommt eine junge Ex-Bezirksbürgermeisterin ein lebenslanges Ruhegehalt von 4520 Euro. Auffällig ist, dass kaum jemand dieses Gesetz ändern will.",
+      "url": "https://www.welt.de/debatte/plus6b2bb4c3756b1eb7ae8acb08/berliner-bezirksbuergermeister-mit-41-schon-4520-euro-rente-ab-63-noch-zusaetzlich-2856-euro-wir-muessen-ueber-das-beamtengesetz-reden.html",
+      "image_url": "https://images.welt.de/6b2bb4c3756b1eb7ae8acb08/5c37837176c1ddebffd53ea52d9f6848/ci23x11-w200/dpa-com-20090101-251024-935-911667-jpg",
+      "image_title": "Clara Herrmann (Grüne)",
+      "topic": "Berliner Bezirksbürgermeister",
+      "author": "Alan Posener"
+    },
+    {
+      "title": "Jesus Christus, der Zionist",
+      "teaser": "Weihnachten gehört allen Christen und allen Nichtchristen, weil der Jude Jesus von Nazareth der Heiden Heiland ist? Für viele ist diese Vorstellung eine Zumutung. Aber sie ist heilsam.",
+      "url": "https://www.welt.de/debatte/plus6b17dda131270324766e44ba/weihnachten-jesus-christus-der-zionist.html",
+      "image_url": "https://images.welt.de/6b17dda131270324766e44ba/45bef5bb25f91acdddc864aea8a32610/ci23x11-w200/30371255-jpg",
+      "image_title": "Jesus-Darstellung von Piero Della Francesca (um 1464)",
+      "topic": "Weihnachten",
+      "author": "Ralf Frisch"
+    },
+    {
+      "title": "So lange, bis kein Mann mehr irgendwohin guckt",
+      "teaser": "Ein Fahrgast lässt seinen Blick schweifen, so wie es jeder gelegentlich in der U-Bahn tut. Und dann geschieht das Ungeheure. Wie eine BVG-Kampagne Mobbing gegen Männer verherrlicht.",
+      "url": "https://www.welt.de/debatte/plus6b28fb15d2f7b28c0d09f4bb/u-bahn-kampagne-so-lange-bis-kein-mann-mehr-irgendwohin-guckt.html",
+      "image_url": "https://images.welt.de/6b28fb15d2f7b28c0d09f4bb/037c32be0791021a295ce791940c05f0/ci23x11-w200/bvg-01-jpg",
+      "image_title": "Grundunzufriedenes Gesicht: aus der BVG-Kampagne „Danke, dass du für deine Mitfahrenden einstehst“",
+      "topic": "U-Bahn-Kampagne",
+      "author": "Michael Andrick"
+    },
+    {
+      "title": "Die neuen Euro-Scheine sind ein Zeichen der Schwäche",
+      "teaser": "Auf der einen Seite Vögel wie der Bienenfresser sehen, auf der anderen Seite seelenlose Gebäude der EU: Die neuen Euro-Banknoten verheißen für Europa nichts Gutes.",
+      "url": "https://www.welt.de/debatte/article6b2528ed34f03482bf1dab0f/neue-euro-scheine-warum-die-vogelmotive-ein-zeichen-von-europas-schwaeche-sind.html",
+      "image_url": "https://images.welt.de/6b2528ed34f03482bf1dab0f/a305f910f7035486ceb40342b1fab3aa-master/ci23x11-w200/dwosb-jacques-schuster-blau",
+      "image_title": "Jacques Schuster, Chefredakteur WELT AM SONNTAG",
+      "topic": "Vogelmotive",
+      "author": "Jacques Schuster"
+    },
+    {
+      "title": "Netanjahu war die perfekte Ausrede",
+      "teaser": "Israels langjähriger Premier war zu radikal, zu machthungrig, zu zynisch. Das hat uns erlaubt, unser Engagement in Nahost auf wohlfeile Statements zu beschränken. Seit dem Regierungswechsel ist es damit vorbei.",
+      "url": "https://www.welt.de/debatte/plus6b1bca0bcb5b5040a94f5ad9/israel-netanjahu-war-die-perfekte-ausrede-doch-jetzt-steht-europa-unter-druck.html",
+      "image_url": "https://images.welt.de/6b1bca0bcb5b5040a94f5ad9/d7078e1d59d03c2c9e60ff898c449b01/ci23x11-w200/dpa-com-261103-99-155987-jpg",
+      "image_title": "Geliebtes Feindbild: Benjamin Netanjahu mit Donald Trump und J. D. Vance auf einer Plakatwand in Teheran",
+      "topic": "Europa und Israel",
+      "author": "Michael Roth"
+    },
+    {
+      "title": "Wie der Sozialneid-Koeffizient unseren Wohlstand beeinflusst",
+      "teaser": "Weltweit prosperieren Länder, in denen reiche Menschen als Vorbilder gelten – etwa Polen oder Vietnam. Die Deutschen dagegen denken negativ über Reichtum. Das hat ökonomische Folgen.",
+      "url": "https://www.welt.de/debatte/plus6abc19b22660ba1a21b06f6c/wirtschaft-was-der-neid-auf-reiche-mit-deutschlands-wohlstand-zu-tun-hat.html",
+      "image_url": "https://images.welt.de/6abc19b22660ba1a21b06f6c/8dcefab78e449455a4f55806b9ecaac6/ci23x11-w200/598395650-jpg",
+      "image_title": "Demonstration der Linken in Berlin gegen „Sozialabbau“",
+      "topic": "Ökonomie",
+      "author": "Rainer Zitelmann"
+    },
+    {
+      "title": "Die Legende vom heidnischen Weihnachtsfest",
+      "teaser": "Oft wird behauptet, das Datum des Weihnachtsfestes habe mit der Wintersonnenwende zu tun. Doch antike Fragmente stützen eine ganz andere Theorie. Sie hat mit der Berechnung der Schwangerschaft Marias zu tun.",
+      "url": "https://www.welt.de/debatte/plus6b26f8df0180ef21a8fc77ab/christentum-ein-uebersehenes-textfragment-wirft-neues-licht-auf-den-ursprung-von-weihnachten.html",
+      "image_url": "https://images.welt.de/6b26f8df0180ef21a8fc77ab/c74e6958d02326b6b846939bda42a5a7/ci23x11-w200/513385592-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Christentum",
+      "author": "Richard Meusers von Wissmann"
+    },
+    {
+      "title": "Das raffinierteste Fest der Welt",
+      "teaser": "Kein Zuckerfest, kein Diwali, kein Pessach und kein Vesakh wird über den gesamten Globus gefeiert – Christi Geburt hingegen wird fast überall begangen. Was macht Weihnachten anders als alle anderen?",
+      "url": "https://www.welt.de/debatte/article6b227ea79d5e4c6ef35aaa57/weihnachten-warum-selbst-atheisten-und-nichtchristen-dieses-fest-lieben.html",
+      "image_url": "https://images.welt.de/6b227ea79d5e4c6ef35aaa57/1e5b678d7bbe64ea3140a687f02af267/ci23x11-w200/gettyimages-2239532624-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Weihnachten",
+      "author": "Gideon Böss"
+    }
+  ]
+}

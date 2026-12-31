@@ -1,0 +1,177 @@
+{
+  "timestamp": "2026-12-31T11:58:53+00:00",
+  "url": "https://www.heise.de/newsticker/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.heise.de/_content-astro/page.CIWheTz4.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Recht auf Reparatur ist vielen noch unbekannt",
+      "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html"
+    },
+    {
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html"
+    },
+    {
+      "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+      "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+      "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
+    {
+      "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+      "url": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html"
+    },
+    {
+      "title": "Berlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",
+      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Vom Morsefunk zum Remote-Betrieb: So krempelt Digitaltechnik den Amateurfunk um",
+      "url": "https://www.heise.de/hintergrund/Vom-Morsefunk-zum-Remote-Betrieb-So-krempelt-Digitaltechnik-den-Amateurfunk-um-11507930.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
+    {
+      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38"
+    },
+    {
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Trump-Beiträge in Echtzeit: Richter hält API-Zugang für wohl verfassungswidrig",
+      "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+      "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
+      "url": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+      "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Website der französischen Nationalversammlung gekapert",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
+      "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html"
+    },
+    {
+      "title": "Die besten Indie-Spiele des Jahres 2026: Spannende Geschichten und gute Ideen",
+      "url": "https://www.heise.de/tests/Die-besten-Indie-Spiele-des-Jahres-2026-Spannende-Geschichten-und-gute-Ideen-11509723.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
+    {
+      "title": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "China streicht Kaufprämien für Verbrenner",
+      "url": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
+      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+      "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html"
+    },
+    {
+      "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+      "url": "https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Kommentar: Selftracking und die Macht der Zahlen",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
+    {
+      "title": "NHTSA weitet Tesla-Türgriffuntersuchung auf 3,7 Millionen Autos aus",
+      "url": "https://www.heise.de/news/NHTSA-weitet-Tesla-Tuergriffuntersuchung-auf-3-7-Millionen-Autos-aus-11573413.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "Semsrott im Interview: Warum er trotz Angriffen aufs IFG nicht klein beigibt",
+      "url": "https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    }
+  ]
+}

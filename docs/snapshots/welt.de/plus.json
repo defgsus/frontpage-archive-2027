@@ -1,0 +1,780 @@
+{
+  "timestamp": "2026-12-31T11:58:44+00:00",
+  "url": "https://www.welt.de/weltplus/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
+      "teaser": "Noch vor wenigen Jahren konnten sich junge Akademiker ihre Arbeitgeber aussuchen. Inzwischen fürchten selbst Studenten einer deutschen Spitzenuniversität um ihren Berufseinstieg. Eine exklusive Umfrage zeigt, wie grundlegend sich ihre Prioritäten verschoben haben.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
+      "image_url": "https://images.welt.de/6b2bdcbfe9cfd9da2668f37a/522597e27d03ccdfa0b44628d347c83f-master/ci23x11-w200/gettyimages-1938282145-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Karriere",
+      "author": "Inga Michler"
+    },
+    {
+      "title": "Dieser Satz ist im Vorstellungsgespräch ein absolutes No-Go",
+      "teaser": "Wer einen neuen Job sucht, muss sich gegen zahlreiche Konkurrenten durchsetzen. Ein Karriere-Experte erklärt, welche Fehler Bewerber unbedingt vermeiden sollten und wie sie ihre Chancen mit einfachen Tricks deutlich verbessern.",
+      "url": "https://www.welt.de/wirtschaft/plus6b211e7e0a225cf940a827b6/karriere-experte-dieser-satz-ist-im-vorstellungsgespraech-ein-absolutes-no-go.html",
+      "image_url": "https://images.welt.de/6b211e7e0a225cf940a827b6/d2e25271b81ba6ec4d17c545630353dd-master/ci23x11-w200/gettyimages-2170470504-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Karriere-Experte",
+      "author": "Felix Seifert"
+    },
+    {
+      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
+      "teaser": "Deutschland verliert seine wirtschaftliche Stärke, während Kosten für Rente, Soziales und Verteidigung steigen. Der Ökonom Hans-Werner Sinn erklärt, warum die Deutschen auf Wohlstand verzichten müssen und welche unbequemen Wahrheiten die Politik verschweigt.",
+      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
+      "image_url": "https://images.welt.de/6b290c84cb4650fa248ac9c6/819dcb9c942385da63a7ee6dca665225-master/ci23x11-w200/641603710-jpg",
+      "image_title": "Hans-Werner Sinn",
+      "topic": "Ökonom Hans-Werner Sinn",
+      "author": "Michael Höfling"
+    },
+    {
+      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
+      "teaser": "Die negative Seite des Schweigens ist ein entscheidender Faktor bei vielen Trennungen, sagt der Psychologe Reinhard Haller. Er hat einen Tipp, wie man auf alltägliches Ghosting reagieren sollte.",
+      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
+      "image_url": "https://images.welt.de/69807d4afa531953d5218e94/1c94b74bdad2ff5e68fd44ccbc12f668-master/ci23x11-w200/gettyimages-159955152-jpg",
+      "image_title": "Serious brunette woman and man on the beach",
+      "topic": "Kommunikation",
+      "author": "Marie-Luise Goldmann"
+    },
+    {
+      "title": "Rente, Strom, Spritpreise – diese 14 Neuerungen sollten Sie für 2027 kennen",
+      "teaser": "Im neuen Jahr stehen ungewöhnlich viele Änderungen an – vom Lohnzettel über Energiepreise bis zum Arztbesuch. Dazu startet die neue Rente. WELT zeigt, wo Ihnen 2027 mehr Geld bleibt, wo Sie draufzahlen und welche Fristen Sie beachten sollten.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2a8d855a25007e0a367d00/rente-strom-tanken-diese-14-neuerungen-sollten-sie-2027-kennen.html",
+      "image_url": "https://images.welt.de/6b2a8d855a25007e0a367d00/7ec8dfa626de7c38437f42c4fa1b87bc-master/ci23x11-w200/dwosb-neu-2027-pd-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Neue Regeln und Gesetze",
+      "author": "Thomas Heuzeroth"
+    },
+    {
+      "title": "Bis zu 217 Prozent staatliche Förderung – für wen die neue Rente jetzt ein Muss ist",
+      "teaser": "Am 1. Januar startet das Altersvorsorgedepot. Schon mit geringen Summen eröffnen sich dank staatlicher Zuschüsse außergewöhnliche Renditechancen. WELT zeigt, welche Sparertypen besonders profitieren – und welche drei Gruppen sehr genau rechnen sollten.",
+      "url": "https://www.welt.de/finanzen/plus6b21226f21942aee3d534f04/bis-zu-217-prozent-foerderung-fuer-wen-das-altersvorsorgedepot-jetzt-ein-muss-ist.html",
+      "image_url": "https://images.welt.de/6b21226f21942aee3d534f04/42576cc8f41356a7addc4654401d45f0-master/ci23x11-w200/gettyimages-2216527036-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Altersvorsorgedepot",
+      "author": "Frank Stocker"
+    },
+    {
+      "title": "Gewinnen Sie ein Apple MacBook Air",
+      "teaser": "WELT-Abonnenten aufgepasst: Freuen Sie sich alle vierzehn Tage auf ein neues Gewinnspiel-Highlight aus den Bereichen Technik, Reisen, Lifestyle und Events.",
+      "url": "https://www.welt.de/weltplus/gewinnspiele/plus6b1fff6a0a225cf940a814f1/macbook-air-jetzt-teilnehmen-und-die-chance-auf-den-gewinn-sichern.html",
+      "image_url": "https://images.welt.de/6b1fff6a0a225cf940a814f1/5b91fac49845e9bc95d7ffaf7a046265/ci23x11-w200/dwosb-schnittbogen-macbookair-jpg",
+      "image_title": "Gewinnspiel ECHO DOT",
+      "topic": "Exklusiv für Abonnenten"
+    },
+    {
+      "title": "Lösung des Sonntagsrätsels digital einreichen!",
+      "teaser": "Sonntagsrätsel jetzt auch online lösen – exklusiv für Abonnenten. Rätseln gehört für viele Leser fest zum Sonntag dazu. Jetzt wird die Teilnahme jetzt noch komfortabler:",
+      "url": "https://www.welt.de/weltplus/gewinnspiele/plus6b2102fb21942aee3d5349bf/gewinnspiele-exklusiv-fuer-abonnenten-loesung-des-sonntagsraetsels-digital-einreichen.html",
+      "image_url": "https://images.welt.de/6b2102fb21942aee3d5349bf/b0f0eaeb8aea5707ef7a9584f4b181e3/ci23x11-w200/dwosb-gewinnspiele-kreuzwort-schnittbogen-jpg",
+      "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
+      "topic": "Gewinnspiele exklusiv für Abonnenten"
+    },
+    {
+      "title": "Familienzeit zu gewinnen",
+      "teaser": "WELT-Abonnenten aufgepasst, denn in dem Dezember-Reisegewinnspiel wartet eine Auszeit mit der Familie auf Sie.",
+      "url": "https://www.welt.de/weltplus/gewinnspiele/plus6b0021e05842ff528b9e16a0/reise-gewinnspiel-gewinnen-sie-einen-familien-urlaub.html",
+      "image_url": "https://images.welt.de/6b0021e05842ff528b9e16a0/9388a6a3fdcd940987eb2fc12962020d/ci23x11-w200/dwosb-beech-ressort-schnittbogen-jpg",
+      "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
+      "topic": "Reise-Gewinnspiel für WELT-ABONNENTEN"
+    },
+    {
+      "title": "Alltag smarter, gesünder und effizienter gestalten – das erwartet Sie beim KI-Pass",
+      "teaser": "KI ist längst Teil des Alltags, nur die Bedienungsanleitung fehlt oft. Der WELT KI-Pass liefert sie: einfache Arbeitsweisen, klare Schritte, gute Prompts. Damit Sie schneller zu Ergebnissen kommen und natürlich die Kontrolle behalten.",
+      "url": "https://www.welt.de/wissenschaft/plus69931e646e842744e5c573f7/welt-ki-pass-alltag-smarter-gesuender-und-effizienter-gestalten-das-erwartet-sie-beim-ki-pass.html",
+      "image_url": "https://images.welt.de/69931e646e842744e5c573f7/8d6fd33baecea629ca2b8d313c91abc5/ci23x11-w200/dwosb-ki-pass-2-schnittbogen-marketing-jpg",
+      "image_title": "WELT KI-Pass 2 Landing Page Schnittbild",
+      "topic": "WELT KI-Pass"
+    },
+    {
+      "title": "Wie Sie länger gut leben – Der neue WELT-Experten-Pass zu Ernährung, Schlaf und Fitness",
+      "teaser": "Möglichst lange leben oder möglichst gesund sterben? Und welchen Einfluss kann man selbst nehmen? Ernährung, Schlaf und Sport – das sind die drei wichtigsten Säulen, um die Chance auf eine nachhaltige Gesundheit zu erhöhen. Bei WELT erklären drei Top-Experten, wie Sie länger gesund leben.",
+      "url": "https://www.welt.de/premium/plus694434c360138990784c1c6c/longevity-gesund-und-laenger-leben-dank-expertenwissen-im-laenger-leben-pass.html",
+      "image_url": "https://images.welt.de/694434c360138990784c1c6c/1ad52e69bc83d8d103d9a7bbec6fc367/ci23x11-w200/dwosb-ppv3-laengerleben-allgemein-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Länger leben"
+    },
+    {
+      "title": "Pflege kann teuer werden – so vermeiden Sie das größte finanzielle Risiko Ihres Lebens",
+      "teaser": "Früher oder später betrifft es fast jeden – ein Pflegefall in der Familie. In diesem 90-minütigen Kurs erhalten Sie kompakte, fundierte Informationen und praktische Hilfen, um sich und Ihre Familie finanziell abzusichern.",
+      "url": "https://www.welt.de/premium/plus256272024/pflege-der-pflegefall-kommt-immer-ploetzlich-so-schuetzen-sie-ihre-familie-vorher.html",
+      "image_url": "https://images.welt.de/6852b3524ec34660f1453941/09e4bbd6ca76855cf150251884e9572d/ci23x11-w200/dwosb-pflegepass-episode-00",
+      "image_title": "Entscheidungen rund um die Pflege müssen gründlich abgewogen werden. Denn früher oder später sind in alle betroffen. Es geht nicht nur um viel Geld, sondern auch das Wohlergehen",
+      "topic": "WELT Pflege-Pass",
+      "author": "Daniel Eckert"
+    },
+    {
+      "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
+      "teaser": "Lwiw liegt im Herzen Europas. Gerade deshalb ist die Geschichte der westukrainischen Stadt so blutig wie die kaum eines anderen Ortes auf dem Kontinent. Nun bringt Putins Krieg neues Leid – aber auch Chancen.",
+      "url": "https://www.welt.de/politik/ausland/plus6ae0733bdcd605c8d4cea15c/besuch-in-lwiw-hatte-nicht-realisiert-dass-mir-alle-gliedmassen-fehlten-wie-der-ukraine-krieg-in-den-westen-des-landes-kommt.html",
+      "image_url": "https://images.welt.de/6ae0733bdcd605c8d4cea15c/17524dc9a19ec0fc79571e963513eda7-master/ci23x11-w200/p1011612-jpg",
+      "image_title": "Verwundeter Soldat Mykola Shot",
+      "topic": "Ortsbesuch in Lwiw",
+      "author": "Florian Sädler"
+    },
+    {
+      "title": "„Das ist knallharter Haifisch-Imperialismus“",
+      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
+      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
+      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
+      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
+      "topic": "US-Außenpolitik",
+      "author": "Lara Jäkel"
+    },
+    {
+      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
+      "teaser": "Der katholische Bischof Michael Gerber warnt mit Blick auf die erste AfD-geführte Regierung: Ein „Wert wie der Schutz der Heimat“ dürfe nicht absolut werden. Er wirbt für einen stärkeren Dialog mit der Partei – zieht aber eine klare Grenze.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
+      "image_url": "https://images.welt.de/6b23cd852f70ce7336a317a8/00d0bc9eeee537dce2ef0b57fa4b9001-master/ci23x11-w200/2020bischofmichaelgerberfotojuliasteinbrecht-54-jpg",
+      "image_title": "Michael Gerber ist Bischof von Fulda",
+      "topic": "Katholische Kirche und AfD",
+      "author": "Sabine Menkens"
+    },
+    {
+      "title": "„Was früher als Hardcore wahrgenommen wurde, gilt heute als Blümchen-Sex“",
+      "teaser": "In der Sexualität stellt Therapeutin Heike Melzer eine „Verrohung“ fest – mit fatalen Folgen für das Beziehungsleben. Männer und Frauen treffe diese Entwicklung auf unterschiedliche Weise. Inzwischen behandele sie auffällig viele Sexualstraftäter.",
+      "url": "https://www.welt.de/politik/deutschland/plus695d261d8dd8bd1bb409883f/beziehung-und-sex-was-frueher-als-hardcore-wahrgenommen-wurde-gilt-heute-als-bluemchen-sex.html",
+      "image_url": "https://images.welt.de/695d261d8dd8bd1bb409883f/6aee21f7955263b5050891321572ef14/ci23x11-w200/dr-med-heike-melzer-gross-jpg",
+      "image_title": "Heike Melzer, Sexualtherapeutin",
+      "topic": "Sexuelle Verrohung",
+      "author": "Uma Sostmann"
+    },
+    {
+      "title": "„Maximal ungerecht und nicht zu erklären“, sagen die Grünen",
+      "teaser": "„Wirtschaftsweiser“ Truger erklärt eine Erhöhung der Mehrwertsteuer für kaum vermeidbar. Damit löst er Entrüstung in der Opposition im Bundestag aus. Die SPD erklärt, wofür sie jetzt bei der Union werben will.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-maximal-ungerecht-und-nicht-zu-erklaeren-sagen-die-gruenen.html",
+      "image_url": "https://images.welt.de/6b34ddc4c30273e51803e288/e98beaa1d24abea1ea527882af304465-master/ci23x11-w200/592776302-jpg",
+      "image_title": "Finanzminister Lars Klingbeil (SPD, l.) und Bundeskanzler Friedrich Merz (CDU)",
+      "topic": "Erhöhung der Mehrwertsteuer?",
+      "author": "Janne Thomsen"
+    },
+    {
+      "title": "Die Neuen von Tesla, Porsche, BMW & Co. – diese 9 Autos werden den Markt verändern",
+      "teaser": "Ein VW für 20.000 Euro, ein Jaguar mit mehr als 1000 PS und ein chinesischer Porsche-Rivale: Das neue Autojahr verspricht spektakuläre Premieren. WELT zeigt, auf welche Modelle sich das Warten lohnt – und welche Autos für ihre Hersteller zur Schicksalsfrage werden.",
+      "url": "https://www.welt.de/wirtschaft/plus6b325efbd4ca574e749cc47a/die-neuen-von-tesla-porsche-bmw-co-diese-9-autos-werden-den-markt-veraendern.html",
+      "image_url": "https://images.welt.de/6b325efbd4ca574e749cc47a/290f721d94ebf9ad5193d35dcffd78ab/ci23x11-w200/dwosb-wi-autoneuheiten-pd-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Nächste Auto-Generation",
+      "author": "Christoph Kapalschinski"
+    },
+    {
+      "title": "„Das Böllerverbot ist zum Synonym für alles geworden“",
+      "teaser": "Familienväter, Feuerwerksfans und Stammkunden pilgern in das Industriegebiet in Eitorf, um beim Marktführer Weco Silvesterfeuerwerk direkt aus der Werkhalle abzuholen. Der Besuch zeigt ein anderes Land, als die Verbotsdebatte es zeichnet.",
+      "url": "https://www.welt.de/wirtschaft/plus6b33cc855a25007e0a37029d/feuerwerk-zu-silvester-das-boellerverbot-ist-zum-synonym-fuer-alles-geworden.html",
+      "image_url": "https://images.welt.de/6b33cc855a25007e0a37029d/d895cbd098d1ab04b7118e9bb7b02027/ci23x11-w200/gettyimages-664296420-jpg",
+      "image_title": "Raketen von Weco",
+      "topic": "Feuerwerk",
+      "author": "Benedikt Fuest"
+    },
+    {
+      "title": "Beim Hauskauf folgen die reichsten Menschen der Welt einer simplen Regel",
+      "teaser": "Für die globale Elite sind Ferienimmobilien selten Renditeobjekte. Entscheidend sind für die wohlhabendsten Menschen der Welt ganz andere Aspekte – durchaus mit Lehren auch für normale Käufer.",
+      "url": "https://www.welt.de/wirtschaft/plus6a2e9e1e7e682fc37fbf9775/ferienimmobilien-was-superreiche-beim-hauskauf-anders-machen-und-normale-kaeufer-lernen-koennen.html",
+      "image_url": "https://images.welt.de/6a2e9e1e7e682fc37fbf9775/c118b6dbb610b760b4c6e15b70ca4ab8-master/ci23x11-w200/gettyimages-169821670-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Ferienhäuser",
+      "author": "Lea M. Oetjen"
+    },
+    {
+      "title": "Putin lacht über Deutschlands moralische Überlegenheit",
+      "teaser": "Deutschland demontiert ausgerechnet jene Grundlagen seiner Stärke, die es im Konflikt mit Russland dringend bräuchte. Moralische Appelle können diese Schwäche nicht kompensieren.",
+      "url": "https://www.welt.de/wirtschaft/plus6b35110bc30273e51803e923/wirtschaftssanktionen-putin-lacht-ueber-deutschlands-moralische-ueberlegenheit.html",
+      "image_url": "https://images.welt.de/6b35110bc30273e51803e923/2c01bc211cdb4fc684f64662bbaa9d25/ci23x11-w200/dwosb-ulf-poschardt-orange",
+      "image_title": "WELT-Autor Ulf Poschardt Autorenfoto BUNT orange",
+      "topic": "Wirtschaftssanktionen",
+      "author": "Ulf Poschardt"
+    },
+    {
+      "title": "Drei Tage, 200 Millionen Euro – Wer am deutschen Feuerwerksgeschäft verdient",
+      "teaser": "An drei Tagen machen die Feuerwerksanbieter fast ihren gesamten Jahresumsatz. Vor allem drei Unternehmen teilen sich den Markt unter sich auf. Der Großteil der Ware kommt dabei nicht aus Deutschland.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2521c427544939c2f0e1d3/pyrotechnik-drei-tage-200-millionen-euro-das-erstaunliche-geschaeftsmodell-hinter-silvester.html",
+      "image_url": "https://images.welt.de/6b2521c427544939c2f0e1d3/f70488482681fa8a8ce77ab82d87e005/ci23x11-w200/gettyimages-136121788-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Pyrotechnik",
+      "author": "Klemens Handke"
+    },
+    {
+      "title": "Mit ihren Steuerplänen hilft die Berliner Linke ausgerechnet wohlhabenden Eliten",
+      "teaser": "Grüne, SPD und Linke suchen in Berlin nach neuen Einnahmequellen und wollen die Grunderwerbsteuer anheben. Normalverdiener ohne üppiges Eigenkapital werden damit zur lebenslangen Miete verdonnert.",
+      "url": "https://www.welt.de/finanzen/plus6b339622a11b8fcd3184d677/mit-ihren-steuerplaenen-hilft-die-berliner-linke-ausgerechnet-wohlhabenden-eliten.html",
+      "image_url": "https://images.welt.de/6b339622a11b8fcd3184d677/220ced9485a39fdcc7dec46f2f7c6fe6/ci23x11-w200/gettyimages-1088942110-jpg",
+      "image_title": "Die Grunderwerbsteuer in Berlin könnte auf bundesweites Rekord-Niveau steigen",
+      "topic": "Höhere Grunderwerbsteuer",
+      "author": "Michael Fabricius"
+    },
+    {
+      "title": "Die neue Landkarte des Wohneigentums – wo Sie sich wieder eine Immobilie leisten können",
+      "teaser": "Erstmals seit Jahren werden Eigentumswohnungen vielerorts wieder erschwinglicher – selbst in einigen der teuersten deutschen Metropolen. Eine interaktive Karte zeigt, wie viel vom Einkommen Käufer in ihrer Region für die Finanzierung benötigen.",
+      "url": "https://www.welt.de/finanzen/plus6b325d60d4ca574e749cc434/immobilien-landkarte-des-wohneigentums-wo-sie-sich-wieder-eine-immobilie-leisten-koennen.html",
+      "image_url": "https://images.welt.de/6b325d60d4ca574e749cc434/22203288ee9a5e5a783badb76973937a/ci23x11-w200/dwosb-wi-immobilien-wohneigentum-sk-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Erschwinglichkeits-Index",
+      "author": "Michael Fabricius"
+    },
+    {
+      "title": "Die deutschen Hausverwalter geraten ans Limit – mit bitteren Folgen für Eigentümer",
+      "teaser": "Sanierungsstau, Regulierung und Personalmangel überfordern immer mehr Hausverwaltungen. Eine Umfrage in der Branche, die WELT exklusiv vorliegt, offenbart: Viele Wohnungseigentümer müssen zeitnah mit der Kündigung rechnen.",
+      "url": "https://www.welt.de/finanzen/plus6a7db939dc674b59e6e1d43d/hausverwaltungen-am-limit-das-sind-die-folgen-fuer-eigentuemer.html",
+      "image_url": "https://images.welt.de/6a7db939dc674b59e6e1d43d/8a521841ef95ccacd651c43dd5d08f35-master/ci23x11-w200/gettyimages-1150016488-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Immobilien",
+      "author": "Michael Fabricius"
+    },
+    {
+      "title": "„Erinnert an einen Gefängnistransporter“ – der erstaunliche Rückschritt des E-Auto-Pioniers",
+      "teaser": "Mit seinem ersten elektrischen Kleinbus macht Kia dem ID. Buzz von Volkswagen eine Kampfansage: mehr Platz für deutlich weniger Geld. Doch im WELT-Test scheitert der Elektro-Pionier ausgerechnet an dem, was er anderen bislang voraus hatte.",
+      "url": "https://www.welt.de/finanzen/plus6b31895aa11b8fcd3184b12d/kia-pv5-im-test-erinnert-an-einen-gefaengnistransporter-doch-nicht-das-ist-das-problem.html",
+      "image_url": "https://images.welt.de/6b31895aa11b8fcd3184b12d/bfc5dbae117444568fb56533a4325978/ci23x11-w200/kia-pv5-passenger-lake-house-grey-dynamic-print-3600x2400-002-jpg",
+      "image_title": "KIA PV5 Passenger",
+      "topic": "Kleinbus im Test",
+      "author": "Nando Sommerfeldt"
+    },
+    {
+      "title": "Was verdienen die anderen? Deutschlands neue Gehaltstabellen liefern die Antwort",
+      "teaser": "Wie viel die Deutschen je nach Branche, Region, Arbeitgeber und Abschluss verdienen, zeigt eine Auswertung von drei Millionen Gehaltsangaben. Dabei lässt ein kaum bekannter Konzern Top-Firmen wie Airbus oder Siemens hinter sich.",
+      "url": "https://www.welt.de/finanzen/plus6b2bdd77a11b8fcd31847280/so-viel-verdienen-die-deutschen-2027-nach-beruf-branche-und-abschluss.html",
+      "image_url": "https://images.welt.de/6b2bdd77a11b8fcd31847280/7a97f8ce48b5a1cf93f895a5bb6b2123/ci23x11-w200/dwosb-wi-bestzahler-neu-js-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Einkommenscheck 2027",
+      "author": "Daniel Eckert"
+    },
+    {
+      "title": "Fitness-Killer Feiertage – Um in Form zu bleiben, braucht es nicht viel",
+      "teaser": "Muskeln und Ausdauer verschwinden nicht über Nacht. Aber ab wann? Und wie bleibe ich halbwegs fit über die Feiertage sowie im Urlaub? Ein Sportwissenschaftler gibt Antworten.",
+      "url": "https://www.welt.de/sport/fitness/plus6b1e76bf8324fcf23b742c21/fitness-an-weihnachten-so-wenig-training-reicht-aus-um-ihre-muskeln-zu-erhalten.html",
+      "image_url": "https://images.welt.de/6b1e76bf8324fcf23b742c21/d23eb08d8a70c56ea683e1d63f03d4cb-master/ci23x11-w200/gettyimages-2297724291-jpg",
+      "image_title": "Feiertage genießen und dennoch fit bleiben – ja, das geht",
+      "topic": "Weihnachten",
+      "author": "Melanie Haack"
+    },
+    {
+      "title": "„Derselbe Trainingsplan für Frauen und Männer macht keinen Sinn“",
+      "teaser": "Frauen müssen anders für ihre Ziele arbeiten als Männer, sagt Läuferin und Sportwissenschaftlerin Laura Hottenrott. Und: je länger die Distanz, desto näher rücken Frauen an Männer heran, können sogar besser sein.",
+      "url": "https://www.welt.de/sport/fitness/plus6b165a555dd56e60f2c9054c/fitness-derselbe-trainingsplan-fuer-frauen-und-maenner-macht-keinen-sinn.html",
+      "image_url": "https://images.welt.de/6b165a555dd56e60f2c9054c/6baf9e42e0f26c014461ee95c7408ea4/ci23x11-w200/gettyimages-1338876380-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Laura Hottenrott",
+      "author": "Melanie Haack"
+    },
+    {
+      "title": "„In diesem Moment ist es egal, wie viel Geld Jamal Musiala verdient“",
+      "teaser": "Max Eberl erlebt mit dem FC Bayern ein turbulentes Jahr. Der Fall Jamal Musiala besorgt den Klub. Im Interview erklärt der Sportvorstand den Plan mit dem erkrankten Superstar – und spricht erstmals über den Tod seines Vaters.",
+      "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/plus6b1aa9e6d4bc975648bf45d7/max-eberl-in-diesem-moment-ist-es-egal-wie-viel-geld-jamal-musiala-verdient.html",
+      "image_url": "https://images.welt.de/6b1aa9e6d4bc975648bf45d7/6cdad20e53e90b1a4ae8aed0461362d5/ci23x11-w200/gyi-2307242050-jpg",
+      "image_title": "Max Eberl ist seit 2024 Sportvorstand beim FC Bayern",
+      "topic": "Max Eberl",
+      "author": "Julien Wolff"
+    },
+    {
+      "title": "Das steckt wirklich hinter dem Nein von Wolfsburg und Leverkusen",
+      "teaser": "Bei der DFL-Mitgliederversammlung stimmen Wolfsburg und Leverkusen gegen einen Antrag zur Zukunft der 50+1-Regel. Ein vertrauliches Papier, das WELT vorliegt, zeigt, welche Modelle das Präsidium nicht weiterverfolgen will – und warum die beiden Werksklubs Widerstand leisten.",
+      "url": "https://www.welt.de/sport/plus6b1168ddda8687562b84fc53/streit-ueber-50-1-regelung-das-steckt-wirklich-hinter-dem-nein-von-wolfsburg-und-leverkusen.html",
+      "image_url": "https://images.welt.de/6b1168ddda8687562b84fc53/f8d41f073cf2543520a5a724ec626f19-master/ci23x11-w200/100944858-jpg",
+      "image_title": "Freiburger Fans demonstrieren für die 50+1-Regel",
+      "topic": "Streit über 50+1-Regelung",
+      "author": "Max Skowronek"
+    },
+    {
+      "title": "Als die DDR Oesterreich den Krieg erklärte",
+      "teaser": "Rolf Oesterreich ist 1976 der weltbeste Kugelstoßer, darf aber nicht an Wettkämpfen teilnehmen. Sein Weltrekord wird vertuscht. Die unglaubliche Geschichte eines Freizeitsportlers, der das DDR-Sportsystem überforderte.",
+      "url": "https://www.welt.de/sport/leichtathletik/plus6afa0b7c9849eea0701e3ed3/ddr-er-stoesst-weltrekord-wird-jedoch-vertuscht.html",
+      "image_url": "https://images.welt.de/6afa0b7c9849eea0701e3ed3/cbb1cc513ded43d39bc5cadec32a7256/ci23x11-w200/7485084-jpg",
+      "image_title": "Einer fehlt: Die DDR-Olympiamannschaft wird am 10. September 1976 von SED-Generalsekretär Erich Honnecker (Mitte vorn) empfangen",
+      "topic": "Kugelstoßer",
+      "author": "Lutz Wöckener"
+    },
+    {
+      "title": "Der Sargnagel für unsere 17-jährige Ehe war weder ein Streit noch ein Seitensprung",
+      "teaser": "Drei Kinder, 17 Jahre Ehe und die Angst, die Familie zu zerstören: Unsere Autorin blieb, obwohl sie immer unglücklicher wurde. Hier erzählt sie, warum sie sich schließlich doch für die Trennung entschied.",
+      "url": "https://www.welt.de/vermischtes/plus6a8422cdd54f65372fb0cb74/der-sargnagel-fuer-unsere-17-jaehrige-ehe-war-weder-ein-streit-noch-ein-seitensprung.html",
+      "image_url": "https://images.welt.de/6a8422cdd54f65372fb0cb74/dadf97cd0719f77db434ef4e664beb2a-master/ci23x11-w200/397166750-katia-33jpg-76406229katia-katia-jpg",
+      "image_title": "„Nachdem ich jahrelang die brave Tochter, die brave Ehefrau und die brave Mutter gewesen war, war es an der Zeit, ich selbst zu sein“, schreibt Katia Vlachos",
+      "topic": "Bericht einer Mutter",
+      "author": "Katia Vlachos"
+    },
+    {
+      "title": "„Trotzdem ist es nicht fair“ – Warum es in Beziehungen um ausgewogene Gerechtigkeit nicht gehen kann",
+      "teaser": "„Die Liebe ist kein Kuhhandel.“ Der Alltag verteilt Aufgaben und Wünsche selten gleich. Paarberaterin Elke Naters setzt Anerkennung an die Stelle des Aufrechnens.",
+      "url": "https://www.welt.de/vermischtes/plus6b2e31955a25007e0a36adee/partnerschaft-trotzdem-ist-es-nicht-fair-warum-es-in-beziehungen-um-ausgewogene-gerechtigkeit-nicht-gehen-kann.html",
+      "image_url": "https://images.welt.de/6b2e31955a25007e0a36adee/5b2b72ff9e1ef3039fb7e91167c2fb95-master/ci23x11-w200/573325028-jpg",
+      "image_title": "Ein Paar geht durch den verschneiten Tiergarten (Symbolbild)",
+      "topic": "Partnerschaft",
+      "author": "Elke Naters"
+    },
+    {
+      "title": "Der große Irrtum über ein unabhängiges Leben",
+      "teaser": "Der Mensch überlebt nicht allein, doch der moderne Individualismus feiert die Unabhängigkeit. Journalistin Alev Doğan erklärt, wie man der Einsamkeit entkommt und warum gerade familiäre Verpflichtungen etwas Befreiendes haben können.",
+      "url": "https://www.welt.de/vermischtes/plus6b2675e18046f03a1d38d6a7/einsamkeit-der-kapitalismus-profitiert-von-der-einsamkeit-des-einzelnen-extrem.html",
+      "image_url": "https://images.welt.de/6b2675e18046f03a1d38d6a7/39dd562f18c31181cd53c5157852952b-master/ci23x11-w200/gettyimages-559572335-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Einsamkeit",
+      "author": "Dominik Lippe"
+    },
+    {
+      "title": "Sie fühlte sich wie in der Falle – eingesperrt in ein Leben, das sie sich immer gewünscht hatte",
+      "teaser": "Manchmal fühlt sich eine einst glückliche Beziehung plötzlich wie Stillstand an. Unsere Autorin erklärt, warum eine neue Liebe dann verlockend wirkt – und welche Fragen man sich stellen sollte.",
+      "url": "https://www.welt.de/vermischtes/plus6b2515886ec86d15206c56ec/liebe-und-lebenskrisen-sie-fuehlte-sich-wie-in-der-falle-eingesperrt-in-ein-leben-das-sie-sich-immer-gewuenscht-hatte.html",
+      "image_url": "https://images.welt.de/6b2515886ec86d15206c56ec/58205fa7bf75a2144e576e67141d8468-master/ci23x11-w200/gettyimages-2305409640-jpg",
+      "image_title": "Die ewige Frage in der Liebe: Bleiben oder gehen? (Symbolbild)",
+      "topic": "Liebe und Lebenskrisen",
+      "author": "Elke Naters"
+    },
+    {
+      "title": "Ihr Mann starrt nur aufs Handy. Sie beschwert sich nicht mehr. Sie ist es gewohnt",
+      "teaser": "Ein Mann ignoriert seine Frau, ein anderer kümmert sich liebevoll um seine Partnerin. Unsere Autorin erklärt, was Alltagsszenen über Beziehungen verraten und warum es helfen kann, sich selbst einmal von außen zu beobachten.",
+      "url": "https://www.welt.de/vermischtes/plus6b1be81e496b28e5683f213b/beziehung-ihr-mann-starrt-nur-aufs-handy-sie-beschwert-sich-nicht-mehr-sie-ist-es-gewohnt.html",
+      "image_url": "https://images.welt.de/6b1be81e496b28e5683f213b/4020e0ccdc6ec5a0fbcd635830168666/ci23x11-w200/gettyimages-1434781927-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Schleichende Entfremdung",
+      "author": "Elke Naters"
+    },
+    {
+      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
+      "teaser": "Silvester ist der höchste Feiertag der Low-Trust-Society: Kein Wunder, dass die verängstigte Beuteklasse nach Verboten für feierfreudige Regelbrecher und neue Sitten ruft.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
+      "image_url": "https://images.welt.de/6b353ad8fe4745e33048ffb2/520bd2aadb37fc8989444eae55e0ea36/ci23x11-w200/dwosb-don-alphonso-bol201226-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester mit Polenböller",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "Leben wir in einer Computersimulation?",
+      "teaser": "Ob uns eine mächtige Intelligenz unsere Existenz bloß vorgaukeln könnte, ist eine dumme Frage – bis die „Königliche Astronomin von Schottland“ sie stellt. Catherine Heymans ist Spezialistin für Dunkle Materie. Und ihre Antworten sind verblüffend.",
+      "url": "https://www.welt.de/kultur/plus6b25318a34f03482bf1dac1d/leben-wir-in-einer-computersimulation-dumme-frage-bis-die-koenigliche-astronomin-von-schottland-sie-stellt.html",
+      "image_url": "https://images.welt.de/6b25318a34f03482bf1dac1d/738752f0153effc85b38259481827c3e-master/ci23x11-w200/428974771-jpg",
+      "image_title": "Keanu Reeves Characters: Neo Film: The Matrix (USA/AUS 1999) Director: The Wachowski Brothers 31 March 1999 Date: 31 March 1999 Copyright (c) Mary Evans Picture Library 2020. Credit: Mary Evans/AF Archive/Warner Bros.",
+      "topic": "Bostrom-Problem",
+      "author": "Norbert Zähringer"
+    },
+    {
+      "title": "Ihr könnt euch gehackt legen mit eurem Umami",
+      "teaser": "Geschmack ist etwas Wunderbares: Heimat, Wärme, Menschlichkeit. Reden über Geschmack hingegen ist furchtbar. Mit jedem Jahr wächst die Liste von Gourmetbegriffen, die man verbieten müsste. Ganz oben steht immer derselbe.",
+      "url": "https://www.welt.de/kultur/plus6b2a422766f4895ef19b866d/ihr-koennt-euch-gehackt-legen-mit-eurem-umami.html",
+      "image_url": "https://images.welt.de/6b2a422766f4895ef19b866d/0bb179b52436d1d8b767c5c6099acbe0-master/ci23x11-w200/dpa-com-261212-935-1803334-jpg",
+      "image_title": "Geschmackskrönung: Steckrübeneintopf",
+      "topic": "Getue ums Essen",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "Warum dieser Philosoph heute so wichtig werden könnte wie Sigmund Freud im 20. Jahrhundert",
+      "teaser": "Der Philosoph René Girard ist heute so wichtig, wie es Freud zu Beginn des 20. Jahrhunderts war. Für ihn hält ausgerechnet das Christentum Antworten auf die Fragen der Gegenwart bereit. Rechte lesen ihn schon. Warum das auch Linke dringend tun sollten.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b33a3a8a11b8fcd3184d85d/rene-girard-fuer-ihn-sind-abtreibung-und-sterbehilfe-nahe-bei-heidnischen-menschenopfern.html",
+      "image_url": "https://images.welt.de/6b33a3a8a11b8fcd3184d85d/04fff463e24f8e161b395e1b6ee91b2f-master/ci23x11-w200/dpapicture-2-498736940-jbh-jpg",
+      "image_title": "René Girard (1923-2015)",
+      "topic": "René Girard",
+      "author": "Jakob Hayner"
+    },
+    {
+      "title": "7 Indizien, dass wir 2026 endgültig verblödet sind",
+      "teaser": "„Timmy“, die „Superintelligenz“ oder die Generation Schieß-mich-tot: Auch jenseits der Politik war 2026 ein alarmierendes Jahr. Auf dem Prüfstand: unsere geistige Gesundheit.",
+      "url": "https://www.welt.de/kultur/plus6b323cfba11b8fcd3184bd00/jahresrueckblick-von-ki-wahnsinn-bis-protein-hype-sieben-indizien-dass-wir-2026-verbloedet-sind.html",
+      "image_url": "https://images.welt.de/6b323cfba11b8fcd3184bd00/e0c78014d051bca0323d782bc34102fd-master/ci23x11-w200/dpa-com-261223-935-1826446-jpg",
+      "image_title": "Timmys Schuld war es nicht, dass die Deutschen den Verstand verloren",
+      "topic": "Von „Timmy“ bis „Protein“",
+      "author": "Marcus Woeller"
+    },
+    {
+      "title": "Die Tücken des Erinnerns",
+      "teaser": "Wer aus der Vergangenheit die falschen Schlüsse zieht, gefährdet seine politischen Ziele in der Gegenwart. Was auch der leichtfertige Umgang mit der AfD zeigt.",
+      "url": "https://www.welt.de/debatte/plus6b34c23890300480bed20e47/afd-und-nationalsozialismus-die-tuecken-des-erinnerns.html",
+      "image_url": "https://images.welt.de/6b34c23890300480bed20e47/f6304ab0e4cd0ab178c7269095de09f8-master/ci23x11-w200/michael-wolffsohn-welt",
+      "image_title": "Michael Wolffsohn, Historiker und Publizist",
+      "topic": "AfD und Nationalsozialismus",
+      "author": "Michael Wolffsohn"
+    },
+    {
+      "title": "Der Fluch der falschen Lehren",
+      "teaser": "Neville Chamberlain wollte die Katastrophe des Ersten Weltkriegs nicht wiederholen – und bereitete die nächste vor. Darin liegt eine Warnung für Europas Umgang mit Wladimir Putin.",
+      "url": "https://www.welt.de/debatte/plus6b34e46005caf6f0d9125ac3/umgang-mit-russland-der-fluch-der-falschen-lehren.html",
+      "image_url": "https://images.welt.de/6b34e46005caf6f0d9125ac3/156a973df447206b94dd6b5ed9436575/ci23x11-w200/dwosb-jacques-schuster-blau",
+      "image_title": "Jacques Schuster, Chefredakteur WELT AM SONNTAG",
+      "topic": "Umgang mit Russland",
+      "author": "Jacques Schuster"
+    },
+    {
+      "title": "Wie Arbeitsminister Schweitzer den Jobabbau forciert",
+      "teaser": "Die deutsche Industrie verliert jeden Monat 15.000 Jobs. Und auch 2027 wird ein maues Jahr für den deutschen Arbeitsmarkt. Denn die Lohnkosten werden immer erdrückender, und der Mindestlohn steigt sprunghaft.",
+      "url": "https://www.welt.de/debatte/plus6b339d600da46a4fa150ed7b/mindestlohn-und-rente-wie-arbeitsminister-schweitzer-den-jobabbau-forciert.html",
+      "image_url": "https://images.welt.de/6b339d600da46a4fa150ed7b/2b75a4c8e014b32344ce3af9c9f0757c/ci23x11-w200/635754508-jpg",
+      "image_title": "Alexander Schweitzer (SPD) mit Bundeskanzler Friedrich Merz (CDU)",
+      "topic": "Mindestlohn und Rente",
+      "author": "Dorothea Siems"
+    },
+    {
+      "title": "Warum 2027 das Jahr der analogen Renaissance werden muss",
+      "teaser": "Der Mensch konnte Jahrtausende offline überleben. Denkt heutzutage noch jemand darüber nach, welche Vorteile es hätte, wenn wir unser Smartphone einfach mal beiseitelegen würden?",
+      "url": "https://www.welt.de/debatte/plus6b2234fbf68742fe093f13ee/ki-muell-warum-2027-das-jahr-der-analogen-renaissance-werden-muss.html",
+      "image_url": "https://images.welt.de/6b2234fbf68742fe093f13ee/27e80488c231144ca37883ab6abb18e2/ci23x11-w200/img-0096-jpeg",
+      "image_title": "WELT-Gastautorin Rebecca Brodsky",
+      "topic": "KI-Müll",
+      "author": "Rebecca Brodsky"
+    },
+    {
+      "title": "Das Kalkül hinter Donald Trumps Angriff",
+      "teaser": "Eine Militäraktion zur Befreiung Kubas wäre nicht nur illegal, sondern kontraproduktiv. Es reicht ein Warnschuss der USA. Schon jetzt hat der US-Präsident in der Karibik viel erreicht.",
+      "url": "https://www.welt.de/debatte/plus6b322635a11b8fcd3184b995/kuba-das-kalkuel-hinter-donald-trumps-angriff.html",
+      "image_url": "https://images.welt.de/6b322635a11b8fcd3184b995/292101b5debea2389ce13b6455b280aa/ci23x11-w200/dpa-com-261228-99-683258-jpg",
+      "image_title": "Little Havana (Florida): Exilkubaner feiern Donald Trump",
+      "topic": "Kuba",
+      "author": "Alan Posener"
+    },
+    {
+      "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
+      "teaser": "Resilient ist man oder nicht. Dieser weitverbreiteten Annahme widerspricht Resilienzforscher Klaus Lieb. Warum viele Menschen widerstandsfähiger sind, als sie denken, und wie sich mentale Kraft trainieren lässt.",
+      "url": "https://www.welt.de/gesundheit/plus69df61ae4706f3bdb8a96b56/resilienzforscher-diese-faktoren-stabilisieren-die-psyche-staerker-als-viele-denken.html",
+      "image_url": "https://images.welt.de/69df61ae4706f3bdb8a96b56/dc676465fa1945e410dacd822045a497-master/ci23x11-w200/gettyimages-2254012274-1-jpg",
+      "image_title": "Close-up of thoughtful man with hand on chin",
+      "topic": "Mentale Stärke",
+      "author": "Larena Klöckner"
+    },
+    {
+      "title": "„Dann könnte der Kessler-Effekt eintreten. Ein großes Schreckensszenario der Weltraumforschung“",
+      "teaser": "Elon Musk will eine Million Satelliten ins All schicken. Astrophysiker Jonathan McDowell warnt vor einer Kettenreaktion im Orbit und gefährlichen Asteroiden, die unentdeckt bleiben – mit verheerenden Folgen für die Menschheit.",
+      "url": "https://www.welt.de/wissenschaft/plus6b1182c2d08af517bfabc17b/elon-musk-plant-eine-million-satelliten-im-all-astrophysiker-warnt-vor-den-folgen-fuer-die-erde.html",
+      "image_url": "https://images.welt.de/6b1182c2d08af517bfabc17b/4f9b2bbf26ad76e8a61da56160ea8da0/ci23x11-w200/gettyimages-1740374447-2-jpg",
+      "image_title": "Jonathan McDowell, britischer Astrophysiker und internationaler Experte für Weltraumaktivitäten",
+      "topic": "Satellitenflut im All",
+      "author": "Verena Müller"
+    },
+    {
+      "title": "„Ich wurde versorgt, aber keiner hat mit mir darüber gesprochen, wie es mir geht“",
+      "teaser": "Stirbt ein Kind, schmerzt der Verlust nicht nur Eltern, sondern auch Geschwister. Doch ihre Trauer wird oft übersehen. Experten erklären, was diese Jungen und Mädchen brauchen.",
+      "url": "https://www.welt.de/gesundheit/plus6b3362695a25007e0a36f560/tod-von-geschwistern-viele-kinder-trauern-im-stillen-andere-zeigen-wut-aggression-und-unruhe.html",
+      "image_url": "https://images.welt.de/6b3362695a25007e0a36f560/811a785e4856d56f90b2dd4cac55fcbd/ci23x11-w200/gettyimages-559556463-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Tod von Geschwistern",
+      "author": "Claudia Ehrenstein"
+    },
+    {
+      "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
+      "teaser": "Die moderne westliche Ernährung schadet unserem Darm. Der weltweit anerkannte Epidemiologe und Ernährungsexperte Tim Spector nennt sieben Getränke, die Ihr Mikrobiom unbemerkt zerstören – und die gesunden Alternativen.",
+      "url": "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/hafermilch-am-ende-hat-man-eine-furchtbare-kombination-aus-zucker-und-fett.html",
+      "image_url": "https://images.welt.de/6b05946aaabf9675c80f360f/99736fc3c82d92b948b60d869eef5267-master/ci23x11-w200/gettyimages-2267448913-jpg",
+      "image_title": "Der Brite Tim Spector gilt als einer der führenden Ernährungsmediziner",
+      "topic": "Darmgesundheit",
+      "author": "Damon Syson"
+    },
+    {
+      "title": "Licht und Ton gegen Alzheimer – was hinter der Hoffnung auf fünf gewonnene Monate steckt",
+      "teaser": "Licht und Töne könnten Alzheimer verlangsamen. Teresa Cramer forscht dazu am MIT in den USA. Die Neurowissenschaftlerin ordnet eine neue Studie ein, die Hoffnung im Kampf gegen Demenz weckt.",
+      "url": "https://www.welt.de/gesundheit/plus6b166e0b4c3fcf93ffb14062/demenz-licht-und-ton-gegen-alzheimer-was-hinter-der-hoffnung-auf-fuenf-gewonnene-monate-steckt.html",
+      "image_url": "https://images.welt.de/6b166e0b4c3fcf93ffb14062/e0341fc16252a2d0b71a6d739c4ec3a4/ci23x11-w200/gettyimages-1369915110-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Demenz",
+      "author": "Teresa Cramer"
+    },
+    {
+      "title": "„Folgen Sie meinem Plan, bringen Sie Ihren Blutzucker binnen sieben Tagen in den Normalbereich“",
+      "teaser": "Sport senkt das Diabetes-Risiko nicht, und Übergewicht erhöht es auch nicht zwangsläufig. Der führende Experte Professor Roy Taylor erklärt den relevanten Mechanismus im Körper und welche Schritte den Prozess sicher umkehren.",
+      "url": "https://www.welt.de/gesundheit/plus6acb8fea61b3d4c01d3e33c1/diabetes-risiko-folgen-sie-meinem-plan-bringen-sie-ihren-blutzucker-binnen-7-tagen-in-den-normalbereich.html",
+      "image_url": "https://images.welt.de/6acb8fea61b3d4c01d3e33c1/e965aa7cc4d28dc7a6b53927be0a3841/ci23x11-w200/417895957-guzelian-jpg",
+      "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
+      "topic": "Stoffwechsel-Experte",
+      "author": "Roy Taylor"
+    },
+    {
+      "title": "Ich bin Paketzusteller, 48, und flüchte in meine Wohnung, wenn ich jemanden im Treppenhaus höre",
+      "teaser": "Drei Minuten – länger hält Gerrit Jaffe ein Gespräch kaum aus. Der 48-Jährige hat Angst vor fremden Menschen. Alltägliche Dinge werden für Jaffe zu unüberwindbaren Herausforderungen. Eine Leidensgeschichte, die schon als Kind begann.",
+      "url": "https://www.welt.de/gesundheit/plus6b00442439a3e8110f0e407e/sozialphobie-paketzusteller-48-und-fluechte-in-meine-wohnung-wenn-ich-jemanden-im-treppenhaus-hoere.html",
+      "image_url": "https://images.welt.de/6b00442439a3e8110f0e407e/8814fc8006e638150b768dee2adaa050/ci23x11-w200/dscf9433-jpeg",
+      "image_title": "Gerrit Jaffe, 48, leidet an einer Sozialphobie",
+      "topic": "Leben mit Sozialphobie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Zeit verfliegt im Alter, weil sich unser Gedächtnis verändert“",
+      "teaser": "Marc Wittmann ist einer der renommiertesten Zeitforscher im deutschsprachigen Raum. Er erklärt, wie unser Zeitempfinden entsteht, weshalb manche Menschen mehr gefühlte Lebenszeit haben und warum Zeitdruck der beste Moment ist, um innezuhalten.",
+      "url": "https://www.welt.de/gesundheit/plus6b12bebc66480c799eaa4cd7/psychologie-zeit-verfliegt-im-alter-weil-sich-unser-gedaechtnis-veraendert.html",
+      "image_url": "https://images.welt.de/6b12bebc66480c799eaa4cd7/796d2080435b1bfb6156469fda50bf34/ci23x11-w200/gettyimages-1494942416-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Schon wieder ein Jahr vorbei",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
+      "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
+      "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
+      "image_url": "https://images.welt.de/6b12a083ddca4313c1253037/565eca9a28ab8708061c651f96ffe545-master/ci23x11-w200/r-thekla-ehling-4389-jpg",
+      "image_title": "Die Psychotherapeutin Claudia Haarmann",
+      "topic": "Zerstrittene Familie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "Als mein Bruder starb, stand an seinem Platz auf dem Esstisch ein kleiner Engel",
+      "teaser": "Weihnachten ist das Fest der Familie. Für unsere Autorin war es das einmal. Kurz nacheinander starben ihr Bruder und ihre Eltern. Nun kämpft sie gegen Einsamkeit, Trauer und die Erkenntnis: Weihnachten, wie sie es liebte, gibt es nicht mehr.",
+      "url": "https://www.welt.de/gesundheit/plus693ac045255f61bcbd40d475/weihnachten-als-mein-bruder-starb-stand-an-seinem-platz-auf-dem-esstisch-ein-kleiner-engel.html",
+      "image_url": "https://images.welt.de/693ac045255f61bcbd40d475/8becd17713e405d3f8cf27ec011a7384/ci23x11-w200/gettyimages-2187624380-jpg",
+      "image_title": "Rear view of a young woman standing on a festive Christmas market street at night, surrounded by warm holiday lights and a cozy winter atmosphere. Captures the feeling of seasonal magic, relaxation, and winter wanderlust.",
+      "topic": "Weihnachten ohne Familie",
+      "author": "Rosa Lühders"
+    },
+    {
+      "title": "Was die NSDAP-Mitgliederkartei über die Vergangenheit unserer Vorfahren verrät",
+      "teaser": "Noch nie hat ein Archivbestand für so viel Interesse in deutschen Familien gesorgt wie die 2026 digitalisierte Mitgliederkartei der Hitler-Bewegung. Was man über die Master File wissen muss.",
+      "url": "https://www.welt.de/geschichte/plus6b2528df4a81c74d0900980f/12-7-millionen-digitalisierte-karteikarten-so-erfahrt-ihr-ob-eure-vorfahren-in-der-nsdap-waren.html",
+      "image_url": "https://images.welt.de/6b2528df4a81c74d0900980f/b9ec699dbe0072168740aeb31523c7fa-master/ci23x11-w200/202612-welt-nsdap-teaser-print-jpg",
+      "image_title": "Mitarbeiter der NSDAP-Reichsschatzmeisterei bearbeiten im Frühjahr 1933 Aufnahmeanträge in die Hitler-Bewegung. Sie kommen stapelweise",
+      "topic": "Digitalisierte Dokumente",
+      "author": "Sven-Felix Kellerhoff"
+    },
+    {
+      "title": "Hitlers „Unternehmen Krimhild“, Speers Seilbahn – die wahre Geschichte der Krim-Brücke",
+      "teaser": "Die Ukraine hat die Brücke über die Meerenge von Kertsch zwischen Russland und der annektierten Halbinsel Krim offenbar schwer beschädigt. Diese Verbindung war schon im Zweiten Weltkrieg ein Thema – für das Dritte Reich ebenso wie für die stalinistische UdSSR.",
+      "url": "https://www.welt.de/geschichte/plus6afc057c6837d711cd2c7c31/krim-bruecke-warum-schon-hitler-von-dieser-verbindung-traeumte.html",
+      "image_url": "https://images.welt.de/6afc057c6837d711cd2c7c31/fb91383844dc9da7a3316df55e0186fa-master/ci23x11-w200/24536020-jpg",
+      "image_title": "+++ kostenpflichtig +++ Mininum fee EUR 60+++Einheimische beim Baden im Asowschen Meer an der ukrainischen Halbinsel Krim, aufgenommen im Juli 1943. Die Aufnahme stammt von dem Fotografen Walter Hollnagel, der während seiner Tätigkeit als Bildberichterstatter im Auftrag des deutschen Reichsverkehrsministeriums nicht nur den Kriegsalltag des Eisenbahnbetriebs im besetzten Ausland, sondern auch Land und Leute auf dem zu der Zeit neuen Agfacolor-Kleinbild-Farbdiafilm im Bild festhielt. [Mängel in der Qualität bedingt durch historische Vorlage.] Foto: Bildarchiv der Eisenbahnstiftung / Walter Hollnagel - GESPERRT FÜR BILDFUNK - BITTE BEACHTEN: Auch für die Verwendung in Online-Medien gilt das Mindesthonorar von 60,00 Euro! || Mininum fee EUR 60",
+      "topic": "Meerenge von Kertsch",
+      "author": "Sven-Felix Kellerhoff"
+    },
+    {
+      "title": "Hitlers „Ratte“ trug Schiffsgeschütze und wog 1000 Tonnen",
+      "teaser": "Um der quantitativen Überlegenheit der Roten Armee zu begegnen, setzte die Wehrmacht auf gigantomane Wunderwaffen. Eine davon war der monströse Superpanzer „Ratte“, für dessen Entwicklung Hitler 1942 grünes Licht gab.",
+      "url": "https://www.welt.de/geschichte/plus6ae34ca417b020aa62e903e2/hitlers-ratte-der-superpanzer-wog-1000-tonnen-und-sollte-jeden-widerstand-brechen.html",
+      "image_url": "https://images.welt.de/6ae34ca417b020aa62e903e2/df759fc8468bded1b8a81b987fa3be8e-master/ci23x11-w200/8-jpg",
+      "image_title": "Modell des Landkreuzers „Ratte“, daneben im selben Maßstab ein „Tiger“-Panzer",
+      "topic": "Superpanzer",
+      "author": "Berthold Seewald"
+    },
+    {
+      "title": "Putin scheitert mit Strategie, die einst zweimal geklappt hat",
+      "teaser": "Ob Ungarn, die Tschechoslowakei oder die Ukraine: Seit Jahrzehnten greift Moskau zu denselben Methoden, um seinen Machtanspruch durchzusetzen. Warum die Strategie zweimal funktionierte – und Putin damit scheiterte.",
+      "url": "https://www.welt.de/geschichte/plus6ae1fa3821fd087fed7ed62b/ukraine-warum-putins-gefuerchtete-militaerstrategie-ploetzlich-nicht-mehr-funktionierte.html",
+      "image_url": "https://images.welt.de/6ae1fa3821fd087fed7ed62b/e8742bf6e0dbb4c9b926bb39290fc9fd-master/ci23x11-w200/akg-images-3-akg113665-jbh-jpg",
+      "image_title": "+honorarpflichtig+++ Volksaufstand in Ungarn 24. Oktober bis 11. November 1956. Einmarsch sowj. Truppen in Budapest, Stra√üenk√§mpfe zwischen den Aufst√§ndischen und der Sowjetarmee. Zur√ºckgelassener sowjetischer Panzer in den Stra√üen von Budapest.",
+      "topic": "Moskauer Aggressionen",
+      "author": "Sven-Felix Kellerhoff"
+    },
+    {
+      "title": "Wehrmachtsgespanne, eine Geheimwaffe des „Blitzkriegs“",
+      "teaser": "Der Fund eines Wehrmachts-Motorrades in der Donau in Budapest lenkt den Blick auf eine oft vergessene Kategorie von militärischen Fahrzeugen. Zeitweise galten schwere Gespanne sogar als besonders fortschrittlich.",
+      "url": "https://www.welt.de/geschichte/plus6a796442a07c686c2fdc9b4c/zweiter-weltkrieg-warum-motorraeder-im-blitzkrieg-ploetzlich-so-wichtig-wurden.html",
+      "image_url": "https://images.welt.de/6a796442a07c686c2fdc9b4c/2a330fcd4d1c2208fedc8d85635a3104-master/ci23x11-w200/455698492-jpg",
+      "image_title": "Kradschützen und weitere motorisierte Verbände der Wehrmacht auf dem Vormarsch Ende Juni 1941",
+      "topic": "Motorräder im Zweiten Weltkrieg",
+      "author": "Johann Althaus"
+    },
+    {
+      "title": "Jetzt kommt eine Helmpflicht für Fahrradfahrer ins Spiel",
+      "teaser": "Die Zahl der Unfälle mit Fahrrädern und E-Bikes steigt – und auch die Zahl der Todesfälle. Aus der Union kommt nun ein Vorstoß für eine Helmpflicht für alle Radfahrer. Andere Parteien wollen mehr Kontrollen und einen Helmzwang für bestimmte Gruppen. Doch Ärzte sind skeptisch.",
+      "url": "https://www.welt.de/politik/deutschland/plus246955408/Fahrradfahren-Jetzt-kommt-eine-Helmpflicht-fuer-Fahrradfahrer-ins-Spiel.html",
+      "image_url": "https://images.welt.de/67da1986a7ec4b4b052ec4e9/df1d3b5cf0c0d150d6007abe5b804d08/ci23x11-w200/family-going-on-a-bicycle-ride",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mehr Fahrrad-Unfälle und Tote",
+      "author": "Nicolas Walter"
+    },
+    {
+      "title": "In der Kür fällt dieses chinesische E-Auto durch",
+      "teaser": "Die Chinesen drängen mit ihren Elektroautos jetzt auch auf den deutschen Markt. Doch können die Fahrzeuge gegen die hiesige Konkurrenz wirklich bestehen? WELT hat den MG Marvel R getestet und spricht eine eindeutige Empfehlung aus.",
+      "url": "https://www.welt.de/wirtschaft/plus241596675/Elektroauto-aus-China-Den-MG-Marvel-R-sollte-man-besser-nicht-zu-schnell-fahren.html",
+      "image_url": "https://images.welt.de/67dba3ba7de6aa748385bf47/aeea2cb1483882bb7048083b2cc3831b/ci23x11-w200/dwo-teaser-e-auto-china-mki-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "MG Marvel R im Alltagstest",
+      "author": "Nando Sommerfeldt"
+    },
+    {
+      "title": "So sicher wie ein Ufo auf dem Marktplatz von Dinslaken",
+      "teaser": "Eine Schweizer Studie will herausgefunden haben, dass es gar nicht so dramatisch wäre, wenn die deutsche Automobilindustrie den Bach runter ginge. Unser Autor hat so seine Zweifel, ob das stimmt.",
+      "url": "https://www.welt.de/motor/plus186263300/Henryk-M-Broder-Studien-bestehen-keinen-Stresstest.html",
+      "image_url": "https://images.welt.de/67e28868798c7544d12900d3/e682f7f5553faaaa76758de98ab29060/ci23x11-w200/dwo-teaser-broders-pswelt-teaser-2-jpg",
+      "image_title": "Rauchen im Auto sollte immer und überall verboten werden, fordert WELT-Autor Henryk M. Broder",
+      "topic": "Prognose",
+      "author": "Henryk M. Broder"
+    },
+    {
+      "title": "Weihnachten muss zertifiziert werden!",
+      "teaser": "Wie viele Tonnen Kohlendioxid werden beim alljährlichen Weihnachtsverkehr freigesetzt? Wenn die EU schon Plastikbecher verbietet, gehört auch der ökologische Fußabdruck der Festtage auf den Prüfstand.",
+      "url": "https://www.welt.de/motor/plus185866906/Henryk-M-Broder-Zertifiziert-Weihnachten.html",
+      "image_url": "https://images.welt.de/67e28ea14043cc0cc565481a/4127fe385445e2f90624be056612f1cf/ci23x11-w200/dwo-teaser-broders-pswelt-teaser-2-jpg",
+      "image_title": "Rauchen im Auto sollte immer und überall verboten werden, fordert WELT-Autor Henryk M. Broder",
+      "topic": "Ökobilanz",
+      "author": "Henryk M. Broder"
+    },
+    {
+      "title": "Der Ablasshandel bei Porsche erinnert an den Kohlepfennig",
+      "teaser": "Porsche hat ein Programm gestartet, mit man sich für einen kleinen Obolus vom schlechten Gewissen freikaufen kann, wenn das Auto zu viel Kohlendioxid produziert. Die Idee nicht neu, aber ausbaufähig.",
+      "url": "https://www.welt.de/motor/plus185557892/Henryk-M-Broder-Porsche-betreibt-Ablasshandel.html",
+      "image_url": "https://images.welt.de/669f914e83b34f2d33c2bc33/e4495baddf95577c7266b7f6c6672012/ci23x11-w200/dwo-teaser-broders-pswelt-teaser-2-jpg",
+      "image_title": "Rauchen im Auto sollte immer und überall verboten werden, fordert WELT-Autor Henryk M. Broder",
+      "topic": "CO2-Kompensation",
+      "author": "Henryk M. Broder"
+    },
+    {
+      "title": "„Trinken, Rauchen, Dampfen, Essen - Deutschland trägt die Krone der Freiheit“",
+      "teaser": "Entspannte Grundhaltung, vergleichsweise niedrige Steuern auf Genussmittel, kaum Videoüberwachung – für Briten ist Deutschland ein Vorbild für Freiheit. Sie empfinden ihr Land dagegen als gängelnden „Nanny State“. Wie kommen sie zu diesem Lob?",
+      "url": "https://www.welt.de/reise/plus6abf5ccc863d7086e227316a/deutschland-traegt-die-krone-der-freiheit-trinken-rauchen-dampfen-essen.html",
+      "image_url": "https://images.welt.de/6abf5ccc863d7086e227316a/0b285d3f03041da10937ba91be107ac1/ci23x11-w200/dpa-com-20090101-250926-911-024815-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Lob von Briten",
+      "author": "William Cook"
+    },
+    {
+      "title": "„Ein Jahr in Island hat mich geheilt – von meinem Traum vom Auswandern“",
+      "teaser": "Island zu bereisen: großartig! Island zu bewohnen: eine ganz andere Geschichte – erst recht mit einem Baby im Gepäck. Warum der Auswanderungstraum unserer Autorin platzte und sie der Vulkaninsel trotzdem verfallen bleibt.",
+      "url": "https://www.welt.de/reise/plus6abf7a6d85d64113fb06ca2e/ein-jahr-in-island-hat-mich-geheilt-von-meinem-traum-vom-auswandern.html",
+      "image_url": "https://images.welt.de/6abf7a6d85d64113fb06ca2e/dd337e9c3de93342db44d7893be2c553/ci23x11-w200/img-1626-jpeg",
+      "image_title": "„Kahl, aber mit skurrilen Sehenswürdigkeiten“, lautet das Urteil der Autorin über die Insel Leros",
+      "topic": "Entsetzlich viele Regeln",
+      "author": "Annabel Fenwick Elliott"
+    },
+    {
+      "title": "London gegen New York – welche Weltmetropole hat mehr zu bieten?",
+      "teaser": "Unsere Autorin hat in beiden Metropolen gelebt – je knapp fünf Jahre. Und hat sich die Frage gestellt, welche der beiden Städte etwas für das ganze Leben wäre. Ihr Vergleich geht über zehn Runden und hat einen eindeutigen Sieger.",
+      "url": "https://www.welt.de/reise/plus6aba209618772248192d7741/london-oder-new-york-diese-metropole-gewinnt-ueberraschend-deutlich.html",
+      "image_url": "https://images.welt.de/6aba209618772248192d7741/701a9344d74a426bbe4860b74ffab3d7-master/ci23x11-w200/dwosb-2er-kombo-cw-kopie-london-nyc-jpg",
+      "image_title": "New York – hier das Flatiron Building in Manhattan – vs. London – hier die mit Union Jacks dekorierte Regents Street",
+      "topic": "Klarer Sieger",
+      "author": "Libby Ryan"
+    },
+    {
+      "title": "„Ich habe in Kanada, Australien und Großbritannien gelebt – das ist mein Ranking“",
+      "teaser": "Wo sind die Menschen am freundlichsten, wo ist das Leben bezahlbarer, wo machen Wetter und Landschaft wirklich glücklicher? Unsere Autorin hat in allen drei Ländern gelebt und zieht eine eindeutige Bilanz.",
+      "url": "https://www.welt.de/reise/plus6ab54da2b2d23610d25cb2d4/kanada-australien-und-grossbritannien-wo-ich-am-gluecklichsten-war.html",
+      "image_url": "https://images.welt.de/6ab54da2b2d23610d25cb2d4/f35ff5f069b128d07eb847f8e12b0c9e/ci23x11-w200/telemmglpict000409366319-17377288560190-trans-nvbqzqnjv4bqyhcbdvncvxs99abizcwld9km9mm8vm3g1bxlguo4l8q-webp",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Wo ist’s am besten?",
+      "author": "Kirsten Powley"
+    },
+    {
+      "title": "Was muss man sehen, was nicht – die ehrliche Meinung über die 50 größten griechischen Inseln",
+      "teaser": "Die Reiseschriftstellerin und Griechenland-Kennerin Heidi Fuller-love sagt, welche Insel ihrer Meinung nach auf die „Reise-Bucket-List“ gehört und welche den Aufwand eines Besuchs nicht lohnt.",
+      "url": "https://www.welt.de/reise/plus6aa7cbb4ff39bd7ec154a27d/griechenland-50-inseln-im-ranking-was-man-gesehen-haben-muss-und-was-nicht.html",
+      "image_url": "https://images.welt.de/6aa7cbb4ff39bd7ec154a27d/9fa4367e5ba4d2c234f5a17e2fd64090/ci23x11-w200/gettyimages-586156026-jpg",
+      "image_title": "„Kahl, aber mit skurrilen Sehenswürdigkeiten“, lautet das Urteil der Autorin über die Insel Leros",
+      "topic": "Griechenland-Expertin",
+      "author": "Heidi Fuller-love"
+    },
+    {
+      "title": "Rückschläge für den widerspenstigen Grünen",
+      "teaser": "Bei seinen Grünen eckt Özdemir gerne an – zugleich werden ihm Ambitionen auf die Spitzenkandidatur im Bund nachgesagt. Doch in seinem Kerngeschäft muss der Ministerpräsident früh in seiner Amtszeit schwere Niederlagen einstecken.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b320d03d4ca574e749cbabd/ministerpraesident-oezdemir-rueckschlaege-fuer-den-widerspenstigen-gruenen.html",
+      "image_url": "https://images.welt.de/6b320d03d4ca574e749cbabd/c17daeecfd12550ec9e9c05aeea97004-master/ci23x11-w200/534336755-jpg",
+      "image_title": "Cem Özdemir (Grüne)",
+      "topic": "Ministerpräsident Özdemir",
+      "author": "Kristian Frigelj"
+    },
+    {
+      "title": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",
+      "teaser": "Kirche und Aktivisten zeigen sich entrüstet über die Zurückweisung einer Syrerin und ihrer vier Jahre alten Tochter. Die richterliche Begründung zeichnet aber ein völlig anderes Bild als das, was die Unterstützer der beiden verbreiten.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b320d7fd4ca574e749cbad6/zurueckweisung-nach-damaskus-was-gerichtsunterlagen-ueber-die-syrerin-vom-muenchner-flughafen-enthuellen.html",
+      "image_url": "https://images.welt.de/6b320d7fd4ca574e749cbad6/29c2768b2ef640ff3c65d1c3d1b05486/ci23x11-w200/500906744-jpg",
+      "image_title": "Flugzeug von Syrien Airlines auf dem Flughafen von Damaskus",
+      "topic": "Zurückweisung nach Damaskus",
+      "author": "Christoph Lemmer"
+    },
+    {
+      "title": "Die geheime Sondereinheit gegen die türkische Sprengstoff-Mafia",
+      "teaser": "Nach einer Serie von Sprengstoffanschlägen in Frankfurt am Main hat die Polizei eine besondere Ermittlungsorganisation eingerichtet. Nach WELT-Informationen soll die Einheit nicht nur die Täter und ihre Hintermänner aufspüren.",
+      "url": "https://www.welt.de/politik/plus6b1fed650a225cf940a81209/frankfurt-am-main-die-geheime-sondereinheit-gegen-die-tuerkische-sprengstoff-mafia.html",
+      "image_url": "https://images.welt.de/6b1fed650a225cf940a81209/7a1f33e3b083670240eb6ef262718eeb-master/ci23x11-w200/571b2431-jpg",
+      "image_title": "Polizeieinsatz in der Frankfurter Innenstadt nach einer gewalttätigen Auseinandersetzung anfang Oktober",
+      "topic": "Frankfurt am Main",
+      "author": "Sergen Kaya"
+    },
+    {
+      "title": "„Man versucht, uns zu reizen und aus der Reserve zu locken“",
+      "teaser": "Hundertschaftsführer Knop erzählt vom Ausmaß der Anfeindungen und Gewalt, denen die Polizei ausgesetzt ist. In der propalästinensischen Szene stellt er eine besondere Taktik fest. Und wie blickt er auf das geplante Linksbündnis?",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2a55f266f4895ef19b89b9/berliner-polizist-ueber-gewalt-man-versucht-uns-zu-reizen-und-aus-der-reserve-zu-locken.html",
+      "image_url": "https://images.welt.de/6b2a55f266f4895ef19b89b9/9d955dc9f1d9a051efa6644febd65577-master/ci23x11-w200/551347517-jpg",
+      "image_title": "Polizeibeamte stehen vor einer Namenslesung der Opfer vor dem Brandenburger Tor zum zweiten Jahrestag des Hamas-Angriffs auf Israel. Am 7. Oktober 2023 griffen Kämpfer der radikalislamischen Hamas Israel an, töteten zahlreiche Menschen und verschleppten Geiseln in den Gazastreifen.",
+      "topic": "Polizist in Berlin",
+      "author": "Johannes Wiedemann"
+    },
+    {
+      "title": "„Elif Eralp stellt erstaunt fest, dass die Haushaltslage doch eine echte Herausforderung ist“",
+      "teaser": "Berlins geschäftsführende Wirtschaftssenatorin Giffey führt den SPD-Protest gegen Rot-Grün-Rot an. Sie sieht „weite Teile“ der Parteibasis an ihrer Seite – und prognostiziert: Ein Linksbündnis hätte fatale Folgen.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b28fd281963b6fcd183fbc1/giffey-greift-rot-gruen-rot-in-berlin-an-jetzt-kommt-elif-eralp-langsam-in-der-realitaet-an.html",
+      "image_url": "https://images.welt.de/6b28fd281963b6fcd183fbc1/eb6c25709d34e15ecb998c292c8f22d5/ci23x11-w200/639649630-jpg",
+      "image_title": "Franziska Giffey (SPD)",
+      "topic": "Giffey vs. Rot-Grün-Rot",
+      "author": "Maximilian Heimerzheim"
+    },
+    {
+      "title": "Auf einen Krieg vorbereiten – aber die Bürger im Dunkeln lassen",
+      "teaser": "Die Politik will Deutschland auf einen möglichen Krieg vorbereiten – ohne die Bürger zu verschrecken. Deshalb wissen viele gar nicht, was auf sie zukommen kann. Eine verquere Kommunikation mit gewaltigen Risiken.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2b8afde9cfd9da2668e5e9/bedrohung-durch-russland-deutschland-bereitet-sich-auf-krieg-vor-doch-die-buerger-erfahren-wenig.html",
+      "image_url": "https://images.welt.de/6b2b8afde9cfd9da2668e5e9/63b15c9fa311f08dcffda40c9b21d9f7-master/ci23x11-w200/595964675-jpg",
+      "image_title": "20.05.2026 - ErsteGroßübung der Heimatschutzdivision der Bundeswehr",
+      "topic": "Bedrohung durch Russland",
+      "author": "Thorsten Jungholt"
+    },
+    {
+      "title": "Die Wärmepumpen-Rechnung geht für viele nicht auf – selbst die Befürworter wissen das",
+      "teaser": "Wie rechnet sich eine Wärmepumpe im Vergleich zu einer neuen Gastherme? Eine aktuelle Studie liefert ernüchternde Beispiele. Besonders in Mehrfamilienhäusern droht die Rechnung nicht aufzugehen. Und neue Förderregeln könnten das Problem verschärfen.",
+      "url": "https://www.welt.de/finanzen/plus6b2a727d5d22e006c25def18/strom-die-waermepumpen-rechnung-geht-fuer-viele-nicht-auf-selbst-die-befuerworter-wissen-das.html",
+      "image_url": "https://images.welt.de/6b2a727d5d22e006c25def18/3400c047e9c0527bf940900028e00900/ci23x11-w200/1557d8a6-9e39-4995-9915-e6338d74e579-srgb-kopie-jpg",
+      "image_title": "Wärmepumpe an einem alten Mehrfamilienhaus in Bayern: Die Rechnung geht oft nicht auf",
+      "topic": "Hohe Stromkosten",
+      "author": "Michael Fabricius"
+    },
+    {
+      "title": "„Die Tafeln gehören abgeschafft“",
+      "teaser": "Wenn man im Supermarkt nur noch fast abgelaufene Lebensmittel kaufen kann: Rentnerin Krause erzählt von ihrem Leben in Armut. Sie erklärt, warum das Tafelsystem abgeschafft gehöre – und was stattdessen nötig sei.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2963a7aa1b70b3025aad2f/armut-in-deutschland-die-tafeln-gehoeren-abgeschafft.html",
+      "image_url": "https://images.welt.de/6b2963a7aa1b70b3025aad2f/8c057fdaca29235812230486d21fd29c/ci23x11-w200/105624660-jpg",
+      "image_title": "Lebensmittelausgabe an Bedürftige",
+      "topic": "Armut in Deutschland",
+      "author": "Janne Thomsen"
+    },
+    {
+      "title": "Durchsuchen Sie hier die NSDAP-Kartei",
+      "teaser": "Wer war Mitglied in der NSDAP? Als WELT-Abonnent können Sie jetzt 12,7 Millionen Dokumente der Hitler-Partei schnell und einfach durchsuchen.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b114cb05dd56e60f2c8b523/nsdap-mitgliederkartei-so-durchsuchen-sie-12-7-millionen-karteikarten-der-nazi-partei.html",
+      "image_url": "https://images.welt.de/6b114cb05dd56e60f2c8b523/208acba30da3ff6a4f237f69ac170233/ci23x11-w200/dwosb-nsdap-akten-02-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mitglieder-Suche",
+      "author": "Sven-Felix Kellerhoff"
+    },
+    {
+      "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
+      "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
+      "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
+      "image_url": "https://images.welt.de/6b12a083ddca4313c1253037/565eca9a28ab8708061c651f96ffe545-master/ci23x11-w200/r-thekla-ehling-4389-jpg",
+      "image_title": "Die Psychotherapeutin Claudia Haarmann",
+      "topic": "Zerstrittene Familie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Folgen Sie meinem Plan, bringen Sie Ihren Blutzucker binnen sieben Tagen in den Normalbereich“",
+      "teaser": "Sport senkt das Diabetes-Risiko nicht, und Übergewicht erhöht es auch nicht zwangsläufig. Der führende Experte Professor Roy Taylor erklärt den relevanten Mechanismus im Körper und welche Schritte den Prozess sicher umkehren.",
+      "url": "https://www.welt.de/gesundheit/plus6acb8fea61b3d4c01d3e33c1/diabetes-risiko-folgen-sie-meinem-plan-bringen-sie-ihren-blutzucker-binnen-7-tagen-in-den-normalbereich.html",
+      "image_url": "https://images.welt.de/6acb8fea61b3d4c01d3e33c1/e965aa7cc4d28dc7a6b53927be0a3841/ci23x11-w200/417895957-guzelian-jpg",
+      "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
+      "topic": "Stoffwechsel-Experte",
+      "author": "Roy Taylor"
+    },
+    {
+      "title": "Die Pflege als Verbrechen an alten, sparsamen Menschen",
+      "teaser": "Die Pflegeversicherung wurde 1995 für ein Land eingeführt, das es heute nicht mehr gibt. Mit erzwungenen Hausverkäufen ruiniert sie die bürgerlichen Tugenden.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b2ecf72a11b8fcd3184907d/pflegeversicherung-warum-jahrzehntelanges-sparen-im-pflegefall-zum-problem-werden-kann.html",
+      "image_url": "https://images.welt.de/6b2ecf72a11b8fcd3184907d/fec5b671f7e3fd6648a3277a70153539/ci23x11-w200/dwosb-don-alphonso-hauteas-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Deutsch-russisches Roulette",
+      "author": "Don Alphonso"
+    }
+  ]
+}

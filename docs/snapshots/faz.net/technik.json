@@ -1,0 +1,212 @@
+{
+  "timestamp": "2026-12-31T11:59:04+00:00",
+  "url": "https://www.faz.net/aktuell/technik-motor/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Testbilanz 2026: Währung Strom",
+      "teaser": "157 Fahrzeuge sind 2026 durch die prüfenden Hände der Redaktion Technik und Motor gelaufen: Autos, Fahrräder, Motorräder und Wohnmobile. Mobilität wandelt sich. Aber sie bleibt. Ein Garant für Freiheit nämlich.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/jahresrueckblick-157-fahrzeuge-strom-als-neue-waehrung-accg-201799394.html"
+    },
+    {
+      "title": "FAZ+Gläser für Spirituosen: Ein Kelch für alle Fälle",
+      "teaser": "Ob Whisky, Edelbrand oder Rum: Spirituosen brauchen ein spezielles Glas. Nur welches? Vielleicht taugt aber auch eines für alle. Wir haben vier Gläser getestet.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/das-sind-die-besten-glaeser-fuer-spirituosen-accg-201797249.html",
+      "image_url": "https://media0.faz.net/image/w1200/ce1b843eca59/w4000h2250x0y165/9ccf31b9-698f-4ea5-9c07-34831e3acb92-AV_Glaeser_171216_13.jpg/vier-nach-vier-eisch-riedel.webp",
+      "image_title": "Vier nach vier: Eisch, Riedel, Zalto und Josephinenhütte"
+    },
+    {
+      "title": "Microlino legt nach: Das SUVli vom Zürisee",
+      "teaser": "Monteverdi? Da war doch mal was! In den 1970ern die vornehme Alternative zum edlen Range Rover, wird das Luxus-SUV zum Paten für den vermutlich kleinsten Geländewagen der Welt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/microverdi-mini-suv-fuer-anfang-2028-geplant-accg-201781822.html",
+      "image_url": "https://media0.faz.net/image/w1200/950bf9743423/w4448h2502x923y312/202612/0e1e4676-f143-4012-84c5-98eeebae13dc/reiche-ernte-microlino-plant.webp",
+      "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
+    },
+    {
+      "title": "Der F.A.Z.-Autoticker: Fahrtenschreiber",
+      "teaser": "Lotus Esprit kehrt als Kleinserie zurück ++ Saab-Fahrer müssen Airbag-Rückruf selbst bezahlen ++ ZF will Abrollgeräusche mit Gegenschall dämpfen",
+      "url": "https://www.faz.net/aktuell/technik-motor/auto-liveticker-neues-infotainment-fuer-porsche-faz-18137164.html",
+      "image_url": "https://media0.faz.net/image/w1200/6a3620dffed8/w1600h900x0y0/202204/1.7951806/pp-1-7951806.webp"
+    },
+    {
+      "title": "Ausbildung im Gefängnis: Die Probefahrt muss warten",
+      "teaser": "An kaum einem Ort ist das Auto so fern wie im Gefängnis. Und dennoch lernen Gefangene in der Justizvollzugsanstalt Siegburg den Beruf des Kfz-Mechatronikers.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/jva-siegburg-bildet-zum-kfz-mechatroniker-aus-accg-201785125.html",
+      "image_url": "https://media0.faz.net/image/w1100/7ccd5f23390f/w6192h3483x0y645/202612/6903fe80-ed60-4b33-9ffc-b0aa27ff78f4/hinter-diesen-toren-geht-das.webp",
+      "image_title": "Hinter diesen Toren geht das Leben weiter: und voran."
+    },
+    {
+      "title": "FAZ+Fans in Kalifornien: Die Opel-Gang aus Orange County",
+      "teaser": "Opel in Amerika? Da war mal was. Obwohl die Geschichte schon gut 50 Jahre her ist, lebt sie bei Todd, Tammy und Debbie im kalifornischen Riverside weiter.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/opel-fans-in-kalifornien-das-groesste-gt-ersatzteillager-accg-201736759.html",
+      "image_url": "https://media0.faz.net/image/w1100/7332bcaad530/w8064h4536x0y1512/202612/4d672be5-9b77-432c-85fc-f4ceaef580c2/alles-uebersichtlich.webp",
+      "image_title": "Alles übersichtlich aufgeräumt: Blick in den Opel-Shop"
+    },
+    {
+      "title": "FAZ+Im Test: DS NumÉro 7: Fern au weh",
+      "teaser": "DS meldet sich mit Numéro 7 und frischem Schwung zurück. Die Franzosen offerieren ein wohltemperiertes SUV. Mit Schwächen in der Technik.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/ds-numero-7-im-test-schickes-suv-mit-wenig-reichweite-accg-201775596.html",
+      "image_url": "https://media0.faz.net/image/w1100/101afea54f59/w3419h1923x1004y1484/202612/04204e22-73f8-43e4-aaf1-3b7fac508944/ungeplanter-zwischenstopp-auf.webp",
+      "image_title": "Ungeplanter Zwischenstopp: Auf der Autobahn steigt der Verbrauch beträchtlich."
+    },
+    {
+      "title": "EU-Regulierung: Müssen leider draußen bleiben",
+      "teaser": "Immer diese Nerds. Die regen sich auf, weil ein paar KI-Funktionen nicht in die EU kommen. An dieser Aussage ist alles falsch.",
+      "url": "https://www.faz.net/aktuell/technik-motor/eu-verhindert-ki-funktionen-standortnachteil-made-in-eu-201797364.html",
+      "image_url": "https://media0.faz.net/image/w100/e18647d9aed4/w667h667x0y201/201305/1.2170960/michael-spehr.webp",
+      "image_title": "Michael Spehr"
+    },
+    {
+      "title": "Werbung ohne KI: Natürliche Intelligenz",
+      "teaser": "Je tiefer die Künstliche Intelligenz in die Bilderwelt vordringt, desto größer scheint die Sehnsucht nach Ungekünstelten. So besinnt sich die Weihnachtswerbung auf echte Kreativität, handgefertigte Figuren und die Schönheit kleiner Unvollkommenheiten.",
+      "url": "https://www.faz.net/aktuell/technik-motor/weihnachtswerbung-2025-coca-cola-und-andere-marken-setzen-auf-echte-menschen-statt-ki-201788997.html",
+      "image_url": "https://media0.faz.net/image/w100/377389c4c115/w458h458x230y95/202403/1.9586311/joshua-hildebrand.webp",
+      "image_title": "Joshua Hildebrand"
+    },
+    {
+      "title": "Schlusslicht: In heller Aufregung",
+      "teaser": "Der Weihnachtsmarkt ist eine Dunkelflaute gegen die genialen Ergüsse der erleuchteten Autoindustrie. Nur bei VW, da gehen die Lichter aus. Wir feiern den Buchhalter dafür.",
+      "url": "https://www.faz.net/aktuell/technik-motor/zu-viele-lichter-bei-neuen-autos-nur-bei-vw-gehen-sie-aus-accg-201800486.html",
+      "image_url": "https://media0.faz.net/image/w1200/b7f6211c51ed/w4253h2392x0y221/202612/d778ab95-0dfd-4fd4-aae3-4a3bedefc0f5/ihr-gefluteter-stern-auf-allen.webp",
+      "image_title": "Ihr gefluteter Stern auf allen Straßen: Mercedes-Benz gehen Hunderte Lichter auf."
+    },
+    {
+      "title": "FAZ+Kaminöfen: Warme Gedanken",
+      "teaser": "Wenn Gas und Öl immer teurer werden, kann ein Kaminofen Wärme spenden. Lohnt sich das Heizen mit Holz? Was man am Ende spart und was dafür und dagegen spricht.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/kaminofen-als-heizung-wann-sich-heizen-mit-holz-wirklich-lohnt-accg-201773435.html",
+      "image_url": "https://media0.faz.net/image/w1100/f13e7b147c2e/w4355h2450x0y255/202211/43600.0.1514507816/idyll-so-stellen-wir-uns-das.webp",
+      "image_title": "Idyll: So stellen wir uns das vor. So ist es auch, wenn man ein paar Hinweise bedenkt."
+    },
+    {
+      "title": "FAZ+Uhr von Patek Philippe: Eine geht noch",
+      "teaser": "Patek Philippe hat mit einer Grand Complication im sportiven Look einen Zeitmesser geschaffen, der jede Uhrensammlung adelt und manche final krönt. Sofern Geld nicht so die vorderste Rolle spielt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/patek-philippe-grand-complication-die-ultimative-exit-uhr-fuer-353-000-euro-accg-201773566.html",
+      "image_url": "https://media0.faz.net/image/w1100/e92c892e5e55/w3840h2160x0y360/202612/94aeaad4-91f1-4d5e-9af6-bc9b051f602c/bereichert-die-sammlung-patek.webp",
+      "image_title": "Bereichert die Sammlung: Patek Philippe Grand Complication"
+    },
+    {
+      "title": "Am Start: Nissan skyline: Hand ans Herz",
+      "teaser": "Der neue Nissan Skyline ist eine Liebeserklärung an eine automobile Spezies, die fast ausgestorben schien. Und er weckt Hoffnungen, die weit über eine Sportlimousine hinausreichen.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/mit-v6-und-handschaltung-nissan-legt-neuen-skyline-auf-accg-201785309.html",
+      "image_url": "https://media0.faz.net/image/w1100/c29d1ea2fa22/w3842h2161x640y526/202612/0cce43ad-13fc-4557-8c66-f6f29b46caa4/schalten-und-walten-nissan.webp",
+      "image_title": "Schalten und walten: Nissan beglückt Puristen. Und die Fans."
+    },
+    {
+      "title": "Spannende AutoS: Unsere Elf des Jahres",
+      "teaser": "Kurz vor Jahreswechsel stellen wir traditionell unser Lieblingsteam zusammen. 2026 hat wieder jede Menge für die Freude an der Mobilität getan. Elf Modelle haben es uns besonders angetan.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/die-elf-des-jahres-2026-diese-autos-haben-uns-begeistert-accg-201744504.html",
+      "image_url": "https://media0.faz.net/image/w920/dfef4efee881/w1920h822x0y129/202612/2f4c202e-4f14-4fda-b0b7-4476998120f7/ein-starkes-team-unsere-elf.webp",
+      "image_title": "Ein starkes Team: Unsere Elf des Jahres 2026"
+    },
+    {
+      "title": "Lambo Temerario: Stierisch stark",
+      "teaser": "Statt des legendären V10 entfacht im Lamborghini Temerario ein elektrifizierter V8 mit 920 PS sein Feuer. Er büßt kaum Temperament ein, Klang und Charakter aber schon. Trotzdem bleibt’s ein Spektakel.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/lamborghini-temerario-im-test-920-ps-starker-hybrid-supersportler-accg-201781000.html",
+      "image_url": "https://media0.faz.net/image/w1100/53bba6fb2d96/w2772h1559x638y142/202612/3e8eeee1-5433-4859-a94f-acbbffc2f0ad/wer-hoerner-hat-braucht-keine.webp",
+      "image_title": "Wer Hörner hat, braucht keine Flügel: Lamborghini Temerario"
+    },
+    {
+      "title": "Am Start: Nissan skyline: Hand ans Herz",
+      "teaser": "Der neue Nissan Skyline ist eine Liebeserklärung an eine automobile Spezies, die fast ausgestorben schien. Und er weckt Hoffnungen, die weit über eine Sportlimousine hinausreichen.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/mit-v6-und-handschaltung-nissan-legt-neuen-skyline-auf-accg-201785309.html",
+      "image_url": "https://media0.faz.net/image/w1100/c29d1ea2fa22/w3842h2161x640y526/202612/0cce43ad-13fc-4557-8c66-f6f29b46caa4/schalten-und-walten-nissan.webp",
+      "image_title": "Schalten und walten: Nissan beglückt Puristen. Und die Fans."
+    },
+    {
+      "title": "Subaru Uncharted: Schön abgeschaut",
+      "teaser": "Der Subaru Uncharted ist im Grunde ein Toyota C-HR+ mit anderer Nase. Und, wie wir finden, der schönere. Im Großen und Ganzen gibt sich der Japaner souverän.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/geprueft-subaru-uncharted-der-schoenere-toyota-c-hr-accg-201760755.html",
+      "image_url": "https://media0.faz.net/image/w920/4632875e6d09/w8034h3443x0y1510/202612/f30fc120-8d01-4c17-b700-12dbbbf73a62/seltener-und-womoeglich.webp",
+      "image_title": "Seltener und womöglich schöner: Subaru Uncahrted auf Basis des Toyota C-HR+"
+    },
+    {
+      "title": "FAZ+Test: Mercedes VLE: Van es mehr sein soll",
+      "teaser": "Mit dem VLE adelt Mercedes-Benz den Van zur elektrischen Grand Limousine für bis zu acht Personen. Viel Platz, kultivierter Fahrkomfort und flottes Laden gefallen, vermeidbare Mängel passen aber nicht zum teuren Anspruch.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/vanfact-wie-viel-limousine-im-mercedes-benz-vle-steckt-201760109.html",
+      "image_url": "https://media0.faz.net/image/w1100/b414e30a8811/w1404h790x55y97/202612/61327bea-11c4-48c7-80c5-b6e29c107a8a/van-der-fahrt-der-mercedes-vle.webp",
+      "image_title": "Van der Fahrt: Der Mercedes VLE 300 will das Nutzfahrzeuggenre hinter sich lassen."
+    },
+    {
+      "title": "FAZ+Volvo EX 60 im Test: Form follows Fließband",
+      "teaser": "Skandinavische Gelassenheit hin oder her: Auf den Volvo EX 60 muss man lange warten. Auch wegen großer Nachfrage. Design und Ladetempo sind top, Lenkung und Bedienung ein Flop.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/volvo-ex-60-im-test-tolles-design-aber-lange-lieferzeiten-accg-201740604.html",
+      "image_url": "https://media0.faz.net/image/w1100/d785d76b1144/w1320h742x121y61/202612/c1482bb7-ee7d-4bde-b8bc-d9f0d1957ce9/der-elch-muss-aus-dem-stall.webp",
+      "image_title": "Der Elch muss aus dem Stall: Volvo EX 60 in Waldsee-Grün."
+    },
+    {
+      "title": "FAZ+Kaminöfen: Warme Gedanken",
+      "teaser": "Wenn Gas und Öl immer teurer werden, kann ein Kaminofen Wärme spenden. Lohnt sich das Heizen mit Holz? Was man am Ende spart und was dafür und dagegen spricht.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/kaminofen-als-heizung-wann-sich-heizen-mit-holz-wirklich-lohnt-accg-201773435.html",
+      "image_url": "https://media0.faz.net/image/w920/25f394d62719/w4355h1866x0y578/202211/43600.0.1514507816/idyll-so-stellen-wir-uns-das.webp",
+      "image_title": "Idyll: So stellen wir uns das vor. So ist es auch, wenn man ein paar Hinweise bedenkt."
+    },
+    {
+      "title": "Schlusslicht: In heller Aufregung",
+      "teaser": "Der Weihnachtsmarkt ist eine Dunkelflaute gegen die genialen Ergüsse der erleuchteten Autoindustrie. Nur bei VW, da gehen die Lichter aus. Wir feiern den Buchhalter dafür.",
+      "url": "https://www.faz.net/aktuell/technik-motor/zu-viele-lichter-bei-neuen-autos-nur-bei-vw-gehen-sie-aus-accg-201800486.html",
+      "image_url": "https://media0.faz.net/image/w1100/b7f6211c51ed/w4253h2392x0y221/202612/d778ab95-0dfd-4fd4-aae3-4a3bedefc0f5/ihr-gefluteter-stern-auf-allen.webp",
+      "image_title": "Ihr gefluteter Stern auf allen Straßen: Mercedes-Benz gehen Hunderte Lichter auf."
+    },
+    {
+      "title": "Fünf am Feiertag: Zieht euch warm an",
+      "teaser": "Von galaktischer Garderobe über steinerne Bauklötze bis zu automobilen Auswüchsen. Diesmal ist die Technik-Kiste warm, bunt, wohltätig und ziemlich schräg.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik-kiste-warm-bunt-wohltaetig-und-ziemlich-schraeg-accg-201202899.html",
+      "image_url": "https://media0.faz.net/image/w1100/def6bad05bd2/w5243h2949x964y537/202612/8e3ecefa-a6c7-40be-8f4d-1ed5ddb458ed/s2xtmhbec1hk.webp"
+    },
+    {
+      "title": "Smartphone im Test: Grenzüberschreitung",
+      "teaser": "Motorola macht mit dem Signature 27 vieles richtig und kann mit Apple, Samsung und Xiaomi mithalten. Der Preis aber sprengt Grenzen.",
+      "url": "https://www.faz.net/aktuell/technik-motor/digital/smartphone-motorola-signature-27-im-test-201782560.html",
+      "image_url": "https://media0.faz.net/image/w920/5929c60dc1dc/w14000h6000x0y1996/202612/fa1447b3-a40e-4447-9440-1631a94765ad/in-pantone-capulet-olive.webp",
+      "image_title": "In Pantone Capulet Olive: Motorola Signature 27"
+    },
+    {
+      "title": "FAZ+Agentische KI: Der Privatsekretär",
+      "teaser": "Er meldet nur das Wichtige, erinnert an nicht erledigte Aufgaben und prüft, ob im Haus alles in Ordnung ist: Agenten mit KI im Einsatz.",
+      "url": "https://www.faz.net/aktuell/technik-motor/digital/agentische-ki-wie-grok-ist-hilfreich-hat-aber-grenzen-accg-201751750.html",
+      "image_url": "https://media0.faz.net/image/w1100/d751b3c7b66f/w4120h2318x0y430/202612/d0d0ec9f-76c1-447f-a7c0-d56ab76a594e/agenten-im-einsatz-mensch.webp",
+      "image_title": "Agenten im Einsatz: Mensch denkt, KI arbeitet"
+    },
+    {
+      "title": "FAZ+ÜberwachungsKameras: Ganoven haben keine Geduld",
+      "teaser": "Fotos von sich mögen sie schon gar nicht. Fenster, Türen und Kameras bilden ein Bollwerk gegen Einbrecher. Und der Waschbär lächelt frech. Überwachungskameras im Test.",
+      "url": "https://www.faz.net/aktuell/technik-motor/digital/ueberwachungskameras-im-test-so-schrecken-sie-ungebetene-besucher-ab-accg-201733525.html",
+      "image_url": "https://media0.faz.net/image/w1100/a1e9184b847f/w2979h1676x98y760/202612/91a5e49e-6ab0-4b63-823c-0fe5d4245872/erwischt-da-bringt-dem.webp",
+      "image_title": "Erwischt: Da bringt dem Waschbären auch seine Maske nichts. Aufgenommen in der Nacht mit Blink Outdoor 4."
+    }
+  ]
+}

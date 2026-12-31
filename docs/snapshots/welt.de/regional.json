@@ -1,0 +1,810 @@
+{
+  "timestamp": "2026-12-31T11:59:05+00:00",
+  "url": "https://www.welt.de/regionales/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Das Unwort des Jahres heißt „sogar“. Sollte es jedenfalls…",
+      "teaser": "Das Wort „sogar“ galt lange als nützliche Steigerung. In KI-Dialogen wird es zum Dauerlob – und steht für eine Maschine, die jede Kursänderung als Fortschritt verkauft.",
+      "url": "https://www.welt.de/regionales/hamburg/article6b202e49f68742fe093ef2b0/ki-hoeflichkeit-das-unwort-des-jahres-heisst-sogar-sollte-es-jedenfalls.html",
+      "image_url": "https://images.welt.de/6b202e49f68742fe093ef2b0/16e05122256e7e391ad0074e5d58176d-master/ci23x11-w200/640144546-jpg",
+      "image_title": "Die AI-Sprachmodelle basieren auf einer Technik, die zur übertriebenen Höflichkeit neigt",
+      "topic": "KI-Höflichkeit",
+      "author": "Jörn Lauterbach"
+    },
+    {
+      "title": "Berliner Polizei schießt auf Bewaffneten – Mann stirbt in Krankenhaus",
+      "teaser": "Bei einem Einsatz zur Unterstützung des sozialpsychiatrischen Dienstes soll ein Mann mit einer Stichwaffe auf Polizisten zugegangen sein. Die Beamten schossen mehrfach, der Mann erlag später seinen Verletzungen.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b34bc6205caf6f0d912562f/ec1c265f8d33adc768b52f558be68c6b/ci23x11-w200/dpa-com-261228-935-1834332-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mordkommission ermittelt"
+    },
+    {
+      "title": "Sparprogramm für die Uni – von einem Kahlschlag will Tschentscher nichts wissen",
+      "teaser": "Die Sparpläne der Universität Hamburg betreffen Studienplätze und Betreuung: Bis 2028 sinkt die Zahl der Studienanfängerplätze um rund sieben Prozent; größere Gruppen sind möglich. Dagegen regt sich Protest.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b34c27005caf6f0d912569d/8987c2117e6bc9b7ac7f86cddedd00cf-master/ci23x11-w200/dpa-com-261222-935-1824226-jpg",
+      "image_title": "Peter Tschentscher (SPD), Erster Bürgermeister von Hamburg, muss sparen",
+      "topic": "Hamburgs Bürgermeister"
+    },
+    {
+      "title": "Wenn der Wellensittich im Bus vergessen wird",
+      "teaser": "Ein Vogel im Pappkarton wurde in einem Hamburger Bus gefunden und im InfoShop am Bergedorfer ZOB abgegeben. Auch eine Zahnprothese, eine Fußwaschschüssel und ein Hackenporsche blieben in Verkehrsmitteln zurück.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b336d5ca4f50cb842f6b955/4dbcb3b4107c76e65008341a06995cf6-master/ci23x11-w200/dpa-com-261229-935-1835238-jpg",
+      "image_title": "Manche der verlorerenen Gegenstände tauchen später an Abgabestellen wieder auf",
+      "topic": "Fundstücke 2026"
+    },
+    {
+      "title": "„Dann muss ich für eine Entnahme sein“ – wann wird der Wolf wirklich zur Gefahr?",
+      "teaser": "Schleswig-Holstein hat nur noch ein Wolfsrudel und dessen Fähe starb im Straßenverkehr. Wolfsbetreuer Jens Matzen kennt die Herausforderungen beim Umgang mit den scheuen Tieren.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b336e90a4f50cb842f6b979/373924aa7a34581301cc7b1cb5abae6f-master/ci23x11-w200/dpa-com-261229-935-1835342-jpg",
+      "image_title": "Ein Wolf in ihrem Freigehege vom Wildpark Eekholt in Schleswig-Holstein",
+      "topic": "Experte erklärt"
+    },
+    {
+      "title": "Rückschläge für den widerspenstigen Grünen",
+      "teaser": "Bei seinen Grünen eckt Özdemir gerne an – zugleich werden ihm Ambitionen auf die Spitzenkandidatur im Bund nachgesagt. Doch in seinem Kerngeschäft muss der Ministerpräsident früh in seiner Amtszeit schwere Niederlagen einstecken.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b320d03d4ca574e749cbabd/ministerpraesident-oezdemir-rueckschlaege-fuer-den-widerspenstigen-gruenen.html",
+      "image_url": "https://images.welt.de/6b320d03d4ca574e749cbabd/c17daeecfd12550ec9e9c05aeea97004-master/ci23x11-w200/534336755-jpg",
+      "image_title": "Cem Özdemir (Grüne)",
+      "topic": "Ministerpräsident Özdemir",
+      "author": "Kristian Frigelj"
+    },
+    {
+      "title": "Niederlage für Weidel im Machtkampf der NRW-AfD",
+      "teaser": "Die AfD-Chefin kassiert im Ausschlussverfahren gegen den Bundestagsabgeordneten Meyer-Soltau eine Schlappe: Ein Schiedsgericht gibt ihm seine Mitgliedsrechte zurück. Er geht jetzt in die Offensive gegen zwei Weidel-Vertraute.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b328bd6c4219ced89dc8244/1378a0f96d135446475514c7e133a970-master/ci23x11-w200/638503672-jpg",
+      "image_title": "AfD-Chefin Alice Weidel",
+      "topic": "Ausschlussverfahren",
+      "author": "Frederik Schindler"
+    },
+    {
+      "title": "„Wie reagiert eine freie Gesellschaft, wenn sie von barbarischen, irrationalen Kräften bedroht ist?“",
+      "teaser": "Regisseur und Intendant Tobias Kratzer veranstaltet an der Hamburgischen Staatsoper ein „Wochenende des politischen Musiktheaters“. Ein Gespräch über Klang als Politik, Kultur als Widerstand und identitätspolitische Fragen.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b324813d4ca574e749cc217/b8ffafc1b881228efb29324d510753f9-master/ci23x11-w200/kratzer-2392-jpg",
+      "image_title": "Tobias Kratzer, Regisseur und Intendant der Hamburgischen Staatsoper",
+      "topic": "Oper",
+      "author": "Stefan Grund"
+    },
+    {
+      "title": "Die bunte Welt der neuen Kunst",
+      "teaser": "Ausblick auf das Hamburger Ausstellungsjahr 2027: Der afroamerikanische Künstler Nick Cave gestaltet im Museum für Kunst und Gewerbe zu dessen 150. Geburtstag die Schau „I Give You My Hand“. Die Kunsthalle feiert Philipp Otto Runge.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b323e8fa11b8fcd3184bd21/d0ea7458b0968c2baec23eec87d9fb28-master/ci23x11-w200/290121863-jpg",
+      "image_title": "Der Künstler Nick Cave vor seinen „Soundsuits“ in der Ausstellung \"Forothermore\" in Chicago",
+      "topic": "Museen und Austellungen 2027",
+      "author": "Julika Pohle"
+    },
+    {
+      "title": "Silvesterrakete fliegt in Hamburger Wohnung – Ärzte warnen vor schweren Verletzungen",
+      "teaser": "Jugendliche schießen in Eimsbüttel eine Rakete in die Wohnung einer schwangeren Frau. Ein UKE-Arzt warnt vor schweren Augenverletzungen, Naturschützer fordern einen Verzicht auf Böller. Und auch das Wetter könnte den Jahreswechsel ungemütlich machen.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b323674a11b8fcd3184bc0d/455420d8e7ed3c2db374e5a6b445440a-master/ci23x11-w200/dpa-com-261228-935-1832966-jpg",
+      "image_title": "Vom 29. Dezember an wird die Pyrochtechnik an Privatleute verkauft",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Mann bei Messerangriff verletzt – drei Täter auf der Flucht",
+      "teaser": "Ein Streit in Hamburg endet mit einem Messerangriff. Ein Mann erleidet Stichverletzungen am Oberkörper. Drei Täter sind auf der Flucht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b3207c0a11b8fcd3184b5e1/7f5af35193443975979b56c9c82ac728/ci23x11-w200/dpa-com-261227-935-1832024-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hamburg"
+    },
+    {
+      "title": "„Gespaltene Gefühle“ – Die Deutschen und ihre Suche nach der Balance",
+      "teaser": "58 Prozent der Deutschen blicken skeptisch und mit gemischten Gefühlen auf 2027. Zugleich erwarten 55 Prozent das neue Jahr mit Optimismus – die Umfrage zeigt eine gespaltene Stimmung.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b30cc93af4ae44d7fcffbf9/03ce639f9440b6843a7e96c7432a59cb-master/ci23x11-w200/dpa-com-20090101-251227-935-1042074-jpg",
+      "image_title": "Horst Opaschowski, Zukunftsforscher, untersucht seit Jahrzehnten die Stimmungslage der Bevölkerung",
+      "topic": "Umfrage zu 2027"
+    },
+    {
+      "title": "Konkurrenz aus China – Verband fordert mehr staatliche Hilfen",
+      "teaser": "Mehr als 98 Prozent der von deutschen Reedern bestellten Neubautonnage gehen nach China. Der Verband Schiffbau und Meerestechnik verlangt mehr Unterstützung für Werften und Zulieferer.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b30cb5fdac3044da898789b/4d08a5d9524a17a078b8839eb0a5926a-master/ci23x11-w200/dpa-com-261212-936-172410-jpg",
+      "image_title": "Die Meyer Werft in Papenburg gehört zu den großen deutschen Schiffbauern und hat sich auf Kreuzfahrtschiffe spezialisiert",
+      "topic": "Deutsche Reeder"
+    },
+    {
+      "title": "Finanzierung für wichtige Autobahnverbindung steht",
+      "teaser": "Jahrelang stand die Finanzierung der A26-Ost wegen knapper Haushalte infrage. Nun darf die Autobahn GmbH Kredite aufnehmen – für die Wirtschaft im Norden ist das ein wichtiges Signal.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b2f7164e8ad9e4909224b20/210da7e729ce3ff4c5f2dabb9f1ab161-master/ci23x11-w200/dpa-com-261226-935-1830014-jpg",
+      "image_title": "Die A 26 kann im Hamburger Raum weitergebaut werden – hier soll sie als Hafenquerspange die A 7 und A1 verbinden",
+      "topic": "A 26 Ost in Hamburg"
+    },
+    {
+      "title": "„Man versucht, uns zu reizen und aus der Reserve zu locken“",
+      "teaser": "Hundertschaftsführer Knop erzählt vom Ausmaß der Anfeindungen und Gewalt, denen die Polizei ausgesetzt ist. In der propalästinensischen Szene stellt er eine besondere Taktik fest. Und wie blickt er auf das geplante Linksbündnis?",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2a55f266f4895ef19b89b9/berliner-polizist-ueber-gewalt-man-versucht-uns-zu-reizen-und-aus-der-reserve-zu-locken.html",
+      "image_url": "https://images.welt.de/6b2a55f266f4895ef19b89b9/9d955dc9f1d9a051efa6644febd65577-master/ci16x9-w200/551347517-jpg",
+      "image_title": "Polizeibeamte stehen vor einer Namenslesung der Opfer vor dem Brandenburger Tor zum zweiten Jahrestag des Hamas-Angriffs auf Israel. Am 7. Oktober 2023 griffen Kämpfer der radikalislamischen Hamas Israel an, töteten zahlreiche Menschen und verschleppten Geiseln in den Gazastreifen.",
+      "topic": "Polizist in Berlin",
+      "author": "Johannes Wiedemann"
+    },
+    {
+      "title": "„Elif Eralp stellt erstaunt fest, dass die Haushaltslage doch eine echte Herausforderung ist“",
+      "url": "https://www.welt.de/politik/deutschland/plus6b28fd281963b6fcd183fbc1/giffey-greift-rot-gruen-rot-in-berlin-an-jetzt-kommt-elif-eralp-langsam-in-der-realitaet-an.html",
+      "image_url": "https://images.welt.de/6b28fd281963b6fcd183fbc1/eb6c25709d34e15ecb998c292c8f22d5/ci102l-w200/639649630-jpg",
+      "image_title": "Franziska Giffey (SPD)",
+      "topic": "Giffey vs. Rot-Grün-Rot",
+      "author": "Maximilian Heimerzheim"
+    },
+    {
+      "title": "„AfD hat die Kirche in ihren Kernbotschaften sehr klar als einen ihrer Gegner ausgemacht“",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2b84fa5a25007e0a3689b7/kirche-und-politik-afd-hat-die-kirche-in-ihren-kernbotschaften-sehr-klar-als-einen-ihrer-gegner-ausgemacht.html",
+      "image_url": "https://images.welt.de/6b2b84fa5a25007e0a3689b7/7cd7c6cd9638582ec61e4bcd640f859a-master/ci102l-w200/o0a4418-jpg",
+      "image_title": "Christian Stäblein vor der Sankt-Bartholomäus-Kirche in Berlin-Friedrichshain",
+      "topic": "Kirche und Politik",
+      "author": "Hannah Bethke"
+    },
+    {
+      "title": "Er soll Beamte mit Armbrust bedroht haben – SEK erschießt Mann",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2ba05a756b1eb7ae8ac7ed/brandenburg-er-soll-beamte-mit-armbrust-bedroht-haben-sek-erschiesst-mann.html",
+      "image_url": "https://images.welt.de/6b2ba05a756b1eb7ae8ac7ed/358ca8eeafc378e172d675ccbe7a6e0c/ci102l-w200/dpa-com-261223-935-1826734-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Brandenburg"
+    },
+    {
+      "title": "Clan-Chef Issa Remmo verteilt Geschenke an Obdachlose und spricht über eigene Partei",
+      "url": "https://www.welt.de/politik/deutschland/article6b2b95c2a11b8fcd3184697e/berlin-clan-chef-issa-remmo-verteilt-geschenke-an-obdachlose-und-spricht-ueber-eigene-partei.html",
+      "image_url": "https://images.welt.de/6b2b95c2a11b8fcd3184697e/a86b532e5dc3d2b8ff09e2296e7098ab/ci102l-w200/remmo4-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Berlin"
+    },
+    {
+      "title": "Mehr als 50 Hochzeitsgäste gehen aufeinander los – Polizei löst Feier auf",
+      "teaser": "Bei einer Hochzeitsfeier mit rund 500 Gästen eskaliert ein Streit. Eine Person wird verletzt, in der Eventhalle entsteht erheblicher Sachschaden. Die Polizei nimmt zwei syrische Verdächtige vorübergehend fest.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b3205f536c3626592f87bd8/ac01110eae5767f5ed1c98992a74c6fc/ci16x9-w200/dpa-com-261227-935-1832024-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Gelsenkirchen"
+    },
+    {
+      "title": "Als Odysseus in die Kirche kam",
+      "url": "https://www.welt.de/regionales/nrw/article6b290f2d1963b6fcd183ff02/welterbe-corvey-die-rettung-der-einzigartigen-wandmalereien-fuer-die-nachwelt.html",
+      "image_url": "https://images.welt.de/6b290f2d1963b6fcd183ff02/c46a756b43fbf477d03fbae2f5b196b6-master/ci102l-w200/617177395-jpg",
+      "image_title": "Fragment des Fresko Odysseusbild, Westwerk, ehemalige reichsunmittelbare Benediktinerabtei Kloster und Schloss Corvey an der Weser, UNESCO-Welterbe, Höxter, Nordrhein-Westfalen, Deutschland",
+      "topic": "Welterbe Corvey",
+      "author": "Andreas Fasel"
+    },
+    {
+      "title": "„Sachen zugeschustert“ – Duisburger Klüngel-Verdacht reicht bis zur SPD-Landesspitze",
+      "url": "https://www.welt.de/politik/deutschland/plus6b28fd49fdec6cc8c450d786/oberbuergermeister-unter-druck-sachen-zugeschustert-duisburger-kluengel-verdacht-reicht-bis-zur-spd-landesspitze.html",
+      "image_url": "https://images.welt.de/6b28fd49fdec6cc8c450d786/60189a22f2468c0cfb400dbe0cd6dae1/ci102l-w200/621167803-jpg",
+      "image_title": "Sören Link, Oberbürgermeister von Duisburg gibt ein Statement vor der kontrollierten Immobilie. Kontrollaktion gegen Mietwucher und Betrug mit Schrotthäusern im Ruhrgebiet und am Niederrhein Kontrollen in Duisburg, Essen, Gelsenkirchen, Hagen, Krefeld und Velbert.",
+      "topic": "Oberbürgermeister unter Druck",
+      "author": "Maximilian Heimerzheim"
+    },
+    {
+      "title": "Wo oder was ist Gott?",
+      "url": "https://www.welt.de/regionales/nrw/article6b228a4f2f70ce7336a2fe8b/astrophysik-der-anspruch-der-physik-den-ursprung-aller-dinge-zu-erklaeren-ist-gescheitert.html",
+      "image_url": "https://images.welt.de/6b228a4f2f70ce7336a2fe8b/ff51d38aa18adfd9b94918fa25658a53-master/ci102l-w200/638317417-jpg",
+      "image_title": "Das All lädt zum Staunen ein – und zum Glauben an das große göttliche Geheimnis, meint Astrophysiker Heino Falcke (hier ein Foto des Carinanebels).",
+      "topic": "Astrophysik & Transzendenz",
+      "author": "Till-Reimer Stoldt"
+    },
+    {
+      "title": "Als 20 Westfalen eine Mumie kauften",
+      "url": "https://www.welt.de/regionales/nrw/article6b21585d0a225cf940a82fc8/neue-funde-warum-die-mumie-von-hamm-die-menschen-bis-heute-beschaeftigt.html",
+      "image_url": "https://images.welt.de/6b21585d0a225cf940a82fc8/46a1de5a6fe7a835c21d7a5d175b8581-master/ci102l-w200/debee1f0-6e59-421e-aad2-bb5585fb0329-srgb",
+      "image_title": "Sah so die Tote aus? Rekonstruktionsversuch im Auftrag des Gustav-Lübcke-Museums Hamm",
+      "topic": "Geschichte",
+      "author": "Andreas Fasel"
+    },
+    {
+      "title": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",
+      "teaser": "Kirche und Aktivisten zeigen sich entrüstet über die Zurückweisung einer Syrerin und ihrer vier Jahre alten Tochter. Die richterliche Begründung zeichnet aber ein völlig anderes Bild als das, was die Unterstützer der beiden verbreiten.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b320d7fd4ca574e749cbad6/zurueckweisung-nach-damaskus-was-gerichtsunterlagen-ueber-die-syrerin-vom-muenchner-flughafen-enthuellen.html",
+      "image_url": "https://images.welt.de/6b320d7fd4ca574e749cbad6/29c2768b2ef640ff3c65d1c3d1b05486/ci16x9-w200/500906744-jpg",
+      "image_title": "Flugzeug von Syrien Airlines auf dem Flughafen von Damaskus",
+      "topic": "Zurückweisung nach Damaskus",
+      "author": "Christoph Lemmer"
+    },
+    {
+      "title": "Mehrere Fahrzeuge brennen – Ex-Freund soll 19-Jährige angezündet haben",
+      "url": "https://www.welt.de/vermischtes/article6b2bb1dd756b1eb7ae8aca99/muenchen-ex-freund-soll-19-jaehrige-angezuendet-haben-mordkommission-ermittelt.html",
+      "image_url": "https://images.welt.de/6b2bb1dd756b1eb7ae8aca99/c54091cbb50f27f98109318a1d2c4a0f-master/ci102l-w200/dpa-com-261223-936-181780-jpg",
+      "image_title": "Ein Ermittler der Polizei fotografiert die ausgebrannten Fahrzeuge",
+      "topic": "Landkreis München"
+    },
+    {
+      "title": "Telekom will KI-„Gigafactory“ in Bayern bauen – erste Ausbaustufe soll schon 2027 in Betrieb gehen",
+      "url": "https://www.welt.de/wirtschaft/article6b28eda68046f03a1d38f8bd/bayern-telekom-will-ki-gigafactory-in-schweinfurt-bauen.html",
+      "image_url": "https://images.welt.de/6b28eda68046f03a1d38f8bd/334c8899a7e7df4a2309e600f1fdd928-master/ci102l-w200/dpa-com-261221-935-1822569-jpg",
+      "image_title": "ARCHIV - 09.11.2026, Bayern, München: Symbolbild zur Pressekonferenz der Deutschen Telekom AG zur KI-Infrastruktur 2.0. Die Deutsche Telekom und der Freistaat Bayern haben Eckpunkte vereinbart, um in Schweinfurt ein KI-Rechenzentrum zu bauen. (zu dpa: «Telekom plant großes KI-Rechenzentrum in Bayern») Foto: Peter Kneffel/dpa +++ dpa-Bildfunk +++",
+      "topic": "Rechenzentrum"
+    },
+    {
+      "title": "„Provokative Meinungsäußerungen“ – Studenten stellen sich hinter umstrittenen Theologie-Professor",
+      "url": "https://www.welt.de/politik/deutschland/plus6b241582fcdd5416d1af0389/evangelische-kirche-provokative-meinungsaeusserungen-studenten-stellen-sich-gegen-kirchenleitung.html",
+      "image_url": "https://images.welt.de/6b241582fcdd5416d1af0389/4f367fce83580ab3677f65accd55c8eb-master/ci102l-w200/qjkvjpqq-jpeg",
+      "image_title": "Nürnberger Theologieprofessor Ralf Frisch",
+      "topic": "Konflikt mit Kirchenleitung",
+      "author": "Christoph Lemmer"
+    },
+    {
+      "title": "Mehrere Mädchen missbraucht und vergewaltigt – Polizei nimmt sechs Jugendliche fest",
+      "url": "https://www.welt.de/vermischtes/article6b21665404944194581be6be/schweinfurt-mehrere-maedchen-missbraucht-und-vergewaltigt-polizei-nimmt-sechs-jugendliche-fest.html",
+      "image_url": "https://images.welt.de/6b21665404944194581be6be/498567259f8efa639eb6f091ad0ad829-master/ci102l-w200/dpa-com-261215-936-176024-jpg",
+      "image_title": "Polizeibeamte führen einen Verdächtigen ins Amtsgericht Schweinfurt",
+      "topic": "Schweinfurt"
+    },
+    {
+      "title": "Auf Beamten zugerast – Polizei erschießt Autofahrer",
+      "teaser": "„Unvermittelt“ und „frontal“ sei der Fahrer eines Audis am Dienstagabend in Richtung der Polizeibeamten gerast. Die stoppten den Mann und das Fahrzeug daraufhin mit mehreren Schüssen.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2256f3f68742fe093f16ee/1c305a1b7ec78db9b37dac3e3adc9683/ci23x11-w200/dpa-com-261216-99-595229-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Elf Schüsse in Windschutzscheibe"
+    },
+    {
+      "title": "Millionen für Özdemirs 15-Zimmer-Dienstwohnvilla",
+      "teaser": "Baden-Württembergs Ministerpräsident Özdemir bezieht eine Dienstwohnvilla bei Schloss Solitude. Der Grüne will raus aus der Innenstadt – aus Sicherheitsgründen. Doch der Umbau wird teuer.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b20159ff68742fe093ef0cd/luxurioese-unterkunft-millionen-fuer-oezdemirs-15-zimmer-dienstwohnvilla.html",
+      "image_url": "https://images.welt.de/6b20159ff68742fe093ef0cd/ef203a89ba215424432816bedae05a9c-master/ci23x11-w200/26110670-jpg",
+      "image_title": "Die Dienstwohnvilla des Landes Baden-Württemberg auf dem Gelände des Schlosses Solitude bei Stuttgart",
+      "topic": "Luxuriöse Unterkunft",
+      "author": "Kristian Frigelj"
+    },
+    {
+      "title": "Zahnputzholz, Bartöl und Boxhandschuhe – Wie Islamisten Geld verdienen",
+      "teaser": "Islamismus als Geschäftsmodell: Mit Alltagsprodukten, Bildungsangeboten und Pilgerreisen erschließen sich Islamisten neue Einnahmequellen. Der Verfassungsschutz zeigt, wie die Geschäfte funktionieren.",
+      "url": "https://www.welt.de/politik/",
+      "image_url": "https://images.welt.de/6b1e65f2f3313e1952cca34a/98e7cad62055fb8be4bf0732cd3b57b0-master/ci23x11-w200/535751405-jpg",
+      "image_title": "Islamisten profitieren von der eigenen Anhängerschaft – wie hier auf einer Demo in Berlin – finanziell (Archivbild)",
+      "topic": "Verfassungsschutz Baden-Württemberg"
+    },
+    {
+      "title": "Der tödliche Nachbar",
+      "teaser": "Ein 22-Jähriger soll in Bremen ein Ehepaar mit einer selbst gebauten Lanze ermordet haben. Die Anklage offenbart ein erschreckendes Motiv.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b17e25330bdf775a197e1e6/doppelmord-in-bremen-der-toedliche-plan-des-nachbarn-und-ein-brisantes-telefonat.html",
+      "image_url": "https://images.welt.de/6b17e25330bdf775a197e1e6/78a6f033f5b1cdcb4400e7df7357a1ed-master/ci23x11-w200/dpa-com-261221-936-181186-jpg",
+      "image_title": "Der Angeklagte Brandon Sami Calgar",
+      "topic": "Doppelmord in Bremen",
+      "author": "Per Hinrichs"
+    },
+    {
+      "title": "Deiche öffnen? „Wir wollen niemanden umsiedeln“",
+      "teaser": "Deiche lassen sich nicht endlos erhöhen: Der Meeresspiegel setzt dem Küstenschutz Grenzen. Eine Umfrage soll zeigen, welche Alternativen Menschen an der Wattenmeerküste mittragen.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b2787f4b95cbfb855accd33/81572fd2c4111ac7bac1a4e8c6d3cbe5-master/ci23x11-w200/dpa-com-261220-935-1820146-jpg",
+      "image_title": "Der Nordseedeich bei Nessmersiel",
+      "topic": "Nordseeküste"
+    },
+    {
+      "title": "„Wetterfeste“ Verfassung – Niedersachsens Landtag stimmt mehreren Änderungen zu",
+      "teaser": "Dem Gesetzentwurf von SPD, CDU und Bündnis 90/Die Grünen stimmt das Parlament in Hannover mit Zweidrittelmehrheit zu. Unter anderem sollen der Staatsgerichtshof gestärkt und die Kündigung von Staatsverträgen erschwert werden.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b20242ff2ae1d5916e0993a/9b2efd511fe71e7a3f92a16490483f94-master/ci23x11-w200/dpa-com-261214-936-175042-jpg",
+      "image_title": "Olaf Lies (SPD), Ministerpräsident Niedersachsen, Daniela Behrens (SPD), Innenministerin Niedersachsen, und Detlev Rust (parteilos), neuer Justizminister Niedersachsen, im niedersächsischen Landtag",
+      "topic": "Neue Regeln"
+    },
+    {
+      "title": "Grundsteuerregelung in Hamburg und Hessen für rechtens erklärt",
+      "teaser": "Hamburg und Hessen dürfen die Grundsteuer nach Fläche berechnen. Der Bundesfinanzhof lässt damit auch einfache Regeln ohne genaue Bewertung jedes Grundstücks zu.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b1ab540d2b3fb4def183efd/fa8bcc67838cd38b6bf01c3541f6777b-master/ci23x11-w200/dpa-com-20090101-251223-935-1038679-jpg",
+      "image_title": "Für alle Immobilien in Hamburg wurde der Grundsteuersatz neu berechnet",
+      "topic": "Bundesfinanzhof"
+    },
+    {
+      "title": "Tödlicher Messerangriff in Frankfurt – Polizei nimmt 19-Jährigen fest",
+      "teaser": "Vor einem Lokal in Frankfurt am Main eskalierte ein Streit zwischen zwei Gruppen. Ein 36-Jähriger starb im Krankenhaus, ein 19-jähriger Tatverdächtiger sitzt in Untersuchungshaft.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b16d099b7d040826c923971/6d941b52886643eb1ef03c53625089af-master/ci23x11-w200/2659c729-f39a-4c40-a372-e46bb6f21c37-srgb-kopie-jpg",
+      "image_title": "Großeinsatz der Frankfurter Polizei nach einer Messerattacke in der Brönnerstraße in der Innenstadt",
+      "topic": "Hessen"
+    },
+    {
+      "title": "Nur wenige Wochen nach der Tat – Hessen schiebt Tunesier nach Krawallen ab",
+      "teaser": "Nach den schweren Ausschreitungen in Frankfurt am Main ist ein Tatverdächtiger abgeschoben worden. Der 25-jährige Tunesier wurde in sein Heimatland geflogen.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b16b34d04572873b6dd5d9a/649f5575d91f37fa432728b8b55c150e-master/ci23x11-w200/dpa-com-261207-935-1792310-jpg",
+      "image_title": "Mehr als 1500 Randalierer plünderten Geschäfte",
+      "topic": "Plünderungen in Frankfurt"
+    },
+    {
+      "title": "Das Wiedersehen mit Stefan Kuntz",
+      "teaser": "HSV und Elversberg treffen erstmals in der Bundesliga aufeinander. Fünf frühere Hamburger spielen inzwischen für den Aufsteiger, und weitere Verbindungen reichen bis in die Vereinsführungen.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b2528e127544939c2f0e2b3/ebbf8a5b7ada81437de75efd3f275c0d-master/ci23x11-w200/562807340-jpg",
+      "image_title": "Die Zusammenarbeit mit dem damaligen Sportvorstand Stefan Kuntz wurde vor knapp zwölf Monaten beendet",
+      "topic": "HSV in Elversberg"
+    },
+    {
+      "title": "Autofahrer fährt zwei Polizisten an und flieht – Polizei rät, keine Anhalter mitzunehmen",
+      "teaser": "An einer Tankstelle in Katzenelnbogen werden zwei Polizisten schwer verletzt. Der Fahrer rammt sie, flieht erst im Auto und dann zu Fuß – sein Beifahrer wird festgenommen.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b24d06ac58451b35dc58012/504d207311d0a1d43cdb947fcddc767c/ci23x11-w200/dpa-com-261217-936-178406-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Rheinland-Pfalz"
+    },
+    {
+      "title": "„Grenzt an Frechheit“ – Kritik an Erhöhung der Abgeordneten-Diäten in Rheinland-Pfalz",
+      "teaser": "Für die 105 Abgeordneten in Rheinland-Pfalz soll die monatliche Entschädigung trotz klammer Kassen auf mehr als 9300 Euro im Monat steigen. Der Bund der Steuerzahler, die AfD, die FDP und die Linke reagieren mit Unverständnis.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b1ff64e0a225cf940a8139e/44feb1933f0478331ea73b0919555ca1/ci23x11-w200/dpa-com-261214-935-1807808-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Landtag in Mainz"
+    },
+    {
+      "title": "Nach Partynacht bei fremder Seniorin gelandet – 20-Jähriger schläft auf Couch ein",
+      "teaser": "Der Heimweg nach einer Partynacht endet für einen jungen Sachsen anders als geplant. Statt bei seinem Vater landet er in der Wohnung einer 90-Jährigen. Dort schläft er seelenruhig ein – bis die Polizei kommt.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b31593c5a25007e0a36d5ed/d4a9ed13b99f00f122087032fc166522/ci23x11-w200/dpa-com-261227-935-1832371-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Sachsen"
+    },
+    {
+      "title": "Sachsen-Anhalt will raus aus dem MDR – was dann aus dem öffentlich-rechtlichen Rundfunk wird",
+      "teaser": "AfD und BSW in Sachsen-Anhalt stimmen für die Kündigung des Medienstaatsvertrags. Da der MDR auch Sachsen und Thüringen abdeckt, ergibt sich für die dortigen Regierungen und den Sender eine komplizierte neue Lage.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b1edff4f3313e1952ccaef5/medienstaatsvertrag-sachsen-anhalt-will-raus-aus-dem-mdr-was-dann-aus-dem-oeffentlich-rechtlichen-rundfunk-wird.html",
+      "image_url": "https://images.welt.de/6b1edff4f3313e1952ccaef5/6133327e167d682616d41dfac5034df1-master/ci23x11-w200/476565517-jpg",
+      "image_title": "CDU-Ministerpräsidenten Mario Voigt (Thüringen, l.) und Michael Kretschmer (Sachsen)",
+      "topic": "Medienstaatsvertrag",
+      "author": "Nikolaus Doll"
+    },
+    {
+      "title": "Dieb betrinkt sich in Weinabteilung – und wird zwei Tage später umringt von Flaschen entdeckt",
+      "teaser": "Zwei Tage lang bleibt ein Mann unbemerkt in einem Supermarkt. Dann machen Mitarbeiter in der Weinabteilung einen „erschreckenden Fund“. Ein Notarzt kann schließlich Entwarnung geben.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b0e9154886684c1f15ec9c2/a5feb1ff5c6f9c6a3bafa2fec310159c-master/ci23x11-w200/dpa-com-20090101-251006-935-876584-jpg",
+      "image_title": "Der Mann ließ sich am Samstagabend im Supermarkt einschließen (Symbolbild)",
+      "topic": "Sachsen"
+    },
+    {
+      "title": "„Man kann die 17,2 Prozent, die die CDU bei der Landtagswahl geholt hat, noch einmal reduzieren“",
+      "teaser": "Die CDU Sachsen-Anhalt will ihr Verhältnis zur AfD klären. Holger Stahlknecht, Chef der zuständigen Kommission, gibt im Interview eine Richtung vor. Wie geht es mit der „Brandmauer“ weiter?",
+      "url": "https://www.welt.de/politik/deutschland/plus6b29696daa1b70b3025aad84/zukunft-der-brandmauer-man-kann-die-17-2-prozent-die-die-cdu-bei-der-landtagswahl-geholt-hat-noch-einmal-reduzieren.html",
+      "image_url": "https://images.welt.de/6b29696daa1b70b3025aad84/adc89a44ead09ea7df92ae9436127a43-master/ci23x11-w200/dpa-com-261220-935-1820794-jpg",
+      "image_title": "Holger Stahlknecht (CDU)",
+      "topic": "Zukunft der „Brandmauer“",
+      "author": "Nikolaus Doll"
+    },
+    {
+      "title": "„Da machen wir indirekt deren Arbeit“ – Schulze kritisiert AfD-Verbotsdebatte",
+      "teaser": "Beim ersten Bundesratstermin mit AfD-Ministerpräsident Ulrich Siegmund stand ein mögliches Parteiverbot auf der Tagesordnung. Sven Schulze kritisiert die Debatte – und erklärt eine frühere Aussage zum Verbotsverfahren.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b2b660b5a25007e0a3686d8/14c6d6dd07901a0401dbe88fe1d963ac-master/ci23x11-w200/1797431628593-afp-e2pb2u2-jpg",
+      "image_title": "Sven Schule (CDU) verlor die Ministerpräsidentenwahl in Sachsen-Anhalt und ist nun Oppositionsführer",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "Jetzt entgleitet Merz die „Brandmauer“-Debatte",
+      "teaser": "Die CDU in Sachsen-Anhalt will sich nicht auf eine Fundamental-Opposition gegen AfD‑Ministerpräsident Siegmund festlegen. Statt „Angriffsmodus“ soll eine andere Strategie verfolgt werden.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b28dce18046f03a1d38f6ff/sachsen-anhalt-jetzt-entgleitet-merz-die-brandmauer-debatte.html",
+      "image_url": "https://images.welt.de/6b28dce18046f03a1d38f6ff/8d3c4f5416e14d3cc571c76a0e850da6-master/ci23x11-w200/582303332-jpg",
+      "image_title": "Kanzler Friedrich Merz (CDU)",
+      "topic": "Sachsen-Anhalt",
+      "author": "Nikolaus Doll"
+    },
+    {
+      "title": "19-Jähriger gerät in Gegenverkehr und kracht frontal in Transporter – seine Eltern sterben",
+      "teaser": "Ein 19-Jähriger verliert auf der B19 die Kontrolle über sein Auto und prallt gegen einen Kleintransporter. Seine Eltern sterben, vier Menschen werden schwer verletzt.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2a1ec19418357c2b2fc36c/4d26b86057db4aa4951b1095fee17535/ci23x11-w200/dpa-com-261221-935-1823628-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Thüringen"
+    },
+    {
+      "title": "Drei Verletzte bei Messerattacke an Schule – 17-Jähriger wird von Erwachsenen überwältigt",
+      "teaser": "Ein 17-Jähriger wurde nach dem Angriff an einer Schule in Mühlhausen vorläufig festgenommen. Zwei Schüler und ein Vater wurden leicht verletzt. Die Polizei ermittelt wegen des Verdachts eines versuchten Tötungsdelikts.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2935059418357c2b2fb666/66efcd49cae8eaef814d87b0201ca264/ci23x11-w200/dpa-com-261221-936-181102-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Thüringen"
+    },
+    {
+      "title": "Mitarbeiter sprachen von „Klima der Angst“ – Minister gesteht Fehler ein und bittet um Verzeihung",
+      "teaser": "„Es tut mir leid, dass ich mich im Ton vergriffen habe“, sagt Thüringens Infrastrukturminister Steffen Schütz und bittet seine Mitarbeiter um Verzeihung. Zuvor hatten mehrere Mitarbeiter ihren Frust publik gemacht.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b223165f68742fe093f13aa/17f6de00f05ab209bec0e6782b68acfc-master/ci23x11-w200/dpa-com-261216-935-1811668-jpg",
+      "image_title": "Der Thüringer Digitalminister Steffen Schütz",
+      "topic": "Thüringen"
+    },
+    {
+      "title": "Flughafen Rostock-Laage meldet Insolvenz an",
+      "teaser": "Seit Anfang Dezember hebt in Rostock-Laage kein ziviles Flugzeug ab. Nun steht die Betreibergesellschaft unter vorläufiger Insolvenzverwaltung.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b291522f553008fdbbe0085/34dd417ce7ec1f301442243fef543ad1-master/ci23x11-w200/dpa-com-261215-935-1809537-jpg",
+      "image_title": "Das Rollfeld auf dem Flughafen Rostock-Laage ist leer",
+      "topic": "Mecklenburg-Vorpommern"
+    },
+    {
+      "title": "Schwesig schickt zwei Staatssekretärinnen mit 53 und 55 Jahren in den einstweiligen Ruhestand",
+      "teaser": "Zwei SPD-Staatssekretärinnen werden mit 53 und 55 Jahren in den Ruhestand versetzt. Ihnen stehen jahrelange Zahlungen aus Steuergeld zu. Der Bund der Steuerzahler kritisiert die Entscheidung.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b17bc159131fa5726bd0d6a/45f8fe7cd617e921fd338e80233da923-master/ci23x11-w200/dpa-com-261201-936-161914-jpg",
+      "image_title": "Manuela Schwesig (SPD)",
+      "topic": "Weiterhin 13.000 Euro Gehalt"
+    },
+    {
+      "title": "Norddeutsche Wirtschaft hofft auf bessere Geschäfte zum Jahresende",
+      "teaser": "Die Konjunktur in der Metropolregion Hamburg erholt sich nur langsam. Viele Unternehmen blicken weiterhin pessimistisch in die Zukunft. Der Einzelhandel erwartet dagegen ein leichtes Umsatzplus im Weihnachtsgeschäft.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b0845de09772de37184ffc4/b08927a083d24453bd0a6d990b360f42-master/ci23x11-w200/dpa-com-261124-936-155135-jpg",
+      "image_title": "Blick auf den Hamburger Weihnachtsmarkt auf dem Rathausmarkt in der Innenstadt",
+      "topic": "Konjunkturentwicklung"
+    },
+    {
+      "title": "Die geheime Sondereinheit gegen die türkische Sprengstoff-Mafia",
+      "url": "https://www.welt.de/politik/plus6b1fed650a225cf940a81209/frankfurt-am-main-die-geheime-sondereinheit-gegen-die-tuerkische-sprengstoff-mafia.html",
+      "topic": "Frankfurt am Main"
+    },
+    {
+      "title": "„Unser Ziel ist es, das Rennen zu gewinnen“",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2f730a301e9a26fc035177/ocean-race-mit-boris-herrmann-unser-ziel-ist-es-das-rennen-zu-gewinnen.html",
+      "topic": "Ocean Race mit Boris Herrmann"
+    },
+    {
+      "title": "„Gegen die Missachter, Niedertreter, die Hater und Mobber und Schwarzseher“",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2e2e2aa11b8fcd31848819/ekd-vorsitzende-fehrs-gegen-die-missachter-niedertreter-die-hater-und-mobber-und-schwarzseher.html",
+      "topic": "EKD-Vorsitzende Fehrs"
+    },
+    {
+      "title": "„Dann muss der Einzelne mehr aushalten bei Baumaßnahmen“",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2e2c937787576a2b4ac560/hamburgs-verkehrssenator-dann-muss-der-einzelne-mehr-aushalten-bei-baumassnahmen.html",
+      "topic": "Hamburgs Verkehrssenator"
+    },
+    {
+      "title": "„Zur Not würden wir auf Zetteln aufschreiben, Herr Müller hat 200 Euro bekommen“",
+      "url": "https://www.welt.de/regionales/hamburg/article6b29268aaa1b70b3025aa5fc/cyberattacken-zur-not-wuerden-wir-auf-zetteln-aufschreiben-herr-mueller-hat-200-euro-bekommen.html",
+      "topic": "Cyberattacken"
+    },
+    {
+      "title": "Hamburg will schon bald Robotaxi-Flotten zulassen – auch von Tesla",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2b863fa11b8fcd31846815/mobilitaet-hamburg-will-schon-bald-robotaxi-flotten-zulassen-auch-von-tesla.html",
+      "topic": "Mobilität"
+    },
+    {
+      "title": "Nach Chemotherapie – Sarah Kuttner zeigt sich erstmals mit Perücke",
+      "url": "https://www.welt.de/vermischtes/article6b2b7d2c213aa6468d047df0/krebserkrankte-autorin-nach-chemotherapie-sarah-kuttner-zeigt-sich-erstmals-mit-peruecke.html",
+      "topic": "Krebserkrankte Autorin"
+    },
+    {
+      "title": "Großteil der Tafeln verhängt einen Aufnahmestopp",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2b853925560fd2f5adeea3/hamburg-80-prozent-der-tafel-ausgabestellen-verhaengen-aufnahmestopp.html",
+      "topic": "Soziales"
+    },
+    {
+      "title": "Überfall auf Geldtransporter in Berlin – Schüsse abgefeuert und Reizgas eingesetzt",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2a87ba5a25007e0a367c53/berlin-ueberfall-auf-geldtransporter-schuesse-abgefeuert-und-reizgas-eingesetzt.html",
+      "topic": "Täter flüchtig"
+    },
+    {
+      "title": "Spontane Programmänderung – voller Erfolg",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2a6b9a85328b2dcf4eab07/elbphilharmonie-stargeiger-kommt-zu-spaet-ploetzlich-muss-das-programm-geaendert-werden.html",
+      "topic": "Elbphilharmonie"
+    },
+    {
+      "title": "Tschentscher warnt vor Scheitern der Museumspläne im Elbtower",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2a4823fdf90f269f74bb5c/investorenpoker-tschentscher-warnt-vor-scheitern-der-museumsplaene-im-elbtower.html",
+      "topic": "Investorenpoker"
+    },
+    {
+      "title": "Sex-Sticker-Skandal in Hamburg – CDU-Politiker muss 9000 Euro Strafe zahlen",
+      "url": "https://www.welt.de/politik/deutschland/article6b2a16d69418357c2b2fc2b1/hamburg-sex-sticker-skandal-cdu-politiker-muss-9000-euro-strafe-zahlen.html",
+      "topic": "„Vollkommen inakzeptabel“"
+    },
+    {
+      "title": "Durchsuchungsbeschluss gegen „Die Zeit“ wegen Block-Aufnahmen war rechtswidrig",
+      "url": "https://www.welt.de/vermischtes/article6b293257aa1b70b3025aa7a9/hamburg-durchsuchungsbeschluss-gegen-die-zeit-wegen-block-aufnahmen-war-rechtswidrig.html",
+      "topic": "Gericht in Hamburg"
+    },
+    {
+      "title": "„Das war ein emotionaler Moment für uns“ – Neues Kraftwerk speist erstmals Fernwärme ins Netz ein",
+      "url": "https://www.welt.de/regionales/hamburg/article6b290e17cb4650fa248aca28/dradenau-das-war-ein-emotionaler-moment-fuer-uns-neues-kraftwerk-speist-erstmals-fernwaerme-ins-netz-ein.html",
+      "topic": "Dradenau"
+    },
+    {
+      "title": "Nach mehr als 13 Jahren Pause hat Holger Stanislawski einen neuen Trainerjob",
+      "url": "https://www.welt.de/sport/fussball/article6b2907021be86a0cc7505da7/fussball-holger-stanislawski-hat-nach-ueber-13-jahren-wieder-einen-trainerjob.html",
+      "topic": "St.-Pauli-Legende"
+    },
+    {
+      "title": "Diese intimen Einblicke faszinieren Millionen Naturfreunde",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2786890cf392f75acb9ecf/kegelrobben-livestream-diese-intimen-einblicke-faszinieren-millionen-naturfreunde.html",
+      "topic": "Kegelrobben-Livestream"
+    },
+    {
+      "title": "Sexualstraftäter flieht bei Freigang aus forensischer Klinik – Polizei warnt Bevölkerung",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2650aa8046f03a1d38d44e/koeln-sexualstraftaeter-aus-psychiatrie-geflohen-polizei-warnt-bevoelkerung.html",
+      "topic": "Köln"
+    },
+    {
+      "title": "Zwei große Krankenkassen streben Fusion an",
+      "url": "https://www.welt.de/regionales/hamburg/article6b2657508046f03a1d38d4e4/techniker-krankenkasse-zwei-grosse-krankenkassen-streben-fusion-an.html",
+      "topic": "Techniker Krankenkasse"
+    },
+    {
+      "title": "HSV verlängert mit seinem Kader-Architekten",
+      "url": "https://www.welt.de/regionales/hamburg/article6b26560eb95cbfb855acbf69/claus-costa-hsv-verlaengert-mit-seinem-kader-architekten.html",
+      "topic": "Claus Costa"
+    },
+    {
+      "title": "„Wir kreieren hier eine Art Sonderkonjunktur“",
+      "url": "https://www.welt.de/regionales/hamburg/article6b213a3404944194581be090/hamburg-messe-und-congress-wir-kreieren-hier-eine-art-sonderkonjunktur.html",
+      "topic": "Hamburg Messe und Congress"
+    },
+    {
+      "title": "„Die toten Juden sind die guten Juden“",
+      "url": "https://www.welt.de/regionales/hamburg/article6b1ae727d2b3fb4def1845a1/sonja-lahnstein-die-toten-juden-sind-die-guten-juden.html",
+      "topic": "Sonja Lahnstein"
+    },
+    {
+      "title": "Streit um Rigaer Straße 94 eskaliert – Anwältin erhebt Vorwürfe gegen Wachleute und Polizei",
+      "url": "https://www.welt.de/politik/deutschland/article6b2563008046f03a1d38ca74/linksextreme-in-berlin-streit-um-rigaer-strasse-94-eskaliert-anwaeltin-erhebt-vorwuerfe-gegen-wachleute-und-polizei.html",
+      "topic": "Linksextreme in Berlin"
+    },
+    {
+      "title": "Viele Socials, keine Freunde",
+      "url": "https://www.welt.de/regionales/hamburg/article6b25557b8046f03a1d38c946/musical-viele-socials-keine-freunde.html",
+      "topic": "Musical"
+    },
+    {
+      "title": "Vorbestrafter Sexualstraftäter nach mutmaßlichem Missbrauch eines Zehnjährigen in U-Haft",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2539f427544939c2f0e541/remscheid-vorbestrafter-sexualstraftaeter-nach-mutmasslichem-missbrauch-eines-zehnjaehrigen-in-u-haft.html",
+      "topic": "Remscheid"
+    },
+    {
+      "title": "Gab es ein Planungstreffen vor der Entführung? Richter äußern erstmals eine Einschätzung",
+      "url": "https://www.welt.de/regionales/hamburg/article6b252d1427544939c2f0e38a/block-prozess-gab-es-ein-planungstreffen-vor-der-entfuehrung-richter-aeussern-erstmals-eine-einschaetzung.html",
+      "topic": "Block-Prozess"
+    },
+    {
+      "title": "Namen von drei U5-Haltestellen stehen fest",
+      "url": "https://www.welt.de/regionales/hamburg/article6b251d2227544939c2f0e10c/neue-u-bahn-linie-namen-von-drei-u5-haltestellen-stehen-fest.html",
+      "topic": "Neue U-Bahn-Linie"
+    },
+    {
+      "title": "Mutmaßliches Autorennen in Hamburg – Frau aus Wrack befreit, zwei junge Fahrer festgenommen",
+      "url": "https://www.welt.de/regionales/hamburg/article6b24df8a6c464769a4e83610/schwerer-unfall-mutmassliches-autorennen-in-hamburg-frau-aus-wrack-befreit-zwei-junge-fahrer-festgenommen.html",
+      "topic": "Schwerer Unfall"
+    },
+    {
+      "title": "Ein Stoß an Weihnachten endet für einen Küster tödlich – nun prüft der Bundesgerichtshof das Urteil",
+      "url": "https://www.welt.de/regionales/hamburg/article6b24dc69c696b5361dcb3517/toedlicher-kirchenstreit-ein-stoss-an-weihnachten-endet-fuer-einen-kuester-toedlich-nun-prueft-der-bundesgerichtshof-das-urteil.html",
+      "topic": "Tödlicher Kirchenstreit"
+    },
+    {
+      "title": "Tanze, Frida, tanze!",
+      "url": "https://www.welt.de/regionales/hamburg/article6b241253fcdd5416d1af0335/gastspiel-tanze-frida-tanze.html",
+      "topic": "Gastspiel"
+    },
+    {
+      "title": "Hamburg beendet Prestigeprojekt zum autonomen Fahren",
+      "url": "https://www.welt.de/regionales/hamburg/article6b23f4152864999b0c26ab4a/hamburg-beendet-prestigeprojekt-zum-autonomen-fahren-cdu-spricht-von-blamage.html",
+      "topic": "Zwölf Millionen Euro ausgegeben"
+    },
+    {
+      "title": "Frau und Hund sterben bei Brand in Wohnhaus",
+      "url": "https://www.welt.de/regionales/bayern/article6b3640dee383b776c4d3ba0f/frau-und-hund-sterben-bei-brand-in-wohnhaus.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wüst nimmt an Trauerfeier in Leverkusen teil",
+      "url": "https://www.welt.de/regionales/nrw/article6b363a8aa11b8fcd318502d8/wuest-nimmt-an-trauerfeier-in-leverkusen-teil.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Das neue Jahr beginnt mit Regen und Schnee",
+      "url": "https://www.welt.de/regionales/sachsen/article6b3639d6b4dce2e65c89e16f/das-neue-jahr-beginnt-mit-regen-und-schnee.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Hessen erwartet steigende Pegel zum Jahreswechsel",
+      "url": "https://www.welt.de/regionales/hessen/article6b363922a11b8fcd318502c1/hessen-erwartet-steigende-pegel-zum-jahreswechsel.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Özdemir rät Eltern, 2027 das Handy öfter mal wegzulegen",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b363742e383b776c4d3b95c/oezdemir-raet-eltern-2027-das-handy-oefter-mal-wegzulegen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Neuer Fall von Schweinepest in Brandenburg bestätigt",
+      "url": "https://www.welt.de/regionales/berlin/article6b3634ae5a25007e0a3728a4/neuer-fall-von-schweinepest-in-brandenburg-bestaetigt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Fußballweltmeister Lahm spricht auf CDU-Klausur",
+      "url": "https://www.welt.de/regionales/nrw/article6b36303ae383b776c4d3b8f1/fussballweltmeister-lahm-spricht-auf-cdu-klausur.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Rentner fährt mit Auto in Fitnessstudio",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b362e1ee383b776c4d3b8ad/rentner-faehrt-mit-auto-in-fitnessstudio.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Schlechte Nachrichten? Kirchen rufen zum eigenen Handeln auf",
+      "url": "https://www.welt.de/regionales/nrw/article6b362cb6a11b8fcd318501d5/schlechte-nachrichten-kirchen-rufen-zum-eigenen-handeln-auf.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "22-Jähriger in Dresden durch Schüsse schwer verletzt",
+      "url": "https://www.welt.de/regionales/sachsen/article6b3629325a25007e0a3727ce/22-jaehriger-in-dresden-durch-schuesse-schwer-verletzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Frau in Hamburg von Partner verletzt – Mann festgenommen",
+      "url": "https://www.welt.de/regionales/hamburg/article6b3628065a25007e0a3727b6/frau-in-hamburg-von-partner-verletzt-mann-festgenommen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Dachstuhlbrand in Lampertheim: Kripo ermittelt zur Ursache",
+      "url": "https://www.welt.de/regionales/hessen/article6b36278ee383b776c4d3b820/dachstuhlbrand-in-lampertheim-kripo-ermittelt-zur-ursache.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Gesundheitsministerin mahnt zu Vorsicht beim Böllern",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b36269e5a25007e0a37279a/gesundheitsministerin-mahnt-zu-vorsicht-beim-boellern.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Minderjährige bewerfen Polizei mit Böllern und Eiern",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b3625eaaeb810d3e1b0ef0b/minderjaehrige-bewerfen-polizei-mit-boellern-und-eiern.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Ruhe vor dem Sturm» - Nacht vor Silvester noch recht ruhig",
+      "url": "https://www.welt.de/regionales/berlin/article6b362482a11b8fcd31850122/ruhe-vor-dem-sturm-nacht-vor-silvester-noch-recht-ruhig.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Verdacht auf Wolf: Damwild in Oberfranken gerissen",
+      "url": "https://www.welt.de/regionales/bayern/article6b3622a287672aa97d28aeb5/verdacht-auf-wolf-damwild-in-oberfranken-gerissen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Fußgängerin wird von Bus überfahren und stirbt",
+      "url": "https://www.welt.de/regionales/bayern/article6b3622665a25007e0a37274d/fussgaengerin-wird-von-bus-ueberfahren-und-stirbt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "RB-Star Baumgartner verkündet: «Unsere Familie wächst»",
+      "url": "https://www.welt.de/regionales/sachsen/article6b36222aa11b8fcd318500fb/rb-star-baumgartner-verkuendet-unsere-familie-waechst.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bewölkt und nass - so startet im Nordwesten das neue Jahr",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b3621ee5a25007e0a372743/bewoelkt-und-nass-so-startet-im-nordwesten-das-neue-jahr.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Noch vor Silvester: Beschädigungen durch Pyrotechnik",
+      "url": "https://www.welt.de/regionales/thueringen/article6b361f5aa11b8fcd318500bf/noch-vor-silvester-beschaedigungen-durch-pyrotechnik.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Mit Schreckschusswaffe unterwegs - Polizei setzt Taser ein",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b361e6a0331062e915cae89/mit-schreckschusswaffe-unterwegs-polizei-setzt-taser-ein.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Silvesterrakete setzt Schulfassade in Brand",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b361d3e5a25007e0a3726dc/silvesterrakete-setzt-schulfassade-in-brand.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Feuer in Freckenfeld: Eine Person leicht verletzt",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b361aaaa11b8fcd31850072/feuer-in-freckenfeld-eine-person-leicht-verletzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Jugendliche werfen Böller auf Autobahn",
+      "url": "https://www.welt.de/regionales/bayern/article6b361a6e5a25007e0a37269b/jugendliche-werfen-boeller-auf-autobahn.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bischof Wilmer: Dem politischen Gegner die Hand reichen",
+      "url": "https://www.welt.de/regionales/nrw/article6b361a32a11b8fcd31850061/bischof-wilmer-dem-politischen-gegner-die-hand-reichen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Weniger Zugausfälle, aber mehr Verspätungen in Thüringen",
+      "url": "https://www.welt.de/regionales/thueringen/article6b3619f65a25007e0a37268e/weniger-zugausfaelle-aber-mehr-verspaetungen-in-thueringen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Böller durch Fenster geworfen - zwei 14-Jährige verletzt",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b36188e5a25007e0a372675/boeller-durch-fenster-geworfen-zwei-14-jaehrige-verletzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Susanne Holst hört bei der «Tagesschau» auf",
+      "url": "https://www.welt.de/regionales/hamburg/article6b360cd65a25007e0a372580/susanne-holst-hoert-bei-der-tagesschau-auf.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Elektroscooter-Fahrer bei Unfall in Neubrandenburg verletzt",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b360a42a11b8fcd3184ff65/elektroscooter-fahrer-bei-unfall-in-neubrandenburg-verletzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Auto prallt gegen Laternenmast – Fahrer tot",
+      "url": "https://www.welt.de/regionales/hamburg/article6b3604df5a25007e0a3724c3/auto-prallt-gegen-laternenmast-fahrer-tot.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "„Die AfD muss jetzt lernen, Kompromisse zu finden“",
+      "teaser": "Sachsen-Anhalts Landtagspräsident Rausch wirbt im Interview für Gespräche seiner AfD mit der CDU. Minister mit Neonazi-Vergangenheit nimmt der Siegmund-Vertraute in Schutz.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b224f0c9d5e4c6ef35aa2e7/afd-landtagspraesident-rausch-die-afd-muss-jetzt-lernen-kompromisse-zu-finden.html",
+      "image_url": "https://images.welt.de/6b224f0c9d5e4c6ef35aa2e7/9274d2bcbd323ed81d656230f473bd98-master/ci23x11-w200/639650032-jpg",
+      "image_title": "Tobias Rausch (AfD)",
+      "topic": "Landtagspräsident von der AfD",
+      "author": "Pauline von Pezold"
+    },
+    {
+      "title": "Erst die Kündigung, dann das Konzept – woran Siegmunds Rundfunk-Experiment scheitern könnte",
+      "teaser": "Ulrich Siegmund will den öffentlich-rechtlichen Rundfunk in Sachsen-Anhalt grundlegend umbauen. Drei Jahre bleiben für die Suche nach Alternativen. Doch rechtliche und finanzielle Hürden könnten die Pläne durchkreuzen.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2150b504944194581be3a3/afd-plaene-fuer-mdr-und-ard-woran-siegmunds-rundfunk-experiment-scheitern-koennte.html",
+      "image_url": "https://images.welt.de/6b2150b504944194581be3a3/a0a4c775b97d0dffa7f84b1c2b2daabd/ci23x11-w200/dwosb-teaser-siegmund-ard-zdf-fb-jpg",
+      "image_title": "Sachsen-Anhalts Regierungschef Ulrich Siegmund (AfD)",
+      "topic": "AfD-Pläne für MDR und ARD",
+      "author": "Maximilian Heimerzheim"
+    },
+    {
+      "title": "„Regierungspropaganda auf Beitragszahlerkosten“ – Wagenknecht und Wittig verteidigen ÖRR-Kündigung",
+      "teaser": "Sahra Wagenknecht begründet die Zustimmung zur Kündigung der Rundfunkstaatsverträge mit harscher Kritik: Die „Tagesschau“ erinnere an die „Aktuelle Kamera“ der DDR. Das BSW will einen neuen „Rundfunk 2030“.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b225ba62390cebdff15f96e/fe7d4edf3b8c2813617d3bd66edb32d3/ci23x11-w200/2026-12-14t150833z-510056221-rc2q7pa6hxlp-rtrmadp-3-germany-politics-saxony-anhalt-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Rundfunkstaatsverträge"
+    },
+    {
+      "title": "„Die zurückhaltende Verbraucherstimmung macht sich deutlich bemerkbar“",
+      "teaser": "Im Norden bleibt das Weihnachtsgeschäft bislang verhalten. Gutscheine, Spielwaren, Bücher und Bargeld gehören dennoch zu den gefragten Geschenken – und es gibt noch eine Hoffnung.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b23f04713d9c2a4b2c3fdc8/8eb9bd1a8ff4451c5217304a4bc63328-master/ci23x11-w200/dpa-com-261217-935-1814633-jpg",
+      "image_title": "Voll ist es schon in den Innenstädten – aber nicht immer wird eingekauft",
+      "topic": "Weihnachtsgeschäft"
+    },
+    {
+      "title": "Start-up klagt gegen Reiches Gaskraftwerke",
+      "teaser": "Elf Zuschläge, elf Gaskraftwerke, zehn davon für RWE und LEAG: Das Hamburger Cleantech-Unternehmen 1Komma5° zieht gegen die milliardenschweren Kraftwerksbeihilfen vor ein EU-Gericht. Die Klage trifft den Kern der Energiepolitik der Wirtschaftsministerin.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b20f15804944194581bd521/41728989c1c20e64b12bf00c6f765f46-master/ci23x11-w200/dpa-com-261203-936-164048-jpg",
+      "image_title": "Der RWE-Kraftwerksstandort Weisweiler, hier entsteht ein neues Gas- und Dampfkraftwerk. Anfang Dezember wart Spatenstich",
+      "topic": "Energiepolitik"
+    },
+    {
+      "title": "Weniger Grundwasser, mehr Rohrbrüche",
+      "teaser": "Weniger Regen, sinkende Grundwasserstände und zahlreiche Rohrbrüche: Hamburg Wasser steht vor mehreren Herausforderungen. Der Versorger gibt bei den Wasserreserven Entwarnung, rechnet aber mit einer schlechteren Schadensbilanz im Leitungsnetz.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b22986610ac5a83e014b2f5/4c90f1e5cb42241ca30eeabdd9fe83c3-master/ci23x11-w200/martin7178gerhardthamburgwasser-jpg",
+      "image_title": "Martin Gerhardt, Technischer Geschäftsführer Hamburg Wasser, hat den Wasserreport vorgestellt",
+      "topic": "Wasserreport"
+    }
+  ]
+}

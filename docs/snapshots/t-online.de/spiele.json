@@ -1,0 +1,203 @@
+{
+  "timestamp": "2026-12-31T11:58:56+00:00",
+  "url": "https://www.t-online.de/spiele/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Lounge 777 - hohe Jackpots & tägliche Geschenke",
+      "url": "https://www.t-online.de/spiele/browsergames/id_101578438/lounge-777-und-mehr-social-casinos-kostenlos-spielen-auf-t-online-de.html",
+      "image_url": "https://images.t-online.de/2026/03/6uadhLpBDfva/0x0:800x450/fit-in/800x0/image.jpg",
+      "image_title": "Lounge 777 (Quelle: Whow)"
+    },
+    {
+      "title": "Skat Palast – spielen Sie live gegen echte Gegner",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_100156470/skat-palast-und-mehr-multiplayer-spiele-kostenlos-spielen-bei-t-online-de.html",
+      "image_url": "https://images.t-online.de/2023/04/3QLAxhaotY76/0x0:800x450/fit-in/800x0/skat-palast-quelle-spielepalast.jpg",
+      "image_title": "Skat Palast (Quelle: Spielepalast)"
+    },
+    {
+      "title": "Wörterdschungel - wie viele Worte finden Sie im Gitter?",
+      "url": "https://www.t-online.de/spiele/t-online-spiele/id_100791372/woerterdschungel-kostenlos-online-spielen-auf-t-online-de-spiele.html",
+      "image_url": "https://images.t-online.de/2026/03/aFl0njxGIr-s/0x0:800x450/fit-in/800x0/woerterdschungel.png",
+      "image_title": "Wörterdschungel"
+    },
+    {
+      "title": "Kreuzworträtsel XXL – der große Rätselspaß für Fans",
+      "url": "https://www.t-online.de/spiele/t-online-spiele/id_100791462/kreuzwortraetsel-xxl-kostenlos-online-spielen-auf-t-online-de-spiele.html",
+      "image_url": "https://images.t-online.de/2026/03/0fbVukQp4Hsv/0x0:800x450/fit-in/800x0/kreuzwortraetsel-xxl.png",
+      "image_title": "Kreuzworträtsel XXL"
+    },
+    {
+      "title": "Bubble Shooter HD - wer genau zielt, räumt ab",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_82027686/bubble-shooter-hd-kostenlos-spielen-bei-t-online-de.html",
+      "image_url": "https://images.t-online.de/2022/10/yr0-zjWgAYeR/38x0:505x284/fit-in/505x0/bubble-shooter-hd-quelle-gamedistribution.jpg",
+      "image_title": "Bubble Shooter HD (Quelle: GameDistribution)"
+    }
+  ]
+}

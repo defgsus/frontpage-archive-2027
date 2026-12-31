@@ -1,0 +1,269 @@
+{
+  "timestamp": "2026-12-31T11:58:42+00:00",
+  "url": "https://www.compact-online.de/compact-aktuell/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/1768934114.js?ver=a995ca48fc30c2ca61b93fff61e8935f",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/469874833.js?ver=ff3b3ee306970d51fe002c1e54e37088",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/burst/js/burst.min.js?ver=1798700289",
+      "id": "burst-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "id": "jquery-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+      "id": "jquery-migrate-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.4.6",
+      "id": "font-awesome-4-shim-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/autoptimize/classes/external/js/lazysizes.min.js?ao_version=3.1.18",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/247259403.js?ver=46079dcb5d4f8d1b78ebd9848b40b3d5",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/themes/smart-mag/js/lazyload.js?ver=10.5.2",
+      "id": "smartmag-lazyload-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/download-monitor/assets/js/dlm-xhr.min.js?ver=5.4.0",
+      "id": "dlm-xhr-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "id": "jquery-ui-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/assets/js/main.min.js?ver=1.11.6",
+      "id": "qi-addons-for-elementor-script-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_ba6cf724c8bb1cf5b084e79ff230626e.php?ver=10.5.2",
+      "id": "magnific-popup-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_4d7c7efaef3434244613ec460710a0fd.php?ver=10.5.2",
+      "id": "theia-sticky-sidebar-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_bb0b5b98f2178dfb1124a6deada0a44e.php?ver=10.5.2",
+      "id": "smartmag-theme-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.6",
+      "id": "elementor-webpack-runtime-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.6",
+      "id": "elementor-frontend-modules-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.6",
+      "id": "elementor-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+      "id": "wp-hooks-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+      "id": "wp-i18n-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/inc/plugins/elementor/assets/js/elementor.min.js?ver=7.2",
+      "id": "qi-addons-for-elementor-elementor-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=4.4.2",
+      "id": "elementor-pro-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=4.4.2",
+      "id": "pro-elements-handlers-js",
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Fluch der Karibik",
+      "teaser": "1961: Landung auf Kuba. Die Machtübernahme Fidel Castros in Kuba löste in der Washingtoner US-Administration…"
+    },
+    {
+      "title": "Siegmund-Effekt? SPD-Landrat verlässt Partei",
+      "teaser": "Jetzt geht es Schlag auf Schlag: Seitdem Ministerpräsident Ulrich Siegmund sein Amt in Sachsen-Anhalt angetreten…"
+    },
+    {
+      "title": "Gute Vorsätze? Warum die meisten schon früh scheitern",
+      "teaser": "Mehr Bewegung, gesünder essen, besser schlafen und endlich weniger Stress. Zum Jahreswechsel nehmen wir uns…"
+    },
+    {
+      "title": "Rückblick: Die 10 größten COMPACT-Skandale!",
+      "teaser": "COMPACT ist nicht mehr verboten – Doch wir waren auch im Jahr 2026 das skandalöseste…"
+    },
+    {
+      "title": "«Ich kann nicht mehr schweigen!»",
+      "teaser": "Staatsfunk-Insider packen aus. Wie geht es intern beim Staatsfunk zu? Zwei Whistleblower haben erschreckende Einblicke…"
+    },
+    {
+      "title": "Immer wieder: US-Interventionen in Lateinamerika",
+      "teaser": "Wenn ein lateinamerikanisches Land sich weigert, den Befehlen aus Washington zu folgen, organisieren die USA…"
+    },
+    {
+      "title": "Immobilien & neue Märkte: Der US-Plan für Kuba",
+      "teaser": "Eine neue Recherche der US-Tageszeitung USA Today legt offen, was die tatsächlichen Gründe für den…"
+    },
+    {
+      "title": "Angriff auf COMPACT: Helfen Sie uns!",
+      "teaser": "COMPACT steht wieder unter Beschuss, nach einem Gerichtsurteil müssen wir den Kioskvertrieb unserer Januarausgabe stoppen.…"
+    },
+    {
+      "title": "Rigaer94: Berlin brennt schon vor Silvester",
+      "teaser": "Für die Silvesternacht mobilisiert die Antifa-Szene zum Mega-Krawall nach Friedrichshain, es drohen erneute Ausschreitungen. Doch…"
+    },
+    {
+      "title": "Von wegen Ost und West …",
+      "teaser": "Zitat des Tages: «Die eigentliche Konfliktlinie in unserem Land verläuft nicht zwischen Ost und West,…"
+    },
+    {
+      "title": "Israel-Reise? Höcke spricht Klartext!",
+      "teaser": "Der hessische AfD-Chef Robert Lambrou ist im November nach Israel gereist und hat eine Art…"
+    },
+    {
+      "title": "«Wir müssen Bewegungspartei bleiben»",
+      "teaser": "Björn Höcke über Fundamentalopposition. Der parlamentarische Erfolg birgt für jede Partei Gefahren: Ihre Vertreter können…"
+    },
+    {
+      "title": "Kuba: Ein Vorbild für die Dritte Welt",
+      "teaser": "Seit fast sieben Jahrzehnten versuchen die USA, die Karibik-Insel zu unterjochen. Bisher ohne Erfolg. COMPACT…"
+    },
+    {
+      "title": "Dugin zu Kuba: Moment des Chaos",
+      "teaser": "Nach dem Überfall der USA auf Kuba äußert sich auch der russische Vordenker und Geopolitik-Experte…"
+    },
+    {
+      "title": "Berlin: Jugendlicher überfallen und angestochen",
+      "teaser": "Kaum ein Tag vergeht, ohne dass in der deutschen Hauptstadt schwere Gewalttaten verübt werden. Jetzt…"
+    },
+    {
+      "title": "Ami go home: Die Losung der Stunde!",
+      "teaser": "Die Empörung über die jüngste US-Aggression, der dritte Angriffskrieg binnen eines Jahres, ist groß. Bundesweit…"
+    },
+    {
+      "title": "Mit Pessimismus ins neue Jahr",
+      "teaser": "Zitat des Tages: «Erstmals seit drei Jahren überwiegt bei den Deutschen wieder der Pessimismus. Eine…"
+    },
+    {
+      "title": "Trockene Heizungsluft: Die unterschätzte Gefahr",
+      "teaser": "Draußen klirrende Kälte, drinnen wohlige Wärme. Wir sitzen gemütlich am Kamin, genießen eine Tasse Tee…"
+    },
+    {
+      "title": "2027: Wie hoch ist die Kriegsgefahr?",
+      "teaser": "Ukraine, Gaza – und nun Kuba? Kommt es im nächsten Jahr zum Weltenbrand? Der wichtigste…"
+    },
+    {
+      "title": "Kuba-Überfall: Wagenknecht stark, Frohnmaier schwach",
+      "teaser": "In den sozialen Netzwerken wird über die Einordnung der jüngsten US-Aggression gegen Kuba heftig gestritten.…"
+    },
+    {
+      "title": "Opium fürs Volk",
+      "teaser": "Die Drogenkriege des Imperiums. Amerika wurde mit Geldern groß, die aus dem illegalen Handel mit…"
+    },
+    {
+      "title": "Aggression: Was der US-Imperialismus mit Kuba plant",
+      "teaser": "Er hat es wieder getan: US-Präsident Donald Trump ließ Kubas Hauptstadt Havanna bombardieren, droht mit…"
+    },
+    {
+      "title": "NRW: Migranten-Hochzeit endet in Massenschlägerei",
+      "teaser": "Es sollte ein unvergesslicher Abend werden. Und der wurde es – wenn auch ganz anders,…"
+    },
+    {
+      "title": "Bomben auf Havanna: Trump greift Kuba an!",
+      "teaser": "Der selbsternannte Friedenspräsident Donald Trump hat am Montagmorgen den nächsten Angriffskrieg begonnen. Die kubanische Hauptstadt…"
+    },
+    {
+      "title": "Der Zauber der Raunächte",
+      "teaser": "Zitat des Tages: «Trotzdem ist das Wäscheverbot die sympathischste aller Raunachtsregeln. Kein Kurs, kein Räucherset,…"
+    },
+    {
+      "title": "Brisant: Wie RECHTS war die DDR?!",
+      "teaser": "So haben Sie die DDR noch nie gesehen! In seinem Skandal-Buch «Das rote Sparta» wirft…"
+    },
+    {
+      "title": "Besatzungsmacht und Kanzlerakte",
+      "teaser": "Die Kontrolle der Allierten über die BRD. Gibt es einen Geheimvertrag, der jeden deutschen Regierungschef…"
+    },
+    {
+      "title": "Vor 9 Jahren: Mord an Mia aus Kandel",
+      "teaser": "Vor genau neun Jahren, am 27. Dezember 2017, wurde Mia aus Kandel ermordet. Von einem…"
+    },
+    {
+      "title": "Schläge, Messer, Schüsse: Sachsen versinkt in Gewalt!",
+      "teaser": "Ausgerechnet rund um das Weihnachtsfest eskaliert die importierte Gewalt. Und zwar nicht in einem der…"
+    },
+    {
+      "title": "US-Aggression gegen Kuba? Lage spitzt sich zu!",
+      "teaser": "Vor fast genau einem Jahr entführten die USA Venezuelas Präsidenten Nicolás Maduro und dessen Ehefrau,…"
+    }
+  ]
+}

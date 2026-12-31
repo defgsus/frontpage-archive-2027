@@ -1,0 +1,774 @@
+{
+  "timestamp": "2026-12-31T11:58:57+00:00",
+  "url": "https://www.welt.de/vermischtes/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
+      "teaser": "Nach tagelangen Schneefällen wurde in Indien ein ganzes Dorf von einer Lawine verschüttet. Dutzende Menschen sollen dabei gestorben sein. Aus einem Skigebiet wurden Urlauber evakuiert.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b363510e383b776c4d3b934/886efd9fc0c2e556f429dd5205671a67-master/ci23x11-w200/2026-12-31t095949z-165608527-rc2xipaqd297-rtrmadp-3-asia-weather-india-jpg",
+      "image_title": "Das Militär sucht nach den Verschütteten",
+      "topic": "Skigebiet in Kaschmir"
+    },
+    {
+      "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen – Magyar bricht Urlaub ab",
+      "teaser": "In Ungarn soll ein Mann aus rassistischen Motiven ein neunjähriges Roma-Mädchen aus seiner Nachbarschaft getötet haben. Der 56-Jährige hatte zuvor die Familie bedroht und war in ihr Haus eingedrungen.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b362fdeb4dce2e65c89e0ca/d6ee0e0c5ff8b33368e749495ca49d8c-master/ci23x11-w200/2026-07-13t170458z-2048933059-rc24dma7pfiq-rtrmadp-3-hungary-politics-president-jpg",
+      "image_title": "Ungarns Ministerpräsident Péter Magyar (Archivbild)",
+      "topic": "Nach rassistischen Drohbotschaften"
+    },
+    {
+      "title": "Alter Kirschbaum verhindert jahrelang Neubau einer Turnhalle – jetzt sägt Unbekannter Stamm an",
+      "teaser": "Seit 20 Jahren braucht eine Schule in Kassel eine neue Turnhalle. Doch ein Kirschbaum machte den Bau kompliziert. Deshalb wurde seit Jahren gestritten. Nun hat ein Unbekannter Fakten geschaffen.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b361ed0e383b776c4d3b79e/30f804907c4591cb3dcca2810b6ae127-master/ci23x11-w200/gettyimages-687078864-jpg",
+      "image_title": "Der Baum wurde mit einer Kettensäge beschädigt (Archivbild)",
+      "topic": "Kassel"
+    },
+    {
+      "title": "Ein Toter, mehrere Verletzte – 18-Jähriger nach Unfall wegen Mordverdachts in Haft",
+      "teaser": "Ein schwerer Unfall in Baden-Württemberg hat juristische Folgen für den mutmaßlichen Unfallverursacher. Der junge Fahrer soll bewusst rücksichtslos gefahren sein – und sich im psychischen Ausnahmezustand befunden haben.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b361977a11b8fcd3185004e/5d4998cb5ee4c75ab00b9da232b53567-master/ci23x11-w200/dpa-com-261230-935-1839088-jpg",
+      "image_title": "Eines der beteiligten Autos bei dem Unfall auf der Autobahn A8 bei Leonberg",
+      "topic": "Baden-Württemberg"
+    },
+    {
+      "title": "BKA veröffentlicht Fahndungsbilder von gesuchten Hackern der Gruppe „NoName057(16)“",
+      "teaser": "Immer wieder kommt es zu Hackerangriffen auf Unternehmen und Behörden. Die prorussische Gruppe „NoName057(16)“ soll dafür verantwortlich sein. Nach Mitgliedern der Gruppe fahndet das BKA nun öffentlich.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b3603b45a25007e0a3724ac/13ba5e9c8f387e09581c445e7c837b8b/ci23x11-w200/olga-evstratova-jpg",
+      "image_title": "Das BKA veröffentlichte",
+      "topic": "IT-Sicherheit"
+    },
+    {
+      "title": "„Tagesschau“-Moderatorin Susanne Holst verkündet überraschend ihren Abschied",
+      "teaser": "Ohne vorherige Ankündigung hat Susanne Holst ihre letzte „Tagesschau“ moderiert. Zum Abschied richtete die 65-Jährige persönliche Worte an die Zuschauer. Auch Kollegen reagierten.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b36046a5a25007e0a3724b8/a39e981e70215a78298c378fba4faec8-master/ci23x11-w200/dpa-com-261231-935-1839937-jpg",
+      "image_title": "Susanne Holst",
+      "topic": "ARD-Nachrichtensendung"
+    },
+    {
+      "title": "Acht Tote in Leverkusen – Verdächtiger suchte online nach Stichworten „Gas“ und „Sprengen“",
+      "teaser": "Es verdichten sich Hinweise, dass ein 56-jähriger Hausbewohner für die Tragödie in Leverkusen verantwortlich ist. Die Zahl der Todesopfer stieg inzwischen auf acht, die Feuerwehr hat den Einsatz mittlerweile beendet.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b33cf476f599241500ff1c8/dd96f89897478fa67923dc42b399e219/ci23x11-w200/dpa-com-261230-936-183836-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Beziehungstat im Fokus"
+    },
+    {
+      "title": "Reisebus stürzt 50 Meter in die Tiefe – 23 Menschen sterben",
+      "url": "https://www.welt.de/vermischtes/video6b362ccbb4dce2e65c89e086/unglueck-in-der-tuerkei-reisebus-stuerzt-50-meter-in-die-tiefe-23-menschen-sterben.html",
+      "image_url": "https://images.welt.de/6b362ccbb4dce2e65c89e086/3d68f33add7b5b1faf7c08077f1dfd41/ci16x9-w200/dpa-com-261231-99-702686-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Unglück in der Türkei",
+      "author": "26 Sek"
+    },
+    {
+      "title": "Noch vor Silvester fliegen Raketen auf Passanten und Autos",
+      "url": "https://www.welt.de/vermischtes/video6b360db75a25007e0a37259d/berlin-noch-vor-silvester-fliegen-raketen-auf-passanten-und-autos.html",
+      "topic": "Berlin",
+      "author": "4 Min"
+    },
+    {
+      "title": "Haftbefehl gegen Bewohner wegen achtfachen Mordes erlassen",
+      "url": "https://www.welt.de/vermischtes/video6b360193a11b8fcd3184fefc/hauseinsturz-in-leverkusen-haftbefehl-gegen-bewohner-wegen-achtfachen-mordes-erlassen.html",
+      "image_url": "https://images.welt.de/6b360193a11b8fcd3184fefc/6d68f11f9ae623528edc069df6ad4b3b-master/ci16x9-w200/dpa-com-261230-936-183892-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hauseinsturz in Leverkusen",
+      "author": "25 Sek"
+    },
+    {
+      "title": "„Das erscheint auf den ersten Blick fast unglaublich“",
+      "url": "https://www.welt.de/vermischtes/video6b35310fc30273e51803ec2d/nach-hauseinsturz-in-leverkusen-mit-acht-toten-haftbefehl-gegen-56-jaehrigen-wegen-mordverdachts.html",
+      "image_url": "https://images.welt.de/6b35310fc30273e51803ec2d/b31024546eb32d16487f2ae71ec3ca80-master/ci16x9-w200/dpa-com-261230-936-183982-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hauseinsturz in Leverkusen",
+      "author": "6 Min"
+    },
+    {
+      "title": "„Man hat im Keller mindestens eine Gasflasche gefunden“",
+      "url": "https://www.welt.de/vermischtes/video6b34e714c30273e51803e3db/hauseinsturz-in-leverkusen-man-hat-im-keller-mindestens-eine-gasflasche-gefunden.html",
+      "image_url": "https://images.welt.de/6b34e714c30273e51803e3db/b019dca101c97917dca852c1d232807c/ci16x9-w200/dpa-com-261230-935-1838182-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hauseinsturz in Leverkusen",
+      "author": "5 Min"
+    },
+    {
+      "title": "„Doppelte Motivlage“ – 14-Jährige soll zu Amoktat an Schule in Mühlhausen angestiftet haben",
+      "teaser": "Ein 17-Jähriger verletzte bei einer Amoktat in Mühlhausen mehrere Menschen. Auch eine 14-Jährige ist im Visier der Ermittler. Sie soll sich mit dem Täter zuvor ausgetauscht und ihn angestiftet haben.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b352e185a25007e0a371bde/5a363f905288cdb42b7f67c6321186a1-master/ci23x11-w200/dpa-com-261227-935-1832046-jpg",
+      "image_title": "Polizisten vor der Schule in Mühlhausen",
+      "topic": "Thüringen"
+    },
+    {
+      "title": "Zwei Tonnen Feuerwerk – 18-Jähriger hortet 81.000 Böller im Keller eines Einfamilienhauses",
+      "teaser": "Die Polizei hat in NRW einen 18-Jährigen vorläufig festgenommen, der in seinem Keller ein Feuerwerkslager eingerichtet hatte. Darin befanden sich auch tausende verbotene pyrotechnische Gegenstände.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-zwei-tonnen-feuerwerk-18-jaehriger-hortet-81-000-boeller-im-keller-von-einfamilienhaus.html",
+      "image_url": "https://images.welt.de/6b351b735a25007e0a371a4c/f71b80195081414bdeca186f938b4406/ci23x11-w200/dpa-com-261212-935-1803281-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester",
+      "author": "Katja Mitic"
+    },
+    {
+      "title": "„Jeder Räumungsversuch hat seinen Preis“ – Linksextremisten drohen mit Gewalt an Silvester",
+      "teaser": "Zwei Demonstrationen sind im Umfeld der Rigaer Straße geplant, im Internet kursieren militante Aufrufe auch aus dem propalästinensischen Umfeld. Die Berliner Polizei bereitet sich auf mögliche Konfrontationen vor, sieht bislang aber kaum bundesweite Mobilisierung.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b34eee405caf6f0d9125c58/a58e25fd9a2ba48228d2d9dfeec30438/ci23x11-w200/dpa-com-261230-935-1838290-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "„Rigaer 94“"
+    },
+    {
+      "title": "Feuerwerkskörper fliegen aus Fenster – Sieben Verletzte bei Brand in Mehrfamilienhaus",
+      "teaser": "In Langenhagen bei Hannover hört die Feuerwehr bei einem Brandeinsatz mehrere Explosionen. Die Polizei prüft, ob Feuerwerkskörper das Feuer ausgelöst haben. Das Gebäude ist vorerst unbewohnbar.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b34e42605caf6f0d9125ab1/dc7cc47e239c6ce3c18c058de6c81374/ci23x11-w200/dpa-com-261229-936-183796-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Langenhagen"
+    },
+    {
+      "title": "Wochenlang sprach Lars, 8, kein Wort – dann kam Polizeibär Toni",
+      "teaser": "Nach einer schweren Gehirnentzündung lag Lars im künstlichen Koma und verlor seine Sprache. Als zwei Bundespolizisten mit ihrem Maskottchen die Kinderklinik besuchten, geschah das Wunder.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b34dbe85a25007e0a371248/e13e5acfba07580f60eee9b8d88d4f53-master/ci23x11-w200/dpa-com-261230-936-183889-jpg",
+      "image_title": "Der erkrankte Lars bekommt Besuch von einem Bundespolizisten und seinem als Polizeibär Toni verkleidetem Kollegen",
+      "topic": "Schwere Gehirnentzündung"
+    },
+    {
+      "title": "Berliner Polizei schießt auf Bewaffneten – Mann stirbt in Krankenhaus",
+      "teaser": "Bei einem Einsatz zur Unterstützung des sozialpsychiatrischen Dienstes soll ein Mann mit einer Stichwaffe auf Polizisten zugegangen sein. Die Beamten schossen mehrfach, der Mann erlag später seinen Verletzungen.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b34bc6205caf6f0d912562f/ec1c265f8d33adc768b52f558be68c6b/ci23x11-w200/dpa-com-261228-935-1834332-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mordkommission ermittelt"
+    },
+    {
+      "title": "Wahlkreisbüro des Linken-Abgeordneten Ferat Koçak mit „Nazi“-Schriftzug beschmiert",
+      "teaser": "Ein „Nazi“-Schriftzug wurde auf das Wahlkreisbüro des Linken-Abgeordneten Ferat Koçak in Neukölln geschmiert. Der Staatsschutz des Berliner Landeskriminalamts übernimmt die Ermittlungen.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b33de005a25007e0a370507/eee638ed4c2e3711564a25ab5b5547f2-master/ci23x11-w200/dpa-com-261229-935-1836699-jpg",
+      "image_title": "Ferat Koçak spricht im Bundestag",
+      "topic": "Berlin-Neukölln"
+    },
+    {
+      "title": "Nach Hausexplosion in Jülich – Fünf Tage später bergen Einsatzkräfte eine Leiche aus dem Keller",
+      "teaser": "In Jülich bergen Einsatzkräfte fünf Tage nach einer Explosion eine Leiche aus dem Keller. Die Identität steht noch nicht fest. Ein DNA-Abgleich soll Klarheit schaffen, ob es sich um den vermissten Sohn der Familie handelt.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b33b58da11b8fcd3184daaf/3ef2c5a80764b6d8bdf4fad63c408aa7-master/ci23x11-w200/dpa-com-261227-936-182717-jpg",
+      "image_title": "Einsatzkräfte arbeiten am zerstörten Haus. In Jülich bei Aachen hat an Heiligabend eine heftige Explosion ein Einfamilienhaus zerstört",
+      "topic": "Vermisster 18-Jähriger"
+    },
+    {
+      "title": "Verdacht auf Misshandlungen von Patienten – Krankenhaus stellt 17 Mitarbeiter frei",
+      "teaser": "Im Fachklinikum Bernburg wurden mehr als 30 mutmaßliche Übergriffe auf psychisch kranke Patienten bekannt. Das Krankenhaus suspendierte 17 Mitarbeiter.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b339986a11b8fcd3184d70e/483f7a8586b845477494525117bcec79-master/ci23x11-w200/dpa-com-20090101-251002-935-869642-jpg",
+      "image_title": "Die Salus Klinik Bernburg",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "„Die politische Lage im Land ist unterirdisch“, sagt Fabian Köster",
+      "teaser": "Für Fabian Köster gehören Anfeindungen zum Berufsalltag. Nach Gesprächen mit AfD-Politikern erhalte er sogar Morddrohungen. Der „Heute-Show“-Reporter spricht über die Grenzen politischer Satire.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b33966aa4f50cb842f6beff/c820ad786c36c74869941b5ae98d772f-master/ci23x11-w200/dpa-com-261015-935-1678141-jpg",
+      "image_title": "Fabian Köster der ZDF-„heute-show“",
+      "topic": "ZDF-„Heute-Show“"
+    },
+    {
+      "title": "Zwei Tage vor Silvester – 14-Jähriger verliert bei Böllerunfall Teile seiner Hand",
+      "teaser": "Zwei Kinder wurden durch Böller bereits schwer verletzt. Ein 14-Jähriger verlor Teile seiner Hand. Eine Mehrheit der Deutschen spricht sich laut einer Umfrage für ein Verbot von privatem Feuerwerk zu Silvester aus.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b338e6e5d6457bfe9640cc6/0cac3fc51930258c06d15e95f1ee2479-master/ci23x11-w200/dpa-com-261223-935-1827308-jpg",
+      "image_title": "Allein in Berlin erwartet die Charité 60 Verletzte durch Böller (Archivbild)",
+      "topic": "Schleswig-Holstein"
+    },
+    {
+      "title": "Vater lehnt Vollzeitstelle ab, weil „Jobcenter sonst Miete nicht mehr übernimmt“ – Abschiebung droht",
+      "teaser": "Eine Familie aus Rumänien lebt seit mehr als fünf Jahren in Deutschland hauptsächlich von Sozialleistungen. Nun droht ihr die Abschiebung. Die Familie ging gerichtlich gegen die Entscheidung vor – und verlor.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b336a555a25007e0a36f60f/3b4d028e4a9da5f407f67851baa315b4-master/ci23x11-w200/45346819-jpg",
+      "image_title": "Die Familie aus Rumänien wollte die Arbeitnehmerfreizügigkeit weiterhin nutzen, um Sozialleistungen zu erhalten (Archivbild)",
+      "topic": "Sozialleistungsbetrug"
+    },
+    {
+      "title": "„Wir sind häufig nicht mehr in der Lage, die Hände zu retten, sondern können nur noch amputieren“",
+      "teaser": "Wenn ein Böller in der Hand explodiert, kommt sie ins Spiel: Chirurgin Leila Harhaus-Wähner versorgt Menschen mit schweren Verletzungen. Besonders besorgniserregend ist, dass darunter immer mehr Kinder sind.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b336079a11b8fcd3184cfa4/62a6743c21178cb28623d475e2633a6c-master/ci23x11-w200/dpa-com-261229-935-1835413-jpg",
+      "image_title": "Fatal, wenn ein Böller in der Hand explodiert",
+      "topic": "Böllerverletzungen"
+    },
+    {
+      "title": "Fast 16.000 Angehörige wollten nachkommen – Bundesregierung erteilt 81 Migranten Härtefall-Visa",
+      "teaser": "Der reguläre Familiennachzug für subsidiär Schutzberechtigte ist seit Juli 2025 ausgesetzt. Bis Anfang Dezember erhielten 81 Angehörige ein Härtefall-Visum – bei rund 5800 Härtefallanzeigen.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b334db948a23b6fed35b686/e4597580259fd3c37b0ae197751a750a-master/ci23x11-w200/528827990-jpg",
+      "image_title": "Muslimische Familie unterwegs in der Karl-Marx-Allee",
+      "topic": "Linke spricht von „Verhöhnung“"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen – Polizei veröffentlicht Details zu zwei Toten",
+      "teaser": "Mehr als 200 Rettungskräfte tragen in Leverkusen Trümmer Schicht für Schicht ab. Sechs Personen werden noch vermisst, die beiden Leichen wurden identifiziert.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b334cb25a25007e0a36f392/47c2eec5b85ab8f75afbc1cde5b4f732/ci23x11-w200/dpa-com-261229-936-183408-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Explosion in NRW"
+    },
+    {
+      "title": "Harry-Potter-Serie bricht Zuschauerrekord",
+      "teaser": "Mit rund 46,8 Millionen Zuschauern an den ersten drei Tagen überholt die HBO-Serie einen Rekord aus dem Jahr 2022. Die Fernsehserie über den Zauberer Harry Potter startete an Weihnachten.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b32e5fda11b8fcd3184cb9b/7d9a7b0b2f17f34f62f42c04222a8db5/ci23x11-w200/639450859-jpg",
+      "image_title": "Ron, Harry und Hermine in der neuen Serie",
+      "topic": "HBO-Fernsehserie"
+    },
+    {
+      "title": "„Grausamkeit, Lügen und Ungerechtigkeit“ – Inhaftierter Deutscher und Mitgefangene bitten um Hilfe",
+      "teaser": "Der deutsche Dokumentarfilmer Bastian Brüsecke und der Stuttgarter Helfer Serkan Eren sitzen im Iran in Haft. Gemeinsam mit einem britischen Ehepaar bitten sie aus dem Evin-Gefängnis um Hilfe.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b32b11f2fe7910fa798183a/2f4ffa8478c3c277067fd26b02fb6a1d-master/ci23x11-w200/429559156-jpg",
+      "image_title": "Bundespräsident Frank-Walter Steinmeier verleiht Serkan Eren 2023 den Verdienstorden zum Tag der Deutschen Einheit",
+      "topic": "Brief aus dem iranischen Gefängnis"
+    },
+    {
+      "title": "Gericht verurteilt Polizisten nach Faustschlägen gegen propalästinensische Demonstrantin",
+      "teaser": "Ein Polizist schlug einer propalästinensischen Demonstrantin zweimal ins Gesicht und verletzte sie schwer. Das Amtsgericht Tiergarten verhängte sechs Monate Haft auf Bewährung.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b32a2795a25007e0a36ee14/7162b2c3c94dad5aabca1e5a5c4fa8f1-master/ci23x11-w200/dpa-com-261228-935-1834555-jpg",
+      "image_title": "„Amtsgericht Tiergarten“ steht auf dem Schild am Eingang zum Gerichtsgebäude in der Berliner Turmstraße",
+      "topic": "„Sicherung durchgebrannt“"
+    },
+    {
+      "title": "Weihnachtsfeier läuft „deutlich aus dem Ruder“ – Bürgermeister will komplette Feuerwehr auflösen",
+      "teaser": "Bürgermeister Markus Wendel stellt die Feuerwehrabteilung Bad Teinach außer Dienst und plant ihre Auflösung zum Frühjahr 2027. Die Feuerwehr widerspricht seiner Darstellung einer Weihnachtsfeier.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b3266895a25007e0a36e88e/575a2268a7af4d26c05e18929cf94d32/ci23x11-w200/dpa-com-261227-935-1832106-jpg",
+      "image_title": "An einem Feuerwehrfahrzeug leuchten unter dem Schriftzug „Feuerwehr“ zwei Blaulichter (Symbolbild)",
+      "topic": "Bad Teinach"
+    },
+    {
+      "title": "Zwei Tote nach Hauseinsturz in Leverkusen – Suche nach Vermissten dauert an – Katze gerettet",
+      "teaser": "Auch in der Nacht suchen Retter in den Trümmern eines eingestürzten Mehrfamilienhauses in Leverkusen nach Überlebenden. Der Auslöser der Tragödie bleibt weiterhin unklar.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b31ed1b5a25007e0a36db7d/51ba961f3b2c6022109ad2103a24cc52/ci23x11-w200/dpa-com-261228-936-183352-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "NRW"
+    },
+    {
+      "title": "„Was will man erwarten, wenn der Verteidigungsminister die Nationalhymne auf der Straße singt?“",
+      "teaser": "Nach Ulrich Siegmunds Wahl zum Ministerpräsidenten von Sachsen-Anhalt bezeichnet Harald Schmidt die Reaktionen als „Comedy am Anschlag“. Die Proteste im Landtag vergleicht er mit dem Verhalten von Fußball-Hooligans.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b3251155a25007e0a36e5d5/487f8cea6cbbf9d3d289deee14ee095f-master/ci23x11-w200/dpa-com-261003-935-1651779-jpg",
+      "image_title": "„Sie können natürlich sagen, Putin plant dies, Trump plant das, aber sich damit zu belasten, ist komplett sinnlos“, sagt Schmidt",
+      "topic": "Harald Schmidt"
+    },
+    {
+      "title": "Explosion in Jülich – LKA-Entschärfer identifiziert Substanz als „zündfähiges Selbstlaborat“",
+      "teaser": "Nach der Explosion eines Hauses an Heiligabend wird bei der Suche nach dem vermissten 18-Jährigen ein verdächtiges Gefäß gefunden. Es enthält laut Polizei eine selbst hergestellte Substanz.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b325454c4219ced89dc7b6a/4042b2f1efad3f38b90a5d7fcc333cd1-master/ci23x11-w200/dpa-com-261227-936-182675-jpg",
+      "image_title": "Ein Bagger trägt weitere Teile des Hauses in Jülich ab",
+      "topic": "18-Jähriger wird vermisst"
+    },
+    {
+      "title": "Er heißt Max und sieht ein wenig aus wie ein Bär – Papst Leo bekommt tierischen Mitbewohner",
+      "teaser": "Ein Chow-Chow-Welpe sorgt im Apostolischen Palast für Begeisterung. Der Hund gehört den Ordensschwestern, die sich um den päpstlichen Haushalt kümmern. Allerdings gibt es da noch eine Regel aus dem Jahr 1976.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b324a355a25007e0a36e50e/a1bbc3768eb84be1bd3de12665103576-master/ci23x11-w200/dpa-com-261227-99-675315-jpg",
+      "image_title": "Papst Leo XIV. während des „Angelus“-Gebets",
+      "topic": "Apostolischer Palast"
+    },
+    {
+      "title": "Mann bei Messerangriff verletzt – drei Täter auf der Flucht",
+      "teaser": "Ein Streit in Hamburg endet mit einem Messerangriff. Ein Mann erleidet Stichverletzungen am Oberkörper. Drei Täter sind auf der Flucht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b3207c0a11b8fcd3184b5e1/7f5af35193443975979b56c9c82ac728/ci23x11-w200/dpa-com-261227-935-1832024-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hamburg"
+    },
+    {
+      "title": "„Kontaktabbrüche durch erwachsene Kinder haben meistens zwei Gründe“",
+      "teaser": "Wenn sich erwachsene Kinder distanzieren, versetzt das Eltern einen Schock. Dann folgen oft Wut und Verzweiflung. „Warum?“, fragen sich verlassene Eltern. Die Therapeutin Claudia Haarmann hilft Betroffenen – und erklärt, was geschehen muss für eine Annäherung.",
+      "url": "https://www.welt.de/vermischtes/plus253967382/Eltern-Kontaktabbrueche-durch-erwachsene-Kinder-haben-meistens-zwei-Gruende.html",
+      "image_url": "https://images.welt.de/670e5e9ab3637d7cb5b6c2f2/3762b50a0af55595518f370abd3e742b/ci23x11-w200/gettyimages-1147338066",
+      "image_title": "Teenage girl sitting in armchair looking away Getty ImagesGetty Images",
+      "topic": "Therapeutin",
+      "author": "Katja Mitic"
+    },
+    {
+      "title": "„Der richtige Mann für mich war anders, als ich ihn mir vorgestellt habe“",
+      "teaser": "Fünf Frauen sprechen über Männer und die Liebe. Vier sind unglücklich und fragen sich: Sind wir denn alle beziehungsunfähig oder gibt es nur schlechte Männer? Nur eine von ihnen ist zufrieden. Sie verrät, wie ein Experiment sie zum Glück führte.",
+      "url": "https://www.welt.de/vermischtes/plus244695796/Liebe-Der-richtige-Mann-fuer-mich-war-anders-als-ich-ihn-mir-vorgestellt-habe.html",
+      "image_url": "https://images.welt.de/6572e5da10543414746338d3/b914afa52a55a2677e1a2626aadf78f6/ci23x11-w200/gettyimages-1090688374",
+      "image_title": "Unsere Autorin spricht mit fünf Frauen über die Frage: „Warum ist es so schwierig, einen guten Mann zu finden?“",
+      "topic": "Suche nach der Liebe",
+      "author": "Elke Naters"
+    },
+    {
+      "title": "„Wir funktionieren nur noch miteinander, aber ein Paar sind wir nicht mehr“",
+      "teaser": "Viele Paare stecken zwischen Job und Kindern im Alltag fest und spüren kaum noch Leidenschaft füreinander. Dann heißt es oft: „Unsere Beziehung ist so funktional geworden.“ Doch es gibt einen Trick, sich aus dieser Situation zu befreien.",
+      "url": "https://www.welt.de/vermischtes/plus254624592/wir-funktionieren-nur-noch-miteinander-aber-ein-paar-sind-wir-nicht-mehr.html",
+      "image_url": "https://images.welt.de/674050525873023c9e7a7c36/3acf4ce62b9b77fda6bb392a64757567-master/ci23x11-w200/mid-adult-couple-watching-tv-in-living-room",
+      "image_title": "Relaxed couple sitting on sofa in living room. Girlfriend and boyfriend are watching TV at home. They are spending leisure time together. Getty ImagesGetty Images",
+      "topic": "Liebe und Partnerschaft",
+      "author": "Elke Naters"
+    },
+    {
+      "title": "„Je länger jemand mit unerkanntem Autismus lebt, umso höher ist die Gefahr von Depressionen“",
+      "teaser": "Bei Mädchen wird Autismus oft nicht diagnostiziert, dabei gibt es bereits früh Hinweise. Die Folge können Erkrankungen wie Angststörungen und Burn-out sein. Eine Psychologin klärt über die Anzeichen auf.",
+      "url": "https://www.welt.de/vermischtes/plus254681444/Je-laenger-jemand-mit-unerkanntem-Autismus-lebt-umso-hoeher-ist-die-Gefahr-von-Depressionen.html",
+      "image_url": "https://images.welt.de/67462a7c64c51072bc21b90b/37b5fc1c949b2f7c880428d2f037fbc4-master/ci23x11-w200/depressed-woman-lying-on-the-bed-at-home",
+      "image_title": "Depressed woman lying on the bed at home.",
+      "topic": "Besonderheiten bei Mädchen",
+      "author": "Jette Moche"
+    },
+    {
+      "title": "Salz - Zwischen Handwerk und Hightech",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6b34ac0e90300480bed20c6f/genuss-welten-salz-zwischen-handwerk-und-hightech.html",
+      "image_url": "https://images.welt.de/6b34ac0e90300480bed20c6f/f5edb27c76c39c1bc004029e791f52b9-master/ci16x9-w200/id-genuss-welten-salz-zwischen-handwerk-und-hightech-1920x1080-welt-01511-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Genuss-Welten",
+      "author": "50 Min"
+    },
+    {
+      "title": "Senf - Scharf. Deftig. Edel",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6b34ac0b90300480bed20c6b/genuss-welten-senf-scharf-deftig-edel.html",
+      "image_url": "https://images.welt.de/6b34ac0b90300480bed20c6b/4640e679d25f673cce4c1def9f0fe3c4-master/ci16x9-w200/id-genusswelten-senf-1920x1080-welt-1-1-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Genuss-Welten",
+      "author": "50 Min"
+    },
+    {
+      "title": "Ins Schwarze - Präzision mit ruhiger Hand",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6b320922a11b8fcd3184b62f/reportage-ins-schwarze-praezision-mit-ruhiger-hand.html",
+      "image_url": "https://images.welt.de/6b320922a11b8fcd3184b62f/d184dd3eba59e4aba246dd979d9e55ba-master/ci16x9-w200/id-ins-schwarze-praezision-mit-ruhiger-hand-1920x1080-welt-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Reportage",
+      "author": "49 Min"
+    },
+    {
+      "title": "Vantara: Sein Herz für Tiere",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6ae6e3f16e120e3593a8a9b5/reportage-vantara-sein-herz-fuer-tiere.html",
+      "image_url": "https://images.welt.de/6ae6e3f16e120e3593a8a9b5/76a7c9bbb23ecce4083aa6f60dbe650b-master/ci16x9-w200/vantara-1920x1080-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Reportage",
+      "author": "42 Min"
+    },
+    {
+      "title": "Genuss-Welten: Tomaten — Vom Feld in die Fabrik",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6ab36b13274d1bab27b61a37/reportage-genuss-welten-tomaten-vom-feld-in-die-fabrik.html",
+      "image_url": "https://images.welt.de/6ab36b13274d1bab27b61a37/a2d4aac89ad6f96ee6acf9b81e126843-master/ci16x9-w200/mediathek-tomaten-hera-ketchup-fabrik-welt-food-2-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Reportage",
+      "author": "48 Min"
+    },
+    {
+      "title": "Blackout - Wenn es in Deutschland dunkel wird",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6ac33d1795c283447e8626f0/gesellschaft-blackout-wenn-es-in-deutschland-dunkel-wird.html",
+      "image_url": "https://images.welt.de/6ac33d1795c283447e8626f0/fe5a0c2811bfd3cdc0a126ed155a207b-master/ci16x9-w200/00000-blackout-wenn-es-in-deutschland-dunkel-wird-1920x1080-welt-00000-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Gesellschaft",
+      "author": "45 Min"
+    },
+    {
+      "title": "Wasser - Lebensquelle und Luxus",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung6aaa30a7a3450cf42e453766/genuss-welten-wasser-lebensquelle-und-luxus.html",
+      "image_url": "https://images.welt.de/6aaa30a7a3450cf42e453766/78ce60cac840f3d58935be1c8fd968e7-master/ci16x9-w200/00001-der-welt-des-wassers-lebensquelle-und-genuss-1920x1080-welt-00001-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Genuss-Welten",
+      "author": "48 Min"
+    },
+    {
+      "title": "Frauen in Russlands Gefängnissen",
+      "url": "https://www.welt.de/mediathek/reportage/crime/sendung256263008/video-frauen-in-russlands-gefaengnissen.html",
+      "image_url": "https://images.welt.de/68506f609057b30c1b89c769/7ef8f6a9dd0d7b5bb45eec2199fceb16-master/ci16x9-w200/21000-frauen-in-russlands-gefaengnissen-1920x1080-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Video",
+      "author": "60 Min"
+    },
+    {
+      "title": "Salami, Wiener & Co - Die Wurstmacher",
+      "url": "https://www.welt.de/mediathek/reportage/gesellschaft/sendung256268278/video-salami-wiener-co-die-wurstmacher.html",
+      "image_url": "https://images.welt.de/685197c55cc1ca15643dfffb/eae64bc0b1567b11adc0c52e9db49956-master/ci16x9-w200/00000-salami-wiener-co-die-wurstmacher-1920x1080-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Video",
+      "author": "41 Min"
+    },
+    {
+      "title": "„Eine stilistische Kapitulation“ – und eine Machtdemonstration",
+      "url": "https://www.welt.de/iconist/mode/article6b36286db4dce2e65c89e007/kim-jong-uns-tochter-auf-der-skipiste-eine-stilistische-kapitulation-und-eine-machtdemonstration.html",
+      "topic": "Kim Jong-uns Tochter auf Skipiste"
+    },
+    {
+      "title": "Silvester allein zu Hause ist die beste Idee",
+      "url": "https://www.welt.de/iconist/gesellschaft/article6954f25037152b5219a6f255/silvester-allein-zu-hause-feiern-warum-das-die-beste-idee-ist.html",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "„Meine Frau ist mein Ein und Alles. Und ich betrüge sie seit Jahren“",
+      "url": "https://www.welt.de/iconist/partnerschaft/plus6a8eb37c0030825e3e9cca71/doppelleben-in-der-ehe-meine-frau-ist-mein-ein-und-alles-und-ich-betruege-sie-seit-jahren.html",
+      "topic": "Doppelleben"
+    },
+    {
+      "title": "Fische können alten Liebeskummer überwinden, Steinböcken winkt ein Flirt",
+      "url": "https://www.welt.de/iconist/service/plus6b2be1cbe9cfd9da2668f3e6/monatshoroskop-januar-loewen-winkt-ein-liebesabenteuer-schuetzen-sollten-auf-distanz-gehen.html",
+      "topic": "Monatshoroskop Januar"
+    },
+    {
+      "title": "„Unser Zeitempfinden hängt auch an Erinnerungen. Neues hinterlässt mehr Spuren als Routine“",
+      "url": "https://www.welt.de/iconist/gesellschaft/plus6b323e7cd4ca574e749cc0c5/zeitmanagement-fuenf-wochen-lang-setzte-ich-grenzen-und-war-selbst-ueberrascht.html",
+      "topic": "Was ist Zeit?"
+    },
+    {
+      "title": "Warum auch erfolgreiche Männer heute oft am Projekt „Freundin finden“ scheitern",
+      "url": "https://www.welt.de/iconist/partnerschaft/plus6ab52a28b2d23610d25caee8/partnersuche-warum-auch-erfolgreiche-maenner-so-oft-am-projekt-freundin-finden-scheitern.html",
+      "topic": "Partnersuche"
+    },
+    {
+      "title": "„Man darf Tyrannen nicht nachgeben“",
+      "url": "https://www.welt.de/iconist/gesellschaft/article6b2ab5925a25007e0a368169/gregs-tagebuch-autor-jeff-kinney-man-darf-tyrannen-nicht-nachgeben.html",
+      "topic": "„Gregs Tagebuch“-Autor Jeff Kinney"
+    },
+    {
+      "title": "„Ich dachte: ‚Jetzt werde ich sterben‘. Das war mir scheißegal“",
+      "url": "https://www.welt.de/iconist/gesellschaft/plus6b32729ea11b8fcd3184c342/ich-dachte-jetzt-werde-ich-sterben-das-war-mir-scheissegal.html",
+      "topic": "Traumatisierte Soldaten"
+    },
+    {
+      "title": "Drei kleine Köstlichkeiten, die dem Champagner die Show stehlen",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/article6b33986aa11b8fcd3184d6de/fingerfood-fuer-silvester-drei-raffinierte-snacks-die-dem-champagner-die-show-stehlen.html",
+      "topic": "Fingerfood für Silvester"
+    },
+    {
+      "title": "„Schlafmangel über Jahre hinweg ist eine Katastrophe. Für praktisch alle Körpersysteme“",
+      "url": "https://www.welt.de/iconist/fitness/plus6a7c52e0ce20c44e1d3aa3c7/wechseljahre-viele-frauen-denken-das-ist-bestimmt-der-stress-was-wirklich-dahintersteckt.html",
+      "topic": "(Peri-)Menopause"
+    },
+    {
+      "title": "Fünf gute Gründe, Champagner nicht pur zu trinken",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/article6b292a3bf553008fdbbe03de/champagner-zu-silvester-fuenf-cocktail-rezepte-von-barkeepern-die-ueberraschen.html",
+      "topic": "Silvester-Cocktails"
+    },
+    {
+      "title": "„Wollen Sie etwa die ‚Alle drei Wochen habe ich vielleicht Zeit für dich’-Frau sein?“",
+      "url": "https://www.welt.de/iconist/partnerschaft/plus6b326262d4ca574e749cc4fc/dating-bei-mir-hat-sich-noch-kein-kribbeln-eingestellt-lohnt-sich-ein-weiteres-treffen.html",
+      "topic": "Hingehalten"
+    },
+    {
+      "title": "Mehr als 50 Hochzeitsgäste gehen aufeinander los – Polizei löst Feier auf",
+      "url": "https://www.welt.de/vermischtes/article6b3205f536c3626592f87bd8/gelsenkirchen-mehr-als-50-hochzeitsgaeste-gehen-aufeinander-los-polizei-loest-feier-auf.html",
+      "topic": "Gelsenkirchen"
+    },
+    {
+      "title": "Wäscheständer, Küchenlappen, Stulle – Amerikaner entdecken deutsches Alltagsgut",
+      "url": "https://www.welt.de/iconist/trends/article6b21540d04944194581be447/tiktok-trend-open-sandwich-statt-stulle-wie-deutsche-alltagsgewohnheiten-in-den-usa-gross-werden.html",
+      "topic": "„Open Sandwich“"
+    },
+    {
+      "title": "Ich habe angefangen, ganz bewusst nach Beweisen zu suchen, dass mein Mann mich liebt",
+      "url": "https://www.welt.de/iconist/partnerschaft/plus6b2cfc915a25007e0a36a37e/red-flags-und-bindungstypen-koennen-wir-unsere-beziehung-zerdenken.html",
+      "topic": "Partnerschaft"
+    },
+    {
+      "title": "Jungfrauen haben in der letzten Jahreswoche Erfolgssterne gebucht. Widder, ehrlich sein!",
+      "url": "https://www.welt.de/iconist/service/article6b291e20369371d2290f042d/horoskop-28-dezember-bis-3-januar-jungfrauen-winkt-beruflicher-erfolg-fische-erleben-romantik.html",
+      "topic": "Horoskop"
+    },
+    {
+      "title": "„Schade, dass wir bei so vielen Dingen erst einmal überlegen, ob man sie überhaupt noch sagen darf“",
+      "url": "https://www.welt.de/vermischtes/article6b315acfa11b8fcd3184ae88/laura-osswald-schade-dass-wir-bei-vielen-dingen-erst-einmal-ueberlegen-ob-man-sie-noch-sagen-darf.html",
+      "topic": "Schauspielerin Laura Osswald"
+    },
+    {
+      "title": "ARD stellt drei Fernsehsender ein – diese Änderungen kommen ab Januar 2027 auf Zuschauer zu",
+      "url": "https://www.welt.de/vermischtes/article6b315789986b620c933eb7b7/oeffentlich-rechtliches-tv-ard-stellt-drei-fernsehsender-ein-diese-aenderungen-kommen-ab-januar-2027-auf-zuschauer-zu.html",
+      "topic": "Öffentlich-rechtliches TV"
+    },
+    {
+      "title": "Nach Partynacht bei fremder Seniorin gelandet – 20-Jähriger schläft auf Couch ein",
+      "url": "https://www.welt.de/vermischtes/article6b31593c5a25007e0a36d5ed/sachsen-nach-partynacht-bei-fremder-seniorin-gelandet-20-jaehriger-schlaeft-auf-couch-ein.html",
+      "topic": "Sachsen"
+    },
+    {
+      "title": "„Meine Gesundheit ist für mich im Moment nicht das Wichtigste“ – Johann Lafer über Geldsorgen",
+      "url": "https://www.welt.de/vermischtes/article6b313a0ca11b8fcd3184aca6/johann-lafer-ueber-krebs-und-geldsorgen-meine-gesundheit-ist-fuer-mich-im-moment-nicht-das-wichtigste.html",
+      "topic": "Trotz Krebserkrankung"
+    },
+    {
+      "title": "„Ich habe nur noch wenige Asse im Ärmel“ – Patrice Aminati berichtet von neuen Krebsmetastasen",
+      "url": "https://www.welt.de/vermischtes/article6b311b9ca11b8fcd3184aaaa/lunge-gehirn-herz-ich-habe-nur-noch-wenige-asse-im-aermel-patrice-aminati-berichtet-von-neuen-krebsmetastasen.html",
+      "topic": "Lunge, Gehirn, Herz"
+    },
+    {
+      "title": "„Für amerikanische Tech-Unternehmen gehört die EU zu den feindseligsten Orten“, sagt Michael Moritz",
+      "url": "https://www.welt.de/vermischtes/article6b30e76ca11b8fcd3184a644/podcast-md-meets-fuer-amerikanische-tech-unternehmen-gehoert-die-eu-zu-den-feindseligsten-orten-sagt-michael-moritz.html",
+      "topic": "Podcast „MD MEETS“"
+    },
+    {
+      "title": "Hausexplosion vermutlich durch Sprengstoff ausgelöst – Nur noch wenig Hoffnung für 18-Jährigen",
+      "url": "https://www.welt.de/vermischtes/article6b30f1ea74e1f287882e8fd5/juelich-nrw-hausexplosion-vermutlich-durch-sprengstoff-ausgeloest-wenig-hoffnung-fuer-18-jaehrigen.html",
+      "topic": "Jülich (NRW)"
+    },
+    {
+      "title": "„Wir sind beide Workaholics – gerade an Wochenenden“",
+      "url": "https://www.welt.de/iconist/gesellschaft/article6b2baafd5a25007e0a368f53/ehrlich-brothers-wir-sind-beide-workaholics.html",
+      "topic": "Ehrlich Brothers"
+    },
+    {
+      "title": "„Ich will keinen spießigen Luxus“ – zu Gast beim Diesel-Gründer",
+      "url": "https://www.welt.de/iconist/mode/article6b2ced59dd3738c3fa8d1940/diesel-gruender-renzo-rosso-ich-will-nicht-das-perfekte-hotel-bauen-sondern-eine-familie.html",
+      "topic": "Diesel-Gründer Renzo Rosso"
+    },
+    {
+      "title": "Schüsse vor Dönerladen – ein Mann tot",
+      "url": "https://www.welt.de/vermischtes/article6b3028155a25007e0a36c5bc/dresden-schuesse-vor-doenerladen-ein-mann-tot.html",
+      "topic": "Dresden"
+    },
+    {
+      "title": "„Die Menge an Melanin ist irrelevant“ – J.K. Rowling verteidigt Schauspieler Essiedu gegen Rassismus",
+      "url": "https://www.welt.de/vermischtes/article6b301eaaa11b8fcd31849eea/harry-potter-serie-die-menge-an-melanin-ist-irrelevant-j-k-rowling-verteidigt-schauspieler-essiedu-gegen-rassismus.html",
+      "topic": "Harry-Potter-Serie"
+    },
+    {
+      "title": "Warteschlangen und bewachte Koffer – Störung an der Gepäckaufgabe sorgt am Flughafen für Chaos",
+      "url": "https://www.welt.de/vermischtes/article6b300a5da11b8fcd31849dbd/duesseldorf-warteschlangen-und-bewachte-koffer-stoerung-an-der-gepaeckaufgabe-sorgt-am-flughafen-fuer-chaos.html",
+      "topic": "Düsseldorf"
+    },
+    {
+      "title": "Dutzende Menschen sterben bei Massenpaniken während weihnachtlicher Essensausgabe",
+      "url": "https://www.welt.de/vermischtes/article6b2fed0763317b0431e5b1cd/nigeria-dutzende-menschen-sterben-bei-massenpaniken-waehrend-weihnachtlicher-essensausgabe.html",
+      "topic": "Nigeria"
+    },
+    {
+      "title": "Zwillingsbabys der Ex-Freundin aus Fenster geworfen – 48-Jähriger des Mordes beschuldigt",
+      "url": "https://www.welt.de/vermischtes/article6b2fe593a11b8fcd31849b5e/paris-zwillingsbabys-der-ex-freundin-aus-fenster-geworfen-48-jaehriger-des-mordes-beschuldigt.html",
+      "topic": "Paris"
+    },
+    {
+      "title": "Diese Hype-Serien gehen 2027 weiter",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b3623ce5a25007e0a37275d/diese-hype-serien-gehen-2027-weiter.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Tausende Tickets verkauft: Pergamonmuseum kehrt 2027 zurück",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b36051aa11b8fcd3184ff2d/tausende-tickets-verkauft-pergamonmuseum-kehrt-2027-zurueck.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Boxhagener Platz»: Schauspielerin Gudrun Ritter ist tot",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b351eb605caf6f0d91261a9/boxhagener-platz-schauspielerin-gudrun-ritter-ist-tot.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Dune 3» soll nach Wirbel um Dalai Lama in China starten",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b34c9a2a11b8fcd3184ea0c/dune-3-soll-nach-wirbel-um-dalai-lama-in-china-starten.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Die Leoniden feiern den Abschied von der Jugend",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b34bf8e5a25007e0a370f38/die-leoniden-feiern-den-abschied-von-der-jugend.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Filmförderchef: Kinos holen junge Menschen zurück",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b34b1ba5a25007e0a370dde/filmfoerderchef-kinos-holen-junge-menschen-zurueck.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wie der Kater in Verruf geriet",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b3491da5a25007e0a370c62/wie-der-kater-in-verruf-geriet.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Godmother of Punk»: Patti Smith wird 80",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b347bd2a11b8fcd3184e548/godmother-of-punk-patti-smith-wird-80.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "100 Jahre Günter Grass: Was seine Bücher so aktuell macht",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b3359e648a23b6fed35b71a/100-jahre-guenter-grass-was-seine-buecher-so-aktuell-macht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Neue Gesichter, letzte Folgen: Das bringt das TV-Jahr 2027",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b334d02a11b8fcd3184ce5a/neue-gesichter-letzte-folgen-das-bringt-das-tv-jahr-2027.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Linke: Konzertticket «muss kosten, was drauf steht»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b333ef35a25007e0a36f330/linke-konzertticket-muss-kosten-was-drauf-steht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Gauckeltasche» ist das erste «Literarische Wort des Jahres»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b3243b2c4219ced89dc7977/gauckeltasche-ist-das-erste-literarische-wort-des-jahres.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Fußballstar Mbappé: Romantisches Selfie mit Schauspielerin",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b321aae5a25007e0a36df12/fussballstar-mbappe-romantisches-selfie-mit-schauspielerin.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Rapper Kanye West zeigt Video von Hochzeit auf Instagram",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b3211c6d4ca574e749cbb28/rapper-kanye-west-zeigt-video-von-hochzeit-auf-instagram.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Aaron Taylor-Johnson zu Nacktszenen: «Das war alles ich»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b30bc8623612128b74065df/aaron-taylor-johnson-zu-nacktszenen-das-war-alles-ich.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Warum deutsche Ballett-Talente selten Profis werden",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b308e1ea11b8fcd3184a1eb/warum-deutsche-ballett-talente-selten-profis-werden.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Patrice Aminati: «Ich habe nur noch wenige Asse im Ärmel»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2fc84ea11b8fcd3184997d/patrice-aminati-ich-habe-nur-noch-wenige-asse-im-aermel.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2eab4e5a25007e0a36b544/jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Gottesdienst ohne Königin: Die Royals in der Kirche",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2e428aa11b8fcd3184897d/gottesdienst-ohne-koenigin-die-royals-in-der-kirche.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Britische Poplegende: Vor zehn Jahren starb George Michael",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2e2a29a11b8fcd318487d5/britische-poplegende-vor-zehn-jahren-starb-george-michael.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Die neue «Harry Potter»-Serie verzaubert mit viel Herz",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2e23225a25007e0a36ad25/die-neue-harry-potter-serie-verzaubert-mit-viel-herz.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Spanien boykottiert ESC 2027 in Bulgarien",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2bc23a5a25007e0a369297/spanien-boykottiert-esc-2027-in-bulgarien.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Timberlake: Schwor nach Festnahme dem Alkohol ab",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2bb2fee9cfd9da2668edbd/timberlake-schwor-nach-festnahme-dem-alkohol-ab.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Von Italowestern bis Justizdrama: Eastwood in zehn Filmen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2ba962756b1eb7ae8ac984/von-italowestern-bis-justizdrama-eastwood-in-zehn-filmen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Kochschule Schwarz» - Humor in dunklen Zeiten",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b782a213aa6468d047da5/kochschule-schwarz-humor-in-dunklen-zeiten.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "125. Geburtstag: Die Frau, die sich Marlene Dietrich nannte",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b72125a25007e0a3687c0/125-geburtstag-die-frau-die-sich-marlene-dietrich-nannte.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Au revoir! Wie aus ist es für Emily und Paris?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b607e5a25007e0a368675/au-revoir-wie-aus-ist-es-fuer-emily-und-paris.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Von Mittelerde bis Marvel: Ausblick auf das Kinojahr 2027",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b566a690a1123deaaab2b/von-mittelerde-bis-marvel-ausblick-auf-das-kinojahr-2027.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Was für ein Leben»: Hollywood trauert um Clint Eastwood",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b5052690a1123deaaab06/was-fuer-ein-leben-hollywood-trauert-um-clint-eastwood.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wie und wo die Royals Weihnachten verbringen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b485b690a1123deaaaac1/wie-und-wo-die-royals-weihnachten-verbringen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wo oder was ist Gott?",
+      "teaser": "Heino Falcke ist Professor für Astrophysik, christlicher Prediger und Experte für Wow-Effekte. Aktuell schreibt er wieder ein Buch, in dem er die Wunder des Weltalls erklärt und sie als Fingerzeige auf das Göttliche deutet – für Kinder. Kommt das an?",
+      "url": "https://www.welt.de/regionales/nrw/",
+      "image_url": "https://images.welt.de/6b228a4f2f70ce7336a2fe8b/ff51d38aa18adfd9b94918fa25658a53-master/ci23x11-w200/638317417-jpg",
+      "image_title": "Das All lädt zum Staunen ein – und zum Glauben an das große göttliche Geheimnis, meint Astrophysiker Heino Falcke (hier ein Foto des Carinanebels).",
+      "topic": "Astrophysik & Transzendenz",
+      "author": "Till-Reimer Stoldt"
+    },
+    {
+      "title": "Mutter und Tochter nach Syrien zurückgebracht – Pro Asyl fordert Rückholung",
+      "teaser": "Seit Mitte November saßen eine syrische Mutter und ihre vierjährige Tochter im Transitbereich des Münchner Flughafens fest. Die Behörden verweigerten ihnen die Einreise, auch vor Gericht scheiterten sie.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2f8e595a25007e0a36bc43/0eed1d74b3d9a55643a2280d7738e1af/ci23x11-w200/dpa-com-261226-935-1830231-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Nach Wochen im Transit"
+    },
+    {
+      "title": "Der große Irrtum über ein unabhängiges Leben",
+      "teaser": "Der Mensch überlebt nicht allein, doch der moderne Individualismus feiert die Unabhängigkeit. Journalistin Alev Doğan erklärt, wie man der Einsamkeit entkommt und warum gerade familiäre Verpflichtungen etwas Befreiendes haben können.",
+      "url": "https://www.welt.de/vermischtes/plus6b2675e18046f03a1d38d6a7/einsamkeit-der-kapitalismus-profitiert-von-der-einsamkeit-des-einzelnen-extrem.html",
+      "image_url": "https://images.welt.de/6b2675e18046f03a1d38d6a7/39dd562f18c31181cd53c5157852952b-master/ci23x11-w200/gettyimages-559572335-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Einsamkeit",
+      "author": "Dominik Lippe"
+    },
+    {
+      "title": "Mehrere Fahrzeuge brennen – Ex-Freund soll 19-Jährige angezündet haben",
+      "teaser": "Nach dem Brand mehrerer Fahrzeuge in Ottobrunn ermittelt die Mordkommission. Eine junge Frau und ein 36-jähriger Mann wurden mit schweren Brandverletzungen ins Krankenhaus gebracht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2bb1dd756b1eb7ae8aca99/c54091cbb50f27f98109318a1d2c4a0f-master/ci23x11-w200/dpa-com-261223-936-181780-jpg",
+      "image_title": "Ein Ermittler der Polizei fotografiert die ausgebrannten Fahrzeuge",
+      "topic": "Landkreis München"
+    },
+    {
+      "title": "Linksextremisten zündeten mutmaßlich Strommast an – Gericht erklärt Durchsuchungen für rechtswidrig",
+      "teaser": "Mutmaßliche Linksextremisten hatten im vergangenen Jahr einen Strommast in Brand gesetzt – 50.000 Kunden waren betroffen. Nun erklärt das Berliner Landgericht Durchsuchungen bei vier Verdächtigen für rechtswidrig.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b2a99e985328b2dcf4eb10d/ebff58bbd7991fe849a2c81442bff561-master/ci23x11-w200/546088802-jpg",
+      "image_title": "Ein Lautsprecherwagen der Polizei kurz nach dem Brandanschlag im vergangenen Jahr",
+      "topic": "Berlin"
+    },
+    {
+      "title": "Amoktat an Thüringer Schule – 17-Jähriger filmte offenbar Vorbereitungen auf der Toilette",
+      "teaser": "Der 17-jährige Tatverdächtige der Gewalttat von Mühlhausen sitzt in U-Haft. Nach bisherigen Erkenntnissen soll er die „Amoktat“ auf der Schultoilette vorbereitet und gefilmt haben. Auch von Mobbing im Vorfeld ist die Rede.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b2ac8746ebbbb00ce2a32f5/927de8e062a8bc3a782d2475d5d03c6b/ci23x11-w200/dpa-com-261221-935-1823737-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mühlhausen"
+    }
+  ]
+}

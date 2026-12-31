@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-12-31T11:58:43+00:00",
+  "url": "https://www.heise.de/newsticker/it/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+      "teaser": "Lernen Sie, wie Sie Anwendungen in Kubernetes mit ArgoCD deklarativ verwalten und automatisiert bereitstellen.",
+      "url": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html",
+      "image_title": "Orangefarbener Oktopus mit großen Augen und Kopf unter einer Glaskuppel im Wasser schwimmend, links ein gelber Kreis mit weißer Schrift: \"iX-Workshops\""
+    },
+    {
+      "title": "UpdateCyberangriff in FrankreichWebsite der Nationalversammlung gekapert",
+      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Grafik der französischen Flagge"
+    },
+    {
+      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+      "teaser": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
+      "image_title": "Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen."
+    },
+    {
+      "title": "OnePlus 15 wird zum FunklaborQualcomm-Modem funkt auch mit LoRa und DECT",
+      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem des OnePlus 15: Es funkt auch mit LoRa und DECT.",
+      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
+      "image_title": "Screenshot vom Vortrag auf dem 40C3"
+    },
+    {
+      "title": "HintergrundWarum Coding-Agenten allein die Entwicklung nicht beschleunigen",
+      "url": "https://www.heise.de/hintergrund/Warum-Coding-Agenten-allein-die-Entwicklung-nicht-beschleunigen-11569759.html",
+      "image_title": "Manchmal macht auch ein Arzt einen Termin"
+    },
+    {
+      "title": "RatgeberBackup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",
+      "url": "https://www.heise.de/ratgeber/Backup-to-the-Future-So-nutzen-Sie-Apples-Time-Capsule-trotz-macOS-27-11554037.html",
+      "image_title": "Time Capsule: Doch noch kein Alteisen"
+    },
+    {
+      "title": "HintergrundLeitplanken zur Einführung und Nutzung von Datenprodukten",
+      "url": "https://www.heise.de/hintergrund/Leitplanken-zur-Einfuehrung-und-Nutzung-von-Datenprodukten-11563028.html"
+    },
+    {
+      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+      "teaser": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+      "teaser": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
+      "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html",
+      "image_title": "Online-Workshop: Windows 10 und 11 im Unternehmen absichern"
+    },
+    {
+      "title": "UpdateCyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+      "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "image_title": "Ein stilisierter Bildschirm auf dem ein Fenster angibt \"Exploit successfull\"."
+    },
+    {
+      "title": "Hamburg: CCC-Kongress kämpft mit Zusatzkosten durch Messe-Umzug",
+      "teaser": "Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.",
+      "url": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html",
+      "image_title": "Große Dekorationen an Traversen auf dem Congress: Der Schriftzug \"40C3\" ist auf stilisierten Platinen angebracht."
+    },
+    {
+      "title": "iX-Workshop: Spurensicherung nach M365-Angriff ‒ Protokolle gezielt auswerten",
+      "teaser": "Lernen Sie, wie Sie mit Angriffen auf Ihre Microsoft-365-Umgebung richtig umgehen, digitale Spuren gezielt sichern und sich vor Angriffen schützen.",
+      "url": "https://www.heise.de/news/iX-Workshop-Spurensicherung-nach-M365-Angriff-Protokolle-gezielt-auswerten-11550495.html",
+      "image_title": "iX-Workshop M365 Forensik und Incident Response: Angriffe erkennen, eindämmen und forensisch untersuchen"
+    },
+    {
+      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+      "teaser": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
+      "image_title": "Das Symbol der Google-Gemini-App auf einem Smartphone."
+    },
+    {
+      "title": "secIT 2027: Das ist die neue Bühne von c’t und heise security",
+      "teaser": "Auf der Kongressmesse im März 2027 gibt es Vorträge aus den Redaktionen – von Security-KI bis Quantensicherheit.",
+      "url": "https://www.heise.de/news/secIT-2027-Das-ist-die-neue-Buehne-von-c-t-und-heise-security-11566306.html"
+    },
+    {
+      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
+      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
+      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+    },
+    {
+      "title": "Top 10: Bester KVM-Switch im Test – Tastatur und Monitor mit mehreren PCs teilen",
+      "teaser": "Maus, Tastatur und Monitor ohne Umstecken mit mehreren Computern verbinden: Wir zeigen die besten KVM-Switches.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "40C3: Privatsphäre ist kein Selbstzweck",
+      "teaser": "Wer nur Privatheit fordert, verhindert noch keinen Schaden, warnt Carmela Troncoso auf dem 40C3.",
+      "url": "https://www.heise.de/news/40C3-Privatsphaere-ist-kein-Selbstzweck-11573133.html",
+      "image_title": "Eine Folie aus der Präsentation von Carmela Troncoso, die davor warnt, dass Privatsphärenschutz bei Onlinewerbung die Nutzer selbst nicht schütze. Daneben ist Carmela Troncoso zu sehen."
+    },
+    {
+      "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+      "teaser": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+      "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
+    },
+    {
+      "title": "BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant",
+      "teaser": "Der Solakon One Pro kombiniert 2,64 kWh LFP-Speicher mit 4.000 Watt PV-Eingang, präziser Nulleinspeisung und einer tiefen Home-Assistant-Integration.",
+      "url": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "Apple Intelligence nun in China – mit iOS 27.3 und Co.",
+      "teaser": "Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.",
+      "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html",
+      "image_title": "Beispiel für Apple Intelligence in China"
+    },
+    {
+      "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+      "teaser": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html",
+      "image_title": "OpenAI-Logo und -Schriftzug auf einer Visitenkarte"
+    },
+    {
+      "title": "iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
+      "teaser": "Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.",
+      "url": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html",
+      "image_title": "Radargerät mit einem roten Punkt auf der Anzeige"
+    },
+    {
+      "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "MeinungElektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    }
+  ]
+}

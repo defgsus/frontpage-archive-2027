@@ -1,0 +1,419 @@
+{
+  "timestamp": "2026-12-31T11:58:59+00:00",
+  "url": "https://www.t-online.de/digital/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9930-8672c3162976cd26.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9601.9e6a03f0a45a3ab2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7194.7ab49a3504a63554.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5718.2788463a7013074e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Google schaltet Nest-App ab – wer jetzt handeln muss",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101598246/google-nest-umstieg-auf-google-home-nutzer-muessen-jetzt-aktiv-werden.html",
+      "image_url": "https://images.t-online.de/2026/12/ffYOYFYRL-DW/0x107:2048x1152/fit-in/1920x0/neues-zuhause-fuer-nest-geraete-in-der-google-home-app-werden-kuenftig-alle-smarthome-geraete-von-google-gebuendelt-die-alte-nest-app-verschwindet.jpg",
+      "image_title": "Das Logo der Google Home-App auf einem Smartphone"
+    },
+    {
+      "title": "HBO Max wird teurer: Das kosten die Abos ab Januar 2027",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101597816/hbo-max-wird-teurer-neue-preise-fuer-den-streaming-dienst-ab-2027.html",
+      "image_url": "https://images.t-online.de/2026/12/Bev5sm7K2vtp/0x0:5260x3507/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0891351217"
+    },
+    {
+      "title": "Silvester- und Neujahrsgrüße auf WhatsApp",
+      "url": "https://www.t-online.de/digital/aktuelles/id_100305764/neujahrsgruesse-fuer-whatsapp-witzige-silvester-sprueche-zum-weiterschicken.html",
+      "image_url": "https://images.t-online.de/2026/12/nZW4Lih-vnsF/0x1:5600x3733/fit-in/1920x0/goldene-folienballonzahlen-2027-in-einer-horizontalen-reihe-eingerahmt-von-hell-leuchtenden-sternfoermigen-lichterketten-auf-einem-schimmernden-goldenen-glitzerhintergrund-festliche-neujahrsgrusskarte-als-flatlay-golden-foil-balloon-numbers-2027-in-a-horizontal-series-framed-from-bright-shining-star-light-chains-at-a-shimmering-golden-glitter-background-festive-neujahrsgrusskarte-as-flatlay-1102843055.jpg",
+      "image_title": "imago images 0889784770"
+    },
+    {
+      "title": "Ausweis-App \"d-you\": Was zum Start fehlt und wo Risiken liegen",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101597398/digitale-brieftasche-d-you-app-startet-funktionen-sicherheit-und-kritik.html",
+      "image_url": "https://images.t-online.de/2026/12/js6EKE8Z35BJ/0x183:4215x2810/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0889735854"
+    },
+    {
+      "title": "Bei diesen Rechnungen sollten Sie zweimal hinschauen",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101597206/zahnarztrechnung-verbraucherschuetzer-warnen-vor-betrug.html",
+      "image_url": "https://images.t-online.de/2026/12/hhzu2M2Sgej4/0x3:7360x4907/fit-in/1920x0/zahnarzt-instrumente-und-geldscheine-verbraucherschuetzer-warnen-vor-falschen-zahnarztrechnungen.jpg",
+      "image_title": "Zahnarzt-Instrumente und Geldscheine: Verbraucherschützer warnen vor falschen Zahnarztrechnungen."
+    },
+    {
+      "title": "Bank sperrt Konten von Kunden",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101597326/hanseatic-bank-sperrt-konten-das-steckt-hinter-dem-it-notfall.html",
+      "image_url": "https://images.t-online.de/2026/12/o4XH8MewMcTh/0x1:4000x2667/fit-in/1920x0/hanseatic-bank-mobile-app-auf-einem-smartphone-hanseatic-bank-mobile-app-on-a-smartphone-publicationxinxgerxsuixautxhunxonly.jpg",
+      "image_title": "imago images 0888434414"
+    },
+    {
+      "title": "WhatsApp testet neue Übersicht für Medien",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101597156/whatsapp-testet-neue-funktion-medienuebersicht-fuer-fotos-videos-und-links.html",
+      "image_url": "https://images.t-online.de/2026/12/jUIBOAO-VJRE/0x86:6750x4500/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0863603387"
+    },
+    {
+      "title": "Musk will jetzt das Internet auf den Mond bringen",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101597090/lunarlink-spacex-bringt-satelliteninternet-auf-den-mond-das-ist-geplant.html",
+      "image_url": "https://images.t-online.de/2026/12/AFo72UgZJP1I/122x137:1843x1229/fit-in/1843x0/die-mega-rakete-starship-von-spacex-wird-in-starbase-in-boca-chica-texas-fuer-einen-testflug-vorbereitet-zu-dpa-lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond.jpg",
+      "image_title": "SpaceX"
+    },
+    {
+      "title": "Diese Geschenke kommen garantiert noch pünktlich",
+      "url": "https://www.t-online.de/digital/gaming/id_101589038/spiele-gutscheine-zu-weihnachten-wo-es-sie-gibt-und-wie-man-sie-einloest.html",
+      "image_url": "https://images.t-online.de/2026/12/ttquSdzF0uBU/494x103:3267x2178/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0582924228"
+    },
+    {
+      "title": "Rayman ist zurück und überrascht selbst Fans",
+      "url": "https://www.t-online.de/digital/gaming/id_101566346/rayman-legends-retold-klassiker-kehrt-mit-neuer-3d-grafik-zurueck.html",
+      "image_url": "https://images.t-online.de/2026/12/KSA8omuKWd0G/92x27:2916x1944/fit-in/1920x0/image.png",
+      "image_title": "Rayman und seine Freunde: \"Rayman Legends Retold\" bringt den Klassiker in 3D zurück."
+    },
+    {
+      "title": "Kann man einem Kind eine Nintendo Switch zu Weihnachten schenken?",
+      "url": "https://www.t-online.de/digital/gaming/id_101559240/kann-man-einem-kind-eine-nintendo-switch-an-weihnachten-schenken-.html",
+      "image_url": "https://images.t-online.de/2024/11/kOR6KUKRfjHo/150x0:1620x1080/fit-in/1620x0/die-nintendo-switch-ist-als-oled-modell-bei-der-black-week-von-mediamarkt-und-saturn-besonders-guenstig.jpg",
+      "image_title": "Die Nintendo Switch ist als OLED-Modell bei der Black Week von MediaMarkt und Saturn besonders günstig."
+    },
+    {
+      "title": "Google Maps: So ändern Sie die Stimme",
+      "url": "https://www.t-online.de/digital/smartphone/id_100436924/google-maps-so-aendern-sie-die-stimme-bei-android-und-ios.html",
+      "image_url": "https://images.t-online.de/2024/07/3Hxf-82DZkBP/0x304:4000x2250/fit-in/1920x0/augsburg-bavaria-germany-26-august-2023-traffic-jam-message-on-a-smartphone-display-on-google-maps-google-cell-phone-screen-with-navigation-and-traffic-jam-marked-in-red-stau-meldung-auf-einem-smartphone-display-bei-google-maps-google-handy-bildschrim-mit-navigation-und-mit-rot-eingezeichnetem-stau.jpg",
+      "image_title": "imago images 0302352222"
+    },
+    {
+      "title": "Mit der Handy-Ortung lässt sich jedes Handy aufspüren",
+      "url": "https://www.t-online.de/digital/smartphone/id_48574632/handy-ortung-von-iphone-und-android-wie-sie-ihr-smartphone-aufspueren.html",
+      "image_url": "https://images.t-online.de/2026/02/dRGEcaPFrb7U/88x0:3824x2549/fit-in/1920x0/dhaka-bangladesch-30-oktober-2025-apple-find-my-app-auf-einem-ipad-bildschirm-mit-einem-stift-der-auf-die-installationsoption-zeigt-dhaka-bangladesh-30-oct-2025-apple-find-my-app-on-a-ipad-screen-with-a-pen-pointing-at-the-install-option-copyright-imagebroker-mojahidxmottakin-iblmmo15658836-jpg.jpg",
+      "image_title": "imago images 0840243911"
+    },
+    {
+      "title": "Privatsphäre wahren: Wie funktioniert eine Blickschutzfolie fürs Handy?",
+      "url": "https://www.t-online.de/digital/smartphone/id_101208658/privatsphaere-wahren-wie-funktioniert-eine-blickschutzfolie-fuers-handy-.html",
+      "image_url": "https://images.t-online.de/2026/03/ELpUL7GNgGSf/0x0:2048x1365/fit-in/1920x0/mehrere-apps-und-anbieter-nutzen-die-ausnahme-von-den-europaeischen-datenschutzregeln-etwa-microsoft-linkedin-oder-google-symbolbild.jpg",
+      "image_title": "Illustration - Smartphone-Nutzung"
+    },
+    {
+      "title": "Kompass in Google Maps: So finden Sie ihn ganz einfach",
+      "url": "https://www.t-online.de/digital/smartphone/id_100432096/google-maps-kompass-so-finden-sie-immer-die-richtige-richtung.html",
+      "image_url": "https://images.t-online.de/2024/07/fBQCBfU2fgOm/0x167:4000x2667/fit-in/1920x0/app-store-apple-apple-app-store-auf-einem-iphone-apps-charts-gratis-google-maps-transit-essen-13-122023-app-store-apple-apple-app-store-on-an-iphone-apps-charts-free-google-maps-transit-essen-13-12-2023.jpg",
+      "image_title": "imago images 0374436121"
+    },
+    {
+      "title": "So nutzen Sie WhatsApp im Browser",
+      "url": "https://www.t-online.de/digital/smartphone/id_81646496/whatsapp-web-so-nutzen-sie-den-messenger-am-computer.html",
+      "image_url": "https://images.t-online.de/2021/05/78657040v2/150x70:1620x1080/fit-in/1620x0/mit-dem-qr-code-am-pc-bildschirm-wird-sichergestellt-dass-nur-sie-zugriff-auf-ihren-whatsapp-account-haben.jpg",
+      "image_title": "Mit dem QR-Code am PC-Bildschirm wird sichergestellt, dass nur Sie Zugriff auf Ihren WhatsApp-Account haben."
+    },
+    {
+      "title": "So entkommen Sie der Cookie-Falle",
+      "url": "https://www.t-online.de/digital/internet/id_101591060/tracking-cookies-so-schuetzen-sie-ihre-daten-beim-surfen-im-netz.html",
+      "image_url": "https://images.t-online.de/2026/12/EvxYYgISuWBg/0x107:2048x1152/fit-in/1920x0/wo-und-wie-man-sich-auch-durchs-netz-bewegt-cookies-begegnen-einem-fast-ueberall.jpg",
+      "image_title": "Mann mit Smartphone und Laptop"
+    },
+    {
+      "title": "Eigene Webseite erstellen: So klappt es auch ohne Vorkenntnisse",
+      "url": "https://www.t-online.de/digital/internet/id_101596374/eigene-webseite-erstellen-in-7-schritten-schnell-zur-fertigen-homepage.html",
+      "image_url": "https://images.t-online.de/2026/12/P2sM12hdg0YC/268x159:1197x798/fit-in/1197x0/das-haben-schon-ganz-andere-geschafft-der-weg-zur-eigenen-webseite-beginnt-mit-der-auswahl-einer-passenden-adresse-und-endet-mit-der-veroeffentlichung-zu-dpa-homepage-ohne-vorkenntnisse-so-geht-s-in-7-schritten.jpg",
+      "image_title": "Ein Mann arbeitet am Laptop"
+    },
+    {
+      "title": "So analysieren Webseiten Ihr Surfverhalten",
+      "url": "https://www.t-online.de/digital/internet/id_101590996/browser-fingerprinting-so-erkennen-webseiten-ihr-geraet-ganz-ohne-cookies.html",
+      "image_url": "https://images.t-online.de/2026/12/6UyCq9cNazz5/0x0:2048x1365/fit-in/1920x0/cookies-sind-nur-die-sichtbare-seite-tracking-technologien-wie-fingerprinting-tracking-pixel-oder-skripte-arbeiten-im-verborgenen.jpg",
+      "image_title": "Eine Person legt ihre Hände auf die Tastatur eines Laptops"
+    },
+    {
+      "title": "Instagram-Namen ändern: So passen Sie Ihren Benutzernamen mühelos an",
+      "url": "https://www.t-online.de/digital/internet/id_100227378/instagram-namen-aendern-so-passen-sie-ihren-benutzernamen-muehelos-an.html",
+      "image_url": "https://images.t-online.de/2023/08/LK30qUYsEK5O/46x0:2076x1384/fit-in/1920x0/der-instagram-name-laesst-sich-sowohl-in-der-smartphone-app-als-auch-im-browser-auf-dem-pc-aendern.jpg",
+      "image_title": "Der Instagram-Name lässt sich sowohl in der Smartphone-App als auch im Browser auf dem PC ändern."
+    },
+    {
+      "title": "Google Maps nimmt nicht den kürzesten Weg – das ist der Grund",
+      "url": "https://www.t-online.de/digital/internet/id_101055412/google-maps-zeigt-nicht-den-kuerzesten-weg-der-grund.html",
+      "image_url": "https://images.t-online.de/2025/10/IbpZWIby32FN/545x210:3455x2304/fit-in/1920x0/autofahrer-unterwegs-mit-google-maps-symbolfoto-in-koeln-kommt-es-offenbar-seit-laengerem-zu-einer-panne-bei-dem-kartendienst.jpg",
+      "image_title": "Autofahrer unterwegs mit Google Maps (Symbolfoto): In Köln kommt es offenbar seit längerem zu einer Panne bei dem Kartendienst."
+    },
+    {
+      "title": "Leicht, ausdauernd, aber mit Kompromissen",
+      "url": "https://www.t-online.de/ratgeber/technik/laptops-und-pcs/id_101481532/hp-omnibook-5-im-test-leicht-ausdauernd-aber-zu-teuer.html",
+      "image_url": "https://images.t-online.de/2026/10/-0uC3IukGTm6/0x0:7008x4672/fit-in/1920x0/der-laptop-von-hp-im-test-ueberzeugt-vor-allem-die-lange-akkulaufzeit.jpg",
+      "image_title": "Der Laptop von HP: Im Test überzeugt vor allem die lange Akkulaufzeit."
+    },
+    {
+      "title": "Ist dieser Laser-Beamer eine Alternative zum XXL-Fernseher?",
+      "url": "https://www.t-online.de/ratgeber/technik/tv-und-sat/id_101372730/beamer-test-aetherion-max-ueberzeugt-auch-bei-tageslicht.html",
+      "image_url": "https://images.t-online.de/2026/08/jdKMUeUb7qFl/0x238:5712x3808/fit-in/1920x0/der-beamer-sieht-aus-wie-ein-dvd-player-im-xxl-fomat-ueberzeugt-aber-mit-einer-hohen-bildqualitaet.jpg",
+      "image_title": "Der Beamer sieht aus, wie ein DVD-Player im XXL-Fomat, überzeugt aber mit einer hohen Bildqualität."
+    },
+    {
+      "title": "Mit dieser weißen IKEA-Monitorerhöhung wird die Schreibtischarbeit ergonomischer",
+      "url": "https://www.t-online.de/ratgeber/technik/computerzubehoer/id_101321876/ikea-monitorerhoehung-so-wird-der-schreibtisch-ergonomischer.html",
+      "image_url": "https://images.t-online.de/2026/07/BlvknnHrEoM3/0x33:858x572/fit-in/858x0/image.jpg",
+      "image_title": "Laptop mit Monitorerhöhung: Ikea bietet ein Modell an."
+    },
+    {
+      "title": "Fritzbox blinkt – so lösen Sie das Problem",
+      "url": "https://www.t-online.de/digital/hardware/id_100199436/fritzbox-power-dsl-leuchte-blinkt-so-loesen-sie-das-problem.html",
+      "image_url": "https://images.t-online.de/2021/05/85090582v2/0x0:1920x1280/fit-in/1920x0/eine-genervte-frau-an-einem-computer-symbolbild-wenn-der-rechner-zu-langsam-ist-koennen-verschiedene-methoden-helfen.jpg",
+      "image_title": "Eine genervte Frau an einem Computer (Symbolbild): Wenn der Rechner zu langsam ist, können verschiedene Methoden helfen."
+    },
+    {
+      "title": "Diese Geräte gehören nicht an ein Verlängerungskabel",
+      "url": "https://www.t-online.de/digital/hardware/id_100577524/mehrfachsteckdosen-welche-geraete-nicht-an-ein-verlaengerungskabel-gehoeren.html",
+      "image_url": "https://images.t-online.de/2025/01/MtR8lPZXVXqJ/0x0:3888x2592/fit-in/1920x0/image.jpg",
+      "image_title": "imago 61180501"
+    },
+    {
+      "title": "Was günstige Bildschirme können – und wo sie schwächeln",
+      "url": "https://www.t-online.de/digital/hardware/id_101463384/guenstige-monitore-im-test-auf-diese-schwaechen-sollten-sie-beim-kauf-achten.html",
+      "image_url": "https://images.t-online.de/2026/10/FHwi5Jr8LKqv/0x48:2048x1365/fit-in/1920x0/ein-guter-computerbildschirm-sollte-ein-in-der-hoehe-verstellbares-display-und-genuegend-anschluesse-haben-zu-dpa-was-guenstige-bildschirme-koennen-und-wo-sie-schwaecheln.jpg",
+      "image_title": "Mann arbeitet vor einem Computerbildschirm"
+    },
+    {
+      "title": "Laptop Hard Reset: So funktioniert das Zurücksetzen der Computerhardware",
+      "url": "https://www.t-online.de/digital/hardware/id_100321720/laptop-hard-reset-so-funktioniert-das-zuruecksetzen-richtig.html",
+      "image_url": "https://images.t-online.de/2022/07/HQQj7aaA3WsX/0x0:4000x2667/fit-in/1920x0/woman-getting-frustrated-while-working-on-laptop-at-home-model-released-symbolfoto-property-released-rbf08041.jpg",
+      "image_title": "imago images 128536838"
+    },
+    {
+      "title": "Toniebox-Codewort Igel: Was jetzt zu tun ist",
+      "url": "https://www.t-online.de/digital/hardware/id_100391574/toniebox-codewort-igel-was-jetzt-zu-tun-ist.html",
+      "image_url": "https://images.t-online.de/2024/07/ZgsVYi84LU2H/0x0:4000x2667/fit-in/1920x0/10-082023-der-tonie-lieblings-kinderlieder-spiel-und-bewegungslieder-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-08-2023-the-tonie-favorite-childrens-songs-play-and-movement-songs-on-the-toniebox-10-08-2023-tonie-on-the-toniebox-10-08-2023-tonie-on-the-toniebox.jpg",
+      "image_title": "imago images 0388509161"
+    },
+    {
+      "title": "Toniebox blinkt blau – so beheben Sie das Problem",
+      "url": "https://www.t-online.de/digital/hardware/id_100378396/toniebox-blinkt-blau-so-beheben-sie-das-problem.html",
+      "image_url": "https://images.t-online.de/2024/07/-9WH1TUWyIqd/0x0:4000x2667/fit-in/1920x0/10-082023-der-tonie-lieblings-kinderlieder-spiel-und-bewegungslieder-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-08-2023-the-tonie-favorite-childrens-songs-play-and-movement-songs-on-the-toniebox-10-08-2023-tonie-on-the-toniebox-10-08-2023-tonie-on-the-toniebox.jpg",
+      "image_title": "imago images 0388509161"
+    },
+    {
+      "title": "Schreibschutz beim USB-Stick entfernen – so geht's",
+      "url": "https://www.t-online.de/digital/hardware/id_100585822/usb-stick-schreibschutz-ganz-einfach-entfernen.html",
+      "image_url": "https://images.t-online.de/2025/01/KGv8TNJz-nKo/11x0:3179x2119/fit-in/1920x0/a-male-hand-inserts-a-black-compact-usb-card-into-the-corresponding-input-in-the-side-of-the-white-netbook-man-uses-modern-technologies-to-store-memory-and-digital-data-a-male-hand-inserts-a-black-compact-usb-card-into-the-corresponding-input-in-the-side-of-the-white-netbook-man-uses-modern-technologies-to-store-memory-and-digital-data-a-male-hand-inserts-a-black-compact-usb-card-into-the-corresponding-input-in-the-side-of-the-white-netbook-man-uses-modern-technologies-to-store-memory-and-digital-data.jpg",
+      "image_title": "PantherMedia 35997367"
+    },
+    {
+      "title": "iPad Neustart erzwingen funktioniert nicht – das können Sie tun",
+      "url": "https://www.t-online.de/digital/hardware/id_100483782/ipad-neustart-erzwingen-funktioniert-nicht-das-koennen-sie-tun.html",
+      "image_url": "https://images.t-online.de/2022/05/92139726v2/79x0:702x468/fit-in/702x0/apple-deal-amazon-und-cyberport-reduzieren-das-ipad-auf-nur-333-euro.png",
+      "image_title": "Apple-Deal: Amazon und Cyberport reduzieren das iPad auf nur 333 Euro."
+    },
+    {
+      "title": "360-Grad-Videos: Mittendrin im Film",
+      "url": "https://www.t-online.de/digital/hardware/id_77311462/360-grad-videos-aufnehmen-so-geht-s.html",
+      "image_url": "https://images.t-online.de/2021/09/77311548v6/242x0:1407x938/fit-in/1407x0/dank-360-grad-aufnahmen-kann-der-zuschauer-in-die-szenen-eintauchen.jpg",
+      "image_title": "Dank 360-Grad-Aufnahmen kann der Zuschauer in die Szenen eintauchen."
+    },
+    {
+      "title": "Gigaset Mobilteil anmelden: Wie funktioniert es?",
+      "url": "https://www.t-online.de/digital/hardware/id_100650040/gigaset-mobilteil-anmelden-wie-funktioniert-es-.html",
+      "image_url": "https://images.t-online.de/2025/03/gzeXQJPzmH3v/150x0:1620x1080/fit-in/1620x0/deutsche-steigen-um-festnetz-telefon-wird-immer-weniger-genutzt.jpg",
+      "image_title": "Deutsche steigen um: Festnetz-Telefon wird immer weniger genutzt."
+    },
+    {
+      "title": "Sky Receiver geht nicht an: So lösen Sie das Problem",
+      "url": "https://www.t-online.de/digital/hardware/id_100512732/sky-receiver-geht-nicht-an-so-loesen-sie-das-problem.html",
+      "image_url": "https://images.t-online.de/2021/05/88157954v2/0x47:1920x1280/fit-in/1920x0/der-pay-tv-sender-sky-auf-einem-fernseher-ein-neues-abo-modell-soll-mehr-flexibilitaet-bieten.jpg",
+      "image_title": "Der Pay-TV-Sender Sky auf einem Fernseher: Ein neues Abo-Modell soll mehr Flexibilität bieten."
+    },
+    {
+      "title": "Toniebox lädt nicht – so gehen Sie vor",
+      "url": "https://www.t-online.de/digital/hardware/id_100379694/toniebox-laedt-nicht-so-gehen-sie-bei-dem-problem-vor.html",
+      "image_url": "https://images.t-online.de/2024/05/THIRBTF57xrY/0x0:4000x2667/fit-in/1920x0/10-082023-der-tonie-lieblings-kinderlieder-spiel-und-bewegungslieder-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-08-2023-the-tonie-favorite-childrens-songs-play-and-movement-songs-on-the-toniebox-10-08-2023-tonie-on-the-toniebox-10-08-2023-tonie-on-the-toniebox.jpg",
+      "image_title": "imago images 0388509161"
+    },
+    {
+      "title": "Was ein Geschenk wirklich besonders macht",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101532202/kleine-geschenke-fuer-grosse-momente.html",
+      "image_url": "https://images.t-online.de/2026/11/x9YRk99SJrDw/113x0:1215x810/fit-in/1215x0/ein-gutes-geschenk-passt-zu-dem-menschen-der-es-auspackt-und-macht-auch-nach-weihnachten-noch-lange-freude.jpg",
+      "image_title": "Ein gutes Geschenk passt zu dem Menschen, der es auspackt und macht auch nach Weihnachten noch lange Freude."
+    }
+  ]
+}

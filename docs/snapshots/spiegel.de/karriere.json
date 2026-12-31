@@ -1,0 +1,170 @@
+{
+  "timestamp": "2026-12-31T11:59:03+00:00",
+  "url": "https://www.spiegel.de/karriere/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/commons.b46ee0b518e9455776d6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/header.47598338c903eef5658a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.spiegel.de/c3650cdf-216a-4ba2-80b0-9d6c540b105e58d2670b-ea0f-484e-b88c-0e2c1499ec9bd71e4b42-8570-44e3-89b6-845326fa43b6",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/vendors.40170a23403dfb7c11c2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/index.fd65b685f816e871881c.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Mehr Selbstbestimmung im Job Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft",
+      "teaser": "Unvereinbar mit dem Leben, schlecht planbar: Wir brauchen keine längeren, sondern bessere Arbeitszeiten, sagt Autor Stefan Boes. Warum wir dafür auf verschiedene Chronotypen achten müssen – und wie Zeitwohlstand gelingt. Ein Essay von Stefan Boes",
+      "url": "https://www.spiegel.de/karriere/arbeitszeit-debatte-warum-uns-die-zeit-im-alltag-nie-zu-reichen-scheint-a-2c111259-fa66-46fc-9dde-369750b41657",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/0edc4147-057a-42dd-ae97-fe773203bdc4_w488_r1.5_fpx96_fpy52_fd76.92.jpg",
+      "image_title": "Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft - Juan Moyano / Westend61 / IMAGO"
+    },
+    {
+      "title": "Tipps vom Karrierecoach Mit diesen vier Fragen werden Sie gelassener im Job",
+      "teaser": "Produktiver arbeiten, besser organisiert sein, mehr schaffen: Zum Jahreswechsel wird der Job zum Optimierungsprojekt. Doch nicht alles muss effizienter werden. Von Lena Wittneben",
+      "url": "https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e",
+      "image_title": "Mit diesen vier Fragen werden Sie gelassener im Job - DER SPIEGEL; Foto: Jerome Tisne / The Image Bank / Getty Images",
+      "author": "Lena Wittneben"
+    },
+    {
+      "title": "Übergriffe am Arbeitsplatz Mehr als ein Drittel der Beschäftigten mit Kundenkontakt erleben psychische Gewalt",
+      "teaser": "Ob in der Klinik, auf dem Amt oder in der Schule: Immer wieder werden Menschen an ihren Arbeitsplätzen beleidigt, verspottet oder beschimpft. Viele leiden still.",
+      "url": "https://www.spiegel.de/karriere/uebergriffe-am-arbeitsplatz-mehr-als-ein-drittel-erlebt-psychische-gewalt-a-a16b8f42-8ef4-4a89-9170-ff18a20328f3",
+      "image_title": "Mehr als ein Drittel der Beschäftigten mit Kundenkontakt erleben psychische Gewalt - Gustafsson / DEEPOL / plainpicture"
+    },
+    {
+      "title": "Vorurteile gegenüber Kranken Chronisch krank – wie viel Offenheit verträgt der Job?",
+      "teaser": "Diabetes, Morbus Crohn, Multiple Sklerose: Menschen mit chronischen Erkrankungen befürchten oft, im Beruf benachteiligt zu werden. Hier berichten Betroffene, wann Schweigen zur Gefahr wird oder zu viel Offenheit den Job kostet. Von Claudia Minner",
+      "url": "https://www.spiegel.de/karriere/chronisch-krank-bei-der-arbeit-wie-viel-offenheit-vertraegt-der-job-a-22f93305-fb5b-4f2b-8ccc-977704c993f0",
+      "image_title": "Chronisch krank – wie viel Offenheit verträgt der Job? - Walter And Deb Hodges Photography / Stocksy",
+      "author": "Claudia Minner"
+    },
+    {
+      "title": "Rätsel der Woche Wie groß ist das Quadrat?",
+      "teaser": "Wir kennen die Längen von drei Strecken in einem Quadrat: 7, 8 und 30. Die beiden kurzen Strecken stehen senkrecht auf der langen. Welche Fläche hat dieses Quadrat? Von Holger Dambeck",
+      "url": "https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff",
+      "image_title": "Wie groß ist das Quadrat? - DER SPIEGEL",
+      "author": "Holger Dambeck"
+    },
+    {
+      "title": "Geld zum Abschied Sie haben 200.000 Euro Abfindung auf dem Tisch? Vorsicht, klingt nach mehr, als es ist",
+      "teaser": "Fehler bei der Abfindung können Sie schnell Zehntausende Euro kosten. Steuerberater Klaus Viehbacher erklärt, wie Sie mit dem richtigen Zahltag, Ihrer Betriebsrente oder Krankenversicherung Geld sparen – oder verlieren. Aufgezeichnet von Florian Gontek",
+      "url": "https://www.spiegel.de/karriere/abfindung-200-000-euro-auf-dem-tisch-vorsicht-klingt-mehr-als-es-ist-a-f547adad-2b11-4fd2-8267-8110beb35e70",
+      "image_title": "Sie haben 200.000 Euro Abfindung auf dem Tisch? Vorsicht, klingt nach mehr, als es ist - AUDSHULE / Stocksy"
+    },
+    {
+      "title": "Abfindungen in der Autoindustrie »Wer bin ich denn ohne das Konzerngehalt, ohne den Titel, ohne den Job?«",
+      "teaser": "Rebecca Davis erfuhr auf Weltreise vom Stellenabbau ihres Arbeitgebers, heute verkauft sie KI-Kurse für Eltern. Nicht bei allen lief der Ausstieg so gut. Vier Menschen aus der Autobranche über ihr Leben nach der Abfindung. Aufgezeichnet von Florian Gontek, Katharina Hölter und Verena Töpper",
+      "url": "https://www.spiegel.de/karriere/stellenabbau-was-der-ausstieg-aus-dem-konzern-mit-menschen-macht-a-5da1815c-2ad2-4638-8131-726bf7f3b3ed",
+      "image_title": "»Wer bin ich denn ohne das Konzerngehalt, ohne den Titel, ohne den Job?« - Sina Goeschen"
+    },
+    {
+      "title": "meinung •Gesundheit als Wirtschaftsfaktor Länger arbeiten gegen die Rentenkrise? Das Wichtigste wird dabei vergessen Ein Gastbeitrag von Martin E. Kreis",
+      "teaser": "Viele Erkrankungen, die das Sozialsystem belasten und Menschen berufsunfähig machen, wären vermeidbar. Charité-Vorstand Martin Kreis sagt: Wer mehr Arbeit erwartet, muss jetzt in Prävention investieren. Sein Fünfpunkteplan.",
+      "url": "https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen-a-59c83e8e-8bfd-4818-9415-e89f397ec58c",
+      "image_title": "Länger arbeiten gegen die Rentenkrise? Das Wichtigste wird dabei vergessen - Thomas Barwick / Digital Vision / Getty Images"
+    },
+    {
+      "title": "Jobabsage als Geschäftsmodell Was das neue Gesetz gegen Scheinbewerber taugt",
+      "teaser": "Wer sich nur bewirbt, um für die Absage Geld zu kassieren, soll leer ausgehen. Das schreibt der Bundestag nun ins Gleichbehandlungsgesetz. Und lässt eine entscheidende Lücke bestehen, sagt Arbeitsrechtler Michael Fuhlrott. Ein Interview von Florian Gontek",
+      "url": "https://www.spiegel.de/karriere/diskriminierung-bei-der-jobsuche-was-das-neue-gesetz-gegen-scheinbewerber-wirklich-bewirkt-a-b7519abd-403e-4281-8567-3f37cc556150",
+      "image_title": "Was das neue Gesetz gegen Scheinbewerber taugt - Justin Case / Stone / Getty Images"
+    },
+    {
+      "title": "Alltag ohne Job »Am Monatsende blieben vielleicht 40 Euro übrig«",
+      "teaser": "Steffen Schade war Projektportfoliomanager, bis ihm betriebsbedingt gekündigt wurde. Das Positive: mehr Zeit für die Kinder. Das Negative: rigide Kostendisziplin, keine Urlaube, Abos, Sondertilgungen. Wie er trotz vieler Absagen nicht verzweifelte. Aufgezeichnet von Andrea Paarsch",
+      "url": "https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig-a-e92ace17-24f5-46ff-90ec-4e35f79c9749",
+      "image_title": "»Am Monatsende blieben vielleicht 40 Euro übrig« - Studioline"
+    },
+    {
+      "title": "Tipps vom Karrierecoach Hilfe, mein Geschäftspartner hat mich angelogen!",
+      "teaser": "Ein Partner bricht Absprachen und zieht seinen Plan rücksichtslos durch. Mediatorin Stephanie Huber erklärt, mit welcher Strategie Gespräche mit Egoisten gelingen. Und wann besonders Frauen ihre Empathie auch mal abstellen sollten. Von Stephanie Huber",
+      "url": "https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen-a-50623902-e462-4287-bf6d-f30924bb0760",
+      "image_title": "Hilfe, mein Geschäftspartner hat mich angelogen! - DER SPIEGEL; Urilux / E+ / Getty Images",
+      "author": "Stephanie Huber"
+    },
+    {
+      "title": "Rätsel der Woche Vier Würfe – eine Zehn",
+      "teaser": "Sie werfen einen Würfel viermal hintereinander und bilden das Produkt der Augenzahlen. Wie groß ist die Wahrscheinlichkeit, dass diese Zahl durch 10 teilbar ist? Von Holger Dambeck",
+      "url": "https://www.spiegel.de/karriere/raetsel-der-woche-vier-wuerfe-eine-zehn-a-057ad1ac-a4a5-4d17-8089-1776adaeec70",
+      "image_title": "Vier Würfe – eine Zehn - DER SPIEGEL",
+      "author": "Holger Dambeck"
+    },
+    {
+      "title": "Fragwürdige Bildungsmaßnahmen aus Beitragsgeldern »Diesen Wildwuchs, den wir derzeit haben, müssen wir in den Griff kriegen«",
+      "teaser": "Die Arbeitsagentur gibt Milliarden für Weiterbildung aus, doch die Kurse halten oft nicht, was sie versprechen. CDU-Haushälter Yannick Bury weiß, wo Geld versickert – und warum ausgerechnet Konzerne profitieren. Ein Interview von Florian Gontek und Markus Sutera",
+      "url": "https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt-a-a7c03b7d-5f40-467d-86d8-fb5a1682635b",
+      "image_title": "»Diesen Wildwuchs, den wir derzeit haben, müssen wir in den Griff kriegen« - Philipp Meier"
+    },
+    {
+      "title": "Junge deutsche Unternehmen Wir können so viel mehr sein als Jammerlappen Eine Kolumne von Heiner Thorborg",
+      "teaser": "Die Stimmung im Land ist auf dem Nullpunkt. Dabei können wir so viel, beispielsweise mit Start-ups, die zu den besten der Welt gehören. Deshalb: Ärmel hochkrempeln, arbeiten und kreative Ansätze vorantreiben, anstatt immer nur zu meckern.",
+      "url": "https://www.spiegel.de/karriere/stimmung-in-deutschland-zwischen-hoffnungstraegern-und-stillstand-a-f4ba9310-df10-4619-86e3-495becf78996",
+      "image_title": "Wir können so viel mehr sein als Jammerlappen - Qi Yang / Moment / Getty Images"
+    },
+    {
+      "title": "Stimmung am Arbeitsplatz Warum viele Beschäftigte von ihrem Arbeitgeber enttäuscht sind",
+      "teaser": "Was Menschen von einem Job erhoffen und wie ihr Arbeitsalltag dann tatsächlich aussieht, das liegt oft weit auseinander. Eine Studie zeigt, in welchem Punkt sich die Erwartungen am häufigsten nicht erfüllen.",
+      "url": "https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind-a-60839ff5-578d-47de-826e-b13d5b1243a3",
+      "image_title": "Warum viele Beschäftigte von ihrem Arbeitgeber enttäuscht sind - Tom Werner / Digital Vision / Getty Images"
+    },
+    {
+      "title": "Abfrage von Lebensnachweisen EU-Kommission zahlte Pensionen an tote Ex-Bedienstete weiter",
+      "teaser": "Als Lebenszeichen genügte der EU lange eine Unterschrift vom Amt, um Gelder an ihre ehemaligen Bediensteten zu überweisen. Dann fragte die Kommission nach: Acht Pensionäre waren tot, ihre Pensionen gingen trotzdem raus.",
+      "url": "https://www.spiegel.de/karriere/eu-beamte-eu-kommission-zahlte-pensionen-an-verstorbene-weiter-a-e7b84ef6-5ded-4564-bd49-4e70823b9ee0",
+      "image_title": "EU-Kommission zahlte Pensionen an tote Ex-Bedienstete weiter - Nicolas Economou / NurPhoto / Getty Images"
+    },
+    {
+      "title": "Tipps vom Karrierecoach Fünf Monate lang Bewerbungen geschrieben, null Einladungen: Was kann ich jetzt noch tun?",
+      "teaser": "Das zehrt am Selbstwertgefühl: Seit fast einem halben Jahr bewirbt sich Alexandra auf Stellen, die gut zu ihr passen – aber oft bekommt sie nicht mal eine Absage. Hat sie zu hohe Ansprüche? Was wirklich hilft. Von Nane Nebel",
+      "url": "https://www.spiegel.de/karriere/bewerbung-fuenf-monate-lang-keine-einladung-was-hilft-jetzt-wirklich-a-e2ac7a4d-89e5-49b9-ae38-eb749d7109d5",
+      "image_title": "Fünf Monate lang Bewerbungen geschrieben, null Einladungen: Was kann ich jetzt noch tun? - DER SPIEGEL; Foto: Andrew Bret Wallis / Digital Vision / Getty Images",
+      "author": "Nane Nebel"
+    },
+    {
+      "title": "Offene Forderungen Wenn Kunden einfach nicht zahlen: So kommen Selbstständige an ihr Geld",
+      "teaser": "Ein ausbleibendes Honorar kann die Existenz eines Freiberuflichen bedrohen. Drei Betroffene erzählen, wie sie sich gewehrt haben – und was ihnen geholfen hat. Von Teresa Stiens",
+      "url": "https://www.spiegel.de/karriere/selbststaendige-und-offene-forderungen-welche-strategien-bei-ausbleibenden-zahlungen-helfen-a-d10b2477-7d1b-4e68-92aa-5f7f9a8ee7a5",
+      "image_title": "Wenn Kunden einfach nicht zahlen: So kommen Selbstständige an ihr Geld - Francesco Carta fotografo / Moment / Getty Images",
+      "author": "Teresa Stiens"
+    },
+    {
+      "title": "Rätsel der Woche Zwei Strecken, ein Kreis und eine Unbekannte",
+      "teaser": "In einen Kreis sind zwei Strecken eingezeichnet. Sie stehen senkrecht aufeinander, eine führt durch den Mittelpunkt des Kreises. Wie groß ist sein Radius? Von Holger Dambeck",
+      "url": "https://www.spiegel.de/karriere/raetsel-der-woche-zwei-strecken-ein-kreis-und-eine-unbekannte-a-f856cf10-cf2f-481e-b28e-62716324b5f9",
+      "image_title": "Zwei Strecken, ein Kreis und eine Unbekannte - DER SPIEGEL",
+      "author": "Holger Dambeck"
+    },
+    {
+      "title": "Neue Krankengeldregeln ab Januar 2027 Lohnt sich Ihr Rententrick noch, Herr Rittweger?",
+      "teaser": "Vorzeitig Rente beziehen, voll weiterarbeiten und doppelt kassieren: Das »Münchener Modell« macht es möglich. Ab Januar müssen Nutzer zwischen mehr Geld und Schutz bei Krankheit wählen. Für wen es sich trotzdem rentiert. Ein Interview von Florian Gontek",
+      "url": "https://www.spiegel.de/karriere/rente-doppelt-kassieren-vor-rentenbeginn-wann-sich-das-muenchener-modell-lohnt-a-e1ad07c0-1454-4f4d-b80d-c1a04a0cf668",
+      "image_title": "Lohnt sich Ihr Rententrick noch, Herr Rittweger? - privat"
+    }
+  ]
+}

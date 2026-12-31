@@ -1,0 +1,130 @@
+{
+  "timestamp": "2026-12-31T11:59:01+00:00",
+  "url": "https://www.t-online.de/wetter/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.t-online.de/wetter/__ENV.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/webpack-07912469208d6265.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/framework-a4ad8dcd0b719942.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/main-fc7d48af9bfcf049.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/pages/_app-342aa0e5c73d4b3b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/af816167-96cb309c33d8f495.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/f9d16096-adf70d6b63e7f058.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/7807-14b19900fbc44d22.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/7749-1da617c5dea858a7.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/7518-aa310cf32a9b7bb2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/7165-953deb6b28a9b4ea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/4386-1d665b64ed8deca2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/9154-5e70bbea1b2e86a5.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/5335-d1d2cda43177be9b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/2348-5084eefabb544203.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/7078-d1072444751444d6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/chunks/pages/index-a5f3a3a18ea4fb04.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/e3dd6b2c8314acc9e94c05c8d6da2ab4b9a552f8/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://prod.weather.stroeerws.de/wetter/_next/static/e3dd6b2c8314acc9e94c05c8d6da2ab4b9a552f8/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": []
+}

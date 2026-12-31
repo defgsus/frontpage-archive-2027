@@ -1,0 +1,384 @@
+{
+  "timestamp": "2026-12-31T11:58:51+00:00",
+  "url": "https://www.t-online.de/finanzen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4748.6f0763c4e1ce5a69.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "\"Dann liege ich nachts im Bett und grüble\"",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101582858/saarstahl-chef-warnt-eu-wegen-co-politik-hier-arbeiten-13000-menschen-.html",
+      "image_url": "https://images.t-online.de/2026/09/gi6T90jfj3J3/0x53:2048x1152/fit-in/1920x0/im-saarland-werden-milliarden-fuer-den-umbau-der-stahlproduktion-investiert-archivbild.jpg",
+      "image_title": "Stahlunternehmen Dillinger Hütte"
+    },
+    {
+      "title": "Logistikfirma Hansa Meyer meldet Insolvenz an",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598296/insolvenz-an-heiligabend-logistikfirma-mit-230-mitarbeitern-ist-insolvent.html",
+      "image_url": "https://images.t-online.de/2026/12/SrWJCmaTJLty/1871x959:3252x2168/fit-in/1920x0/ein-schwerlasttransport-in-kiel-symbolbild-das-logistikunternehmen-hansa-meyer-hat-an-heiligabend-insolvenz-angemeldet.jpg",
+      "image_title": "Ein Schwerlasttransport in Kiel (Symbolbild): Das Logistikunternehmen Hansa Meyer hat an Heiligabend Insolvenz angemeldet."
+    },
+    {
+      "title": "Bau-Gruppe stellt Insolvenzantrag",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598034/insolvenz-naechste-grosse-bau-gruppe-insolvent-bis-zu-700-jobs-gefaehrdet.html",
+      "image_url": "https://images.t-online.de/2026/12/DXyy8iDfu7Jn/0x0:1280x853/fit-in/1280x0/image.webp",
+      "image_title": "Holztafelbau-Vorhangfassaden von Brünighoff, die bereits im Werk vollständig fertiggestellt worden waren, erden an einem Haus montiert."
+    },
+    {
+      "title": "Gucci-Chef lästert über Premium-Kunden",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101597966/gucci-chef-laestert-ueber-premium-kunden-boerse-reagiert-eindeutig.html",
+      "image_url": "https://images.t-online.de/2026/12/JVnl-x5jGiul/0x1:2048x1365/fit-in/1920x0/der-gucci-chef-luca-de-meo-hat-sich-bei-seinen-kundinnen-und-kunden-entschuldigt-archivfoto.jpg",
+      "image_title": "Gucci"
+    },
+    {
+      "title": "Schinkenhersteller gibt auf – nach 179 Jahren",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101597832/august-meschede-schinkenhersteller-im-sauerland-gibt-auf-nach-179-jahren.html",
+      "image_url": "https://images.t-online.de/2026/12/A4UuSifEsZLI/0x67:960x640/fit-in/960x0/image.jpg",
+      "image_title": "Sauerländer Bauern-Knochenschinken: Diese und andere Spezialitäten hat die August Meschede GmbH seit 1848 produziert. (Symbolfoto)"
+    },
+    {
+      "title": "Bitcoin-Uhr tickt: Warum Experten für 2027 optimistisch sind",
+      "url": "https://www.t-online.de/finanzen/aktuelles/kryptowaehrung/id_101590622/bitcoin-experten-glauben-trotz-krypto-crash-an-ein-comeback-2027.html",
+      "image_url": "https://images.t-online.de/2026/12/rCizi51lb1uw/0x0:1536x1024/fit-in/1536x0/image.png",
+      "image_title": "Quantensicherheit: Es ist fünf vor zwölf für Bitcoin und Co."
+    },
+    {
+      "title": "DAX Top Aktien heute",
+      "url": "https://www.t-online.de/finanzen/boerse/indizes/dax/de0008469008/"
+    },
+    {
+      "title": "Feiert Gold 2027 jetzt ein Comeback?",
+      "url": "https://www.t-online.de/finanzen/boersen-news/id_101588938/goldpreis-nach-dem-absturz-was-anleger-fuer-2027-wissen-muessen.html",
+      "image_url": "https://images.t-online.de/authors/2024/04/RdkbJqDVsk1F/458x0:1163x1163/fit-in/1163x0/image.jpg",
+      "image_title": "Antje Erhard"
+    },
+    {
+      "title": "Dividenden-Rekord für Dax-Aktionäre erwartet",
+      "url": "https://www.t-online.de/finanzen/boersen-news/id_101589886/dividenden-rekord-dax-aktionaere-freuen-sich-ueber-hohe-ausschuettungen.html",
+      "image_url": "https://images.t-online.de/2026/11/cMjsxlQyhitu/64x0:712x475/fit-in/712x0/image.jpg",
+      "image_title": "BOERSE-DAX/"
+    },
+    {
+      "title": "Experten sehen den Dax vor einem entscheidenden Wandel",
+      "url": "https://www.t-online.de/finanzen/boersen-news/id_101590246/dax-2027-experten-erwarten-nur-kleines-plus-wer-von-ki-profitiert.html",
+      "image_url": "https://images.t-online.de/2026/12/WarHgYWuA9ur/237x103:1107x738/fit-in/1107x0/image.jpg",
+      "image_title": "Der Schriftzug DAX vor einem Börsengebäude"
+    },
+    {
+      "title": "Die Prognosen für 2027 sind vermutlich viel zu optimistisch",
+      "url": "https://www.t-online.de/finanzen/boersen-news/id_101584128/boersenjahr-2027-prognosen-eher-optimistisch-ist-das-berechtigt-.html",
+      "image_url": "https://images.t-online.de/2026/12/wGpoJv924dKE/97x0:3407x2271/fit-in/1920x0/06-102026-xblx-bulle-und-baer-vor-der-frankfurter-boerse-wertpapierhandel-frankfurt-am-main-october-6-2026-xblx-bull-and-bear-in-front-of-the-frankfurt-stock-exchange-securities-trading-frankfurt-am-main.jpg",
+      "image_title": "imago images 0868908322"
+    },
+    {
+      "title": "Erweitern Sie Ihre Watchlist",
+      "url": "https://www.t-online.de/finanzen/boerse/aktien/deutsche-telekom-aktie/de0005557508/"
+    },
+    {
+      "title": "News unserer Partner",
+      "url": "https://www.t-online.de/finanzen/boerse/ticker/hintergrund-altersvorsorge-ueber-die-boerse-mehr-chance-als-risiko-/0DBB3E00C9136DBC/"
+    },
+    {
+      "title": "Analysten erwarten steigende Kurse – doch deren Bilanz ist ernüchternd",
+      "url": "https://www.t-online.de/finanzen/die-anleger/id_101594858/boersenjahr-2027-so-oft-lagen-finanzprognosen-schon-daneben.html",
+      "image_url": "https://images.t-online.de/authors/2022/08/dGdpG7eEAEXC/122x0:683x683/fit-in/683x0/image.jpg"
+    },
+    {
+      "title": "Deutsche Sparer in der besten aller Welten",
+      "url": "https://www.t-online.de/finanzen/die-anleger/id_101584786/beratungsangebote-fuer-sparer-diesen-service-sollten-anleger-kennen.html",
+      "image_url": "https://images.t-online.de/2026/10/xtMVOSQVRV55/138x0:1773x1182/fit-in/1773x0/fuer-den-einstieg-ein-sparbuch-kann-kindern-helfen-den-umgang-mit-geld-zu-lernen-die-verzinsung-ist-jedoch-gering.jpg",
+      "image_title": "Ein Mädchen stapelt Münzen neben einem Sparschwein"
+    },
+    {
+      "title": "Jetzt beginnt eine neue Zeit",
+      "url": "https://www.t-online.de/finanzen/die-anleger/id_101587058/altersvorsorgedepot-kommt-diese-neobroker-liefern-zinsen-etfs-und-mehr.html",
+      "image_url": "https://images.t-online.de/2026/12/YZVhFsv4h5DP/26x0:5949x3966/fit-in/1920x0/olaf-scholz-spd-der-altkanzler-liess-vor-einiger-zeit-wissen-dass-er-sein-erspartes-nicht-fuer-sich-arbeiten-laesst.jpg",
+      "image_title": "Olaf Scholz (SPD): Der Altkanzler ließ vor einiger Zeit wissen, dass er sein Erspartes nicht für sich arbeiten lässt."
+    },
+    {
+      "title": "3 bewährte ETF-Portfolios zum einfachen Nachbauen",
+      "url": "https://www.t-online.de/finanzen/boerse/etf/portfolios/dividenden-etfs/0"
+    },
+    {
+      "title": "Für diese Riester-Sparer ist es zu spät",
+      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569526/altersvorsorgedepot-fuer-diese-riester-sparer-ist-der-wechsel-moeglich.html",
+      "image_url": "https://images.t-online.de/authors/2024/02/3bbtPXrTy2Ll/284x0:1700x1700/fit-in/1700x0/image.jpg",
+      "image_title": "Christine Holthoff"
+    },
+    {
+      "title": "Altersvorsorgedepot: Können auch Rentner noch einsteigen?",
+      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569226/altersvorsorgedepot-koennen-auch-rentner-noch-einsteigen-.html",
+      "image_url": "https://images.t-online.de/2026/08/7lBzAyqDbVxk/2x0:2118x1412/fit-in/1920x0/rentnerin-kalkuliert-ihre-finanzen-riester-wird-abgeloest-der-kampf-um-die-kunden-beginnt.jpg",
+      "image_title": "Rentnerin kalkuliert ihre Finanzen: Riester wird abgelöst, der Kampf um die Kunden beginnt."
+    },
+    {
+      "title": "Kurz vor der Rente: Soll ich zum Riester-Nachfolger wechseln?",
+      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101568828/altersvorsorgedepot-vor-der-rente-eine-recht-kennen-riester-sparer-kaum.html",
+      "image_url": "https://images.t-online.de/2026/12/ft4efvfQ-SLr/0x0:2121x1414/fit-in/1920x0/aeltere-frau-prueft-ihre-finanzen-ob-sich-der-wechsel-ins-altersvorsorgedepot-kurz-vor-der-rente-lohnt-haengt-vom-alten-vertrag-ab.jpg",
+      "image_title": "Ältere Frau prüft ihre Finanzen: Ob sich der Wechsel ins Altersvorsorgedepot kurz vor der Rente lohnt, hängt vom alten Vertrag ab."
+    },
+    {
+      "title": "Das ändert sich 2027 für Minijobber",
+      "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101542068/minijob-aenderung-2027-das-aendert-sich-fuer-millionen-arbeitnehmer.html",
+      "image_url": "https://images.t-online.de/2026/10/KjMLeG43jdvH/0x0:6192x4128/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0868531208"
+    },
+    {
+      "title": "Diese Krankenkassen werden 2027 teurer",
+      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-diese-krankenkassen-erhoehen-die-beitraege.html",
+      "image_url": "https://images.t-online.de/2026/12/L8b8P6mGY6Fn/0x0:4252x2835/fit-in/1920x0/gesundheitskarte-einer-krankenkasse-zahlreiche-kassen-heben-zum-jahreswechsel-ihre-zusatzbeitraege-an-bei-anderen-kassen-sinken-sie-derweil.jpg",
+      "image_title": "Gesundheitskarte einer Krankenkasse: Zahlreiche Kassen heben zum Jahreswechsel ihre Zusatzbeiträge an, bei anderen Kassen sinken sie derweil."
+    },
+    {
+      "title": "Was jetzt auf Rentner und Arbeitnehmer zukommt",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/renten-aenderungen-2027-das-aendert-sich-jetzt-bald-fuer-millionen-rentner.html",
+      "image_url": "https://images.t-online.de/2026/12/QKCvyZJXPwhb/0x0:2120x1413/fit-in/1920x0/aelteres-paar-liest-ein-schreiben-symbolbild-2027-aendern-sich-wieder-einige-regeln-bei-der-rente.jpg",
+      "image_title": "Älteres Paar liest ein Schreiben (Symbolbild): 2027 ändern sich wieder einige Regeln bei der Rente."
+    },
+    {
+      "title": "Inflation und Warenkorb: Grundlage zur Bestimmung der Inflationsrate",
+      "url": "https://www.t-online.de/finanzen/ratgeber/id_100159664/inflation-und-warenkorb-bestimmung-der-inflationsrate.html",
+      "image_url": "https://images.t-online.de/2023/04/NNG8gyJNKckB/0x1:2119x1413/fit-in/1920x0/der-warenkorb-gilt-als-grundlage-fuer-die-bewertung-der-inflation.jpg",
+      "image_title": "Der Warenkorb gilt als Grundlage für die Bewertung der Inflation."
+    },
+    {
+      "title": "Jahrgang 1961: Wann kann ich in Rente gehen?",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_100224466/rente-1961-geboren-wann-in-den-ruhestand-gehen-.html",
+      "image_url": "https://images.t-online.de/2023/08/B6be-4DCzYIO/168x222:1662x1108/fit-in/1662x0/eine-frau-blickt-auf-ihr-laptop-symbolbild-viele-menschen-moechten-frueher-in-rente-gehen-als-es-die-gesetzliche-regelaltersgrenze-vorsieht.jpg",
+      "image_title": "Eine Frau blickt auf ihr Laptop (Symbolbild): Viele Menschen möchten früher in Rente gehen, als es die gesetzliche Regelaltersgrenze vorsieht."
+    },
+    {
+      "title": "Für diese Rentner wird es besonders teuer",
+      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_46248794/krankenversicherung-in-der-rente-so-hoch-sind-die-kosten-fuer-rentner.html",
+      "image_url": "https://images.t-online.de/2021/05/88657056v2/150x85:1620x1080/fit-in/1620x0/eine-aerztin-im-gespraech-mit-einer-rentnerin-symbolbild-im-alter-sind-viele-menschen-in-der-krankenversicherung-der-rentner.jpg",
+      "image_title": "Eine Ärztin im Gespräch mit einer Rentnerin (Symbolbild): Im Alter sind viele Menschen in der Krankenversicherung der Rentner."
+    },
+    {
+      "title": "Wie viele Rentenpunkte sind maximal möglich?",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_91926866/maximale-rentenpunkte-2026-und-wie-viele-normal-sind.html",
+      "image_url": "https://images.t-online.de/2022/03/91926902v2/151x195:1618x1079/fit-in/1618x0/glueckliches-aelteres-paar-auf-einer-bank-symbolbild-je-mehr-rentenpunkte-sie-sammeln-desto-ueppiger-faellt-ihre-rente-aus.jpg",
+      "image_title": "Glückliches älteres Paar auf einer Bank (Symbolbild): Je mehr Rentenpunkte Sie sammeln, desto üppiger fällt Ihre Rente aus."
+    },
+    {
+      "title": "Darum ist die Beamtenpension oft höher als die gesetzliche Rente",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/altersvorsorgefuerbeamte/id_89857914/pension-fuer-beamten-darum-ist-sie-oft-hoeher-als-die-gesetzliche-rente.html",
+      "image_url": "https://images.t-online.de/2021/06/89889966v2/150x152:1620x1080/fit-in/1620x0/seniorenpaar-auf-der-terrasse-symbolbild-die-versorgung-von-pensionaeren-orientiert-sich-am-letzten-bruttogehalt.jpg",
+      "image_title": "Seniorenpaar auf der Terrasse (Symbolbild): Die Versorgung von Pensionären orientiert sich am letzten Bruttogehalt."
+    },
+    {
+      "title": "Wichtig für Rentenanspruch: Hier sollten Sie genau hinschauen",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_83780504/rentenversicherungsverlauf-pruefen-so-schliessen-sie-luecken-im-rentenkonto.html",
+      "image_url": "https://images.t-online.de/2024/01/WvWGYFnwRvS5/381x158:1742x1161/fit-in/1742x0/versicherungsverlauf-pruefen-das-erste-schreiben-erhalten-sie-zusammen-mit-ihrer-ersten-renteninformation.jpg",
+      "image_title": "Versicherungsverlauf prüfen: Das erste Schreiben erhalten Sie zusammen mit Ihrer ersten Renteninformation."
+    },
+    {
+      "title": "Wo finde ich meine Steuer-ID?",
+      "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_68654204/steuer-id-wo-finde-ich-meine-steueridentifikationsnummer-.html",
+      "image_url": "https://images.t-online.de/2025/09/lCZ6e4wv3V14/0x0:4000x2667/fit-in/1920x0/rentnerin-macht-eine-steuererklaerung-die-steuer-id-ist-dafuer-wichtig.jpg",
+      "image_title": "Rentnerin macht eine Steuererklärung: Die Steuer-ID ist dafür wichtig."
+    },
+    {
+      "title": "Versichern und Vorsorgen: Tipps für Ihren optimalen Schutz",
+      "url": "https://www.t-online.de/finanzen/versichern-und-vorsorgen/",
+      "image_url": "https://images.t-online.de/2023/05/ElbUS2cZCd3A/21x0:959x639/fit-in/959x0/image.jpg",
+      "image_title": "1059538634"
+    },
+    {
+      "title": "Wie aktive ETFs ein regelmäßiges Zusatzeinkommen ermöglichen können",
+      "url": "https://brand.story.t-online.de/regelmaessige-ertraege-aus-aktien/",
+      "image_url": "https://images.t-online.de/2026/11/z0OFCGoIQzx-/0x0:900x600/fit-in/900x0/image.jpg"
+    },
+    {
+      "title": "Vermögen allein reicht nicht",
+      "url": "https://www.t-online.de/finanzen/finanzielle-freiheit/",
+      "image_url": "https://images.t-online.de/2026/06/b1gvJHcXbRpl/1x0:999x666/fit-in/999x0/image.jpg",
+      "image_title": "2152959736"
+    },
+    {
+      "title": "Die neue Ära der Altersvorsorge beginnt",
+      "url": "https://www.t-online.de/finanzen/aktuelles/id_101446716/die-neue-aera-der-altersvorsorge-beginnt.html",
+      "image_url": "https://images.t-online.de/2026/09/9rb0lsXkrdlZ/150x0:1620x1080/fit-in/1620x0/image.jpg",
+      "image_title": "Wer finanziell früh vorsorgt, hat mehr Spielraum im Alter."
+    },
+    {
+      "title": "So schaffen Sie ein Fundament für die finanzielle Zukunft Ihrer Kinder",
+      "url": "https://www.t-online.de/finanzen/aktuelles/id_101445266/von-klein-an-gross-sparen-.html",
+      "image_url": "https://images.t-online.de/2026/09/7yo5zvZXYROD/150x0:1620x1080/fit-in/1620x0/mit-der-fruehstartrente-und-dem-juniordepot-legen-sie-wertvolle-grundsteine-fuer-die-zukunftsvorsorge-ihrer-kinder.jpg",
+      "image_title": "Früh anfangen, langfristig vorsorgen: Mit einem JuniorDepot können Eltern bereits mit kleinen Beträgen zur finanziellen Vorsorge ihrer Kinder beitragen. Die Frühstartrente könnte dafür einen zusätzlichen Impuls geben."
+    },
+    {
+      "title": "Warum benötige ich eine Banking-App?",
+      "url": "https://brand.story.t-online.de/t-online-erklaert-mobile-banking/",
+      "image_url": "https://images.t-online.de/2026/09/dPG5B9PdPgYo/0x0:1200x800/fit-in/1200x0/image.jpg"
+    }
+  ]
+}

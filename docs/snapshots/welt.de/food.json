@@ -1,0 +1,351 @@
+{
+  "timestamp": "2026-12-31T11:59:05+00:00",
+  "url": "https://www.welt.de/food/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "„Relativ dünnflüssig und zieht keine Fäden“ – der perfekte Raclette-Käse",
+      "teaser": "Nicht jeder Käse ist für Raclette oder Fondue geeignet: Schmelzpunkt, Konsistenz und Fließeigenschaften entscheiden über das Geschmackserlebnis. Schweizer Forscher haben herausgefunden, wie sich das perfekte Ergebnis erreichen lässt.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/694263c63e25dcaf036ad9af/05dcb8cb32bff97ab648eda2ce899671/ci23x11-w200/561297737-jpg",
+      "image_title": "Kaesefondue",
+      "topic": "Rezept",
+      "author": "Frederik Jötten"
+    },
+    {
+      "title": "Wie man aus nichts etwas macht",
+      "teaser": "Ein knusprig-käsiger Kartoffelpfannkuchen macht das meiste aus wenigen Zutaten und schmeckt kein bisschen nach Verzweiflungslösung. Resteverwertung ausdrücklich erlaubt!",
+      "url": "https://www.welt.de/food/essen/plus255618328/kartoffel-kaese-pfannkuchen-wie-man-aus-nichts-etwas-macht.html",
+      "image_url": "https://images.welt.de/67c95b6baa957f38967a5da1/1b1292a39bd8bbbfca40ace22e7bb41b/ci23x11-w200/kartoffelpfannkuchen-mit-kaese-und-polenta",
+      "image_title": "Kartoffelpfannkuchen mit Käse und Polenta",
+      "topic": "Kartoffel-Käse-Pfannkuchen",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Essen aus der Dose? Ja, bitte!",
+      "teaser": "Es gibt keinen Grund, bei Essen aus Dosen gleich den Untergang der Esskultur zu wittern. Für dieses Gericht schwingen wir den Dosenöffner gleich mehrfach. Dabei heraus kommt ein Blech herrlich rauchiger schwarzer Bohnen mit Chorizo und Pfützen geschmolzenen Käses.",
+      "url": "https://www.welt.de/food/essen/plus243536053/chipotle-bohnen-mit-chorizo-essen-aus-der-dose-ja-bitte.html",
+      "image_url": "https://images.welt.de/67db1e63a7ec4b4b052fb50a/9477cd7d88bcb409137b55449d111ff4/ci23x11-w200/c5c598e2-432d-4b69-8e04-3fe68645d6bca",
+      "image_title": "C5C598E2-432D-4B69-8E04-3FE68645D6BCa",
+      "topic": "Chipotle-Bohnen mit Chorizo",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Melonen-Bowle mit Riesling und Minze",
+      "teaser": "Bowle hat bei vielen den Ruf einer zuckrigen Brühe, die schnell betrunken und am Folgetag einen dicken Kopf macht. Zu Unrecht: Diese hier ist leicht, spritzig und dank drei Sorten Melone und frischer Minze auch noch hübsch anzuschauen.",
+      "url": "https://www.welt.de/food/trinken/",
+      "image_url": "https://images.welt.de/69d679d28b52f2de5d6b9316/43e979446e2e0f332d4c5aef2046b5e4/ci23x11-w200/melonenbowle",
+      "image_title": "Melonenbowle",
+      "topic": "Prickelnde Erfrischung"
+    },
+    {
+      "title": "Ein Getränk für das Urlaub-an-der-Poolbar-Gefühl",
+      "teaser": "Man nehme: Eine Wassermelone, einen Standmixer (notfalls Pürierstab) und minimale Vorausschau. Kaum etwas bietet so viel Erfrischung für Körper und Seele wie dieser einfache Drink.",
+      "url": "https://www.welt.de/food/trinken/plus252845986/Wassermelonen-Schluerf-mit-Schuss-Ein-Getraenk-fuer-das-Urlaub-an-der-Poolbar-Gefuehl.html",
+      "image_url": "https://images.welt.de/66b06e11c3cfd352dfe77f91/303262c0c00b880333e2858dae9555b5/ci23x11-w200/wassermelonen-schluerf-mit-minze",
+      "image_title": "Wassermelonen-Schlürf mit Minze",
+      "topic": "Wassermelonen-Schlürf mit Schuss",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Zehn Sommerdrinks mit niedrigem Kater-Risiko",
+      "teaser": "Achtung vor dem Pornstar Martini: Er gilt als der Drink, der den schlimmsten Kater verursacht. Hier finden Sie verträglichere Alternativen – vom alkoholfreien Spritz bis zum Sunshine Fizz. Plus: Der Lieblingsdrink von Deutschlands bestem Barkeeper.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/",
+      "image_url": "https://images.welt.de/67de38307de6aa7483879d4e/45447175edba1a5635435f81caa1ce06/ci23x11-w200/studio-shot-of-drinks-on-tray",
+      "image_title": "Drinks für heiße Tage",
+      "topic": "Mit und ohne Alkohol",
+      "author": "ICONIST-Redaktion"
+    },
+    {
+      "title": "Grillen ganz entspannt - das raten Profis",
+      "teaser": "Es muss nicht immer das große Barbecue sein. Mit der richtigen Vorbereitung und der passenden Ausstattung ist Grillen alltagstauglich. So können alle die Outdoor-Mahlzeit entspannt genießen.",
+      "url": "https://www.welt.de/food/entdecken/",
+      "image_url": "https://images.welt.de/6814d43810132913ef6077a0/d9d2dc99862511212b81a00702fd2936/ci23x11-w200/a-group-of-friends-helping-themselves-to-food-at-a-summer-barbecue",
+      "image_title": "Entspannter Grillabend",
+      "topic": "Stressfreies BBQ",
+      "author": "Ulrike Geist"
+    },
+    {
+      "title": "In den Walliser Alpen ist Cholera etwas Feines zum Essen",
+      "teaser": "Der Alltag der Walliser Bergbevölkerung war einst karg. Zu den typischen Gerichten zählte auch Cholera. Unsere Autorin ließ sich in einem Wirtshaus das Rezept geben und verspricht: Nachmachen lohnt sich, es schmeckt vorzüglich!",
+      "url": "https://www.welt.de/reise/nah/",
+      "image_url": "https://images.welt.de/65c0d14022c3637e12ee9f71/7096ee80f2058028d98faf137bf5c403/ci23x11-w200/wirtshaus-godswaergjistubu-2",
+      "image_title": "Wallis in der Schweiz: Das Haus, in dem sich das Restaurant „Godswärgjistubu“ in Albinen befindet, stammt aus dem Jahr 1636",
+      "topic": "Schweiz",
+      "author": "Barbara Blunschi"
+    },
+    {
+      "title": "SodaStream oder doch lieber eine Alternative – Diese Modelle gibt es",
+      "teaser": "Wassersprudler erfreuen sich großer Beliebtheit. Kein Wunder, bieten die Geräte doch neben der Entlastung vom Kistenschleppen auch eine positive Umweltbilanz im Vergleich zu abgefülltem Wasser. Dabei finden Sie auch abseits des bekannten Herstellers SodaStream einige Alternativen, mit denen sie in den Genuss von selbst gesprudeltem Wasser kommen.",
+      "url": "https://www.welt.de/wirtschaft/webwelt/",
+      "image_url": "https://images.welt.de/65816286b2dd000c38bbb273/c1cb9873f425b583c24bcd9569581a6c/ci23x11-w200/wasser-trinken",
+      "image_title": "Ein Glas Wasser mit Kohlensäure, hergestellt mit einer Sodastream-Alternative",
+      "topic": "Wassersprudler",
+      "author": "Markus Brandstetter"
+    },
+    {
+      "title": "Diese nachhaltigen Produkte sind Alternativen zum Backpapier",
+      "teaser": "Muss es noch Backpapier sein? Inzwischen ist die Auswahl an Alternativen groß: von Dauerbackpapier über Silikon-Backmatten zu Backsteinen.",
+      "url": "https://www.welt.de/food/kaufberatung-kueche/",
+      "image_url": "https://images.welt.de/67dea071a7ec4b4b05328065/d5348bcfbff7a143d202e5be146dd001/ci23x11-w200/making-christmas-cookies-with-mold",
+      "image_title": "Ein Mann sticht mit Formen Plätzchen aus",
+      "topic": "Kaufberatung",
+      "author": "Moritz Barthoff"
+    },
+    {
+      "title": "Darum ist dieser Trend mehr als kalter Kaffee",
+      "teaser": "Sie möchten kalt gebrauten Kaffee selber machen? Hier erfahren Sie, wie es geht, was Sie für das erfrischende Sommergetränk benötigen - und in welcher Kombination es besonders gut schmeckt.",
+      "url": "https://www.welt.de/food/kaufberatung-kueche/",
+      "image_url": "https://images.welt.de/67e080c4cee69c613c2daae1/e6d455be29b9549030958990c3228c83/ci23x11-w200/close-up-cold-brew-coffee-with-ice-ball-with-roasted-coffee-seed",
+      "image_title": "Cold Brew mit Eis und daneben ein paar Kaffeebonen auf einem Tisch",
+      "topic": "Cold Brew",
+      "author": "Kristina Baum"
+    },
+    {
+      "title": "Mit diesen Zuckeralternativen versüßen Sie ihr Leben",
+      "teaser": "Heutzutage ist in fast allen Produkten Zucker enthalten. Aber kann man Getränke und Gerichte – und damit auch das Leben – nicht auf andere Art versüßen? Von Süßstoffen über Zuckeraustauschstoffen bis hin zu Sirups, das sind die besten Zuckeralternativen.",
+      "url": "https://www.welt.de/food/kaufberatung-kueche/",
+      "image_url": "https://images.welt.de/67de97fa7de6aa748387e6d4/6c9f2d5faecc96b779bc8597ff8826cc/ci23x11-w200/suesskraut",
+      "image_title": "In einer Schale sind ein paar Würfel Haushaltszucker, daneben liegen ein paar Süßkrautblätter",
+      "topic": "Zuckeralternativen",
+      "author": "Alexandra Beste"
+    },
+    {
+      "title": "Warum deutsche Kost es viel schwerer hat als andere Landesküchen",
+      "teaser": "Für Trüffel in die Toskana oder für Braunkohl nach Bremen? Spezialitäten gelten als eigenständige Sehenswürdigkeiten. Doch deutsche Küche funktioniert nicht als Reiseziel.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b06d61dc75e09cb88d15784/d5b2f9a7141c1eb749c530bc48674561/ci23x11-w200/gettyimages-1296011328-jpg",
+      "image_title": "gegrillte Wurst auf Spiess, Grillwurst, Deutschland",
+      "topic": "Food Travel",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Ein Rezept mit Kompliment-Versprechen",
+      "teaser": "Mögen Sie Fleisch? Mögen Sie Wein? Mögen Sie es unkompliziert? Mögen Sie Komplimente und glückliche, satte Gesichter um Ihren Esstisch herum? Dann ist dieses Rezept für Sie.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus254103040/ochsenbaeckchen-ragu-mit-gremolata-ein-rezept-fuer-glueckliche-satte-gesichter.html",
+      "image_url": "https://images.welt.de/671499ce1eb02276e252eef1/902adb13767c1af89a24c1b956c3f793/ci23x11-w200/ochsenbaeckchen-ragu",
+      "image_title": "Ochsenbäckchen-Ragu",
+      "topic": "Ochsenbäckchen-Ragú mit Gremolata",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Zitronige Fleischklöße mit Parmesan und Spinat",
+      "teaser": "Wer kann schon Fleischklößchen widerstehen? Diese sind besonders zart und locker, durch und durch würzig mit Parmesan und einer zitronig-weinseligen Soße. Dazu gibt es Pasta und Spinat.",
+      "url": "https://www.welt.de/food/essen/plus244880340/rundum-koestlich-zitronige-fleischkloesse-mit-parmesan-und-spinat.html",
+      "image_url": "https://images.welt.de/67daba897de6aa748384fc3c/7214504186cbe1823ff50f9b79b54562/ci23x11-w200/zitronige-fleischkloesse-mit-parmesan-und-spinat",
+      "image_title": "Zitronige Fleischklöße mit Parmesan und Spinat",
+      "topic": "Rundum köstlich",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Tagliatelle mit „weißer“ Bolognese",
+      "teaser": "Ganz ohne Tomaten und mit Hackfleisch vom Schwein entsteht eine sehr einfache, dafür aber umso schmackhaftere Nudelsoße. Eine besonders wichtige Zutat ist Zeit: Das Ragú bianco muss langsam schmurgeln.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus247974276/rezept-tagliatelle-mit-weisser-bolognese-langsam-geschmort.html",
+      "image_url": "https://images.welt.de/67d9c396a7ec4b4b052e7d48/947b50c6c58d78329b2a48e10004c911/ci23x11-w200/tagliatelle-mit-weisser-bolognese",
+      "image_title": "Tagliatelle mit weißer Bolognese",
+      "topic": "Langsam geschmort",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Brathähnchen mit Weintrauben und Rosmarin",
+      "teaser": "Ein knusprig-braunes Brathähnchen bekommt süß-säuerliche Gesellschaft in Form von Trauben. Für gleichmäßiges Garen wird das Geflügel vor dem Braten geplättet – eine erstaunlich einfache Technik.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus241003117/brathaehnchen-rezept-knusprig-mit-trauben-knoblauch-und-kraeutern.html",
+      "image_url": "https://images.welt.de/67dbcc2da7ec4b4b053059b4/b7b3ab61a55efa3ec8ff22569f5333a9/ci23x11-w200/weltfood-traubenhuehnchen-9801",
+      "image_title": "weltfood_traubenhuehnchen-9801",
+      "topic": "Festlicher Abschied vom Sommer"
+    },
+    {
+      "title": "Das Beste, was trockenem Brot passieren kann",
+      "teaser": "Tonnenweise Brot landet jedes Jahr im Müll – auch aus Privathaushalten. Dabei lässt sich daraus noch so viel machen. Zum Beispiel dieser Auflauf mit reichlich Käse und noch mehr Gemüse, der alles verzeiht und nach viel mehr als Resteverwertung schmeckt.",
+      "url": "https://www.welt.de/food/essen/plus225244339/rustikaler-auflauf-mit-wirsing-das-beste-was-trockenem-brot-passieren-kann.html",
+      "image_url": "https://images.welt.de/67ded2bba7ec4b4b0532a053/975ff3b442b32f2387d9b588cdd7606d/ci23x11-w200/food-18112020-8447",
+      "image_title": "Brotauflauf mit Wirsing",
+      "topic": "Rustikaler Auflauf mit Wirsing",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Gefüllte Paprika Piemonteser Art",
+      "teaser": "Paprikahälften werden mit minimal wenigen Zutaten gefüllt und garen dann im Ofen, bis alles süß und schrumpelig ist. Allein der ölig-knoblauchig-gemüsige Saft, der beim Anschneiden auf den Teller läuft und dort eine rot-goldene Pfütze bildet, ist es wert.",
+      "url": "https://www.welt.de/food/essen/plus253243776/die-essenz-des-sommers-gefuellte-paprika-piemonteser-art.html",
+      "image_url": "https://images.welt.de/66d01d492ab5854a01133363/4a6669c6b783fc58348140c9772e4563/ci23x11-w200/paprika-piemonteser-art",
+      "image_title": "Paprika Piemonteser Art",
+      "topic": "Die Essenz des Sommers",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Ein überraschendes Dessert aus nur drei Zutaten",
+      "teaser": "Erstaunlich wenig Arbeit, erstaunlich großer Genuss: Cremig-säuerlicher griechischer Joghurt und Kaffee kommen hier zu einer Nachspeise zusammen, die jedem gelingt und fast jeden überzeugen dürfte.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus251767992/das-kann-jeder-ein-ueberraschendes-dessert-aus-nur-drei-zutaten.html",
+      "image_url": "https://images.welt.de/6659702b752030626bbe2ba3/825d4953ef19df6d4075939f020fa3e4/ci23x11-w200/griechischer-joghurt-mit-espressososse",
+      "image_title": "Griechischer Joghurt mit Espressosoße",
+      "topic": "Das kann jeder",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Nicht schön, aber köstlich",
+      "teaser": "Für dieses schlichte, aber überzeugende Pastagericht werden Auberginen langsam gegart, bis sie vollgesoffen sind mit Aromen und gutem Öl und fast zerfallen. Fotogen sind sie dann nicht mehr – aber kommt wahre Schönheit nicht eh von innen?",
+      "url": "https://www.welt.de/food/essen/plus241304271/rezept-pasta-mit-aubergine-nicht-schoen-aber-koestlich.html",
+      "image_url": "https://images.welt.de/67dbb8cd559c903aae810fbd/0c602189c0e562f4fb8ed92cc88491ad/ci23x11-w200/weltfood-spaghettiauberginen-9144",
+      "image_title": "Spaghetti mit Auberginensoße",
+      "topic": "Pasta mit Aubergine",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Das einzige Erdbeer-Rezept, das Sie wirklich brauchen",
+      "teaser": "Diesem Kuchen ist es schwer anzusehen, wie besonders gut er schmeckt. Stellen Sie sich einen besonders fluffigen und zugleich saftigen Rührteig vor, durchzogen von tiefroten Pfützen, die süß und etwas säuerlich und vor allem ganz intensiv nach Erdbeeren schmecken.",
+      "url": "https://www.welt.de/food/essen/plus69fa2e3dcd4a28c47001cc4c/erdbeerkuchen-aus-ruehrteig-ein-perfektes-sommer-rezept.html",
+      "image_url": "https://images.welt.de/69fa2e3dcd4a28c47001cc4c/d6e83f8b7dd078c7fd2940d86cf842b4/ci23x11-w200/weltfood-erdbeerkuchen-0888",
+      "image_title": "Erdbeerkuchen",
+      "topic": "Erdbeerpfützenkuchen",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Armenien – Wo die Küche nach Lebensfreude schmeckt",
+      "teaser": "Eine kulinarische Rundreise durch das Kaukasusland – in traditionelle Lokale, auf üppig bestückte Märkte und in Dörfer, in denen das Brot im Erdofen gebacken wird. Unsere Autorin hat sich durch die Heimat ihrer Vorfahren probiert.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6a7eeb862ea28efdb279145e/d1c194dac24502af337fc01a7a21fbfe/ci23x11-w200/gettyimages-1330704217-jpg",
+      "image_title": "Einfach und gut: Typisches armenisches Lokal in Gjumri, wo nach uralten Rezepten gekocht wird",
+      "topic": "Kulinarik im Kaukasus",
+      "author": "Celine Babachan"
+    },
+    {
+      "title": "Ist das noch Kuchen oder schon gesund?",
+      "teaser": "Dieses schnell angerührte, sommerliche Gebäck enthält Joghurt, Vollkornmehl und Früchte, schmeckt aber nach viel mehr als nur „gesund“. Mit einer großen Tasse Kaffee oder Tee versüßt ein Stück davon den Spätsommermorgen. Und jede andere Tageszeit auch.",
+      "url": "https://www.welt.de/food/essen/plus240687755/mit-blaubeeren-und-pfirsich-ist-das-noch-kuchen-oder-schon-gesund.html",
+      "image_url": "https://images.welt.de/66bc90e009af8a2fa5ed5f59/e3d6f8a6f940088f63fa85ecfa9d62fa/ci23x11-w200/weltfood-blaubeerpfirsichkuchen-8997",
+      "image_title": "weltfood_blaubeerpfirsichkuchen-8997",
+      "topic": "Mit Blaubeeren und Pfirsich",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Sommer-Frittata mit Kräutersalat",
+      "teaser": "An entspannten Sommertagen kann der Hunger sehr plötzlich sehr groß sein. Eine Frittata lässt sich in einem ruhigen Moment vorbereiten und wartet geduldig auf ihren großen Auftritt bei einem Essen al fresco. Dazu schmeckt ein feiner Kräutersalat.",
+      "url": "https://www.welt.de/food/plus246173414/leichte-mahlzeit-sommer-frittata-mit-kraeutersalat-rezept.html",
+      "image_url": "https://images.welt.de/668c04e3c22da971a1737d31/c59ec803ca3143c52724162174124aec/ci23x11-w200/sommer-frittata",
+      "image_title": "Sommer-Frittata",
+      "topic": "Leichte Mahlzeit",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Steak mit Fischsoße und „Streifensalat“",
+      "teaser": "Steak mit einer scharf-süß-salzigen Marinade, die fast jedem schmeckt, dazu ein Salat nach dem Baukastenprinzip: Ein Gericht, das vielen Vorlieben (und Abneigungen) gerecht wird, ohne nach Kompromiss zu schmecken.",
+      "url": "https://www.welt.de/food/essen/plus256309162/aromatisches-sommergericht-steak-mit-fischsosse-und-streifensalat.html",
+      "image_url": "https://images.welt.de/685d152468273a6fda1e1773/0262ff2eca980c86fe9a8337e2b044de-master/ci23x11-w200/streifensalat-mit-steak",
+      "image_title": "Steak mit Fischsoße und Streifensalat",
+      "topic": "Aromatisches Sommergericht",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Gesund, günstig, unkompliziert – dieses Linsengericht lohnt sich",
+      "teaser": "Linsen und Reis: Das ist gesund und günstig. Dass es außerdem noch ganz hervorragend schmeckt, dafür sorgen eine Menge Gewürze und noch mehr knusprige Zwiebeln. Wir bereiten es arbeitssparend im Ofen zu und haben außerdem jede Menge Ideen, wie dieses einfache, aber aromatische Gericht kombiniert werden kann.",
+      "url": "https://www.welt.de/food/essen/plus251631042/aus-dem-ofen-guenstig-gesund-unkompliziert-dieses-linsengericht-lohnt-sich.html",
+      "image_url": "https://images.welt.de/664dce121e258259cdd327bf/99969804a4c38f581815bdc6e3bfb561/ci23x11-w200/weltfood-linsen-4879",
+      "image_title": "weltfood_linsen-4879_",
+      "topic": "Aus dem Ofen",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Bei diesem Salat bekommt die Küche Hitzefrei",
+      "teaser": "An warmen und heißen Sommertagen hat niemand so richtig Lust zu kochen, oder? Wie gut, dass Sie für diesen erfrischenden, üppigen Salat nur den Kühlschrank öffnen müssen.",
+      "url": "https://www.welt.de/food/essen/plus6a299703fbd55a72ddb56a13/mit-raeucherfisch-und-dill-vinaigrette-bei-diesem-salat-bekommt-die-kueche-hitzefrei.html",
+      "image_url": "https://images.welt.de/6a299703fbd55a72ddb56a13/ec1c446b2049670d8eb319b44068be00/ci23x11-w200/weltfood-wedgesalat-9199",
+      "image_title": "weltfood_wedgesalat-9199",
+      "topic": "Mit Räucherfisch und Dill-Vinaigrette",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Dieses Hauptgericht vom Grill macht nicht nur Vegetarier glücklich",
+      "teaser": "Wenn Zucchini klein geerntet werden, schmecken sie besonders gut, zum Beispiel vom Grill mit vielen Kräutern. Das geht schnell und kann auf dem Teller sogar eine Bratwurst ersetzen – oder ergänzen.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus69d544f8a77ea0de710d7756/vegetarisch-grillen-zucchini-mit-basilikum-und-pinienkernen.html",
+      "image_url": "https://images.welt.de/69d544f8a77ea0de710d7756/2c82a0b2b7812002df7c96eec8f9eafa/ci23x11-w200/weltfood-082021-2720",
+      "image_title": "Gegrillte Zucchini",
+      "topic": "Zucchini mit Basilikum und Pinienkernen",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Eine Nudel für große Hitze – und großen Hunger",
+      "teaser": "Wenn es sehr heiß ist, kann Kochen schnell überfordern. Für dieses sommerliche Pasta-Gericht müssen Sie den Herd nur um die zehn Minuten lang bewachen, alles andere kommt kalt dazu.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus6a205d431f46a650bff5e70b/sommerliches-pasta-gericht-dieses-rezept-trotzt-den-heissen-temperaturen.html",
+      "image_url": "https://images.welt.de/6a205d431f46a650bff5e70b/81fd9468c11701b291f2a9a29bf2acdf/ci23x11-w200/spaghetti-mit-salsa-cruda",
+      "image_title": "Spaghetti mit Salsa Cruda",
+      "topic": "Spaghetti mit Salsa Cruda",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Wenn das Leben dir Zitronen gibt – mach diese Tarte au Citron daraus",
+      "teaser": "Tarte au Citron strahlt gegen saisonalen Trübsinn an. Dieses Rezept für den Dessert-Klassiker führt zwei Abkürzungen ein, die es sogar noch besser machen – ausgedacht von einem erfahrenen Patissier.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/",
+      "image_url": "https://images.welt.de/69ef9bdeb61a65069a48138b/a34d90931403936ba524b6742a1b7241/ci23x11-w200/tarte-au-citron",
+      "image_title": "Tarte au Citron",
+      "topic": "Rezept",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Griechischer Bohneneintopf mit Dill und Feta",
+      "teaser": "Grüne Bohnen und Kartoffeln schmoren in einer aromatischen Brühe aus Tomaten, Kräutern und viiiiiiel Olivenöl: ein feines Gericht für unerwartet kühle Frühlingstage und „Schietwetter“.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/",
+      "image_url": "https://images.welt.de/6a035d58cd4a28c470025358/658019d1f961ade549c1c35ef017f61d/ci23x11-w200/griechischer-bohneneintopf-mit-kartoffeln-und-feta",
+      "image_title": "Griechischer Bohneneintopf mit Kartoffeln und Feta",
+      "topic": "Fasolakia",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Wie man aus nichts etwas macht",
+      "teaser": "Ein knusprig-käsiger Kartoffelpfannkuchen macht das Beste aus wenigen Zutaten und schmeckt kein bisschen nach Verzweiflungslösung. Resteverwertung ausdrücklich erlaubt!",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/",
+      "image_url": "https://images.welt.de/69d7d6c5246b3860d50213a1/1b1292a39bd8bbbfca40ace22e7bb41b/ci23x11-w200/kartoffelpfannkuchen-mit-kaese-und-polenta",
+      "image_title": "Kartoffelpfannkuchen mit Käse und Polenta",
+      "topic": "Kartoffel-Käse-Pfannkuchen",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Das Osterlamm vom Grill",
+      "teaser": "Warum nicht mal das Osterlamm auf dem Grill zubereiten? Eine entbeinte Schulter eignet sich besonders gut. Eine knallgrüne Paste aus Kräutern und Gewürzen kommt sowohl als Marinade als auch als Soße zum Einsatz.",
+      "url": "https://www.welt.de/food/essen/plus244523550/Lammschulter-mit-Chermoula-Das-Osterlamm-vom-Grill.html",
+      "image_url": "https://images.welt.de/67dad5f97de6aa7483851a07/ba4f272f727ca6162b639130d84160cd/ci23x11-w200/lammschulter-vom-grill-mit-chermoula",
+      "image_title": "Lammschulter vom Grill mit Chermoula",
+      "topic": "Lammschulter mit Chermoula",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Verschweinter Fisch auf Rahmsauerkraut",
+      "teaser": "Ein Stück Fisch wird gewürzt wie ein Schweinebraten und gart dann sanft auf einem Bett aus Sauerkraut mit einem Klecks Schmand. Das Ergebnis schmeckt deftig, liegt aber nicht schwer im Magen.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/plus69c19382dc49aa83e414d19c/deftig-aber-leicht-verschweinter-fisch-auf-rahmsauerkraut.html",
+      "image_url": "https://images.welt.de/69c19382dc49aa83e414d19c/e838dd4c238a20fc9271d0eb980c4f56/ci23x11-w200/verschweinter-fisch",
+      "image_title": "Verschweinter Fisch",
+      "topic": "Deftig, aber leicht",
+      "author": "Katharina James"
+    },
+    {
+      "title": "Wenn das Leben dir Zitronen gibt – mach diese Tarte au Citron daraus",
+      "teaser": "Tarte au Citron strahlt gegen saisonalen Trübsinn an. Dieses Rezept für den Dessert-Klassiker führt zwei Abkürzungen ein, die es sogar noch besser machen – ausgedacht von einem erfahrenen Patissier.",
+      "url": "https://www.welt.de/iconist/essen-und-trinken/",
+      "image_url": "https://images.welt.de/6924294391f9f84f4b4d63a1/a34d90931403936ba524b6742a1b7241/ci23x11-w200/tarte-au-citron",
+      "image_title": "Tarte au Citron",
+      "topic": "Rezept",
+      "author": "Katharina James"
+    }
+  ]
+}

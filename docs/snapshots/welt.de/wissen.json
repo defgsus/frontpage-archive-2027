@@ -1,0 +1,992 @@
+{
+  "timestamp": "2026-12-31T11:58:59+00:00",
+  "url": "https://www.welt.de/wissenschaft/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
+      "teaser": "Resilient ist man oder nicht. Dieser weitverbreiteten Annahme widerspricht Resilienzforscher Klaus Lieb. Warum viele Menschen widerstandsfähiger sind, als sie denken, und wie sich mentale Kraft trainieren lässt.",
+      "url": "https://www.welt.de/gesundheit/plus69df61ae4706f3bdb8a96b56/resilienzforscher-diese-faktoren-stabilisieren-die-psyche-staerker-als-viele-denken.html",
+      "image_url": "https://images.welt.de/69df61ae4706f3bdb8a96b56/dc676465fa1945e410dacd822045a497-master/ci23x11-w200/gettyimages-2254012274-1-jpg",
+      "image_title": "Close-up of thoughtful man with hand on chin",
+      "topic": "Mentale Stärke",
+      "author": "Larena Klöckner"
+    },
+    {
+      "title": "„Dann könnte der Kessler-Effekt eintreten. Ein großes Schreckensszenario der Weltraumforschung“",
+      "teaser": "Elon Musk will eine Million Satelliten ins All schicken. Astrophysiker Jonathan McDowell warnt vor einer Kettenreaktion im Orbit und gefährlichen Asteroiden, die unentdeckt bleiben – mit verheerenden Folgen für die Menschheit.",
+      "url": "https://www.welt.de/wissenschaft/plus6b1182c2d08af517bfabc17b/elon-musk-plant-eine-million-satelliten-im-all-astrophysiker-warnt-vor-den-folgen-fuer-die-erde.html",
+      "image_url": "https://images.welt.de/6b1182c2d08af517bfabc17b/4f9b2bbf26ad76e8a61da56160ea8da0/ci23x11-w200/gettyimages-1740374447-2-jpg",
+      "image_title": "Jonathan McDowell, britischer Astrophysiker und internationaler Experte für Weltraumaktivitäten",
+      "topic": "Satellitenflut im All",
+      "author": "Verena Müller"
+    },
+    {
+      "title": "„Dieses Bild stach schon bei der allerersten Betrachtung hervor“",
+      "teaser": "Blitzspektakel, Nebelfelder und Regenbögen: Die diesjährigen Gewinner des Fotowettbewerbs der königlich-britischen Wetter-Gesellschaft setzen beeindruckende Naturphänomene wunderschön in Szene.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b0857e809772de3718502dd/92a0769ae7ca88ce31758a8511142d95/ci23x11-w200/ah051-triple-strike-nyc-dan-martland-jpeg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Wetter-Fotos 2026",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "„Ich kann mich genau an den Moment erinnern, als ich vom Tod meiner Schwester erfuhr“",
+      "teaser": "In der Trauer um ein verstorbenes Kind werden die überlebenden Geschwister oft übersehen. WELT-Leser berichten, wie sie als Kinder und Jugendliche den Tod einer Schwester oder eines Bruders erlebt haben.",
+      "url": "https://www.welt.de/gesundheit/article6b3265a45a25007e0a36e878/trauer-um-geschwister-ich-kann-mich-genau-erinnern-als-ich-vom-tod-meiner-schwester-erfuhr.html",
+      "image_url": "https://images.welt.de/6b3265a45a25007e0a36e878/bdf23a5f069a9e614f8258184be2a2bb/ci23x11-w200/gettyimages-650058733-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Leser erzählen",
+      "author": "Claudia Ehrenstein"
+    },
+    {
+      "title": "„Ich wurde versorgt, aber keiner hat mit mir darüber gesprochen, wie es mir geht“",
+      "teaser": "Stirbt ein Kind, schmerzt der Verlust nicht nur Eltern, sondern auch Geschwister. Doch ihre Trauer wird oft übersehen. Experten erklären, was diese Jungen und Mädchen brauchen.",
+      "url": "https://www.welt.de/gesundheit/plus6b3362695a25007e0a36f560/tod-von-geschwistern-viele-kinder-trauern-im-stillen-andere-zeigen-wut-aggression-und-unruhe.html",
+      "image_url": "https://images.welt.de/6b3362695a25007e0a36f560/811a785e4856d56f90b2dd4cac55fcbd/ci23x11-w200/gettyimages-559556463-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Tod von Geschwistern",
+      "author": "Claudia Ehrenstein"
+    },
+    {
+      "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
+      "teaser": "Die moderne westliche Ernährung schadet unserem Darm. Der weltweit anerkannte Epidemiologe und Ernährungsexperte Tim Spector nennt sieben Getränke, die Ihr Mikrobiom unbemerkt zerstören – und die gesunden Alternativen.",
+      "url": "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/hafermilch-am-ende-hat-man-eine-furchtbare-kombination-aus-zucker-und-fett.html",
+      "image_url": "https://images.welt.de/6b05946aaabf9675c80f360f/99736fc3c82d92b948b60d869eef5267-master/ci23x11-w200/gettyimages-2267448913-jpg",
+      "image_title": "Der Brite Tim Spector gilt als einer der führenden Ernährungsmediziner",
+      "topic": "Darmgesundheit",
+      "author": "Damon Syson"
+    },
+    {
+      "title": "Schlechte Ernährung hängt mit Millionen Todesfällen zusammen. Das sind die drei Hauptfaktoren",
+      "teaser": "Eine schlechte Ernährung hängt mit fast 14 Prozent aller weltweiten Todesfälle zusammen. Drei Essgewohnheiten fallen dabei besonders stark ins Gewicht. Deutschland sticht in einem Punkt heraus.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b336cdba11b8fcd3184d0ba/6d703a98ddd8787e24ab7d8ff8077bf1/ci23x11-w200/gettyimages-1352706643-jpg",
+      "image_title": "Es heißt, ein Apfel am Tag sei gut für die Gesundheit",
+      "topic": "Stoffwechsel"
+    },
+    {
+      "title": "Was ein Monat ohne Alkohol wirklich im Körper verändert",
+      "teaser": "Alkohol schadet, aber wie sehr wirklich? Wie verändern sich Schlaf, Herz-Kreislauf, Leberfett, Haut, Stoffwechsel und Psyche, wenn man einen Monat konsequent nüchtern bleibt? Das erstaunliche Ergebnis.",
+      "url": "https://www.welt.de/gesundheit/plus6ae345eb17b020aa62e90322/nuechtern-fuer-einen-monat-nach-drei-wochen-kann-der-blutdruck-sinken.html",
+      "image_url": "https://images.welt.de/6ae345eb17b020aa62e90322/e33fc2772445b997996b16279be16708-master/ci23x11-w200/gettyimages-1313509336-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Selbstversuch",
+      "author": "Flic Everett"
+    },
+    {
+      "title": "Starkoch Johann Lafer hat durch Chemotherapie teilweise Geschmackssinn verloren",
+      "teaser": "Der Starkoch Johann Lafer gibt in einem „Bild“-Interview Einblicke in sein Leben mit Lymphdrüsenkrebs. Die Chemotherapie habe auch Auswirkungen auf seinen Geschmackssinn.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b26cd0fb95cbfb855acc6a3/b3ec736b5aa22d3c163d531798cac730-master/ci23x11-w200/612626174-jpg",
+      "image_title": "Johann Lafer bei einem Auftritt im August",
+      "topic": "Krebserkrankung"
+    },
+    {
+      "title": "Diese unterschätzte Gesundheitsgefahr geht von Kaminfeuern aus",
+      "teaser": "Ein Kamin gilt als Inbegriff der Gemütlichkeit. Doch eine neue Langzeitstudie zeigt, dass das Heizen mit Holz besonders im Alter gesundheitliche Folgen haben könnte. Was Forscher herausgefunden haben und worauf Besitzer unbedingt achten sollten.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b24e7b56c464769a4e836c7/6762b3ef59433ff72e734503ac8eb6a3/ci23x11-w200/gettyimages-2253958811-jpg",
+      "image_title": "Kaminfeuer sorgen für Gemütlichkeit, bergen aber auch Risiken",
+      "topic": "Lungenkrebs",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Diese Lipidarten in Nüssen hängen mit einem gesteigerten mitochondrialen Stoffwechsel zusammen“",
+      "teaser": "Walnüsse haben mehr Kalorien als die gleiche Menge Schokolade. Trotzdem gelten sie als besonders gesund. Welche erstaunlichen Effekte sie auf unseren Stoffwechsel haben, haben US-Forscher untersucht.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b22ab1a10ac5a83e014b602/382db6210c7901ff3a555a79ab4f1c4e-master/ci23x11-w200/gettyimages-2172537062-jpg",
+      "image_title": "Close-up of hand holding walnuts",
+      "topic": "Mikrobiom",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "Die erheblichen Schwächen des neuen Standard-Bluttests auf Prostatakrebs",
+      "teaser": "Ein Bluttest soll helfen, Prostatakrebs frühzeitig zu erkennen. Doch Männer mit ähnlichen Werten können ein sehr unterschiedliches Krebsrisiko haben. Forscher identifizieren genetische Faktoren, um die Einschätzung zu verbessern.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b2249ee2390cebdff15f780/b0a82c4775bd83d5d3aa2e747cf0a6cc/ci23x11-w200/gettyimages-909208320-jpg",
+      "image_title": "Prostatakrebs zählt zu den häufigsten Krebserkrankungen bei Männern",
+      "topic": "Früherkennung"
+    },
+    {
+      "title": "Naturschutzbund verleiht „Dinosaurier des Jahres“ an Bundesregierung",
+      "teaser": "Der Nabu kürt die Energiepolitik der Bundesregierung zum „Dinosaurier des Jahres“. Wirtschaftsministerin Katherina Reiche erhält den Negativpreis stellvertretend.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b33ee132e7f6136c9ba8459/8d2efd487d2d6e3d8cff6742c4c8469b-master/ci23x11-w200/gyi-2308676939-jpg",
+      "image_title": "An Wirtschaftsministerin Katherina Reiche soll der Preis stellvertretend für die Bundesregierung überreicht werden",
+      "topic": "Negativpreis"
+    },
+    {
+      "title": "Licht und Ton gegen Alzheimer – was hinter der Hoffnung auf fünf gewonnene Monate steckt",
+      "teaser": "Licht und Töne könnten Alzheimer verlangsamen. Teresa Cramer forscht dazu am MIT in den USA. Die Neurowissenschaftlerin ordnet eine neue Studie ein, die Hoffnung im Kampf gegen Demenz weckt.",
+      "url": "https://www.welt.de/gesundheit/plus6b166e0b4c3fcf93ffb14062/demenz-licht-und-ton-gegen-alzheimer-was-hinter-der-hoffnung-auf-fuenf-gewonnene-monate-steckt.html",
+      "image_url": "https://images.welt.de/6b166e0b4c3fcf93ffb14062/e0341fc16252a2d0b71a6d739c4ec3a4/ci23x11-w200/gettyimages-1369915110-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Demenz",
+      "author": "Teresa Cramer"
+    },
+    {
+      "title": "China, Russland, USA und Europa – wer im Rennen zum Mond vorn liegt",
+      "teaser": "USA, China, Russland und Europa liefern sich einen neuen Wettlauf zum Mond. Für 2027 stehen ehrgeizige Missionen an. Doch eine einst führende Raumfahrtnation droht, international weiter zurückzufallen.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b321dfb5a25007e0a36df7b/8289ed52a1805dd2f3ada7d47fe8bdd3-master/ci23x11-w200/1797322169517-afp-d8hu7kk-jpg",
+      "image_title": "Astronauten der Mission „Artemis II“ schossen im April 2026 dieses Foto von dem Mond. Im Hintergrund ist die Erde zu sehen",
+      "topic": "Mondmissionen 2027"
+    },
+    {
+      "title": "„Folgen Sie meinem Plan, bringen Sie Ihren Blutzucker binnen sieben Tagen in den Normalbereich“",
+      "teaser": "Sport senkt das Diabetes-Risiko nicht, und Übergewicht erhöht es auch nicht zwangsläufig. Der führende Experte Professor Roy Taylor erklärt den relevanten Mechanismus im Körper und welche Schritte den Prozess sicher umkehren.",
+      "url": "https://www.welt.de/gesundheit/plus6acb8fea61b3d4c01d3e33c1/diabetes-risiko-folgen-sie-meinem-plan-bringen-sie-ihren-blutzucker-binnen-7-tagen-in-den-normalbereich.html",
+      "image_url": "https://images.welt.de/6acb8fea61b3d4c01d3e33c1/e965aa7cc4d28dc7a6b53927be0a3841/ci23x11-w200/417895957-guzelian-jpg",
+      "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
+      "topic": "Stoffwechsel-Experte",
+      "author": "Roy Taylor"
+    },
+    {
+      "title": "Erstmals bei einem Schimpansen – Herzschrittmacher rettet Roger das Leben",
+      "teaser": "Was tun, wenn ein Affe an Herzproblemen leidet? Beim Schimpansen Roger gelang Tierärzten in den USA ein weltweit einzigartiger Eingriff – dank einer besonderen Technik. Vom Ausgang der OP hing auch das Schicksal seiner Artgenossen im Schutzgebiet ab.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b2b8c77e9cfd9da2668e65c/ab2a10a7fa778a1487390d2eb03fc60b-master/ci23x11-w200/apdpa-ce637540e33f44379decc01f9bf29ee1-jpg",
+      "image_title": "Schimpanse Roger während seiner Operation am Herzen",
+      "topic": "Kardiologie"
+    },
+    {
+      "title": "Mit zehn Minuten pro Tag zum Experten für Künstliche Intelligenz",
+      "teaser": "Sie hören überall von Künstlicher Intelligenz, wissen aber nicht, womit Sie konkret anfangen sollen? Mit dem WELT KI-Pass verstehen Sie das Prinzip hinter generativer KI und lernen in dieser Masterclass, zielgenau zu prompten, um Ihren Alltag effizienter zu gestalten.",
+      "url": "https://www.welt.de/premium/plus256238730/KI-Kurs-Mit-zehn-Minuten-pro-Tag-zum-Experten-fuer-Kuenstliche-Intelligenz.html",
+      "image_url": "https://images.welt.de/68494376f70d7419eccdc10a/f8ebcdc72003425093e8d9df42314953/ci23x11-w200/dwosb-ki-pass-schnittbogen-folge-01",
+      "image_title": "1. Folge Welt-KI-Pass",
+      "topic": "WELT KI-Pass"
+    },
+    {
+      "title": "Wer heimlich „Soll ich mich trennen?“ denkt, ist auf dem richtigen Weg",
+      "teaser": "Trennungsgedanken sind oft mit Scham und Angst besetzt und werden lange verdrängt. Eher bindet man Freunde in die Entscheidungsfindung ein als den Partner. Woran merkt man, dass die Liebe am Ende ist? Was sind Gründe, zu gehen – und was bloß Ausreden?",
+      "url": "https://www.welt.de/wissenschaft/plus236142348/Beziehung-Wer-heimlich-Soll-ich-mich-trennen-denkt-ist-auf-dem-richtigen-Weg.html",
+      "image_url": "https://images.welt.de/6717adaa54022378ac1c1ed8/ed0df0f090ee8c25a1565a7bda56bc5f/ci23x11-w200/extreme-wide-shot-of-mature-couple-watching-sunrise-from-infinity",
+      "image_title": "An einem schönen Früher festzuhalten und auf ein besseres Bald zu hoffen, das reicht irgendwann nicht mehr",
+      "topic": "Partnerschaft und Liebe",
+      "author": "Clara Ott"
+    },
+    {
+      "title": "So zaubern Sie spielerisch Bastelvorlagen, Kindergeschichten und Backrezepte mit KI",
+      "teaser": "Sie möchten mit Ihren Kindern oder Enkelkindern gemeinsam Neues entdecken? Der WELT KI-Pass zeigt Ihnen sieben Ideen, wie Sie KI nutzen können, um Malvorlagen, Gute-Nacht-Geschichten, Kochrezepte individuell zu gestalten – mit vielen Prompts und Video-Tutorial.",
+      "url": "https://www.welt.de/premium/plus256198446/KI-fuer-Kinder-Sieben-geniale-Tricks-fuer-fantasievolle-Spiele-und-Geschichten.html",
+      "image_url": "https://images.welt.de/683d712f5f7a8d25a5beb4b2/b451ccf8b9bf990e2ff3233b127753de/ci23x11-w200/dwosb-ki-pass-schnittbogen-folge-06",
+      "image_title": "KI-Pass Folge 6 Banner",
+      "topic": "WELT KI-Pass"
+    },
+    {
+      "title": "Dr. Emi, die Botox-Feministin",
+      "teaser": "„Dr. Emi“ nennt sich die Dermatologin Emi Arpa in den sozialen Netzwerken. Die Fachärztin vertreibt ihre eigene Beauty-Serie und lobt Botox. Wer ist die Frau, die ein Vorbild sein will, aber auch Erfolg haben möchte? Fragen zu Widersprüchen weicht sie aus – und zieht sich zurück.",
+      "url": "https://www.welt.de/wissenschaft/plus253353866/Skincare-Influencerin-Dr-Emi-die-Botox-Feministin.html",
+      "image_url": "https://images.welt.de/66e13b5179765c359f23bf37/0aa866877e305d165ccfcefa4bd17c5f/ci23x11-w200/emi-arpa-zur-einmaligen-verwendung-fuer",
+      "image_title": "Emi Arpa",
+      "topic": "Dermatologie",
+      "author": "Wiebke Bolle"
+    },
+    {
+      "title": "„Das ist an dieser Rakete jetzt komplett neu“, sagt Ulrich Walter",
+      "url": "https://www.welt.de/wissenschaft/video6b2a2e0266f4895ef19b8406/starship-testflug-das-ist-an-dieser-rakete-jetzt-komplett-neu-sagt-ulrich-walter.html",
+      "image_url": "https://images.welt.de/6b2a2e0266f4895ef19b8406/53d93a6f997a61fcf2e64b1a038182b0/ci16x9-w200/gyi-2311095139-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Starship-Testflug",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Dieses Management, das Habeck in dieser Zeit zu verantworten hat, ist doch ziemlich dubios“",
+      "url": "https://www.welt.de/wissenschaft/video6b16f13bb7d040826c923d0c/abschaltung-der-atomkraftwerke-dieses-management-das-habeck-in-dieser-zeit-zu-verantworten-hat-ist-doch-ziemlich-dubios.html",
+      "image_url": "https://images.welt.de/6b16f13bb7d040826c923d0c/28e4ef00c1cbebbe3a9edbc2a0cb22ce-master/ci16x9-w200/bojanowski-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Abschaltung der Atomkraftwerke",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Die mentale Integrität muss erhalten bleiben“",
+      "url": "https://www.welt.de/videos/video6b0733ea0d5af5eba2d36724/neurotechnologie-die-mentale-integritaet-muss-erhalten-bleiben.html",
+      "image_url": "https://images.welt.de/6b0733ea0d5af5eba2d36724/4612697b110a01db2b2a4b8f734668c4/ci16x9-w200/faisal-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Neurotechnologie",
+      "author": "5 Min"
+    },
+    {
+      "title": "„Wollen nächstes Jahr in Richtung chronische Implantation gehen“",
+      "url": "https://www.welt.de/videos/video6b071b01d4a4a3142c573b0a/gehirn-computer-schnittstelle-wollen-naechstes-jahr-in-richtung-chronische-implantation-gehen.html",
+      "image_url": "https://images.welt.de/6b071b01d4a4a3142c573b0a/b4e2b28478bfb4d5ae636ab1da506b30/ci16x9-w200/as-award-2026-partner-clemens-fischer-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Gehirn-Computer-Schnittstelle",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Die medizinische Sicherheit wird weiterhin das Wichtigste sein“",
+      "url": "https://www.welt.de/videos/video6b06e26acd4642ba2eb1883b/op-weltpremiere-in-deutschland-die-medizinische-sicherheit-wird-weiterhin-das-wichtigste-sein.html",
+      "image_url": "https://images.welt.de/6b06e26acd4642ba2eb1883b/92f42eed5da224d831752472a58af502/ci16x9-w200/meyer-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "OP-Weltpremiere in Deutschland",
+      "author": "8 Min"
+    },
+    {
+      "title": "„Dann hätte Putin die ganze Welt gegen sich und das kann er sich nicht leisten“",
+      "url": "https://www.welt.de/wissenschaft/video6b0436df172877701c06ff36/atombombe-im-all-dann-haette-putin-die-ganze-welt-gegen-sich-und-das-kann-er-sich-nicht-leisten.html",
+      "image_url": "https://images.welt.de/6b0436df172877701c06ff36/e9f5c33a64b607be67ff5ebb61b82297/ci16x9-w200/walter-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Atombombe im All",
+      "author": "9 Min"
+    },
+    {
+      "title": "Wie lässt sich verhindern, dass die Depression zurückkehrt?",
+      "teaser": "Eine Depression verschwindet nicht von heute auf morgen. Oft bemerkt das Umfeld die ersten Fortschritte sogar früher als die Betroffenen selbst. Zwei Psychiater erklären, welche Anzeichen Hoffnung machen und was für Stabilität sorgt.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b360c665a25007e0a372570/8cb8f9b56bcfe33b4aab03d108cf18b0/ci23x11-w200/gettyimages-2310283370-jpg",
+      "image_title": "A mature woman hides under the blanket and holds a smartphone in her hands. Morning light, dark style. Hiding from the news and the outside world.",
+      "topic": "Psychische Gesundheit"
+    },
+    {
+      "title": "„Wir beeinflussen über Lebensstil und Gefäßgesundheit, wie stark das Gehirn geschädigt wird“",
+      "teaser": "Peter Vajkoczy ist einer der besten Gehirnchirurgen der Welt. Kaum jemand versteht das Gehirn so gut wie er. Der Charité-Arzt erklärt, welche Gewohnheiten das Organ langfristig gesund halten.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6ac39b0eb463632216aa953a/a442e7e9c384c038307389b6b769923a/ci23x11-w200/dscf0880-jpeg",
+      "image_title": "Peter Vajkoczy - deutscher Neurochirurg und Hochschullehrer - Direktor der Klinik für Neurochirurgie an der Charite",
+      "topic": "Gehirnchirurg Peter Vajkoczy",
+      "author": "Larena Klöckner"
+    },
+    {
+      "title": "Lauterbach sieht Deutschland bei neuer Pandemie vor einem großen Vertrauensproblem",
+      "teaser": "Eine neue Pandemie könnte Deutschland vor große Herausforderungen stellen. Ex-Gesundheitsminister Karl Lauterbach sieht vor allem das schwindende Vertrauen in die Politik als Gefahr – und macht dafür auch zwei Parteien verantwortlich.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b3150725a25007e0a36d566/2c40b641c8bfbf5e47621aac9d9ab84b/ci23x11-w200/548820770-jpg",
+      "image_title": "Der ehemalige Bundesgesundheitsminister Karl Lauterbach sieht die Skepsis gegenüber staatlichen Maßnahmen als großes Risiko für die nächste Pandemie",
+      "topic": "Corona-Aufarbeitung"
+    },
+    {
+      "title": "Krankenhausreform bleibt weitgehend wirkungslos – Krankenkassen üben scharfe Kritik",
+      "teaser": "Spezialisierte Kliniken, bessere Behandlungsqualität und eine moderne Krankenhauslandschaft: Das waren die Ziele der Reform. Doch eine Analyse zeigt, dass sich für die meisten Patienten offenbar wenig ändern wird. Die Krankenkassen sind alarmiert.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b3151d5a11b8fcd3184adbb/d93bc08b2e4b3451c1af87053bbaa1cf-master/ci23x11-w200/dpa-com-261001-935-1648720-jpg",
+      "image_title": "Die Krankenhausreform sollte die medizinische Versorgung grundlegend verbessern. Doch die Krankenkassen kommen zu einem alarmierenden Ergebnis",
+      "topic": "Gesundheitspolitik"
+    },
+    {
+      "title": "Warum nur wenige Schlucke genügen, um den Durst zu stillen",
+      "teaser": "Wasser erreicht das Blut erst nach Minuten. Doch der Durst vergeht schon nach Sekunden: Forscher haben nun eine Erklärung gefunden, welcher Reflex dahinterstecken könnte. Überraschend ist, worauf es dabei ankommt.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b30dcccaf4ae44d7fcffcfa/7002f618f17be5247d59afa2361596f8/ci23x11-w200/gettyimages-1365138325-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Schutzreflex"
+    },
+    {
+      "title": "Ich bin Paketzusteller, 48, und flüchte in meine Wohnung, wenn ich jemanden im Treppenhaus höre",
+      "teaser": "Drei Minuten – länger hält Gerrit Jaffe ein Gespräch kaum aus. Der 48-Jährige hat Angst vor fremden Menschen. Alltägliche Dinge werden für Jaffe zu unüberwindbaren Herausforderungen. Eine Leidensgeschichte, die schon als Kind begann.",
+      "url": "https://www.welt.de/gesundheit/plus6b00442439a3e8110f0e407e/sozialphobie-paketzusteller-48-und-fluechte-in-meine-wohnung-wenn-ich-jemanden-im-treppenhaus-hoere.html",
+      "image_url": "https://images.welt.de/6b00442439a3e8110f0e407e/8814fc8006e638150b768dee2adaa050/ci23x11-w200/dscf9433-jpeg",
+      "image_title": "Gerrit Jaffe, 48, leidet an einer Sozialphobie",
+      "topic": "Leben mit Sozialphobie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "Paracetamol hat mögliche negative Auswirkungen auf spätere Fruchtbarkeit",
+      "teaser": "Es ist das am häufigsten genutzte Schmerzmittel in der Schwangerschaft – weil Paracetamol als besonders sicher gilt. Nun lassen neue Untersuchungen Rufe nach einer Überarbeitung der Empfehlungen lauter werden.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6a9ffb46240b302c8a83d71d/dec7ef12d2b66a047e8b4cd9df3bc980/ci23x11-w200/gettyimages-1483348870-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Schwangerschaft"
+    },
+    {
+      "title": "„Nach einer Totgeburt in der 18. Woche haben wir aufgegeben“",
+      "teaser": "„Ich fühle mich genug bestraft“ – ein Text über Pflegebeiträge für Kinderlose hat viele Leser bewegt. Ihre Zuschriften zeigen, wie verkürzt die Debatte oft geführt wird und welcher Schmerz hinter Kinderlosigkeit stecken kann.",
+      "url": "https://www.welt.de/gesundheit/plus6a2bf8c20573682fee38b506/kinder-jetzt-sollen-wir-beide-von-dieser-regierung-fuer-unser-lebensschicksal-bestraft-werden.html",
+      "image_url": "https://images.welt.de/6a2bf8c20573682fee38b506/55c2f9ae74c503a58782cca2e916be83/ci23x11-w200/gettyimages-2241191967-jpg",
+      "image_title": "Husband and wife relaxing on floor at home",
+      "topic": "Kinderwunsch",
+      "author": "Clara Ott"
+    },
+    {
+      "title": "Wie eine Fehlgeburt den Körper und die Psyche nachhaltig verändert",
+      "teaser": "Fehlgeburten treten häufiger auf, als es viele Frauen bemerken. Viele fragen sich: Was habe ich falsch gemacht? Dabei sind die Auslöser vielschichtig. Wie eine Fehlgeburt auf den Körper wirkt und die Chance auf ein Kind beeinflusst.",
+      "url": "https://www.welt.de/gesundheit/plus69f9c909472693c1c1ff27cc/wie-eine-fehlgeburt-koerper-und-psyche-der-frau-nachhaltig-veraendert.html",
+      "image_url": "https://images.welt.de/69f9c909472693c1c1ff27cc/608e6111a50707e21431f4edde62c29c/ci23x11-w200/gettyimages-174192637-jpg",
+      "image_title": "IVF baby scan",
+      "topic": "Ende der Schwangerschaft",
+      "author": "Gerlinde Felix"
+    },
+    {
+      "title": "20 Millionen Insektenarten? Wie wenig über das Leben auf der Erde bekannt ist",
+      "teaser": "Während wir Milliarden in die Suche nach außerirdischem Leben investieren, kennen wir einen Großteil der Arten auf unserem eigenen Planeten nicht. Der Biodiversitätsforscher Matthias Glaubrecht fordert in diesem Gastbeitrag deshalb eine Art Nasa für die Natur.",
+      "url": "https://www.welt.de/wissenschaft/plus6b0958500765308e886fe285/tiere-20-millionen-insektenarten-wie-wenig-wir-ueber-das-leben-auf-der-erde-wissen.html",
+      "image_url": "https://images.welt.de/6b0958500765308e886fe285/f8a9183bdebd13ce013dc570d6abf727-master/ci23x11-w200/gettyimages-2251260290-jpg",
+      "image_title": "Aufnahme einer kleinen Libelle",
+      "topic": "Biologische Vielfalt",
+      "author": "Matthias Glaubrecht"
+    },
+    {
+      "title": "Überraschung vor der „Tagesschau“ – weniger Feuer trotz Klimawandel",
+      "teaser": "Da wunderten sich die Zuschauer: Weltweit brennt es weniger, die Feueremissionen sind auf den niedrigsten Stand seit Beginn der Messungen gefallen, meldete die ARD. Wie passt das zu den Warnungen vor den Folgen des Klimawandels?",
+      "url": "https://www.welt.de/wissenschaft/klimabilanz/plus6b2126f8f68742fe093f0253/ueberraschung-vor-der-tagesschau-weniger-feuer-trotz-klimawandels.html",
+      "image_url": "https://images.welt.de/6b2126f8f68742fe093f0253/e7834ac7d956cccfe47917d165d6e9f1-master/ci23x11-w200/dwosb-axel-bojanowski-klimaabgruende-cw-ds-ki-jpg",
+      "image_title": "WELT-Autor Axel Bojanowski",
+      "topic": "Kolumne Klimabilanz",
+      "author": "Axel Bojanowski"
+    },
+    {
+      "title": "„Unsere Klimamodelle tendieren dazu, dass wir 2027 eher im wärmeren Drittel landen“",
+      "teaser": "Heiß, trocken, und dann sehr kalt: 2026 war ein Wetterjahr der Extreme. Meteorologe Andreas Becker vom Deutschen Wetterdienst zieht Bilanz – und wirft einen Blick in die kommenden Monate.",
+      "url": "https://www.welt.de/wissenschaft/plus6b225af59d5e4c6ef35aa450/wetter-unsere-klimamodelle-tendieren-dazu-dass-wir-2027-im-waermeren-drittel-landen.html",
+      "image_url": "https://images.welt.de/6b225af59d5e4c6ef35aa450/f1d214a7d071bc6d2a0193ff0ff6f5e0/ci23x11-w200/dpa-com-261210-935-1798491-jpg",
+      "image_title": "Im November fiel in Teilen Europas der erste Schnee wie hier in Sofia",
+      "topic": "DWD-Experte",
+      "author": "Verena Müller"
+    },
+    {
+      "title": "Gerade als Politiker vor der Katastrophe warnen, kommt ihnen eine Studie dazwischen",
+      "teaser": "Seit Wochen warnen Politiker und Medien vor einer Klimakatastrophe in Europa, ausgelöst durch schwächelnde Strömungen im Nordatlantik. Eine neue Studie lässt die Luft aus dem Szenario – mit überraschender Pointe.",
+      "url": "https://www.welt.de/wissenschaft/klimabilanz/plus6b1aac29cb5b5040a94f4259/amoc-kollaps-als-politiker-vor-der-katastrophe-warnen-kommt-ihnen-eine-studie-dazwischen.html",
+      "image_url": "https://images.welt.de/6b1aac29cb5b5040a94f4259/621f39362f9bb77edd6ad586c7cf098c-master/ci23x11-w200/dwosb-axel-bojanowski-klimaabgruende-cw-ds-ki-jpg",
+      "image_title": "WELT-Autor Axel Bojanowski",
+      "topic": "Kolumne Klimabilanz",
+      "author": "Axel Bojanowski"
+    },
+    {
+      "title": "Schwächere Atlantikströmung – neue Studie widerspricht These von drohender Abkühlung in Europa",
+      "teaser": "Wird es in Europa bedeutend kälter, wenn das atlantische Strömungssystem schwächer wird? Wissenschaftler diskutieren intensiv über die Entwicklung der AMOC in Zeiten des Klimawandels. Eine neue Studie widerlegt eine „weitverbreitete Erzählung“.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b191b0473041aae5831efbe/aabe7ef02ac17cf63579c4a42c38a46c/ci23x11-w200/bildschirmfoto-2026-12-09-um-16-33-53-png",
+      "image_title": "Welchen Einfluss hätte eine mögliche Abschwächung des atlantischen Strömungssystems AMOC auf das Klima in Europa?",
+      "topic": "Klima-Szenario"
+    },
+    {
+      "title": "Ein Salzbad soll Wolle strapazierfähiger machen",
+      "teaser": "Unbehandelte Wolle hat den Nachteil, beim Waschen leicht zu verfilzen. Forscher verfolgen einen neuen Ansatz, um das zu verhindern.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b30fc04af4ae44d7fcfff9a/ceeb70c9457d3fbe5b1cf1b17cb06535/ci23x11-w200/gettyimages-1267317680-jpg",
+      "image_title": "Hier wird Wolle gerade mit Absicht verfilzt",
+      "topic": "Naturmaterial"
+    },
+    {
+      "title": "„Pooooooooah!“ – Das sind die lustigsten Tierfotos des Jahres",
+      "teaser": "Affen, die den Mittelfinger zeigen, kämpfende Kröten und schlecht gelaunte Vögel. Hier kommen die lustigsten Tierfotos des Jahres – garantiert ohne KI.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b2006e2f68742fe093eef2b/2ba59294b2d1d86dfc0056c72de618c2/ci23x11-w200/18-highly-commended-winner-fabi-fregonesi-did-i-sleep-past-my-alarm-jpg",
+      "image_title": "„Verschlafen!“: ein Schleimfisch vor Curaçao",
+      "topic": "Comedy Wildlife Awards",
+      "author": "Clara Ott"
+    },
+    {
+      "title": "„Da gehen bei mir die Alarmglocken an“",
+      "teaser": "Allein auf dem Pausenhof stehen, nicht in Gruppen gewählt werden: Was tun, wenn das eigene Kind in der Schule keinen Anschluss findet? Entwicklungspsychologe Claus Koch erklärt, welche Warnsignale Eltern ernst nehmen und welche Fehler sie vermeiden sollten.",
+      "url": "https://www.welt.de/wissenschaft/plus69942a0b6e842744e5c57f08/einsame-kinder-wann-fehlende-freunde-wirklich-ein-warnsignal-sind.html",
+      "image_url": "https://images.welt.de/69942a0b6e842744e5c57f08/158f540863fcc0408f5c5beb706437c7-master/ci23x11-w200/gettyimages-2259756355-jpg",
+      "image_title": "Portrait of sad schoolgirl sitting by lockers.",
+      "topic": "Kind findet keine Freunde",
+      "author": "Cornelia Hendrich"
+    },
+    {
+      "title": "„Zeit verfliegt im Alter, weil sich unser Gedächtnis verändert“",
+      "teaser": "Marc Wittmann ist einer der renommiertesten Zeitforscher im deutschsprachigen Raum. Er erklärt, wie unser Zeitempfinden entsteht, weshalb manche Menschen mehr gefühlte Lebenszeit haben und warum Zeitdruck der beste Moment ist, um innezuhalten.",
+      "url": "https://www.welt.de/gesundheit/plus6b12bebc66480c799eaa4cd7/psychologie-zeit-verfliegt-im-alter-weil-sich-unser-gedaechtnis-veraendert.html",
+      "image_url": "https://images.welt.de/6b12bebc66480c799eaa4cd7/796d2080435b1bfb6156469fda50bf34/ci23x11-w200/gettyimages-1494942416-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Schon wieder ein Jahr vorbei",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
+      "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
+      "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
+      "image_url": "https://images.welt.de/6b12a083ddca4313c1253037/565eca9a28ab8708061c651f96ffe545-master/ci23x11-w200/r-thekla-ehling-4389-jpg",
+      "image_title": "Die Psychotherapeutin Claudia Haarmann",
+      "topic": "Zerstrittene Familie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Mein Sohn schrie mich an, nannte mich privilegiert und sagte, ich säße in einem Elfenbeinturm“",
+      "teaser": "Er brach den Kontakt zu seiner Mutter ab. Andere überwarfen sich mit den Geschwistern. Leserinnen und Leser erzählen, wie sich die Probleme langsam ins Leben schlichen und wie es diesen Menschen mit der Funkstille ergeht.",
+      "url": "https://www.welt.de/gesundheit/article6b116efbd08af517bfabbde7/familie-er-schrie-mich-an-und-nannte-mich-privilegiert-dann-brach-mein-sohn-den-kontakt-ab.html",
+      "image_url": "https://images.welt.de/6b116efbd08af517bfabbde7/d8e16bff7e456dd03ec16d310369b085/ci23x11-w200/gettyimages-2272960382-jpg",
+      "image_title": "Manche Eltern-Kind-Beziehungen entzweihen sich, sobald die Kinder groß sind",
+      "topic": "Bruch mit der Familie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Ich würde das gerne einschmelzen und mir was anderes draus machen lassen“ – ein No-go-Satz?",
+      "teaser": "Große Geschenke, große Erwartungen: Eine Weihnachtsüberraschung birgt immer auch die Gefahr, zu enttäuschen. Wie also reagieren – authentisch bleiben oder den Frieden wahren? So überstehen Sie unangenehme Situationen unter dem Weihnachtsbaum.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b2933eff553008fdbbe05d6/269609654a7df968ea6e9f7562bd97d0/ci23x11-w200/gettyimages-106463934-jpg",
+      "image_title": "Große Geschenke, große Erwartungen",
+      "topic": "Scheußliche Geschenke"
+    },
+    {
+      "title": "Als mein Bruder starb, stand an seinem Platz auf dem Esstisch ein kleiner Engel",
+      "teaser": "Weihnachten ist das Fest der Familie. Für unsere Autorin war es das einmal. Kurz nacheinander starben ihr Bruder und ihre Eltern. Nun kämpft sie gegen Einsamkeit, Trauer und die Erkenntnis: Weihnachten, wie sie es liebte, gibt es nicht mehr.",
+      "url": "https://www.welt.de/gesundheit/plus693ac045255f61bcbd40d475/weihnachten-als-mein-bruder-starb-stand-an-seinem-platz-auf-dem-esstisch-ein-kleiner-engel.html",
+      "image_url": "https://images.welt.de/693ac045255f61bcbd40d475/8becd17713e405d3f8cf27ec011a7384/ci23x11-w200/gettyimages-2187624380-jpg",
+      "image_title": "Rear view of a young woman standing on a festive Christmas market street at night, surrounded by warm holiday lights and a cozy winter atmosphere. Captures the feeling of seasonal magic, relaxation, and winter wanderlust.",
+      "topic": "Weihnachten ohne Familie",
+      "author": "Rosa Lühders"
+    },
+    {
+      "title": "Mit elf erkrankt Marlene an Corona. Seitdem lebt sie als Pflegefall in ihrem Kinderzimmer",
+      "teaser": "Nicht so „müde aufwachen wie sonst“ – das sei für sie der beste Tag, den man haben könne, erzählt Marlene. Die 16-Jährige leidet seit einer Corona-Infektion an ME/CFS. Heute kämpft sie darum, ihr Kinderzimmer verlassen zu können. Mit kleinen Erfolgen.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b2a37b09418357c2b2fc59b/bf0839eafbc6d2566fcd589f81a3cd5f-master/ci23x11-w200/dpa-com-261216-936-176594-jpg",
+      "image_title": "Marlene, 16, liegt die meiste Zeit in ihrem Bett. Vor fünf Jahren erkrankte die junge Berlinerin an Post-Covid und ME/CFS",
+      "topic": "Chronische Erschöpfung"
+    },
+    {
+      "title": "Aristoteles schulte hier Alexander den Großen. 2300 Jahre später taucht ein prachtvolles Mosaik auf",
+      "teaser": "Aristoteles soll hier den jungen Alexander auf die Eroberung seines Weltreiches vorbereitet haben. Im Herzen des antiken Makedoniens haben Ausgrabungen ein riesiges Mosaik freigelegt. Das Kunstwerk bietet einige Besonderheiten.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b2b94965a25007e0a368b7d/9bb7d43e35e77946b645413c308aa904-master/ci23x11-w200/1797930294673-afp-e37u6z8-jpg",
+      "image_title": "Ausschnitt eines 150 Quadratmeter großen Mosaiks in der Schule Alexander des Großen",
+      "topic": "Archäologie",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "Warum selbst freie Zeit oft nicht zum Abschalten reicht",
+      "teaser": "Endlich mehr Zeit für Familie, Freunde und sich selbst. Doch trotz leerem Kalender können viele nicht abschalten. Der Ethnologe Gregor Dobler erklärt, weshalb uns der Wunsch nach einem erfüllten Leben oft hindert, eines zu führen.",
+      "url": "https://www.welt.de/gesundheit/plus6ae073e441a652332eb6d4c2/psychologie-warum-uns-der-druck-jede-freie-minute-zu-nutzen-am-abschalten-hindert.html",
+      "image_url": "https://images.welt.de/6ae073e441a652332eb6d4c2/88a38bb7d3a090101b0f1147a4387db0/ci23x11-w200/gettyimages-1450562742-jpg",
+      "image_title": "Endlich einmal Muße zum Lesen",
+      "topic": "Psychologie",
+      "author": "Edgar Schuler"
+    },
+    {
+      "title": "Ärzte rieten zur Amputation. Viren aus der Kanalisation retteten das Knie eines 66-Jährigen",
+      "teaser": "In der neuen Knieprothese hielt sich hartnäckig eine Infektion. Antibiotika waren wirkungslos. Der Amerikaner Dale Rieck drohte deshalb, sein Bein zu verlieren – bis Ärzte eine lange vergessene Therapie anwendeten.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b2a35f0fdf90f269f74b90d/5e7d13d8545f7900f8a1c21308a146c4/ci23x11-w200/apdpa-f6c93e0d0e994d9587b153941c1928e2-jpg",
+      "image_title": "Phagen aus einer Wasserprobe unter dem Mikroskop u",
+      "topic": "Phagentherapie"
+    },
+    {
+      "title": "„Diese Entdeckung ist wegen ihrer Verbindung zu Ramses II. von außergewöhnlicher Bedeutung“",
+      "teaser": "In Ägypten stoßen Archäologen auf eine unentdeckte Grabkammer, darin: mehrere Sarkophage mit menschlichen Überresten und Beigaben. Ebenso spannend ist der familiäre Zusammenhang mit dem berühmten Pharao Ramses dem Großen.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b2a326866f4895ef19b8467/971bd9599b92fdaf9baf2ad2fa3d29c9/ci23x11-w200/1797869868767-afp-e36n8ud-jpg",
+      "image_title": "Sarcophagi are seen underground at the site of a new archaeological discovery in Saqqara on December 21, 2026. Archaeologists uncovered a site at Saqqara linked to a son of one of ancient Egypt's most prominent pharaohs, King Ramses II, the government announced on December 21. (Photo by AFP)",
+      "topic": "Unberührter Grabschacht"
+    },
+    {
+      "title": "„Mein Rat als Herzchirurgin: Lassen Sie sich vor einer Krebstherapie auf Herzrisiken untersuchen“",
+      "teaser": "Eine junge Frau kommt mit schwerer Herzinsuffizienz in die Klinik: Ihre linke Herzkammer ist geschwächt. Dann erfährt Herzchirurgin Dilek Gürsoy, dass zur Patientengeschichte auch ein Schicksalsschlag gehört, an den sie bis heute denken muss.",
+      "url": "https://www.welt.de/gesundheit/plus6b1bbf4ccb5b5040a94f58b7/mein-rat-als-herzchirurgin-lassen-sie-sich-vor-einer-krebstherapie-auf-herzrisiken-untersuchen.html",
+      "image_url": "https://images.welt.de/6b1bbf4ccb5b5040a94f58b7/4e058c037db188d64fde6ffe70d013fd/ci23x11-w200/dilek-guersoy-jpeg",
+      "image_title": "Unsere Autorin Dilek Gürsoy ist Herz- und Kunstherzchirurgin",
+      "topic": "Herz-Kreislauf",
+      "author": "Dilek Gürsoy"
+    },
+    {
+      "title": "Riesenwellen, Schneeberge, Rekordhitze – weltweit überrascht das Wetter im Dezember",
+      "teaser": "Schnee, Regen, Sturm und Hitze – das Wetter im Dezember liefert spektakuläre Bilder und Daten. Besinnlichen Feiertagen sollte dennoch nichts entgegenstehen. Auch wenn es für weiße Weihnachten ein kleines Wunder braucht.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b28f63ed2f7b28c0d09f3aa/afdf0d7075c4a8e7041c9303e3172367/ci23x11-w200/1797775707142-afp-e33a8m6-jpg",
+      "image_title": "Schneeräumung in St. Anton am Arlberg (Tirol) nach Neuschnee am 20. Dezember 1988",
+      "topic": "Extreme Verhältnisse",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "Das erste Mal seit 1787 erscheint an Heiligabend ein Supermond am Himmel",
+      "teaser": "Am 24. Dezember leuchtet erstmals seit 239 Jahren ein Supermond am Nachthimmel. Wann der Mond am größten erscheint und wo Sie das seltene Spektakel am besten beobachten können – alle Informationen bei WELT.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b2513756c464769a4e83dd0/778bfa32d7a00a641d52c17a5bfffef0/ci23x11-w200/634965571-jpg",
+      "image_title": "Ein großer Vollmond, ein sogenannter Supermond, steht zwischen den Türmen der Pfarrkirche St. Simon und Judas in Uttenweiler",
+      "topic": "Seltenes Phänomen",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“",
+      "teaser": "Netzhautablösung, Gefäßverschluss und dunkle Flecken sind gefürchtet, eine andere Erkrankung der Augen wird zu oft unterschätzt. Ein Ophthalmologe kennt Frühwarnzeichen und weiß, wie man Sehschärfe möglichst lange erhält.",
+      "url": "https://www.welt.de/gesundheit/plus6b226d5e2390cebdff15fcf0/augen-welche-alltaegliche-veraenderung-beim-sehen-auf-eine-netzhauterkrankung-hindeuten-kann.html",
+      "image_url": "https://images.welt.de/6b226d5e2390cebdff15fcf0/ffad2746e72dbbcc9299e0c6efe0d355/ci23x11-w200/gettyimages-1126644339-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Erkrankung der Augen",
+      "author": "Claudia Ehrenstein"
+    },
+    {
+      "title": "„Als ob Maria einem direkt in die Augen schaut“ – Forscher staunen über 1100 Jahre alte Fibel",
+      "teaser": "Nur wenige Zentimeter groß und über 1000 Jahre alt – ein christliches Schmuckstück erstaunt Archäologen in Ostdeutschland. Unter der Lupe offenbart die Fibel einige Besonderheiten.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b28e5acb95cbfb855ace4e6/321b0cd9f096eec889c910f93772e6fe-master/ci23x11-w200/dpa-com-261219-935-1819294-jpg",
+      "image_title": "Archäologin Anne Wolfsfeld zeigt die sogenannte Scheibenfibel mit einer Mariendarstellung",
+      "topic": "Christentum"
+    },
+    {
+      "title": "Tage werden länger – aber „der eigentliche Winter kommt normalerweise noch“",
+      "teaser": "Fast geschafft: Der 21. Dezember ist der kürzeste Tag des Jahres, danach sind die Tage wieder länger hell – doch der Winter selbst ist damit noch nicht überwunden.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b27836df48be3d4477a740a/5d4a99b7cec4e1c782287609aae12b18/ci23x11-w200/gettyimages-1481714618-jpg",
+      "image_title": "Morgendämmerung über dem Fernsehturm Stuttgart",
+      "topic": "Wintersonnenwende"
+    },
+    {
+      "title": "„Nicht die Menschen sind verloren. Sie haben den Glauben verloren, dass ihre Sorgen zählen“",
+      "teaser": "Wenn Menschen sich nicht mehr gehört fühlen, suchen sie anderswo Halt. Aus dem Wunsch nach Zugehörigkeit kann Abschottung werden. Psychotherapeut Alexander Fischer erklärt, warum der Rückzug ins Private keine Antwort auf die Krisen unserer Zeit ist.",
+      "url": "https://www.welt.de/wissenschaft/plus6b223e159d5e4c6ef35aa0fc/psychologie-warum-der-rueckzug-ins-private-keine-antwort-auf-die-krisen-unserer-zeit-ist.html",
+      "image_url": "https://images.welt.de/6b223e159d5e4c6ef35aa0fc/50d157e986e0a15578d0acf90b43b666-master/ci23x11-w200/gettyimages-2274618268-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Orientierungslosigkeit",
+      "author": "Clara Ott"
+    },
+    {
+      "title": "Wo oder was ist Gott?",
+      "teaser": "Heino Falcke ist Professor für Astrophysik, christlicher Prediger und Experte für Wow-Effekte. Aktuell schreibt er wieder ein Buch, in dem er die Wunder des Weltalls erklärt und sie als Fingerzeige auf das Göttliche deutet – für Kinder. Kommt das an?",
+      "url": "https://www.welt.de/regionales/nrw/",
+      "image_url": "https://images.welt.de/6b228a4f2f70ce7336a2fe8b/ff51d38aa18adfd9b94918fa25658a53-master/ci23x11-w200/638317417-jpg",
+      "image_title": "Das All lädt zum Staunen ein – und zum Glauben an das große göttliche Geheimnis, meint Astrophysiker Heino Falcke (hier ein Foto des Carinanebels).",
+      "topic": "Astrophysik & Transzendenz",
+      "author": "Till-Reimer Stoldt"
+    },
+    {
+      "title": "Ich bin Immunologin. Das beachte ich, um am ersten Urlaubstag nicht krank zu werden",
+      "teaser": "Ausgerechnet wenn der Stress nachlässt, werden viele Menschen krank. Was dabei im Immunsystem passiert, ist komplex. Immunologin Martina Prelog weiß, wie man gesund durch die Feiertage kommt.",
+      "url": "https://www.welt.de/wissenschaft/plus6b1ac08002a74c0ab78482dd/erkaeltung-eine-immunologin-verraet-was-sie-vor-jedem-urlaub-macht-um-gesund-zu-bleiben.html",
+      "image_url": "https://images.welt.de/6b1ac08002a74c0ab78482dd/61f349a145517a5733bd987d5e0773b4-master/ci23x11-w200/martina-prelog-jpg",
+      "image_title": "Immunologin Martina Prelog",
+      "topic": "Erholung",
+      "author": "Larena Klöckner"
+    },
+    {
+      "title": "„Ich bin sicher, dass bald jeder intellektuelle Bereich sehr stark von KI dominiert wird“",
+      "teaser": "Innerhalb von nur wenigen Wochen haben KI-Systeme einige der schwersten Mathematik-Probleme der Welt gelöst. Was die Frage aufwirft: Wozu braucht es dann noch Mathematiker – und den menschlichen Intellekt?",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b239ce82864999b0c269ccc/9f3fa1cae70221c60f803fb7a1661186-master/ci23x11-w200/gettyimages-1161025100-jpg",
+      "image_title": "Atom and nucleus, illustration.",
+      "topic": "Mathematik"
+    },
+    {
+      "title": "Diese Tierchen könnten wohl mehr als 1000 Jahre auf dem Mars überstehen",
+      "teaser": "Sie trotzen Kälte, Strahlung und dem Vakuum des Alls: Die winzigen Tiere sind extrem widerstandsfähig. Auf dem Mond befinden sich möglicherweise bereits Tausende von ihnen. Der Mars könnte folgen.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b23d63c551c32674851f34c/2082a0e835e284dfb1cfe4a9a9e99d59/ci23x11-w200/gettyimages-2179693917-jpg",
+      "image_title": "Water bear. Coloured scanning electron micrograph (SEM) of a water bear, or tardigrade (phylum Tardigrada). Water bears are small, water-dwelling, segmented micro-animals with eight legs that live in damp habitats such as moss or lichen. They are classed as extremophiles as they can survive dry conditions by changing into a desiccated state, in which they can remain for many years. Whilst in this form (known as a tun) they can withstand the most extreme environments and can tolerate radiation levels as high as x1000 more than other animals, including humans. They have even been brought back alive after spending 10 days in the vacuum of space. Magnification: x1000, when printed at 10 centimetres wide.",
+      "topic": "Überlebenskünstler",
+      "author": "Olivier Leu"
+    },
+    {
+      "title": "„Das alles sind Zeichen für das späte Stadium einer Erkrankung der Niere“",
+      "teaser": "Eine erkrankte Niere wird oft erst bemerkt, wenn die Schädigung fortgeschritten ist. Ein Nierenexperte räumt mit Irrtümern über das lebenswichtige Organ auf und erklärt die Warnzeichen.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6a75c6854aef843a32276394/00d58e28c4314403882124d6f351dbc1/ci23x11-w200/gettyimages-85757577-jpg",
+      "image_title": "Illustration of a cross-section the kidneys and ureters. The ureters carry urine to the bladder",
+      "topic": "Unterschätztes Risiko",
+      "author": "Claudia Ehrenstein"
+    },
+    {
+      "title": "Die Fitness-Lüge",
+      "teaser": "Die Fitness-Industrie boomt, zugleich grassieren die Rückenbeschwerden. Ein Orthopäde macht nun ritualisierte Workouts mitverantwortlich. Er erklärt, warum Bindegewebe wichtiger ist als Muskeln und wie man schmerzfrei lebt.",
+      "url": "https://www.welt.de/gesundheit/plus254174302/fitness-die-wahrheit-ueber-rueckenschmerzen-die-niemand-im-gym-hoeren-will.html",
+      "image_url": "https://images.welt.de/6721f9afb54ff317ce96ad5d/7163697be266e34c56f3f8632f19eb47/ci23x11-w200/gettyimages-595668827-jpg",
+      "image_title": "Szene im Fitness-Studio",
+      "topic": "Irrtum beim Muskeltraining",
+      "author": "Martin Lindner"
+    },
+    {
+      "title": "Was dieser 18 Millionen Jahre alte Zahn über die Vorfahren des Menschen verrät",
+      "teaser": "Ein fossiler Unterkiefer wirft ein neues Licht auf die Herkunft der Menschenaffen – und damit auch auf unsere eigenen Wurzeln. Die Forscher sind vor allem vom Ort der Entdeckung überrascht.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/69c63e33af187d606b814a19/cb723bb8a210f8bc83de90f193c7ea1f-master/ci23x11-w200/vorfahre-aller-menschenaffen-3-jpg",
+      "image_title": "Masripithecus moghraensis mandibular fragment with right M3 at the moment of discovery Credit: Professor Hesham Sallam ACHTUNG: Frei nur zur redaktionellen Verwendung im Zusammenhang mit der Berichterstattung über die Studie bei Nennung des Credits.",
+      "topic": "Forscher überrascht"
+    },
+    {
+      "title": "Der Verlust des Ehepartners trifft die Gesundheit von Männern und Frauen unterschiedlich",
+      "teaser": "Der Verlust des Partners verändert den Alltag vieler älterer Menschen grundlegend. Forscher haben untersucht, wie Männer und Frauen aus gesundheitlicher Sicht auf diesen Einschnitt reagieren.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/69b7d20417184da7cffdb375/78535e4bdaedd4cc5c85dd1591384eb4/ci23x11-w200/gettyimages-479977875-jpg",
+      "image_title": "Ezra Bailey",
+      "topic": "Altersforschung",
+      "author": "Larena Klöckner"
+    },
+    {
+      "title": "Durch das Stillen verändert sich ein Kind – und zwar genetisch",
+      "teaser": "Sie gilt als Nahrungsmittel, aber das ist nur die halbe Wahrheit. Eigentlich ist Muttermilch ein Hightech-Medikament. Beim Stillen gibt eine Frau unzählige Stoffe an ihr Kind weiter. Das beeinflusst sogar die Gene nachhaltig.",
+      "url": "https://www.welt.de/gesundheit/plus246501126/muttermilch-durch-das-stillen-veraendert-sich-ein-kind-und-zwar-genetisch.html",
+      "image_url": "https://images.welt.de/657194d93107201263b42ee3/971e04d7409503f98cadc394eda339fe/ci23x11-w200/a-mother-breastfeeding-her-3-months-old-baby-boy",
+      "image_title": "Muttermilch",
+      "topic": "Wunderwerk Muttermilch",
+      "author": "Nike Heinen"
+    },
+    {
+      "title": "„Eine Schizophrenie kündigt sich schon Jahre vorher an“",
+      "teaser": "Psychotische Erkrankungen sind mit vielen Vorurteilen behaftet, doch die wenigsten wissen, was es damit auf sich hat. Ein Psychiater erklärt, warum wir alle „psychosefähig“ sind und wie Betroffene und Angehörige erste Anzeichen erkennen.",
+      "url": "https://www.welt.de/gesundheit/plus250398646/psychose-die-schizophrenie-kuendigt-sich-schon-jahre-vorher-an.html",
+      "image_url": "https://images.welt.de/65e5ec223f035e2410c6b9da/c23efefd6a5fb4a1a41527998f8560da/ci23x11-w200/dwo-teaser-schizophrenie-js",
+      "image_title": "Chaos im Kopf: Psychiater Andreas Bechdolf ist Experte für Psychosen und deren Prävention",
+      "topic": "Psychosen",
+      "author": "Julian Aé"
+    },
+    {
+      "title": "Peptide, Parasitenkuren, Rindertalg – Forscher prüfen kuriose Gesundheitstrends auf Risiken",
+      "url": "https://www.welt.de/gesundheit/article6b20f9e221942aee3d5348df/peptide-rindertalg-parasiten-kur-forscher-stellen-verrueckteste-gesundheitstrends-2026-vor.html",
+      "topic": "„Gegenteiliger Effekt“"
+    },
+    {
+      "title": "Weltrekord – das Liegestütze-Geheimnis des 98-Jährigen",
+      "url": "https://www.welt.de/gesundheit/article6b2398362864999b0c269c2a/weltrekord-98-jaehriger-beeindruckt-mit-liegestuetzen-ich-fand-es-leicht.html",
+      "topic": "„Ich fand es leicht“"
+    },
+    {
+      "title": "36-Jähriger isst Rindfleisch-Sandwich. Wenige Stunden später bläht sich seine Lunge tödlich auf",
+      "url": "https://www.welt.de/gesundheit/article6b22478c0a225cf940a83c23/36-jaehriger-stirbt-nach-dem-verzehr-von-rindfleisch-was-zecken-damit-zu-tun-haben.html",
+      "topic": "Alpha-Gal-Syndrom"
+    },
+    {
+      "title": "„Rote Linie überschritten“ – Auffälliger Wolf soll geschossen werden",
+      "url": "https://www.welt.de/wissenschaft/article6b22b96813d9c2a4b2c3e4d8/schwarzwald-rote-linie-ueberschritten-auffaelliger-wolf-soll-geschossen-werden.html",
+      "topic": "Schwarzwald"
+    },
+    {
+      "title": "Ameisen für 145.000 Euro – Deutscher mit Hunderten Nestern an Flughafen gefasst",
+      "url": "https://www.welt.de/wissenschaft/article6b2243ac2390cebdff15f6eb/illegaler-handel-mit-ameisen-deutscher-mit-hunderten-nestern-an-flughafen-gefasst.html",
+      "topic": "Insekten-Schmuggel"
+    },
+    {
+      "title": "„Man muss nicht in einer Beziehung bleiben, in der man jeden Tag spürt, was einem fehlt“",
+      "url": "https://www.welt.de/gesundheit/plus6b1fb024f2ae1d5916e088a3/liebe-man-muss-nicht-in-einer-beziehung-bleiben-in-der-man-jeden-tag-spuert-was-einem-fehlt.html",
+      "topic": "Fehlender Sex"
+    },
+    {
+      "title": "Seltener Urwaldkäfer taucht im Bayerischen Wald auf",
+      "url": "https://www.welt.de/wissenschaft/article6b20e50704944194581bd430/140-jahre-verschollen-seltener-urwaldkaefer-taucht-im-bayerischen-wald-auf.html",
+      "topic": "140 Jahre verschollen"
+    },
+    {
+      "title": "„Relativ dünnflüssig und zieht keine Fäden“ – der perfekte Raclette-Käse",
+      "url": "https://www.welt.de/wissenschaft/article694263c63e25dcaf036ad9af/raclette-ein-gut-schmelzender-kaese-ist-relativ-duennfluessig-und-zieht-keine-faeden.html",
+      "topic": "Rezept"
+    },
+    {
+      "title": "Krebs und Unfruchtbarkeit – „Bei Hodenkrebs bestand der deutlichste Zusammenhang“",
+      "url": "https://www.welt.de/gesundheit/article6b1fc3d5f2ae1d5916e08bc5/krebs-und-unfruchtbarkeit-bei-hodenkrebs-bestand-der-deutlichste-zusammenhang.html",
+      "topic": "Warnsignal bei Männern"
+    },
+    {
+      "title": "Forscher-Team löst 200 Jahre alten Irrtum um Grabkammer von Pharao Sahure auf",
+      "url": "https://www.welt.de/wissenschaft/article6b1fabf3f68742fe093ee0b6/aegypten-4500-jahre-alte-grabkammer-entdeckt-200-jahre-alter-irrtum-endlich-geloest.html",
+      "topic": "Pyramiden von Abusir"
+    },
+    {
+      "title": "„Den größten Stress löst bei uns Menschen das Gefühl von Hilflosigkeit aus“",
+      "url": "https://www.welt.de/regionales/hamburg/plus6b1f98278b14dffe6f1527c6/innere-staerke-den-groessten-stress-loest-bei-uns-menschen-das-gefuehl-von-hilflosigkeit-aus.html",
+      "topic": "Innere Stärke"
+    },
+    {
+      "title": "Diese Warnzeichen treten vor dem Herzstillstand besonders häufig auf",
+      "url": "https://www.welt.de/wissenschaft/article6b1e8e98d86eb1fbaaa18ebe/herzinfarkt-diese-warnzeichen-werden-vor-einem-herzstillstand-unterschaetzt.html",
+      "topic": "Überlebende berichten"
+    },
+    {
+      "title": "„Das wirkungsvollste Suchinstrument, das wir kennen“ – Lawinenhunde seit 75 Jahren im Einsatz",
+      "url": "https://www.welt.de/wissenschaft/article6b1ea24b8324fcf23b742f8e/hunde-in-der-bergrettung-das-wirkungsvollste-suchinstrument-das-wir-kennen.html",
+      "topic": "Bergrettung"
+    },
+    {
+      "title": "„Teilweise noch genießbar“ – Forscher finden rund 750 Jahre altes Brot im Amazonas",
+      "url": "https://www.welt.de/wissenschaft/article6b1e65d68324fcf23b742aa5/amazonas-teilweise-noch-geniessbar-forscher-finden-rund-750-jahre-altes-brot.html",
+      "topic": "Kurioser Fund"
+    },
+    {
+      "title": "Ich habe Autismus und ADHS. Endlich verstehe ich, warum ich keine Freunde habe",
+      "url": "https://www.welt.de/gesundheit/plus6ad2089951e5094f7a56e9e8/adhs-ich-verlor-meine-beste-freundin-nach-zehn-jahren-heute-verstehe-ich-was-damals-schieflief.html",
+      "topic": "Neurodivergenz"
+    },
+    {
+      "title": "Die Geschichte dieses Atomkraft-Forschers zeigt, was in Deutschland verpasst wurde",
+      "url": "https://www.welt.de/wissenschaft/plus6b1a61ac1a299695ab240a05/atomkraft-ein-forscher-warnte-vor-gefahren-und-kaempfte-spaeter-gegen-den-atomausstieg.html",
+      "topic": "Rainer Moormann"
+    },
+    {
+      "title": "„Hochbegabte Kinder senden fast immer Signale. Die Eltern erkennen sie nur viel zu selten“",
+      "url": "https://www.welt.de/gesundheit/plus6b17c5499131fa5726bd0f17/kinder-extravertiert-eloquent-auch-eher-langsame-ruhige-kinder-koennen-hochbegabt-sein.html",
+      "topic": "Erziehung"
+    },
+    {
+      "title": "Als Steinzeitmenschen Kängurus auf eine abgelegene Insel brachten – um zu überleben",
+      "url": "https://www.welt.de/wissenschaft/article6b1a6c6b1a299695ab240b5a/warum-steinzeitmenschen-vor-42-000-jahren-kaengurus-ueber-das-offene-meer-brachten.html",
+      "topic": "„Beeindruckende Strategie“"
+    },
+    {
+      "title": "Plötzlich wechselt Anthropics KI in eine Geheimsprache, um ihre Gedanken zu verbergen",
+      "url": "https://www.welt.de/wissenschaft/article6b1bb2c3ab5ac9bfce4cd968/ploetzlich-wechselt-anthropics-ki-in-eine-geheimsprache-um-ihre-gedanken-zu-verbergen.html",
+      "topic": "„Gaberil“"
+    },
+    {
+      "title": "Wie ein japanischer Geologe künftig fatale Erdbeben vorhersagen will",
+      "url": "https://www.welt.de/wissenschaft/article6b1a76961a299695ab240cff/erdbeben-wie-ein-geologe-aus-japan-katastrophen-vorhersagen-will.html",
+      "topic": "„Champagner-Effekt“"
+    },
+    {
+      "title": "„So verkleben Strukturen im Rücken und Nacken weniger – ein Vorteil gegenüber isoliertem Training“",
+      "url": "https://www.welt.de/gesundheit/plus68a4abd2a44d271a77a5aff1/ruecken-es-war-als-wuerde-mein-becken-explodieren-dann-habe-ich-meinen-alltag-konsequent-geaendert.html",
+      "topic": "Rückenschmerzen"
+    },
+    {
+      "title": "Wer diese zwei Regeln beachtet, entdeckt die hellsten Geminiden am Himmel",
+      "url": "https://www.welt.de/wissenschaft/article6b1bb0d6ab5ac9bfce4cd92c/geminiden-2026-die-beste-uhrzeit-und-zwei-wichtige-tipps-fuer-die-sternschnuppen-nacht.html",
+      "topic": "Sternschnuppen"
+    },
+    {
+      "title": "Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen",
+      "url": "https://www.welt.de/gesundheit/article6b1a654906dc7895683bb30c/die-haut-vergisst-nicht-warum-neurodermitis-und-schuppenflechte-immer-wieder-aufflammen.html",
+      "topic": "Entzündungen"
+    },
+    {
+      "title": "„Das Ergebnis ist präziser als eine besonders genaue Wetterkarte“, versichert der Regen-Experte",
+      "url": "https://www.welt.de/wissenschaft/plus6b1803a3a99f76c7278dd24f/wetter-wann-regnet-es-wie-deutsche-forscher-die-vorhersage-revolutionieren.html",
+      "topic": "Meteorologie"
+    },
+    {
+      "title": "Treppen, Einkaufen, Spazieren – und die erstaunlichen Effekte auf das Demenzrisiko",
+      "url": "https://www.welt.de/gesundheit/article6b190ec1e1dfb4489f2da513/demenz-13-minuten-pro-woche-die-erstaunlichen-effekte-von-treppen-einkaufen-und-spazieren.html",
+      "topic": "„13 Minuten pro Woche“"
+    },
+    {
+      "title": "Risiko für Alzheimer senken – „Das ist eine besonders ermutigende Erkenntnis unserer Forschung“",
+      "url": "https://www.welt.de/gesundheit/plus6b167a7233e2a8e9010e0891/demenz-forscher-finden-weiteren-ausloeser-was-drei-experten-jetzt-raten.html",
+      "topic": "Demenz"
+    },
+    {
+      "title": "„Ich muss millionenfach von Bettwanzen gebissen worden sein, deshalb reagiere ich nicht mehr“",
+      "url": "https://www.welt.de/wissenschaft/article6b17bf8d9131fa5726bd0dd9/mann-schlaeft-freiwillig-mit-bettwanzen-ich-muss-millionenfach-gebissen-worden-sein.html",
+      "topic": "Dr. Richard Naylor"
+    },
+    {
+      "title": "„Fantastisch“ – Krebsforscher sieht Durchbrüche bei zwei besonders aggressiven Tumorarten",
+      "url": "https://www.welt.de/gesundheit/plus6b1149fa5dd56e60f2c8b48d/krebs-durchbrueche-bei-zwei-besonders-aggressiven-tumorarten-erwecken-hoffnung.html",
+      "topic": "Zielgerichtete Therapien"
+    },
+    {
+      "title": "„Irgendwann bekämpfen wir unsere Partner. Dabei war das nie der Plan“",
+      "url": "https://www.welt.de/gesundheit/plus6893341225b84e6d4210c563/liebe-irgendwann-bekaempfen-wir-unsere-partner-wie-beziehungen-durch-krisen-wachsen-koennen.html",
+      "topic": "Beziehung oder Trennung"
+    },
+    {
+      "title": "„Ich bin seit vierzig Jahren Archäologe und habe so etwas noch nie gesehen“",
+      "url": "https://www.welt.de/wissenschaft/article6b16d351b7d040826c9239cb/archaeologie-das-ist-riesig-in-europa-gibt-es-keine-fundstelle-dieses-ausmasses.html",
+      "topic": "100.000 Feuersteine"
+    },
+    {
+      "title": "Kann der «Dry January» weg? Wie sich Alkoholkonsum wandelt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b35d41e5a25007e0a372304/kann-der-dry-january-weg-wie-sich-alkoholkonsum-wandelt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Neujahrsvorsätze: Besser als ihr Ruf",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b35cc9ea11b8fcd3184fd03/neujahrsvorsaetze-besser-als-ihr-ruf.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Weltbevölkerung steigt auf 8,34 Milliarden Menschen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b34de7e5a25007e0a37129b/weltbevoelkerung-steigt-auf-8-34-milliarden-menschen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Das ging ins Auge: Mann verletzt sich mit Sektkorken",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b349162a11b8fcd3184e636/das-ging-ins-auge-mann-verletzt-sich-mit-sektkorken.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Dicke Luft zu Neujahr: Böllern sorgt für Feinstaub-Rekorde",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b348d665a25007e0a370c2f/dicke-luft-zu-neujahr-boellern-sorgt-fuer-feinstaub-rekorde.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "WWA-Bilanz 2026: Folgen des Klimawandels immer sichtbarer",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b348cee5a25007e0a370c29/wwa-bilanz-2026-folgen-des-klimawandels-immer-sichtbarer.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Hitze und Rekorde - So war das Wetter 2026",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b34757e5a25007e0a370b41/hitze-und-rekorde-so-war-das-wetter-2026.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Seltene Drillinge in Essen geboren",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b339ad2a11b8fcd3184d740/seltene-drillinge-in-essen-geboren.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Ärztin: Immer mehr schwere Böllerverletzungen an Silvester",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b333ef25a25007e0a36f325/aerztin-immer-mehr-schwere-boellerverletzungen-an-silvester.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Malaria im Gepäck – Was droht im nächsten Jahr?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b33243a5a25007e0a36f20e/malaria-im-gepaeck-was-droht-im-naechsten-jahr.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Raketensystem für «Artemis»-Mission zum Startplatz gerollt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b32f15fa11b8fcd3184cbe7/raketensystem-fuer-artemis-mission-zum-startplatz-gerollt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Raumfahrt 2027: Heizt sich das Rennen zum Mond weiter auf?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b31e0caa11b8fcd3184b308/raumfahrt-2027-heizt-sich-das-rennen-zum-mond-weiter-auf.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "WWF: Einigen Arten geht es besser - andere sind Verlierer",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b31df9ea11b8fcd3184b2db/wwf-einigen-arten-geht-es-besser-andere-sind-verlierer.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "215 Tage im All – Raumfahrer stellt chinesischen Rekord auf",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2f6c32a11b8fcd318493bd/215-tage-im-all-raumfahrer-stellt-chinesischen-rekord-auf.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wie eine Naturkatastrophe ungeborene Kinder prägen kann",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2f4a735a25007e0a36b8cb/wie-eine-naturkatastrophe-ungeborene-kinder-praegen-kann.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Draußen dunkel, drinnen müde: Schlafen wir im Winter länger?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2e44e2a11b8fcd31848993/draussen-dunkel-drinnen-muede-schlafen-wir-im-winter-laenger.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Weiter Rätselraten zu Mers-Fällen - Virologe: keine Panik",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2e442e5a25007e0a36af37/weiter-raetselraten-zu-mers-faellen-virologe-keine-panik.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "China will 2027 neue Mondlandefähre testen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2df87aa11b8fcd31848583/china-will-2027-neue-mondlandefaehre-testen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2df261a11b8fcd31848570/sogar-bei-notfaellen-ki-knickt-bei-widerworten-schnell-ein.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2dc292a11b8fcd3184847e/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Zahl der Corona-Fälle steigt deutlich in Deutschland",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2b9e5e5a25007e0a368d25/zahl-der-corona-faelle-steigt-deutlich-in-deutschland.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Kenia für Ebola-frei erklärt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2b81895a25007e0a368920/kenia-fuer-ebola-frei-erklaert.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Webb»-Teleskop findet Hinweise auf erste Sterne",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2b5f8e690a1123deaaabce/webb-teleskop-findet-hinweise-auf-erste-sterne.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2adae6690a1123deaaa83e/bei-starship-test-erstmals-beide-raketenstufen-aufgefangen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "WMO: El Niño-Höhepunkt im Januar",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2a545efdf90f269f74bdd1/wmo-el-nino-hoehepunkt-im-januar.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "ME/CFS nach Corona: Die 16-jährige Marlene hat neue Hoffnung",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2a0b7a9418357c2b2fc231/me-cfs-nach-corona-die-16-jaehrige-marlene-hat-neue-hoffnung.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wie Weihnachtsbeleuchtung Tiere und Pflanzen verwirrt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b29ef5a369371d2290f128e/wie-weihnachtsbeleuchtung-tiere-und-pflanzen-verwirrt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b289e178046f03a1d38f461/kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Fangversuch bei Starship-Testflug gelungen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b284bd28046f03a1d38f290/fangversuch-bei-starship-testflug-gelungen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "WHO-Chef in Ebola-Region: Frieden ist die beste Medizin",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2793d68046f03a1d38e34a/who-chef-in-ebola-region-frieden-ist-die-beste-medizin.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Der Blutdruck liegt unter den Grenzwerten. Trotzdem nehmen die Arterien bereits Schaden",
+      "teaser": "Bluthochdruck beginnt in der Medizin erst ab bestimmten Grenzwerten. Doch Forscher haben entdeckt, dass bereits niedrigere Werte mit Schäden an den Arterien zusammenhängen. Auffällig war vor allem ein Faktor.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b126a7fd08af517bfabce55/8f5fd8c89218f0235a3ecc7c95cb2896/ci23x11-w200/gettyimages-85757876-jpg",
+      "image_title": "xx",
+      "topic": "Unterschätztes Risiko",
+      "author": "Larena Klöckner"
+    },
+    {
+      "title": "„Wir kennen kein Mittel, das den Stoffwechsel annähernd so steigert wie die Soleus-Pushups“",
+      "teaser": "Die Waden gelten in der Medizin als eine Art zweites Herz – mit bemerkenswerten Effekten auf den Stoffwechsel. Besonders ein winziger Skelettmuskel verbessert – richtig trainiert – die Gesundheit signifikant. So aktivieren Sie die „Wadenpumpe“.",
+      "url": "https://www.welt.de/gesundheit/plus6afac9764495f9bd85b8216d/gesundheit-weshalb-starke-waden-so-wichtig-sind.html",
+      "image_url": "https://images.welt.de/6afac9764495f9bd85b8216d/5c6520d289913224c68b863682267bb0-master/ci23x11-w200/gettyimages-2187314310-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Starke Wadenmuskeln",
+      "author": "Jörg Zittlau"
+    },
+    {
+      "title": "Was uns ein kleiner Affe über die Liebe lehrte",
+      "teaser": "Erst wurde er von seiner Mutter verstoßen, dann fand er Trost bei einem Stofftier – und schließlich Anschluss. Nun ist der kleine Makake Punch gestorben. Hinter seiner Beliebtheit steckt mehr als bloße Tierliebe.",
+      "url": "https://www.welt.de/gesundheit/plus6b1f9a67867ac401b29b2ca2/affe-punch-was-uns-der-kleine-affe-mit-dem-riesigen-stofftier-ueber-die-liebe-lehrte.html",
+      "image_url": "https://images.welt.de/6b1f9a67867ac401b29b2ca2/f99aaf65c0ae334f78168edc1d8dc7c2/ci23x11-w200/1796979944064-afp-e2892ke-jpg",
+      "image_title": "(FILES) This photo taken on February 19, 2026 shows a seven month-old male macaque monkey named Punch, who was abandoned by his mother shortly after birth, sitting with a stuffed orangutan toy at Ichikawa City Zoo and Botanical Gardens in Chiba Prefecture. Punch, a plush-clutching Japanese baby monkey that became a global online sensation, has died, his zoo said on December 11, 2026. (Photo by JIJI PRESS / AFP) / Japan OUT",
+      "topic": "Punch",
+      "author": "Clara Ott"
+    },
+    {
+      "title": "Schnee an Weihnachten? Acht Klimamodelle berechnen die Wahrscheinlichkeit für Deutschland",
+      "teaser": "Erleben wir in diesem Jahr weiße Weihnachten? Helge Gößling ist Spezialist für Klimamodelle und hat analysiert, wie wahrscheinlich Schnee an Heiligabend in Deutschland noch ist. Voraussetzung ist eine bestimmte Wetterlage.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b1669d45dd56e60f2c906fa/5fa7a45a34769b0d17df9b67379a1cf1-master/ci23x11-w200/dpa-com-261123-936-153680-jpg",
+      "image_title": "Rund um den Feldberg (Schwarzwald) waren Ende November rund zehn Zentimeter Schnee gefallen – wie sieht es an Weihnachten in Deutschland aus?",
+      "topic": "Historische Daten"
+    },
+    {
+      "title": "Die neuen Durchbrüche bei der Behandlung von Fettlebern",
+      "teaser": "Jeder dritte Deutsche über 40 hat eine Fettleber. Sie wird oft erst spät entdeckt. Zwei neue Studien machen Hoffnung auf einen „grundlegenden Wandel“ in der Therapie. Hepatologe Jörn Schattenberg ordnet die Resultate ein.",
+      "url": "https://www.welt.de/gesundheit/plus6b06a46ecd4642ba2eb17f97/fettleber-wie-ein-neuer-wirkstoff-bereits-bestehende-leberschaeden-rueckgaengig-machen-koennte.html",
+      "image_url": "https://images.welt.de/6b06a46ecd4642ba2eb17f97/79258deb7622e1e31ff3b2f6a5bac7d3/ci23x11-w200/gettyimages-1073069882-jpg",
+      "image_title": "Jeder dritte über 40 hat eine Fettleber",
+      "topic": "Hepatologie",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Je höher der Wert für Lp(a) ist, desto wichtiger ist ein möglichst niedriges LDL-Cholesterin“",
+      "teaser": "Jeder fünfte Mensch hat einen erhöhten Lp(a)-Spiegel und damit ein höheres Risiko für Herzinfarkte und Schlaganfälle. Ein neues Medikament senkte den Cholesterinwert, aber bietet dennoch keinen Schutz. Nun diskutieren Experten die Ursachen.",
+      "url": "https://www.welt.de/gesundheit/plus6b0802317af5dee5d20ac624/bluttfett-die-beweislage-ist-nicht-so-evident-wie-bei-klassischen-risikofaktoren.html",
+      "image_url": "https://images.welt.de/6b0802317af5dee5d20ac624/1eb35749922e12a95ef2227707b16d75-master/ci23x11-w200/gettyimages-1359398605-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Herz und Gefäße",
+      "author": "Gerlinde Felix"
+    }
+  ]
+}

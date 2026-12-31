@@ -1,0 +1,631 @@
+{
+  "timestamp": "2026-12-31T11:59:00+00:00",
+  "url": "https://www.bild.de/regional/startseite/regional/regio-15799990.bild.html",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.bild.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.bild.de/wwcoiz.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://html-load.com/sdk.js",
+      "id": "oKfbW",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.asadcdn.com/adlib/pages/bild.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://rosetta.prod.ps.bild.de/ps-rosetta.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://ast.bild.de/bild-bild.de/prod/utag.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://a.bildstatic.de/assets/index-DiQPUuvt.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Mercedes auseinandergerissen: Junger Mann (20) stirbt bei Crash kurz vor Silvester",
+      "url": "https://www.bild.de/regional/schleswig-holstein/unfall-drama-junger-mann-20-rast-gegen-baum-und-stirbt-6b35ee70a11b8fcd3184fdad",
+      "image_url": "https://images.bild.de/6b35ee70a11b8fcd3184fdae/703f9dd62d755c674457fc76be01a162,f97c690f?w=656",
+      "image_title": "Unfall-Drama: Junger Mann (20) rast gegen Baum und stirbt"
+    },
+    {
+      "title": "Diktatur statt Tropenparadies: „Ich bekam 25 Jahre Knast für ein Handyvideo!“",
+      "url": "https://www.bild.de/politik/inland/luis-frometa-compte-nach-haft-in-kuba-zurueck-in-dresden-6b33aeb0a11b8fcd3184d9c7",
+      "image_url": "https://images.bild.de/6b33aeb0a11b8fcd3184d9c7/8a23b875b78cbde09461f23c434db66f,f76bd5b4?w=320",
+      "image_title": "Luis Frómeta Compte: Nach Haft in Kuba zurück in Dresden"
+    },
+    {
+      "title": "In Emmendingen: Im Auto sterbende Frau soll Knöllchen bekommen haben",
+      "url": "https://www.bild.de/regional/baden-wuerttemberg/hilflos-im-auto-sterbende-frau-soll-knoellchen-bekommen-haben-6b354bdfce90eccd9e677d13",
+      "image_url": "https://images.bild.de/6b354bdfce90eccd9e677d13/1a6cf1ab415eb81113b04e4ccd47dd82-miniSquare/Kennung_Symbolfoto,e0efeb16?w=320",
+      "image_title": "Hilflos im Auto: Sterbende Frau soll Knöllchen bekommen haben"
+    },
+    {
+      "title": "Während der Chemotherapie: Karrenbauer lässt sich Haare abschneiden",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/krebs-tv-star-katy-karrenbauer-laesst-sich-die-haare-abschneiden-6b35fea3a11b8fcd3184fec8",
+      "image_url": "https://images.bild.de/6b35fea3a11b8fcd3184fec8/f5b4d19f9bb1d399c24d2828d1da28a1,ad7ade3?w=656",
+      "image_title": "Krebs! TV-Star Katy Karrenbauer lässt sich die Haare abschneiden"
+    },
+    {
+      "title": "Pyro-Lagerverkauf gestoppt: Händler hortet über eine Tonne Explosivmasse",
+      "teaser": "Die Polizei stoppt den Verkauf und beschlagnahmt den gesamten Feuerwerksbestand.",
+      "url": "https://www.bild.de/regional/berlin/berlin-lichtenberg-polizei-beschlagnahmt-ueberfuelltes-feuerwerkslager-6b3519b1a11b8fcd3184f404",
+      "image_url": "https://images.bild.de/6b3519b1a11b8fcd3184f404/e82ab0e906330b66a3df0a41727fd431-landscape,a9ea9b25?w=320",
+      "image_title": "Berlin-Lichtenberg: Polizei beschlagnahmt überfülltes Feuerwerkslager"
+    },
+    {
+      "title": "Alle sind begeistert: Unvergessen! Hertha-Stars feiern Super-Juwel Eichhorn",
+      "teaser": "Er war Herthas größtes Juwel, der Stolz der Akademie.",
+      "url": "https://www.bild.de/sport/fussball/hertha-bsc-drei-hertha-stars-feiern-super-juwel-eichhorn-6b3505ae05caf6f0d9125f42",
+      "image_url": "https://images.bild.de/6b3505ae05caf6f0d9125f42/b488bbb6172644d1c2923d2fc422e1b0-landscape,22ff9f31?w=320",
+      "image_title": "Hertha BSC: Drei Hertha-Stars feiern Super-Juwel Eichhorn"
+    },
+    {
+      "title": "Klartext von Rost – BILD-Kolumne: Füllkrug kaschiert ein großes Werder-Problem",
+      "url": "https://www.bild.de/sport/fussball/werder-bremen-kolumne-von-rost-fuellkrug-kaschiert-ein-grosses-problem-6b2a4cfbb3d7a2398e63f9e8",
+      "image_url": "https://images.bild.de/6b2a4cfbb3d7a2398e63f9e9/b94e1f6c9b54aaab5c6286300242e038,ed4b2273?w=656",
+      "image_title": "Werder Bremen: Kolumne von Rost! Füllkrug kaschiert ein großes Problem"
+    },
+    {
+      "title": "Neuer Vertrag oder Ablöse: Worauf zockt Werder bei Top-Scorer Grüll?",
+      "teaser": "Der Vertrag von Werders Marco Grüll endet 2028. Nun äußert sich der Klub zur Zukunft.",
+      "url": "https://www.bild.de/sport/fussball/neuer-vertrag-oder-abloese-worauf-zockt-werder-bremen-bei-top-scorer-marco-gruell-6b34d791a11b8fcd3184eb92",
+      "image_url": "https://images.bild.de/6b34d791a11b8fcd3184eb92/d8fa1606f8f9f5905970e6f5e4fc9960,64f6ee34?w=320",
+      "image_title": "Neuer Vertrag oder Ablöse: Worauf zockt Werder Bremen bei Top-Scorer Marco Grüll?"
+    },
+    {
+      "title": "Verblüffendes Urlaubs-Video: Füllkrug spielt seltenes Instrument",
+      "teaser": "Werder-Star zeigt im Urlaubsvideo sein Können auf der Handpan.",
+      "url": "https://www.bild.de/sport/fussball/werder-bremen-verblueffendes-urlaubs-video-fuellkrug-spielt-seltenes-instrument-6b33c5c02e7f6136c9ba806e",
+      "image_url": "https://images.bild.de/6b33c5c02e7f6136c9ba806e/bf55532fdd896f92cdd8f2e973a0c6fc,14781037?w=320",
+      "image_title": "Werder Bremen: Verblüffendes Urlaubs-Video! Füllkrug spielt seltenes Instrument"
+    },
+    {
+      "title": "Nach Kritik von Muslimen: Bremen stoppt Kampagne gegen Islamismus",
+      "url": "https://www.bild.de/politik/inland/nach-kritik-von-muslimen-bremen-stoppt-umstrittene-kampagne-gegen-islamismus-6af88b099849eea0701e2e19",
+      "image_url": "https://images.bild.de/6af88b099849eea0701e2e19/bbf63c857fc167f3d864369d15dbdcdd,83e4fd4b?w=656",
+      "image_title": "Nach Kritik von Muslimen: Bremen stoppt umstrittene Kampagne gegen Islamismus"
+    },
+    {
+      "title": "„Mein Schiff 3“-Passagiere erlebten Crash: Wir wollten an Bord unseren Geburtstag feiern",
+      "teaser": "Die „Mein Schiff 3“ kollidierte mit zwei Containerschiffen. Augenzeugen sprechen in BILD.",
+      "url": "https://www.bild.de/regional/bremerhaven/mein-schiff-3-passagier-ueber-den-hafen-crash-6adef470f36cbf0a1469e8a2",
+      "image_url": "https://images.bild.de/6adef470f36cbf0a1469e8a2/dfd8505d9f410caabe9dfca25258976c,2fb4cf8?w=320",
+      "image_title": "„Mein Schiff 3“-Passagier über den Hafen-Crash"
+    },
+    {
+      "title": "„Mein Schiff 3“ kracht in Containerschiffe: Trotz Sturm legte der Kreuzfahrt-Koloss ab",
+      "teaser": "Nach einer Kollision in Bremerhaven ist die Kanaren-Reise vorerst gestoppt.",
+      "url": "https://www.bild.de/news/inland/kollision-in-bremerhaven-mein-schiff-3-kracht-in-containerschiff-6ade45f4247c1fa2013069a3",
+      "image_url": "https://images.bild.de/6ade45f4247c1fa2013069a3/931d78d867910f9ddde7e3fa9eb74de8,fb581007?w=320",
+      "image_title": "„Mein Schiff 3“ kracht in Containerschiffe"
+    },
+    {
+      "title": "Weil Sanktionen Deutschland „schaden“: Kretschmer will wieder Gas aus Russland importieren",
+      "url": "https://www.bild.de/politik/inland/ukraine-krieg-michael-kretschmer-will-wieder-gas-aus-russland-importieren-6b32908ad4ca574e749cc954",
+      "image_url": "https://images.bild.de/6b32908ad4ca574e749cc955/075ccc09cf77d5d01e3157f6b41683b5,c1795891?w=656",
+      "image_title": "Ukraine-Krieg: Michael Kretschmer will wieder Gas aus Russland importieren"
+    },
+    {
+      "title": "Lebensgefährte in U-Haft: Frau (61) an Weihnachten getötet",
+      "teaser": "Nach einem Tötungsdelikt in Aichach wurde der Lebensgefährte bei Chemnitz gefasst.",
+      "url": "https://www.bild.de/regional/bayern/aichach-frau-an-heiligabend-getoetet-lebensgefaehrte-in-u-haft-6b323cdaa11b8fcd3184bcf9",
+      "image_url": "https://images.bild.de/6b323cdaa11b8fcd3184bcf9/05b1b138264b0a7615dbb62b6c2d81dc/Kennung_Symbolfoto,d883defd?w=320",
+      "image_title": "Aichach: Frau an Heiligabend getötet – Lebensgefährte in U-Haft"
+    },
+    {
+      "title": "Angriff an Heiligabend: Mann bewirft Kinder beim Krippenspiel mit rohen Eiern",
+      "teaser": "Ein 41-Jähriger soll Darsteller in einer Großenhainer Kirche mit Eiern attackiert haben.",
+      "url": "https://www.bild.de/regional/sachsen/weihnachten-im-sachsen-mann-bewirft-kinder-beim-krippenspiel-mit-eiern-6b2e699e5a25007e0a36b1c7",
+      "image_url": "https://images.bild.de/6b2e699e5a25007e0a36b1c7/a93d495e7e49447673d5b565dd230234-landscape,f83b1610?w=320",
+      "image_title": "Weihnachten im Sachsen: Mann bewirft Kinder beim Krippenspiel mit Eiern"
+    },
+    {
+      "title": "Urteil gegen Rumänen: Lieber Steuergeld als Vollzeitjob! Familie droht Abschiebung",
+      "url": "https://www.bild.de/politik/inland/sozialleistungen-missbraucht-rumaenen-familie-droht-abschiebung-in-nrw-6b34cf0190300480bed20f9f",
+      "image_url": "https://images.bild.de/6b34cf0190300480bed20f9f/115a4788da26d7ecb8a2b325e5dcbd3c-square,a94dbd41?w=656",
+      "image_title": "Sozialleistungen missbraucht: Rumänen-Familie droht Abschiebung in NRW"
+    },
+    {
+      "title": "Neue NRW-Umfrage: AfD holt auf! Wüsts Vorsprung schmilzt",
+      "teaser": "Laut NRW-Umfrage liegt die Union nur fünf Punkte vor der Alternative für Deutschland.",
+      "url": "https://www.bild.de/politik/inland/nrw-umfrage-afd-rueckt-wuests-cdu-immer-naeher-6b33e1b02e7f6136c9ba8375",
+      "image_url": "https://images.bild.de/6b33e1b02e7f6136c9ba8375/b695845700475d65429e509025a9e4af-landscape,c5a8c0c8?w=320",
+      "image_title": "NRW-Umfrage: AfD rückt Wüsts CDU immer näher"
+    },
+    {
+      "title": "228 Mitarbeiter betroffen: Autohaus-Kette mit 9 Standorten insolvent",
+      "teaser": "Das Familienunternehmen ist hoch verschuldet. 228 Mitarbeiter bangen um ihre Jobs.",
+      "url": "https://www.bild.de/regional/nordrhein-westfalen/autohaus-kette-mit-9-standorten-meldet-insolvenz-an-6b2664477609bcda37716ab3",
+      "image_url": "https://images.bild.de/6b2664477609bcda37716ab3/96a2ac5dd18a8990619474c74af6cfad,c154688f?w=320",
+      "image_title": "Autohaus-Kette mit 9 Standorten meldet Insolvenz an"
+    },
+    {
+      "title": "Schütze flüchtig: Schüsse in Dresden! Mann (22) schwer verletzt",
+      "url": "https://www.bild.de/regional/dresden/schuetze-fluechtig-schuesse-in-dresden-mann-22-schwer-verletzt-6b36298ce383b776c4d3b844",
+      "image_url": "https://images.bild.de/6b36298ce383b776c4d3b845/627b1d1d2aff2329890bffed265bb8d9,4a6e0315?w=656",
+      "image_title": "Schütze flüchtig: Schüsse in Dresden! Mann (22) schwer verletzt"
+    },
+    {
+      "title": "Mega-Summe in den letzten 15 Jahren: So viel DFB-Strafe musste Dynamo zahlen",
+      "teaser": "Es ist eine Zahl, die einen die Kinnlade runterklappen lässt: So viel Strafe musste Dynamo Dresden in den letzten 15 Jahren an den DFB zahlen.",
+      "url": "https://www.bild.de/sport/fussball/fussball-wahnsinn-so-viel-dfb-strafe-musste-dynamo-dresden-zahlen-6b34ea18c30273e51803e436",
+      "image_url": "https://images.bild.de/6b34ea18c30273e51803e436/420b1b1ca934bfc12eb11ed14b8eb9e5-landscape,607a76d0?w=320",
+      "image_title": "Fußball: Wahnsinn! So viel DFB-Strafe musste Dynamo Dresden zahlen"
+    },
+    {
+      "title": "Er hielt schon in der NHL: Dresden holt diesen Finnen-Keeper",
+      "teaser": "Die Dresdner Eislöwen haben auf dem Transfermarkt zugeschlagen und einen Torwart mit NHL-Erfahrung verpflichtet.",
+      "url": "https://www.bild.de/sport/mehr-sport/eishockey-er-spielte-schon-nhl-dresden-holt-diesen-finnen-keeper-6b357a0a5a25007e0a3720f3",
+      "image_url": "https://images.bild.de/6b357a0a5a25007e0a3720f3/505600136a74f2123ff7d28504b9cadb-landscape,b643f947?w=320",
+      "image_title": "Eishockey: Er spielte schon NHL! Dresden holt diesen Finnen-Keeper"
+    },
+    {
+      "title": "Wechselwunsch hinterlegt: Fortuna-Flop vor dem Winter-Abflug!",
+      "url": "https://www.bild.de/sport/fussball/fortuna-duesseldorf-stuermer-flop-vor-dem-winter-abflug-6b356a813e5bc0fdf5bf9a78",
+      "image_url": "https://images.bild.de/6b356a813e5bc0fdf5bf9a78/814e1504b59f88bca4173093a1117f50,bfac9dc4?w=656",
+      "image_title": "Fortuna Düsseldorf: Stürmer-Flop vor dem Winter-Abflug"
+    },
+    {
+      "title": "Eigene Sonderausstellung: Gladbach bringt Legende Vogts ins Museum",
+      "teaser": "Gladbach-Legende Berti Vogts (80) erhält eine Sonderausstellung im Fohlen-Museum",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-gladbach-bringt-berti-vogts-ins-museum-6b351e1c05caf6f0d912618a",
+      "image_url": "https://images.bild.de/6b351e1c05caf6f0d912618a/8c1af587953849b5a23b527ccf01d978-landscape,df4fb32d?w=320",
+      "image_title": "Borussia Mönchengladbach: Gladbach bringt Berti Vogts ins Museum"
+    },
+    {
+      "title": "Wechsel auf der Zielgeraden: ER wird Gladbachs 1. Rettungs-Transfer!",
+      "teaser": "Lesen Sie mit BILDplus, wer Gladbachs 1. Rettungs-Transfer wird!",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-ist-er-gladbachs-1-rettungs-transfer-6b34ff7805caf6f0d9125e59",
+      "image_url": "https://images.bild.de/6b34ff7805caf6f0d9125e59/32e4d600fe61de646d3fdcb4ef9cd995-landscape,aa84252e?w=320",
+      "image_title": "Borussia Mönchengladbach: ER ist Gladbachs 1. Rettungs-Transfer!"
+    },
+    {
+      "title": "Kohle ++ Transfers ++ Muslic: Die heißesten Schalke-Aufgaben für 2027",
+      "url": "https://www.bild.de/sport/fussball/fc-schalke-kohle-transfers-muslic-die-heissesten-schalke-aufgaben-fuer-2027-6b3119c85a25007e0a36d150",
+      "image_url": "https://images.bild.de/6b3119c85a25007e0a36d150/03ad45920dbd6bebe7cf3b29e35ba408-square,e11a6530?w=656",
+      "image_title": "FC Schalke: Kohle ++ Transfers ++ Muslic: Die heißesten Schalke-Aufgaben für 2027"
+    },
+    {
+      "title": "Mitten im Abstiegskampf: Schalke-Torwart jetzt auch als Stürmer gelistet",
+      "teaser": "Schalke-Torwart als Mittelstürmer! Was dahintersteckt …",
+      "url": "https://www.bild.de/sport/fussball/verrueckte-nummer-schalke-torwart-faaris-yusufu-jetzt-als-stuermer-gelistet-6b2ba2f9756b1eb7ae8ac84e",
+      "image_url": "https://images.bild.de/6b2ba2f9756b1eb7ae8ac84e/a7d8d1dab9411fc34db2b567f4722a5e,e6c6da37?w=320",
+      "image_title": "Verrückte Nummer!: Schalke-Torwart Faaris Yusufu jetzt als Stürmer gelistet"
+    },
+    {
+      "title": "Richtig wichtig: Schalke winkt Extra-Kohle für Hamache",
+      "teaser": "Dem FC Schalke 04 winkt durch ein Transfergeschäft eines Ex-Spielers Extra-Kohle.",
+      "url": "https://www.bild.de/sport/fussball/fc-schalke-richtig-wichtig-schalke-winkt-extra-kohle-fuer-ilyes-hamache-6b321c849dda14e2ced990f1",
+      "image_url": "https://images.bild.de/6b321c849dda14e2ced990f1/571ef10642b257a4e5ef291798a05f9d-landscape,3b39829d?w=320",
+      "image_title": "FC Schalke: Richtig wichtig – Schalke winkt Extra-Kohle für Ilyes Hamache"
+    },
+    {
+      "title": "Welche Stars wann spielen: Diese Konzerte sollten Sie 2027 nicht verpassen",
+      "url": "https://www.bild.de/unterhaltung/musik/konzerte-2027-die-groessten-stars-tourneen-und-festivals-6b32569ed4ca574e749cc35c",
+      "image_url": "https://images.bild.de/6b32569ed4ca574e749cc35c/b55bd66c95411432568f7cb8ada1c0f4,c1a59900?w=656",
+      "image_title": "Konzerte 2027: Die größten Stars, Tourneen und Festivals"
+    },
+    {
+      "title": "Er arbeitet trotz Krebs weiter: Lafer will seinen Kindern keine Schulden vererben",
+      "teaser": "Der schwer kranke Starkoch sorgt sich um seine Kinder.",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/johann-lafer-trotz-krebs-will-er-kindern-keine-schulden-vererben-6b30bd6ea11b8fcd3184a3d3",
+      "image_url": "https://images.bild.de/6b30bd6ea11b8fcd3184a3d3/4370d79a66a1b83472a7eee0df2238a7,1b2022e3?w=320",
+      "image_title": "Johann Lafer: Trotz Krebs will er Kindern keine Schulden vererben"
+    },
+    {
+      "title": "Unabhängiges Gremium statt Kommission: AfD-Verbot: Hessen unterstützt Dobrindt-Vorstoß",
+      "teaser": "Die ersten Länderchefs unterstützen ein Richtergremium zur Prüfung der Verfassungstreue.",
+      "url": "https://www.bild.de/politik/inland/unabhaengiges-gremium-statt-kommission-hessen-unterstuetzt-dobrindts-vorschlag-zum-afd-verbot-6b2807c9b95cbfb855acd9e3",
+      "image_url": "https://images.bild.de/6b2807c9b95cbfb855acd9e3/cdcfe7ba32fe0f195883d83799b957fc-landscape,dac365b7?w=320",
+      "image_title": "Unabhängiges Gremium statt Kommission: Hessen unterstützt Dobrindts Vorschlag zum AfD-Verbot"
+    },
+    {
+      "title": "Mehrfach verurteilter Politiker: Ex-Porno-Darsteller sitzt jetzt für die AfD im Bundestag",
+      "url": "https://www.bild.de/politik/inland/afd-ex-pornodarsteller-phillipp-anders-rau-sitzt-im-bundestag-6b2e7b31a11b8fcd31848cf9",
+      "image_url": "https://images.bild.de/6b2e7b31a11b8fcd31848cfa/da241786d255c065c8f6bf7662ac3302,e45e0e58?w=656",
+      "image_title": "AfD: Ex-Pornodarsteller Phillipp-Anders Rau sitzt im Bundestag"
+    },
+    {
+      "title": "Unfall im Vollrausch: Suff-Bürgermeister muss 10.000 Euro Strafe zahlen",
+      "teaser": "Gerbstedts CDU-Politiker soll nach einer Alkoholfahrt 10.000 Euro Geldstrafe zahlen.",
+      "url": "https://www.bild.de/regional/sachsen-anhalt/ulf-doering-10-000-euro-strafbefehl-nach-alkohol-unfall-6b27875f0cf392f75acb9edf",
+      "image_url": "https://images.bild.de/6b27875f0cf392f75acb9edf/c7f7948c3548d172fc94bef9ddf235f9,eef9cb5?w=320",
+      "image_title": "Ulf Döring: 10.000-Euro-Strafbefehl nach Alkohol-Unfall"
+    },
+    {
+      "title": "„Legitimer Akt des Widerstands“: Mitarbeiter wollten AfD mit Datenlöschung bremsen",
+      "teaser": "Ehemalige Sprecher löschten Archivdaten, um dem AfD-Minister den Zugriff zu erschweren.",
+      "url": "https://www.bild.de/politik/inland/sachsen-anhalt-mitarbeiter-erklaeren-loeschaktion-vor-afd-wahl-6b2d3b0ed0000c42ffa731da",
+      "image_url": "https://images.bild.de/6b2d3b0ed0000c42ffa731da/442e424f7d6c9baaf6e6d07ec4221ae9-landscape,4bedd1fc?w=320",
+      "image_title": "Sachsen-Anhalt: Mitarbeiter erklären Löschaktion vor AfD-Wahl"
+    },
+    {
+      "title": "Wechselangebote für Trainer Polzin?: 10 steile HSV-Thesen vom Kult-Fan",
+      "url": "https://www.bild.de/sport/fussball/hsv-wechselangebote-fuer-polzin-10-steile-thesen-von-kult-fan-helm-peter-6b3501a4a11b8fcd3184f1c6",
+      "image_url": "https://images.bild.de/6b3501a4a11b8fcd3184f1c7/f0365eb9a85bb5ce664227d5055d3fea,ac9f1f5d?w=656",
+      "image_title": "HSV: Wechselangebote für Polzin? 10 steile Thesen von Kult-Fan Helm-Peter"
+    },
+    {
+      "title": "„Kann zehn Jahre dominieren“: Bayern-Star lobt Ex-HSVer in den Himmel",
+      "teaser": "Bayern-Star Jonathan Tah glaubt an eine tolle Zukunft von Ex-HSVer Luka Vuskovic.",
+      "url": "https://www.bild.de/sport/fussball/hsv-kann-10-jahre-dominieren-jonathan-tah-feiert-luka-vuskovic-6b33c0126f599241500ff025",
+      "image_url": "https://images.bild.de/6b33c0126f599241500ff025/821dce109b9dcc86987fa290bfa81d47-landscape,40ad433e?w=320",
+      "image_title": "HSV: „Kann 10 Jahre dominieren!“ Jonathan Tah feiert Luka Vuskovic"
+    },
+    {
+      "title": "Silvester auf Abstiegsplatz: Schüler werfen Schröder-Klub in die Krise",
+      "teaser": "⁣Die Hamburg Towers schlagen die Löwen Braunschweig in der BBL mit 91:74.",
+      "url": "https://www.bild.de/sport/mehr-sport/bbl-hamburg-towers-werfen-loewen-braunschweig-in-die-krise-6b351511a11b8fcd3184f3a6",
+      "image_url": "https://images.bild.de/6b351511a11b8fcd3184f3a6/d20dfb1ecc1eb4d4da91440171dd877d,623a8a58?w=320",
+      "image_title": "BBL: Hamburg Towers werfen Löwen Braunschweig in die Krise"
+    },
+    {
+      "title": "„Wir sind bequem geworden“: Kind-Klartext über Putin, AfD und Wirtschaft",
+      "url": "https://www.bild.de/sport/fussball/hannover-96-martin-kind-spricht-klartext-ueber-putin-afd-und-wirtschaftliche-probleme-6b33b65a6f599241500feed2",
+      "image_url": "https://images.bild.de/6b33b65a6f599241500feed3/f5ae88d1be7d80af168d0ccb89e92644,546131fa?w=656",
+      "image_title": "Hannover 96: Martin Kind spricht Klartext über Putin, AfD und wirtschaftliche Probleme"
+    },
+    {
+      "title": "Er wäre vor 19 Monaten fast gestorben: Talente-Boss nach Unfall zurück",
+      "teaser": "Gute News zum Jahreswechsel! Achim Sarstedt ist nach seinem schweren Unfall zurück.",
+      "url": "https://www.bild.de/sport/fussball/hannover-96-horror-unfall-nachwuchschef-achim-sarstedt-ist-zurueck-6b33dc5aa11b8fcd3184deb7",
+      "image_url": "https://images.bild.de/6b33dc5aa11b8fcd3184deb7/3f8897fefda51c9f315dc00807548301-landscape,4cb4ff6f?w=320",
+      "image_title": "Hannover 96: Achim Sarstedt 19 Monate nach Fahrradunfall zurück"
+    },
+    {
+      "title": "Torwartsuche: Wird Kastenmeier wieder Thema bei Hannover 96?",
+      "teaser": "Hannover 96 sucht einen Torwart, wenn Pascal Loretz geht. Die möglichen Kandidaten.",
+      "url": "https://www.bild.de/sport/fussball/torwartsuche-wird-florian-kastenmeier-wieder-thema-bei-hannover-96-6b34d9475a25007e0a3711b8",
+      "image_url": "https://images.bild.de/6b34d9475a25007e0a3711b8/082df246a9a7b07562cc0a2b0e62c970-landscape,68df09df?w=320",
+      "image_title": "Torwartsuche! Wird Florian Kastenmeier wieder Thema bei Hannover 96?"
+    },
+    {
+      "title": "Handball-Rekordmeister rüstet auf: Kiel holt nächsten Bundesliga-Topstar",
+      "url": "https://www.bild.de/sport/mehr-sport/hbl-nachfolger-fuer-skippy-gefunden-rekordmeister-kiel-holt-bundesliga-star-6b0fe89639eb86163fa34db7",
+      "image_url": "https://images.bild.de/6b0fe89639eb86163fa34db8/759781e7af730278b4f4be38a81b587f,8420a9dc?w=656",
+      "image_title": "HBL: Nachfolger für „Skippy“ gefunden! Rekordmeister Kiel holt Bundesliga-Star"
+    },
+    {
+      "title": "Christian Brückner (49): Gericht stoppt Überwachung von Maddie-Verdächtigem",
+      "teaser": "Die Polizei legte dagegen Beschwerde ein.",
+      "url": "https://www.bild.de/regional/kiel/gericht-stoppt-ueberwachung-von-maddie-verdaechtigem-6ae37f05aacefa08f5b9880c",
+      "image_url": "https://images.bild.de/6ae37f05aacefa08f5b9880c/d2b7191f24f944189bc5d8a1df423584,4c7ab529?w=320",
+      "image_title": "Gericht stoppt Überwachung von Maddie-Verdächtigem"
+    },
+    {
+      "title": "Nächster Verletzungs-Alarm: Hamburg-Torwart Nowottny fällt lange aus",
+      "teaser": "Leon Nowottny fehlt dem HCH wegen einer Hüftverletzung sehr lange.",
+      "url": "https://www.bild.de/regional/hamburg/hbl-verletzungs-alarm-hamburg-torwart-nowottny-faellt-lange-aus-6ad74d28199dc15f1abda7a9",
+      "image_url": "https://images.bild.de/6ad74d28199dc15f1abda7a9/15d5ffd9f315d2bebfc6429638151943,da138984?w=320",
+      "image_title": "HBL: Verletzungs-Alarm! Hamburg-Torwart Nowottny fällt lange aus"
+    },
+    {
+      "title": "„Die Nachricht hat mich zerrissen“: Influencer-Szene trauert um Star-Fotografen (†31)",
+      "url": "https://www.bild.de/unterhaltung/bildgg/influencer-nehmen-abschied-fotograf-yared-assefa-gestorben-6b337be4a4f50cb842f6bad6",
+      "image_url": "https://images.bild.de/6b337be4a4f50cb842f6bad7/36a4944bb1a330f5085161b26085c8d8,e0e5fa4a?w=656",
+      "image_title": "Influencer nehmen Abschied: Fotograf Yared Assefa gestorben"
+    },
+    {
+      "title": "Nach Ehe-Aus mit Farina Opoku: DJ Jeezy gesteht mehrfache Untreue",
+      "teaser": "Nach der Trennung spricht DJ Jeezy über das Scheitern seiner Ehe.",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/farina-opoku-und-dj-jeezy-warum-ihre-ehe-zerbrach-6b30dcae74e1f287882e8df8",
+      "image_url": "https://images.bild.de/6b30dcae74e1f287882e8df8/aec96fd564c97cc19cbfeae86e622dea,e31a3d47?w=320",
+      "image_title": "Farina Opoku und DJ Jeezy: Warum ihre Ehe zerbrach"
+    },
+    {
+      "title": "Zwei Mitstreiter sind tot: DSDS-Sieger Klaws ist der Letzte auf diesem Foto",
+      "teaser": "Von drei jungen DSDS-Stars auf einem Foto lebt heute nur noch einer.",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/dsds-klaws-zeigt-foto-mit-judith-lefeber-und-daniel-kueblboeck-6b30cc1f5a25007e0a36cb07",
+      "image_url": "https://images.bild.de/6b30cc1f5a25007e0a36cb07/1c60628d9ec4b6b9a8b141e06fc4f6ff,4a0eaa2f?w=320",
+      "image_title": "DSDS: Klaws zeigt Foto mit Judith Lefeber und Daniel Küblböck"
+    },
+    {
+      "title": "Nach über 21 Jahren: Lok Leipzig zum Rückspiel nach Manchester",
+      "url": "https://www.bild.de/sport/fussball/nach-ueber-21-jahren-deutscher-klub-zum-rueckspiel-nach-england-6b34e5e8a11b8fcd3184edf9",
+      "image_url": "https://images.bild.de/6b34e5e8a11b8fcd3184edf9/a0b1212ad9197f9b25114414a8bf683c,b110d0db?w=656",
+      "image_title": "Nach über 21 Jahren: Lok Leipzig zum Rückspiel nach Manchester"
+    },
+    {
+      "title": "„Unsere Familie wächst“: Bundesliga-Star verkündet Baby-News",
+      "teaser": "Besser kann das Jahr 2026 für Christoph Baumgartner kaum enden!",
+      "url": "https://www.bild.de/sport/fussball/rb-leipzig-mit-instagram-post-bundesliga-star-christoph-baumgartner-verkuendet-baby-news-6b35852f5a25007e0a37217b",
+      "image_url": "https://images.bild.de/6b35852f5a25007e0a37217b/92c34cd36f9297779db9aeedf4e91d43-landscape,25d252d6?w=320",
+      "image_title": "RB Leipzig: Mit Instagram-Post! Bundesliga-Star Christoph Baumgartner verkündet Baby-News"
+    },
+    {
+      "title": "„Das versteht er falsch“: Ex-Frau lästert über Leipzig-Trainer Demichelis",
+      "teaser": "Mit einem pikanten TV-Interview über Martin Demichelis sorgt seine Ex für Schlagzeilen.",
+      "url": "https://www.bild.de/sport/fussball/rb-leipzig-pikante-aussagen-ex-frau-laestert-im-tv-ueber-trainer-martin-demichelis-6b34b91fa11b8fcd3184e8b3",
+      "image_url": "https://images.bild.de/6b34b91fa11b8fcd3184e8b3/adf834795b924b48d59b049b5024d9ff,78595ccb?w=320",
+      "image_title": "RB Leipzig: Pikante Aussagen! Ex-Frau lästert im TV über Trainer Martin Demichelis"
+    },
+    {
+      "title": "Zu weit weg vom Ostsee-Strand: 8 Mio. Euro für Parkhaus, in dem fast niemand parkt",
+      "url": "https://www.bild.de/regional/luebeck/travemuende-parkhaus-641-000-euro-verlust-der-klotz-bleibt-leer-6ae9f85f70820d59f932a345",
+      "image_url": "https://images.bild.de/6ae9f85f70820d59f932a346/0ab997f7ff7933fe9bf73cbdfdf071b7,f278325a?w=656",
+      "image_title": "Travemünde-Parkhaus: 641.000 Euro Verlust – der „Klotz“ bleibt leer"
+    },
+    {
+      "title": "Blutige Gewalttat bei Hamburg: Mann und Frau mit Machete angegriffen",
+      "teaser": "In Tatortnähe nahm die Polizei einen Tatverdächtigen fest.",
+      "url": "https://www.bild.de/regional/schleswig-holstein/schleswig-holstein-mann-und-frau-mit-machete-angegriffen-6a9e80f7240b302c8a83bfaa",
+      "image_url": "https://images.bild.de/6a9e80f7240b302c8a83bfaa/9277c71c35fee202437b32fb70b1a986,2aea4fa0?w=320",
+      "image_title": "Schleswig-Holstein: Mann und Frau mit Machete angegriffen"
+    },
+    {
+      "title": "Blendgranaten, Schüsse! : Verfolgungsjagd auf der A1 eskaliert",
+      "teaser": "Bewaffneter Autofahrer liefert sich nächtliche Verfolgungsjagd auf der A1 bei Lübeck.",
+      "url": "https://www.bild.de/regional/luebeck/zugriff-nahe-autobahn-parkplatz-blendgranaten-schuesse-verfolgungsjagd-auf-a1-eskaliert-6a81858359f580e47e91437b",
+      "image_url": "https://images.bild.de/6a81858359f580e47e91437b/2dcc070e4042e899cb92b02d4ec8b56e,252385c?w=320",
+      "image_title": "Zugriff nahe Autobahn-Parkplatz: Blendgranaten, Schüsse! Verfolgungsjagd auf A1 eskaliert"
+    },
+    {
+      "title": "Interessantes Geschäftsmodell: Handball-Helden sind nun für Talente und Monteure da",
+      "url": "https://www.bild.de/sport/mehr-sport/neue-karriere-magdeburgs-handball-helden-sind-nun-fuer-monteure-und-talente-da-6b329171a11b8fcd3184c67d",
+      "image_url": "https://images.bild.de/6b329171a11b8fcd3184c67d/68b719040c427e0bc6a40d7e06b17e59,d715a93a?w=656",
+      "image_title": "Neue Karriere! Magdeburgs Handball-Helden sind nun für Monteure und Talente da"
+    },
+    {
+      "title": "Streit eskalierte: 70 Messerstiche! Ehepaar soll Öko-Guru ermordet haben",
+      "teaser": "In Aschersleben stehen zwei Angeklagte wegen gemeinschaftlichen Mordes vor Gericht.",
+      "url": "https://www.bild.de/regional/sachsen-anhalt/streit-eskalierte-70-messerstiche-ehepaar-soll-oeko-guru-ermordet-haben-6b2ebe685a25007e0a36b635",
+      "image_url": "https://images.bild.de/6b2ebe685a25007e0a36b635/73dc5d747d15d5cacacf97335a72ff06,773a5db8?w=320",
+      "image_title": "Streit eskalierte: 70 Messerstiche! Ehepaar soll Öko-Guru ermordet haben"
+    },
+    {
+      "title": "Polizisten entsetzt über milde Strafen: „Diese Hooligans wollten töten“",
+      "teaser": "Nach den Fußball-Krawallen in Magdeburg legt die Staatsanwaltschaft Revision ein.",
+      "url": "https://www.bild.de/regional/sachsen-anhalt/polizisten-entsetzt-ueber-milde-strafen-diese-hooligans-wollten-toeten-6b2409c8e0279956b8ff1428",
+      "image_url": "https://images.bild.de/6b2409c8e0279956b8ff1428/b56bd6cbd3dae910f6bcbeb9433e3fe3,7ba06ba9?w=320",
+      "image_title": "Polizisten entsetzt über milde Strafen: „Diese Hooligans wollten töten“"
+    },
+    {
+      "title": "Vermisst in Rheinland-Pfalz: Mädchen (14) seit Freitag spurlos verschwunden",
+      "url": "https://www.bild.de/regional/mainz/vermisst-maedchen-14-aus-gensingen-spurlos-verschwunden-6b27dde4b95cbfb855acd64c",
+      "image_url": "https://images.bild.de/6b27dde4b95cbfb855acd64c/366e05a341d6d51b9655cd1113e658a0,a38b0355?w=656",
+      "image_title": "Vermisst: Mädchen (14) aus Gensingen spurlos verschwunden"
+    },
+    {
+      "title": "Digitales Nazi-Archiv: Die Nazi-Akten von Trumps deutscher Verwandtschaft",
+      "teaser": "Deutsche Angehörige des US-Präsidenten gehörten Hitlers Partei an.",
+      "url": "https://www.bild.de/leben-wissen/history/donald-trumps-deutsche-verwandte-zwei-waren-nsdap-mitglieder-6af4f9cdc45061d752ba6f44",
+      "image_url": "https://images.bild.de/6af4f9cdc45061d752ba6f44/74dcfc4debcb2d3ab62598c94751cfe2,c967d857?w=320",
+      "image_title": "Donald Trumps deutsche Verwandte: Zwei waren NSDAP-Mitglieder"
+    },
+    {
+      "title": "Beschwerde abgeschmettert: Markenstreit: Kohl-Witwe verliert vor Patentgericht",
+      "teaser": "Maike Kohl-Richter kann zwei Stiftungsnamen nicht als Marke schützen.",
+      "url": "https://www.bild.de/leben-wissen/mein-recht-verbraucherportal/markenstreit-kohl-witwe-verliert-vor-patentgericht-6b129606d08af517bfabd48f",
+      "image_url": "https://images.bild.de/6b129606d08af517bfabd48f/f628192d64d06ddfebfce7acae321f10,95b00915?w=320",
+      "image_title": "Markenstreit: Kohl-Witwe verliert vor Patentgericht"
+    },
+    {
+      "title": "So ist der Stand wirklich: Arsenal heiß auf diesen Bundesliga-Kapitän",
+      "url": "https://www.bild.de/sport/fussball/fc-augsburg-so-ist-der-stand-wirklich-arsenal-heiss-auf-diesen-bundesliga-kapitaen-6b34ce9505caf6f0d912578e",
+      "image_url": "https://images.bild.de/6b34ce9505caf6f0d912578f/c8ad5fb7634365b3fb6c12f098c9a502,5b8533bc?w=656",
+      "image_title": "FC Augsburg: So ist der Stand wirklich – Arsenal heiß auf diesen Bundesliga-Kapitän"
+    },
+    {
+      "title": "Jahres-Rückblick der BILD-Reporter: Harry Kane, der Gentleman-Sieger!",
+      "teaser": "München – Beim FC Bayern endet ein völlig verrücktes Jahr mit drei Titeln, vielen Rekorden, aber auch einer beispiellosen Verletzten...",
+      "url": "https://www.bild.de/sport/fussball/harry-kane-weltfussballer-mit-demut-statt-grosser-sprueche-6b354b99a11b8fcd3184f830",
+      "image_url": "https://images.bild.de/6b354b99a11b8fcd3184f830/697ce565bf8ce1b8dd369262ee86386e-landscape,5239de25?w=320",
+      "image_title": "Harry Kane: Weltfußballer mit Demut statt großer Sprüche"
+    },
+    {
+      "title": "Mit weitem Abstand: Olise ist Europas Vorlagen-König!",
+      "teaser": "München – Der beste Servierer des Jahres! Bei den BILD-Lesern belegte Michael Olise (25) überraschend sogar vor Ballon-d'Or-Sieger H...",
+      "url": "https://www.bild.de/sport/fussball/michael-olise-europas-vorlagen-koenig-mit-35-assists-6b3547e05a25007e0a371da9",
+      "image_url": "https://images.bild.de/6b3547e05a25007e0a371da9/6cdcfc3e0d617678d72bdb4b8b902e45,be6455c2?w=320",
+      "image_title": "FC Bayern: Mit weitem Abstand – Olise ist Europas Vorlagen-König!"
+    },
+    {
+      "title": "Direkt an der Nordsee: So sieht die einzige intakte deutsche Festung aus",
+      "url": "https://www.bild.de/regional/niedersachsen/direkt-an-der-nordsee-so-sieht-die-einzige-intakte-deutsche-festung-aus-6b30e90a74e1f287882e8f01",
+      "image_url": "https://images.bild.de/6b30e90a74e1f287882e8f01/e9ca095fdf37da988d970a713a28828d,44f4a3d3?w=656",
+      "image_title": "Direkt an der Nordsee: So sieht die einzige intakte deutsche Festung aus"
+    },
+    {
+      "title": "Übernachtungs-Rekord: Deutschland knackt Tourismus-Rekord",
+      "teaser": "Urlauber sind ein wichtiger Teil der deutschen Wirtschaft. Jetzt fällt wohl ein Rekord!",
+      "url": "https://www.bild.de/politik/inland/so-viele-uebernachtungen-wie-noch-nie-deutschland-knackt-rekordmarke-im-tourismus-6b2bc48f756b1eb7ae8acd3b",
+      "image_url": "https://images.bild.de/6b2bc48f756b1eb7ae8acd3b/11da9a859334e2b32deaa7ad1c72c15c-landscape,9253558c?w=320",
+      "image_title": "So viele Übernachtungen wie noch nie: Deutschland knackt Rekordmarke im Tourismus"
+    },
+    {
+      "title": "MSC Cruises ordert vier Kreuzfahrtschiffe: Milliardenauftrag für angeschlagene Meyer Werft!",
+      "teaser": "MSC Cruises lässt vier Kreuzfahrtschiffe in Papenburg bauen und zahlt nach Baufortschritt.",
+      "url": "https://www.bild.de/politik/inland/msc-cruises-ordert-vier-neue-kreuzfahrtschiffe-milliardenauftrag-fuer-meyer-werft-6b2944dc9418357c2b2fb912",
+      "image_url": "https://images.bild.de/6b2944dc9418357c2b2fb912/b360f11493bc980999da045874ce662b-landscape,bef780d?w=320",
+      "image_title": "MSC Cruises ordert vier neue Kreuzfahrtschiffe: Milliardenauftrag für Meyer Werft!"
+    },
+    {
+      "title": "So läuft's bei den sieben Leihen: Nürnberger Flop-Stürmer treffen wieder",
+      "url": "https://www.bild.de/sport/fussball/so-laeufts-bei-den-7-fcn-leihen-nuernbergs-flop-stuermer-treffen-wieder-6b34ea395a25007e0a37143b",
+      "image_url": "https://images.bild.de/6b34ea395a25007e0a37143b/142b75bbe373d4b1ed36f7c0e9a65e23-square,ea85463c?w=656",
+      "image_title": "So läuft's bei den 7 FCN-Leihen: Nürnbergs Flop-Stürmer treffen wieder"
+    },
+    {
+      "title": "Zwischenzeugnis, Teil 4: Diese Noten erhalten Klose und die Bosse",
+      "teaser": "Im letzten Teil des FCN-Zwischenzeugnisses gibt's die Noten für Klose, Frey & Co.",
+      "url": "https://www.bild.de/sport/fussball/fcn-zwischenzeugnis-teil-4-diese-noten-erhalten-klose-und-die-bosse-6b34bc5190300480bed20dca",
+      "image_url": "https://images.bild.de/6b34bc5190300480bed20dca/741d9401eb000b4da294d3e5c25972c3,dcd933c7?w=320",
+      "image_title": "FCN: Zwischenzeugnis, Teil 4: Diese Noten erhalten Klose und die Bosse"
+    },
+    {
+      "title": "Obradovich fünfter Club-Gaucho: Nürnberg mit extremer Argentinien-Bilanz",
+      "teaser": "Obradovich ist der fünfte Argentinier beim FCN; bisher gab es Legenden oder Flops.",
+      "url": "https://www.bild.de/sport/fussball/obradovich-5-fcn-gaucho-nuernberg-mit-extremer-argentinien-bilanz-6b33aebb5a25007e0a36ff40",
+      "image_url": "https://images.bild.de/6b33aebb5a25007e0a36ff40/4c40f6b5e9d27050329ee29ce649babc-landscape,2bb1e1d8?w=320",
+      "image_title": "Obradovich 5. FCN-Gaucho: Nürnberg mit extremer Argentinien-Bilanz"
+    },
+    {
+      "title": "An der Ostsee: DDR-Feriendorf für 1,5 Millionen Euro nicht versteigert",
+      "url": "https://www.bild.de/regional/mecklenburg-vorpommern/an-der-ostsee-ddr-feriendorf-fuer-1-5-millionen-euro-nicht-versteigert-6b1ac85402a74c0ab78483f3",
+      "image_url": "https://images.bild.de/6b1ac85402a74c0ab78483f3/bd5912bf8ae346cd7c0e0a7eaecd86f0,62ef6a40?w=656",
+      "image_title": "An der Ostsee: DDR-Feriendorf für 1,5 Millionen Euro nicht versteigert"
+    },
+    {
+      "title": "Schluss mit dem Retter-Zoff: Nach Timmy-Drama! Ministerium hat das Wal-Kommando!",
+      "teaser": "Schleswig-Holstein bündelt Strandungen künftig zentral im Umweltministerium.",
+      "url": "https://www.bild.de/regional/schleswig-holstein/nach-dem-drama-um-timmy-wer-kuenftig-bei-walrettungen-das-sagen-hat-6b19355001f97a0f173ccc33",
+      "image_url": "https://images.bild.de/6b19355001f97a0f173ccc33/9b5138b96503068b33ae53942b11d9d7-landscape,c4fc40cc?w=320",
+      "image_title": "Nach dem Drama um Timmy: Wer künftig bei Walrettungen das Sagen hat"
+    },
+    {
+      "title": "Angler als Social-Media-Stars: Das sind die größten Fischer im Netz",
+      "teaser": "YouTuber wie Brosef machen Angeln zu einem jungen und coolen Hobby.",
+      "url": "https://www.bild.de/leben-wissen/freizeit-hobbys/angel-stars-im-netz-so-wird-angeln-zum-lifestyle-fuer-junge-menschen-6aebaa91c8c8b38033eaa2e4",
+      "image_url": "https://images.bild.de/6aebaa91c8c8b38033eaa2e4/4eba82a7b93253aa96329ff1ad25316d,ee3aac7e?w=320",
+      "image_title": "YouTuber Brosef machen Angeln für junge Menschen wieder spannend"
+    },
+    {
+      "title": "Exklusives BILDplus Gewinnspiel: Musical-Doppelpack im Theater des Westens gewinnen",
+      "url": "https://www.bild.de/sonstiges/bildplus-gewinnspiele-aktionen/musical-gewinnspiel-tickets-fuer-wir-sind-am-leben-gewinnen-6b2c50cc5a25007e0a369c75",
+      "image_url": "https://images.bild.de/6b2c50cc5a25007e0a369c75/52fcb621ec5317e873fa25ead56413b0,a1ff62a?w=656",
+      "image_title": "Musical-Gewinnspiel: Tickets für „WIR SIND AM LEBEN“ gewinnen"
+    },
+    {
+      "title": "„Unfassbar viel verlorene Lebenszeit“: Hier kommt die Bahn 11 Tage zu spät – jeden Tag!",
+      "teaser": "Binnen acht Wochen summierten sich auf der Umleitungsroute mehr als 609 Tage Verspätung.",
+      "url": "https://www.bild.de/politik/inland/609-tage-verspaetung-in-nur-acht-wochen-bahn-chaos-auf-der-strecke-berlin-und-hannover-6b2a1c4f9418357c2b2fc33a",
+      "image_url": "https://images.bild.de/6b2a1c4f9418357c2b2fc33a/0878179c0b2d8564cf9a45501ae230eb-landscape,93e44cb9?w=320",
+      "image_title": "609 Tage Verspätung in nur acht Wochen: Bahn-Chaos auf der Strecke Berlin und Hannover"
+    },
+    {
+      "title": "Die Nazis nahmen ihren Vater mit: In der Pogromnacht endete meine Kindheit",
+      "teaser": "Zeitzeugin Ana Maria Wahrenberg überlebte den Nazi-Terror und erinnert an ihre Familie.",
+      "url": "https://www.bild.de/leben-wissen/history/ana-maria-wahrenberg-96-in-der-pogromnacht-endete-meine-kindheit-6aec40b00ed738572938c354",
+      "image_url": "https://images.bild.de/6aec40b00ed738572938c354/afd68b3c868219b6e9388a6a8079c065,690c8403?w=320",
+      "image_title": "Ana Maria Wahrenberg (96): „In der Pogromnacht endete meine Kindheit.“"
+    },
+    {
+      "title": "Vergessener Europameister Schneider: Heute trainiert er Kinder, die ihn nicht kennen",
+      "url": "https://www.bild.de/sport/fussball/vergessener-europameister-schneider-trainiert-kinder-die-ihn-nicht-kennen-6b2a875a25b94238ad838afc",
+      "image_url": "https://images.bild.de/6b2a875a25b94238ad838afc/d59c2329aa101956852c7202fd5a5503,33715a52?w=656",
+      "image_title": "Vergessener Europameister Schneider trainiert Kinder, die ihn nicht kennen"
+    },
+    {
+      "title": "Überraschung in Rostock: Ex-Bundesliga-Profi heißer Sportchef-Kandidat bei Hansa",
+      "teaser": "Hansa Rostock braucht einen neuen Sportdirektor. Wird er der neue?",
+      "url": "https://www.bild.de/sport/fussball/hansa-rostock-ex-bundesliga-profi-ist-heisser-sportchef-kandidat-6b2a789e5d22e006c25defda",
+      "image_url": "https://images.bild.de/6b2a789e5d22e006c25defda/f62074e09a05b9cc040a855ef5bc9731-landscape,22e36a93?w=320",
+      "image_title": "Hansa Rostock: Ex-Bundesliga-Profi ist heißer Sportchef-Kandidat"
+    },
+    {
+      "title": "Vier Monate Kampf um ihren Noah (5): Unfassbare Syrien-Flucht dieser deutschen Mutter!",
+      "teaser": "Rostockerin und ihr Sohn sitzen in Beirut fest, ihre Pässe wurden beschlagnahmt.",
+      "url": "https://www.bild.de/news/ausland/vier-monate-kaempfte-sie-um-entfuehrten-sohn-5-unfassbare-syrien-flucht-dieser-deutschen-mutter-6b194ad2d74bc3c36a961481",
+      "image_url": "https://images.bild.de/6b194ad2d74bc3c36a961481/8e0f9464d80191318da8a9a062772aa5-landscape,84d851f8?w=320",
+      "image_title": "Vier Monate kämpfte sie um entführten Sohn (5): Unfassbare Syrien-Flucht dieser deutschen Mutter!"
+    },
+    {
+      "title": "Er war schon abgeschoben: Deutschlands gefährlichster Supermarkt-Räuber kam mit gefälschtem Pass zurück",
+      "url": "https://www.bild.de/regional/nordrhein-westfalen/71-ueberfaelle-abgeschobener-serienraeuber-kam-mit-gefaelschtem-pass-zurueck-6b2a1628369371d2290f1427",
+      "image_url": "https://images.bild.de/6b2a1628369371d2290f1428/8c6f0c2c73847b369fb5f9b591149f40,4bc6b6ab?w=656",
+      "image_title": "71 Überfälle: Abgeschobener Serienräuber kam mit gefälschtem Pass zurück"
+    },
+    {
+      "title": "Zu viele Besucher: Neue Achterbahn für Karls Erdbeerhof gestrichen",
+      "teaser": "Karls Erlebnis-Dorf: Diese sechs neuen Attraktionen entstehen stattdessen in dem Freizeitpark.",
+      "url": "https://www.bild.de/regional/nordrhein-westfalen/zu-viele-besucher-neue-achterbahn-fuer-karls-erdbeerhof-gestrichen-6b324da8a11b8fcd3184bed2",
+      "image_url": "https://images.bild.de/6b324da8a11b8fcd3184bed2/65619222e63ca5a68f3b26a968a2e210,588dcb3a?w=320",
+      "image_title": "Zu viele Besucher: Neue Achterbahn für Karls Erdbeerhof gestrichen"
+    },
+    {
+      "title": "Ist der Kader zu anfällig?: Schalkes große Verletzungs-Diskussion",
+      "teaser": "Hat der FC Schalke 04 einen zu verletzungsanfälligen Kader?",
+      "url": "https://www.bild.de/sport/fussball/fc-schalke-kader-zu-anfaellig-schalkes-grosse-verletzungs-diskussion-6b2a70035a25007e0a3678dd",
+      "image_url": "https://images.bild.de/6b2a70035a25007e0a3678dd/cb65aef3163b57d76fabbd643b8a3a79-landscape,6fcf5582?w=320",
+      "image_title": "FC Schalke: Kader zu anfällig? Schalkes große Verletzungs-Diskussion"
+    },
+    {
+      "title": "Bürgermeister schäumt: Rechtsextremist bekommt Demokratie-Orden",
+      "url": "https://www.bild.de/politik/inland/anklam-rechtsextremist-fuer-demokratie-geehrt-ruecktritt-gefordert-6b26ac98b95cbfb855acc4c4",
+      "image_url": "https://images.bild.de/6b26ac98b95cbfb855acc4c4/e0a92cfc2148e9c8cdfab70972376b7f,1ec0bdeb?w=656",
+      "image_title": "Anklam: Rechtsextremist für Demokratie geehrt – Rücktritt gefordert"
+    },
+    {
+      "title": "Schwesig will SPD-Chefin werden: „Ich mache das als Zeichen an andere Frauen“",
+      "teaser": "Manuela Schwesig soll künftig die SPD in einer Doppelspitze führen.",
+      "url": "https://www.bild.de/politik/inland/schwesig-will-chefin-der-spd-werden-in-bild-erklaert-sie-warum-sie-jetzt-kandidiert-6b1e7c74d86eb1fbaaa18cc7",
+      "image_url": "https://images.bild.de/6b1e7c74d86eb1fbaaa18cc7/94c0f4b455b5cbe4d9d20d330869a034,5d9ed003?w=320",
+      "image_title": "Schwesig will Chefin der SPD werden: In BILD erklärt sie, warum sie jetzt kandidiert"
+    },
+    {
+      "title": "„Frau gegen Blau“: Mit diesen Worten bewirbt sich Schwesig als SPD-Chefin",
+      "teaser": "Mecklenburg-Vorpommerns Ministerpräsidentin will künftig die Sozialdemokraten führen.",
+      "url": "https://www.bild.de/politik/kandidatur-im-januar-jetzt-fix-schwesig-will-spd-chefin-werden-6b19a12f1a299695ab2400d4",
+      "image_url": "https://images.bild.de/6b19a12f1a299695ab2400d4/08ca6dafe58e7e86ed0999144250a0bd,f6cdd978?w=320",
+      "image_title": "Manuela Schwesig will Chefin der SPD werden: Partner noch offen"
+    },
+    {
+      "title": "Stuttgart-Stürmer im Mittelpunkt: Tore, Luxus, Zoff! Das verrückte Undav-Jahr",
+      "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-nagelsmann-volksheld-rolls-royce-deniz-undavs-verruecktes-jahr-6b34ed99a11b8fcd3184ef18",
+      "image_url": "https://images.bild.de/6b34ed99a11b8fcd3184ef18/995ceef204a65fb14b39a766f7f065a9-square,629c474e?w=656",
+      "image_title": "VfB Stuttgart: Nagelsmann, Volksheld, Rolls-Royce: Deniz Undavs verrücktes Jahr"
+    },
+    {
+      "title": "Energiekuchen und Safranrisotto: Privat-Koch verrät das Lieblingsessen der VfB-Stars",
+      "teaser": "Ein Privatkoch berichtet, wie er VfB-Profis bekocht.",
+      "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-privat-koch-verraet-in-bild-so-ernaehren-sich-die-vfb-stars-6b33a71e6f599241500fece9",
+      "image_url": "https://images.bild.de/6b33a71e6f599241500fece9/e467feb82ffeae45c63f0805c2c1033d-landscape,721b37f6?w=320",
+      "image_title": "VfB Stuttgart: Privat-Koch verrät in BILD: So ernähren sich die VfB-Stars"
+    },
+    {
+      "title": "Bier-Nachschub und Kader-Ziele: Die VfB-Bosse sprechen zum Jahreswechsel in BILD",
+      "teaser": "Die VfB-Bosse blicken in BILD auf 2026 zurück und formulieren Wünsche für 2027",
+      "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-die-bosse-wehrle-wohlgemuth-und-allgaier-sprechen-zum-jahreswechsel-in-bild-6b34e0545a25007e0a3712ce",
+      "image_url": "https://images.bild.de/6b34e0545a25007e0a3712ce/5e9108bc0c6570f7b617679a784e32b9,557cba6b?w=320",
+      "image_title": "VfB Stuttgart: Die Bosse Wehrle, Wohlgemuth und Allgaier sprechen zum Jahreswechsel in BILD"
+    },
+    {
+      "title": "Vorher war Hanna Weig mit Jason Derulo liiert: „Playboy“-Star hat Geheimdates mit DIESEM Model",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/playboy-star-hanna-weig-neue-liebe-sie-datet-heimlich-dieses-model-6b001420be487c5437746c61",
+      "image_url": "https://images.bild.de/6b001420be487c5437746c62/fbc249ca863db546869fc11aa8658c4b,414a8831?w=656",
+      "image_title": "„Playboy“-Star Hanna Weig: Neue Liebe? Sie datet heimlich dieses Model"
+    },
+    {
+      "title": "Mindestgebot 145.000 Euro: Angler-Paradies auf Sylt wird versteigert",
+      "teaser": "Der Teich gehört zu einem riesigen Grundstück und liegt ganz nah am Nordseestrand.",
+      "url": "https://www.bild.de/regional/sylt/mindestgebot-145-000-euro-angler-paradies-auf-sylt-kommt-wird-versteigert-6afc3c7c9e0813f450afb141",
+      "image_url": "https://images.bild.de/6afc3c7c9e0813f450afb141/6d5011b4994dcf6889f185268ed00d04,991d4e9a?w=320",
+      "image_title": "Mindestgebot 145.000 Euro: Angler-Paradies auf Sylt wird versteigert"
+    },
+    {
+      "title": "Nächstes Ziel steht schon fest: Hier rollt der DDR-ICE auf Sylt ein",
+      "teaser": "Der restaurierte Zug aus der DDR fährt erstmals über die Nordseeinsel Sylt.",
+      "url": "https://www.bild.de/news/inland/hier-rollt-der-ddr-ice-auf-sylt-ein-naechstes-ziel-steht-schon-fest-6ae5c9ab4db6c62483ec3222",
+      "image_url": "https://images.bild.de/6ae5c9ab4db6c62483ec3222/b055d0563f2f16be0edcb603e4846a63,baa5b3bd?w=320",
+      "image_title": "Hier rollt der DDR-ICE auf Sylt ein: Nächstes Ziel steht schon fest"
+    }
+  ]
+}

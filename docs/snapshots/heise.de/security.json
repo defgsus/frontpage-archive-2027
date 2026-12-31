@@ -1,0 +1,214 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.heise.de/security/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "AlertUpdateJetzt handeln!Angriffe auf Starface-Telefonanlagen",
+      "teaser": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
+      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html",
+      "image_title": "Ein stilisiertes Pferd auf einer digital strukturierten Platine mit Lichteffekten."
+    },
+    {
+      "title": "Wegen KI-AngriffenSignal Iduna macht es vor – Systeme abgeschaltet",
+      "teaser": "Die Angriffsfläche zu reduzieren, ist eine Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
+      "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html",
+      "image_title": "Blick in einen Serverraum mit Reihen von Serverracks und gekachelten Boden"
+    },
+    {
+      "title": "AlertUpdateJetzt handeln!Angriffe auf Starface-Telefonanlagen",
+      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html",
+      "image_title": "Ein stilisiertes Pferd auf einer digital strukturierten Platine mit Lichteffekten."
+    },
+    {
+      "title": "Webinar | 21. Januar 2027Zertifizierungen und ihr Nutzen",
+      "url": "https://heise-conferences.de/webinar/zertifizierungen-und-ihr-nutzen-hKP_5FYYpKbHAt?wt_mc=intern.conf.security.web_zertifizierung.security_buehne_1.teaser.teaser&LPID=40913"
+    },
+    {
+      "title": "Webinar | 27. Januar 2027Der Q-Tag rückt näher – jetzt quantensicher werden!",
+      "url": "https://heise-conferences.de/webinar/der-q-tag-ruckt-naher-jetzt-quantensicher-werden-SOOS1LdPUoWDpD?wt_mc=intern.conf.security.web_quanten.security_buehne_1.teaser.teaser&LPID=45604"
+    },
+    {
+      "title": "Webinar | 9. Februar 2027Die Achillesferse der Microsoft-Cloud: Entra und die Tokens",
+      "url": "https://heise-conferences.de/webinar/die-achillesferse-der-microsoft-cloud-entra-und-die-tokens-jOk6wEBmiMVBNS?wt_mc=intern.conf.security.web_entra-tokens.security_buehne_1.teaser.teaser&LPID=45505"
+    },
+    {
+      "title": "Aufzeichnungen im Shop verfügbarKI & Security im Webinar-Bundle",
+      "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
+    },
+    {
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "teaser": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html",
+      "image_title": "Eine wellenförmige Oberfläche aus leuchtenden Punkten in den Landesfarben"
+    },
+    {
+      "title": "UpdateWebsite der französischen Nationalversammlung gekapert",
+      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Grafik der französischen Flagge"
+    },
+    {
+      "title": "UpdateBMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "teaser": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
+      "image_title": "Ein Samsung Galaxy S23 Ultra in den Händen einer Person"
+    },
+    {
+      "title": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+      "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+      "image_title": "Mehrere Dokumente mit dem BaFin-Logo"
+    },
+    {
+      "title": "iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+      "teaser": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
+      "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html",
+      "image_title": "Online-Workshop: Windows 10 und 11 im Unternehmen absichern"
+    },
+    {
+      "title": "UpdateCyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+      "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "image_title": "Ein stilisierter Bildschirm auf dem ein Fenster angibt \"Exploit successfull\"."
+    },
+    {
+      "title": "Hamburg: CCC-Kongress kämpft mit Zusatzkosten durch Messe-Umzug",
+      "teaser": "Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.",
+      "url": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html",
+      "image_title": "Große Dekorationen an Traversen auf dem Congress: Der Schriftzug \"40C3\" ist auf stilisierten Platinen angebracht."
+    },
+    {
+      "title": "iX-Workshop: Spurensicherung nach M365-Angriff ‒ Protokolle gezielt auswerten",
+      "teaser": "Lernen Sie, wie Sie mit Angriffen auf Ihre Microsoft-365-Umgebung richtig umgehen, digitale Spuren gezielt sichern und sich vor Angriffen schützen.",
+      "url": "https://www.heise.de/news/iX-Workshop-Spurensicherung-nach-M365-Angriff-Protokolle-gezielt-auswerten-11550495.html",
+      "image_title": "iX-Workshop M365 Forensik und Incident Response: Angriffe erkennen, eindämmen und forensisch untersuchen"
+    },
+    {
+      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+      "teaser": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
+      "image_title": "Das Symbol der Google-Gemini-App auf einem Smartphone."
+    },
+    {
+      "title": "secIT 2027: Das ist die neue Bühne von c’t und heise security",
+      "teaser": "Auf der Kongressmesse im März 2027 gibt es Vorträge aus den Redaktionen – von Security-KI bis Quantensicherheit.",
+      "url": "https://www.heise.de/news/secIT-2027-Das-ist-die-neue-Buehne-von-c-t-und-heise-security-11566306.html"
+    },
+    {
+      "title": "iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
+      "teaser": "Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.",
+      "url": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html",
+      "image_title": "Radargerät mit einem roten Punkt auf der Anzeige"
+    },
+    {
+      "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+      "teaser": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
+      "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html",
+      "image_title": "Digitale ID abgezockt, Martin und Christopher"
+    },
+    {
+      "title": "c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
+      "teaser": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
+      "url": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html",
+      "image_title": "3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss"
+    },
+    {
+      "title": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
+      "teaser": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
+      "url": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html",
+      "image_title": "Logo des 40C3"
+    },
+    {
+      "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
+      "teaser": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
+      "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
+      "image_title": "Franziska Görlitz auf dem 40C3 zum Überwachungsstaat"
+    },
+    {
+      "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+      "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
+      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
+      "image_title": "Logo des 40C3"
+    },
+    {
+      "title": "Workshop | 14. – 15.01.2027Sichere Softwareentwicklung: Threat Modeling, Risiken, Schwachstellen",
+      "teaser": "Im Workshop lernen Entwickler, Web-Sicherheitsrisiken aus Angreifersicht zu erkennen und mit Bedrohungsmodellierung den Entwicklungsprozess abzusichern.",
+      "url": "https://heise-conferences.de/workshop/sichere-softwareentwicklung-threat-modeling-risiken-bewerten-schwachstellen-vermeiden-7KYolTWdowXOWD?wt_mc=intern.conf.ix.ws_sicheresoftwareentwicklung.security_buehne_2.teaser.teaser"
+    },
+    {
+      "title": "Workshop | 18. – 22.01.2027Linux-Server härten: Verschlüsselung, Zugriffskontrolle, Integritätschecks",
+      "teaser": "Ein Workshop für die, die Linux-Server administrieren und wissen möchten, wie sie ihre Systeme effektiv gegen Angriffe von Außen und Innen absichern.",
+      "url": "https://heise-conferences.de/workshop/linux-server-harten-verschlusselung-zugriffskontrolle-integritatschecks-ZGBo1__WayxmqB?wt_mc=intern.conf.ix.ws_linux.security_buehne_2.teaser.teaser"
+    },
+    {
+      "title": "Webinar | 02.03.2027Systemsicherheit für Apple Geräte im Unternehmen",
+      "teaser": "Erfahren Sie, wie Sie Mac, iPhone und iPad entsprechend der geltenden Sicherheits- und Compliance-Anforderungen in Ihrem Unternehmen einrichten.",
+      "url": "https://heise-conferences.de/webinar/systemsicherheit-fur-apple-gerate-im-unternehmen-x18__1afjEjdG_?LPID=45071&wt_mc=intern.conf.mac-and-i.web_apple-systemsicherheit.security_buehne_2.teaser.teaser"
+    },
+    {
+      "title": "Konferenz | 09.-11.03.2027secIT by heise 2027",
+      "teaser": "3 Tage IT-Security in Hannover: Workshops, Fachvorträge auf 4 Bühnen & 166+ Aussteller – praxisnah, herstellerneutral. Gratis-Ticket bis 31.12.!",
+      "url": "https://secit-heise.de/?LPID=42707&wt_mc=intern.conf.conf.konf_secit.security_buehne_2.teaser.teaser"
+    },
+    {
+      "title": "Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "Kundendaten bei Adesso kompromittiert",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html"
+    },
+    {
+      "title": "Datenabfluss bei Dienstleister betrifft Millionen weltweit",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+    },
+    {
+      "title": "Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "Digitale Brieftasche d-you: Wie die deutsche EUDI-Wallet funktioniert",
+      "url": "https://www.heise.de/hintergrund/Digitale-Brieftasche-d-you-Wie-die-deutsche-EUDI-Wallet-funktioniert-11569482.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Webserver und SSH auf sichere Verschlüsselung umstellen",
+      "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Datenabfluss bei Dienstleister betrifft Millionen weltweit",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+      "image_title": "Online-Shop auf dem Smartphone-Bildschirm"
+    },
+    {
+      "title": "Identitätsdiebstahl bei d-you möglich",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html"
+    },
+    {
+      "title": "Hintertür in Debian und Ubuntu nach einen Jahr geschlossen",
+      "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+    }
+  ]
+}

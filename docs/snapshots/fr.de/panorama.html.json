@@ -1,0 +1,257 @@
+{
+  "timestamp": "2026-12-31T11:58:45+00:00",
+  "url": "https://www.fr.de/panorama/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://case.balancedradish.pro/x4cz/Kss-5p8/dz48r/ssx4/YKa3Z_Qv3-71479f1e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/LazyLoad.astro_astro_type_script_index_0_lang.0YWHOdLq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.module.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.nomodule.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
+      "id": "idBrazeSetup",
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://static.cleverpush.com/channel/loader/4Dc5cYweSTjQ74PY5.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Reisebus stürzt 50 Meter tief einen Abhang hinunter – Video zeigt die Unfallstelle",
+      "url": "https://www.fr.de/panorama/reisebus-unglueck-in-der-tuerkei-video-zeigt-die-unfallstelle-zr-94660377.html",
+      "image_url": "https://www.fr.de/asset/reisebus-unglueck-in-der-tuerkei-bus-stuerzt-50-meter-in-die-tiefe-u3v2loxjn2vp0jkobple6t8.webp",
+      "image_title": "Reisebus-Unglück in der Türkei: Bus stürzt 50 Meter in die Tiefe."
+    },
+    {
+      "title": "„GTA 6“ boomt, die Branche enttäuscht: Die 10 Flops des Gaming-Jahres 2026",
+      "url": "https://www.fr.de/panorama/gta-boomt-die-branche-enttaeuscht-die-10-flops-des-gaming-jahres-2026-zr-94660344.html",
+      "image_url": "https://www.fr.de/asset/gta-2026-war-ein-starkes-spiele-jahr-vor-allem-dank-gta-ansonsten-leidet-die-branche-unter-massenentlassungen-ki-slops-und-immer-hoeheren-hardware-u3v2loxjnjlp0jko8bl2kt8.webp",
+      "image_title": "GTA 6 - 2026 war ein starkes Spiele-Jahr - vor allem dank \"GTA 6\". Ansonsten leidet die Branche unter Massenentlassungen, KI-Slops und immer höheren Hardware-Preisen."
+    },
+    {
+      "title": "Sechs Wochen kein Wort nach Koma: Achtjähriger Lars spricht plötzlich bei Bundespolizei-Besuch",
+      "url": "https://www.fr.de/panorama/lars-spricht-nach-koma-bei-bundespolizei-besuch-wieder-zr-94660327.html",
+      "image_url": "https://www.fr.de/asset/der-achtjaehrige-lars-sass-nach-einer-hirnentzuendung-im-rollstuhl-und-schwieg-wochenlang-beim-besuch-der-bundespolizei-mit-maskottchen-toni-sprach-er-u3v2loxjn4ap0jko8bl2kt8.webp",
+      "image_title": "Der achtjährige Lars saß nach einer Hirnentzündung im Rollstuhl und schwieg wochenlang – beim Besuch der Bundespolizei mit Maskottchen Toni sprach er sein erstes Wort."
+    },
+    {
+      "title": "Silvester: Warum die lauteste Nacht des Jahres nach einem Papst heißt",
+      "url": "https://www.fr.de/panorama/silvester-warum-die-lauteste-nacht-nach-einem-papst-heisst-zr-94656146.html",
+      "image_url": "https://www.fr.de/asset/feuerwerk-auf-einem-berg-14pso4rq2khvywdi18bwa20.webp",
+      "image_title": "Feuerwerk auf einem Berg"
+    },
+    {
+      "title": "Nach Hauseinsturz in Leverkusen: Oberbürgermeister Hebbel bittet um Böllerverzicht",
+      "teaser": "Nach dem Hauseinsturz mit acht Toten bittet Leverkusens Oberbürgermeister, an Silvester keine Feuerwerkskörper und Böller zu zünden. Rund um die Einsturzstelle ist es inzwischen verboten.",
+      "url": "https://www.fr.de/panorama/leverkusen-oberbuergermeister-hebbel-bittet-um-boellerverzicht-zr-94660304.html",
+      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-nach-hauseinsturz-in-leverkusen-ob-bittet-um-boellerverzicht-0bs7d2c02uvjkbec1mgxebh.webp",
+      "image_title": "Vorschaubild zum Video: Nach Hauseinsturz in Leverkusen: OB bittet um Böllerverzicht"
+    },
+    {
+      "title": "Kältetod: Zwei Obdachlose sterben in 24 Stunden – Helfer erheben schwere Vorwürfe",
+      "teaser": "Binnen 24 Stunden sterben zwei Obdachlose an eisiger Kälte. Hilfsorganisationen wie Caritas und Rotes Kreuz erheben schwere Vorwürfe gegen die Behörden.",
+      "url": "https://www.fr.de/panorama/kaeltetod-in-neapel-zwei-obdachlose-sterben-binnen-24-stunden-zr-94660287.html",
+      "image_url": "https://www.fr.de/asset/symbolbild-bei-eisigen-temperaturen-suchen-obdachlose-auf-der-strasse-im-schlafsack-schutz-vor-der-kaelte-tqf7nf36q2goljcuo2rogcu.webp",
+      "image_title": "Symbolbild: Bei eisigen Temperaturen suchen Obdachlose auf der Straße im Schlafsack Schutz vor der Kälte."
+    },
+    {
+      "title": "Acht Tote nach Hauseinsturz: Suche beendet, Ermittlungen zur Ursache dauern an",
+      "teaser": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen mit acht Toten hat die Feuerwehr ihren Einsatz nach mehr als 50 Stunden beendet. Gegen einen 56-jährigen Bewohner wurde inzwischen Haftbefehl erlassen.",
+      "url": "https://www.fr.de/panorama/leverkusen-feuerwehr-beendet-suche-nach-hauseinsturz-zr-94660286.html",
+      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-nach-ueber-50-stunden-feuerwehr-beendet-suche-in-leverkusen-8p0zeryrjk6504os4si17rb.webp",
+      "image_title": "Vorschaubild zum Video: Nach über 50 Stunden: Feuerwehr beendet Suche in Leverkusen"
+    },
+    {
+      "title": "Polarluft flutet Deutschland: Bis zu minus 36 Grad kalte Luftmassen stürzen zum Jahreswechsel zu uns",
+      "teaser": "Die Wetterkarte leuchtet tiefviolett, und Deutschland liegt mittendrin. Zu Neujahr stürzt eisige Polarluft aus dem Norden bis an die Alpen. Was hinter den minus 36 Grad steckt, überrascht selbst Winterfans. Eine Wetter-Kolumne von Dominik Jung.",
+      "url": "https://www.fr.de/panorama/bis-zu-minus-36-grad-kalte-luftmassen-stuerzen-zum-jahreswechsel-zu-uns-zr-94655819.html",
+      "image_url": "https://www.fr.de/asset/die-wetterkarte-an-neujahr-2027-56ug6p6s39pb5ez95p3rc71.webp",
+      "image_title": "Die Wetterkarte an Neujahr 2027."
+    },
+    {
+      "title": "Warum Silvester völlig überbewertet ist – und man lieber ins Bett gehen sollte",
+      "teaser": "Überhöhte Preise, lange Schlangen und verordnete Fröhlichkeit: Silvester ist die am meisten überbewertete Nacht des Jahres. Ein Plädoyer für den frühen Schlaf.",
+      "url": "https://www.fr.de/panorama/warum-silvester-ueberbewertet-ist-und-schlafen-besser-ist-zr-94660279.html",
+      "image_url": "https://www.fr.de/asset/eine-frau-liegt-auf-dem-sofa-mit-einer-decke-30zjol8bsxovng4lera3cs.webp",
+      "image_title": "Eine Frau liegt auf dem Sofa mit einer Decke."
+    },
+    {
+      "title": "Silvester 2026/27: Polizei-Großeinsatz steht bevor – Streit um Böller und Gen Z",
+      "teaser": "Wie verläuft Silvester 2026/27 in deutschen Städten? Sicherheitskräfte bereiten sich auf Großeinsätze vor. Alle Entwicklungen der Neujahrsnacht im Ticker.",
+      "url": "https://www.fr.de/panorama/silvester-2026-27-polizei-einsatz-boellerverbot-und-gen-94659498.html",
+      "image_url": "https://www.fr.de/asset/silvesterfeuerwerk-explodiert-waehrend-der-silvesternacht-in-neukoelln-vor-einem-polizeiauto-symbolbild-8p0zeryr1jm5r4os4si17rb.webp",
+      "image_title": "Silvesterfeuerwerk explodiert während der Silvesternacht in Neukölln vor einem Polizeiauto. (Symbolbild)"
+    },
+    {
+      "title": "Gen-Z-Zoff vor Silvester: Jugendbewegung fürchtet „Eskalationen“, Polizei wird deutlich",
+      "teaser": "Was kommt an Silvester 2026/27 auf die deutschen Städte zu? Polizeigewerkschaften äußern sich gewohnt mahnend. Die Gen-Z-Bewegung scheint gespalten.",
+      "url": "https://www.fr.de/panorama/news-zu-silvester-2026-27-debatte-um-gen-proteste-polizei-warnt-zr-94659290.html",
+      "image_url": "https://www.fr.de/asset/silvesterfeuerwerk-explodiert-waehrend-der-silvesternacht-2025-26-in-neukoelln-vor-einem-polizeiauto-symbolbild-dwn4q60ougnt2bmvl2eg4ac.webp",
+      "image_title": "Silvesterfeuerwerk explodiert während der Silvesternacht 2025/26 in Neukölln vor einem Polizeiauto. (Symbolbild)"
+    },
+    {
+      "title": "Eskalation an Silvester? Polizei-Vertreter warnen vor gezielten Angriffen – „Nacht der Gewalt“",
+      "teaser": "Die Gewerkschaft der Polizei warnt vor gezielten Attacken auf Einsatzkräfte in der Silvesternacht. In vielen Städten rüsten die Behörden mit Großaufgeboten auf.",
+      "url": "https://www.fr.de/panorama/silvester-eskalation-befuerchtet-gdp-warnt-vor-angriffen-zr-94660259.html",
+      "image_url": "https://www.fr.de/asset/an-silvester-haben-unbekannte-gegenstaende-entzuendet-sowie-haltestelleneinrichtungen-zerstoert-9nmorkjuxc4ed3qj56rbsi5.webp",
+      "image_title": "An Silvester haben Unbekannte Gegenstände entzündet sowie Haltestelleneinrichtungen zerstört."
+    },
+    {
+      "title": "Verrückte Bräuche an Silvester: Warum Menschen Puppen verbrennen und mit Koffern rennen",
+      "teaser": "Weltweit gibt es skurrile Silvesterbräuche. Hier ein paar Traditionen, mit denen Menschen rund um den Globus Glück fürs neue Jahr heraufbeschwören wollen.",
+      "url": "https://www.fr.de/panorama/silvesterbraeuche-weltweit-verrueckte-rituale-im-ueberblick-zr-94660245.html",
+      "image_url": "https://www.fr.de/asset/silvester-stuttgart-vz2kxp1ajjq0mgi4qx4s92g.webp",
+      "image_title": "Silvester – Stuttgart"
+    },
+    {
+      "title": "Schweres Busunglück im Osten der Türkei: Mindestens 23 Tote – viele Verletzte",
+      "teaser": "Im Osten der Türkei ist ein Reisebus verunglückt und 50 Meter in die Tiefe gestürzt. Mindestens 23 Menschen starben, 25 wurden verletzt.",
+      "url": "https://www.fr.de/panorama/busunglueck-in-der-tuerkei-23-tote-bei-sturz-von-eisglatter-strasse-zr-94660238.html",
+      "image_url": "https://www.fr.de/asset/ein-tuerkischer-krankenwagen-im-einsatz-symbolbild-neie8mb2uunjy3flizhtjqu.webp",
+      "image_title": "Ein türkischer Krankenwagen im Einsatz (Symbolbild)."
+    },
+    {
+      "title": "Madeira, Rio, New York: Die besten Silvester-Feuerwerke und Orte zum Feiern",
+      "teaser": "Rund um den Globus wird der Jahreswechsel zum besonderen Erlebnis. Diese acht Reiseziele begeistern mit außergewöhnlichen Silvesterfeiern.",
+      "url": "https://www.fr.de/panorama/silvester-weltweit-die-spektakulaersten-orte-zum-feiern-zr-94660234.html",
+      "image_url": "https://www.fr.de/asset/spektakulaeres-feuerwerk-ueber-dem-hafen-von-sydney-ausgelassene-strandpartys-in-rio-de-janeiro-oder-ein-legendaerer-countdown-mitten-in-new-york-rund-yo667ciuooagiy6nf3v7dbj.webp",
+      "image_title": "Spektakuläres Feuerwerk über dem Hafen von Sydney, ausgelassene Strandpartys in Rio de Janeiro oder ein legendärer Countdown mitten in New York: Rund um den Globus wird der Jahreswechsel zum besonderen Erlebnis."
+    },
+    {
+      "title": "Orkan-Alarm an Neujahr: 160 km/h in den Alpen, Tempo 100 bis nach München und Freiburg",
+      "teaser": "Das neue Jahr beginnt mit voller Wucht: Ab Freitagabend rast ein Sturmtief heran. Auf den Gipfeln droht Orkan, selbst im Flachland fliegen Äste. Und diese eine Nacht wird richtig gefährlich. Eine Wetter-Kolumne von Dominik Jung.",
+      "url": "https://www.fr.de/panorama/orkan-alarm-an-neujahr-sturm-trifft-deutschland-160-km-in-den-alpen-und-tempo-100-muenchen-freiburg-zr-94658703.html",
+      "image_url": "https://www.fr.de/asset/die-boeenkarte-am-freitag-januar-jl7g16kd3lqy06jinkl2sxc.webp",
+      "image_title": "Die Böenkarte am Freitag (1. Januar)."
+    },
+    {
+      "title": "Trinkwasser wird knapp: Urlauber in Ski-Gebiet sollen kurz duschen statt baden",
+      "url": "https://www.fr.de/panorama/wassersparen-in-wengen-trinkwasser-in-schweizer-skiort-knapp-zr-94660071.html",
+      "image_url": "https://www.fr.de/asset/im-skigebiet-wengen-herrscht-wasserknappheit-symbolbild-u3v2loxjq1rp0jkoxnl7ut8.webp",
+      "image_title": "Im Skigebiet Wengen herrscht Wasserknappheit. (Symbolbild)"
+    },
+    {
+      "title": "Bombentief an Neujahr: Orkanböen, 50 cm Neuschnee, Dauerregen",
+      "url": "https://www.fr.de/panorama/bombentief-neujahr-orkanboeen-50-cm-neuschnee-dauerregen-stunden-deutschland-brandgefaehrlich-zr-94659313.html",
+      "image_url": "https://www.fr.de/asset/die-temperaturen-der-luftmassen-in-grosser-hoehe-7crlua3gm6pvxuoxc2f41bd.webp",
+      "image_title": "Die Temperaturen der Luftmassen in großer Höhe."
+    },
+    {
+      "title": "Adieu Tankrabatt: Aufnahmen zeigen Andrang an Zapfsäulen",
+      "url": "https://www.fr.de/panorama/euskirchen-lange-schlangen-vor-dem-ende-des-tankrabatts-zr-94659952.html",
+      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-lange-schlangen-vor-dem-ende-des-tankrabatts-cd9420m0ux5dwcy56m4h1vu.webp",
+      "image_title": "Vorschaubild zum Video: Lange Schlangen vor dem Ende des Tankrabatts"
+    },
+    {
+      "title": "Feuerwerke explodieren in Wohnung: Sieben Verletzte bei Brand in Langenhagen",
+      "url": "https://www.fr.de/panorama/brand-in-langenhagen-sieben-leichtverletzte-nach-explosionen-im-haus-zr-94659910.html",
+      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-feuerwerkskoerper-explodieren-im-haus-sieben-menschen-bei-brand-verletzt-o18phczjube3zr0ag61u5bi.webp",
+      "image_title": "Vorschaubild zum Video: Feuerwerkskörper explodieren im Haus - Sieben Menschen bei Brand verletzt"
+    },
+    {
+      "title": "Kardinal Julián Herranz Casado stirbt mit 96 Jahren: Papst Leo XIV. würdigt ihn",
+      "url": "https://www.fr.de/panorama/kardinal-julian-herranz-casado-stirbt-mit-96-jahren-papst-leo-xiv-wuerdigt-ihn-zr-94659278.html",
+      "image_url": "https://www.fr.de/asset/eine-bronze-skulptur-zeigt-den-kardinal-mit-seiner-charakteristischen-brille-4y5scihtvwu9hdf8pkm4l1s.webp",
+      "image_title": "Eine Bronze-Skulptur zeigt den Kardinal mit seiner charakteristischen Brille."
+    },
+    {
+      "title": "Schwere Böller-Unfälle nach nur einem Tag: „Verheerende Verletzungen“ – meist Kinder unter den Opfern",
+      "url": "https://www.fr.de/panorama/feuerwerks-unfaelle-aerzte-warnen-vor-schweren-amputationen-zr-94659809.html",
+      "image_url": "https://www.fr.de/asset/bei-augenverletzungen-durch-feuerwerk-ist-sofortige-hilfe-noetig-683k903qxq166rzumi21yl5.webp",
+      "image_title": "Bei Augenverletzungen durch Feuerwerk ist sofortige Hilfe nötig."
+    },
+    {
+      "title": "Noch an Heiligabend lief ihr TV-Klassiker: Schauspielerin Gudrun Ritter gestorben",
+      "url": "https://www.fr.de/panorama/schauspielerin-gudrun-ritter-ist-mit-90-jahren-gestorben-zr-94659697.html",
+      "image_url": "https://www.fr.de/asset/gudrun-ritter-56ug6p6snx3b5ez95p3rc71.webp",
+      "image_title": "Gudrun Ritter"
+    },
+    {
+      "title": "Der 101-Jährige, der aus dem Flugzeug sprang und es noch einmal tun will",
+      "url": "https://www.fr.de/panorama/fallschirmsprung-mit-102-kriegsveteran-will-es-wieder-wagen-zr-94659565.html",
+      "image_url": "https://www.fr.de/asset/achille-muller-unterweist-junge-soldaten-qhx9024uj2m0an9jyam9wjo.webp",
+      "image_title": "Achille Muller unterweist junge Soldaten"
+    },
+    {
+      "title": "41,8 Grad und ein Südwesten im Rekordfieber: Das Wetterjahr 2026 geht in die Geschichte ein",
+      "url": "https://www.fr.de/panorama/41-grad-und-ein-suedwesten-im-rekordfieber-das-wetterjahr-2026-geht-in-die-geschichte-ein-zr-94658776.html",
+      "image_url": "https://www.fr.de/asset/hitze-und-duerre-vz2kxp1a24r0mgi4qx4s92g.webp",
+      "image_title": "Hitze und Dürre."
+    }
+  ]
+}

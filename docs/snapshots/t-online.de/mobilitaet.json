@@ -1,0 +1,359 @@
+{
+  "timestamp": "2026-12-31T11:58:58+00:00",
+  "url": "https://www.t-online.de/mobilitaet/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Deutschlandticket wird teurer: Für wen es sich trotzdem noch lohnt",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101598138/deutschlandticket-preis-2027-so-teuer-wird-das-ticket-im-naechsten-jahr.html",
+      "image_url": "https://images.t-online.de/2026/12/Lfxodvb6l0A2/0x126:2048x1152/fit-in/1920x0/das-deutschlandticket-kostet-vom-1-januar-an-rund-6-prozent-mehr-archivbild.jpg",
+      "image_title": "Deutschlandticket"
+    },
+    {
+      "title": "Urlaub im Wohnmobil 2027: Ist das noch machbar?",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101597518/camping-urlaub-boomt-rekord-nachfrage-macht-plaetze-knapp.html",
+      "image_url": "https://images.t-online.de/2023/01/HOG3XqdU627j/828x591:2339x1559/fit-in/1920x0/ein-sommer-im-wohnmobil-wer-einen-camper-mieten-will-sollte-sich-rechtzeitig-darum-kuemmern.jpg",
+      "image_title": "Ein Sommer im Wohnmobil: Wer einen Camper mieten will, sollte sich rechtzeitig darum kümmern."
+    },
+    {
+      "title": "Millionen Autofahrer können billiger tanken",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101597262/benzin-und-diesel-millionen-autofahrer-koennen-billiger-tanken.html",
+      "image_url": "https://images.t-online.de/2024/06/6ZGYH93eJbr4/30x0:1989x1326/fit-in/1920x0/am-guenstigsten-ist-tanken-nach-wie-vor-abends.jpg",
+      "image_title": "Tanken"
+    },
+    {
+      "title": "Ist der Verbrenner doch nicht tot?",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101594974/verbrenner-eu-parlament-plant-ausnahme-doch-die-grenzen-sind-eng.html",
+      "image_url": "https://images.t-online.de/2022/01/91454158v2/287x35:1620x1080/fit-in/1620x0/tanken-ist-wieder-teurer-die-dieselpreise-erreichen-ein-neues-rekordhoch.jpg",
+      "image_title": "Tanken ist wieder teurer: Die Dieselpreise erreichen ein neues Rekordhoch."
+    },
+    {
+      "title": "Neue Bargeldgrenze trifft Autokäufer besonders",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101552634/autokauf-eu-regel-setzt-obergrenze-bei-barzahlung-ab-2027.html",
+      "image_url": "https://images.t-online.de/2026/04/bP7ISGd78Be2/0x0:4000x2667/fit-in/1920x0/geld-euro-vermoegen-finanzierung-bargeld-autokauf-500-ae-banknoten-euro-ae.jpg",
+      "image_title": "imago 78517470"
+    },
+    {
+      "title": "VW bringt beliebten Modellnamen zurück",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101596540/volkswagen-vw-benennt-kleinst-elektroauto-um-id-up-kommt-2027.html",
+      "image_url": "https://images.t-online.de/2026/12/0Sot2iQY8Crr/717x1239:1373x915/fit-in/1373x0/neuer-name-fuer-das-kleinste-elektroauto-nach-id-polo-id-cross-und-id-tiguan-uebertraegt-volkswagen-eine-weitere-bekannte-bezeichnung-auf-seine-kuenftige-modellpalette.jpg",
+      "image_title": "Neuer Name für das kleinste Elektroauto: Nach ID. Polo, ID. Cross und ID. Tiguan überträgt Volkswagen eine weitere bekannte Bezeichnung auf seine künftige Modellpalette."
+    },
+    {
+      "title": "Hier kommen die Auto-Neuheiten für 2027",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101566750/auto-neuheiten-2027-alle-news-von-vw-ueber-audi-mercedes-bmw-bis-skoda.html",
+      "image_url": "https://images.t-online.de/2026/12/2Q7LP9RLUGQ3/438x242:1287x858/fit-in/1287x0/breiter-moderner-und-kuenftig-europaeisch-der-dacia-spring-rollt-aus-slowenien-zu-den-haendlern.jpg",
+      "image_title": "Breiter, moderner und künftig europäisch: Der Dacia Spring rollt aus Slowenien zu den Händlern."
+    },
+    {
+      "title": "ADAC rät: Unbedingt noch heute tanken",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101595086/adac-empfiehlt-spritpreise-steigen-unbedingt-heute-tanken.html",
+      "image_url": "https://images.t-online.de/2026/12/DW5r5bQ8Mw8g/307x546:3433x2289/fit-in/1920x0/wie-ist-die-weitere-entwicklung-der-spritpreise-der-aktuelle-preis-fuer-fuer-diesel-liegt-ueber-ueber-2-euro-super-und-super-e10-liegt-unter-2-euro-ein-blaues-auto-wird-an-einer-tankstelle-betankt-die-tankpistole-befindet-sich-im-tank-eines-fahrzeuges-das-fahrzeug-wird-mit-super-e5-betankt-tankstelle-am-03-122026-in-siegen-deutschland-what-will-happen-to-gas-prices-the-current-price-for-diesel-is-over-2-euros-while-super-and-super-e10-are-under-2-euros-a-blue-car-is-being-filled-up-at-a-gas.jpg",
+      "image_title": "imago images 0887558874"
+    },
+    {
+      "title": "Allrad, Front oder Heck: Welcher Antrieb passt zu wem?",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_100179542/allrad-front-oder-heck-welcher-antrieb-passt-zu-wem-.html",
+      "image_url": "https://images.t-online.de/2021/09/79764404v4/178x198:1620x1080/fit-in/1620x0/nissan-x-trail-neuer-motor-kommt-mit-allrad-und-automatik.jpg",
+      "image_title": "Nissan X-Trail: Neuer Motor kommt mit Allrad und Automatik."
+    },
+    {
+      "title": "Garage: Was Sie im Winter unbedingt tun sollten",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_100084082/garage-was-sie-nach-schneefall-dringend-tun-sollten-teure-schaeden-drohen.html",
+      "image_url": "https://images.t-online.de/2021/11/91088862v2/568x529:672x448/fit-in/672x0/hier-steht-das-auto-sicher-wenn-es-aber-dennoch-zu-einem-schadenfall-kommt-sollten-ihre-angaben-der-versicherung-gegenueber-stimmen.jpg",
+      "image_title": "Hier steht das Auto sicher: Wenn es aber dennoch zu einem Schadenfall kommt, sollten Ihre Angaben der Versicherung gegenüber stimmen."
+    },
+    {
+      "title": "China führt Knopf-Pflicht im Auto ein",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_101592192/china-fuehrt-die-knopf-pflicht-im-auto-ein-der-grund.html",
+      "image_url": "https://images.t-online.de/2026/12/bM-mtBBwS-IL/99x0:1850x1233/fit-in/1850x0/in-china-muessen-sich-mehr-funktionen-kuenftig-auch-wieder-ohne-touchscreen-bedienen-lassen-archivbild.jpg",
+      "image_title": "Chinesischer Autobauer BYD - Elektroautos"
+    },
+    {
+      "title": "So tauen Sie eine gefrorene Scheibenwaschanlage auf",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_92342146/auto-so-tauen-sie-eine-gefrorene-auto-scheibenwaschanlage-auf.html",
+      "image_url": "https://images.t-online.de/2022/06/92342238v3/151x103:1618x1079/fit-in/1618x0/eiskalt-wenn-die-scheibe-einfriert-kann-auch-die-scheibenwaschanlage-betroffen-sein-es-sei-denn-sie-sorgen-vor.jpg",
+      "image_title": "Eiskalt: Wenn die Scheibe einfriert, kann auch die Scheibenwaschanlage betroffen sein. Es sei denn, Sie sorgen vor."
+    },
+    {
+      "title": "Neuer Shell-Winterdiesel hält bis minus 30 Grad",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_61133506/diesel-neuer-shell-winterdiesel-haelt-bis-minus-30-grad.html",
+      "image_url": "https://images.t-online.de/2021/09/61133716v1/50x0:540x360/fit-in/540x0/neuer-shell-winterdiesel-rechts.jpg",
+      "image_title": "Neuer Shell-Winterdiesel (rechts)"
+    },
+    {
+      "title": "Ladekabel über den Gehweg? Gericht trifft Entscheidung",
+      "url": "https://www.t-online.de/mobilitaet/e-autos/id_91921386/e-auto-urteil-ist-das-elektroauto-ladekabel-ueber-den-gehweg-erlaubt-.html",
+      "image_url": "https://images.t-online.de/2022/06/91926860v3/150x100:1620x1080/fit-in/1620x0/strom-tanken-wo-das-kabel-entlangfuehren-darf-darueber-entschied-ein-gericht.jpg",
+      "image_title": "Strom tanken: Wo das Kabel entlangführen darf – darüber entschied ein Gericht."
+    },
+    {
+      "title": "Darum haben E-Autos so viele Unfälle",
+      "url": "https://www.t-online.de/mobilitaet/e-autos/id_100045886/e-autos-haben-viele-unfaelle-ein-versicherer-deckt-die-ursachen-auf.html",
+      "image_url": "https://images.t-online.de/2022/08/jA4r5s4lmnBm/64x566:2984x1989/fit-in/1920x0/unfall-mit-elektroauto-das-hohe-drehmoment-macht-starke-stromer-fuer-manche-fahrer-kaum-beherrschbar.jpg",
+      "image_title": "Unfall mit Elektroauto: Das hohe Drehmoment macht starke Stromer für manche Fahrer kaum beherrschbar."
+    },
+    {
+      "title": "Achtung, Glätte: Das macht Ihr Elektroauto zur Eis-Falle",
+      "url": "https://www.t-online.de/mobilitaet/e-autos/id_100580492/glaettegefahr-im-winter-so-schuetzen-sich-elektroauto-fahrer-vor-risiken.html",
+      "image_url": "https://images.t-online.de/2025/01/Au4hpwVH7eok/301x362:3448x2299/fit-in/1920x0/elektroauto-im-winter-was-sonst-energie-spart-kann-bei-winterwetter-zur-gefaehrlichen-rutschpartie-fuehren.jpg",
+      "image_title": "Elektroauto im Winter: Was sonst Energie spart, kann bei Winterwetter zur gefährlichen Rutschpartie führen."
+    },
+    {
+      "title": "Experten warnen vor Stromschlag am E-Auto",
+      "url": "https://www.t-online.de/mobilitaet/e-autos/id_100114716/elektroauto-laden-achtung-beim-e-auto-hier-droht-ein-stromschlag.html",
+      "image_url": "https://images.t-online.de/2023/01/5wLTwrsG-R4m/894x571:2522x1681/fit-in/1920x0/strom-fuers-e-auto-in-der-regel-droht-dabei-kein-schlag-experten-warnen-aber-vor-einer-ausnahme.jpg",
+      "image_title": "Strom fürs E-Auto: In der Regel droht dabei kein Schlag. Experten warnen aber vor einer Ausnahme."
+    },
+    {
+      "title": "So lange wird Ihr E-Auto halten",
+      "url": "https://www.t-online.de/mobilitaet/e-autos/id_100070100/wie-lange-haelt-ein-elektroauto-.html",
+      "image_url": "https://images.t-online.de/2022/10/l-xKkHAhyGH1/0x530:2985x1990/fit-in/1920x0/strom-fuers-e-auto-wie-man-die-batterie-auflaedt-hat-einfluss-auf-ihre-lebenszeit.jpg",
+      "image_title": "Strom fürs E-Auto: Wie man die Batterie auflädt, hat Einfluss auf ihre Lebenszeit."
+    },
+    {
+      "title": "So meistern Sie den Winter auf dem Rad",
+      "url": "https://www.t-online.de/mobilitaet/e-bikes-fahrraeder/id_91540294/radfahren-im-winter-die-besten-experten-tipps-fuer-eine-sichere-fahrt.html",
+      "image_url": "https://images.t-online.de/2023/12/qLwen4DOIg7M/350x1693:1508x1005/fit-in/1508x0/radfahren-im-winter-mit-ein-paar-tipps-geht-es-sicherer-ueber-eis-und-schnee.jpg",
+      "image_title": "Radfahren im Winter: Mit ein paar Tipps geht es sicherer über Eis und Schnee."
+    },
+    {
+      "title": "Das müssen Sie tun, wenn ein Akku anfängt zu brennen",
+      "url": "https://www.t-online.de/mobilitaet/e-bikes-fahrraeder/id_100215612/akku-von-e-bike-oder-smartphone-brennt-was-sie-jetzt-tun-muessen.html",
+      "image_url": "https://images.t-online.de/2023/07/XuqLKjKP3aq1/0x0:4000x2667/fit-in/1920x0/burning-phone-in-jeans-publicationxinxgerxsuixautxonly-copyright-xandreypopovx-panthermedia21039341.jpg",
+      "image_title": "imago 88028998"
+    },
+    {
+      "title": "Spikes am Fahrradreifen: Ist das erlaubt?",
+      "url": "https://www.t-online.de/mobilitaet/e-bikes-fahrraeder/id_101487242/spikes-am-fahrradreifen-ist-das-erlaubt-vorteile-und-nachteile-im-check.html",
+      "image_url": "https://images.t-online.de/2026/10/z0hhZXQCk5Rx/1x0:5307x3538/fit-in/1920x0/fahrradreifen-mit-spikes-im-winter-im-schnee-grossaufnahme-fahrradreifen-mit-spikes-im-winter-im-schnee-grossaufnahme-license-rf-22674598-copyright-xzoonar-com-kutan-rux-22674598.jpg",
+      "image_title": "imago images 1058103714"
+    },
+    {
+      "title": "So einfach ändern Sie den Abus-Zahlenschloss-Code",
+      "url": "https://www.t-online.de/mobilitaet/e-bikes-fahrraeder/id_100507406/abus-zahlenschloss-code-aendern-so-geht-s-ganz-einfach.html",
+      "image_url": "https://images.t-online.de/2024/11/wnEw8J9uRW20/0x0:4000x2667/fit-in/1920x0/duesseldorf-08-062022-fahrradschloss-diebstahlssicherung-schloss-metallschloss-vorhaengeschloss-kette-kettenschloss-vorhaengekette-sicherung-diebstahl-schliesszylinder-lockpicking-fahrraddiebstahl-versicherung-fahrradklau-reifen-fahrradreifen-abus-zahlenschloss-duesseldorf-nordrhein-westfalen-deutschland-duesseldorf-08-06-2022-bicycle-lock-anti-theft-lock-metal-lock-padlock-chain-chain-lock-curtain-chain-security-theft-lock-cylinder-lockpicking-bicycle-theft-insurance-bicycle-theft-tire-bicycle-tire-abus-com.jpg",
+      "image_title": "imago images 160767102"
+    },
+    {
+      "title": "Französisches Ventil: So pumpen Sie den Reifen Ihres Fahrrads auf",
+      "url": "https://www.t-online.de/mobilitaet/e-bikes-fahrraeder/id_100359462/franzoesisches-ventil-am-rad-so-pumpen-sie-fahrrad-reifen-richtig-auf.html",
+      "image_url": "https://images.t-online.de/2024/03/WSEiAf2nBrAc/519x441:1340x893/fit-in/1340x0/sclanverand-oder-auch-franzoesisches-ventil-beim-aufpumpen-sollten-sie-einige-besonderheiten-beachten.jpg",
+      "image_title": "Sclanverand- oder auch französisches Ventil: Beim Aufpumpen sollten Sie einige Besonderheiten beachten."
+    },
+    {
+      "title": "Mittelspur-Schleicher: Wann das Bußgeld fällig wird",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84218846/vorsicht-diese-saftige-strafe-droht-mittelspur-nervern.html",
+      "image_url": "https://images.t-online.de/2024/06/GYDnmXIJyvOE/0x242:2112x1408/fit-in/1920x0/verkehr-auf-der-autobahn-eine-panne-auf-dem-linken-fahrstreifen-ist-fuer-alle-verkehrsteilnehmer-besonders-gefaehrlich.jpg",
+      "image_title": "Verkehr auf der Autobahn: Eine Panne auf dem linken Fahrstreifen ist für alle Verkehrsteilnehmer besonders gefährlich."
+    },
+    {
+      "title": "Reservekanister: Hier ist er tabu",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84349232/reservekanister-fuer-benzin-und-diesel-im-auto-hier-ist-er-verboten.html",
+      "image_url": "https://images.t-online.de/2024/08/pf-Mot18U1DS/699x114:2980x1986/fit-in/1920x0/mit-kanister-ins-ausland-erkundigen-sie-sich-vor-ihrer-abreise-nach-den-jeweiligen-bestimmungen.jpg",
+      "image_title": "Mit Kanister ins Ausland: Erkundigen Sie sich vor Ihrer Abreise nach den jeweiligen Bestimmungen."
+    },
+    {
+      "title": "Nach Fristende: Wer die Kfz-Versicherung noch kündigen darf",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_82802852/kfz-versicherung-sonderkuendigungsrecht-wer-im-dezember-kuendigen-darf.html",
+      "image_url": "https://images.t-online.de/2021/11/82803292v3/150x121:1620x1080/fit-in/1620x0/wechseln-und-geld-sparen-auch-nach-dem-stichtag-30-november-koennen-sie-haeufig-einen-neuen-versicherer-waehlen.jpg",
+      "image_title": "Wechseln und Geld sparen: Auch nach dem Stichtag 30. November können Sie häufig einen neuen Versicherer wählen."
+    },
+    {
+      "title": "Diese Nummernschilder sind verboten",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_100383520/kennzeichen-am-auto-diese-nummernschilder-sind-verboten.html",
+      "image_url": "https://images.t-online.de/2024/04/Op3-wde0SODp/0x0:4000x2667/fit-in/1920x0/auto-kennzeichen-se-xy-kreis-segeberg-in-schleswig-holstein-car-license-plate-se-xy-district-segeberg-in-schleswig-holstein.jpg",
+      "image_title": "imago images 0443268828"
+    },
+    {
+      "title": "Digitaler Führerschein: Was, wenn der Handy-Akku leer ist?",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_101581786/digitaler-fuehrerschein-droht-strafe-wenn-der-handy-akku-leer-ist-.html",
+      "image_url": "https://images.t-online.de/2026/12/bdbNyNwz84zw/0x33:800x533/fit-in/800x0/digitaler-fuehrerschein-er-ist-nur-in-kombination-mit-einem-ausweisdokument-gueltig.jpg",
+      "image_title": "urn:newsml:dpa.com:20090101:261216-935-1812691"
+    },
+    {
+      "title": "Drift Dudes – Action pur in rasanten Autorennen",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_100241100/drift-dudes-kostenlos-online-spielen-bei-t-online-de.html",
+      "image_url": "https://images.t-online.de/2023/11/KMwKghLLY4dG/160x0:1728x1152/fit-in/1728x0/drift-dudes.avif",
+      "image_title": "Drift Dudes"
+    },
+    {
+      "title": "Rush Race - immer auf der Überholspur",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_90315998/rush-race-kostenlos-online-spielen-bei-t-online-de.htm",
+      "image_url": "https://images.t-online.de/2023/11/JauJa40h1O0z/320x0:1728x1152/fit-in/1728x0/rush-race.avif",
+      "image_title": "Rush Race"
+    },
+    {
+      "title": "Was ein Geschenk wirklich besonders macht",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101532202/kleine-geschenke-fuer-grosse-momente.html",
+      "image_url": "https://images.t-online.de/2026/11/x9YRk99SJrDw/113x0:1215x810/fit-in/1215x0/ein-gutes-geschenk-passt-zu-dem-menschen-der-es-auspackt-und-macht-auch-nach-weihnachten-noch-lange-freude.jpg",
+      "image_title": "Ein gutes Geschenk passt zu dem Menschen, der es auspackt und macht auch nach Weihnachten noch lange Freude."
+    }
+  ]
+}

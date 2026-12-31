@@ -1,0 +1,257 @@
+{
+  "timestamp": "2026-12-31T11:58:41+00:00",
+  "url": "https://www.fr.de/politik/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://case.balancedradish.pro/x4cz/Kss-5p8/dz48r/ssx4/YKa3Z_Qv3-71479f1e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/LazyLoad.astro_astro_type_script_index_0_lang.0YWHOdLq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.module.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.nomodule.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
+      "id": "idBrazeSetup",
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://static.cleverpush.com/channel/loader/4Dc5cYweSTjQ74PY5.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Tödlicher Schuss auf Kind in Ungarn: Rassistischer Angriff weckt Erinnerungen an Terror gegen Roma",
+      "url": "https://www.fr.de/politik/schuss-auf-roma-maedchen-rassistische-tat-in-ungarn-zr-94660468.html",
+      "image_url": "https://www.fr.de/asset/nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet-w7edabe2my2r0bf339dni1z.webp",
+      "image_title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet"
+    },
+    {
+      "title": "Trumps „tödliche Bedrohung“ im Daten-Check: 49.000 Soldaten gegen 1,3 Millionen",
+      "url": "https://www.fr.de/politik/trump-warnt-vor-kubas-toedlicher-bedrohung-so-sieht-die-realitaet-aus-94660407.html",
+      "image_url": "https://www.fr.de/asset/ein-35b-tarnkappen-kampfflugzeug-des-us-marine-corps-das-sich-im-jahr-2023-zur-landung-auf-dem-deck-dem-flugzeugtraeger-hms-prince-of-wales-naehert-w7edabv80zr0bf3j3dzq1z.webp",
+      "image_title": "Ein F-35B Tarnkappen-Kampfflugzeug des US Marine Corps, das sich im Jahr 2023 zur Landung auf dem Deck dem Flugzeugträger HMS Prince of Wales nähert (Symbolbild)."
+    },
+    {
+      "title": "Jahreswechsel 2026/2027: Putin hält heute seine traditionelle Neujahrsansprache",
+      "url": "https://www.fr.de/politik/putin-haelt-heute-seine-traditionelle-neujahrsansprache-zr-94660395.html",
+      "image_url": "https://www.fr.de/asset/wladimir-putin-bei-einer-ansprache-symbolbild-dwn4q60on27t2bmvfve09ac.webp",
+      "image_title": "Wladimir Putin bei einer Ansprache (Symbolbild)."
+    },
+    {
+      "title": "Putins Tötungsverbot für Selenskyj aufgehoben? Budanow warnt vor neuer Verrohung",
+      "url": "https://www.fr.de/politik/putin-soll-toetungsverbot-aufgehoben-haben-budanow-reagiert-zr-94660330.html",
+      "image_url": "https://www.fr.de/asset/putin-soll-eine-ungeschriebene-regel-aufgehoben-haben-selenskyj-vertrauter-aeussert-sich-4y5scihtulr9hdf839ma91s.webp",
+      "image_title": "Putin soll eine ungeschriebene Regel aufgehoben haben – Selenskyj-Vertrauter äußert sich"
+    },
+    {
+      "title": "Kult-Kater Larry in Downing Street: Warum er für Premier Burnham zur Gefahr wird",
+      "teaser": "Premierminister kommen und gehen, doch Kater Larry bleibt. Weshalb ein Zwergpudel für Andy Burnham zur heiklen politischen Debatte werden könnte.",
+      "url": "https://www.fr.de/politik/downing-street-kater-larry-wird-fuer-premier-burnham-zur-pr-gefahr-94660323.html",
+      "image_url": "https://www.fr.de/asset/der-kater-wurde-einst-von-ex-premier-david-cameron-aus-einem-tierheim-in-die-downing-street-geholt-archivfoto-w7edabe2m9wr0bf3t6dbl1z.webp",
+      "image_title": "Der Kater wurde einst von Ex-Premier David Cameron aus einem Tierheim in die Downing Street geholt. (Archivfoto)"
+    },
+    {
+      "title": "„Kein Lebensbeweis“: Kubas Oppositionspolitiker Cuesta Morúa spurlos verschwunden",
+      "teaser": "Nur Stunden nach dem US-Angriff auf Havanna fehlt von Manuel Cuesta Morúa jede Spur. Während Angehörige bangen, streiten die USA und Kuba über Gespräche.",
+      "url": "https://www.fr.de/politik/cuesta-morua-vermisst-opposition-nach-us-schlag-unter-druck-zr-94660243.html",
+      "image_url": "https://www.fr.de/asset/fahrzeuge-fahren-nach-den-gemeldeten-us-angriffen-am-fruehen-28-dezember-2026-auf-einer-strasse-im-hafen-von-havanna-u3v2loxjqqzp0jkoxnl7ut8.webp",
+      "image_title": "Fahrzeuge fahren nach den gemeldeten US-Angriffen am frühen 28. Dezember 2026 auf einer Straße im Hafen von Havanna."
+    },
+    {
+      "title": "US-Luftschlag mit F-35A-Jets: Kubas Flugabwehr bei Angriff völlig wirkungslos",
+      "teaser": "Beim US-Angriff auf Havanna blieben Kubas Raketenbatterien stumm. Ob das sowjetische Abwehrnetzwerk die modernen F-35-Jets erfassen konnte, ist bislang unklar.",
+      "url": "https://www.fr.de/politik/us-luftschlag-auf-kuba-sowjetische-flugabwehr-wirkungslos-zr-94660213.html",
+      "image_url": "https://www.fr.de/asset/ein-35-kampfjet-der-us-air-force-im-flug-symbolfoto-30zjolmxvtqovng4lera3cs.webp",
+      "image_title": "Ein F-35-Kampfjet der US Air Force im Flug. (Symbolfoto)"
+    },
+    {
+      "title": "Putin schickt Neujahrsgrüße: Trump, Xi, Schröder und nur ein aktiver EU-Politiker auf der Liste",
+      "teaser": "Kurz vor Neujahr hat Russland eine Liste mit Namen veröffentlicht, an die Wladimir Putin Neujahrsgrüße schickt. Die Liste zeigt, wen er für wichtig oder befreundet hält.",
+      "url": "https://www.fr.de/politik/putin-schickt-neujahrsgruesse-an-politiker-nur-ein-eu-mann-auf-liste-zr-94660209.html",
+      "image_url": "https://www.fr.de/asset/auf-diesem-von-der-staatlichen-russischen-agentur-sputnik-via-ap-veroeffentlichten-foto-nimmt-der-russische-praesident-wladimir-putin-im-kreml-in-tqf7nf361epoljcuo2rogcu.webp",
+      "image_title": "Auf diesem von der staatlichen russischen Agentur Sputnik via AP veröffentlichten Foto nimmt der russische Präsident Wladimir Putin im Kreml in Moskau an einem Treffen mit dem Vorsitzenden der russischen Staatsduma, Wolodin, teil."
+    },
+    {
+      "title": "Trump prüft neue US-Militärschläge gegen Iran: Straße von Hormus und Atomanlagen im Fokus",
+      "teaser": "US-Präsident Donald Trump berät in Mar-a-Lago über neue Militärschläge gegen den Iran. Im Fokus stehen Atomanlagen und die Lage in der Straße von Hormus.",
+      "url": "https://www.fr.de/politik/trump-erwaegt-neue-us-militaerschlaege-gegen-den-iran-zr-94660207.html",
+      "image_url": "https://www.fr.de/asset/donald-trump-in-seinem-anwesen-mar-lago-in-palm-beach-florida-symbolbild-r9gua41js5v93jgdc5vzk67.webp",
+      "image_title": "Donald Trump in seinem Anwesen Mar-a-Lago in Palm Beach, Florida (Symbolbild)."
+    },
+    {
+      "title": "Nach US-Angriffen auf Kuba: Trump legt keine Beweise für iranische Waffen vor",
+      "teaser": "Donald Trump vermutet iranische Waffen auf Kuba. Beweise legte der US-Präsident nach den Luftschlägen in Havanna nicht vor, Rüstungsanalyst Fabian Hinz sieht kleinere taktische Systeme.",
+      "url": "https://www.fr.de/politik/waffen-auf-kuba-donald-trump-vermutet-iran-verbindung-ohne-beweise-94660203.html",
+      "image_url": "https://www.fr.de/asset/donald-trump-usa-republikaner-legislatur-amtszeit-zustimmung-ablehnung-umfrage-683k90unuc61rzumi21yl5.webp",
+      "image_title": "Zum Zeitpunkt seiner Vereidigung lag die Zustimmung des Republikaners höher als zu Beginn seiner ersten Amtszeit. Nun jedoch erhält sie einen ersten Dämpfer."
+    },
+    {
+      "title": "„Lassen wir nicht zu, dass die Spaltung unser Land prägt“: Merz‘ Appell zum Jahreswechsel an das Land",
+      "teaser": "In seiner zweiten Neujahrsansprache ruft Kanzler Friedrich Merz zu Zusammenhalt auf. Er verteidigt die Reformschritte der schwarz-roten Bundesregierung.",
+      "url": "https://www.fr.de/politik/merz-wirbt-in-neujahrsansprache-fuer-politik-der-mitte-zr-94660186.html",
+      "image_url": "https://www.fr.de/asset/bundeskanzler-friedrich-merz-cdu-steht-in-der-skylobby-des-bundeskanzleramtes-nach-der-aufzeichnung-der-neujahrsansprache-vor-den-flaggen-der-683k903qxjx66rzumi21yl5.webp",
+      "image_title": "Bundeskanzler Friedrich Merz (CDU) steht in der Skylobby des Bundeskanzleramtes nach der Aufzeichnung der Neujahrsansprache vor den Flaggen der Bundesrepublik Deutschland und der EU."
+    },
+    {
+      "title": "Marktmacht am Strommarkt: Bundesregierung sieht keinen Handlungsbedarf – Linke übt scharfe Kritik",
+      "teaser": "Eine Kleine Anfrage der Linken zeigt: Trotz Preisrisiken lehnt Schwarz-Rot schärfere Kontrollen ab. Die Linke spricht von Untätigkeit.",
+      "url": "https://www.fr.de/politik/strommarkt-regierung-lehnt-schaerfere-kontrolle-ab-linke-uebt-kritik-zr-94660185.html",
+      "image_url": "https://www.fr.de/asset/berlin-deutschland-10-12-2026-deutscher-bundestag-115-bundestagssitzung-joerg-cezanne-linke-fxd1pj5zbd6pnpwahpbqlfs.webp",
+      "image_title": "Berlin, Deutschland, 10.12.2026: Deutscher Bundestag: 115. Bundestagssitzung: Jörg Cezanne, Linke"
+    },
+    {
+      "title": "Ukraine-Krieg aktuell: Zweite Feuerpause über Silvester – Lage an der Front am Morgen",
+      "teaser": "News zum Ukraine-Krieg: In der Nacht zu Silvester ist die zweite befristete Waffenruhe rund um den Jahreswechsel angelaufen. In den ersten Stunden blieb es ruhig.",
+      "url": "https://www.fr.de/politik/ukraine-news-zweite-feuerpause-ueber-silvester-laeuft-zr-94660181.html",
+      "image_url": "https://www.fr.de/asset/symbolfoto-ukrainische-soldaten-feuern-eine-panzerhaubitze-auf-stellungen-an-der-front-qhx9024ujcq0an9jyam9wjo.webp",
+      "image_title": "Symbolfoto: Ukrainische Soldaten feuern eine Panzerhaubitze auf Stellungen an der Front."
+    },
+    {
+      "title": "Nach US-Angriff auf Kuba: Wie sich Miami auf Geflüchtete aus Havanna vorbereitet",
+      "teaser": "Miami bereitet sich seit Monaten im Stillen auf eine Welle kubanischer Migranten vor. Trumps Angriffe auf Havanna haben die Lage verschärft.",
+      "url": "https://www.fr.de/politik/wie-sich-miami-auf-eine-massenzuwanderung-aus-kuba-vorbereitet-zr-94660125.html",
+      "image_url": "https://www.fr.de/asset/ein-mann-haelt-ein-bild-von-us-praesident-donald-trump-waehrend-sich-am-28-dezember-2026-menschen-vor-dem-restaurant-versailles-im-stadtviertel-little-56ug6p6sg8tb5ez95p3rc71.webp",
+      "image_title": "Ein Mann hält ein Bild von US-Präsident Donald Trump, während sich am 28. Dezember 2026 Menschen vor dem Restaurant „Versailles“ im Stadtviertel Little Havana in Miami, Florida, versammeln."
+    },
+    {
+      "title": "Eine „verrückte Sache“: Schaffen die US-Demokraten mit der neuen Mehrheit die Filibuster-Blockade ab?",
+      "teaser": "Nach dem Midterm-Triumph der Demokraten kommt zu Jahresbeginn der neue Kongress zusammen – und Washington diskutiert eine weitreichende Reform-Idee. Barack Obama macht sich dafür stark, bremst aber auch.",
+      "url": "https://www.fr.de/politik/obama-will-den-filibuster-abschaffen-bremst-aber-selbst-94659608.html",
+      "image_url": "https://www.fr.de/asset/im-senat-reicht-selbst-die-klare-mehrheit-der-demokraten-nicht-um-beschluesse-durchzusetzen-0bs7d2c0ty1jrbec1mgxebh.webp",
+      "image_title": "Der US-Kongress in gemeinsamer Sitzung (Archivbild): Im Senat reicht selbst die klare Mehrheit der Demokraten nicht dafür aus, Gesetze gegen den Widerstand der Minderheit zu verabschieden."
+    },
+    {
+      "title": "Vor Rot-Grün-Rot-Abschluss: Aktivisten besetzen Wahlkreisbüro von Linke-Politikerin Eralp",
+      "teaser": "Aktivisten der Rigaer Straße 94 besetzen das Büro von Linke-Chefin Elif Eralp. Kurz vor dem Koalitionsvertrag wird die Lage zur Belastungsprobe.",
+      "url": "https://www.fr.de/politik/rigaer-94-protest-im-wahlkreisbuero-von-elif-eralp-zr-94660098.html",
+      "image_url": "https://www.fr.de/asset/linke-politikerin-elif-eralp-qhx9024uiph0an9jyam9wjo.webp",
+      "image_title": "Linke-Politikerin Elif Eralp"
+    },
+    {
+      "title": "Teurer Tanken ab Neujahr: SPD lehnt neue Entlastung ab – „Uns fehlen Milliarden“",
+      "url": "https://www.fr.de/politik/spd-erteilt-neuem-tankrabatt-absage-teures-tanken-2027-zr-94660401.html",
+      "image_url": "https://www.fr.de/asset/schlangestehen-fuer-billiges-benzin-in-deutschland-laeuft-zum-jahreswechsel-der-tankrabatt-aus-h2ju8yx0cwlpu3qv0nfjt1t.webp",
+      "image_title": "Schlangestehen für billiges Benzin: In Deutschland läuft zum Jahreswechsel der Tankrabatt aus."
+    },
+    {
+      "title": "Russland blickt auf 2027: Jetzt geht die Zuversicht verloren",
+      "url": "https://www.fr.de/politik/russland-blickt-auf-2027-jetzt-geht-die-zuversicht-verloren-zr-94660334.html",
+      "image_url": "https://www.fr.de/asset/russland-blickt-auf-2027-jetzt-geht-die-zuversicht-verloren-30zjolmxyxeovng4lera3cs.webp",
+      "image_title": "Russland blickt auf 2027: Jetzt geht die Zuversicht verloren"
+    },
+    {
+      "title": "Kuba könnte laut Trump das nächste Venezuela werden. Doch der Gegner ist ein völlig anderer",
+      "url": "https://www.fr.de/politik/trump-und-kuba-warum-ein-venezuela-szenario-kaum-moeglich-ist-zr-94660324.html",
+      "image_url": "https://www.fr.de/asset/demonstranten-bekunden-ihre-unterstuetzung-fuer-kuba-nachdem-die-trump-regierung-am-fruehen-morgen-einen-praezisionsschlag-durchgefuehrt-hatte-jl7g16kdtrwy06yinkl2sxc.webp",
+      "image_title": "Demonstranten bekunden ihre Unterstützung für Kuba, nachdem die Trump-Regierung am frühen Morgen einen Präzisionsschlag durchgeführt hatte (Symbolbild)."
+    },
+    {
+      "title": "„Menschlicher Schutzschild“: Russlands Geheimdienst attackiert Deutschland",
+      "url": "https://www.fr.de/politik/menschlicher-schutzschild-russlands-geheimdienst-attackiert-deutschland-zr-94660411.html",
+      "image_url": "https://www.fr.de/asset/menschlicher-schutzschild-russlands-geheimdienst-attackiert-deutschland-neie8mb2xwgjy3flizhtjqu.webp",
+      "image_title": "„Menschlicher Schutzschild“: Russlands Geheimdienst attackiert Deutschland"
+    },
+    {
+      "title": "Ukraine meldet Treffer: Russischer 30-Millionen-Jagdbomber Su-34 zerstört",
+      "url": "https://www.fr.de/politik/ukraine-meldet-treffer-russischer-su-34-jagdbomber-zerstoert-zr-94660354.html",
+      "image_url": "https://www.fr.de/asset/teurer-rueckschlag-fuer-putin-ukraine-meldet-zerstoerung-von-30-millionen-dollar-kampfjet-jl7g16kdmd3y06jinkl2sxc.webp",
+      "image_title": "Teurer Rückschlag für Putin: Ukraine meldet Zerstörung von 30-Millionen-Dollar-Kampfjet"
+    },
+    {
+      "title": "Maduro ist gefasst, doch Venezuela bleibt im Schwebezustand: Trump sichert sich den Zugriff aufs Öl",
+      "url": "https://www.fr.de/politik/venezuela-nach-maduro-trump-sichert-sich-us-zugriff-aufs-oel-zr-94660298.html",
+      "image_url": "https://www.fr.de/asset/oelschaukel-in-venezuela-symbolbild-ag1gvb2f34pjnui7tww8bt.webp",
+      "image_title": "Ölschaukel in Venezuela (Symbolbild)."
+    },
+    {
+      "title": "Silvester-Waffenruhe in der Ukraine: Größter Gefangenenaustausch seit 2022 läuft",
+      "url": "https://www.fr.de/politik/ukraine-groesster-gefangenenaustausch-und-silvester-waffenruhe-zr-94660276.html",
+      "image_url": "https://www.fr.de/asset/mehrere-hundert-soldaten-muessen-noch-warten-auf-ihre-freilassung-gm4yj3fawzd0a5i64p8x5on.webp",
+      "image_title": "Mehrere Hundert Soldaten müssen noch warten auf ihre Freilassung."
+    },
+    {
+      "title": "Schlagabtausch im UN-Sicherheitsrat: USA rechtfertigen Militärschlag gegen Kuba mit heiklem Vorwurf",
+      "url": "https://www.fr.de/politik/us-militaerschlag-gegen-kuba-un-sicherheitsrat-vertagt-debatte-zr-94660214.html",
+      "image_url": "https://www.fr.de/asset/der-saal-des-un-sicherheitsrats-in-new-york-symbolbild-ag1gvben9copjnui7tww8bt.webp",
+      "image_title": "Der Saal des UN-Sicherheitsrats in New York. (Symbolbild)"
+    },
+    {
+      "title": "Mossad warnte wohl vor Iran-Drohnen auf Kuba – sogar Trumps Mar-a-Lago soll im Visier gewesen sein",
+      "url": "https://www.fr.de/politik/shaed-drohnen-auf-kuba-mossad-warnte-die-usa-schon-im-juni-2025-zr-94660200.html",
+      "image_url": "https://www.fr.de/asset/us-angriff-auf-kuba-0bs7d2c0gzljkbec1mgxebh.webp",
+      "image_title": "US-Angriff auf Kuba"
+    }
+  ]
+}

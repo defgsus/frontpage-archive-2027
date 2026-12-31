@@ -1,0 +1,333 @@
+{
+  "timestamp": "2026-12-31T11:58:48+00:00",
+  "url": "https://www.faz.net/aktuell/politik/bundestagswahl/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Alle Daten auf einen Blick: Das sind die Ergebnisse der Bundestagswahl",
+      "teaser": "Deutschland hat gewählt. Welche Koalitionen sind möglich? Wer gewinnt welchen Wahlkreis? Welche Parteien sind in Ihrer Region besonders stark? Ein Überblick.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/wahlkreise-und-moegliche-koalitionen-die-ergebnisse-der-bundestagswahl-2025-in-daten-karten-110306165.html"
+    },
+    {
+      "title": "FAZ+Schwarz-blaue Koalition: Alice Weidels großes Glück",
+      "teaser": "Alice Weidel sagt, sie strecke der Union die Hand aus. Das kann sie nur tun, weil klar ist, dass niemand ihre Hand ergreifen wird. Sonst gäbe es großen Streit in ihrer Partei.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/afd-will-nicht-mit-union-koalieren-egal-was-weidel-sagt-110326892.html",
+      "image_url": "https://media0.faz.net/image/w1200/2f40d5e55099/w3000h1688x0y156/202502/1.10326888/die-afd-vorsitzenden-tino.webp",
+      "image_title": "Die AfD-Vorsitzenden Tino Chrupalla und Alice Weidel nach ihrer ersten Fraktionssitzung nach der Wahl"
+    },
+    {
+      "title": "Bündnis Sahra Wagenknecht: Auf der Suche nach 13.435 Stimmen",
+      "teaser": "Nur einige tausend Stimmen haben dem BSW für den Einzug in den Bundestag gefehlt. Die Partei fürchtet, dass ihre Kreuze mancherorts falsch übermittelt wurden. Dafür gibt es Anhaltspunkte.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/bundestagswahl-wurden-stimmen-fuer-das-bsw-falsch-uebermittelt-110340309.html",
+      "image_url": "https://media0.faz.net/image/w1200/1de90a79412d/w3000h1688x0y141/202503/1.10340304/die-bsw-parteivorsitzenden.webp",
+      "image_title": "Die BSW-Parteivorsitzenden Amira Mohamed Ali und Sahra Wagenknecht bei einer Pressekonferenz in Berlin am Tag nach der Bundestagswahl"
+    },
+    {
+      "title": "FAZ+Zugeständnisse der CDU: Und wo setzen wir uns jetzt durch?",
+      "teaser": "Eine Revolte ist nach dem Schuldenmanöver von Merz in der Union nicht in Sicht. Verunsichert sind einige Parteifreunde aber schon.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/cdu-nach-zugestaendnissen-an-die-spd-und-wo-setzen-wir-uns-jetzt-durch-110340270.html",
+      "image_url": "https://media0.faz.net/image/w1200/00f80f3e2502/w2321h1306x297y91/202503/1.10340269/der-cdu-vorsitzende-am.webp",
+      "image_title": "Der CDU-Vorsitzende am Mittwoch in Berlin"
+    },
+    {
+      "title": "Gelockerte Schuldenbremse: Das Grundgesetz ist offen",
+      "teaser": "Der Gesetzgeber kann die Verfassung ändern, um mehr Schulden zu machen. Union und SPD sollten aber ein Interesse an einer überzeugenden, nachhaltigen Lösung haben.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/schuldenbremse-und-grundgesetz-das-verfassungsgericht-wird-merz-nicht-stoppen-110340128.html",
+      "image_url": "https://media0.faz.net/image/w1100/b9e21d258298/w3000h1688x0y162/202503/1.10340126/ueber-dem-reichstag.webp",
+      "image_title": "Über dem Reichstag"
+    },
+    {
+      "title": "FAZ+Neue Schulden: Die Grünen werden einen Preis fordern",
+      "teaser": "Die Grünen wollen neben Verteidigung und Infrastruktur auch mehr Geld für den Klimaschutz. Sonst sei ihre Zustimmung kaum vorstellbar, sagt eine Abgeordnete.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/gruene-stellen-bedingung-fuer-sondervermoegen-mehr-geld-fuer-klimaschutz-110340108.html",
+      "image_url": "https://media0.faz.net/image/w1100/769c8aa5e7fa/w2997h1686x3y46/202503/1.10340107/verhandeln-fuer-die-gruenen.webp",
+      "image_title": "Verhandeln für die Grünen über Sondervermögen: Katharina Dröge und Britta Haßelmann"
+    },
+    {
+      "title": "FAZ+Chef der Grünen Jugend: „Das hat die Grünen zerrissen“",
+      "teaser": "Der Chef der Grünen Jugend Jakob Blasel erklärt, warum der Wahlkampf der Grünen schiefgegangen ist. Den Linken unterstellt er bei der Ukraine eine „naive und unsolidarische Haltung“ – und das Vertrauen in Friedrich Merz fehlt ihm.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/chef-der-gruenen-jugend-das-hat-die-gruenen-zerrissen-110337222.html",
+      "image_url": "https://media0.faz.net/image/w1100/8bc214f2523e/w2998h1687x2y305/202503/1.10337219/der-sprecher-der-gruenen.webp",
+      "image_title": "Der Sprecher der Grünen Jugend, Jakob Blasel, im Regierungsviertel in Berlin im Oktober 2024"
+    },
+    {
+      "title": "FAZ+Arbeiterpartei ohne Arbeiter: Die SPD an der Abbruchkante",
+      "teaser": "Eine fast mörderische, aber machbare Aufgabe: Die SPD steht abgestraft da, aber sie könnte in einer Koalition mit der Union wieder Luft zum Atmen finden. Das liegt auch an Merz.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/lars-klingbeil-und-die-spd-sind-zum-buendnis-mit-merz-verdammt-110335401.html",
+      "image_url": "https://media0.faz.net/image/w100/7e6594ff4352/w385h385x303y128/201905/1.6185145/mona-jaeger.webp",
+      "image_title": "Mona Jaeger"
+    },
+    {
+      "title": "Merz und die Schulden: Darf’s ein bisschen mehr sein?",
+      "teaser": "Im Wahlkampf wies Merz alle Zweifel an der Finanzierbarkeit seiner geplanten Reformen zurück. Jetzt redet derselbe Merz einem 500-Milliarden-Sondervermögen für Infrastruktur das Wort. Geht’s noch?",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/friedrich-merz-und-das-sondervermoegen-darf-es-ein-bisschen-mehr-sein-110335284.html",
+      "image_url": "https://media0.faz.net/image/w100/d613afcafb01/w475h475x223y81/201905/1.6168889/daniel-deckers.webp",
+      "image_title": "Daniel Deckers"
+    },
+    {
+      "title": "FAZ+Radikale Junge, kluge Alte: Danke, Boomer, Ihr habt uns gerettet!",
+      "teaser": "Die ältere Generation musste in den vergangenen Jahren viel Spott und Kritik einstecken. Nach der Bundestagswahl muss man sagen: Sie haben die politische Mitte verteidigt, als die Jungen die Extreme wählten.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/wahlverhalten-die-demokratie-kann-den-boomern-dankbar-sein-110326641.html",
+      "image_url": "https://media0.faz.net/image/w100/e5886f3e5d63/w509h509x274y79/201401/1.2906436/andreas-nefzger.webp",
+      "image_title": "Andreas Nefzger"
+    },
+    {
+      "title": "Nach der Wahl: Eine neue „Letzte Generation“?",
+      "teaser": "Viele politische Debatten klingen so, als hätten sich Politiker der Mitte gedanklich „gegen rechts“ festgeklebt. Die Einschränkung der geistigen Beweglichkeit ist nicht zu übersehen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/nach-afd-rekordergebnis-eine-neue-letzte-generation-110325082.html",
+      "image_url": "https://media0.faz.net/image/w100/d613afcafb01/w475h475x223y81/201905/1.6168889/daniel-deckers.webp",
+      "image_title": "Daniel Deckers"
+    },
+    {
+      "title": "FAZ+Erfolg der Linkspartei: Rückkehr aus dem Totenreich",
+      "teaser": "Die Linke ist triumphal in den Bundestag zurückgekehrt. Erwartung wie Gefahren sind groß. Es könnte sein, dass die Partei am Ende der Legislaturperiode wieder um ihr Überleben wird kämpfen müssen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/die-linke-nach-der-bundestagswahl-2025-rueckkehr-aus-dem-totenreich-110322767.html",
+      "image_url": "https://media0.faz.net/image/w100/54f54828a51a/w2859h2859x868y0/202605/11af0a4d-7e88-4b4a-a415-d543782a7064/matthias-wyssuwa.webp",
+      "image_title": "Matthias Wyssuwa, Berlin"
+    },
+    {
+      "title": "FAZ+Charakter der AfD: Armut für Deutschland",
+      "teaser": "Die neue AfD-Bundestagsfraktion nimmt Gestalt an. Nicht nur Helferich und Krah zeigen das wahre Gesicht der Partei. Schlecht für das Vaterland.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/charakter-der-afd-armut-fuer-deutschland-110320341.html",
+      "image_url": "https://media0.faz.net/image/w100/a4562f9bf989/w444h444x274y75/201108/1.1126059/reinhard-mueller.webp",
+      "image_title": "Reinhard Müller"
+    },
+    {
+      "title": "FAZ+Nach der Wahl: Wie Merz die AfD aufhalten kann",
+      "teaser": "Der CDU-Vorsitzende muss eine stabile Regierung bilden, die einigermaßen gerade auf den versprochenen Bahnen bleibt. Das hängt allerdings nicht nur von ihm ab.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/wie-friedrich-merz-die-afd-aufhalten-kann-nach-der-bundestagswahl-2025-110320042.html",
+      "image_url": "https://media0.faz.net/image/w100/aced68081939/w484h484x280y90/201907/1.6281632/eckart-lohse.webp",
+      "image_title": "Eckart Lohse"
+    },
+    {
+      "title": "FAZ+CDU/CSU und SPD: Ein Koalitionsvertrag von drei Seiten muss reichen",
+      "teaser": "CDU/CSU und SPD sollten von einem Ritual Abschied nehmen: dem kräfteraubenden Koalitionsvertrag, der dann ohnehin bald Makulatur ist. Die Zeiten verlangen klare Schwerpunkte. Dafür reichen drei DIN-A4-Blätter.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/cdu-csu-und-spd-drei-seiten-koalitionsvertrag-reichen-110319345.html",
+      "image_url": "https://media0.faz.net/image/w100/0c1a2165704e/w420h420x290y95/201108/1.1123696/jasper-von-altenbockum.webp",
+      "image_title": "Jasper von Altenbockum"
+    },
+    {
+      "title": "Folgen des Wahlrechts: Nicht nur das Gerechtigkeitsempfinden leidet",
+      "teaser": "Gutes wollen und Gutes tun ist nicht dasselbe: Das neue Wahlrecht hat ernst zu nehmende Tücken. Doch jede weitere Reform auch – und eine Rückkehr zum alten Recht ohnehin.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/bundestagswahl-2025-das-neue-wahlrecht-hat-tuecken-110317842.html",
+      "image_url": "https://media0.faz.net/image/w100/d613afcafb01/w475h475x223y81/201905/1.6168889/daniel-deckers.webp",
+      "image_title": "Daniel Deckers"
+    },
+    {
+      "title": "Niederlage in der Wahl: Kommt bei den Grünen nun der Linksruck?",
+      "teaser": "Robert Habeck scheitert mit seinem Mitte-Kurs und tritt ab. Die Grünen erleben eine bittere Niederlage – selbst in ihrem Biotop Kreuzberg.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/bundestagswahl-2025-kommt-bei-den-gruenen-nun-der-linksruck-110317705.html",
+      "image_url": "https://media0.faz.net/image/w100/cbc15038594e/w499h499x235y73/201907/1.6279999/thomas-holl.webp",
+      "image_title": "Thomas Holl"
+    },
+    {
+      "title": "FAZ+Streit im BSW: „Diese Art der Verleumdung kenne ich nicht mal aus der Linken“",
+      "teaser": "Nach außen lassen die BSW-Vorsitzenden keine Selbstkritik erkennen, in der Partei aber tobt ein Streit über die Gründe für die Wahlniederlage. Interne Mails zeigen, wie rau der Ton ist.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/streit-im-bsw-wer-ist-schuld-an-der-wahlniederlage-110337445.html",
+      "image_url": "https://media0.faz.net/image/w900/8f3f0ca2def9/w3000h1688x0y156/202503/1.10337480/keinerlei-selbstkritik-die-bsw.webp",
+      "image_title": "Keinerlei Selbstkritik: die BSW-Vorsitzenden Amira Mohamed Ali und Sahra Wagenknecht am Tag nach der Wahl"
+    },
+    {
+      "title": "FAZ+„Privater Preis“: Warum Annalena Baerbock sich aus der ersten Reihe zurückzieht",
+      "teaser": "Baerbock hat großen Gefallen gefunden an ihrer Rolle als Außenministerin, dafür aber auch einen Preis gezahlt. In der Opposition wählt sie nun die zweite Reihe. Vorerst.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/warum-annalena-baerbock-sich-aus-der-ersten-reihe-zurueckzieht-110336694.html",
+      "image_url": "https://media0.faz.net/image/w900/95145ce7be30/w2993h1684x0y218/202503/1.10336707/baerbock-ende-februar-in.webp",
+      "image_title": "Baerbock Ende Februar in Berlin"
+    },
+    {
+      "title": "Neuer Bundestag: Frauenanteil in deutschen Parlamenten weiter gesunken",
+      "teaser": "Frauen sind in den deutschen Parlamenten nicht nur weiterhin unterrepräsentiert. Ihr Anteil ist mit der jüngsten Bundestagswahl sogar noch gesunken, meldet das Statistische Bundesamt.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/frauenanteil-in-deutschen-parlamenten-weiter-gesunken-110336529.html",
+      "image_url": "https://media0.faz.net/image/w900/2137425ac826/w3000h1688x0y156/202503/1.10336612/im-neuen-bundestag-werden-noch.webp",
+      "image_title": "Im neuen Bundestag werden noch weniger Frauen sitzen als im bvorherigen: Tabea Rößner (Bündnis 90/Die Grünen, vorne links) wird nach ihrer letzten Rede im Deutschen Bundestag mit Applaus verabschiedet."
+    },
+    {
+      "title": "Hunderte Milliarden Schulden: Was Sie über das Finanzpaket von Union und SPD wissen müssen",
+      "teaser": "Schwarz-Rot will noch im alten Bundestag hohe neue Schulden durchsetzen. Wie viel Geld könnte die nächste Bundesregierung dann wofür ausgeben? Und kann Merz das überhaupt durchsetzen? Die wichtigsten Antworten.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/was-sie-ueber-das-finanzpaket-von-union-und-spd-wissen-muessen-110336440.html",
+      "image_url": "https://media0.faz.net/image/w900/33abb4541c89/w3000h1687x0y313/202503/1.10336457/cdu-chef-friedrich-merz-und.webp",
+      "image_title": "CDU-Chef Friedrich Merz und SPD-Chef Lars Klingbeil bei einer Pressekonferenz zum Finanzpaket am Dienstag in Berlin."
+    },
+    {
+      "title": "Friedrich Merz: Verteidigungsausgaben sollen nicht mehr an Schuldenbremse gebunden sein",
+      "teaser": "Union und SPD planen ein 500-Milliarden-Paket für Wirtschaft und Infrastruktur. Gleichzeitig sollen Verteidigungsausgaben künftig nicht mehr der Schuldenbremse unterliegen. Welche Auswirkungen hätte das?“",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/ruestungs-und-wirtschaftspaket-verteidigungsausgaben-sollen-nicht-mehr-an-schuldenbremse-gebunden-sein-110336434.html",
+      "image_url": "https://media0.faz.net/image/w900/13e308343ad4/w3000h1688x0y156/202503/1.10336441/reuters.webp",
+      "image_title": "Reuters"
+    },
+    {
+      "title": "FAZ+Gespräche über Schwarz-Rot: Dieser Frau wird in der SPD fast alles zugetraut",
+      "teaser": "Als Bundestagspräsidentin musste Bärbel Bas zu allen Parteien ein gutes Verhältnis haben. Das zahlt sich jetzt aus – nicht nur in den Sondierungsgesprächen mit der Union.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/baerbel-bas-wird-in-der-spd-fast-alles-zugetraut-110332917.html",
+      "image_url": "https://media0.faz.net/image/w900/6353c0cb6d84/w3000h1688x0y158/202503/1.10332912/gilt-als-ehrliche-maklerin.webp",
+      "image_title": "Gilt als ehrliche Maklerin: Bundestagspräsidentin Bärbel Bas (SPD)"
+    },
+    {
+      "title": "FAZ+Wie Leipzig gewählt hat: Ein Riss geht durch die Stadt",
+      "teaser": "In allen sächsischen Wahlkreisen wurde die AfD bei der Bundestagswahl stärkste Kraft – außer im Leipziger Süden, dort haben die Menschen links gewählt. Die Stadt ist politisch gespalten. Woran liegt das?",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/wie-leipzig-gewaehlt-hat-ein-riss-geht-durch-die-stadt-110326466.html",
+      "image_url": "https://media0.faz.net/image/w900/753a4cbbdbce/w2722h1531x195y389/202503/1.10331814/aktivisten-demonstrieren-gegen.webp",
+      "image_title": "Aktivisten demonstrieren gegen die AfD in Leipzig."
+    },
+    {
+      "title": "FAZ+Nach der Wahlniederlage: Die Grünen wollen sich neu aufstellen",
+      "teaser": "Nach dem Rückzug von Robert Habeck diskutiert die Partei ihren Kurs. Eine Linkswende scheint möglich. Die aber könnte Neumitglieder verprellen – und die stärkste grüne Bastion im Südwesten.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/die-gruenen-wollen-sich-neu-aufstellen-kommt-eine-linkswende-110330656.html",
+      "image_url": "https://media0.faz.net/image/w900/d5693d1bfa4c/w2962h1666x11y134/202503/1.10331999/wie-weiter-britta-hasselmann.webp",
+      "image_title": "Wie weiter? Britta Hasselmann, Annalena Baerbock und Katharine Dröge"
+    },
+    {
+      "title": "FAZ+Katholische CDU-Hochburg: Und plötzlich ist das schwarze Eichsfeld blau",
+      "teaser": "Das Eichsfeld galt lange als sichere CDU-Hochburg. Nun hat sich in der katholischen Exklave erstmals ein Kandidat der AfD durchgesetzt. Was ist da los?",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/wahlen-im-eichsfeld-vom-glauben-abgefallen-110326880.html",
+      "image_url": "https://media0.faz.net/image/w900/e2c9845f9636/w3000h1688x0y156/202502/1.10326875/in-der-innenstadt-von.webp",
+      "image_title": "In der Innenstadt von Heiligenstadt nehmen viele kaum noch Notiz vom Wahlkreisbüro des Rechtsextremisten Björn Höcke."
+    },
+    {
+      "title": "FAZ+Verlorene Erststimmen: Das kann nicht mal Nouripour erklären",
+      "teaser": "Das neue Wahlrecht führt dazu, dass viele siegreiche Direktkandidaten nicht in den Bundestag einziehen. Den Wählern ist das nur schwer zu erklären.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/verlorene-erststimmen-ungerechtigkeiten-durch-neues-wahlrecht-110326467.html",
+      "image_url": "https://media0.faz.net/image/w900/d712772050d9/w3000h1688x0y227/202503/1.10318442/verlierer-aber-weiter-im.webp",
+      "image_title": "Verlierer, aber weiter im Bundestag: Omid Nouripour"
+    },
+    {
+      "title": "FAZ+Radikale Junge, kluge Alte: Danke, Boomer, Ihr habt uns gerettet!",
+      "teaser": "Die ältere Generation musste in den vergangenen Jahren viel Spott und Kritik einstecken. Nach der Bundestagswahl muss man sagen: Sie haben die politische Mitte verteidigt, als die Jungen die Extreme wählten.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/wahlverhalten-die-demokratie-kann-den-boomern-dankbar-sein-110326641.html",
+      "image_url": "https://media0.faz.net/image/w900/2ef67f079181/w3000h1688x0y156/202502/1.10326679/mitglieder-der-jungen.webp",
+      "image_title": "Mitglieder der Jungen Alternative im August 2024 in Cottbus: Bei der Bundestagswahl stimmten 25 Prozent der Wähler zwischen 18 und 24 Jahren für die Linke und 21 Prozent für die teils rechtsextreme AfD, obwohl klar war, dass diese Parteien höchstwahrscheinlich nicht mitregieren können."
+    },
+    {
+      "title": "FAZ+Künftige Koalition: Keine Zeit für lange Verhandlungen",
+      "teaser": "Gäbe es Einigkeit und wäre es gewollt, könnte der neue Bundestag schon Ende der Woche einen neuen Kanzler wählen. Doch das wird nicht passieren. Ob die Eskalation zwischen Selenskyj und Trump die Dinge nun beschleunigt?",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/nach-eklat-im-oval-office-cdu-und-spd-haben-keine-zeit-fuer-lange-verhandlungen-110327606.html",
+      "image_url": "https://media0.faz.net/image/w900/2f0aaa824e53/w3000h1688x0y156/202503/1.10329536/friedrich-merz-verlaesst-am.webp",
+      "image_title": "Friedrich Merz verlässt am Freitagabend die Sondierungsgespräche zwischen Union und SPD im Berliner Jakob-Kaiser-Haus."
+    },
+    {
+      "title": "FAZ+Wackelnde Groko-Mehrheit: Diese SPD-Abgeordneten wollen Merz nicht zum Kanzler wählen",
+      "teaser": "Viele SPD-Abgeordnete können Friedrich Merz nicht ausstehen. Mindestens acht von ihnen haben ein echtes Problem damit, ihn zum Kanzler zu wählen. Werden es 13, scheitert die Koalition.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/bundestagswahl-welche-spd-abgeordneten-merz-nicht-zum-kanzler-waehlen-wollen-110327229.html",
+      "image_url": "https://media0.faz.net/image/w900/88daa59b045a/w2975h1673x22y291/202502/1.10327277/die-spd-abgeordnete-annika.webp",
+      "image_title": "Die SPD-Abgeordnete Annika Klose beim Parteitag der Berliner SPD im Dezember"
+    },
+    {
+      "title": "FAZ+Sondierungen: Sofort geht es ums Geld",
+      "teaser": "Der Anfang ist gemacht. Merz, Klingbeil und Ko. kamen zu einem ersten offiziellen Gespräch zusammen. Was sagt die Zusammensetzung der Verhandlungsteams aus?",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/sondierungen-von-union-und-spd-es-geht-fuer-merz-und-klingbeil-ums-geld-110327670.html",
+      "image_url": "https://media0.faz.net/image/w900/38fb060bb06f/w2030h1142x963y43/202502/1.10327693/fuer-die-zahlengrundlage.webp",
+      "image_title": "Für die Zahlengrundlage: Bundesfinanzminister Jörg Kukies (SPD) ist beim ersten Sondierungsgespräch zu Gast."
+    },
+    {
+      "title": "Fünf Tage nach Wahl: Sondierungen zwischen Union und SPD begonnen",
+      "teaser": "Fünf Tage nach der Bundestagswahl beginnen Union und SPD damit, die Möglichkeiten für eine Regierungskoalition auszuloten. Führende Vertreter der drei Parteien trafen dazu am Morgen in Berlin in einem Gebäude des Bundestags ein.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/sondierungen-zwischen-union-und-spd-in-berlin-begonnen-110327046.html",
+      "image_url": "https://media0.faz.net/image/w900/7b177b9b92b0/w2989h1682x0y0/202502/1.10326646/dpa.webp",
+      "image_title": "dpa"
+    },
+    {
+      "title": "Nach der Wahl: Eine neue „Letzte Generation“?",
+      "teaser": "Viele politische Debatten klingen so, als hätten sich Politiker der Mitte gedanklich „gegen rechts“ festgeklebt. Die Einschränkung der geistigen Beweglichkeit ist nicht zu übersehen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/nach-afd-rekordergebnis-eine-neue-letzte-generation-110325082.html",
+      "image_url": "https://media0.faz.net/image/w900/d9a9dc790929/w3000h1688x0y157/202502/1.10325078/schattenspieler-das-signet-der.webp",
+      "image_title": "Schattenspieler: Das Signet der AfD am Abend der Bundestagswahl auf der Fassade der Berliner Parteizentrale"
+    },
+    {
+      "title": "FAZ+Strack-Zimmermann: „Ob Kubicki und ich der Aufbruch sind, na ich weiß nicht“",
+      "teaser": "Im Interview mit der F.A.Z. spricht die FDP-Europaabgeordnete Marie-Agnes Strack-Zimmermann über notwendige Veränderungen und falsche Erwartungen an ihre Partei. Und sie sagt, warum sie damals der FDP beigetreten ist.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/strack-zimmermann-ueber-kubicki-und-die-zukunft-der-fdp-110325131.html",
+      "image_url": "https://media0.faz.net/image/w900/caf27d088f31/w3000h1688x0y138/202502/1.10325126/marie-agnes-strack-zimmermann.webp",
+      "image_title": "Marie-Agnes Strack-Zimmermann Ende Februar in Berlin"
+    },
+    {
+      "title": "FAZ+Erfolg der Linkspartei: Rückkehr aus dem Totenreich",
+      "teaser": "Die Linke ist triumphal in den Bundestag zurückgekehrt. Erwartung wie Gefahren sind groß. Es könnte sein, dass die Partei am Ende der Legislaturperiode wieder um ihr Überleben wird kämpfen müssen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/die-linke-nach-der-bundestagswahl-2025-rueckkehr-aus-dem-totenreich-110322767.html",
+      "image_url": "https://media0.faz.net/image/w900/902051a43808/w3000h1688x0y135/202502/1.10322761/die-kommissarischen.webp",
+      "image_title": "Die kommissarischen Vorsitzenden der Linksfraktion, Heidi Reichinnek und Sören Pellmann, am Dienstag im Bundestag"
+    },
+    {
+      "title": "Nur eine Stimme in Arnis: „Der eine AfD-Wähler wird sich nicht outen“",
+      "teaser": "In der kleinsten Stadt Deutschlands ist der Zugewinn der AfD in Prozent nicht messbar. Ein Anruf beim Bürgermeister von Arnis an der Schlei, Jens Matthiesen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/arnis-an-der-schlei-wo-die-afd-nur-eine-stimme-bekam-110321807.html",
+      "image_url": "https://media0.faz.net/image/w900/675182072155/w2577h1450x382y389/202502/1.10321966/arnis-an-der-schlei-die.webp",
+      "image_title": "Arnis an der Schlei, die kleinste Stadt Deutschlands"
+    },
+    {
+      "title": "FAZ+SPD-Neuaufstellung: Alexander Schweitzer drängt auf die Berliner Bühne",
+      "teaser": "Der Ministerpräsident von Rheinland-Pfalz will bei den Koalitionsverhandlungen in Berlin mitmischen. Ob er weitergehende Ambitionen in die Tat umsetzt, hängt vom Ausgang der nächsten Landtagswahl ab.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/spd-alexander-schweitzer-will-bei-koalitionsverhandlungen-in-berlin-mitmischen-110322502.html",
+      "image_url": "https://media0.faz.net/image/w900/3ea6f551f07c/w3000h1688x0y156/202502/1.10322501/er-nutzt-die-gunst-der-stunde.webp",
+      "image_title": "Er nutzt die Gunst der Stunde: Alexander Schweitzer am Wahlabend hinter Manuela Schwesig und Rolf Mützenich"
+    },
+    {
+      "title": "FAZ+AfD Thüringen: Das sind Höckes Männer im Bundestag",
+      "teaser": "Gleich mehrere enge Vertraute von Björn Höcke sitzen nun in der AfD-Fraktion im Bundestag. Sie sollen den Einfluss des Thüringer AfD-Vorsitzenden auf die Bundespolitik stärken. Er selbst bleibt in der Landespolitik – mit einem Ziel.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/afd-im-bundestag-das-sind-die-vertrauten-bjoern-hoeckes-110322420.html",
+      "image_url": "https://media0.faz.net/image/w900/f90d392fc932/w3000h1688x0y164/202502/1.10323188/bjoern-hoecke-und-stefan.webp",
+      "image_title": "Björn Höcke und Stefan Möller auf dem AfD-Landesparteitag in Arnstadt Mitte Dezember"
+    },
+    {
+      "title": "FAZ+Mit Merz nach oben: Thorsten Frei nutzt die Lage",
+      "teaser": "Thorsten Frei hat maßgeblich am Erfolg von Friedrich Merz mitgewirkt. In der nächsten Regierung könnte er einen wichtigen Posten bekommen. Ganz vereinnahmen lässt er sich aber nicht.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/mit-merz-nach-oben-thorsten-frei-nutzte-die-lage-110322400.html",
+      "image_url": "https://media0.faz.net/image/w900/3e1ab7caa2eb/w3000h1688x0y157/202502/1.10322399/thorsten-frei.webp",
+      "image_title": "Thorsten Frei"
+    },
+    {
+      "title": "Weniger Änderungen: Gerichte fordern „Gesetzgebung mit Augenmaß“",
+      "teaser": "Die künftige Bundesregierung müsse Gründlichkeit vor Schnelligkeit stellen. Das wünscht sich der Präsident des Bundesverwaltungsgerichts, Andreas Korbmacher.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/gerichte-fordern-gesetzgebung-mit-augenmass-110322439.html",
+      "image_url": "https://media0.faz.net/image/w900/68196ec828dd/w3000h1688x0y141/202502/1.10322437/das-bundesverwaltungsgericht.webp",
+      "image_title": "Das Bundesverwaltungsgericht in Leipzig"
+    },
+    {
+      "title": "Neue Bundestagsfraktion: Die AfD streitet über Matthias Helferich",
+      "teaser": "Er hat sich selbst einmal als das „freundliche Gesicht des NS“ bezeichnet und ist damit sogar vielen in der AfD zu extrem. Trotzdem wurde Matthias Helferich jetzt in die neue Bundestagsfraktion aufgenommen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/matthias-helferich-afd-streitet-ueber-aufnahme-in-fraktion-110322266.html",
+      "image_url": "https://media0.faz.net/image/w900/133827a40f81/w3000h1688x0y156/202502/1.10322208/matthias-helferich-unterhaelt.webp",
+      "image_title": "Matthias Helferich unterhält sich am Rande der konstituierenden Sitzung der AfD-Fraktion im Bundestag mit Journalisten."
+    },
+    {
+      "title": "Nach Rücktritt: Mehr als 250.000 Menschen fordern Habeck zum Verbleib in der Politik auf",
+      "teaser": "Nach den Verlusten der Grünen bei der Bundestagswahl hatte der noch amtierende Vizekanzler Robert Habeck seinen Rückzug von Spitzenämtern in der Partei erklärt. Eine Petition forderte ihn nun auf, „Führung und Verantwortung“ zu übernehmen.",
+      "url": "https://www.faz.net/aktuell/politik/bundestagswahl/nach-ruecktritt-mehr-als-250-000-menschen-fordern-habeck-zum-verbleib-in-der-politik-auf-110322299.html",
+      "image_url": "https://media0.faz.net/image/w900/aace9caf3f4b/w2997h1686x3y171/202502/1.10322316/afp.webp",
+      "image_title": "AFP"
+    }
+  ]
+}

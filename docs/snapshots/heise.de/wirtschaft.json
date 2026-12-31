@@ -1,0 +1,191 @@
+{
+  "timestamp": "2026-12-31T11:58:51+00:00",
+  "url": "https://www.heise.de/newsticker/wirtschaft/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
+      "image_title": "Bahn-Chefin Evelyn Palla"
+    },
+    {
+      "title": "Berlin, Leipzig, HeidelbergWasserstoff-Müllwagen massenhaft außer Betrieb",
+      "teaser": "Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still. Der Bund streicht die Förderung, Städte setzen auf Batterie.",
+      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
+      "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
+    },
+    {
+      "title": "Audio-LeakMetas KI-Chef hält Menschen für „so dumm“, warnt vor Jobverlust",
+      "teaser": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild. Der 29-Jährige hat sich jetzt entschuldigt.",
+      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html",
+      "image_title": "Porträt von Alexandr Wang"
+    },
+    {
+      "title": "Satelliteninternet „Lunarlink“SpaceX bedroht mit Mond-Internet die ruhigste Funkzone",
+      "teaser": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.",
+      "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
+      "image_title": "Die Erde geht über der Mondoberfläche auf."
+    },
+    {
+      "title": "HintergrundSpeicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
+      "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
+      "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
+    },
+    {
+      "title": "HintergrundWas sich 2027 bei Energie, Zahlungsverkehr und digitaler Identifikation ändert",
+      "url": "https://www.heise.de/hintergrund/Was-sich-2027-bei-Energie-Zahlungsverkehr-und-digitaler-Identifikation-aendert-11551741.html",
+      "image_title": "Zerstörte Kopfhörer mit herausgelöstem Akku und abgenommenen Ohrpolstern"
+    },
+    {
+      "title": "HintergrundKommentar: Selftracking und die Macht der Zahlen",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+      "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+      "image_title": "Mehrere Dokumente mit dem BaFin-Logo"
+    },
+    {
+      "title": "China streicht Kaufprämien für Verbrenner",
+      "teaser": "Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von E-Autos aus und streicht sie für ausschließliche Verbrenner.",
+      "url": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html",
+      "image_title": "BYD Atto"
+    },
+    {
+      "title": "NHTSA weitet Tesla-Türgriffuntersuchung auf 3,7 Millionen Autos aus",
+      "teaser": "Fällt die 12-Volt-Versorgung aus, öffnen manche Teslas von außen nicht mehr. Die NHTSA prüft fünf Modellreihen vertieft – noch ohne Rückruf.",
+      "url": "https://www.heise.de/news/NHTSA-weitet-Tesla-Tuergriffuntersuchung-auf-3-7-Millionen-Autos-aus-11573413.html",
+      "image_title": "Tesla Model 3"
+    },
+    {
+      "title": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz",
+      "teaser": "Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.",
+      "url": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html",
+      "image_title": "Das Huawei-Logo und Schriftzug an einem Gebäude"
+    },
+    {
+      "title": "Rückblick auf das Motorrad-Jahr: Die Gewinner und Verlierer von 2026",
+      "teaser": "Ein gutes Jahr für Motorradhersteller: In Deutschland gab es bis November 2026 exakt 110.592 Neuzulassungen – ein Plus von 16,2 Prozent.",
+      "url": "https://www.heise.de/news/Rueckblick-auf-das-Motorrad-Jahr-Die-Gewinner-und-Verlierer-von-2026-11572826.html",
+      "image_title": "Kawasaki Z 900"
+    },
+    {
+      "title": "Durchbruch für Balkonkraftwerke in den USA",
+      "teaser": "Ab Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal. Die Vorschriftenvarianz macht es schwierig.",
+      "url": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html",
+      "image_title": "Photovoltaikpanel an einem Balkongeländer"
+    },
+    {
+      "title": "Spritpreisdeckel greift erstmals am 6. Januar",
+      "teaser": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel. Doch schon zum Jahreswechsel rechnet das Bundeskartellamt mit steigenden Spritpreisen.",
+      "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html",
+      "image_title": "Eine Tankstelle in der Dunkelheit mit beleuchteten Zapfsäulen"
+    },
+    {
+      "title": "Ölkrise, E-Auto-Boom und die eindrücklichsten Tests: Ein Rückblick auf 2026",
+      "teaser": "Unser Jahresrückblick auf die E-Mobilität 2026 zwischen Weltpolitik, Spritpreisen und der Krise der Autoindustrie – und Testwagen, die sich eingeprägt haben.",
+      "url": "https://www.heise.de/meinung/Oelkrise-E-Auto-Boom-und-die-eindruecklichsten-Tests-Ein-Rueckblick-auf-2026-11570292.html",
+      "image_title": "Der Leapmotor B10 steht auf einem Feldweg"
+    },
+    {
+      "title": "2027: Welche Produkte Apple im kommenden Jahr plant",
+      "teaser": "Das Jahr endet – Zeit, einen Blick in die Zukunft zu wagen: Im kommenden Jahr hat Apple eine Menge auf dem Zettel. Los geht es vermutlich schon im Frühjahr.",
+      "url": "https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html",
+      "image_title": "John Ternus bei der iPhone-Keynote im September 2026"
+    },
+    {
+      "title": "Bahn schwört auf harte Zeiten ein: Zwei Jahre Geduldsprobe",
+      "teaser": "Die Bahn baut so viel wie nie im maroden Schienennetz. Für Fahrgäste bedeutet das mindestens 24 weitere Monate „Geduldsprobe“.",
+      "url": "https://www.heise.de/news/Bahn-schwoert-auf-harte-Zeiten-ein-Zwei-Jahre-Geduldsprobe-11572576.html",
+      "image_title": "Bahnschienen"
+    },
+    {
+      "title": "Apple TV: Diese Shows wurden und werden eingestellt",
+      "teaser": "Bekannte Namen wie Woody Harrelson oder Colin Farrell kriegen keine neuen Folgen mehr: Apple räumt bei seinem Streamingdienst um. Einiges endet mit Cliffhanger.",
+      "url": "https://www.heise.de/news/Apple-TV-Diese-Shows-wurden-und-werden-eingestellt-11572271.html",
+      "image_title": "Poster von „Star City“"
+    },
+    {
+      "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
+      "teaser": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
+      "url": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html",
+      "image_title": "Das Logo der Firma, das aus einem stilisierten \"M\" und dem Text \"Megaspeed International\" besteht."
+    },
+    {
+      "title": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
+      "teaser": "Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.",
+      "url": "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html",
+      "image_title": "Competition,In,Advanced,Technology,Between,Us,And,China.,Semiconductor,Chips"
+    },
+    {
+      "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
+      "teaser": "E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "Contra E-Autos schnell Laden: Faszinierend, aber nur selten tatsächlich wichtig",
+      "teaser": "Rasantes Laden nimmt in vielen Debatten rund um den Antriebswandel eine zentrale Rolle ein. Dabei ist es nur selten wirklich nötig, kommentiert Martin Franz.",
+      "url": "https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html",
+      "image_title": "Xpeng X9 an einer 400 kW Ladesäule"
+    },
+    {
+      "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "NewsClaude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+      "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
+    },
+    {
+      "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    }
+  ]
+}

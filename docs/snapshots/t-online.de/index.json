@@ -1,0 +1,773 @@
+{
+  "timestamp": "2026-12-31T11:58:39+00:00",
+  "url": "https://www.t-online.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9276.f20452fe83e8b231.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5166.3d0413bdc92e4bcd.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4916.32c8db62ef134ead.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9894.64607115a99ceabb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7584.af48cfcd042b8b33.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9324.17b4fdd611e90a68.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Der russische Gashahn wird abgeklemmt",
+      "url": "https://www.t-online.de/finanzen/energie/id_101597826/gas-aus-russland-ab-2027-verboten-putins-tanker-schwimmen-ziellos-im-meer.html",
+      "image_url": "https://images.t-online.de/2026/12/h3xT1ujUhCwG/371x435:2789x1569/fit-in/1920x0/russia-vladivostok-september-2-2026-russia-s-president-vladimir-putin-l-and-his-adviser-nikolai-patrushev-inspect-the-under-construction-gas-tanker-pyotr-stolypin-for-novatek-s-arctic-lng-2-project-at-the-zvezda-star-shipyard-alexei-danichev-pool-tass-publicationxnotxinxrusxsui-96965534.jpg",
+      "image_title": "imago images 0865615781"
+    },
+    {
+      "title": "Bundesregierung lässt AfD mit Anfrage abblitzen",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598204/bundesregierung-lehnt-antwort-auf-afd-anfrage-ab.html",
+      "image_url": "https://images.t-online.de/2026/12/JR78SChQGfUX/414x35:2599x1462/fit-in/1920x0/die-afd-bundesvorsitzenden-tino-chrupalla-und-alice-weidel-rechts-die-bundesregierung-hat-eine-kleine-anfrage-der-afd-fraktion-abgewiesen.jpg",
+      "image_title": "Die AfD-Bundesvorsitzenden Tino Chrupalla und Alice Weidel (rechts): Die Bundesregierung hat eine kleine Anfrage der AfD-Fraktion abgewiesen."
+    },
+    {
+      "title": "Das Urteil der Deutschen ist eindeutig",
+      "url": "https://www.t-online.de/unterhaltung/tv/id_101580972/giovanni-versus-florian-zarrella-welcher-moderator-die-nase-vorn-hat.html",
+      "image_url": "https://images.t-online.de/2026/12/Rw00lb8oK3cG/0x0:1920x1080/fit-in/1920x0/giovanni-zarrella-und-florian-silbereisen-sie-bestimmen-das-schlagerprogramm-im-oeffentlich-rechtlichen-rundfunk.png",
+      "image_title": "Giovanni Zarrella und Florian Silbereisen: Sie bestimmen das Schlagerprogramm im öffentlich-rechtlichen Rundfunk."
+    },
+    {
+      "title": "Haben Sie Vorsätze fürs neue Jahr?",
+      "url": "https://debatte.t-online.de/debatte/leben/id_101597318/haben-sie-vorsaetze-fuers-neue-jahr-.html",
+      "image_url": "https://images.t-online.de/2026/12/oOuF-PvbA9yl/0x428:8192x4608/fit-in/1920x0/frohes-neues-jahr-2027-flatlay-mit-diagonalen-goldenen-ballonfoermigen-zahlen-leuchtenden-sternlichterketten-und-funkelnden-goldenen-christbaumkugeln-auf-einem-pastellblauen-hintergrund-festliche-feier-happy-new-year-2027-flatlay-with-diagonals-golden-balloon-shaped-numbers-shining-star-shaped-string-lights-and-sparkling-golden-christmas-tree-balls-at-a-pastel-blue-background-festive-celebration-1102843020.jpg",
+      "image_title": "imago images 0888550781"
+    },
+    {
+      "title": "Wie China den Diamanten entzaubert",
+      "url": "https://www.t-online.de/finanzen/ratgeber/leben/id_101594944/labordiamanten-aus-china-wie-eine-branche-unter-druck-geraet.html",
+      "image_url": "https://images.t-online.de/2026/12/MyWcNIvVzKgY/0x123:1536x864/fit-in/1536x0/image.png",
+      "image_title": "Rote Chartkerzen reflektieren sich in einem Diamant"
+    },
+    {
+      "title": "Ein Kater hält Großbritannien in Atem",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598052/kater-larry-wartet-andy-burnham-auf-seinen-tod-.html",
+      "image_url": "https://images.t-online.de/2026/12/1P0t0fCTwggE/0x75:800x450/fit-in/800x0/britischer-premier-andy-burnham-und-kater-larry.jpg",
+      "image_title": "Britischer Premier Andy Burnham und Kater Larry."
+    },
+    {
+      "title": "Passagierin stürzt von Kreuzfahrtschiff",
+      "url": "https://www.t-online.de/video/nachrichten/panorama/id_101597748/florida-frau-stuerzt-von-kreuzfahrtschiff-coral-princess-.html",
+      "image_url": "https://images.t-online.de/2026/12/TYcV-MAuyAMe/662x460:528x297/fit-in/528x0/image.png"
+    },
+    {
+      "title": "\"Das ist kein normaler Wintersturm mehr\"",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101597390/dwd-warnt-vor-unwetter-50-liter-regen-dann-bis-zu-60-zentimeter-schnee.html",
+      "image_url": "https://images.t-online.de/2026/01/h52h3W9JxVN8/0x209:4000x2250/fit-in/1920x0/wintereinbruch-in-hornberg-einsatzkraefte-sind-auf-der-landesstrasse-108-zwischen-hornberg-in-richtung-schramberg-im-einsatz-ein-auto-liegt-nach-einem-unfall-auf-der-seite-ein-wintereinbruch-hat-den-schwarzwald-fest-im-griff-schnee-und-glaette-sorgen-fuer-verkehrsprobleme-hornberg-baden-wuerttemberg-deutschland-hornberg-onset-of-winter-in-hornberg-emergency-services-are-deployed-on-the-state-road-108-between-hornberg-in-the-direction-of-schramberg-a-car-lies-on-its-side-after-an-accident-onset-of-winte.jpg",
+      "image_title": "imago images 0844590013"
+    },
+    {
+      "title": "\"Dann liege ich nachts im Bett und grüble\"",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101582858/saarstahl-chef-warnt-eu-wegen-co-politik-hier-arbeiten-13000-menschen-.html",
+      "image_url": "https://images.t-online.de/2026/09/gi6T90jfj3J3/8x0:2019x1346/fit-in/1920x0/im-saarland-werden-milliarden-fuer-den-umbau-der-stahlproduktion-investiert-archivbild.jpg",
+      "image_title": "Stahlunternehmen Dillinger Hütte"
+    },
+    {
+      "title": "Die Folgen sind fatal",
+      "url": "https://www.t-online.de/nachrichten/kolumne-christoph-schwennicke/id_101596100/-tagesschau-ueber-syrerin-wie-schlechter-journalismus-der-afd-nuetzt.html",
+      "image_url": "https://images.t-online.de/2026/08/mJ4T9hBGl-1D/512x184:1679x1119/fit-in/1679x0/susanne-daubner-im-tagesschau-studio-archivbild-die-nachrichtensendung-wird-seit-1952-aus-hamburg-gesendet.jpg",
+      "image_title": "Susanne Daubner im \"Tagesschau\"-Studio (Archivbild): Die Nachrichtensendung wird seit 1952 aus Hamburg gesendet."
+    },
+    {
+      "title": "Polizei findet zwei Tonnen Feuerwerkskörper bei 18-Jährigem",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101587706/silvester-2026-aktuell-feuerwerks-rakete-setzt-gymnasium-in-brand.html",
+      "image_url": "https://images.t-online.de/2026/12/pDJMQlQVEpND/0x0:2048x1365/fit-in/1920x0/silvester-feuerwerk-archivbild-auch-in-diesem-jahr-rechnen-polizei-und-feuerwehr-mit-der-einsatzreichsten-nacht-des-jahres.jpg",
+      "image_title": "Silvester-Feuerwerk (Archivbild): Auch in diesem Jahr rechnen Polizei und Feuerwehr mit der einsatzreichsten Nacht des Jahres."
+    },
+    {
+      "title": "Familie beerdigt Angehörigen – vor Weihnachten ruft er an",
+      "url": "https://www.t-online.de/nachrichten/panorama/buntes-kurioses/id_101598248/rumaenien-mann-wuenscht-frohe-feiertage-zwei-monate-nach-seiner-beerdigung.html",
+      "image_url": "https://images.t-online.de/2026/12/TEg-pg7tHuZh/0x0:6720x4480/fit-in/1920x0/ein-friedhof-in-rumaenien-symbolbild-der-mann-wurde-nach-orthodoxem-brauch-beigesetzt.jpg",
+      "image_title": "Ein Friedhof in Rumänien (Symbolbild): Der Mann wurde nach orthodoxem Brauch beigesetzt."
+    },
+    {
+      "title": "Torhüter starb beim Versuch, sein Baby zu retten",
+      "url": "https://www.t-online.de/sport/fussball/id_101598414/neue-details-nach-unglueck-torhueter-starb-beim-versuch-sein-baby-zu-retten.html",
+      "image_url": "https://images.t-online.de/2026/12/OoSABp-9PCoF/566x82:1482x988/fit-in/1482x0/das-schicksal-des-santos-keepers-diogenes-vinicius-da-silva-bewegt-brasiliens-fussball-archivbild.jpg",
+      "image_title": "Santos-Torwart nach Bootsunfall vermisst"
+    },
+    {
+      "title": "Europäischem Staat drohen Stromausfälle zum Jahreswechsel",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598420/ukraine-krieg-moldau-drohen-stromausfaelle-wegen-russischer-attacken.html",
+      "image_url": "https://images.t-online.de/2026/12/w2wmqXGqTyws/2145x956:4224x2816/fit-in/1920x0/stromausfall-in-der-ukrainischen-hauptstadt-kiew-russlands-angriffe-auf-die-energieinfrastruktur-bedrohen-nun-auch-die-nachbarlaender-der-ukraine.jpg",
+      "image_title": "Stromausfall in der ukrainischen Hauptstadt Kiew: Russlands Angriffe auf die Energieinfrastruktur bedrohen nun auch die Nachbarländer der Ukraine."
+    },
+    {
+      "title": "Unter 26 Silvestergästen: Nur zwei neue Namen bei Silbereisen",
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101598402/florian-silbereisen-die-gaeste-des-ard-silvester-schlagerbooom-irritieren.html",
+      "image_url": "https://images.t-online.de/2026/12/DJnOxV5N81j-/53x101:2023x1349/fit-in/1920x0/florian-silbereisen-zum-dritten-mal-moderiert-er-den-silvester-schlagerbooom.jpg",
+      "image_title": "Florian Silbereisen: Zum dritten Mal moderiert er den \"Silvester-Schlagerbooom\"."
+    },
+    {
+      "title": "Clint Eastwoods Sterbeurkunde offenbart kurioses Detail",
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101598386/clint-eastwood-sterbeurkunde-enthuellt-kurioses-detail.html",
+      "image_url": "https://images.t-online.de/2026/12/z915xjIhi-eB/664x46:1359x906/fit-in/1359x0/file-clint-eastwood-poses-for-a-portrait-monday-oct-11-2010-in-new-york-ap-photo-victoria-will-file.jpg",
+      "image_title": "People - Clint Eastwood"
+    },
+    {
+      "title": "\"Frühstücksfernsehen\"-Moderatoren nehmen unter Tränen Abschied",
+      "url": "https://www.t-online.de/unterhaltung/tv/id_101597980/-sat-1-fruehstuecksfernsehen-tv-moderatoren-nehmen-unter-traenen-abschied.html",
+      "image_url": "https://images.t-online.de/2026/12/Tj7MVdcpyvn1/340x176:1647x1098/fit-in/1647x0/marlene-lufen-sie-ist-teil-des-sat-1-fruehstuecksfernsehen-teams.jpg",
+      "image_title": "Marlene Lufen: Sie ist Teil des \"Sat.1 Frühstücksfernsehen\"-Teams."
+    },
+    {
+      "title": "Alkoholwende in Deutschland: Warum die Schere auseinandergeht",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101598168/dry-january-lohnt-sich-der-verzicht-auf-alkohol-wirklich-.html",
+      "image_url": "https://images.t-online.de/2026/12/HJ7lb57mZxp9/0x137:5345x3563/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0790448920"
+    },
+    {
+      "title": "Diese 20 Filme sollten Sie sich für das Kinojahr 2027 vormerken",
+      "url": "https://www.t-online.de/tv/unterhaltung/id_101586966/kino-vorschau-2027-diese-20-filme-sollten-sie-sich-vormerken.html",
+      "image_url": "https://images.t-online.de/2026/12/LWVAzBg20NKt/523x0:3051x1716/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0889624606"
+    },
+    {
+      "title": "So viel Promille hätte Butler James im wahren Leben",
+      "url": "https://www.t-online.de/gesundheit/krankheiten-symptome/alkohol/id_101597036/-dinner-for-one-so-viel-promille-haette-butler-james-im-wahren-leben.html",
+      "image_url": "https://images.t-online.de/2026/12/6l0exqgO42TJ/0x23:2048x1365/fit-in/1920x0/dinner-for-one-silvester-wie-immer-auch-im-ndr-fernsehen-archivbild.jpg",
+      "image_title": "\"Dinner for One\""
+    },
+    {
+      "title": "Wie Sie Ihre Haustiere an Silvester schützen",
+      "url": "https://www.t-online.de/leben/familie/haustiere-tiere/id_85013372/hund-und-katze-an-silvester-so-nehmen-sie-ihrem-haustier-die-angst.html",
+      "image_url": "https://images.t-online.de/2026/12/6OihCQcPbvrY/0x2:7941x5294/fit-in/1920x0/image.jpg",
+      "image_title": "1482780941"
+    },
+    {
+      "title": "Dieses Bundesland trinkt besonders viel",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101596070/alkohol-dieses-bundesland-trinkt-am-meisten.html",
+      "image_url": "https://images.t-online.de/2026/12/sk-1lXvmG0MN/0x290:5568x3132/fit-in/1920x0/mann-trinkt-einen-grossen-schluck-bier-aus-einem-masskrug-symbolbild-alkoholmissbrauch-ist-in-deutschland-weit-verbreitet.jpg",
+      "image_title": "Mann trinkt einen großen Schluck Bier aus einem Masskrug (Symbolbild): Alkoholmissbrauch ist in Deutschland weit verbreitet."
+    },
+    {
+      "title": "In diesem Jahr kommt eine Herausforderung hinzu",
+      "url": "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101597210/silvester-2026-2027-das-erwartet-die-polizei-durch-boeller-in-diesem-jahr.html",
+      "image_url": "https://images.t-online.de/2026/12/pDJMQlQVEpND/0x107:2048x1152/fit-in/1920x0/silvester-feuerwerk-archivbild-auch-in-diesem-jahr-rechnen-polizei-und-feuerwehr-mit-der-einsatzreichsten-nacht-des-jahres.jpg",
+      "image_title": "Silvester-Feuerwerk (Archivbild): Auch in diesem Jahr rechnen Polizei und Feuerwehr mit der einsatzreichsten Nacht des Jahres."
+    },
+    {
+      "title": "“Sie hatten größte Mühe, Rasputin umzubringen”",
+      "url": "https://www.t-online.de/nachrichten/panorama/wissen/geschichte/id_101521134/historiker-ueber-russland-hatten-groesste-muehe-rasputin-umzubringen-.html",
+      "image_url": "https://images.t-online.de/2026/12/zM3D9fDh-7o1/0x244:2500x1406/fit-in/1920x0/rasputin-der-historiker-antony-beevor-hat-untersucht-wie-der-wanderprediger-rasputin-zum-sturz-der-zaren-beitrug.jpg",
+      "image_title": "Rasputin: Der Historiker Antony Beevor hat untersucht, wie der Wanderprediger Rasputin zum Sturz der Zaren beitrug."
+    },
+    {
+      "title": "Das hat sich bitter gerächt",
+      "url": "https://www.t-online.de/nachrichten/deutschland/aussenpolitik/id_101590514/trump-putin-und-die-ukraine-eine-niederlage-war-fuer-deutschland-bitter.html",
+      "image_url": "https://images.t-online.de/2026/05/7JAszAOhLwVm/0x0:1920x1080/fit-in/1920x0/merz-und-wadephul-die-bundesregierung-zielt-auf-eine-konstante-linie-in-der-deutschen-aussenpolitik.png",
+      "image_title": "Merz und Wadephul: Die Bundesregierung zielt auf eine konstante Linie in der deutschen Außenpolitik."
+    },
+    {
+      "title": "Das Netz macht alle zu Idioten",
+      "url": "https://www.t-online.de/digital/kolumne-nicole-diekmann/id_101562098/jahresausblick-2027-was-in-sozialen-netzwerken-passieren-wird.html",
+      "image_url": "https://images.t-online.de/2026/12/Qb0LcIJUqKyS/0x313:6000x3375/fit-in/1920x0/09-092026-philipp-amthor-cdu-politiker-portraet-im-bundeskanzleramt-in-berlin-staatsminister-fuer-bund-laender-beziehungen-in-einem-strandkorb-aus-mecklenburg-vorpommern-auf-dem-balkon-seines-buero-berlin-deutschland-germany-september-9-2026-philipp-amthor-cdu-politician-portrait-at-the-federal-chancellery-in-berlin-minister-of-state-for-federal-state-relations-sitting-in-a-beach-chair-from-mecklenburg-western-pomerania-on-the-balcony-of-his-office-berlin-germany.jpg",
+      "image_title": "imago images 0866585069"
+    },
+    {
+      "title": "Trump stellt Putin vor eine heikle Wahl",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595856/us-angriff-auf-kuba-wladimir-putin-steht-vor-einem-dilemma.html",
+      "image_url": "https://images.t-online.de/2025/08/imQyGDkeHxxN/30x204:2013x1132/fit-in/1920x0/image.jpg",
+      "image_title": "UKRAINE-CRISIS/SUMMIT"
+    },
+    {
+      "title": "TV-Moderatorin bedauert Sperre von DFB-Star",
+      "url": "https://www.t-online.de/sport/fussball/frauenfussball/id_101575762/tv-moderatorin-eleni-frommann-fuehlt-mit-dfb-profi-laura-freigang.html",
+      "image_url": "https://images.t-online.de/2026/12/cmi63g1n7VyO/293x552:2624x1476/fit-in/1920x0/fiba-women-s-basketball-world-cup-2026-usa-vs-tschechien-07-092026-eleni-frommann-content-creatorin-basketball-fiba-women-s-basketball-world-cup-2026-gruppenphase-gruppe-d-3-spieltag-usa-vs-tschechien-am-07-092026-in-der-uber-arena-berlin-2026-fiba-women-s-basketball-world-cup-usa-vs-czech-republic-september-7-2026-eleni-frommann-content-creator-basketball-fiba-women-s-basketball-world-cup-2026-group-stage-group-d-matchday-3-usa-vs-czech-republic-on-september-7-2026-at-the-ub.jpg",
+      "image_title": "imago images 1082562394"
+    },
+    {
+      "title": "\"Für die Interessen der USA war es verheerend\"",
+      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101521236/gefahr-durch-ki-und-donald-trump-verheerend-fuer-die-interessen-der-usa-.html",
+      "image_url": "https://images.t-online.de/2026/12/uSaGKaFDBssW/134x95:2010x1131/fit-in/1920x0/donald-trump-mit-jensen-huang-die-philosophin-dorothea-winter-warnt-vor-der-gefahr-fuer-die-demokratie-durch-die-ki.jpg",
+      "image_title": "Donald Trump mit Jensen Huang: Die Philosophin Dorothea Winter warnt vor der Gefahr für die Demokratie durch die KI."
+    },
+    {
+      "title": "\"Das wird sich als krasse Fehleinschätzung erweisen\"",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101593984/ischinger-dieses-ziel-verfolgt-putin-mit-seinen-schattenkriegen.html",
+      "image_url": "https://images.t-online.de/2026/12/v8QFPLN5wk1K/0x4:1880x1057/fit-in/1880x0/wladimir-putin-der-kremlchef-lehnt-eine-ausweitung-der-waffenruhe-im-ukraine-krieg-ab.jpg",
+      "image_title": "Wladimir Putin: Der Kremlchef lehnt eine Ausweitung der Waffenruhe im Ukraine-Krieg ab."
+    },
+    {
+      "title": "Was erlaubt sich dieser Kanzler?",
+      "url": "https://www.t-online.de/nachrichten/kolumne-uwe-vorkoetter/id_101594622/afd-verbot-merz-sagt-nein-und-hat-dafuer-gute-argumente.html",
+      "image_url": "https://images.t-online.de/2026/12/rwN1kb7GifBs/0x107:2048x1152/fit-in/1920x0/wegen-seiner-ablehnung-einer-bund-laender-arbeitsgruppe-gab-es-gegenwind-fuer-den-kanzler-archivbild.jpg",
+      "image_title": "Friedrich Merz"
+    },
+    {
+      "title": "Lateinamerikaner erobern wohl drei Dörfer für die Ukraine zurück",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-internationale-freiwillige-erobern-wohl-drei-doerfer.html",
+      "image_url": "https://images.t-online.de/authors/2024/09/l7ALZ9aFCRuw/733x129:1814x1814/fit-in/1814x0/jakob-hartung-redakteur-fuer-politik-und-wirtschaft.jpg",
+      "image_title": "Jakob Hartung: Redakteur für Politik und Wirtschaft"
+    },
+    {
+      "title": "SPD-Politiker – \"Frau Reiche schützt die Ticket-Mafia\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598070/spd-politiker-frau-reiche-schuetzt-die-ticket-mafia-.html",
+      "image_url": "https://images.t-online.de/2026/12/uigrOd7rDsTx/6x0:5895x3930/fit-in/1920x0/bundeswirtschaftsministerin-katherina-reiche-sie-wird-von-der-spd-kritisiert-archivbild.jpg",
+      "image_title": "Bundeswirtschaftsministerin Katherina Reiche: Sie wird von der SPD kritisiert. (Archivbild)"
+    },
+    {
+      "title": "SPD-Politiker treten aus – \"Entbehrt nicht einer gewissen Komik\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598150/sachsen-anhalt-vier-spd-politiker-treten-aus-.html",
+      "image_url": "https://images.t-online.de/2026/12/KIdne72XovN4/0x33:800x533/fit-in/800x0/markus-bauer-ehemals-spd-landrat-vom-salzlandkreis-in-einer-landespressekonferenz-archivbild.jpg",
+      "image_title": "Markus Bauer (ehemals SPD), Landrat vom Salzlandkreis, in einer Landespressekonferenz. (Archivbild)"
+    },
+    {
+      "title": "\"Tagesschau\"-Aus nach 25 Jahren: Susanne Holst hört auf",
+      "url": "https://www.t-online.de/unterhaltung/tv/id_101598000/-tagesschau-bekannte-sprecherin-hoert-nach-25-jahren-auf.html",
+      "image_url": "https://images.t-online.de/2026/12/pamI49bkobkc/946x168:1525x1017/fit-in/1525x0/susanne-holst-sie-moderierte-25-jahre-lang-die-tagesschau.jpg",
+      "image_title": "Susanne Holst: Sie moderierte 25 Jahre lang die \"Tagesschau\"."
+    },
+    {
+      "title": "\"Marlboro Man\" Peter Walker ist tot",
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101598148/-marlboro-man-peter-walker-ist-tot.html",
+      "image_url": "https://images.t-online.de/2026/12/AikYPDkq92QA/0x313:2800x1867/fit-in/1920x0/february-2015-berlin-a-large-scale-cowboy-figure-of-the-marlboro-man-as-an-advertisement-for-the-brand-marlboro-berlin.jpg",
+      "image_title": "imago455214783"
+    },
+    {
+      "title": "So hat man Günther Jauch noch nie gesehen",
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101598046/so-hat-man-guenther-jauch-noch-nie-gesehen.html",
+      "image_url": "https://images.t-online.de/2026/12/46vmwaos6u3V/1922x130:3237x2158/fit-in/1920x0/guenther-jauch-er-tritt-im-tv-meist-in-anzug-und-krawatte-auf.jpg",
+      "image_title": "Günther Jauch: Er tritt im TV meist in Anzug und Krawatte auf."
+    },
+    {
+      "title": "Minderjährige bewerfen Polizisten mit Böllern und Eiern",
+      "url": "https://bremen.t-online.de/region/bremen/id_101598412/bremen-osterholz-polizisten-mit-boellern-raketen-und-eiern-angegriffen.html",
+      "image_url": "https://images.t-online.de/2021/06/90353778v2/0x0:1920x1280/fit-in/1920x0/ein-zerbrochenes-ei-liegt-auf-dem-boden-symbolbild-in-moabit-kam-es-zu-mehreren-eierwuerfen-auf-einen-polizeiwagen.jpg",
+      "image_title": "Ein zerbrochenes Ei liegt auf dem Boden (Symbolbild): In Moabit kam es zu mehreren Eierwürfen auf einen Polizeiwagen."
+    },
+    {
+      "title": "So sehr leiden Münchens Tierheimtiere an Silvester",
+      "url": "https://muenchen.t-online.de/region/muenchen/id_101594972/erbrechen-medikamente-fuer-muenchens-tierheimtiere-ist-silvester-eine-qual.html",
+      "image_url": "https://images.t-online.de/2023/06/8xCnPapUQXPc/13x185:1861x1241/fit-in/1861x0/viele-hunde-haben-angst-vor-lauten-geraeuschen-das-kann-so-weit-gehen-dass-sie-planlos-fluechten.jpg",
+      "image_title": "Ein Hund liegt auf einem Sofa."
+    },
+    {
+      "title": "Böllerverbot in ganz Köln? Ihre Meinung ist gefragt",
+      "url": "https://koeln.t-online.de/region/koeln/id_101594684/silvester-boellerverbot-in-ganz-koeln-was-denken-sie-.html",
+      "image_url": "https://images.t-online.de/2026/12/iomAaYowIfsO/1126x0:3580x2387/fit-in/1920x0/der-jahreswechsel-in-koeln-symbolfoto-alljaehrlich-wird-er-am-rhein-mit-tausenden-raketen-und-boellern-begruesst.jpg",
+      "image_title": "Der Jahreswechsel in Köln (Symbolfoto): Alljährlich wird er am Rhein mit tausenden Raketen und Böllern begrüßt."
+    },
+    {
+      "title": "Erneut Schüsse auf einen Mann in Dresden – Täter flüchtig",
+      "url": "https://dresden.t-online.de/region/dresden/id_101598236/dresden-blasewitz-mann-schiesst-auf-22-jaehrigen-taeter-auf-der-flucht.html",
+      "image_url": "https://images.t-online.de/2026/12/8aWqRXrHQ-em/0x33:800x533/fit-in/800x0/ein-pkw-steht-am-strassenrand-in-einem-von-der-polizei-abgesperrten-bereich-am-kaethe-kollwitz-ufer-bei-der-auseinandersetzung-wurde-ein-mensch-verletzt.jpg",
+      "image_title": "Ein Pkw steht am Straßenrand in einem von der Polizei abgesperrten Bereich am Käthe-Kollwitz-Ufer: Bei der Auseinandersetzung wurde ein Mensch verletzt."
+    },
+    {
+      "title": "Alkohol bei Erkältung – riskant oder hilfreich?",
+      "url": "https://www.t-online.de/gesundheit/krankheiten-symptome/erkaeltungskrankheiten/id_100296150/alkohol-bei-erkaeltung-riskant-oder-heilsam-.html",
+      "image_url": "https://images.t-online.de/2023/12/k69Y8Z5nwKaZ/0x0:4000x2667/fit-in/1920x0/alkohol-ist-bei-einer-erkaeltung-keine-gute-idee.jpg",
+      "image_title": "Eine Frau sitzt auf dem Sofa und trinkt ein Glas Wein."
+    },
+    {
+      "title": "Wann es sinnvoll ist, auf Weizenmehl zu verzichten",
+      "url": "https://www.t-online.de/gesundheit/krankheiten-symptome/darmgesundheit/id_92336096/gluten-wer-auf-weizenmehl-verzichten-sollte-und-warum.html",
+      "image_url": "https://images.t-online.de/2026/12/g7ieGKnzcaBc/1507x0:4409x2939/fit-in/1920x0/brotkauf-symbolbild-wer-sich-fuer-ein-beschwerdefreies-leben-weizen-oder-glutenfrei-ernaehren-muss-sollte-beim-einkaufen-immer-die-zutaten-pruefen.jpg",
+      "image_title": "Eine Frau liest die Packungsaufschrift eines Brotes."
+    },
+    {
+      "title": "Wie Sie sich Namen ganz einfach merken",
+      "url": "https://www.t-online.de/gesundheit/krankheiten-symptome/konzentrationsstoerungen/id_90872770/namen-vergessen-so-passiert-es-nicht-wieder-einfache-tricks-zum-merken.html",
+      "image_url": "https://images.t-online.de/2021/09/90872842v3/150x100:1620x1080/fit-in/1620x0/small-talk-wenn-einem-der-name-des-gegenuebers-entfaellt-ist-das-aergerlich.jpg",
+      "image_title": "Small Talk: Wenn einem der Name des Gegenübers entfällt, ist das ärgerlich."
+    },
+    {
+      "title": "Das Risiko zeigt sich erst mit der Zeit",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101596344/cholesterinsenker-im-alter-absetzen-auf-lange-sicht-wachsen-die-risiken.html",
+      "image_url": "https://images.t-online.de/2026/12/U4HLWnWz0BEM/850x0:7500x5000/fit-in/1920x0/cholesterin-verstopfst-ein-blutgefaess-symbolbild-statine-senken-den-cholesterinspiegel-und-sollen-vor-herzinfarkten-und-schlaganfaellen-schuetzen.jpg",
+      "image_title": "Cholesterin verstopfst ein Blutgefäß (Symbolbild): Statine senken den Cholesterinspiegel und sollen vor Herzinfarkten und Schlaganfällen schützen."
+    },
+    {
+      "title": "Mehr Fußball bei t-online",
+      "url": "https://www.t-online.de/sport/ergebnisse-tabelle/fussball/bundesliga/ergebnisse/sdc_fmdo-22/bundesliga-aktueller-spieltag.html"
+    },
+    {
+      "title": "Bayerns Liebling, der nie auf dem Platz steht",
+      "url": "https://www.t-online.de/sport/fussball/id_101583082/rodyse-munienge-so-wichtig-ist-kompanys-schattenmann-beim-fc-bayern.html",
+      "image_url": "https://images.t-online.de/authors/2022/08/EM1DACjCoKNv/284x0:1701x1701/fit-in/1701x0/image.jpg"
+    },
+    {
+      "title": "Nach heftigem Sturz: Skisprung-Ass muss Tournee beenden",
+      "url": "https://www.t-online.de/sport/wintersport/skispringen/id_101597978/isak-andreas-langmo-muss-vierschanzentournee-nach-sturz-beenden.html",
+      "image_url": "https://images.t-online.de/2026/12/1Z1kTyR3nNlR/426x439:1389x926/fit-in/1389x0/isak-andreas-langmo-der-norweger-stuerzte-bereits-im-training.jpg",
+      "image_title": "Isak Andreas Langmo: Der Norweger stürzte bereits im Training."
+    },
+    {
+      "title": "Bundesliga-Star wird zum ersten Mal Vater",
+      "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101598222/bundesliga-christoph-baumgartner-von-rb-leipzig-wird-papa.html",
+      "image_url": "https://images.t-online.de/2026/11/pd72CsM5Rr7t/490x98:984x656/fit-in/984x0/christoph-baumgartner-l-glaubt-trotz-der-niederlage-gegen-man-city-ans-weiterkommen-in-der-koenigsklasse.jpg",
+      "image_title": "RB Leipzig - Manchester City"
+    },
+    {
+      "title": "Angriffe auf Infrastruktur – Das BKA jagt diese Russin",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101598086/hackergruppe-weiter-aktiv-bka-fahndet-nach-olga-evstratova.html",
+      "image_url": "https://images.t-online.de/2026/12/wxZgqMClndj6/0x42:423x282/fit-in/423x0/image.jpg",
+      "image_title": "Die Russin Olga Evstratova wird wegen Hackeraktivitäten gesucht."
+    },
+    {
+      "title": "Perfide Masche – Diebe bestehlen Ehepaar vor Supermarkt",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101598018/perfide-masche-reifenschlitzer-bestehlen-ehepaar-vor-supermarkt.html",
+      "image_url": "https://images.t-online.de/2026/12/B4D9vR6czaB9/0x33:800x533/fit-in/800x0/die-polizei-warnt-vor-einer-perfiden-masche-diebe-geben-sich-als-helfer-aus-symbolbild.jpg",
+      "image_title": "Die Polizei warnt vor einer perfiden Masche. Diebe geben sich als Helfer aus. (Symbolbild)"
+    },
+    {
+      "title": "Gefährliche Bakterien an der Eisbachwelle entdeckt",
+      "url": "https://www.t-online.de/nachrichten/panorama/id_101598014/gefaehrliche-bakterien-an-der-eisbachwelle-entdeckt.html",
+      "image_url": "https://images.t-online.de/2026/04/WXb1zfcqbzJm/0x0:4000x2667/fit-in/1920x0/surfer-am-muenchner-eisbach-archivbild-aufgrund-von-lebensgefahr-ist-die-eisbachwelle-derzeit-gesperrt.jpg",
+      "image_title": "Surfer am Münchner Eisbach (Archivbild): Aufgrund von Lebensgefahr ist die Eisbachwelle derzeit gesperrt."
+    },
+    {
+      "title": "Feuerwehr-Zoff – Gemeinderat schaltet sich ein",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101595896/feuerwehr-in-bad-teinach-nach-weihnachtsfeier-ausser-dienst-neue-details.html",
+      "image_url": "https://images.t-online.de/2026/12/RRowAEiCRkSx/0x317:1900x1267/fit-in/1900x0/die-abteilung-bad-teinach-archivbild-der-gesamte-trupp-ist-ausser-dienst-gestellt.jpg",
+      "image_title": "Die Abteilung Bad Teinach (Archivbild): Der gesamte Trupp ist außer Dienst gestellt."
+    },
+    {
+      "title": "Julia Klöckner: \"Das ist respektlos\"",
+      "url": "https://www.t-online.de/video/nachrichten/politik/id_101597530/julia-kloeckner-so-setzt-sie-sich-im-bundestag-durch.html",
+      "image_url": "https://s.tstat.net/s/paper/_next/static/media/loading-indicator-magenta.1f35d8de.svg",
+      "image_title": "Video lädt"
+    },
+    {
+      "title": "Neues Video zeigt Kuba-Angriff",
+      "url": "https://www.t-online.de/video/nachrichten/politik/id_101596448/us-luftschlag-auf-kuba-video-zeigt-flammen-im-hafen-von-havanna.html",
+      "image_url": "https://images.t-online.de/2026/12/653D4QhPTUXR/603x350:686x386/fit-in/686x0/image.png"
+    },
+    {
+      "title": "Böllerverkauf: Menschen stürmen Geschäfte",
+      "url": "https://www.t-online.de/video/nachrichten/panorama/id_101595926/feuerwerksverkauf-2026-kunden-stuermen-lidl-filialen.html",
+      "image_url": "https://images.t-online.de/2026/12/FpQGrJk7MAQe/510x184:869x489/fit-in/869x0/image.png"
+    },
+    {
+      "title": "Ukraine verursacht Millionenschaden",
+      "url": "https://www.t-online.de/video/nachrichten/politik/id_101595422/russische-hightech-waffen-ukraine-enthuellt-zerstoerte-ziele.html",
+      "image_url": "https://images.t-online.de/2026/12/0MVryWioTakT/550x170:1207x679/fit-in/1207x0/image.png"
+    },
+    {
+      "title": "Anwohner filmen US-Schläge",
+      "url": "https://www.t-online.de/video/nachrichten/politik/id_101594434/kuba-usa-greifen-militaerziele-an-erste-videos-kursieren.html",
+      "image_url": "https://images.t-online.de/2026/12/06BBkouEKSks/489x397:938x528/fit-in/938x0/image.png"
+    },
+    {
+      "title": "Carmen Geiss zeigt sich in Luxussauna",
+      "url": "https://www.t-online.de/tv/unterhaltung/id_101594818/carmen-geiss-zeigt-sich-im-handtuch-in-ihrer-luxussauna.html",
+      "image_url": "https://images.t-online.de/2026/12/OzJFv7GPLLOC/628x166:808x454/fit-in/808x0/image.png"
+    },
+    {
+      "title": "Mutmaßliche Explosion auf der Krim",
+      "url": "https://www.t-online.de/video/nachrichten/politik/id_101595006/krim-mutmassliche-explosion-erschuettert-seehafen-in-jewpatorija.html",
+      "image_url": "https://images.t-online.de/2026/12/OGz3j0w4cGSO/603x231:714x402/fit-in/714x0/image.png"
+    },
+    {
+      "title": "Zug entgleist – Passagier filmt alles mit",
+      "url": "https://www.t-online.de/video/nachrichten/panorama/id_101593636/taiwan-passagier-filmt-zug-entgleisung.html",
+      "image_url": "https://images.t-online.de/2026/12/33mF4y4EDbrp/603x353:706x397/fit-in/706x0/image.jpg"
+    },
+    {
+      "title": "Dramatische Rettungsaktion am Matterhorn",
+      "url": "https://www.t-online.de/video/nachrichten/panorama/id_101593118/matterhorn-heikle-rettungsaktion-fuer-bergsteiger-auf-auf-3700-metern-hoehe.html",
+      "image_url": "https://images.t-online.de/2026/12/wGTmlBGk366W/610x461:706x397/fit-in/706x0/image.jpg"
+    },
+    {
+      "title": "Chaos am Düsseldorfer Flughafen",
+      "url": "https://www.t-online.de/video/nachrichten/panorama/id_101592868/chaos-am-duesseldorfer-flughafen.html",
+      "image_url": "https://images.t-online.de/2026/12/Ia-EHq6nNCe4/0x0:1920x1080/fit-in/1920x0/image.png"
+    },
+    {
+      "title": "Diese LED-Stehlampe taucht das Wohnzimmer in 16 Millionen Farben",
+      "url": "https://www.t-online.de/ratgeber/deals/technik-deals/id_101597606/smarte-stehlampe-govee-modell-mit-16-millionen-farben-im-angebot.html",
+      "image_url": "https://images.t-online.de/2026/12/61C1lUUHMFDl/0x0:1257x838/fit-in/1257x0/die-smarte-stehlampe-von-govee-kann-ihr-zuhause-optisch-deutlich-aufwerten.png",
+      "image_title": "Die smarte Stehlampe von Govee kann Ihr Zuhause optisch deutlich aufwerten."
+    },
+    {
+      "title": "Amazon reduziert Kochset von Tefal",
+      "url": "https://www.t-online.de/ratgeber/deals/kuechengeraete-deals/id_101487678/tefal-ingenio-amazon-senkt-preis-von-achtteiligem-kochset.html",
+      "image_url": "https://images.t-online.de/2026/10/ge4NsNlnZitQ/0x236:1500x1000/fit-in/1500x0/kochgeschirr-von-tefal-der-abnehmbare-griff-bietet-komfort-im-alltag.jpg",
+      "image_title": "Kochgeschirr von Tefal: Der abnehmbare Griff bietet Komfort im Alltag."
+    },
+    {
+      "title": "Tracker bei Amazon findet Schlüssel und Koffer wieder",
+      "url": "https://www.t-online.de/ratgeber/deals/technik-deals/id_101558036/ugreen-tracker-usb-c-tracker-fuer-ios-android-jetzt-guenstiger.html",
+      "image_url": "https://images.t-online.de/2026/12/FG5i1GSMZ4Vr/150x0:1620x1080/fit-in/1620x0/image.png",
+      "image_title": "Ugreen FineTrack Duo"
+    },
+    {
+      "title": "Frühstück, Wellness und Meerblick ab 39,50 Euro pro Person",
+      "url": "https://www.t-online.de/ratgeber/deals/reise-deals/id_101590140/ruegen-uebernachtung-mit-fruehstueck-und-wellness-ab-39-50-euro.html",
+      "image_url": "https://images.t-online.de/2026/12/AsdjZH6jvSOu/0x0:1024x683/fit-in/1024x0/image.jpg",
+      "image_title": "Auf Rügen wartet ein Wellness-Kurztrip mit Meerblick ab 39,50 Euro."
+    },
+    {
+      "title": "Platzwunder: Diese Trittleiter passt in jede Nische",
+      "url": "https://www.t-online.de/ratgeber/deals/haushalts-deals/id_101590584/trittleiter-traegt-bis-zu-150-kilo-amazon-bietet-sie-guenstig-an.html",
+      "image_url": "https://images.t-online.de/2026/12/vLmVEFRFc-9r/420x0:1080x1080/fit-in/1080x0/image.png",
+      "image_title": "Ondis24 Klapptritt Hugo Trittleiter"
+    },
+    {
+      "title": "DAX Top Aktien heute",
+      "url": "https://www.t-online.de/finanzen/boerse/indizes/dax/de0008469008/"
+    },
+    {
+      "title": "Das ändert sich 2027 für Minijobber",
+      "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101542068/minijob-aenderung-2027-das-aendert-sich-fuer-millionen-arbeitnehmer.html",
+      "image_url": "https://images.t-online.de/2026/10/KjMLeG43jdvH/0x0:6192x4128/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0868531208"
+    },
+    {
+      "title": "Diese Krankenkassen werden 2027 teurer",
+      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-diese-krankenkassen-erhoehen-die-beitraege.html",
+      "image_url": "https://images.t-online.de/2026/12/L8b8P6mGY6Fn/0x0:4252x2835/fit-in/1920x0/gesundheitskarte-einer-krankenkasse-zahlreiche-kassen-heben-zum-jahreswechsel-ihre-zusatzbeitraege-an-bei-anderen-kassen-sinken-sie-derweil.jpg",
+      "image_title": "Gesundheitskarte einer Krankenkasse: Zahlreiche Kassen heben zum Jahreswechsel ihre Zusatzbeiträge an, bei anderen Kassen sinken sie derweil."
+    },
+    {
+      "title": "Zwei Stromlieferanten stellen plötzlich den Betrieb ein",
+      "url": "https://www.t-online.de/finanzen/energie/id_101597924/stromanbieter-stellen-silvester-den-betrieb-ein-200000-kunden-betroffen.html",
+      "image_url": "https://images.t-online.de/2026/11/i87iiwW10yFS/0x0:5472x3648/fit-in/1920x0/eine-steckdosenleiste-vor-der-steckdosenleiste-befinden-sich-8-euro-symbolbild-strom-am-18-112026-in-siegen-deutschland-a-power-strip-in-front-of-the-power-strip-are-8-euro-symbols-stock-photo-of-electricity-on-november-18-2026-in-siegen-germany.jpg",
+      "image_title": "imago images 0885069688"
+    },
+    {
+      "title": "Raclette Einkaufsliste: Zutaten im Überblick",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/essen/id_100096362/raclette-einkaufsliste-die-besten-und-leckersten-zutaten-fuer-silvester-.html",
+      "image_url": "https://images.t-online.de/2022/12/KM5zDVONcRkN/0x0:2121x1414/fit-in/1920x0/image.jpg",
+      "image_title": "1144656013"
+    },
+    {
+      "title": "So lange haben Aldi, Edeka, Lidl und Co. an Silvester geöffnet",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/einkaufen/id_100309656/oeffnungszeiten-silvester-2026-so-lange-haben-rewe-edeka-und-co-geoeffnet.html",
+      "image_url": "https://images.t-online.de/2023/12/6grUSetXvufP/2x0:2118x1412/fit-in/1920x0/supermarkt-wer-fuer-silvester-noch-lebensmittel-und-getraenke-braucht-sollte-mit-seinem-einkauf-nicht-zu-lange-warten.jpg",
+      "image_title": "Supermarkt: Wer für Silvester noch Lebensmittel und Getränke braucht, sollte mit seinem Einkauf nicht zu lange warten."
+    },
+    {
+      "title": "Dürfen Sie an Silvester eine Schreckschusswaffe abfeuern?",
+      "url": "https://www.t-online.de/leben/familie/feiertage/id_100305614/silvester-schreckschusspistole-abfeuern-verboten-oder-erlaubt-.html",
+      "image_url": "https://images.t-online.de/2023/11/q7KueaCeu5xz/0x0:4000x2667/fit-in/1920x0/ein-mann-haelt-eine-pistole-in-der-hand-symbolbild-bei-den-gefundenen-waffen-handelt-es-sich-um-softair-und-schreckschusswaffen.jpg",
+      "image_title": "Ein Mann hält eine Pistole in der Hand (Symbolbild): Bei den gefundenen Waffen handelt es sich um Softair- und Schreckschusswaffen."
+    },
+    {
+      "title": "Schlagersängerin kaum wiederzuerkennen",
+      "url": "https://www.familie.de/familienleben/vom-esc-bis-zur-letzten-buehne-2026-michelles-30-jaehrige-karriere-in-12-bildern--01KYSD5PSPP4J3XRNCGM74CPME#pid-01KYSD5PSPP4J3XRNCGM74CPME",
+      "image_url": "https://images.t-online.de/2026/12/mtcErQHAOoyU/0x0:3504x2336/fit-in/1920x0/image.jpg",
+      "image_title": "Sängerin Michelle während der ARD Fernsehshow Das Adventsfest der 100.000 Lichter am 02.12.2023 in Suhl."
+    },
+    {
+      "title": "Junge Frau warnt vor Trend: \"Gefährlich\"",
+      "url": "https://www.watson.de/leben/gesundheit-psyche/307844698-fuer-die-meisten-nutzlos-fuer-manche-sogar-gefaehrlich-der-fragwuerdige-hype-um-den-dry-january",
+      "image_url": "https://images.t-online.de/2026/12/LbKy2m6jlnyg/468x0:5064x3376/fit-in/1920x0/image.jpg",
+      "image_title": "watson"
+    },
+    {
+      "title": "Amazon-Kunde erlebt böse Überraschung",
+      "url": "https://www.giga.de/tech/ein-amazon-kunde-filmt-das-auspacken-seines-macbooks-und-erlebt-eine-boese-ueberraschung--01K1JHVC8H4ACHS0BS5J4PHZBY",
+      "image_url": "https://images.t-online.de/2026/12/X7Uafjh3G6jC/150x0:1620x1080/fit-in/1620x0/image.jpg",
+      "image_title": "Ein Paket von Amazon auf dem Schoß wird mit den Händen geöffnet."
+    },
+    {
+      "title": "Das passiert, wenn Sie Bettwäsche nur bei 30 Grad waschen",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_100485650/bettwaesche-besser-nicht-nur-bei-30-grad-waschen-das-kann-passieren.html",
+      "image_url": "https://images.t-online.de/authors/2024/08/ile5JG45dqB9/667x0:2667x2667/fit-in/1920x0/image.jpg",
+      "image_title": "T-Online"
+    },
+    {
+      "title": "Gelbe Tonne kommt – das müssen Sie jetzt wissen",
+      "url": "https://www.t-online.de/heim-garten/wohnen/id_101499494/muell-anderung-2027-fuer-diese-haushalte-verschwindet-der-gelbe-sack.html",
+      "image_url": "https://images.t-online.de/2026/10/0AUTAz1CcdEV/0x0:5684x3789/fit-in/1920x0/ueberfuellte-gelbe-tonne-am-strassenrand-in-berlin-02-092026-berlin-deutschland-overflowing-yellow-trash-can-on-the-side-of-the-road-in-berlin-september-2-2026-berlin-germany-copyright-xflorianxgaertnerx.jpg",
+      "image_title": "imago images 0865734979"
+    },
+    {
+      "title": "Darf man an Silvester oder Neujahr staubsaugen?",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_101578456/darf-man-an-silvester-oder-neujahr-staubsaugen-.html",
+      "image_url": "https://images.t-online.de/2026/12/nol1Au2YJVoJ/0x0:2121x1414/fit-in/1920x0/image.jpg",
+      "image_title": "Saubermachen nach Silvester"
+    },
+    {
+      "title": "Wer haftet, wenn das Auto brennt?",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_84997430/silvester-feuerwerk-zahlt-die-versicherung-wenn-das-auto-brennt-.html",
+      "image_url": "https://images.t-online.de/2021/05/84997432v2/50x0:540x360/fit-in/540x0/silvester-in-der-innenstadt-funkenflug-und-boellerreste-koennen-spuren-hinterlassen-am-sichersten-steht-das-fahrzeug-in-der-silvesternacht-deshalb-in-einer-garage-oder-unter-baeumen.jpg",
+      "image_title": "Silvester in der Innenstadt: Funkenflug und Böllerreste können Spuren hinterlassen. Am sichersten steht das Fahrzeug in der Silvesternacht deshalb in einer Garage oder unter Bäumen."
+    },
+    {
+      "title": "Deutschlandticket wird teurer: Für wen es sich trotzdem noch lohnt",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101598138/deutschlandticket-preis-2027-so-teuer-wird-das-ticket-im-naechsten-jahr.html",
+      "image_url": "https://images.t-online.de/2026/12/Lfxodvb6l0A2/0x19:2048x1365/fit-in/1920x0/das-deutschlandticket-kostet-vom-1-januar-an-rund-6-prozent-mehr-archivbild.jpg",
+      "image_title": "Deutschlandticket"
+    },
+    {
+      "title": "Silvester- und Neujahrsgrüße auf WhatsApp",
+      "url": "https://www.t-online.de/digital/aktuelles/id_100305764/neujahrsgruesse-fuer-whatsapp-witzige-silvester-sprueche-zum-weiterschicken.html",
+      "image_url": "https://images.t-online.de/authors/2025/08/r2oov6JnTyUc/19x0:2667x2667/fit-in/1920x0/image.jpg"
+    },
+    {
+      "title": "Eigene Webseite erstellen: So klappt es auch ohne Vorkenntnisse",
+      "url": "https://www.t-online.de/digital/internet/id_101596374/eigene-webseite-erstellen-in-7-schritten-schnell-zur-fertigen-homepage.html",
+      "image_url": "https://images.t-online.de/2026/12/P2sM12hdg0YC/268x159:1197x798/fit-in/1197x0/das-haben-schon-ganz-andere-geschafft-der-weg-zur-eigenen-webseite-beginnt-mit-der-auswahl-einer-passenden-adresse-und-endet-mit-der-veroeffentlichung-zu-dpa-homepage-ohne-vorkenntnisse-so-geht-s-in-7-schritten.jpg",
+      "image_title": "Ein Mann arbeitet am Laptop"
+    },
+    {
+      "title": "Analysten erwarten steigende Kurse – doch deren Bilanz ist ernüchternd",
+      "url": "https://www.t-online.de/finanzen/die-anleger/id_101594858/boersenjahr-2027-so-oft-lagen-finanzprognosen-schon-daneben.html",
+      "image_url": "https://images.t-online.de/authors/2022/08/dGdpG7eEAEXC/122x0:683x683/fit-in/683x0/image.jpg"
+    },
+    {
+      "title": "Feiert Gold 2027 jetzt ein Comeback?",
+      "url": "https://www.t-online.de/finanzen/boersen-news/id_101588938/goldpreis-nach-dem-absturz-was-anleger-fuer-2027-wissen-muessen.html",
+      "image_url": "https://images.t-online.de/2026/12/FV9c-bzGTapq/0x0:4200x2800/fit-in/1920x0/shanghai-china-december-20-a-gold-bracelet-is-displayed-at-a-jewelry-store-as-customer-traffic-and-sales-volume-increase-amid-fluctuating-gold-prices-and-year-end-asset-allocation-adjustments-on-december-20-2026-in-shanghai-china-publicationxnotxinxchn-copyright-xvcgx-111690774966.jpg",
+      "image_title": "imago images 0890295347"
+    },
+    {
+      "title": "Deutsche Sparer in der besten aller Welten",
+      "url": "https://www.t-online.de/finanzen/die-anleger/id_101584786/beratungsangebote-fuer-sparer-diesen-service-sollten-anleger-kennen.html",
+      "image_url": "https://images.t-online.de/2026/10/xtMVOSQVRV55/138x0:1773x1182/fit-in/1773x0/fuer-den-einstieg-ein-sparbuch-kann-kindern-helfen-den-umgang-mit-geld-zu-lernen-die-verzinsung-ist-jedoch-gering.jpg",
+      "image_title": "Ein Mädchen stapelt Münzen neben einem Sparschwein"
+    },
+    {
+      "title": "Quick Sudoku – können Sie die Uhr schlagen?",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_89006522/quick-sudoku-und-mehr-zahlenspiele-kostenlos-spielen-bei-t-online-de.html",
+      "image_url": "https://images.t-online.de/2022/10/vNwh8sVvg31U/102x0:675x450/fit-in/675x0/quick-sudoku-quelle-gamedistribution.png",
+      "image_title": "Quick Sudoku (Quelle: GameDistribution)"
+    },
+    {
+      "title": "Classic Mahjong - finden Sie die richtigen Paare",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_79253020/classic-mahjong-und-mehr-kostenlos-spielen-bei-t-online-de.html",
+      "image_url": "https://images.t-online.de/2022/10/yvKYJfWWdur0/48x0:312x208/fit-in/312x0/classic-mahjong-quelle-coolgames.jpg",
+      "image_title": "Classic Mahjong (Quelle: Coolgames)"
+    },
+    {
+      "title": "Bubble Shooter Witch Tower – jetzt wird es magisch",
+      "url": "https://www.t-online.de/spiele/online-spiele/id_100504774/bubble-shooter-witch-tower-kostenlos-spielen-bei-t-online-de.html",
+      "image_url": "https://images.t-online.de/2024/10/whDxUvR-2Q47/51x0:675x450/fit-in/675x0/image.jpg",
+      "image_title": "t-online - 1"
+    },
+    {
+      "title": "Besitzen Sie ein breites Allgemeinwissen?",
+      "url": "https://www.t-online.de/nachrichten/panorama/quiz/id_100677812/allgemeinwissens-quiz-eigenes-koennen-hier-kostenlos-testen.html",
+      "image_url": "https://images.t-online.de/2025/04/JuPurPNPQU8y/0x667:4000x2667/fit-in/1920x0/image.jpg",
+      "image_title": "1436096776"
+    },
+    {
+      "title": "Diese kniffligen Fragen testen Ihr Allgemeinwissen",
+      "url": "https://www.t-online.de/nachrichten/panorama/quiz/id_100653030/allgemeinwissen-quiz-20-knifflige-fragen-stellen-auf-die-probe.html",
+      "image_url": "https://images.t-online.de/2025/03/QMaE8fp08xiN/0x2:4000x2667/fit-in/1920x0/allgemeinwissen-quiz-koennen-sie-alle-fragen-richtig-beantworten.jpg",
+      "image_title": "1248425770"
+    },
+    {
+      "title": "Zehn Fragen, die Ihre Intelligenz verraten",
+      "url": "https://www.t-online.de/leben/quiz/id_85392310/iq-test-gratis-intelligenz-testen-mit-diesen-10-fragen.html",
+      "image_url": "https://images.t-online.de/2021/05/85393478v3/53x43:567x378/fit-in/567x0/quiz-10-fragen-die-ihre-intelligenz-verraten.jpg",
+      "image_title": "Junge steht vor Tafel"
+    },
+    {
+      "title": "Weichenstellung für das Schicksalsjahr",
+      "url": "https://www.t-online.de/nachrichten/tagesanbruch/id_101584258/deutschland-rechtsruck-reformen-schicksalsjahr-2027-was-kommt.html",
+      "image_url": "https://images.t-online.de/authors/2026/05/zvERc3j5ixbD/911x254:1011x1011/fit-in/1011x0/image.jpg"
+    },
+    {
+      "title": "AfD, SPD, CDU – die Politik gerät in Bewegung",
+      "url": "https://www.t-online.de/nachrichten/tagesanbruch/id_101561984/afd-spd-cdu-nicht-nur-schwesig-und-weidel-bringen-etwas-in-bewegung.html",
+      "image_url": "https://images.t-online.de/2026/12/VTcGnHwUhOmR/86x0:1044x696/fit-in/1044x0/kontrahentinnen-schwesig-weidel-wohin-steuert-die-deutsche-politik.jpg",
+      "image_title": "Kontrahentinnen Schwesig, Weidel: Wohin steuert die deutsche Politik?"
+    },
+    {
+      "title": "Hat linke Politik noch eine Chance?",
+      "url": "https://www.t-online.de/nachrichten/tagesanbruch/id_101539274/afd-bewegt-sich-deutschland-doch-nicht-so-klar-nach-rechts-.html",
+      "image_url": "https://images.t-online.de/2026/11/Yf8E0RJgTJXt/227x0:1528x1019/fit-in/1528x0/manuela-schwesig-leistet-den-amtseid-als-ministerpraesidentin.jpg",
+      "image_title": "Manuela Schwesig leistet den Amtseid als Ministerpräsidentin."
+    }
+  ]
+}

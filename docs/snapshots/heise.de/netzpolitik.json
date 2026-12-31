@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-12-31T11:58:49+00:00",
+  "url": "https://www.heise.de/newsticker/netzpolitik/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+      "teaser": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
+      "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html"
+    },
+    {
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "teaser": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html",
+      "image_title": "EU Kids Act vs. freies Internet"
+    },
+    {
+      "title": "Trump-Beiträge in EchtzeitRichter hält API-Zugang für wohl verfassungswidrig",
+      "teaser": "Man kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
+      "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html",
+      "image_title": "Ein Smartphone zeigt im App Store die Detailseite der App Truth Social."
+    },
+    {
+      "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
+      "teaser": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
+      "url": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html",
+      "image_title": "Eine Lupe vergrößert den Facebook-Schriftzug auf einem Bildschirm."
+    },
+    {
+      "title": "HintergrundDigitaler Euro: Was die EU-Einigung für Verbraucher ändert",
+      "url": "https://www.heise.de/hintergrund/Digitaler-Euro-Was-die-EU-Einigung-fuer-Verbraucher-aendert-11555775.html",
+      "image_title": "Digitaler Euro vs. Bargeld"
+    },
+    {
+      "title": "HintergrundHackbacks, KI-Analysen & Co.: Wie BND und Verfassungsschutz aufgerüstet werden",
+      "url": "https://www.heise.de/hintergrund/Hackbacks-KI-Analysen-Co-Wie-BND-und-Verfassungsschutz-aufgeruestet-werden-11545979.html",
+      "image_title": "Das Logo des Bundesamtes für Verfassungsschutz auf einer Fahne"
+    },
+    {
+      "title": "HintergrundAustauschbare Akkus per Gesetz: Was die Batterieverordnung 2027 bringt",
+      "url": "https://www.heise.de/hintergrund/Austauschbare-Akkus-per-Gesetz-Was-die-Batterieverordnung-2027-bringt-11441311.html"
+    },
+    {
+      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+      "teaser": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
+      "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html",
+      "image_title": "Kim Albrecht steht an einem Pult vor einer gemalten Wand."
+    },
+    {
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "teaser": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html",
+      "image_title": "Eine wellenförmige Oberfläche aus leuchtenden Punkten in den Landesfarben"
+    },
+    {
+      "title": "UpdateBMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "teaser": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
+      "image_title": "Ein Samsung Galaxy S23 Ultra in den Händen einer Person"
+    },
+    {
+      "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+      "teaser": "Eine Kampagne auf Instagram und Facebook sollte vor der Wahl in Italien die Beteiligung erhöhen. Im Hintergrund wurden jedoch Daten gesammelt.",
+      "url": "https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html",
+      "image_title": "Meta-Logo an der Fassade eines Firmengebäudes vor blauem Himmel."
+    },
+    {
+      "title": "Semsrott im Interview: Warum er trotz Angriffen aufs IFG nicht klein beigibt",
+      "teaser": "Arne Semsrott zieht auf dem 40C3 Bilanz zu den Angriffen aufs IFG und erklärt im Interview mit c’t, warum er weitermacht.",
+      "url": "https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html",
+      "image_title": "Gefahr für Informationsfreiheit, 40C3 Logo, Foto von Özgür Uludaǧ und Arne Semsrott"
+    },
+    {
+      "title": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?",
+      "teaser": "Wie können wir die Zukunft mit KI aktiv mitgestalten? Ein CCC-Workshop sammelt Ideen von Public AI bis zu Öffentlichkeitskampagnen.",
+      "url": "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html",
+      "image_title": "Bild einer leeren Bühne beim Congress. Viele bunt beleuchtete Logos mit \"40C3\" hängen darüber."
+    },
+    {
+      "title": "Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act",
+      "teaser": "CCC und Bürgerrechtler warnen vor Altersprüfungen und Zensur im Netz: Die Kampagne „Digital Curfew“ richtet sich gegen den EU Kids Act.",
+      "url": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html",
+      "image_title": "Eine Frau steht an einem Rednerpult vor einer Leinwand mit Text"
+    },
+    {
+      "title": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
+      "teaser": "Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.",
+      "url": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html",
+      "image_title": "We value your heartbeat: This street & its trusted third parties use sensing to improve experience."
+    },
+    {
+      "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+      "teaser": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
+      "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html",
+      "image_title": "Digitale ID abgezockt, Martin und Christopher"
+    },
+    {
+      "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
+      "teaser": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
+      "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
+      "image_title": "Franziska Görlitz auf dem 40C3 zum Überwachungsstaat"
+    },
+    {
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+      "teaser": "Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen. Auch beim Datenschutz hapere es.",
+      "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html",
+      "image_title": "Muse-Icon auf Handybildschirm in blau"
+    },
+    {
+      "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+      "teaser": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html",
+      "image_title": "Bunte Deko aus Monitoren mit 40C3 Logo"
+    },
+    {
+      "title": "Update40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
+      "teaser": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
+      "url": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html",
+      "image_title": "Vortragsfolie von Bianca Kastl auf dem 40C3 zur EUDI-Wallet"
+    },
+    {
+      "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+      "teaser": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
+      "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html",
+      "image_title": "Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3."
+    },
+    {
+      "title": "40C3: Datenschutz könnte unter den Omnibus geraten",
+      "teaser": "Der bekannte österreichische Datenschutzaktivist Max Schrems warnt beim Chaos Communication Congress vor heimlichem Aushöhlen der Datenschutzrechte.",
+      "url": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html",
+      "image_title": "Ein junger Mann mit kurzen Haaren und Hoodie steht hinter einem Rednerpult aus Karton."
+    },
+    {
+      "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "MeinungElektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    }
+  ]
+}

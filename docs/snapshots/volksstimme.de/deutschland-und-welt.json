@@ -1,0 +1,347 @@
+{
+  "timestamp": "2026-12-31T11:58:41+00:00",
+  "url": "https://www.volksstimme.de/deutschland-und-welt",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://data-11c63b1cbc.volksstimme.de/iomm/latest/bootstrap/loader.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://applets.ebxcdn.com/ebx.js",
+      "id": "ebx",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/scripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/adScripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.dl.volksstimme.de/bineosmgm/content/Bineos_2_0/bineos.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-erhohte-bereitschaft-in-israel-wegen-iran-spannungen-4382172",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/a6c0fd77-8f2c-430d-acfb-e6be8a572918.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der israelische Ministerpräsident Gadi Eisenkot versammelt das Sicherheitskabinett. (Archivbild)",
+      "topic": "Sicherheitskabinett einberufen"
+    },
+    {
+      "title": "Russland und Ukraine tauschen Gefangene aus",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/russland-und-ukraine-tauschen-gefangene-aus-4382053",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/78284465-0726-43f9-ac0a-11a2b2bd07e9.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
+      "image_title": "Die Ukraine und Russland haben jeweils noch einmal 350 Kriegsgefangene freigelassen und der Gegenseite übergeben. (Archivbild)",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-rassistischen-drohungen-roma-madchen-in-ungarn-getotet-4382156",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/92d6cc53-7423-4943-bc86-355504712d7a.jpeg?rect=0%2C99%2C2048%2C1152&width=100",
+      "image_title": "Ein Mann in Ungarn soll aus rassistischen Motiven ein neunjähriges Roma-Mädchen getötet haben",
+      "topic": "Minderheiten"
+    },
+    {
+      "title": "China protestiert gegen neues US-Autogesetz",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/china-protestiert-gegen-neues-us-autogesetz-4382124",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/dad66c16-9e7e-4876-8920-4ea8ebb05bb3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Ein neues US-Gesetz soll chinesische Autobauer für Jahre weitgehend vom amerikanischen Markt ausschließen. (Archivbild)",
+      "topic": "Handelsstreit"
+    },
+    {
+      "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/886b46f9-e860-407a-a25a-f209ca9fb31f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Britische Medien spekulieren darüber, ob Premier Andy Burnham das Ableben von Larry herbeisehnt. (Archivfoto)",
+      "topic": "Tiere im Regierungssitz"
+    },
+    {
+      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-4382058",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7c9e1034-f2ad-450b-b28c-6eab833ee187.jpeg?rect=0%2C126%2C2048%2C1152&width=100",
+      "image_title": "Das Deutschlandticket kostet vom 1. Januar an rund 6 Prozent mehr. (Archivbild)",
+      "topic": "Nahverkehr"
+    },
+    {
+      "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-andert-4382055",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7fb0c5f7-c852-40e3-91e8-38d38ef68a8a.jpeg?rect=0%2C93%2C2048%2C1152&width=100",
+      "image_title": "Es gibt 2027 Entlastungen, an anderen Stellen wird es aber auch teurer. (Symbolbild)",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/medikamente-zahnersatz-klinik-wo-es-2027-teurer-wird-4382052",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/52e84c9d-7317-41fc-b3cc-1052adb4a4a5.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
+      "image_title": "Für gesetzlich Krankenversicherte gibt es 2027 einige Änderungen. (Symbolbild)",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/tanken-fliegen-fuhrerschein-das-ist-2027-neu-im-verkehr-4382046",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/82412752-d5f7-49a0-8618-b3b5d741ce97.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ab Oktober gelten neue Rechte bei Flügen. (Archivbild)",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/auch-2027-wird-auf-dem-arbeitsmarkt-ein-schwieriges-jahr-4382033",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/f9a92973-2d73-4684-a498-1f7a33a70cb1.jpeg?rect=0%2C37%2C2048%2C1152&width=100",
+      "image_title": "BA-Chefin Andrea Nahles sieht für 2027 keine Trendwende auf dem seit Jahren darbenden Arbeitsmarkt (Archivbild).",
+      "topic": "Arbeitsmarkt"
+    },
+    {
+      "title": "Angriff auf Bus im Libanon - Israel: Waffenlieferung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/angriff-auf-bus-im-libanon-israel-waffenlieferung-4381823",
+      "topic": "Drohnenangriff nahe Tripoli"
+    },
+    {
+      "title": "Erste Hürden: Wie Siegmunds AfD-Regierung loslegt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/erste-hurden-wie-siegmunds-afd-regierung-loslegt-4372676",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "Umfrage: Große Mehrheit erwartet 2027 keine AfD-Trendwende",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/umfrage-grosse-mehrheit-erwartet-2027-keine-afd-trendwende-4381447",
+      "topic": "Vor Wahljahr 2027"
+    },
+    {
+      "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
+      "topic": "Tiere im Regierungssitz"
+    },
+    {
+      "title": "Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/merz-wirbt-fur-zuversicht-und-zutrauen-in-die-koalition-4382007",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3d29d64c-e0c6-4153-bf52-fb65ddf39d64.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Merz: „Seien wir geduldig, wenn die Demokratie Zeit braucht.“",
+      "topic": "Bundesregierung"
+    },
+    {
+      "title": "Bundesanwaltschaft ermittelt: Russland hinter Anschlagsplan?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/bundesanwaltschaft-ermittelt-russland-hinter-anschlagsplan-4381537",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ee007cc6-5ddf-44ed-a024-5a7dcde0abdc.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Ermittler gehen von Russland als Auftraggeber aus. (Archivbild)",
+      "topic": "Rüstungsfirma"
+    },
+    {
+      "title": "Was Karlsruhe zum Rechtsschutz in Asylverfahren sagt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/was-karlsruhe-zum-rechtsschutz-in-asylverfahren-sagt-4381423",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/b77bc0ed-89d0-4e80-a584-52667298fb4e.jpeg?rect=0%2C131%2C2048%2C1152&width=100",
+      "image_title": "Die Frauen blieben mehrere Monate in der Transitzone des Flughafens. (Symbolbild)",
+      "topic": "Bundesverfassungsgericht"
+    },
+    {
+      "title": "Berlin geht stärker auf Distanz zu US-Schlag gegen Kuba",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/berlin-geht-starker-auf-distanz-zu-us-schlag-gegen-kuba-4381657",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/716bd75b-e190-4022-a7e2-bc449d772837.jpeg?rect=0%2C132%2C2048%2C1152&width=100",
+      "image_title": "Die Bundesregierung sieht keine Hinweise, dass der US-Angriff auf Kuba völkerrechtskonform war. (Archivbild)",
+      "topic": "Internationales"
+    },
+    {
+      "title": "Asylverfahren im Flughafen - Karlsruhe gibt Klagen statt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/asylverfahren-im-flughafen-karlsruhe-gibt-klagen-statt-4381598",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c2f9960f-1d8d-4dc2-80fe-814ca1e132e9.jpeg?rect=0%2C108%2C2048%2C1152&width=100",
+      "image_title": "Die beiden Frauen waren im Sommer am Frankfurter Flughafen gelandet. (Symbolbild)",
+      "topic": "Bundesverfassungsgericht"
+    },
+    {
+      "title": "Umfrage: Große Mehrheit erwartet 2027 keine AfD-Trendwende",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/umfrage-grosse-mehrheit-erwartet-2027-keine-afd-trendwende-4381447",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/0483c4ac-749c-4472-a4f1-caa3044b3b9b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Im Frühjahr 2026 hatte die AfD die Union auf Platz eins der bundesweiten Umfragen abgelöst. (Symbolbild)",
+      "topic": "Vor Wahljahr 2027"
+    },
+    {
+      "title": "Was ist der Preis für stabile Krankenkassenbeiträge?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/was-ist-der-preis-fur-stabile-krankenkassenbeitrage-4381403",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/68751260-125d-4a12-9f41-faf37dea58b6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Krankenkassenbeiträge bleiben 2027 insgesamt stabil - aber es wird woanders teurer. (Archivbild)",
+      "topic": "Versorgung"
+    },
+    {
+      "title": "„Wirtschaftsweiser“ hält höhere Steuern für kaum vermeidbar",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/wirtschaftsweiser-halt-hohere-steuern-fur-kaum-vermeidbar-4381353",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/748f5cc4-2022-4e08-9bef-5af50ac1a0aa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Hält Steuererhöhungen für quasi unausweichlich: der Wirtschaftswissenschaftler Achim Truger. (Archivbild)",
+      "topic": "Deutschlands Finanzlage"
+    },
+    {
+      "title": "Geheime Kanzlerwahl? Differenzen zwischen Union und SPD",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd-4380813",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/b6f6d4a6-d2ca-4dc4-8c28-1fa1842d97ee.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die geheime Kanzlerwahl zählt zu den Errungenschaften der Demokratiegeschichte in Deutschland, sagt Unionsfraktionsvize Günter Krings. (Archivbild)",
+      "topic": "Bundestag"
+    },
+    {
+      "title": "Praxistest für das Sparpaket - werden Termine knapper?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/praxistest-fur-das-sparpaket-werden-termine-knapper-4380866",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/6b88b9e7-3e38-4893-8aea-135628707467.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Bekommen Patienten längere Wartezeiten auf Termine zu spüren? (Archivbild)",
+      "topic": "Versorgung"
+    },
+    {
+      "title": "Kuba: Es gibt keinen formellen Dialog mit Washington",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-es-gibt-keinen-formellen-dialog-mit-washington-4380484",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/6edbc91f-7be2-49f3-b7c1-460e489ce5b2.jpeg?rect=0%2C170%2C2048%2C1152&width=100",
+      "image_title": "Kuba hat den US-Militärschlag in Havanna scharf kritisiert. (Archivbild)",
+      "topic": "Vizeaußenminister"
+    },
+    {
+      "title": "Zweite von drei Feuerpausen im Ukraine-Krieg läuft",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/zweite-von-drei-feuerpausen-im-ukraine-krieg-lauft-4381363",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/78485f4f-4a2f-4142-aa4d-a702febd4dba.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Die Zeit der zweiten von drei angekündigten zeitlich begrenzten Waffenruhen im Ukraine-Krieg läuft. (Archivbild)",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Angriff auf Bus im Libanon - Israel: Waffenlieferung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/angriff-auf-bus-im-libanon-israel-waffenlieferung-4381823",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/16466c72-d59a-47ed-8ddd-e2cddaa976ae.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nach einem Augenzeugenbericht schlug zunächst eine Rakete auf der Straße ein, woraufhin der Bus anhielt. Eine zweite Rakete habe das Fahrzeug anschließend getroffen und in Brand gesetzt.",
+      "topic": "Drohnenangriff nahe Tripoli"
+    },
+    {
+      "title": "Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nato-rustet-sich-gegen-mogliche-russische-atomwaffen-im-all-4381364",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3a2ea350-7c2e-4586-8133-48bf3a916d2e.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
+      "image_title": "Was schießt Russland ins All? Westliche Geheimdienste halten den Start eines Satelliten mit einem Atomsprengkopf für möglich. (Archivbild)",
+      "topic": "Wettrüsten im Orbit"
+    },
+    {
+      "title": "Türkei: Russisches Flugabwehrsystem außer Landes gebracht",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/turkei-russisches-flugabwehrsystem-ausser-landes-gebracht-4381668",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/602ec4b1-ca75-4f3d-988c-8c153c3134ad.jpeg?rect=0%2C104%2C2048%2C1152&width=100",
+      "image_title": "Der türkische Präsident Recep Tayyip Erdogan. (Archivbild)",
+      "topic": "Rüstung"
+    },
+    {
+      "title": "Trump: USA führen nach Militärschlag Gespräche mit Kuba",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/trump-usa-fuhren-nach-militarschlag-gesprache-mit-kuba-4381340",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ecb5cf5a-c4d8-4e9a-8a06-2e81577e5425.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Kuba könnte nach Einschätzung von Trump einen Teil seiner Waffentechnologie aus dem Iran bezogen haben.",
+      "topic": "Konflikt in der Karibik"
+    },
+    {
+      "title": "Richter: Extra-Zugang zu Trump-Posts vermutlich rechtswidrig",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/richter-extra-zugang-zu-trump-posts-vermutlich-rechtswidrig-4381413",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/d92dc99c-108a-48f0-8225-e76ea4a5c34c.jpeg?rect=0%2C109%2C2048%2C1152&width=100",
+      "image_title": "Zwei Medienorganisationen reichten Klage gegen den Premium-Dienst für Trumps Truth Social ein. (Archivbild)",
+      "topic": "Justiz"
+    },
+    {
+      "title": "Berichte: Netanjahu räumt Residenz vorerst nicht",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/berichte-netanjahu-raumt-residenz-vorerst-nicht-4381342",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/74c3dcad-d3ea-4e5a-b1ab-e7c73e95e591.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Israels Ex-.Regierungschef Netanjahu räumt die Staatsresidenz laut Medien vorerst nicht für seinen Nachfolger Eisenkot. (Archivbild)",
+      "topic": "Staatsresidenz"
+    },
+    {
+      "title": "Kuba: Internationaler Rückhalt und Zweifel an US-Begründung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-internationaler-ruckhalt-und-zweifel-an-us-begrundung-4380889",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/2b10502a-e0e1-4381-ab1c-83c72adb4999.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "In New York hat der UN-Sicherheitsrat über den US-Angriff auf Kuba beraten. (Archivbild)",
+      "topic": "Nach US-Angriff"
+    },
+    {
+      "title": "Nach US-Angriff auf Kuba: UN-Sicherheitsrat tagt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-us-angriff-auf-kuba-un-sicherheitsrat-tagt-4381047",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/5f3f275e-1885-4415-8a35-52636a7b9774.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der UN-Sicherheitsrat hat zum US-Angriff auf kubanische Militäranlagen getagt. (Archivbild)",
+      "topic": "Kuba-Krise"
+    },
+    {
+      "title": "Stimmung in Chinas Industrie bessert sich leicht",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/stimmung-in-chinas-industrie-bessert-sich-leicht-4382027",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/d397d7a5-80e9-4b18-ab71-e0bf8c5e30c7.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
+      "image_title": "Die kräftig gestiegenen Exporte stützen Chinas Wirtschaft. (Archivbild)",
+      "topic": "Konjunktur"
+    },
+    {
+      "title": "Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen-4382015",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/ec3822ec-14fb-4a9b-95a6-43546bcbcdf2.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Zulassungszahlen bei E-Autos haben 2026 deutlich zugelegt. (Symbolbild)",
+      "topic": "Elektromobilität"
+    },
+    {
+      "title": "EU-Genehmigung für Förderung neuer Solaranlagen fehlt noch",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/eu-genehmigung-fur-forderung-neuer-solaranlagen-fehlt-noch-4381707",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/b2f93b92-37c0-4e8c-9edb-cf99bb80db8e.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Laut der vorläufigen Jahresbilanz des Bundesverbands Solarwirtschaft stammte 2026 fast ein Fünftel der heimischen Stromerzeugung aus Solarenergie.",
+      "topic": "Neues EEG gilt ab Januar"
+    },
+    {
+      "title": "Über Premium-Kunden gelästert - Gucci-Chef entschuldigt sich",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/uber-premium-kunden-gelastert-gucci-chef-entschuldigt-sich-4381953",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/8034e311-2ba8-47b3-9aba-58d48249e65c.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Gucci-Chef Luca de Meo hat sich bei seinen Kundinnen und Kunden entschuldigt. (Archivfoto)",
+      "topic": "Luxus-Artikel"
+    },
+    {
+      "title": "„Nicht geliefert“: Unternehmer unzufrieden mit Regierung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/nicht-geliefert-unternehmer-unzufrieden-mit-regierung-4381457",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/f0f52189-5eb8-4b59-a0bd-601ca7c5ad41.jpeg?rect=0%2C79%2C2048%2C1152&width=100",
+      "image_title": "BDA-Präsident Dulger (l) und Bundeskanzler Merz (Archivbild). Die Unternehmer hatten von der Bundesregierung viel erwartet.",
+      "topic": "Umfrage"
+    },
+    {
+      "title": "Regierung: Kuba-Krise bisher ohne Folgen für Gasversorgung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/regierung-kuba-krise-bisher-ohne-folgen-fur-gasversorgung-4381729",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/9a66bfbf-5ad2-4195-8d44-f4eb8e15367e.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Deutschland bezieht viel LNG-Flüssiggas aus den USA. (Symbolbild)",
+      "topic": "Energie"
+    },
+    {
+      "title": "Verbraucherzentralen: Keine Eile bei neuen Vorsorgedepots",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/verbraucherzentralen-keine-eile-bei-neuen-vorsorgedepots-4381349",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c7f71134-edac-42a4-87dc-1f9f19f9a5c9.jpeg?rect=0%2C88%2C2048%2C1152&width=100",
+      "image_title": "Pop fordert ein öffentliches Standardprodukt für die Vorsorge. (Archivbild)",
+      "topic": "Kapitalmarkt"
+    },
+    {
+      "title": "Chef der Finanzaufsicht warnt vor wachsender Cyberbedrohung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/chef-der-finanzaufsicht-warnt-vor-wachsender-cyberbedrohung-4381671",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/b475d8d7-f0bc-49fb-b7ce-4369b525da0a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Mark Branson, Präsident der Finanzaufsicht Bafin, warnt vor wachsenden Cyberangriffen auf Banken. (Archivbild)",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "Altersvorsorge über die Börse: Mehr Chance als Risiko?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/altersvorsorge-uber-die-borse-mehr-chance-als-risiko-4381466",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c759e8a0-4bdf-4c46-bd10-7279a7598311.jpeg?rect=0%2C122%2C2048%2C1152&width=100",
+      "image_title": "Mit staatlicher Förderung an die Börse: Das Altersvorsorgedepot eröffnet neue Möglichkeiten. (Archivbild)",
+      "topic": "Staatliche Förderung ab 2027"
+    },
+    {
+      "title": "Huawei warnt vor anhaltenden Engpässen bei der Chipfertigung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/huawei-warnt-vor-anhaltenden-engpassen-bei-der-chipfertigung-4381442",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/8d792903-2021-48f9-a125-da83541cab4b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Huawei rechnet bei der Fertigung moderner Chips noch lange mit Engpässen. (Archivbild)",
+      "topic": "Technologiestreit"
+    }
+  ]
+}

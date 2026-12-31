@@ -1,0 +1,257 @@
+{
+  "timestamp": "2026-12-31T11:58:43+00:00",
+  "url": "https://www.fr.de/frankfurt/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://case.balancedradish.pro/x4cz/Kss-5p8/dz48r/ssx4/YKa3Z_Qv3-71479f1e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/LazyLoad.astro_astro_type_script_index_0_lang.0YWHOdLq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.module.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.nomodule.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
+      "id": "idBrazeSetup",
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://static.cleverpush.com/channel/loader/4Dc5cYweSTjQ74PY5.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Silvesternacht: Innenminister Poseck stockt Polizei auf – Schwerpunkt Frankfurt",
+      "url": "https://www.fr.de/frankfurt/silvester-in-hessen-poseck-stockt-polizei-in-frankfurt-auf-zr-94660343.html",
+      "image_url": "https://www.fr.de/asset/mit-feuerwerk-begruessen-menschen-in-frankfurt-das-neue-jahr-archivfoto-r9gua41jrj393jgdnqv9m67.webp",
+      "image_title": "Mit Feuerwerk begrüßen Menschen in Frankfurt das neue Jahr. (Archivfoto)"
+    },
+    {
+      "title": "Traditions-Feuerwerkerei in Frankfurt schließt kurz vor ihrem 100. Geburtstag",
+      "url": "https://www.fr.de/frankfurt/traditions-feuerwerkerei-in-frankfurt-schliesst-kurz-vor-ihrem-100-geburtstag-94658687.html",
+      "image_url": "https://www.fr.de/asset/von-klassischen-raketen-bis-zur-professional-powerbox-peter-balzer-praesentiert-die-bandbreite-seines-sortiments-die-powerbox-rechts-bietet-mit-125-iaortokvdk7oczkxixbewcb.webp",
+      "image_title": "Von klassischen Raketen bis zur „Professional Powerbox“: Peter Balzer präsentiert die Bandbreite seines Sortiments. Die Powerbox (rechts) bietet mit 125 Schuss in 90 Sekunden in 40 Metern Höhe ein imposantes Himmelsspektakel."
+    },
+    {
+      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
+      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-aus-frankfurt-und-hessen-94659681.html",
+      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-7crlua3gs5svxuox7ofu6bd.webp",
+      "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
+    },
+    {
+      "title": "Genitalverstümmelte Frauen am Frankfurter Flughafen abgewiesen: Verfassungsgericht kippt Urteil",
+      "url": "https://www.fr.de/frankfurt/asyl-am-flughafen-frankfurt-karlsruhe-ruegt-vg-frankfurt-94659279.html",
+      "image_url": "https://www.fr.de/asset/symbolbild-eine-streife-mit-bundespolizisten-im-terminal-des-frankfurter-flughafens-r9gua41j56893jgddnvgi67.webp",
+      "image_title": "(Symbolbild) Eine Streife mit Bundespolizisten im Terminal des Frankfurter Flughafens."
+    },
+    {
+      "title": "Das Frankfurter Traditionsgeschäft Lorey muss aus Ladenfläche im Einkaufszentrum My Zeil raus",
+      "teaser": "Das älteste Frankfurter Fachgeschäft Lorey verliert seine 1.000-Quadratmeter-Filiale im My Zeil – der Mietvertrag endet Ende Februar 2027. Philipp Keller, Geschäftsführer in siebter Generation, kämpft jetzt um einen kleineren Laden im Einkaufszentrum, sonst könnte die Ära Lorey in Frankfurt enden.",
+      "url": "https://www.fr.de/frankfurt/das-frankfurter-traditionsgeschaeft-lorey-muss-aus-ladenflaeche-im-einkaufszentrum-my-zeil-ausziehen-94659876.html",
+      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-das-traditionsreiche-haushaltswaren-geschaeft-lorey-muss-seine-bisherige-ladenflaeche-im-myzeil-ende-februar-aufgeben-weil-der-56ug6p6snyrbgez95p3rc71.webp",
+      "image_title": "FOTO TAGESSATZFrankfurt: Das traditionsreiche Haushaltswaren-Geschäft Lorey muss seine bisherige Ladenfläche im MyZeil Ende Februar aufgeben, weil der Mietvertrag nicht verlängert worden sei. Der Räumungsverkauf hat bereits begonnen. Inhaber P. Keller Foto aufgenommen am: 30.12.2026Foto: Rolf Oeser"
+    },
+    {
+      "title": "Hessens Innenminister fährt Silvester selbst Streife – und Frankfurt weitet Böllerverbot aus",
+      "teaser": "Hessens Innenminister Poseck sagte dafür eine private Spanienreise ab. Die Feuerwerksverbotszone gilt nun auch am Mainufer vom Holbeinsteg bis zur Alten Brücke.",
+      "url": "https://www.fr.de/frankfurt/frankfurter-innenminister-faehrt-silvester-selbst-streife-und-weitet-boellerverbot-aus-94659609.html",
+      "image_url": "https://www.fr.de/asset/30-12-2026-hessen-frankfurt-am-main-grosse-plakate-des-ordnungsamtes-weisen-am-mainufer-in-frankfurt-auf-eine-dort-geltendes-boellerverbot-hin-die-lfchk75djf84futxcxgx8cu.webp",
+      "image_title": "30.12.2026, Hessen, Frankfurt am Main: Große Plakate des Ordnungsamtes weisen am Mainufer in Frankfurt auf eine dort geltendes Böllerverbot hin. Die Pyrotechnik-Sperrzone gilt für weite Teile des Mainufers, der Zeil und zentralen Plätze der Innenstadt. Foto: Boris Roessler/dpa +++ dpa-Bildfunk +++"
+    },
+    {
+      "title": "Koffer Klein: Frankfurter Traditionsgeschäft schließt nach fast 90 Jahren Geschichte",
+      "teaser": "Das familiengeführte Geschäft Koffer Klein gibt Ende Februar seinen Laden am Roßmarkt auf. Der Ausverkauf läuft seit Wochen.",
+      "url": "https://www.fr.de/frankfurt/geschichte-koffer-klein-schliesst-frankfurter-traditionsgeschaeft-nach-88-jahren-94658091.html",
+      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-das-inhabergefuehrte-geschaeft-koffer-klein-am-rossmarkt-10-schliesst-nach-rund-85-jahren-im-februar-treffen-mit-chefin-14pso4rql3yv9wdiotb6y20.webp",
+      "image_title": "Annette Fuchs’ Großeltern hatten Koffer Klein vor dem Zweiten Weltkrieg zunächst in Berlin gegründet."
+    },
+    {
+      "title": "Entspanntes Shoppen auf der Frankfurter Zeil nach Weihnachten",
+      "teaser": "Der erste Einkaufstag nach Weihnachten auf der Frankfurter Zeil läuft bis zum Mittag meist ohne Gedränge ab. Der Einzelhandel in Hessen hofft nach einem in weiten Teilen verhaltenen Weihnachtsgeschäft auf einen Schub in den letzten Tagen des Jahres.",
+      "url": "https://www.fr.de/frankfurt/frankfurter-zeil-nach-weihnachten-adidas-trikot-fuer-40-statt-100-euro-94656747.html",
+      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-einkaufstrubel-in-der-frankfurter-city-am-ersten-geschaeftstag-nach-weihnachten-vielke-menschen-mit-einkaufstueten-bevoelkern-r9gua41jerc93jgdc5vzk67.webp",
+      "image_title": "FOTO TAGESSATZFrankfurt: Einkaufstrubel in der Frankfurter City am ersten Geschäftstag nach Weihnachten. Vielke Menschen mit Einkaufstüten bevölkern die Zeil und die anderen Einkaufsstraßen rund um die Hauptwache.Foto aufgenommen am: 28.12.2026Foto: Rolf Oeser"
+    },
+    {
+      "title": "Nach fast 50 Jahren Strandcafé: Im Nordend öffnet das Buttergelb – Inhaber sind keine Unbekannten",
+      "teaser": "Im Frankfurter Nordend hat das Café Buttergelb seinen Betrieb aufgenommen. Vorbild für das Konzept sind Weinbars in Barcelona.",
+      "url": "https://www.fr.de/frankfurt/buttergelb-eroeffnet-im-ehemaligen-strandcafe-nach-monatelanger-arbeit-94656702.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-22-12-2026-fuer-gastro-rubrik-im-ehemaligen-strandcafe-hat-die-tagesbar-buttergelb-eroeffnet-koselstrasse-46-hier-inhaberin-hanane-aaraj-und-h2ju8yx0yqzpu3qv0nfjt1t.webp",
+      "image_title": "Frankfurt 22.12.2026 Für Gastro-Rubrik: im ehemaligen Strandcafé hat die Tagesbar „Buttergelb“ eröffnet, Koselstraße 46, HIER: Inhaber:in Hanane Aaraj und Ömer Zürlüer im vorderen Raum vor der Thekecopyright: Monika MüllerTagessatz"
+    },
+    {
+      "title": "Silvester in Frankfurt: Fahrplan-Änderungen beim ÖPNV – Sperrung teilt Buslinie",
+      "teaser": "An Silvester sind Bahnen und Busse in Frankfurt weitgehend unterwegs. Während U-Bahnen mit mehr Wagen fahren, beenden manche Busse ihren Betrieb früher.",
+      "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-fahrplan-fuer-bahn-und-busse-94657485.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-jahreswechsel-in-frankfurt-am-main-01-01-2025-feuerwerk-explodiert-in-der-silvesternacht-am-himmel-in-der-naehe-der-europaeischen-u3v2loxjz41p0jkoxnl7ut8.webp",
+      "image_title": "Frankfurt Jahreswechsel in Frankfurt am Main, 01.01.2025. Feuerwerk explodiert in der Silvesternacht am Himmel in der Nähe der Europäischen Zentralbank."
+    },
+    {
+      "title": "Frankfurt weitet Verbotszone aus: Neue Regeln an Feiertagen und Silvester in Alt-Sachsenhausen",
+      "teaser": "In Frankfurt gilt die Waffenverbotszone in Alt-Sachsenhausen ab sofort auch an Feiertagen. Damit greift das Messerverbot auch in der Silvesternacht.",
+      "url": "https://www.fr.de/frankfurt/waffenverbotszone-frankfurt-neue-regeln-in-alt-sachsenhausen-94657544.html",
+      "image_url": "https://www.fr.de/asset/silvesterbeschilderung-der-erweiterten-waffenverbotszone-im-stadtteil-alt-sachsenhausen-in-frankfurt-am-main-w7edabe2z7nr0bf3t6dbl1z.webp",
+      "image_title": "Silvesterbeschilderung der erweiterten Waffenverbotszone im Stadtteil Alt-Sachsenhausen in Frankfurt am Main"
+    },
+    {
+      "title": "Drei Todesfälle in Frankfurt: Experte sieht anhaltende Gefahr durch Flughafen-Malaria",
+      "teaser": "Im Sommer starben in Frankfurt drei Menschen an Flughafen-Malaria. Epidemiologe André Karch warnt: Die Gefahr durch die Tropenkrankheit kann auch 2027 bestehen bleiben.",
+      "url": "https://www.fr.de/frankfurt/flughafen-malaria-in-frankfurt-experte-warnt-vor-gefahr-2027-94657676.html",
+      "image_url": "https://www.fr.de/asset/infizierte-anopheles-muecken-haben-vermutlich-die-malariaerreger-nach-frankfurt-gebracht-eine-genomanalyse-deutet-auf-drei-unabhaengige-30zjolmxik7ovng4lera3cs.webp",
+      "image_title": "Infizierte Anopheles-Mücken haben vermutlich die Malariaerreger nach Frankfurt gebracht. Eine Genomanalyse deutet auf drei unabhängige Einschleppungen hin."
+    },
+    {
+      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
+      "teaser": "Unfälle, Vorbereitungen auf Silvester und wichtige Kriminalprozesse: Die meistgelesenen Meldungen des Tages aus Frankfurt und Rhein-Main kompakt zusammengefasst.",
+      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-aus-frankfurt-region-94658151.html",
+      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-0bs7d2c0y0tjkbec1mgxebh.webp",
+      "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
+    },
+    {
+      "title": "Nur noch ein halbes Dutzend: Wenn junge Männer katholische Pfarrer werden wollen",
+      "teaser": "Zwei Männer Anfang 20 wollen im Priesterseminar St. Georgen in Frankfurt katholische Pfarrer werden. Einer wurde als Kind nicht einmal getauft.",
+      "url": "https://www.fr.de/frankfurt/nur-noch-ein-halbes-dutzend-wie-das-frankfurter-priesterseminar-kaempft-94658237.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-03-11-2026priesterseminar-sankt-georgen-frankfurt-im-bild-felix-mattes-felix-beck-seminaristen-priesteramtskandidaten-im-wohnbereich-des-9nmorkjug4oen3qj56rbsi5.webp",
+      "image_title": "Frankfurt, 03.11.2026Priesterseminar Sankt Georgen, Frankfurt, im Bild: Felix Mattes, Felix Beck (Seminaristen, Priesteramtskandidaten, v.l.) im Wohnbereich des Priesterseminars, Foto: Michael Schick, Blücherstr. 20, 65195 Wiesbaden (Tagespauschale)"
+    },
+    {
+      "title": "Grab von Hans Zimmers Vater verwildert: Stadt droht mit Räumung – Management reagiert",
+      "teaser": "Auf dem Friedhof in Königstein-Falkenstein droht dem Grab von Hans Zimmers Vater die Räumung. Nach jahrelanger Verwilderung reagiert nun das Management.",
+      "url": "https://www.fr.de/frankfurt/hans-zimmer-vater-grab-in-koenigstein-vor-der-raeumung-94657868.html",
+      "image_url": "https://www.fr.de/asset/filmkomponist-hans-zimmer-verbrachte-seine-kindheit-im-taunus-und-lebt-heute-in-los-angeles-kvh029ntax8e2cf09ywbxth.webp",
+      "image_title": "Filmkomponist Hans Zimmer verbrachte seine Kindheit im Taunus und lebt heute in Los Angeles."
+    },
+    {
+      "title": "3D-Drucker trifft Brennofen: HfG Offenbach forscht in der Porzellanmanufaktur Höchst",
+      "teaser": "Die Hochschule für Gestaltung Offenbach nutzt die Höchster Porzellanmanufaktur seit drei Jahren als zweiten Campus. In dem traditionsreichen Haus wird nun auch an neuen Materialien geforscht.",
+      "url": "https://www.fr.de/frankfurt/3d-drucker-trifft-brennofen-hfg-offenbach-forscht-in-der-porzellanmanufaktur-94658082.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-09-12-2026-hochschule-fuer-gestaltung-hfg-hat-in-der-hoechster-porzellanmanufaktur-ihr-ceramic-art-lab-cal-und-das-institut-fuer-w7edabe24har0bf3t6dbl1z.webp",
+      "image_title": "Frankfurt. 09.12.2026. Hochschule fuer Gestaltung (HfG) hat in der Hoechster Porzellanmanufaktur ihr Ceramic Art Lab (CAL) und das Institut fuer Materialdesign. Merja Herzog-Hellstén mit der Studentin Lynn Weyrich (Freie Kunst) die im CAL einen Hund modelliert. TAGESHONORAREinwilligung (nach DS-GVO) liegt nur muendlich vor.Veroeffentlichung nur zur aktuellen Berichterstattung, unter Beachtung des Medienprivilegs.Vereinbarung ueber Abtretung von Persoenlichkeitsrechten der abgebildeten Person(en), Model / Product Release liegt nicht vor. Foto: Renate Hoyer, 60316 Frankfurt."
+    },
+    {
+      "title": "Unfall auf der A66 am Nordwestkreuz Frankfurt: Auto kollidiert mit Lkw",
+      "url": "https://www.fr.de/frankfurt/unfall-auf-a66-am-nordwestkreuz-frankfurt-fahrbahn-gesperrt-94657254.html",
+      "image_url": "https://www.fr.de/asset/verkehrsteilnehmer-muessen-am-dienstagmorgen-auf-der-a66-am-frankfurter-kreuz-mehr-zeit-einplanen-symbolbild-7crlua3gdhjvxuoxc2f41bd.webp",
+      "image_title": "Verkehrsteilnehmer müssen am Dienstagmorgen auf der A66 am Frankfurter Kreuz mehr Zeit einplanen. (Symbolbild)"
+    },
+    {
+      "title": "Silvester in Frankfurt: Großaufgebot an Einsatzkräften, Böllerverbote und Vandalismus-Schutz",
+      "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-grossaufgebot-an-einsatzkraeften-boellerverbote-und-vandalismus-schutz-94656105.html",
+      "image_url": "https://www.fr.de/asset/das-silvester-feuerwerk-in-und-rund-um-frankfurt-am-main-im-vergangenen-jahr-4y5scihtki69hdf8pkm4l1s.webp",
+      "image_title": "Das Silvester-Feuerwerk in und rund um Frankfurt am Main im vergangenen Jahr."
+    },
+    {
+      "title": "Explosionen auf Bestellung, Reichsbürger und RAF: Die großen Prozesse 2027 in Frankfurt",
+      "url": "https://www.fr.de/frankfurt/gerichtsprozesse-2027-in-frankfurt-reuss-klette-und-anschlaege-94655749.html",
+      "image_url": "https://www.fr.de/asset/der-hauptangeklagte-heinrich-xiii-prinz-reuss-steht-bei-der-fortsetzung-des-prozesses-gegen-die-mutmassliche-reichsbuerger-gruppe-hinter-der-vz2kxp1auku0mgi4qx4s92g.webp",
+      "image_title": "Der Hauptangeklagte Heinrich XIII. Prinz Reuß steht bei der Fortsetzung des Prozesses gegen die mutmaßliche „Reichsbürger“-Gruppe hinter der Anklagebank neben seinem Anwalt Roman von Alvensleben."
+    },
+    {
+      "title": "Bahn-Bilanz mit 20-Milliarden-Rekord: Auf Hessen kommen noch mehr Baustellen zu",
+      "url": "https://www.fr.de/frankfurt/bahn-bilanz-mit-20-milliarden-rekord-auf-hessen-kommen-noch-mehr-baustellen-zu-zr-94656168.html",
+      "image_url": "https://www.fr.de/asset/vorbereitung-zur-generalsanierung-der-riedbahn-2tll38d737cw8vs6zs7xgjk.webp",
+      "image_title": "Vorbereitung zur Generalsanierung der Riedbahn"
+    },
+    {
+      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
+      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-das-wichtigste-aus-frankfurt-hessen-94656715.html",
+      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-u3v2loxjtqgp0jkoxnl7ut8.webp",
+      "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
+    },
+    {
+      "title": "Schirn Kunsthalle bekommt weitere 532.754 Euro für die Sanierung",
+      "url": "https://www.fr.de/frankfurt/schirn-kunsthalle-bekommt-weitere-532-754-euro-fuer-die-sanierung-94656856.html",
+      "image_url": "https://www.fr.de/asset/ffm-seit-montagmorgen-26-oktober-um-uhr-laeuft-eine-aussergewoehnliche-baustellenlogistik-mitten-in-der-frankfurter-altstadt-ein-grosser-zst0ydqrna8wris8z9oeyg1.webp",
+      "image_title": "ffm. Seit Montagmorgen, 26. Oktober, um 5 Uhr läuft eine außergewöhnliche Baustellenlogistik mitten in der Frankfurter Altstadt: Ein großer leistungsfähiger Turmdrehkran wird in den engen Gassen der Altstadt vor der Schirn Kunsthalle am Römerberg montiert. Der postmoderne Kulturbau wird aktuell energetisch saniert, erhält eine neue Natursteinfassade, Photovoltaikanlage, ein neues Dach und begrünte Elemente im Außenbereich."
+    },
+    {
+      "title": "Tarifpaket abgelehnt: Drohen Streiks der Lufthansa-Flugbegleiter am Flughafen Frankfurt?",
+      "url": "https://www.fr.de/frankfurt/lufthansa-flugbegleiter-lehnen-tarif-ab-folgen-fuer-frankfurt-94656578.html",
+      "image_url": "https://www.fr.de/asset/lufthansa-flugbegleiterinnen-am-standort-frankfurt-die-kabinenbeschaeftigten-haben-das-tarifpaket-in-der-urabstimmung-abgelehnt-4y5scihtkr39hdf8pkm4l1s.webp",
+      "image_title": "Lufthansa-Flugbegleiterinnen am Standort Frankfurt: Die Kabinenbeschäftigten haben das Tarifpaket in der Urabstimmung abgelehnt."
+    },
+    {
+      "title": "Tafelklavier von 1779 im Historischen Museum Frankfurt könnte NS-Raubgut sein",
+      "url": "https://www.fr.de/frankfurt/tafelklavier-von-1779-im-historischen-museum-frankfurt-koennte-ns-raubgut-sein-94656030.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-17-12-2026fuer-kul-serie-schaetze-im-depot-depot-historisches-museum-frankfurt-frankfurt-im-bild-victoria-asschenfeldt-kuratorin-und-maike-h2ju8yx04qapu3qv0nfjt1t.webp",
+      "image_title": "Frankfurt, 17.12.2026Für Kul: Serie „Schätze im Depot“, Depot Historisches Museum Frankfurt, Frankfurt, im Bild: Victoria Asschenfeldt (Kuratorin) und Maike Brüggen (Provenienzforscherin) (v.l.) öffnen die Transportkiste mit dem Tafelklavier, welches bei einer Auktion 1941/42 in Paris erworben wurde. Es wird im Rahmen der Ausstellung „Frankfurt und die Musik“ zu sehen sein und ist derzeit Gegenstand von Provenienzforschung, Foto: Michael Schick, Blücherstr. 20, 65195 Wiesbaden (Tagespauschale)"
+    },
+    {
+      "title": "Frankfurt bundesweit auf Platz 3: Viele Hunde entlaufen an Silvester",
+      "url": "https://www.fr.de/frankfurt/entlaufene-hunde-an-silvester-frankfurt-auf-platz-94655084.html",
+      "image_url": "https://www.fr.de/asset/bavaria-germany-december-17-2025-hand-holds-firecracker-with-lit-lighter-while-dog-sits-blurred-in-the-background-the-image-illustrates-the-danger-of-vz2kxp1amvm0bgi4qx4s92g.webp",
+      "image_title": "Das Bild verdeutlicht die Gefahr von Feuerwerk für Tiere und die Angst vieler Haustiere während Silvester."
+    }
+  ]
+}

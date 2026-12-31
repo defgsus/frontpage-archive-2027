@@ -1,0 +1,188 @@
+{
+  "timestamp": "2026-12-31T11:58:44+00:00",
+  "url": "https://www.heise.de/newsticker/wissen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "RobotikAgibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+      "teaser": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
+      "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "image_title": "Agitbots Nora auf der Bühne"
+    },
+    {
+      "title": "Satelliteninternet „Lunarlink“SpaceX bedroht mit Mond-Internet die ruhigste Funkzone",
+      "teaser": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.",
+      "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
+      "image_title": "Die Erde geht über der Mondoberfläche auf."
+    },
+    {
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
+      "image_title": "KI-Update-Logo"
+    },
+    {
+      "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
+      "teaser": "Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.",
+      "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html",
+      "image_title": "Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde"
+    },
+    {
+      "title": "HintergrundRezension zu „Von Vibe Coding zu Agentic Engineering“ von Thomas Raffelsieper",
+      "url": "https://www.heise.de/hintergrund/Rezension-zu-Von-Vibe-Coding-zu-Agentic-Engineering-von-Thomas-Raffelsieper-11562015.html",
+      "image_title": "Buchcover \"Von Vibe Coding zu Agentic Engineering\" von Thomas Raffelsieper, dahinter ein blauer Raum"
+    },
+    {
+      "title": "HintergrundKommentar: Selftracking und die Macht der Zahlen",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "HintergrundGute Vorsätze und warum es so schwierig ist, sie einzuhalten",
+      "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
+      "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
+    },
+    {
+      "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
+      "teaser": "Motorolas MC68000-Prozessor war der Grundstein für die 16/32-Bit-Generation der Homecomputer und wäre fast das Herz des IBM-PCs geworden.",
+      "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html"
+    },
+    {
+      "title": "Raumfahrt 2027: Heizt sich das Rennen zum Mond weiter auf?",
+      "teaser": "Erstmals seit 50 Jahren waren 2026 wieder Menschen am Mond – noch ohne Landung. Wie geht der Wettlauf der Raumfahrtnationen 2027 weiter?",
+      "url": "https://www.heise.de/news/Raumfahrt-2027-Heizt-sich-das-Rennen-zum-Mond-weiter-auf-11572682.html",
+      "image_title": "Blick aus einer Kapsel auf die Erde"
+    },
+    {
+      "title": "40C3: Was CRISPR-Gentherapien heute schon leisten können",
+      "teaser": "Prof. Dennis Özcelik gab beim 40. Chaos Communication Congress in Hamburg einen Überblick zum Hacken eines besonderen Codes, des menschlichen Genoms.",
+      "url": "https://www.heise.de/news/40C3-Was-CRISPR-Gentherapien-heute-schon-leisten-koennen-11572566.html",
+      "image_title": "Vortrag zu Geneditierung"
+    },
+    {
+      "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+      "teaser": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
+      "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
+      "image_title": "Fehlermeldung 503 Service Unavailable von Springer Nature."
+    },
+    {
+      "title": "Quantenphysik-Webinar: Von Schrödingers Katze bis zum Quantencomputer",
+      "teaser": "Entdecken Sie die faszinierende Welt der Quantenphysik! Das Webinar führt kompakt durch die Grundlagen, von Schrödingers Katze bis zum Quantencomputer.",
+      "url": "https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html",
+      "image_title": "Stilisierte Darstellung eines Atoms mit einer roten Kugel im Zentrum und mehreren farbigen Kugeln auf elliptischen Bahnen."
+    },
+    {
+      "title": "KI schickt immer mehr Menschen zum Giftnotruf",
+      "teaser": "Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.",
+      "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html",
+      "image_title": "Gift in einer Flasche mit Zettel, auf dem ein Totenkopf gemalt ist"
+    },
+    {
+      "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
+      "teaser": "Zwei Projekte finden in Hunderten Studien Daten, die sich mit Zufallszahlengeneratoren reproduzieren lassen. Verlage prüfen die Fälle.",
+      "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html",
+      "image_title": "Eine Lupe liegt auf ausgedruckten Finanzdaten und Diagrammen."
+    },
+    {
+      "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
+      "teaser": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
+      "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html"
+    },
+    {
+      "title": "Blick ins Heft c’t 1/2027: Smart Home ohne Cloud",
+      "teaser": "Home Assistant befreit das Smart Home von der Cloud. Dazu: Mailserver selbst bauen, Glasfasertarife und KI-Mythen.",
+      "url": "https://www.heise.de/meinung/Blick-ins-Heft-c-t-1-2027-Smart-Home-ohne-Cloud-11570063.html"
+    },
+    {
+      "title": "Potenzieller Treibhauseffekt durch fluorierte Treibhausgase gesunken",
+      "teaser": "Fluorierte Treibhausgase werden in unterschiedlichen Branchen eingesetzt. In Deutschland gibg der Einsatz 2025 zurück.",
+      "url": "https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html",
+      "image_title": "Wärmepumpe vor einem Haus"
+    },
+    {
+      "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
+      "teaser": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
+      "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html",
+      "image_title": "KI-Update-Logo"
+    },
+    {
+      "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+      "teaser": "Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
+      "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html",
+      "image_title": "Demonstrator mit Natrium-Metallchlorid-Zellen auf Eisen-Zink-Basis"
+    },
+    {
+      "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
+      "teaser": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.",
+      "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html",
+      "image_title": "Astronaut außen an ISS."
+    },
+    {
+      "title": "SpaceX gelingt erstmals das Auffangen beider Raketenstufen des Starship",
+      "teaser": "Beide Stufen der Starship-Riesenrakete sind unfallfrei zur Erde zurückgekehrt. Ein historischer Erfolg für SpaceX, denn bislang ging immer ein Teil verloren.",
+      "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html",
+      "image_title": "Starship beim Anflug auf den Startturm"
+    },
+    {
+      "title": "Fruchtfliegen: 30 Aminosäuren lenken Enzymkomplex zu Entwicklungsgenen",
+      "teaser": "Ein kurzer Abschnitt im Protein Asx verbindet PR-DUB mit dem DNA-bindenden Protein Pho. Forschende zeigen, warum das für die Genregulation wichtig ist.",
+      "url": "https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html",
+      "image_title": "Die Aufnahmen zeigen erwachsene männliche Fruchtfliegen (Drosophila melanogaster). Links ist eine normal entwickelte Fliege (Wildtyp) zu sehen. Fehlt der Asx-PHD-Finger (Mitte) oder das Partnerprotein Sba (rechts), entwickeln sich die Tiere zwar weitgehend normal, zeigen aber leichte Fehlbildungen und Pigmentierungsänderungen an einzelnen Hinterleibssegmenten (Pfeilspitzen, Stern und Pfeil)."
+    },
+    {
+      "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "MeinungElektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    }
+  ]
+}

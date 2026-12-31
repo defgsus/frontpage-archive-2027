@@ -1,0 +1,325 @@
+{
+  "timestamp": "2026-12-31T11:59:03+00:00",
+  "url": "https://www.faz.net/aktuell/stil/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Diane von Fürstenberg 80: Das Wickelkleid hält sie jung",
+      "teaser": "Diane von Fürstenberg, die Tochter einer Holocaust-Überlebenden, wurde zur größten amerikanischen Modemacherin. Mit einer genialen Idee. Heute wird die Designerin 80 Jahre alt.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/diane-von-fuerstenberg-wird-80-die-frau-mit-dem-wickelkleid-accg-201816971.html",
+      "image_url": "https://media0.faz.net/image/w1000/167bb9e0857e/w1309h1964x1045y0/200910/431.0.57099840/ueber-den-daechern-von.webp",
+      "image_title": "Über den Dächern von Manhattan: Diane von Fürstenberg 2009 zu Hause"
+    },
+    {
+      "title": "FAZ+Kolumne „Gesundheitsmythen“: „In etwa 90 Prozent der Fälle findet man eine Ursache für den Schwindel“",
+      "teaser": "Gegen Schwindel kann man nichts machen, glauben viele. Doch gerade die häufigste Form lässt sich gut behandeln. Was hinter dem Schwindel steckt und wann es ein Notfall ist.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/schwindel-ursachen-warnsignale-und-wann-er-gut-behandelbar-ist-accg-201815110.html",
+      "image_url": "https://media0.faz.net/image/w1000/6185f20ef965/w1778h2667x1111y0/e46a317e-1b3c-4f27-afec-2bca4933834d-AV_Kreisel_231221.jpg/ploetzlich-dreht-sich-alles.webp",
+      "image_title": "Plötzlich dreht sich alles? Jeder Dritte erlebt einmal eine Schwindelepisode."
+    },
+    {
+      "title": "Umfrage: Frauen wollen Klarheit vor dem Sex – Männer weniger",
+      "teaser": "Wie sieht es mit der Verhütung aus? Und treffen wir noch andere Menschen? Solche Themen möchten Frauen besprechen, bevor es ins Bett geht. Die meisten Männer können darauf verzichten.",
+      "url": "https://www.faz.net/aktuell/besser-leben/liebe/verhuetung-grenzen-exklusivitaet-was-frauen-vor-dem-sex-besprechen-wollen-accg-201817257.html",
+      "image_url": "https://media0.faz.net/image/w1000/f8166d5e110c/w2836h4254x1654y0/202612/5acb6651-bf16-44f0-8201-27fa051de427/als-am-wichtigsten-bewerten.webp",
+      "image_title": "Als am wichtigsten bewerten beide Geschlechter die Themen sexuelle Wünsche und persönliche Grenzen."
+    },
+    {
+      "title": "Neue Bars in Frankfurt: Betreutes Absacken am Main",
+      "teaser": "In Frankfurt gibt es jede Menge Bars. Auch viele unabhängige Bartender prägen mit ihren Lokalen die lebendige Szene. Im vergangenen Jahr sind diese fünf empfehlenswerten Locations dazugekommen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/die-besten-neuen-cocktail-bars-in-frankfurt-201785328.html",
+      "image_url": "https://media0.faz.net/image/w900/448c8848e76c/w5505h5504x494y0/006b3e35-6da2-48b2-ba3b-b155f437a50c-IK_03122026_Junto-s_114.jpg/stadt-der-guten-drinks.webp",
+      "image_title": "Stadt der guten Drinks: Frankfurt ist noch immer die heimliche Bar-Hauptstadt der Republik"
+    },
+    {
+      "title": "„Verrückte“: Kering-Chef entschuldigt sich für Äußerungen über Gucci-Kunden",
+      "teaser": "Luca de Meo hatte sich bei einer Mitarbeiterversammlung über Gucci-Kunden lustig gemacht. Nun bittet er in einem Video um Entschuldigung.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/verrueckte-kering-chef-entschuldigt-sich-fuer-aeusserungen-ueber-gucci-kunden-201816596.html",
+      "image_url": "https://media0.faz.net/image/w1000/69cedd362f03/w1195h1792x1274y0/202612/bed8bb53-2ab0-4aeb-b32d-9b403d7416ba/bittet-um-entschuldigung-luca.webp",
+      "image_title": "Bittet um Entschuldigung: Luca de Meo (Archivbild)"
+    },
+    {
+      "title": "FAZ+Die Karrierefrage: Wie stocke ich meine Arbeitszeit auf?",
+      "teaser": "Steigende Lebenshaltungskosten oder das Ende einer Lebensphase: Viele, die in Teilzeit arbeiten, wollen ihre Stunden erhöhen. Aber der Arbeitgeber spielt nicht mit. Wie es trotzdem klappen kann.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/nach-elternzeit-oder-reduzierung-wie-stocke-ich-arbeitszeit-wieder-auf-201798854.html",
+      "image_url": "https://media0.faz.net/image/w1000/36c7591e7833/w2347h3520x1941y0/202612/9c38419b-b201-4002-be5b-01c61a6665b9/wieder-mehr-stunden-arbeiten.webp",
+      "image_title": "Wieder mehr Stunden arbeiten – das zu erreichen, kann von gut platzierten Argumenten abhängen"
+    },
+    {
+      "title": "Chronik: Das waren die F.A.Z.-Titelbilder des Jahres 2026",
+      "teaser": "Proteste, Wahlen und Kriegsfolgen. Wir blicken auf ein bewegendes Jahr 2026 mit einer Auswahl der Titelbilder der Frankfurter Allgemeinen Zeitung.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/f-a-z-titelbilder-2026-das-jahr-von-trump-merz-und-der-afd-accg-201783789.html",
+      "image_url": "https://media0.faz.net/image/w850/8e3550dc6454/w1731h2596x1082y0/202602/43601.0.1765609230/verbotener-protest-von-den.webp",
+      "image_title": "Verbotener Protest: Von den Olympischen Winterspielen wurde Wladyslaw Heraskewytsch ausgeschlossen, auf die Titelseite vom 13. Februar hat er es geschafft."
+    },
+    {
+      "title": "FAZ+Kolumne „Midlife Crisis“: Es kommt kein neuer Hund ins Haus, hatte ich mir geschworen",
+      "teaser": "Drei Monate hat es gedauert, bis unsere Kolumnistin nach dem Tod ihres alten Hundes einen neuen Begleiter bei sich aufgenommen hat. Sie hat das Gefühl: Nur er kann ihr über den Verlust hinweghelfen. Entgegen all ihrer Vorsätze.",
+      "url": "https://www.faz.net/aktuell/besser-leben/psychologie/nach-dem-tod-meines-hundes-hilft-nur-ein-neuer-hund-ueber-den-verlust-hinweg-accg-201812620.html",
+      "image_url": "https://media0.faz.net/image/w1000/71eeccc829e6/w2668h4002x1765y0/202507/43601.0.1172800678/im-sommer-ging-stefanie-de.webp",
+      "image_title": "Im Sommer ging Stefanie de Velasco noch mit ihrem Hund Pinsel durch ihren Berliner Kiez, jetzt ist Lupe ihr Begleiter. Stefanie de Velasco schreibt Romane und Essays – und die Kolumne „Midlife Crisis“ auf FAZ.NET."
+    },
+    {
+      "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
+      "teaser": "Seit einem Jahr besitzt unser Autor einen Racletteofen. Es war Liebe auf den ersten Schwenk. Das Gerät beschert ihm kulinarische Auszeiten im Alltag – nicht nur zwischen den Jahren.",
+      "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
+      "image_url": "https://media0.faz.net/image/w1000/156d0f2b0ff4/w2422h3632x962y0/202610/e226ed27-b5e3-43ac-b0cf-02e5248411cc/eine-ofenbarung-ein.webp",
+      "image_title": "Eine „Ofenbarung“: ein eingespanntes Stück Käse"
+    },
+    {
+      "title": "FAZ+Weg zum Triathlon: „Ein Stück Kuchen ist völlig in Ordnung“",
+      "teaser": "Helfen Gels beim Laufen? Wie viel Proteine muss ich essen? Eine Ernährungswissenschaftlerin klärt über die perfekte Ernährung vor dem Training auf. Und sie empfiehlt ein spezielles Küchengerät.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/triathlon-training-das-ist-die-beste-ernaehrung-vor-dem-wettkampf-201775457.html",
+      "image_url": "https://media0.faz.net/image/w900/2bb16c8d7ce1/w1155h1155x410y0/202612/2da3ab38-ee21-46b1-a332-093e94de0edf/ein-stueck-kuchen-auf-dem-weg.webp",
+      "image_title": "Ein Stück Kuchen auf dem Weg zum Triathlon? Auch das ist nicht verboten!"
+    },
+    {
+      "title": "Kinder als Techniker: Updates und ein Salat aus HDMI-Kabeln? Papa, ich rette dich!",
+      "teaser": "Zwischen den Jahren werden Töchter und Söhne zu Elektrikern und IT-Beauftragten. Für unseren Autor ist das mühsam – aber auch ein schöner Beweis, wie sehr er zu Hause gebraucht wird.",
+      "url": "https://www.faz.net/aktuell/besser-leben/familie/technik-support-fuer-die-eltern-warum-diese-pflicht-auch-freude-macht-201775407.html",
+      "image_url": "https://media0.faz.net/image/w1000/8d23b9e372fc/w3849h5773x1913y0/202612/44987785-28ee-41c6-84a5-0297c790c42f/je-grauer-die-haare-der-eltern.webp",
+      "image_title": "Je grauer die Haare der Eltern, desto größer die Überforderung angesichts des technischen Fortschritts. (Symbolbild)"
+    },
+    {
+      "title": "FAZ+Bürgerengagement: Die Kneipe bleibt im Dorf",
+      "teaser": "Wenn ihre Dorfkneipe zu verschwinden droht, werden mancherorts Gäste und Anwohner selbst aktiv. Sie investieren viel, um die Gaststätten als Treffpunkte erhalten. Zwei Beispiele.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/dorfkneipen-retten-mit-genossenschaften-gegen-das-kneipensterben-accg-201744125.html",
+      "image_url": "https://media0.faz.net/image/w1000/a1405d83dd90/w1778h2667x1111y0/55dcf4d1-342c-4c6c-aee2-6b1540b73ffb-AV_Waldeslust_1612121.jpg/am-tresen-sophie-mrazovac.webp",
+      "image_title": "Am Tresen: Sophie Mrazovac betreibt gemeinsam mit ihrer Schwester die Dorfkneipe Waldeslust."
+    },
+    {
+      "title": "FAZ+Qualität Sinkt: Selbst an einer 5000-Euro-Jacke hakt der Reißverschluss",
+      "teaser": "Der Reißverschluss ist zum Ärgernis des Alltags geworden. Selbst an teurer Kleidung geht er nach wenigen Tagen kaputt. Wie konnte es so weit kommen? Und wie kann man sich als Verbraucher gegen diese Misere wehren?",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-reissverschluesse-immer-schlechter-werden-und-was-dagegen-hilft-accg-201289125.html",
+      "image_url": "https://media0.faz.net/image/w850/583d818161d1/w1717h2576x1073y0/202612/e4157523-b621-414c-b0b4-9dbf94bd325b/schliesst-er-oder-schliesst-er.webp",
+      "image_title": "Schließt er, oder schließt er nicht? Unzuverlässige Reißverschlüsse kosten Nerven, besonders im Winter."
+    },
+    {
+      "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
+      "image_url": "https://media0.faz.net/image/w1000/01a0dc701e9c/w1081h1622x1161y0/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
+    },
+    {
+      "title": "FAZ+Einseitige Gefühle: „Unglücklich Verliebte verlieren oft das Gefühl für die eigenen Bedürfnisse“",
+      "teaser": "Verliebtsein kann auch schmerzhaft werden, wenn die Gefühle nicht erwidert werden. Eine Psychologin erklärt, warum es manchen Menschen trotzdem schwerfällt, loszulassen.",
+      "url": "https://www.faz.net/aktuell/besser-leben/liebe/ungluecklich-verliebt-warum-koennen-manche-trotzdem-nicht-loslassen-accg-201264937.html",
+      "image_url": "https://media0.faz.net/image/w1000/be51b811f03e/w2667h4000x1513y0/202612/bd2a54ce-c02c-48c4-b47c-e1d2b4b06301/manchen-ist-der-schmerz-einer.webp",
+      "image_title": "Manchen ist der Schmerz einer unerwiderten Liebe lieber als das Gefühl, allein zu sein."
+    },
+    {
+      "title": "FAZ+Leben mit der Trauer: „Man weiß, es wird kommen, aber man will es nicht wahrhaben“",
+      "teaser": "Rudolf Matern ist 93 Jahre alt, seine Frau Rosemarie starb kurz vor Weihnachten 2025. Auch unsere Autorin hat im vergangenen Jahr ihren Lebensgefährten verloren. Wie individuell ist Trauer? Ein Gespräch.",
+      "url": "https://www.faz.net/aktuell/besser-leben/liebe/verlust-eines-geliebten-menschen-wie-individuell-ist-trauer-accg-201667315.html",
+      "image_url": "https://media0.faz.net/image/w1000/2fd7deafa203/w1689h2534x2709y631/3b8ef4e1-4912-49ae-b3e8-ae9eb27de4e2-201648432_ROE_Friedhof_Gespraech_090.jpg/am-grab-seiner-frau-hier.webp",
+      "image_title": "Am Grab seiner Frau: Hier begegneten sich der 93-jährige Rudolf Matern und unsere Autorin zum ersten Mal."
+    },
+    {
+      "title": "Hochzeitsplanung: „Eine schöne Hochzeit kostet heute ab 40.000 Euro aufwärts“",
+      "teaser": "Viele Heiratsanträge werden an Weihnachten gemacht. Eine Hochzeitsplanerin erzählt, mit welchen Illusionen Paare auf ihren großen Tag blicken und ob sie erkennen kann, wie lange eine Ehe hält.",
+      "url": "https://www.faz.net/aktuell/besser-leben/liebe/planerin-eine-schoene-hochzeit-kostet-heute-ab-40-000-euro-aufwaerts-accg-201717162.html",
+      "image_url": "https://media0.faz.net/image/w850/b3678d3ffac7/w1785h2677x1116y0/202612/1d366f27-bfcb-4fc5-9bd7-0bfe232010b6/weihnachten-ist-ohnehin-ein.webp",
+      "image_title": "Weihnachten ist ohnehin ein Moment für große Gefühle – also ideal für den Antrag."
+    },
+    {
+      "title": "FAZ+Tyrann auf Führungsebene: Woran erkenne ich einen schlechten Chef?",
+      "teaser": "Wutausbrüche, Entscheidungsunfähigkeit und großes Ego: Coachin Daniela Elsner über die verschiedenen Typen schlechter Chefs und Taktiken, mit ihnen umzugehen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/woran-erkenne-ich-einen-schlechten-chef-und-wie-gehe-ich-damit-um-accg-201681694.html",
+      "image_url": "https://media0.faz.net/image/w1000/c08caaeed5e1/w1333h2000x895y0/202501/43601.0.791477415/von-sich-ueberzeugt-michael.webp",
+      "image_title": "Von sich überzeugt: Michael Scott (Mitte, gespielt von Steve Carell) in der US-Serie „The Office“"
+    },
+    {
+      "title": "Toxisch und Trigger?: Was bedeuten diese ganzen Therapie-Begriffe?",
+      "teaser": "Therapiesprech ist längst in die Alltagssprache eingedrungen. Die Begriffe sind aber nicht immer verständlich. Wie kann man mitreden, wenn man über Gefühle sprechen möchte?",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/von-red-flag-bis-safe-space-was-bedeuten-diese-therapie-begriffe-accg-201763091.html",
+      "image_url": "https://media0.faz.net/image/w1000/eac337b50334/w2982h4472x2152y0/202604/43601.0.2026881021/mental-load-fuer-anfaenger-in.webp",
+      "image_title": "Mental Load für Anfänger: In der Therapie werden Worte verwendet, die oft nicht selbsterklärend sind."
+    },
+    {
+      "title": "FAZ+Neue Toupets: „Wie würde es sich anfühlen, wieder Haare zu haben?“",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/toupets-heute-viele-anbieter-erfinden-sie-neu-sind-sie-jetzt-weniger-peinlich-201710545.html",
+      "image_url": "https://media0.faz.net/image/w1000/ecbdc0430ec9/w3750h5625x1289y0/2daf383c-c951-45f2-ab9b-5c4f0b4f9fc6-3_Haarsysteme.jpg/xp4r3jn-ml5i.webp"
+    },
+    {
+      "title": "Arbeiten ohne Ablenkung: Wieso ich meinem Macbook das Internet genommen habe",
+      "teaser": "Der Job unserer Autorin ist es, zu schreiben. Doch die modernen Geräte machen es ihr so schwer, konzentriert zu arbeiten, dass sie einen drastischen Schritt geht. Seitdem weiß sie wieder, was Fokus ist.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/writer-deck-wieso-ich-meinem-macbook-die-wlan-karte-ausgebaut-habe-accg-201683355.html",
+      "image_url": "https://media0.faz.net/image/w850/7cb21fc6e4a5/w770h1155x442y0/202611/6cbeeb57-e507-41f2-b331-71c818e5ee32/keine-ablenkung-auch-nicht.webp",
+      "image_title": "Keine Ablenkung, auch nicht virtuell: So sieht der optimale Arbeitsort für Schriftsteller aus."
+    },
+    {
+      "title": "FAZ+Psychologie: Drei Zutaten für das Heimatgefühl",
+      "teaser": "Ein Umzug dauert nur wenige Tage. Doch bis wir in den neuen vier Wänden heimisch sind, vergehen oft Jahre. Experten erforschen, worauf es ankommt.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/umzug-und-heimatgefuehl-wie-man-es-schafft-sich-ueberall-schnell-wieder-zu-hause-zu-fuehlen-201775431.html",
+      "image_url": "https://media0.faz.net/image/w1000/f64522210988/w1128h1692x936y0/202612/5129713b-398c-43e2-82fe-aee99fc613ae/es-mache-fuer-das-zuhause.webp",
+      "image_title": "Es mache für das Zuhause-Gefühl einen großen Unterschied, ob man in eine möblierte Wohnung einzieht oder diese selber einrichten kann, erklärt eine Expertin."
+    },
+    {
+      "title": "FAZ+Sterilisation mit 22: „Diese Entscheidung hat mir wirklich Freiheit gegeben“",
+      "teaser": "Emily, 23, wusste früh, dass sie keine Kinder möchte. Hier erzählt sie, warum sie sich mit einer Sterilisation für einen endgültigen Schritt entschieden hat.",
+      "url": "https://www.faz.net/aktuell/besser-leben/familie/sterilisation-mit-22-jahren-warum-eine-junge-frau-den-schritt-keine-sekunde-bereut-accg-201259658.html",
+      "image_url": "https://media0.faz.net/image/w1000/d344d372827f/w3670h5504x2653y0/202610/43601.0.2638132597/emily-ist-sich-sicher-dass-sie.webp",
+      "image_title": "Emily ist sich sicher, dass sie keine Kinder haben möchte."
+    },
+    {
+      "title": "FAZ+Ernährungspsychologin: „Der BMI allein taugt nicht als Maß für Adipositas“",
+      "teaser": "Ein Fünftel der Erwachsenen in Deutschland hat Adipositas. Für eine laufende Studie schaut Ernährungspsychologin Ulrike Gisch aber nicht zuerst auf das Gewicht der Teilnehmer. Ihr sind andere Punkte wichtig.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/adipositas-in-deutschland-warum-der-blick-auf-den-bmi-nicht-ausreicht-accg-201773921.html",
+      "image_url": "https://media0.faz.net/image/w1000/53ccbe0debd4/w1299h1949x818y0/202507/43601.0.1167663815/anhaltspunkt-der-bauchumfang.webp",
+      "image_title": "Anhaltspunkt: Der Bauchumfang an sich sagt über Adipositas wenig aus."
+    },
+    {
+      "title": "FAZ+Weihnachten im Krankenhaus: Den alten Vater abholen? Das sei jetzt ungünstig, sagen sie",
+      "teaser": "Ein kleiner Junge feiert auf der OP-Liege, ein junger Mann weiß nicht, dass Weihnachten ist, und ein älterer Herr will einfach seine Ruhe: Unsere Autorin ist Ärztin und weiß, was an Heiligabend in der Notaufnahme los ist.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/weihnachten-im-krankenhaus-was-an-heiligabend-in-der-notaufnahme-los-ist-accg-201752851.html",
+      "image_url": "https://media0.faz.net/image/w850/33ab17f6b5d2/w2667h4000x1176y0/202612/7522d2fe-cd6e-4764-a05b-96f1f3afdeb1/an-weihnachten-kommen-menschen.webp",
+      "image_title": "An Weihnachten kommen Menschen nur in die Notaufnahme, wenn sie wirklich müssen."
+    },
+    {
+      "title": "FAZ+Nahrungsergänzung: „Vor manchen Dosierungen muss man Angst haben“",
+      "teaser": "Nahrungsergänzungsmittel boomen. Der Nährstoffexperte Martin Smollich erklärt im Gespräch, worauf man achten sollte, von welchen Präparaten er seinen Patienten abrät – und was für fast jeden sinnvoll ist.",
+      "url": "https://www.faz.net/aktuell/besser-leben/essen/nahrungsergaenzungsmittel-experte-martin-smollich-warnt-vor-gefaehrlichen-dosierungen-accg-201758779.html",
+      "image_url": "https://media0.faz.net/image/w1000/74e0366860d8/w3089h4634x3427y569/202612/cf782f37-5beb-444c-a77b-1eae4594ab37/guten-appetit-der-verkauf-von.webp",
+      "image_title": "Guten Appetit: Der Verkauf von Nahrungsergänzungsmitteln ist in Deutschland ein Milliardengeschäft."
+    },
+    {
+      "title": "Reiner Wein: Ein Jahr zum Vergessen",
+      "teaser": "Unser Weinkritiker hatte 2026 mehr mit Orthopäden und Diam-Korken zu kämpfen als mit schlechten Tropfen. Das ist seine Bilanz.",
+      "url": "https://www.faz.net/aktuell/besser-leben/essen/riss-tennisarm-und-diam-korken-ein-weinkritikers-jahr-zum-vergessen-accg-201781979.html",
+      "image_url": "https://media0.faz.net/image/w1000/d2d0f64f07c4/w3217h4825x2011y0/202607/43601.0.2351267062/unserem-weinkritiker-kamen.webp",
+      "image_title": "Unserem Weinkritiker kamen dieses Jahr etliche solcher Diam-Korken in die Quere."
+    },
+    {
+      "title": "FAZ+Reife Leistung: Warum die Weine von Günther Jauch keine Sympathieträger sind – aber trotzdem grandios",
+      "teaser": "An Mosel, Saar und Ruwer werden Weine erzeugt, die zu den spektakulärsten der Welt zählen. Das gilt auch für das Weingut von Othegraven von Günther Jauch und seiner Frau Thea Sihler.",
+      "url": "https://www.faz.net/aktuell/besser-leben/essen/warum-guenther-jauchs-weine-keine-sympathietraeger-sind-aber-trotzdem-grandios-accg-201725783.html",
+      "image_url": "https://media0.faz.net/image/w1000/1e809f03307d/w1332h1998x593y0/202608/43601.0.2490797720/tv-moderator-und.webp",
+      "image_title": "TV-Moderator und Weingutsbesitzer: Günther Jauch"
+    },
+    {
+      "title": "So isst Politik: Driving Home with Cookies",
+      "teaser": "Selbst im Regierungsviertel kehrt Weihnachtsruhe ein. Viele fahren nach Hause. Glücklich, wer im Reisegepäck noch einen dienstlichen Keks findet.",
+      "url": "https://www.faz.net/aktuell/besser-leben/essen/so-isst-politik-stollen-kekse-und-die-reise-nach-hause-accg-201798270.html",
+      "image_url": "https://media0.faz.net/image/w850/d72a3f074e32/w2016h3024x1721y0/202612/cefd5d62-d4d0-4f61-be8b-c1909d5af866/fernzug-mit-geschlossenem.webp",
+      "image_title": "Fernzug mit geschlossenem Bordbistro: aber schöner Aussicht"
+    },
+    {
+      "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
+      "teaser": "Bernadine Bluntly wurde als Tradwife berühmt – dann trennte sie sich von ihrem Mann. Ein Gespräch über konservative Scheinwelten in den USA und häusliche Gewalt unter dem Deckmantel der Bibel.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bernadine-bluntly-war-mal-tradwife-wie-sieht-sie-konservative-heute-accg-201777194.html",
+      "image_url": "https://media0.faz.net/image/w1000/fbe5a2376d5d/w2431h3646x1564y0/202612/870ab0b1-2368-4c3e-b2f3-9378203e6c1d/heute-kann-ich-endlich-ich.webp",
+      "image_title": "„Heute kann ich endlich ich selbst sein“: die frühere Tradwife Bernadine Bluntly"
+    },
+    {
+      "title": "FAZ+Rückläufige Geburtenrate: Die Welt ist aus den Fugen? Das ist kein Grund, keine Kinder zu kriegen",
+      "teaser": "Viele Leute wollen in diese Welt keine Kinder setzen. Unsere Autorin kennt das Argument noch aus den Achtzigerjahren. Und hat trotzdem Kinder bekommen. Denn das Leben lässt sich nicht kontrollieren.",
+      "url": "https://www.faz.net/aktuell/besser-leben/familie/geburtenrate-ruecklaeufig-warum-kinderlosigkeit-nicht-die-antwort-auf-die-probleme-der-welt-ist-accg-201777882.html",
+      "image_url": "https://media0.faz.net/image/w1000/1ed31f676c05/w1345h2018x871y0/202612/7b815125-1025-40af-a10f-b9c8a252caea/nach-der-reaktorkatastrophe.webp",
+      "image_title": "Nach der Reaktorkatastrophe von Tschernobyl vor 40 Jahren blieben viele Kindergärten und Spielplätze geschlossen."
+    },
+    {
+      "title": "FAZ+Geliebte Lüge: Warum der Weihnachtsmann ruhig enttarnt werden darf",
+      "teaser": "Erfahren Kinder, dass es den Weihnachtsmann nicht gibt, erleben sie eine Enttäuschung. Aber zugleich gewinnen sie etwas Wertvolles.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/warum-kinder-die-geliebte-luege-vom-weihnachtsmann-enttarnen-duerfen-accg-201782184.html",
+      "image_url": "https://media0.faz.net/image/w1000/1f6943fe4e81/w933h1400x545y0/202612/fc70dba6-70f1-4723-a8a3-e350db2cf708/nur-in-lappland-moeglich-hier.webp",
+      "image_title": "Nur in Lappland möglich? Hier fährt ein echter Weihnachtsmann mit einem echten Rentier durch echten Schnee."
+    },
+    {
+      "title": "FAZ+Kolumne „Boys Do Cry“: „Nein, das ist nicht angebrannt, das sind Röstaromen“",
+      "teaser": "An Weihnachten geraten Männer an der Gans in einen unguten Ehrgeiz und am Tisch ins Dozieren. Vom richtigen Lob bis zum Factory-Reset – ein Überlebensprogramm für die Feiertage.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/wie-beruhigt-man-maenner-am-besten-an-weihnachten-201791485.html",
+      "image_url": "https://media0.faz.net/image/w850/60a84f9b8f64/w4128h6192x2064y0/202608/43601.0.2401876855/der-autor-und-f-a-z-kolumnist.webp",
+      "image_title": "Der Autor und F.A.Z.-Kolumnist Alexander Krützfeldt"
+    },
+    {
+      "title": "FAZ+Experte klärt auf: Das bringen die klassischen Fitnessübungen wirklich",
+      "teaser": "Klimmzüge, Kniebeugen, Liegestütze: Führt man sie richtig aus, bringen die Übungen mehr, als man denkt. Ein Experte sagt, welche Fehler zu vermeiden sind und warum Sit-ups allein kein Sixpack machen.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/klassische-fitness-uebungen-bringen-mehr-als-man-denkt-diese-fehler-sind-zu-vermeiden-accg-201798388.html",
+      "image_url": "https://media0.faz.net/image/w1000/f667ffe5d0d8/w3670h5504x2854y0/202612/0ba43428-86f1-432d-a8d3-f7d6e2f6e992/auf-die-technik-kommt-es-an.webp",
+      "image_title": "Auf die Technik kommt es an: Klimmzüge gehören zu den effektivsten und beliebtesten Grundübungen aus der Welt der Fitness."
+    },
+    {
+      "title": "FAZ+Experte im Interview: „Dann müssten sie zugeben, dass Pedelec-Fahren gefährlich ist“",
+      "teaser": "Sportwissenschaftler Achim Schmidt erklärt, warum sich Unfälle mit E-Bikes häufen, der Trainingseffekt mit Motor größer ist, als viele glauben, und was bei der Verkehrswende vergessen wird.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/pedelecs-im-check-experte-achim-schmidt-ueber-nutzen-und-risiken-accg-201717505.html",
+      "image_url": "https://media0.faz.net/image/w1000/0f7ab218b64b/w3042h4563x3807y681/202612/525d50fc-c701-4117-b171-67b9258ccad3/fahrrad-fuer-sportmuffel-das.webp",
+      "image_title": "Fahrrad für Sportmuffel: „Das Tolle am Pedelec-Fahren ist, dass die Einstiegshürden wahnsinnig niedrig sind“, sagt Achim Schmidt."
+    },
+    {
+      "title": "FAZ+Trendsport Hyrox: Der Traum vom fitteren Ich",
+      "teaser": "Hyrox hat sich zu einem Massensport entwickelt. Zum Wettkampf in Frankfurt werden 10.000 Teilnehmer erwartet. Woher kommt der Hype? Zu Besuch bei zwei Männern, die den Sport zum Geschäft machten.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/hyrox-in-frankfurt-warum-der-trendsport-begeistert-201754554.html",
+      "image_url": "https://media0.faz.net/image/w1000/84f602e1d9d7/w1336h2004x1331y663/44cd3af6-dd67-4ffd-a99c-64dc1fe94f17-AV_0712_Hyrox26.jpg/trainingspartner-und-hyrox.webp",
+      "image_title": "Trainingspartner und Hyrox-Studio-Besitzer: Max Spiegel (rechts) und Konrad Machinchick"
+    },
+    {
+      "title": "FAZ+Sport in der Kälte: Warum wir im Winter weniger leistungsfähig sind",
+      "teaser": "Dass man im Winter zunimmt, liegt nicht nur an Plätzchenteller und Festessen. Wissenschaftler verweisen vielmehr auf Evolution, Biochemie und Bewegungsmangel. Doch der Körper lässt sich austricksen.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/sport-im-winter-warum-ein-bisschen-winterspeck-ganz-normal-ist-accg-201757454.html",
+      "image_url": "https://media0.faz.net/image/w850/0b39e0623b9b/w2234h3351x1723y0/202612/501edcaa-07ba-4de5-9209-f8fd12662482/gegen-den-blues-im-winter.webp",
+      "image_title": "Gegen den Blues: Im Winter bewegen sich die Menschen weniger. Dabei könnte ihnen das helfen."
+    },
+    {
+      "title": "Method Dressing im Alltag: Welche Geschichte möchte ich heute erzählen?",
+      "teaser": "Ausgerechnet die Stars zeigen auf dem roten Teppich, was Mode kann: Sie tragen Outfits, die ihren Filmfiguren entsprechen. Vom Konzept des Method Dressing können sich alle etwas abschauen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/method-dressing-was-zendaya-und-margot-robbie-uns-ueber-mode-lehren-201780455.html",
+      "image_url": "https://media0.faz.net/image/w1000/79570e0cdde3/w1333h2000x1493y0/202612/7fde8d6c-4db0-418e-af09-eb57df03fa76/schauspielerin-zendaya-bei-der.webp",
+      "image_title": "Schauspielerin Zendaya: Bei der Premiere zum dritten Teil von Dune."
+    },
+    {
+      "title": "Filmstar unter Verdacht: So stellte das FBI Marlene Dietrich nach",
+      "teaser": "Marlene Dietrich, deren Geburtstag sich an diesem Sonntag zum 125. Mal jährt, wurde intensiv vom FBI überwacht – obwohl sich der Filmstar konsequent gegen die Nationalsozialisten einsetzte.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/marlene-dietrich-und-das-fbi-wie-j-edgar-hoover-den-star-ueberwachen-liess-accg-201750480.html",
+      "image_url": "https://media0.faz.net/image/w1000/f9a1853daa25/w1830h2745x950y0/202612/cf5afffa-dc14-4c3f-a914-bc15fce1a4b9/ein-verdaechtiges-paar-marlene.webp",
+      "image_title": "Ein verdächtiges Paar? Marlene Dietrich und Jean Gabin im Juli 1943 im Nachtclub „El Morocco“ in New York"
+    },
+    {
+      "title": "Jürgen Michaelsen für Dior: „Er fragte: Was suchen Sie in Paris? Ich sagte: das Glück!“",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/wie-juergen-michaelsen-von-christian-dior-einen-neuen-namen-bekam-201760356.html",
+      "image_url": "https://media0.faz.net/image/w1000/a2a53bee0c35/w2950h4425x0y0/202003/43600.0.1400916347/4360001400916347.webp"
+    },
+    {
+      "title": "Gesellschaftsspiele: Der Spieleautor, dem die Ideen nie ausgehen",
+      "teaser": "Reiner Knizia hat mehr als 900 Spiele veröffentlicht, mehr als jeder andere. Woher kommt dieser ungehemmte Spieltrieb des promovierten Mathematikers?",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/reiner-knizia-der-spieleautor-dem-die-ideen-nie-ausgehen-accg-201762409.html",
+      "image_url": "https://media0.faz.net/image/w850/adb58216aeb5/w2418h3627x2580y375/v/2026/12/10/cFU__kHT/immer-mit-fliege-reiner-knizia.webp",
+      "image_title": "Immer mit Fliege: Reiner Knizia, geboren 1957 in Illertissen, hat mehr als 900 Spiele und Bücher veröffentlicht. Mit seiner Frau lebt er in München."
+    }
+  ]
+}

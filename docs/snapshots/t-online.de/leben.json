@@ -1,0 +1,368 @@
+{
+  "timestamp": "2026-12-31T11:58:54+00:00",
+  "url": "https://www.t-online.de/leben/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ist das \"Schönsaufen\" nur ein Mythos?",
+      "url": "https://www.t-online.de/leben/aktuelles/id_100234244/-schoensaufen-geht-das-oder-ist-es-nur-ein-mythos-neue-studie-deckt-auf.html",
+      "image_url": "https://images.t-online.de/2021/08/90696860v2/0x105:1920x1079/fit-in/1920x0/mann-und-frau-mit-je-einem-glas-wein-in-der-hand-co-abhaengige-foerdern-das-suchtverhalten-des-partners-oder-der-partnerin.jpg",
+      "image_title": "Mann und Frau mit je einem Glas Wein in der Hand: Co-Abhängige fördern das Suchtverhalten des Partners oder der Partnerin."
+    },
+    {
+      "title": "Skifahren in Europa: Diese Pisten sind geöffnet",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101538698/ski-urlaub-diese-skipisten-in-europa-sind-jetzt-geoeffnet.html",
+      "image_url": "https://images.t-online.de/2026/11/a3AgP2qx36PV/0x0:4800x3200/fit-in/1920x0/young-couple-of-skiers-skiing-in-hintertux-glacier-in-tyrol-in-mayrhofen-in-austria-winter-alps-people-ski-at-hintertuxer-gletscher-in-alpine-mountains-with-white-snow-and-blue-sky.jpg",
+      "image_title": "imago554962132"
+    },
+    {
+      "title": "Diese Sternzeichen könnten finanziell profitieren",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101587828/horoskop-finanzen-2027-welche-sternzeichen-finanziell-profitieren-koennten.html",
+      "image_url": "https://images.t-online.de/2026/12/hmLguwD1Ktcm/0x0:1536x1024/fit-in/1536x0/image.png",
+      "image_title": "Die Sternzeichen: Finanzielle Sicherheit ist für viele Menschen sehr wichtig."
+    },
+    {
+      "title": "Günstige Katzenstreu schneidet besonders gut ab",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101597368/katzenstreu-im-test-discounter-ware-siegt-bei-oeko-test.html",
+      "image_url": "https://images.t-online.de/2026/12/vmdMmeD2WCoH/0x89:2048x1365/fit-in/1920x0/gute-nachricht-fuers-katzenklo-im-labor-fand-sich-in-keiner-der-untersuchten-21-streuen-asbest-aber-in-vier-produkten-wurden-fasern-entdeckt-die-in-die-lunge-gelangen-koennen-zu-dpa-katzenstreu-im-test-6-produkte-sind-sehr-gut.jpg",
+      "image_title": "Eine Katze liegt in einem Katzenklo mit Katzenstreu"
+    },
+    {
+      "title": "Lange Schlange: Wer besonders schnell die Geduld verliert",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101597160/supermarkt-schlange-wer-am-schnellsten-den-einkauf-abbricht.html",
+      "image_url": "https://images.t-online.de/2026/12/xcJqWDsW4POy/0x144:2072x1381/fit-in/1920x0/rewe-einkauf-zu-zeiten-von-inflation-rewe-einkauf-in-einem-supermarkt-oder-discounter-shopping-at-rewe-during-times-of-inflation-shopping-at-rewe-in-a-supermarket-or-discount-store.jpg",
+      "image_title": "imago images 0869399638"
+    },
+    {
+      "title": "Das ändert sich 2027 im Restaurant",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101542156/neue-restaurant-regeln-2027-was-sich-im-to-go-geschaeft-aendert.html",
+      "image_url": "https://images.t-online.de/2026/11/qG7dnIMK9Swv/0x0:8256x5504/fit-in/1920x0/papiertuete-von-mcdonald-s-vor-einer-filiale-schifferstadt-deutschland-11-092026-eine-papiertuete-von-mcdonald-s-steht-auf-einem-autodach-vor-einer-filiale-der-fast-food-kette-symbolbild-fuer-fast-food-take-away-und-einwegverpackungen-mcdonald-s-paper-bag-in-front-of-a-restaurant-schifferstadt-germany-september-11-2026-a-mcdonald-s-paper-bag-sits-on-the-roof-of-a-car-in-front-of-a-restaurant-belonging-to-the-fast-food-chain-symbolic-image-representing-fast-food-takeout-and-single-use-packag.jpg",
+      "image_title": "imago images 0866623363"
+    },
+    {
+      "title": "Viele Zahnpasta-Hersteller müssen Rezeptur ändern",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101543562/zahnpasta-viele-hersteller-muessen-jetzt-ihre-rezeptur-aendern.html",
+      "image_url": "https://images.t-online.de/2024/10/kp4DGU-MHYVs/0x0:2048x1365/fit-in/1920x0/eine-zahnpasta-fuer-jeden-tag-universalzahncremes-erfuellen-gleich-mehrere-funktionen.jpg",
+      "image_title": "Eine Frau trägt Zahnpasta auf eine Zahnbürste auf"
+    },
+    {
+      "title": "Diese Sternzeichen brauchen dringend mal eine Pause",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101587822/horoskop-gesundheit-2027-diese-sternzeichen-muessen-tempo-rausnehmen.html",
+      "image_url": "https://images.t-online.de/2026/12/qAoL3m9CTegd/0x0:1536x1024/fit-in/1536x0/image.png",
+      "image_title": "Die Sternzeichen: Nicht immer achten wir genügend auf unser Wohlbefinden."
+    },
+    {
+      "title": "Raclette Einkaufsliste: Zutaten im Überblick",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/essen/id_100096362/raclette-einkaufsliste-die-besten-und-leckersten-zutaten-fuer-silvester-.html",
+      "image_url": "https://images.t-online.de/2022/12/KM5zDVONcRkN/0x0:2121x1414/fit-in/1920x0/image.jpg",
+      "image_title": "1144656013"
+    },
+    {
+      "title": "Rückruf bei Rewe: ja!-Fischstäbchen können Plastik enthalten",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/einkaufen/id_101595330/rueckruf-bei-rewe-ja-fischstaebchen-koennen-plastik-enthalten.html",
+      "image_url": "https://images.t-online.de/2026/12/Zpz1XwFM2EOW/0x0:3888x2592/fit-in/1920x0/fischstaebchen-in-einer-pfanne-in-fischstaebchen-der-rewe-eigenmarke-ja-koennen-kunststoffteile-stecken.jpg",
+      "image_title": "Fischstäbchen in einer Pfanne: In Fischstäbchen der Rewe-Eigenmarke ja! können Kunststoffteile stecken."
+    },
+    {
+      "title": "Werden Schokoweihnachtsmänner nach Weihnachten zu Osterhasen?",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/essen/id_101522892/supermarkt-was-mit-uebrig-gebliebenen-schokoweihnachtsmaennern-passiert.html",
+      "image_url": "https://images.t-online.de/2022/04/82970608v1002/150x100:1620x1080/fit-in/1620x0/der-schoko-weihnachtsmann-wird-nicht-zum-osterhasen-symbolbild.jpg",
+      "image_title": "Schoko Osterhase kommt aus einem Schoko Weihnachtsmann"
+    },
+    {
+      "title": "Wer steckt hinter dem Discounter-Bier?",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/trinken/id_100128830/bier-diese-brauereien-produzieren-fuer-aldi-lidl-und-netto.html",
+      "image_url": "https://images.t-online.de/2023/02/es1h8JuWST96/0x170:4000x2667/fit-in/1920x0/green-beer-bottles-on-white-background-copyright-xvladimirxnenovx-xdesignxpicsx-31570444-publicationxinxgerxsuixautxonly-copyright-vladimirxnenovx-xdesignxpics-31570444.jpg",
+      "image_title": "imago images 0197847978"
+    },
+    {
+      "title": "Ist ranzige Butter gesundheitsschädlich?",
+      "url": "https://www.t-online.de/leben/essen-und-trinken/id_63734412/ranzige-butter-essen-was-dann-im-koerper-passiert.html",
+      "image_url": "https://images.t-online.de/2021/09/89450662v2/150x100:1620x1080/fit-in/1620x0/butter-im-kuehlschrank-aufbewahrt-ist-streichfett-laenger-haltbar.jpg",
+      "image_title": "Butter: Im Kühlschrank aufbewahrt ist Streichfett länger haltbar."
+    },
+    {
+      "title": "Münzkuchen und Maskentanz: So feiert die Welt Silvester",
+      "url": "https://www.t-online.de/leben/reisen/id_101598076/silvester-weltweit-diese-braeuche-bringen-2027-glueck-und-spektakel.html",
+      "image_url": "https://images.t-online.de/2026/12/vRkqel22XraT/0x0:2048x1365/fit-in/1920x0/wie-feiern-eigentlich-andere-laender-silvester-archivbild.jpg",
+      "image_title": "Vor der Silvesterfeier in New York"
+    },
+    {
+      "title": "Gardasee 2027: Was Besucher wissen müssen",
+      "url": "https://www.t-online.de/leben/reisen/id_101596152/gardasee-kurtaxe-steigt-2027-deutlich-fuer-touristen.html",
+      "image_url": "https://images.t-online.de/2025/05/rfsnCD4iGp50/313x0:3251x2167/fit-in/1920x0/sonnenuntergang-in-sirmione-die-stadt-am-gardasee-ist-wunderschoen-aber-auch-vollkommen-ueberfuellt.jpg",
+      "image_title": "Sonnenuntergang in Sirmione: Die Stadt am Gardasee ist wunderschön, aber auch vollkommen überfüllt."
+    },
+    {
+      "title": "In diese Liste sollte sich jeder deutsche Urlauber eintragen",
+      "url": "https://www.t-online.de/leben/reisen/reisetipps/id_100736806/reisesicherheit-was-die-elefand-liste-beim-reisen-im-ausland-bringt.html",
+      "image_url": "https://images.t-online.de/2025/05/lGlVBUxIqWyN/160x0:3681x2454/fit-in/1920x0/griechenland-evakuierung-und-gastfreundschaft-fuer-die-touristen-die-gestern-abend-spaet-aus-den-von-braenden-betroffenen-gebieten-von-rhodos-in-die-geschlossenen-stadien-von-kallithia-in-venetoklio-sowie-in-zwei-gymnasium-lyceia-im-zentrum-der-stadt-rhodos-gebracht-wurden-touristen-werden-am-sonntag-23-juli-2023-mit-bussen-zum-flughafen-gebracht-damit-sie-die-insel-verlassen-koennen-das-feuer-auf-rhodos-brennt-seit-sechs-tagen-waldbraende-auf-rhodos-greece-evacuation-and-hospitality-for-tourists-ta.jpg",
+      "image_title": "imago images 0300048943"
+    },
+    {
+      "title": "Camping an der Mecklenburgischen Seenplatte: Tipps",
+      "url": "https://www.t-online.de/leben/reisen/reisetipps/id_64582700/camping-an-der-mecklenburgischen-seenplatte-tipps.html",
+      "image_url": "https://images.t-online.de/fit-in/336x0/fallback_3_2.png",
+      "image_title": "t-online news"
+    },
+    {
+      "title": "Touristen lästern über die Akropolis in Athen",
+      "url": "https://www.t-online.de/leben/reisen/id_101559874/athen-touristen-enttaeuscht-von-der-akropolis-das-stoert-sie.html",
+      "image_url": "https://images.t-online.de/2026/11/lquaefeLJOPg/75x0:810x540/fit-in/810x0/image.jpg",
+      "image_title": "GRIECHENLAND-AKROPOLIS/"
+    },
+    {
+      "title": "Eierlikör gegen Angst beim Hund? Lieber nicht",
+      "url": "https://www.t-online.de/leben/familie/haustiere-tiere/id_100562376/eierlikoer-fuer-hunde-an-silvester-dieser-tipp-ist-gefaehrlich-.html",
+      "image_url": "https://images.t-online.de/2024/12/IWLahJPnG7FV/0x0:4000x2667/fit-in/1920x0/zu-viel-laerm-an-silvester-geraten-viele-hunde-in-panik-und-bekommen-angst.jpg",
+      "image_title": "Zu viel Lärm: An Silvester geraten viele Hunde in Panik und bekommen Angst."
+    },
+    {
+      "title": "So nehmen Sie Ihrem Hund die Silvester-Angst",
+      "url": "https://www.t-online.de/leben/familie/haustiere-tiere/id_100293836/silvester-mit-hund-fruehzeitiges-training-nimmt-ihm-die-boeller-angst.html",
+      "image_url": "https://images.t-online.de/2023/12/8VxhC6UMZT4g/0x0:612x408/fit-in/612x0/hund-mit-vorbeugendem-training-koennen-sie-ihren-vierbeiner-an-laute-geraeusche-gewoehnen.jpg",
+      "image_title": "Hund: Mit vorbeugendem Training können Sie Ihren Vierbeiner an laute Geräusche gewöhnen."
+    },
+    {
+      "title": "Das sind die besten Silvesterbräuche",
+      "url": "https://www.t-online.de/leben/familie/familie-und-beruf/id_51836272/silvester-braeuche-alte-und-neue-rituale-zum-jahreswechsel.html",
+      "image_url": "https://images.t-online.de/2021/06/87012686v3/150x203:1615x1077/fit-in/1615x0/berliner-sie-sind-ein-fester-bestandteil-jeder-silvesterparty-welche-braeuche-gibt-es-sonst-zum-jahreswechsel.jpg",
+      "image_title": "Berliner: Sie sind ein fester Bestandteil jeder Silvesterparty. Welche Bräuche gibt es sonst zum Jahreswechsel?"
+    },
+    {
+      "title": "Darum knetet Ihre Katze manchmal auf Ihnen herum",
+      "url": "https://www.t-online.de/leben/familie/haustiere-tiere/id_100362360/hauskatzen-darum-knetet-ihr-haustier-mit-den-pfoten.html",
+      "image_url": "https://images.t-online.de/2024/03/XE0FbYkM7VRP/0x0:4000x2667/fit-in/1920x0/tabby-cat-in-a-playful-mood-on-a-blanket-indoors-in-cozy-room-at-home-cat-with-woolen-yarn-model-released-property-released-xkwx-feline-playing-home-adorable-domestic-pet-funny-kitty-indoors-relaxation-domestic-cat-cozy-enjoy-woolen-striped-tabby-curiosity-looking-relax-domestic-life-bed-portrait-playful-scarf-apartment-friend-family-play-little-small-wool-fur-cute-fluffy-kitten-thread-yarn-comfort-leisure-happy-knitted-paws-room-lovely-needles-plaid-purebred-hobby-relaxing.jpg",
+      "image_title": "a cute funny tabby cat playing with woolen yarn indoors in cozy room at home"
+    },
+    {
+      "title": "Was feiern wir eigentlich am 6. Januar?",
+      "url": "https://www.t-online.de/leben/familie/familie-und-beruf/id_66510040/heilige-drei-koenige-2026-wo-ist-der-6-januar-feiertag-.html",
+      "image_url": "https://images.t-online.de/2021/09/87093656v2/150x180:1620x1080/fit-in/1620x0/heilige-drei-koenige-die-anbetung-jesu-durch-die-weisen-wird-von-der-katholischen-kirche-als-sichtbarwerdung-der-goettlichkeit-jesu-und-somit-erscheinung-des-herrn-gefeiert.jpg",
+      "image_title": "Heilige Drei Könige: Die Anbetung Jesu durch die Weisen wird von der katholischen Kirche als Sichtbarwerdung der Göttlichkeit Jesu und somit Erscheinung des Herrn gefeiert."
+    },
+    {
+      "title": "Warum heißt es, \"einen Toast ausbringen\"?",
+      "url": "https://www.t-online.de/leben/alltagswissen/id_100572538/einen-toast-ausbringen-woher-die-redewendung-wirklich-kommt.html",
+      "image_url": "https://images.t-online.de/2025/01/YBVRPdtidkm6/0x0:4000x2667/fit-in/1920x0/toastscheiben-im-toaster-das-wort-toast-kommt-aus-dem-lateinischen.jpg",
+      "image_title": "Toastscheiben im Toaster: Das Wort Toast kommt aus dem Lateinischen."
+    },
+    {
+      "title": "Deshalb sollten Sie das Handy nachts ganz ausschalten",
+      "url": "https://www.t-online.de/leben/alltagswissen/id_101077754/handy-nachts-ausschalten-warum-flugmodus-nicht-genug-ruhe-bringt.html",
+      "image_url": "https://images.t-online.de/2022/01/91417548v4/150x100:1620x1080/fit-in/1620x0/kurz-vor-dem-schlafengehen-sollte-man-nicht-mehr-h-auf-das-smartphone-oder-den-laptop-schauen-denn-blauwelliges-licht-verhindert-die-melatoninausschuettung-so-dass-man-laenger-wachbleibt-und-schwierigkeiten-hat-einzuschlafen.jpg",
+      "image_title": "Mann liegt im Bett und benutzt Handy vor dem Schlafen gehen: Kurz vor dem Schlafengehen sollte man nicht mehr h auf das Smartphone oder den Laptop schauen. Denn blauwelliges Licht verhindert die Melatoninausschüttung, so dass man länger wachbleibt und Schwierigkeiten hat einzuschlafen."
+    },
+    {
+      "title": "Das steckt hinter der Redewendung \"zwischen den Jahren\"",
+      "url": "https://www.t-online.de/leben/alltagswissen/id_100560690/-zwischen-den-jahren-woher-kommt-die-redewendung-eigentlich-.html",
+      "image_url": "https://images.t-online.de/2024/12/Ix4eWxfUMqWD/0x0:2121x1414/fit-in/1920x0/image.jpg",
+      "image_title": "Eine Gruppe von Menschen feiert Silvester"
+    },
+    {
+      "title": "Kaiser & König – wo ist der Unterschied?",
+      "url": "https://www.t-online.de/leben/alltagswissen/id_100529204/kaiser-und-koenig-wo-ist-der-unterschied-.html",
+      "image_url": "https://images.t-online.de/2023/05/q685DvSs5yNl/0x89:4000x2667/fit-in/1920x0/der-koenig-grummelte-king-charles-iii-war-wohl-mit-dem-ablauf-der-kroenung-unzufrieden.jpg",
+      "image_title": "Der König grummelte: King Charles III. war wohl mit dem Ablauf der Krönung unzufrieden."
+    },
+    {
+      "title": "Dürfen Christen Schweinefleisch essen?",
+      "url": "https://www.t-online.de/leben/alltagswissen/id_100314708/duerfen-christen-eigentlich-schweinefleisch-essen-.html",
+      "image_url": "https://images.t-online.de/2024/03/DBCFtn3Gwkz3/1x0:3999x2666/fit-in/1920x0/mahlzeit-familie-tischgebet-mahl-mahlzeiten-familien-meal-family-table-prayer-meals-families-mmq-11vn-model-released-symbolfoto.jpg",
+      "image_title": "imago images 167811400"
+    },
+    {
+      "title": "Warum der Körper beim Abnehmen gegensteuert",
+      "url": "https://brand.story.t-online.de/leben-mit-starkem-uebergewicht-warum-der-koerper-beim-abnehmen-gegensteuert-und-was-wirklich-hilft/",
+      "image_url": "https://images.t-online.de/2026/12/d3YCDp5wzllr/0x1:1920x1280/fit-in/1920x0/image.jpg"
+    },
+    {
+      "title": "Wie aktive ETFs ein regelmäßiges Zusatzeinkommen ermöglichen können",
+      "url": "https://brand.story.t-online.de/regelmaessige-ertraege-aus-aktien/",
+      "image_url": "https://images.t-online.de/2026/11/z0OFCGoIQzx-/0x0:900x600/fit-in/900x0/image.jpg"
+    },
+    {
+      "title": "Versichern und Vorsorgen: Tipps für Ihren optimalen Schutz",
+      "url": "https://www.t-online.de/finanzen/versichern-und-vorsorgen/",
+      "image_url": "https://images.t-online.de/2023/05/ElbUS2cZCd3A/21x0:959x639/fit-in/959x0/image.jpg",
+      "image_title": "1059538634"
+    },
+    {
+      "title": "Warum benötige ich eine Banking-App?",
+      "url": "https://brand.story.t-online.de/t-online-erklaert-mobile-banking/",
+      "image_url": "https://images.t-online.de/2026/09/dPG5B9PdPgYo/0x0:1200x800/fit-in/1200x0/image.jpg"
+    },
+    {
+      "title": "So schaffen Sie ein Fundament für die finanzielle Zukunft Ihrer Kinder",
+      "url": "https://www.t-online.de/finanzen/aktuelles/id_101445266/von-klein-an-gross-sparen-.html",
+      "image_url": "https://images.t-online.de/2026/09/7yo5zvZXYROD/150x0:1620x1080/fit-in/1620x0/mit-der-fruehstartrente-und-dem-juniordepot-legen-sie-wertvolle-grundsteine-fuer-die-zukunftsvorsorge-ihrer-kinder.jpg",
+      "image_title": "Früh anfangen, langfristig vorsorgen: Mit einem JuniorDepot können Eltern bereits mit kleinen Beträgen zur finanziellen Vorsorge ihrer Kinder beitragen. Die Frühstartrente könnte dafür einen zusätzlichen Impuls geben."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-31T11:58:49+00:00",
+  "url": "https://www.gmx.net/magazine/ratgeber/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.gmx.net/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-search/search.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": []
+}

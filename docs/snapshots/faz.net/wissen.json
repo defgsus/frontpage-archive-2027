@@ -1,0 +1,401 @@
+{
+  "timestamp": "2026-12-31T11:59:05+00:00",
+  "url": "https://www.faz.net/aktuell/wissen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Postliberalismus und Religion: Das Phantom der Kirche",
+      "teaser": "Die intellektuelle Bewegung des Postliberalismus knüpft wie der präfaschistische Antiliberalismus um 1900 an die Staatsphilosophie der Gegenrevolution um 1800 an. Politisches Heil verspricht „das Katholische“.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/postliberalismus-und-katholizismus-accg-201712938.html"
+    },
+    {
+      "title": "FAZ+Kolumne „Gesundheitsmythen“: „In etwa 90 Prozent der Fälle findet man eine Ursache für den Schwindel“",
+      "teaser": "Gegen Schwindel kann man nichts machen, glauben viele. Doch gerade die häufigste Form lässt sich gut behandeln. Was hinter dem Schwindel steckt und wann es ein Notfall ist.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/schwindel-ursachen-warnsignale-und-wann-er-gut-behandelbar-ist-accg-201815110.html",
+      "image_url": "https://media0.faz.net/image/w1200/0330b8848bc6/w4000h2250x0y209/e46a317e-1b3c-4f27-afec-2bca4933834d-AV_Kreisel_231221.jpg/ploetzlich-dreht-sich-alles.webp",
+      "image_title": "Plötzlich dreht sich alles? Jeder Dritte erlebt einmal eine Schwindelepisode."
+    },
+    {
+      "title": "FAZ+Anfänge des Zündelns: Seit wir am Feuer sitzen",
+      "teaser": "Kaum eine Erfindung war folgenreicher als das gezielte Entfachen von Flammen. Neuen Funden zufolge waren Angehörige unserer Gattung schon früh dazu imstande.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zaehmung-des-feuers-welche-menschen-das-zuendeln-erfanden-accg-110810844.html",
+      "image_url": "https://media0.faz.net/image/w1200/5a6e3edaa887/w3600h2025x0y338/201805/431.0.19938120/feuer-verbindet.webp",
+      "image_title": "Feuer verbindet."
+    },
+    {
+      "title": "FAZ+Theologie und Gesellschaft: Der Tod des Kulturprotestantismus",
+      "teaser": "Durch Anpassung der kirchlichen Botschaft an die bürgerliche Leitkultur wollten protestantische Theologen die Eliten und das Volk missionieren. Das Projekt war akademisch erfolgreich und ist praktisch gescheitert.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/der-kulturprotestantismus-ist-tot-accg-201710531.html",
+      "image_url": "https://media0.faz.net/image/w1200/4998ce3343c9/w5698h3205x0y146/202612/7074577c-695d-433d-ae9c-6b5f9072c6c8/den-historischen-hintergrund.webp",
+      "image_title": "Den historischen Hintergrund darf man nach Belieben ergänzen: Die Krippe im Berliner Dom legt den Kulturprotestantismus als Universalismus aus."
+    },
+    {
+      "title": "Cyberangriffe: Ist nichts mehr sicher?",
+      "teaser": "Die Zeiten, in denen es online noch sicher war, sind vorbei. Das zeigten diverse Vorfälle in diesem Jahr. Doch es gibt auch eine gute Seite der neuen KI-Welt.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-cyberangriffe-wie-openai-agenten-die-digitale-sicherheit-erschuettern-accg-201806897.html",
+      "image_url": "https://media0.faz.net/image/w1100/4f90cc481572/w4300h2419x0y313/202609/43601.0.2590090696/openai-chef-sam-altman-nimmt.webp",
+      "image_title": "OpenAI-Chef Sam Altman nimmt an einer UN-Sicherheitssitzung nach dem Huggingface-Vorfall teil."
+    },
+    {
+      "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
+      "image_url": "https://media0.faz.net/image/w1100/0e9c743205fb/w2884h1622x260y0/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
+    },
+    {
+      "title": "Zwischen den Jahren: An den Geburtstagen der Götter bleibt man besser faul",
+      "teaser": "Tage „zwischen den Jahren“ gab es auch im alten Ägypten. Dort hütete man sich in dieser Zeit ebenfalls vor einem Übermaß an Aktivität.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zwischen-den-jahren-so-faulenzten-schon-die-alten-aegypter-201810324.html",
+      "image_url": "https://media0.faz.net/image/w1100/f9669c69ada1/w3466h1950x0y854/202612/373ea1f4-df71-4ade-aff0-d78977fbab04/kommt-am-letzten-tag-zu-ehren.webp",
+      "image_title": "Kommt am letzten Tag zu Ehren: Nephthys, Göttin für Fragen der Geburt und der Bestattung"
+    },
+    {
+      "title": "Fakt oder Mythos: Was sahen die Heiligen Drei Könige?",
+      "teaser": "War der Stern von Bethlehem tatsächlich ein astronomisches Ereignis? Um das herauszufinden, hat ein Forscher 529 Millionen mögliche Bahnen von Himmelskörpern untersucht.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/stern-von-bethlehem-mit-physiker-scheitert-an-529-millionen-simulationen-201795368.html",
+      "image_url": "https://media0.faz.net/image/w100/3e14b0d26d77/w1000h1000x0y281/201311/1.2906961/manfred-lindinger.webp",
+      "image_title": "Manfred Lindinger"
+    },
+    {
+      "title": "FAZ+KI-Wissenschaft: Geburt einer neuen Biologie",
+      "teaser": "KI-Agenten haben in Erbgut-Datenbanken erstaunliche Entdeckungen gemacht. Wie werden die Algorithmen die Biologie als Wissenschaft verändern?",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/ki-und-biologie-was-anthropics-algorithmen-in-gendaten-entdeckt-haben-accg-201791574.html",
+      "image_url": "https://media0.faz.net/image/w100/f5bc9388604b/w460h460x244y59/201401/1.2906465/joachim-mueller-jung.webp",
+      "image_title": "Joachim Müller-Jung"
+    },
+    {
+      "title": "Frohe Weihnachten: „Wenigstens hat er sich die Zeit genommen, ‚Grüse‘ falsch zu schreiben!“",
+      "teaser": "Fast jeder Zweite würde Weihnachtspost von Künstlicher Intelligenz schreiben lassen. Zumindest machen sich manche noch die Mühe, nachträglich Fehler einzubauen.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-schreibt-weihnachtspost-schreibfehler-unbedingt-einbauen-201774885.html",
+      "image_url": "https://media0.faz.net/image/w100/fb601c64b388/w448h448x274y61/202404/1.9638796/piotr-heller.webp",
+      "image_title": "Piotr Heller"
+    },
+    {
+      "title": "Pestizidzulassungen: So wird Umwelt zur lästigen Nebensache abgewertet",
+      "teaser": "Das Umweltbundesamt soll sein Vetorecht bei der Zulassung von Pestiziden verlieren. Das gleicht einem Angriff auf unser wichtigstes Lebensmittel: das Wasser.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/umweltbundesamt-verliert-vetorecht-drohen-mehr-pestizide-im-trinkwasser-201777215.html",
+      "image_url": "https://media0.faz.net/image/w100/f0562a47b12e/w474h474x250y72/202311/1.9283077/frauke-zbikowski.webp",
+      "image_title": "Frauke Zbikowski"
+    },
+    {
+      "title": "Golfstrom-Abschwächung: Konjunktur für Klimamärchen",
+      "teaser": "Was passiert, wenn der Golfstrom wegen der Erwärmung schwächelt, ist für wilde Phantasien immer gut. Forscher haben 72 Szenarien durchgespielt. Entwarnung, rufen nun einige – und verfälschen so radikal die Realität.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/klimaberichterstattung-was-passiert-wenn-der-golfstrom-schwaechelt-201764078.html",
+      "image_url": "https://media0.faz.net/image/w100/f5bc9388604b/w460h460x244y59/201401/1.2906465/joachim-mueller-jung.webp",
+      "image_title": "Joachim Müller-Jung"
+    },
+    {
+      "title": "Wissenschaftliche Paper: Kopf runter, die Intelligenzwelle rollt",
+      "teaser": "In der Wissenschaft gibt es kein Verschnaufen mehr, seitdem die KI den Takt vorgibt. Die Beschleunigung wird in den USA bald durch verpflichtende Preprints von höchster Stelle forciert. Ist das noch gesund für den Fortschritt?",
+      "url": "https://www.faz.net/aktuell/wissen/forschung-politik/ki-und-preprints-rollt-die-intelligenzwelle-ueber-die-wissenschaft-hinweg-201751582.html",
+      "image_url": "https://media0.faz.net/image/w100/f5bc9388604b/w460h460x244y59/201401/1.2906465/joachim-mueller-jung.webp",
+      "image_title": "Joachim Müller-Jung"
+    },
+    {
+      "title": "KI-Industrie: Das Gerede von der Superintelligenz dient als Ablenkungsmanöver",
+      "teaser": "KI-Konzerne wollen uns vor der übermenschlichen Intelligenz von morgen beschützen. Mit dieser Rhetorik verschleiern sie aber ihre Verantwortung für die Probleme, die ihre Produkte heute schaffen.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/superintelligenz-warum-der-begriff-mehr-ablenkung-als-versprechen-ist-201722909.html",
+      "image_url": "https://media0.faz.net/image/w100/fb601c64b388/w448h448x274y61/202404/1.9638796/piotr-heller.webp",
+      "image_title": "Piotr Heller"
+    },
+    {
+      "title": "EMoji-Etikette: Was soll dieses Herz mir sagen?",
+      "teaser": "In Textnachrichten ersetzen Emojis die Mimik. Schlimm nur, wenn die Smileys keinen Sinn ergeben. Doch jedes verschickte Herz hat eine Wirkung beim Empfänger. Warum man der KI mal einen Kuss-Sticker schicken sollte.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/emoji-etikette-warum-man-der-ki-mal-einen-kuss-sticker-senden-sollte-201709705.html",
+      "image_url": "https://media0.faz.net/image/w100/7909055f6696/w446h446x284y95/201912/1.6526459/johanna-kuroczik.webp",
+      "image_title": "Johanna Kuroczik"
+    },
+    {
+      "title": "Projekt Starmind: Das wäre vielleicht nicht nur das Ende des Nachthimmels",
+      "teaser": "Das Raumfahrtunternehmen SpaceX hat die behördliche Erlaubnis, eine Satellitenkonstellation aus einer Million Datencenter im Erdorbit aufzubauen. So wie das geplant ist, sollte es nicht nur Astronomen bestürzen.",
+      "url": "https://www.faz.net/aktuell/wissen/weltraum/spacex-plant-eine-million-datencenter-im-all-was-starmind-fuer-die-erde-bedeutet-201724116.html",
+      "image_url": "https://media0.faz.net/image/w100/7a9a686c0462/w366h366x340y97/201108/1.1126098/ulf-von-rauchhaupt.webp",
+      "image_title": "Ulf von Rauchhaupt"
+    },
+    {
+      "title": "Schlafforschung: Ab ins Netz",
+      "teaser": "Zu Schlaf wird zwar viel geforscht, aber hauptsächlich an Wirbeltieren. Dass auch Spinnen ähnliche Gewohnheiten haben, zeigt nun eine neue Studie. Deren Ergebnisse taugen auch als Gute-Nacht-Geschichte.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/schlafen-spinnen-wie-wir-forscher-der-uni-bonn-haben-antworten-201621901.html",
+      "image_url": "https://media0.faz.net/image/w100/2bdcb0803d50/w2642h2642x1180y445/202604/f525b0ed-7ec0-43f7-95fd-9e256c4f1c4c/laura-fraeulin.webp",
+      "image_title": "Laura Fräulin"
+    },
+    {
+      "title": "FAZ+Botanik-Kolumne: Streber und Schmarotzer",
+      "teaser": "Manche Tiere sind fleißiger, geschickter oder haben andere Vorlieben als ihre Artgenossen. Das könnte sich für bestimmte Ökosysteme, etwa den Bergwald, als Vorteil erweisen.",
+      "url": "https://www.faz.net/aktuell/wissen/ab-in-die-botanik/tannenhaeher-mit-vorlieben-die-den-bergwald-retten-accg-201781795.html",
+      "image_url": "https://media0.faz.net/image/w880/ce18ca1e90c1/w7581h4264x0y396/202612/e45f4510-2f57-4c58-a553-3a1b379fb646/wird-von-geschickten.webp",
+      "image_title": "Wird von geschickten Tannenhähern gesät: Zirbelkiefern an der Baumgrenze."
+    },
+    {
+      "title": "JAhreswechsel: Das bessere Feuerwerk",
+      "teaser": "Silberne Funken und goldene Sterne am Silvesterhimmel könnten so schön sein. Wären da nicht Lärm, Rauch und Dreck. Daran kann man etwas ändern.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/silvesterfeuerwerk-kann-es-leiser-sauberer-und-sicherer-werden-accg-201776745.html",
+      "image_url": "https://media0.faz.net/image/w880/92b41067ed68/w5000h2812x0y61/202212/43600.0.1367348011/grossfeuerwerk-in-rikuzen.webp",
+      "image_title": "Großfeuerwerk in Rikuzen-Takata, Japan"
+    },
+    {
+      "title": "Evolution: „Da, wo ich geboren bin, kann es nicht schlecht gewesen sein“",
+      "teaser": "Auch Tiere haben ein Zuhause: Nester, Bauten, Höhlen. Aber was sind die Kriterien für ihre Wahl? Gespräch mit dem Zoologen und Evolutionsbiologen Josef Reichholf.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-tiere-ihr-zuhause-waehlen-accg-201773109.html",
+      "image_url": "https://media0.faz.net/image/w920/0161997fe3fb/w4984h2136x0y540/202605/43601.0.2157836173/zuhause-ein-sicherer-bau-fuer.webp",
+      "image_title": "Zuhause: ein sicherer Bau für Mensch und Tier."
+    },
+    {
+      "title": "Biodiversität: Der neue Artenschutz",
+      "teaser": "Beim Artenschutz wurden bisher vor allem die Regionen geschützt, in denen besonders viele Spezies bedroht sind. Nun schlagen Forscher ein anderes Konzept vor – und definieren neue Hotspots.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/artenschutz-neu-gedacht-forscher-definieren-globale-hotspots-der-biodiversitaet-accg-201783649.html",
+      "image_url": "https://media0.faz.net/image/w1100/bb18a7f61b95/w3400h1912x0y182/201408/431.0.37445431/neu-vorgeschlagener-hotspot.webp",
+      "image_title": "Neu vorgeschlagener Hotspot: Regenwald im Kongo-Becken"
+    },
+    {
+      "title": "FAZ+Schlafende Supervulkane: Wann explodiert ein Feuerberg?",
+      "teaser": "Die Angst, dass ein Supervulkan ausbricht, ist groß. Geoforscher können mit seismischen Wellen die Eruptionsgefahren nun besser abschätzen.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/wann-bricht-ein-supervulkan-aus-seismische-wellen-liefern-neue-antworten-accg-201778429.html",
+      "image_url": "https://media0.faz.net/image/w1100/75ac94d31fb6/w5849h3290x0y0/202612/e2a4ad7e-23de-400f-b4d2-00f869a6b37a/truegerisches-idyll-blick.webp",
+      "image_title": "Trügerisches Idyll? Blick über die Landschaft zum Tobasee auf Sumatra"
+    },
+    {
+      "title": "Hirnforschung: „Ich bin für eine Altersbeschränkung von KI“",
+      "teaser": "Der Neurologe Martin Korte erforscht, wie unser Gehirn lernt und sich erinnert. Und damit auch, wann Social Media und KI unserem Denken schaden.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/neurologe-martin-korte-was-ki-und-social-media-mit-unserem-gehirn-machen-accg-201802029.html",
+      "image_url": "https://media0.faz.net/image/w920/5c1dfebb3340/w5486h2351x0y872/202403/43601.0.1456386578/unterricht-mit-dem-ipad-in-der.webp",
+      "image_title": "Unterricht mit dem IPad in der Obereider Grundschule in Rendsburg am 08.03.2024."
+    },
+    {
+      "title": "Sehverlust: Ist eine kaputte Zelluhr die Ursache für Makuladegeneration?",
+      "teaser": "Im Alter können viele Menschen nicht mehr richtig scharf sehen. Forscher zeigen nun, dass „falsch tickende“ Immunzellen eine Ursache sein könnten.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/was-die-trockene-altersbedingte-makuladegeneration-ausloest-accg-201810038.html",
+      "image_url": "https://media0.faz.net/image/w1100/572bb493ef7d/w4384h2466x0y247/201905/43600.0.15936904/mit-einem-augenscan-laesst.webp",
+      "image_title": "Mit einem Augenscan lässt sich eine altersbedingte Makuladegeneration (AMD) gut diagnostizieren."
+    },
+    {
+      "title": "Psychologie: Bin ich wichtig für dich?",
+      "teaser": "Menschen profitieren ein Leben lang davon, wenn sie als Kind spüren, dass sie etwas zählen. Psychologen erklären dies mit dem Konzept vom Mattering. Demnach ist nicht nur Lob gemeint.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/mattering-warum-kinder-spueren-muessen-dass-sie-zaehlen-accg-201763761.html",
+      "image_url": "https://media0.faz.net/image/w1100/298191416a65/w6401h3601x0y333/202603/43601.0.1900802151/es-gehoert-nicht-viel-dazu.webp",
+      "image_title": "Es gehört nicht viel dazu, Kindern das Gefühl zu geben, wichtig zu sein."
+    },
+    {
+      "title": "Symptome, Prognose, Therapie: Was man über Lungenkrebs wissen muss",
+      "teaser": "Je früher Lungenkrebs erkannt wird, umso besser die Prognose. Das liegt auch an neuen Therapien. Wie erkennt man frühe Symptome und für wen kommt das neue Screening in Frage?",
+      "url": "https://www.faz.net/aktuell/wissen/krebsmedizin/lungenkrebs-erkennen-welche-fruehen-symptome-auftreten-koennen-201316938.html",
+      "image_url": "https://media0.faz.net/image/w920/ef14e50d9ecb/w4613h1976x0y303/202312/43600.0.2244087865/ein-arzt-betrachtet-ein-mrt.webp",
+      "image_title": "Ein Arzt betrachtet ein MRT Bild einer Lunge mit einem Karzinom."
+    },
+    {
+      "title": "MSD und Moderna: Positive Testergebnisse für Hautkrebs-mRNA-Impfstoff",
+      "teaser": "Die Covid-Pandemie machte mRNA-Impfstoffe bekannt. Stets war die Hoffnung, dass sie auch bei Krebs wirken. Zwei US-Pharmafirmen könnten nun Patienten Hoffnung machen, die an schwarzem Hautkrebs leiden.",
+      "url": "https://www.faz.net/aktuell/wissen/krebsmedizin/hautkrebs-mrna-impfstoff-msd-und-moderna-melden-erfolg-accg-201142589.html",
+      "image_url": "https://media0.faz.net/image/w1100/97182a27f810/w3000h1687x0y156/201402/431.0.39758503/in-einem-rostocker-labor.webp",
+      "image_title": "In einem Rostocker Labor betrachtet eine Doktorandin ein Monitorbild von Melanom-Zellen (schwarzer Hautkrebs)."
+    },
+    {
+      "title": "Neue Früherkennung: Was nützt das Krebsscreening für Raucher?",
+      "teaser": "Es gibt für starke Raucher ein neues Früherkennungsprogramm. Radiologe Hans-Ulrich Kauczor erklärt, wer davon profitiert und welche Risiken es gibt.",
+      "url": "https://www.faz.net/aktuell/wissen/krebsmedizin/krebs-frueherkennung-fuer-raucher-fuer-wen-sich-das-neue-screening-besonders-lohnt-accg-200678310.html",
+      "image_url": "https://media0.faz.net/image/w1100/31ae3c921a3f/w2823h1588x0y135/201604/431.0.30075899/vor-allem-bei-frauen-steigt.webp",
+      "image_title": "Vor allem bei Frauen steigt die Lungenkrebsrate an."
+    },
+    {
+      "title": "Im All: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "teaser": "6 Stunden und 20 Minuten verbringen zwei ISS-Astronauten an Heiligabend bei einem Außeneinsatz. Die Probleme mit dem Kühlkreislauf konnten sie aber noch nicht ganz beheben.",
+      "url": "https://www.faz.net/aktuell/wissen/weltraum/iss-astronauten-scheitern-an-heiligabend-bei-reparatur-des-kuehlkreislaufs-accg-201804817.html",
+      "image_url": "https://media0.faz.net/image/w920/823af88d2c8e/w2560h1097x0y171/202612/1cc1ee28-be10-4582-a772-35ac16cfe03e/die-astronauten-anil-menon.webp",
+      "image_title": "Die Astronauten Anil Menon (links) und Joshua Kutryk führen Arbeiten an der ISS durch."
+    },
+    {
+      "title": "Urtümliche Galaxie: Eine Nische für die ersten Sterne?",
+      "teaser": "Im Licht eines fernen Quasars haben Astronomen die ursprünglichste je beobachtete Galaxie entdeckt. Ihre Sterne dürften auf ungewöhnliche Weise entstanden sein – sofern sie welche enthält.",
+      "url": "https://www.faz.net/aktuell/wissen/weltraum/urknall-galaxie-ump-dla-1-spuren-der-ersten-sterne-entdeckt-201793781.html",
+      "image_url": "https://media0.faz.net/image/w1100/b5670640293a/w5702h3207x0y259/202612/af99c339-92bc-4f6b-a762-2b10e44206a5/kuenstlerische-darstellung-der.webp",
+      "image_title": "Künstlerische Darstellung der Galaxie UMP-DLA-1 (links), hinter der sich aus unserer Sicht ein ferner Quasar (rechts) befindet."
+    },
+    {
+      "title": "Bücher des Jahres 2026: Wettlauf zum Mond",
+      "teaser": "Die Raumfahrt hat einen alten Sehnsuchtsort wiederentdeckt. Doch dieses Mal will man für längere Zeit auf dem Trabanten bleiben. Die USA und China wollen ihn zum Außenposten ausbauen.",
+      "url": "https://www.faz.net/aktuell/wissen/weltraum/wettlauf-zum-mond-nasa-und-china-wollen-eine-mondbasis-bauen-201603333.html",
+      "image_url": "https://media0.faz.net/image/w1100/de61b57836d6/w5943h3343x158y0/202610/43601.0.2655345478/langsam-bewegt-sich-der.webp",
+      "image_title": "Langsam bewegt sich der Vollmond durch den Erdschatten einer Mondfinsternis in der Vollmondphase. Langwelliges Sonnenlicht wird durch die Erdatmosphäre in den Kernschatten hinein gebrochen, weshalb unser Trabant rötlich erscheint (rechts). Bild aus dem Band „Auf dem Weg zum Mond“ von „National Geographic Deutschland“"
+    },
+    {
+      "title": "Ozeane: Auf zu neuen Stränden!",
+      "teaser": "Unechte Karettschildkröten nisten an den Stränden, an denen sie selbst aus dem Ei geschlüpft sind. Wie erklärt sich, dass in Spanien nun Schildkrötennester gefunden wurden, wo zuvor nie welche waren?",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/warum-karettschildkroeten-jetzt-an-neuen-straenden-in-spanien-nisten-accg-201809569.html",
+      "image_url": "https://media0.faz.net/image/w920/edb5dbd07301/w6322h2709x0y754/202612/664ff748-1f21-4a75-8919-2508083758e6/eine-unechte.webp",
+      "image_title": "Eine Unechte Karettschildkröte startet ihr Leben im Ozean."
+    },
+    {
+      "title": "Evolution: „Da, wo ich geboren bin, kann es nicht schlecht gewesen sein“",
+      "teaser": "Auch Tiere haben ein Zuhause: Nester, Bauten, Höhlen. Aber was sind die Kriterien für ihre Wahl? Gespräch mit dem Zoologen und Evolutionsbiologen Josef Reichholf.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-tiere-ihr-zuhause-waehlen-accg-201773109.html",
+      "image_url": "https://media0.faz.net/image/w1100/310526ec8766/w4441h2498x257y326/202605/43601.0.2157836173/zuhause-ein-sicherer-bau-fuer.webp",
+      "image_title": "Zuhause: ein sicherer Bau für Mensch und Tier."
+    },
+    {
+      "title": "Biodiversität: Der neue Artenschutz",
+      "teaser": "Beim Artenschutz wurden bisher vor allem die Regionen geschützt, in denen besonders viele Spezies bedroht sind. Nun schlagen Forscher ein anderes Konzept vor – und definieren neue Hotspots.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/artenschutz-neu-gedacht-forscher-definieren-globale-hotspots-der-biodiversitaet-accg-201783649.html",
+      "image_url": "https://media0.faz.net/image/w1100/bb18a7f61b95/w3400h1912x0y182/201408/431.0.37445431/neu-vorgeschlagener-hotspot.webp",
+      "image_title": "Neu vorgeschlagener Hotspot: Regenwald im Kongo-Becken"
+    },
+    {
+      "title": "Stromversorgung: Wenn das Wasser fehlt",
+      "teaser": "Gastbeitrag Um auch in Zukunft genügend Energie zu haben, müssen Länder den Klimawandel stärker mit einberechnen. Wie kann man Kraftwerke klimasicher machen?",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/klimawandel-bedroht-kraftwerke-wenn-wasser-fuer-strom-fehlt-accg-201795168.html",
+      "image_url": "https://media0.faz.net/image/w920/eee21e5f5885/w6144h2633x0y1026/202606/43601.0.2261270989/das-schweizer-atomkraftwerk.webp",
+      "image_title": "Das Schweizer Atomkraftwerk Beznau musste im Sommer vom Netz genommen werden: Die Aare war zu warm geworden, um Wasser für die Kühlung zu liefern."
+    },
+    {
+      "title": "FAZ+Schlafende Supervulkane: Wann explodiert ein Feuerberg?",
+      "teaser": "Die Angst, dass ein Supervulkan ausbricht, ist groß. Geoforscher können mit seismischen Wellen die Eruptionsgefahren nun besser abschätzen.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/wann-bricht-ein-supervulkan-aus-seismische-wellen-liefern-neue-antworten-accg-201778429.html",
+      "image_url": "https://media0.faz.net/image/w1100/75ac94d31fb6/w5849h3290x0y0/202612/e2a4ad7e-23de-400f-b4d2-00f869a6b37a/truegerisches-idyll-blick.webp",
+      "image_title": "Trügerisches Idyll? Blick über die Landschaft zum Tobasee auf Sumatra"
+    },
+    {
+      "title": "Frühe Deichbauprojekte: Kluger Küstenschutz und alte Konflikte",
+      "teaser": "Wie Umwelthistoriker helfen, die Klimaanpassung an der deutschen Nordseeküste zu verbessern. Eine Bestandsaufnahme zu den Anfängen des Deichschutzes.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/die-umweltgeschichte-der-ersten-deichbau-konflikte-an-der-nordsee-accg-201774419.html",
+      "image_url": "https://media0.faz.net/image/w1100/ae155b069c13/w3000h1687x0y154/201703/431.0.25825785/ein-deich-in-der-groessten.webp",
+      "image_title": "Ein Deich in der größten nordfriesischen Hallig Langeneß, die während eines Orkans überspült wurde."
+    },
+    {
+      "title": "FAZ+Seltene Erden: Schätze aus alten High-Tech-Magneten",
+      "teaser": "Kein elektronisches Gerät, keine Windkraftanlage funktioniert heute ohne Seltene Erden. Fast alle diese Rohstoffe kommen aus China. Neue Recyclingverfahren könnten diese Abhängigkeit verringern.",
+      "url": "https://www.faz.net/aktuell/wissen/physik-mehr/magnete-mit-seltenen-erden-neue-recyclingverfahren-accg-201721438.html",
+      "image_url": "https://media0.faz.net/image/w920/4d14e2ed5ffc/w3000h1285x0y508/201012/431.0.52746479/ein-arbeiter-entnimmt-einer.webp",
+      "image_title": "Ein Arbeiter entnimmt einer alten Festplatte die magnetischen Teile."
+    },
+    {
+      "title": "Plastik: Wie sich Silikone recyceln lassen",
+      "teaser": "Die Stabilität und die Hitzebeständigkeit des Materials führen dazu, dass sich Schnuller, Dichtungen und Schläuche aus Silikon kaum recyceln lassen. Ein Zufall liefert eine neue Idee.",
+      "url": "https://www.faz.net/aktuell/wissen/physik-mehr/plastikrecycling-silikon-in-seine-chemischen-bausteine-zerlegt-accg-201635533.html",
+      "image_url": "https://media0.faz.net/image/w1100/7e767d0ef04f/w5118h2879x0y486/202611/200f9926-465e-4375-978a-204c288d2d05/laesst-sich-auskochen-und-nun.webp",
+      "image_title": "Lässt sich auskochen und nun auch recyceln: ein Schnuller aus Silikon"
+    },
+    {
+      "title": "Astronomie und Kunst: Was der Himmel der „Sternennacht“ verrät",
+      "teaser": "Muss die Geschichte eines der berühmtesten Werke van Goghs neu geschrieben werden? Astronomen haben die Sterne auf dem Gemälde erneut mit dem echten Nachthimmel abgeglichen.",
+      "url": "https://www.faz.net/aktuell/wissen/physik-mehr/astronomen-entschluesseln-geheimnis-in-van-goghs-sternennacht-201605192.html",
+      "image_url": "https://media0.faz.net/image/w1100/17c1956f6e8d/w1920h1080x0y0/202610/67a094b3-ae62-45fd-a40e-ee7dfd8e6002/phantasie-oder-beobachtung.webp",
+      "image_title": "Phantasie oder Beobachtung? Forscher fordern, van Goghs „Sternennacht“ neu zu bewerten."
+    },
+    {
+      "title": "Silvesterrätsel 2026: Leiden Sie an Computernostalgie?",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/klick-silvesterraetsel-2026-201738410.html",
+      "image_url": "https://media0.faz.net/image/w920/6050fed83b20/w6532h2799x0y100/202612/12944549-a647-418c-afa0-470509f4f0b1/knum6djkqltj.webp"
+    },
+    {
+      "title": "Mathematik und KI: KI-Modell von OpenAI beweist unter anderem die Schanuel- und die ABC-Vermutung",
+      "teaser": "KI-Firmen überbieten sich im Lösen wichtiger mathematischer Probleme. Nun trifft es unter anderem eine prominente Vermutung aus der Zahlentheorie, um die seit Jahren ein mathematisches Drama tobt.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-mathematik-wie-openai-mit-anthropic-gleichzieht-accg-201774521.html",
+      "image_url": "https://media0.faz.net/image/w1100/0dd18ce65f20/w4368h2457x182y0/202612/110ad7cb-1af8-4ada-bcf1-2e534bb62022/kein-kinderkram-die-sogenannte.webp",
+      "image_title": "Kein Kinderkram: Die sogenannte ABC-Vermutung spaltet seit 14 Jahren die Mathematiker."
+    },
+    {
+      "title": "Kryptographie: Was ist noch sicher vor KI?",
+      "teaser": "KI-Systeme lösen ein mathematisches Problem nach dem anderen. Für die Sicherheit von Internet oder Kryptowährungen verheißt das nichts Gutes.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/das-mathe-talent-der-ki-gefaehrdet-die-kryptographie-201731666.html",
+      "image_url": "https://media0.faz.net/image/w1100/790f9aa154e2/w7104h3996x0y226/202612/2714f399-11f4-45e2-a4f4-0e0d1487eafd/gitter-kryptographie-anno-1550.webp",
+      "image_title": "Gitter-Kryptographie anno 1550: Replik eines „Cardan-Grille“. Es wurde über einen unverfänglichen Text gelegt. Die Löcher markierten dann die Buchstaben einer darin verborgenen Geheimbotschaft."
+    },
+    {
+      "title": "Griechenland: Gewaltiges Mosaik aus Zeiten Alexanders des Großen freigelegt",
+      "teaser": "Wunderschöne Nymphen und Blumen aus Tausenden kleinen Kieseln, drumherum ein luxuriöser Festsaal – in Nordgriechenland haben Archäologen einen Sensationsfund gemacht.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/aus-der-zeit-von-aristoteles-riesiges-mosaik-in-griechenland-entdeckt-accg-201805880.html",
+      "image_url": "https://media0.faz.net/image/w920/851addff2231/w2353h1008x123y56/202612/ede7270b-b4a1-4c5e-adfa-8a3d5f4b8ec6/archaeologen-haben-im-antiken.webp",
+      "image_title": "Archäologen haben im antiken Mieza im Norden Griechenlands ein außergewöhnliches, 150 Quadratmeter großes Kieselmosaik aus der Mitte des 4. Jahrhunderts vor Christus entdeckt."
+    },
+    {
+      "title": "Einzigartiger Fund: Archäologen entdecken wohl Grab von Ramses’ Familie",
+      "teaser": "Rund 30 Kilometer südlich von Kairo sind Forscher auf zwei Sarkophage gestoßen. Die ägyptische Regierung spricht wegen ihrer Verbindung zur königlichen Familie von einem außergewöhnlichen Fund.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/pharao-ramses-ii-archaeologen-entdecken-offenbar-grab-von-familienmitgliedern-201797531.html",
+      "image_url": "https://media0.faz.net/image/w1100/72f34b8d0bd9/w3200h1800x0y486/202612/e87526bf-2085-4581-bd7b-8a003cd9f832/sarkophage-an-einer.webp",
+      "image_title": "Sarkophage an einer Ausgrabungsstätte im ägyptischen Sakkara am 21. Dezember 2026"
+    },
+    {
+      "title": "Inschriften aus Judäa und Palästina: Mehrsprachigkeit war die Normalität",
+      "teaser": "Paradigmenwechsel durch Ortsmarkierungen: Das jetzt zum Abschluss gebrachte Corpus der Inschriften aus Judäa und Palästina ersetzt geschichtspolitische Erzählungen durch überprüfbare Evidenz.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/das-corpus-inscriptionum-iudaeae-palaestinae-ist-abgeschlossen-accg-201713099.html",
+      "image_url": "https://media0.faz.net/image/w1100/c205e3929e20/w2448h1377x0y425/202611/36f53313-09d2-43ad-851f-dbac07d0a142/um-die-beruehmte-lateinische.webp",
+      "image_title": "Um die berühmte lateinische Inschrift aus Caesarea Maritima, die Pontius Pilatus nennt (II 1277), gibt es seit ihrer Auffindung im Jahr 1961 eine lange Diskussion."
+    },
+    {
+      "title": "Dichtung für das Volk: Die Weihnachtsfreude nach Lukas",
+      "teaser": "Warum verkündete der Engel von Bethlehem laut dem Evangelisten Lukas große Freude? Ähnlichkeiten zu Vergil fallen ins Ohr, aber sie betreffen weniger das hofkulturelle Vokabular als den Ton religiöser Dichtung.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/die-weihnachtsfreude-nach-lukas-accg-201782651.html",
+      "image_url": "https://media0.faz.net/image/w920/2ecbbcceecf3/w4000h1714x0y1567/202612/85018d77-c474-4076-9598-836b923d6436/freude-das-heisst-auf-gut.webp",
+      "image_title": "Freude, das heißt auf gut Deutsch: ein Grund, die Augen aufzumachen und die Beine in die Hand zu nehmen. – Engel und Hirte aus einer süddeutschen Weihnachtskrippengruppe des achtzehnten Jahrhunderts."
+    },
+    {
+      "title": "Soziologie: Was die Spendenbereitschaft verrät",
+      "teaser": "Arme Menschen spenden einen ähnlich hohen Anteil ihres Einkommens wie Wohlhabende. Das sagt viel über unsere Gesellschaft aus.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/diw-studie-deutsche-spenden-so-viel-wie-nie-auch-arme-geben-anteilig-viel-ab-accg-201793368.html",
+      "image_url": "https://media0.faz.net/image/w1100/1056afbfb289/w4352h2448x0y184/202611/5d9507e9-4ea5-4594-978f-024844802da7/spendenkoerbchen-in-der-kirche.webp",
+      "image_title": "Spendenkörbchen in der Kirche"
+    },
+    {
+      "title": "FAZ+Geliebte Lüge: Warum der Weihnachtsmann ruhig enttarnt werden darf",
+      "teaser": "Erfahren Kinder, dass es den Weihnachtsmann nicht gibt, erleben sie eine Enttäuschung. Aber zugleich gewinnen sie etwas Wertvolles.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/warum-kinder-die-geliebte-luege-vom-weihnachtsmann-enttarnen-duerfen-accg-201782184.html",
+      "image_url": "https://media0.faz.net/image/w1100/cd2086250600/w2048h1152x0y224/202612/fc70dba6-70f1-4723-a8a3-e350db2cf708/nur-in-lappland-moeglich-hier.webp",
+      "image_title": "Nur in Lappland möglich? Hier fährt ein echter Weihnachtsmann mit einem echten Rentier durch echten Schnee."
+    },
+    {
+      "title": "Christian Drosten: „Die Wirklichkeit lässt nicht mit sich verhandeln“",
+      "teaser": "Gastbeitrag Dem Pandemie-Experten Christian Drosten wurde die Mercator-Professur der Uni Duisburg-Essen verliehen. Wir veröffentlichen seine Dankesrede – in der er vor gesellschaftlichen Verwerfungen durch politische Populisten warnte.",
+      "url": "https://www.faz.net/aktuell/wissen/forschung-politik/die-wirklichkeit-laesst-nicht-mit-sich-verhandeln-christian-drosten-ueber-populismus-accg-201752674.html",
+      "image_url": "https://media0.faz.net/image/w920/e08b069053a2/w4976h2132x24y295/202612/a3a03c45-6ca7-4cbc-b876-338f1a17225f/christian-drosten-ist-direktor.webp",
+      "image_title": "Christian Drosten ist Direktor des Instituts für Virologie an der Charité in Berlin."
+    },
+    {
+      "title": "DHI LOndon: Ständige Innovation in klassischem Rahmen",
+      "teaser": "Der niedersächsische Archivar Carl Haase regte an, dass es ein Deutsches Historisches Institut wie in Rom auch in London geben solle. Vor 50 Jahren nahm es seine Arbeit auf, noch im Nachkriegszeichen der Versöhnung.",
+      "url": "https://www.faz.net/aktuell/wissen/forschung-politik/50-jahre-deutsches-historisches-institut-london-201643458.html",
+      "image_url": "https://media0.faz.net/image/w1100/2266c94d0e65/w3138h1765x0y244/202610/403363b7-bccf-4fd4-bc6d-d566bd59d889/die-deutsch-englische.webp",
+      "image_title": "Die deutsch-englische Geschichte geht weiter, auch durch den Eigentümerwechsel repräsentativer Liegenschaften: Bundespräsident Richard von Weizsäcker im Deutschen Historischen Institut London am Bloomsbury Square."
+    },
+    {
+      "title": "Falling Walls in Berlin: Wissenschaftler auf schwerer Mission",
+      "teaser": "Sind autoritäre Politik und Populismus geschwächt? Auf dem Wissenschaftsgipfel „Falling Walls Science Summit“ war man noch längst nicht entspannt. KI verschärft die Fragen um Macht und akademische Freiheit.",
+      "url": "https://www.faz.net/aktuell/wissen/forschung-politik/falling-walls-science-summit-wissenschaftler-auf-schwerer-mission-201669045.html",
+      "image_url": "https://media0.faz.net/image/w1100/f765d912eac5/w5237h2946x0y273/202611/06e6299f-9153-4aac-93e2-6ad70365841d/virtuelle-ruhepause-auf-dem.webp",
+      "image_title": "Virtuelle Ruhepause auf dem viertägigen Konferenz-Marathon an der Karl-Marx-Allee."
+    }
+  ]
+}

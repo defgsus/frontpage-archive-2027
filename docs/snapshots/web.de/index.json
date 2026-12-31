@@ -1,0 +1,650 @@
+{
+  "timestamp": "2026-12-31T11:58:42+00:00",
+  "url": "https://web.de",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/purple/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://dl.web.de/tcf/live/v1/js/tcf-api.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://img.ui-portal.de/pos-cdn/tracklib/4.7.3/tracklib.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://dl.web.de/uim/connector/live/alt/service.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://dl.web.de/uim/live/config_homepage.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://js.ui-portal.de/homepage/res/live/1.109/webde/page.bundle.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://js.ui-portal.de/homepage/res/live/1.109/webde/chunk-vendors.bundle.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "In sie setzt die SPD riesige Hoffnung – doch ihr Erfolgsrezept birgt ein Dilemma"
+    },
+    {
+      "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung"
+    },
+    {
+      "title": "Warum beim Feuerwerk in diesem Jahr besondere Vorsicht gilt"
+    },
+    {
+      "title": "Reisebus stürzt in der Türkei in den Abgrund – mehr als 20 Tote"
+    },
+    {
+      "title": "\"Tagesschau\"-Moderatorin hört überraschend auf"
+    },
+    {
+      "title": "Wo das neue Jahr bereits begonnen hat"
+    },
+    {
+      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück"
+    },
+    {
+      "title": "Wartet Großbritanniens Premier etwa auf den Tod von Kater Larry?"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote"
+    },
+    {
+      "title": "Wo das neue Jahr bereits begonnen hat"
+    },
+    {
+      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück"
+    },
+    {
+      "title": "Wartet Großbritanniens Premier etwa auf den Tod von Kater Larry?"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote"
+    },
+    {
+      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück"
+    },
+    {
+      "title": "Wartet Großbritanniens Premier etwa auf den Tod von Kater Larry?"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote"
+    },
+    {
+      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt"
+    },
+    {
+      "title": "Wo das neue Jahr bereits begonnen hat"
+    },
+    {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt"
+    },
+    {
+      "title": "Ausgerechnet Andrea Kiewel outet sich als Silvestermuffel"
+    },
+    {
+      "title": "Gucci-Chef lästert über Premium-Kunden - Börse reagiert"
+    },
+    {
+      "title": "Pilot überlebt Absturz eines Kleinflugzeugs in Michigan"
+    },
+    {
+      "title": "Hunderte Enten legen Straße in China lahm"
+    },
+    {
+      "title": "Ein Jahr voller Jubiläen: Schwedische Royals waren 2026 in Feierlaune"
+    },
+    {
+      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt"
+    },
+    {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt"
+    },
+    {
+      "title": "Ausgerechnet Andrea Kiewel outet sich als Silvestermuffel"
+    },
+    {
+      "title": "Gucci-Chef lästert über Premium-Kunden - Börse reagiert"
+    },
+    {
+      "title": "Pilot überlebt Absturz eines Kleinflugzeugs in Michigan"
+    },
+    {
+      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt"
+    },
+    {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt"
+    },
+    {
+      "title": "Ausgerechnet Andrea Kiewel outet sich als Silvestermuffel"
+    },
+    {
+      "title": "Gucci-Chef lästert über Premium-Kunden - Börse reagiert"
+    },
+    {
+      "title": "Wo das neue Jahr bereits begonnen hat"
+    },
+    {
+      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück"
+    },
+    {
+      "title": "Wartet Großbritanniens Premier etwa auf den Tod von Kater Larry?"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote"
+    },
+    {
+      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt"
+    },
+    {
+      "title": "Travis Kelce schwärmt von Weihnachten mit Taylor Swift"
+    },
+    {
+      "title": "Emma Heming Willis erinnert an 19 Jahre mit Bruce Willis"
+    },
+    {
+      "title": "Hunderte Enten legen Straße in China lahm"
+    },
+    {
+      "title": "Ein Jahr voller Jubiläen: Schwedische Royals waren 2026 in Feierlaune"
+    },
+    {
+      "title": "Pilot überlebt Absturz eines Kleinflugzeugs in Michigan"
+    },
+    {
+      "title": "Hunderte Enten legen Straße in China lahm"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt"
+    },
+    {
+      "title": "Irische Adoptionsrecht-Aktivistin Philomena Lee gestorben"
+    },
+    {
+      "title": "Italiens Polizei sprengt mehrere Tonnen illegale Pyrotechnik"
+    },
+    {
+      "title": "Diese Promi-Paare haben Ja gesagt, diese haben Schluss gemacht"
+    },
+    {
+      "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?"
+    },
+    {
+      "title": "Passagiermaschine in New York nach Landung evakuiert"
+    },
+    {
+      "title": "Merz wendet sich an Bürger: \"Ich kenne Ihre Erwartungen\"",
+      "teaser": "Der Kanzler nutzt seine zweite Neujahrsansprache, um die Bürgerinnen und Bürger in angespannten Zeiten zu ermutigen und Gemeinsamkeiten zu stärken. Gilt das auch gleich mit für die eigene Koalition?"
+    },
+    {
+      "title": "Warum Kriege heute deutlich länger dauern als früher"
+    },
+    {
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen"
+    },
+    {
+      "title": "Russland und Ukraine tauschen Gefangene aus"
+    },
+    {
+      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?"
+    },
+    {
+      "title": "CDU-Innenminister mit Vorschlag: Wohngeld soll Heimbewohner entlasten"
+    },
+    {
+      "title": "So stehen deine Sterne heute! Horoskop für alle Sternzeichen"
+    },
+    {
+      "title": "Knacke den Eurojackpot einfach online mit deinem Tipp!"
+    },
+    {
+      "title": "Hier findest du alle Nachrichten aus deiner Region."
+    },
+    {
+      "title": "Ihre tägliche Millionen-Chance und das kostenlos!"
+    },
+    {
+      "title": "Einfach finden, was Sie suchen – schnell, übersichtlich und treffsicher."
+    },
+    {
+      "title": "Nele Ludowig feiert \"Traumschiff\"-Debüt: So reagiert Mama Frauke",
+      "teaser": "Mit einer Gastrolle auf dem \"Traumschiff\" erfüllt sich Nele Ludowig an Neujahr einen Kindheitstraum. Die Begeisterung über ihr Schauspieldebüt war auch bei ihrer Mutter Frauke Ludowig groß. Im Interview erzählt die 23-Jährige, warum das Engagement für sie erst der Anfang sein soll."
+    },
+    {
+      "title": "Kimberly Van Der Beek über ihr erstes Weihnachten ohne James"
+    },
+    {
+      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe"
+    },
+    {
+      "title": "John Legend trauert um seinen Vater"
+    },
+    {
+      "title": "Hier soll Clint Eastwoods Asche aufbewahrt werden"
+    },
+    {
+      "title": "\"Harry Potter\"-Serie: Zehn Easter Eggs aus den ersten Folgen"
+    },
+    {
+      "title": "Train Station 2",
+      "teaser": "Volle Fahrt voraus mit deinem gratis Starterpaket! Neue Aufträge, spannende Herausforderungen und beeindruckende Züge warten darauf, von dir entdeckt zu werden!"
+    },
+    {
+      "title": "Rolling in more Gold",
+      "teaser": "Wenn dich der Goldrausch mitreißt und dich jeder Spin dem Jackpot näherbringt, dann ist Rolling in more Gold dein Spiel! Der große Minen-Jackpot wartet auf dich!"
+    },
+    {
+      "title": "Golden Ei of Moorhuhn",
+      "teaser": "Helfe dem kultigen Moorhuhn bei seinem Abenteuer im alten Ägypten! Finde das \"Goldene Ei\" und knacke dabei nebenher auch gleich den Jackpot!"
+    },
+    {
+      "title": "Drakensang Online",
+      "teaser": "Neues Season hat gestaretet: Dracania braucht seine Helden! Eine Armee der Untoten zieht ins Land. Kämpfe dich durch die dunkle Bedrohung!"
+    },
+    {
+      "title": "Iron Order",
+      "teaser": "Echtzeit-Strategie: In Multiplayer Partien mit bis zu 32 Spielern bist du gefragt, deine Strategie weise zu planen und deine Mechs zum Sieg zu führen."
+    },
+    {
+      "title": "Moorhuhn-Shooter",
+      "teaser": "Das beliebte Moorhuhn fliegt in die nächste Runde - und das kann sich für dich jetzt richtig lohnen! Jedes abgeschossene Vögelchen verwandelt sich direkt in Gewinne!"
+    },
+    {
+      "title": "Dein Zug-Abenteuer startet mit unserem gratis Starter-Geschenk!"
+    },
+    {
+      "title": "Suche die goldenen Eier für Bonus-Spins und Extra-Jackpot-Chancen!"
+    },
+    {
+      "title": "Die Dinos kommen! Baue jetzt deinen eigenen Jura-Park!"
+    },
+    {
+      "title": "Weihnachtsgeschenk gesucht? Wie wäre es mit Gaming-Karten!"
+    },
+    {
+      "title": "Dieses Strategie Game wird dir nie langweilig werden!"
+    },
+    {
+      "title": "Findest du in der Goldmine deinen ultimativen Jackpot?"
+    },
+    {
+      "title": "Treffe die Vögel und knacke mit dem Moorhuhn den Jackpot!"
+    },
+    {
+      "title": "Der Thron wartet auf dich - bist du mutig genug ihn zu erobern?"
+    },
+    {
+      "title": "Genieße die freien Tage gemütlich mit \"My Free Zoo\"!"
+    },
+    {
+      "title": "Winter & Schnee? Kein Problem, gärtner jetzt stattdessen hier"
+    },
+    {
+      "title": "FIA-Präsident kritisiert Millionengehälter der Formel-1-Stars",
+      "teaser": "Eine Gehaltsobergrenze in der Formel 1? So will es der Weltverbands-Präsident nicht nennen. Manches Piloten-Salär sieht er aber mit großem Argwohn und will etwas ändern."
+    },
+    {
+      "title": "Angstgegner lässt Schindler verzweifeln"
+    },
+    {
+      "title": "Vermisster Neymar-Teamkollege nach Bootsunfall tot geborgen"
+    },
+    {
+      "title": "Nationalspielerin Lea Schüller auf Leihbasis nach Frankfurt"
+    },
+    {
+      "title": "Hettich-Walz verzichtet auf Weltcup-Start in Pokljuka"
+    },
+    {
+      "title": "RB-Star Baumgartner verkündet: \"Unsere Familie wächst\""
+    },
+    {
+      "title": "Von diesen Stars mussten wir uns 2026 verabschieden"
+    },
+    {
+      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?"
+    },
+    {
+      "title": "Hätte Butler James den Notarzt gebraucht?"
+    },
+    {
+      "title": "So lange haben die Geschäfte an Silvester 2026 geöffnet"
+    },
+    {
+      "title": "Neues Jahr beginnt mit Sturm und Schnee"
+    },
+    {
+      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einem Knall"
+    },
+    {
+      "title": "So empfängst du den neuen Fernsehsender Sat.2"
+    },
+    {
+      "title": "\"Wir sind immer auf Augenhöhe geblieben\""
+    },
+    {
+      "title": "Liselotte Pulver: \"Sie sterben leider weg, bevor wir uns nähern können\""
+    },
+    {
+      "title": "Zinn- & Wachsgießen: Was bedeuten die Figuren?"
+    },
+    {
+      "title": "Gelbe Tonne kommt 2027: Welche Regeln wo gelten"
+    },
+    {
+      "title": "Winterurlaub in Italien: Diese Regelung betrifft auch Reisende"
+    },
+    {
+      "title": "Heidi Klum schickt freizügigen Urlaubsgruß"
+    },
+    {
+      "title": "Tokio-Hotel-Star Gustav Schäfer feiert zwölften Hochzeitstag"
+    },
+    {
+      "title": "Schluss mit gewöhnlichem Raclette"
+    },
+    {
+      "title": "Jetzt großer WINTER-SALE auf Mode, Wohnen und mehr bei Tchibo + Cashback"
+    },
+    {
+      "title": "Weihnachts-Sale: Fitnessgeräte bis zu 550 € günstiger"
+    },
+    {
+      "title": "Lebensmittel retten und bis 90 % sparen + Erstbestell-Rabatt"
+    },
+    {
+      "title": "Perfekt im Winter: Bis zu 50 % Rabatt auf Wolle und Stoffe"
+    },
+    {
+      "title": "Outdoor-Schuhe bis zu 50 % reduziert + Cashback"
+    },
+    {
+      "title": "Diese Änderungen treten ab Januar in Kraft",
+      "teaser": "Zum Jahreswechsel treten zahlreiche Neuregelungen in Kraft. Der Mindestlohn und die Verdienstgrenze für Minijobs steigen und die Stromsteuer sinkt – allerdings ist auch mit steigenden Kosten zu rechnen. Ein Überblick."
+    },
+    {
+      "title": "Bestes Hotel Europas steht in Hamburg"
+    },
+    {
+      "title": "Die besten Gerichte der Welt: Wie schneidet Deutschland ab?"
+    },
+    {
+      "title": "1000 km Dauertest Chike E-Kids: Kann das Kindertaxi im Alltag überzeugen?",
+      "image_url": "https://i0.web.de/image/040/38495040,pd=2/bikex-logo.svg",
+      "image_title": "BikeX-Logo"
+    },
+    {
+      "title": "Toyota, Mazda und VW im Garantie-Ratgeber: Wer hilft, wenn der Neuwagen Mängel hat?",
+      "image_url": "https://i0.web.de/image/794/38024794,pd=2,h=20,w=20.png"
+    },
+    {
+      "title": "Vannon PopTop Roamer (USA): Vier Fahrräder, vier Schlafplätze, alle glücklich?",
+      "image_url": "https://i0.web.de/image/874/37899874,pd=2,h=20,w=20/promobil-logo.png",
+      "image_title": "Promobil Logo"
+    },
+    {
+      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
+      "teaser": "Ein Reisebus verunglückt im Osten der Türkei schwer, es gibt zahlreiche Tote. Deutsche Reisende waren laut bisherigen Erkenntnissen nicht dabei."
+    },
+    {
+      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres"
+    },
+    {
+      "title": "\"Das Gewaltpotenzial ist hoch\": Polizeigewerkschaft warnt vor Silvester"
+    },
+    {
+      "title": "Erste Bilanz 2026: Weniger Fahrgäste von Diebstahl betroffen"
+    },
+    {
+      "title": "Notfalltipps für Japans tückische Neujahrsklöße"
+    },
+    {
+      "title": "Diese Ereignisse haben uns 2026 bewegt"
+    },
+    {
+      "title": "Diese Therapien geben Millionen Menschen neue Hoffnung",
+      "teaser": "Ob aggressiver Bauchspeicheldrüsenkrebs, angeborene Taubheit oder HIV: Gleich mehrere neue Wirkstoffe und Verfahren verändern 2026 die Medizin grundlegend – und könnten unzähligen Patienten das Leben erleichtern. Ein Überblick über die wichtigsten medizinischen Fortschritte."
+    },
+    {
+      "title": "Überall nur Krisen und Kriege? Warum der Eindruck täuscht"
+    },
+    {
+      "title": "Warum böllern wir an Silvester?"
+    },
+    {
+      "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland"
+    },
+    {
+      "title": "Woher kommen eigentlich unsere Silvesterbräuche?"
+    },
+    {
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa"
+    },
+    {
+      "title": "Diese Änderungen bringen dir 2027 bares Geld zurück"
+    },
+    {
+      "title": "Zwölf Monate, zwölf virale Momente: Was vom Hype übrig blieb"
+    },
+    {
+      "title": "Weihnachten bei den Schönen und Reichen"
+    },
+    {
+      "title": "278 Polizisten wollen nach Sachsen-Anhalt wechseln? Eine andere Zahl ist korrekt"
+    },
+    {
+      "title": "Das sind die politischen Auf- und Absteiger des Jahres"
+    },
+    {
+      "title": "Mers-Fälle in China: So ordnet Christian Drosten die Lage ein"
+    },
+    {
+      "title": "Valerie Niehaus: Wie man \"mit einem schmutzigen Gegner kämpft\""
+    },
+    {
+      "title": "Volker Kutscher: \"Ein Bundesland ist doch keine Bratwurstbude\""
+    },
+    {
+      "title": "Todesfall in Japan: Darf so ein Sport olympisch werden?"
+    },
+    {
+      "title": "Tagesgeldkonto",
+      "teaser": "Über 4% Zinsen pro Jahr mit einem Tagesgeldkonto sichern."
+    },
+    {
+      "title": "Girokonto",
+      "teaser": "Kostenloses Girokonto mit 75 € Startguthaben sichern!"
+    },
+    {
+      "title": "Kreditkarte",
+      "teaser": "Die besten kostenlosen Kreditkarten im Vergleich. Willkommensbonus sichern!"
+    },
+    {
+      "title": "WEB.Cent Kreditkarte",
+      "teaser": "0 € Jahresgebühr, 0,5 % Cashback auf jeden Ihrer Einkäufe + Reiseversicherungen – jetzt Willkommens-Cashback sichern!"
+    },
+    {
+      "title": "Mobilfunk",
+      "teaser": "Der aktuelle Handytarif ist zu teuer? Hier günstigen Handytarif sichern!"
+    },
+    {
+      "title": "Depot",
+      "teaser": "Ein kostenloses Depot beim Online-Broker oder ein Wertpapierdepot bei der Hausbank? Hier Konditionen vergleichen."
+    },
+    {
+      "title": "Staatlich und sicher Lotto spielen."
+    },
+    {
+      "title": "Knacken Sie den Eurojackpot einfach online mit Ihrem Tipp!"
+    },
+    {
+      "title": "Über 4% Zinsen pro Jahr mit einem Tagesgeldkonto sichern."
+    },
+    {
+      "title": "Kostenloses Girokonto mit 75 € Startguthaben sichern."
+    },
+    {
+      "title": "Jetzt eine neue Sprache für Ihren Urlaub lernen!"
+    },
+    {
+      "title": "Kostenlose Kreditkarte und Willkommensbonus sichern."
+    },
+    {
+      "title": "Cashback für jeden Einkauf + 0 € Jahresgebühr"
+    },
+    {
+      "title": "Holen Sie an einer Fernschule Ihr Abitur nach."
+    },
+    {
+      "title": "Hier günstigen Handytarif sichern!"
+    },
+    {
+      "title": "Depots bei Online-Brokern und Banken vergleichen. Oft mit Neukundenbonus!"
+    },
+    {
+      "title": "Vom Krieg gezeichnet – doch Roman gibt nicht auf"
+    },
+    {
+      "title": "Die Krise verschärft sich – auch wegen eines Klimaphänomens"
+    },
+    {
+      "title": "Es ist Weihnachten, doch für Kinder im Sudan bleibt die Angst"
+    },
+    {
+      "title": "An der Spitze dieser Liste möchte niemand stehen"
+    },
+    {
+      "title": "Was vom Leben übrig ist"
+    },
+    {
+      "title": "Nachrichten sind langweilig und dröge? Es kommt auf den Blickwinkel an"
+    },
+    {
+      "title": "Comics des Künstlers Andreas Brandt alias Sebby"
+    },
+    {
+      "title": "Comics des Künstlers Uli Stein"
+    },
+    {
+      "title": "Comics der norddeutschen Künstlerin Dorthe Landschulz"
+    },
+    {
+      "title": "Comics des Künstlers Ralph Ruthe"
+    },
+    {
+      "title": "China protestiert gegen neues US-Autogesetz"
+    },
+    {
+      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer"
+    },
+    {
+      "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr"
+    },
+    {
+      "title": "Stimmung in Chinas Industrie bessert sich leicht"
+    },
+    {
+      "title": "Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen"
+    },
+    {
+      "title": "Wie wir mit dem Begriff \"Femizid\" umgehen"
+    },
+    {
+      "title": "Wie dein Feedback uns erreicht – und wie wir damit arbeiten"
+    },
+    {
+      "title": "Deine Meinung, deine Geschichte, dein Beitrag – unsere Leserformate"
+    },
+    {
+      "title": "Fake-Werbung auf unseren Seiten gefunden? Was du dann tun kannst"
+    },
+    {
+      "title": "So war der junge Lesertag in unserer Redaktion"
+    },
+    {
+      "title": "Hilfe & Kontakt",
+      "teaser": "Hilfestellung & Anleitung zu deinem WEB.DE E-Mail-Konto"
+    },
+    {
+      "title": "Kundencenter",
+      "teaser": "Verwalte deine Daten und Sicherheitseinstellungen"
+    },
+    {
+      "title": "Passwort vergessen",
+      "teaser": "Setze dein Passwort zurück und erstelle ein neues"
+    },
+    {
+      "title": "Privatsphäre",
+      "teaser": "Alle Informationen zum Datenschutz bei WEB.DE"
+    },
+    {
+      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück"
+    },
+    {
+      "title": "Wartet Großbritanniens Premier etwa auf den Tod von Kater Larry?"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote"
+    },
+    {
+      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt"
+    },
+    {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht"
+    }
+  ]
+}

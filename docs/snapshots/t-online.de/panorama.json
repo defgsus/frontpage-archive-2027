@@ -1,0 +1,382 @@
+{
+  "timestamp": "2026-12-31T11:58:44+00:00",
+  "url": "https://www.t-online.de/nachrichten/panorama/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Polizei findet zwei Tonnen Feuerwerkskörper bei 18-Jährigem",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101587706/silvester-2026-aktuell-feuerwerks-rakete-setzt-gymnasium-in-brand.html",
+      "image_url": "https://images.t-online.de/2026/12/pDJMQlQVEpND/0x107:2048x1152/fit-in/1920x0/silvester-feuerwerk-archivbild-auch-in-diesem-jahr-rechnen-polizei-und-feuerwehr-mit-der-einsatzreichsten-nacht-des-jahres.jpg",
+      "image_title": "Silvester-Feuerwerk (Archivbild): Auch in diesem Jahr rechnen Polizei und Feuerwehr mit der einsatzreichsten Nacht des Jahres."
+    },
+    {
+      "title": "Bus stürzt in die Tiefe – mindestens 23 Tote",
+      "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101598216/tuerkei-23-tote-bei-busunglueck-im-osten-des-landes.html",
+      "image_url": "https://images.t-online.de/2026/12/ClqKIe3mi8M6/0x0:5184x3456/fit-in/1920x0/toedlicher-busunfall-in-der-tuerkei-23-menschen-sind-gestorben.jpg",
+      "image_title": "Tödlicher Busunfall in der Türkei: 23 Menschen sind gestorben."
+    },
+    {
+      "title": "Gewalttat an Neunjähriger löst Entsetzen in Ungarn aus",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101598328/ungarn-neunjaehriges-roma-maedchen-erschossen-magyar-bricht-urlaub-ab.html",
+      "image_url": "https://images.t-online.de/2026/12/DYB7bleIuQYU/0x0:6000x4000/fit-in/1920x0/peter-magyar-auf-eine-pressekonferenz-archivbild-was-geschehen-ist-hat-mich-zutiefst-erschuettert-schrieb-der-ministerpraesident-auf-facebook.jpg",
+      "image_title": "Péter Magyar auf eine Pressekonferenz (Archivbild): \"Was geschehen ist, hat mich zutiefst erschüttert\", schrieb der Ministerpräsident auf Facebook."
+    },
+    {
+      "title": "Familie beerdigt Angehörigen – vor Weihnachten ruft er an",
+      "url": "https://www.t-online.de/nachrichten/panorama/buntes-kurioses/id_101598248/rumaenien-mann-wuenscht-frohe-feiertage-zwei-monate-nach-seiner-beerdigung.html",
+      "image_url": "https://images.t-online.de/2026/12/TEg-pg7tHuZh/0x0:6720x4480/fit-in/1920x0/ein-friedhof-in-rumaenien-symbolbild-der-mann-wurde-nach-orthodoxem-brauch-beigesetzt.jpg",
+      "image_title": "Ein Friedhof in Rumänien (Symbolbild): Der Mann wurde nach orthodoxem Brauch beigesetzt."
+    },
+    {
+      "title": "Deutsche soll Partner betäubt, gefesselt und gefoltert haben",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101597642/im-italien-urlaub-deutsche-soll-partner-betaeubt-und-gefoltert-haben.html",
+      "image_url": "https://images.t-online.de/2026/12/mVtBXzWrxBXE/0x0:6000x4000/fit-in/1920x0/glimpse-of-civitella-in-val-di-chiana-tuscany-italy-europe-mauroflamini-reda-co-1028-14-mfl15908.jpg",
+      "image_title": "imago images 117091714"
+    },
+    {
+      "title": "\"Absoluter Albtraum\": Die Skigebiete ächzen",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101597512/ski-gebiete-in-oesterreich-und-der-schweiz-albtraum-lange-wartezeiten.html",
+      "image_url": "https://images.t-online.de/2026/12/xFl5gYTwGr7d/2268x1271:2850x1900/fit-in/1920x0/zahlreiche-menschen-stehen-an-einem-skilift-an-symbolbild-in-einigen-skigebieten-in-oesterreich-und-der-schweiz-ist-die-lage-weiter-angespannt.jpg",
+      "image_title": "Zahlreiche Menschen stehen an einem Skilift an (Symbolbild): In einigen Skigebieten in Österreich und der Schweiz ist die Lage weiter angespannt."
+    },
+    {
+      "title": "\"Für die Alpen sehe ich keine Chance mehr\"",
+      "url": "https://www.t-online.de/nachrichten/panorama/naturgewalten/id_101532672/gletscher-schmelze-experte-mit-duesterer-alpen-prognose-keine-chance-.html",
+      "image_url": "https://images.t-online.de/authors/2025/04/wvdk1QsAklls/584x0:2333x2333/fit-in/1920x0/image.jpg"
+    },
+    {
+      "title": "Supervulkan erwacht – Zeitbombe tickt",
+      "url": "https://www.t-online.de/nachrichten/panorama/naturgewalten/id_101591734/supervulkan-71-erdbeben-erschuettern-die-region-bei-neapel-in-einer-nacht.html",
+      "image_url": "https://images.t-online.de/2025/03/TV6ETnmwoTYI/514x343:3486x2324/fit-in/1920x0/neapel-bei-sonnenaufgang-ein-ausbruch-der-phlegraeischen-felder-wuerde-das-gebiet-in-minuten-ausloeschen.jpg",
+      "image_title": "Neapel-Panorama bei Sonnenaufgang: Ein Ausbruch der Phlegräischen Felder würde das Gebiet in Minuten auslöschen."
+    },
+    {
+      "title": "Amtliche Warnungen in Japan: Erdbeben",
+      "url": "https://www.t-online.de/nachrichten/panorama/naturgewalten/id_101584648/erdbeben-der-staerke-7-4-erschuettert-japan-behoerden-sprechen-warnung-aus.html",
+      "image_url": "https://images.t-online.de/2026/12/tR9x3kEr6ym0/39x0:1970x1313/fit-in/1920x0/in-japan-gab-es-ein-schweres-erdbeben-symbolfoto.jpg",
+      "image_title": "Erdbeben"
+    },
+    {
+      "title": "\"Dachziegel fliegen, dazu kommen Bahnausfälle\"",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101595998/winter-in-deutschland-silvestersturm-und-schnee-es-wird-gefaehrlich.html",
+      "image_url": "https://images.t-online.de/authors/2023/11/gOI8HVIZZuUJ/366x0:952x952/fit-in/952x0/matti-hartmann.jpg",
+      "image_title": "Matti Hartmann"
+    },
+    {
+      "title": "Wetterdienst warnt amtlich – mehrere Regionen im Fokus",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101594742/wetter-in-deutschland-dwd-warnt-amtlich-orkanartige-boeen-und-schnee.html",
+      "image_url": "https://images.t-online.de/2026/12/NH-6D7EblYcj/0x0:2048x1365/fit-in/1920x0/schnee-und-eisglaette-behinderten-den-verkehr-im-gesamten-norden.jpg",
+      "image_title": "Unfall mit Reisebus auf A24"
+    },
+    {
+      "title": "Lawinenabgang fordert Todesopfer",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101594000/schnee-in-italien-neuschnee-rekordwerte-in-suedtirol-lawine-in-den-alpen.html",
+      "image_url": "https://images.t-online.de/2026/12/EksbM2xFWxzi/304x48:1539x1026/fit-in/1539x0/image.jpg",
+      "image_title": "urn:newsml:dpa.com:20090101:261225-936-182401"
+    },
+    {
+      "title": "Land richtet zwei Menschen an nur einem Tag hin",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101596674/hinrichtungen-in-japan-zwei-menschen-an-nur-einem-tag-exekutiert.html",
+      "image_url": "https://images.t-online.de/2026/12/4nXbSRWoG2BE/1400x142:1594x1063/fit-in/1594x0/satoshi-uematsu-er-toetete-vor-zehn-jahren-19-bewohner-eines-behindertenheims.jpg",
+      "image_title": "Satoshi Uematsu: Er tötete vor zehn Jahren 19 Bewohner eines Behindertenheims."
+    },
+    {
+      "title": "Böller fliegen aus Fenster – sieben Verletzte",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101597162/langenhagen-boeller-zerstoeren-wohnung-sieben-verletzte.html",
+      "image_url": "https://images.t-online.de/2026/12/8cHdTq281vvT/970x391:1077x718/fit-in/1077x0/flammen-rauch-und-boeller-aus-dem-fenster-der-brandwohnung-flogen-mehrere-feuerwerkskoerper.jpg",
+      "image_title": "Flammen, Rauch und Böller: Aus dem Fenster der Brandwohnung flogen mehrere Feuerwerkskörper."
+    },
+    {
+      "title": "Angst und Schrecken an Bord – Passagier erhebt Anschuldigungen",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101595758/kreuzfahrt-us-angriff-auf-kuba-zwingt-schiffe-zum-kurswechsel.html",
+      "image_url": "https://images.t-online.de/2026/02/sz1vU4bzbAbc/0x0:4000x2667/fit-in/1920x0/santorini-greece-20-september-2023-the-cruise-ship-of-celebrity-cruises-belongs-to-royal-caribbean-cruises-with-the-ship-celebrity-infinity-in-the-sea-in-greece-off-the-island-of-santorini-das-kreuzfahrtschiff-der-reederei-celebrity-cruises-gehoert-zu-royal-caribbean-cruises-mit-dem-schiff-celebrity-infinity-im-meer-in-griechenland-vor-der-insel-santorini.jpg",
+      "image_title": "imago images 0305743054"
+    },
+    {
+      "title": "Wutwelle gegen Caritas – wegen Teller mit Essen",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101596194/oesterreich-caritas-weihnachtsessen-loest-wut-aus-reaktion-folgt-prompt.html",
+      "image_url": "https://images.t-online.de/2026/12/Ja5CQxZE94qw/0x229:1400x933/fit-in/1400x0/das-weihnachtsessen-das-in-einer-caritas-einrichtung-in-oesterreich-serviert-wurde-vor-allem-das-aussehen-loeste-empoerung-aus.webp",
+      "image_title": "Das Weihnachtsessen, das in einer Caritas-Einrichtung in Österreich serviert wurde: Vor allem das Aussehen löste Empörung aus."
+    },
+    {
+      "title": "Chaotische Szenen aus Skigebieten gemeldet",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101596196/ski-gebiete-in-oesterreich-und-der-schweiz-massen-ansturm-loest-unmut-aus.html",
+      "image_url": "https://images.t-online.de/2026/12/f2oFp8BCwNaL/0x0:6720x4480/fit-in/1920x0/lange-schlangen-vor-den-liften-symbolbild-in-manchen-skigebieten-in-der-schweiz-und-oesterreich-mussten-die-besucher-viel-geduld-mitbringen.jpg",
+      "image_title": "Lange Schlangen vor den Liften (Symbolbild): In manchen Skigebieten in der Schweiz und Österreich mussten die Besucher viel Geduld mitbringen."
+    },
+    {
+      "title": "Siebenjährige unter den Opfern – Verdacht gegen Mann",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101596586/hauseinsturz-in-leverkusen-letzter-vermisster-tot-schwerer-verdacht.html",
+      "image_url": "https://images.t-online.de/2026/12/Sl5ijIu0p9BB/0x0:2048x1365/fit-in/1920x0/nach-dem-fund-einer-leiche-bringen-helfer-den-leblosen-koerper-in-einer-trage-vom-ungluecksort-abtransportiert-zu-dpa-hauseinsturz-sechste-leiche-in-leverkusen-geborgen.jpg",
+      "image_title": "Nach dem Einsturz eines Wohnhauses in Leverkusen"
+    },
+    {
+      "title": "Schreie hallen aus Wald: Fall nimmt überraschende Wendung",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101596640/schreie-aus-wald-bei-fischbach-polizei-vermutet-taeuschung-und-hat-appell.html",
+      "image_url": "https://images.t-online.de/2026/12/o885dJE7QXRY/0x1:8192x5461/fit-in/1920x0/sonne-und-nebel-im-wald-symbolbild-offenbar-wurde-die-notlage-nur-vorgetaeuscht.jpg",
+      "image_title": "Sonne und Nebel im Wald (Symbolbild): Offenbar wurde die Notlage nur vorgetäuscht."
+    },
+    {
+      "title": "Hausbewohner sperren Mann ein",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101595770/halle-saale-hausbewohner-sperren-mann-ein.html",
+      "image_url": "https://images.t-online.de/2026/12/ogzBCrJzB5S8/0x0:2048x1365/fit-in/1920x0/beim-anzeigeerstatten-faellt-der-polizei-etwas-auf-symbolbild.jpg",
+      "image_title": "Polizei Blaulicht"
+    },
+    {
+      "title": "Explosion in Linienbus: Wer kennt diesen Teenager?",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101595104/bochum-boeller-explosion-in-linienbus-polizei-zeigt-foto-von-teenager.html",
+      "image_url": "https://images.t-online.de/2026/12/dnmEUGILDz3s/178x0:3897x2598/fit-in/1920x0/bogestra-busse-die-vom-zeppelindamm-kommen-und-nach-rechts-in-die-zollstrasse-hoehe-blaue-bruecke-abbiegen-kommen-nur-schwer-um-die-enge-kurve-und-muessen-dafuer-bis-fast-in-den-gegenverkehr-ausholen-p-ein-bogestra-linienbus-biegt-am-montag-dem-16-032020-ab-vom-zeppelindamm-in-die-zollstrasse-in-bochum-wattenscheid-gero-helm-funke-foto-services-p-buntes-deutschland-nw-bochum-copyright-geroxhelm-nur-fuer-redaktionelle-zwecke-bogestra-buses-the-from-zeppelin-dam-come-and-to-right-in-the-customs-road.jpg",
+      "image_title": "imago197597708"
+    },
+    {
+      "title": "Baby lebt in Wohnung mit 43 Kugelbomben",
+      "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101595298/silvester-2026-kugelbomben-und-baby-in-wohnung-in-berlin-entdeckt.html",
+      "image_url": "https://images.t-online.de/2026/12/6s7o5tjjB2Oc/262x0:1524x1016/fit-in/1524x0/die-polizei-in-berlin-findet-illegale-kugelbomben-und-fasst-verdaechtige.jpg",
+      "image_title": "43 Kugelbomben in Wohnung mit Baby entdeckt"
+    },
+    {
+      "title": "“Sie hatten größte Mühe, Rasputin umzubringen”",
+      "url": "https://www.t-online.de/nachrichten/panorama/wissen/geschichte/id_101521134/historiker-ueber-russland-hatten-groesste-muehe-rasputin-umzubringen-.html",
+      "image_url": "https://images.t-online.de/2026/12/zM3D9fDh-7o1/0x242:2500x1667/fit-in/1920x0/rasputin-der-historiker-antony-beevor-hat-untersucht-wie-der-wanderprediger-rasputin-zum-sturz-der-zaren-beitrug.jpg",
+      "image_title": "Rasputin: Der Historiker Antony Beevor hat untersucht, wie der Wanderprediger Rasputin zum Sturz der Zaren beitrug."
+    },
+    {
+      "title": "Selbst Trump zollte dieser Frau Respekt",
+      "url": "https://www.t-online.de/nachrichten/panorama/wissen/geschichte/id_101574712/usa-und-rosa-parks-dieser-frau-zollte-sogar-donald-trump-respekt.html",
+      "image_url": "https://images.t-online.de/2026/12/AyT-tWc39CGQ/0x1060:5876x3917/fit-in/1920x0/rosa-parks-mugshot-das-polizeifoto-ist-mittlerweile-beruehmt.jpg",
+      "image_title": "Rosa Parks Mugshot: Das Polizeifoto ist mittlerweile berühmt."
+    },
+    {
+      "title": "\"Das ist ein großer Irrtum über Weihnachten\"",
+      "url": "https://www.t-online.de/nachrichten/panorama/wissen/geschichte/id_101569272/weihnachten-in-england-warum-das-fest-einst-verboten-wurde.html",
+      "image_url": "https://images.t-online.de/2026/12/v6OMwFXDzd7l/6x0:3353x2235/fit-in/1920x0/weihnachtsmarkt-als-kolorierter-holzstich-weihnachten-war-einst-in-gefahr-sagt-autor-mark-forsyth.jpg",
+      "image_title": "Weihnachtsmarkt als kolorierter Holzstich: Weihnachten war einst in Gefahr, sagt Autor Mark Forsyth."
+    },
+    {
+      "title": "Vermisster 18-Jähriger wird wohl tot in Keller entdeckt",
+      "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101596454/explosion-in-juelich-18-jaehriger-wohl-tot-in-keller-entdeckt.html",
+      "image_url": "https://images.t-online.de/2026/12/YRLFdSVy-0ei/0x0:2048x1365/fit-in/1920x0/einsatzkraefte-arbeiten-an-dem-zerstoerten-haus-in-juelich-foto-vom-27-122026-der-sohn-der-familie-war-dem-unglueck-vermisst-worden.jpg",
+      "image_title": "Einsatzkräfte arbeiten an dem zerstörten Haus in Jülich (Foto vom 27.12.2026): Der Sohn der Familie war dem Unglück vermisst worden."
+    },
+    {
+      "title": "Jetski rast heran – Menschen warnen Schwimmer vergeblich",
+      "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101595598/australien-fuehrerloser-jetski-faehrt-badegaeste-tot.html",
+      "image_url": "https://images.t-online.de/2026/12/Mx6GfJxhof7N/100x51:647x431/fit-in/647x0/auf-einem-screenshot-aus-einem-video-von-7news-sind-beamte-der-polizei-von-victoria-zu-sehen-die-am-altona-beach-in-melbourne-neben-einem-jetski-stehen.jpg",
+      "image_title": "Auf einem Screenshot aus einem Video von 7News sind Beamte der Polizei von Victoria zu sehen, die am Altona Beach in Melbourne neben einem Jetski stehen."
+    },
+    {
+      "title": "Ein Bewohner rückt in den Fokus",
+      "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101595522/haus-einsturz-in-leverkusen-bewohner-rueckt-in-den-fokus.html",
+      "image_url": "https://images.t-online.de/2026/12/jnUv8yHEAkt-/0x0:2048x1365/fit-in/1920x0/fuer-die-rettungskraefte-sird-der-einsatz-in-leverkusen-immer-mehr-zum-wettlauf-gegen-die-zeit.jpg",
+      "image_title": "Für die Rettungskräfte sird der Einsatz in Leverkusen immer mehr zum Wettlauf gegen die Zeit."
+    },
+    {
+      "title": "Skiunfall: Polizei sucht Ida aus Würzburg",
+      "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101595420/oesterreich-ski-unfall-auf-piste-ida-aus-wuerzburg-wird-gesucht.html",
+      "image_url": "https://images.t-online.de/2026/12/Qc-ObxEuSiUb/0x96:5867x3911/fit-in/1920x0/austria-greater-walser-valley-damuls-publicationxinxgerxsuixautxhunxonly-fmkf03268.jpg",
+      "image_title": "imago 75609197"
+    },
+    {
+      "title": "Haus stürzt ein – Helfer finden nächste Leiche",
+      "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101595092/leverkusen-haus-stuerzt-ein-kontakt-zu-verschuetteten-reisst-ab.html",
+      "image_url": "https://images.t-online.de/2026/12/RfrTTl8FQGLw/0x33:800x533/fit-in/800x0/einsatzkraefte-der-feuerwehr-bergen-eine-person-aus-den-truemmern-weitere-menschen-werden-vermisst.jpg",
+      "image_title": "Einsatzkräfte der Feuerwehr bergen eine Person aus den Trümmern: Weitere Menschen werden vermisst."
+    },
+    {
+      "title": "Vorfall mit Hundewelpen: Tierheimmitarbeiter sind entsetzt",
+      "url": "https://www.t-online.de/nachrichten/panorama/tiere/id_101595366/hundewelpen-in-creglingen-ausgesetzt-tierheim-bad-mergentheim-fassungslos.html",
+      "image_url": "https://images.t-online.de/2026/12/pmoK3IToPf0Z/0x288:1080x720/fit-in/1080x0/einige-der-ausgesetzten-hunde-das-tierheim-wurde-mitten-in-der-nacht-alarmiert.jpg",
+      "image_title": "Einige der ausgesetzten Hunde: Das Tierheim wurde mitten in der Nacht alarmiert."
+    },
+    {
+      "title": "Ein kleiner Vogel mit einem düsteren Leichenkabinett",
+      "url": "https://www.t-online.de/nachrichten/panorama/tiere/id_101591676/zombie-kakerlaken-und-serienkiller-die-dunkle-seite-der-tiere.html",
+      "image_url": "https://images.t-online.de/2026/12/wJcZn7ppKfoD/1177x446:4551x3034/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0864535910"
+    },
+    {
+      "title": "Schwan wird mit Schaufel erschlagen",
+      "url": "https://www.t-online.de/nachrichten/panorama/tiere/id_101584784/oesterreich-mann-soll-schwan-mit-schaufel-erschlagen-haben.html",
+      "image_url": "https://images.t-online.de/2026/12/G5O5t2hs71f-/0x0:5909x3939/fit-in/1920x0/russia-zaporozhye-region-december-17-2026-a-white-swan-lives-at-the-straus-yug-ostrich-farm-and-private-zoo-situated-north-of-melitopol-russia-publicationxinxgerxsuixautxonly-zumat113-20261217-zaa-t113-499-copyright-xalexanderxpolegenkox.jpg",
+      "image_title": "imago images 0889935837"
+    },
+    {
+      "title": "Katzencafé muss schließen – der Grund wirft Fragen auf",
+      "url": "https://www.t-online.de/nachrichten/panorama/tiere/id_101583930/katzencafe-muss-wegen-maus-befall-schliessen-kurioser-fall-in-england.html",
+      "image_url": "https://images.t-online.de/2026/12/qvyznEDSo2HP/0x0:7582x5055/fit-in/1920x0/katzencafe-symbolbild-die-samtpfoten-konnten-offenbar-nichts-gegen-den-mausbefall-ausrichten.jpg",
+      "image_title": "Katzencafé (Symbolbild): Die Samtpfoten konnten offenbar nichts gegen den Mausbefall ausrichten."
+    },
+    {
+      "title": "Das ist die größte Hauskatze der Welt",
+      "url": "https://www.t-online.de/nachrichten/panorama/tiere/id_100585018/maine-coon-das-ist-die-groesste-hauskatze-der-welt.html",
+      "image_url": "https://images.t-online.de/2025/01/Wd0gdflK1BY3/477x0:3429x2286/fit-in/1920x0/maine-coon-katzen-sind-die-groessten-hauskatzen-der-welt.jpg",
+      "image_title": "1902102793"
+    }
+  ]
+}

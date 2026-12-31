@@ -1,0 +1,257 @@
+{
+  "timestamp": "2026-12-31T11:58:44+00:00",
+  "url": "https://www.fr.de/wissen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://case.balancedradish.pro/x4cz/Kss-5p8/dz48r/ssx4/YKa3Z_Qv3-71479f1e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/LazyLoad.astro_astro_type_script_index_0_lang.0YWHOdLq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.module.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.nomodule.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
+      "id": "idBrazeSetup",
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://static.cleverpush.com/channel/loader/4Dc5cYweSTjQ74PY5.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Gefahren durch Feuerwerk an Silvester: Warum selbst Zuschauen böse enden kann",
+      "url": "https://www.fr.de/wissen/gefahren-durch-feuerwerk-an-silvester-warum-selbst-zuschauen-boese-enden-kann-zr-94656123.html",
+      "image_url": "https://www.fr.de/asset/blick-auf-das-silvesterfeuerwerk-ueber-salzburg-7crlua3gqkmvxuoxoif7pbd.webp",
+      "image_title": "Blick auf das Silvesterfeuerwerk über Salzburg"
+    },
+    {
+      "title": "Gehirngerechter leben: Neurologen empfehlen fünf Gewohnheiten, die den Kopf entlasten",
+      "url": "https://www.fr.de/wissen/gehirngerechter-leben-neurologen-empfehlen-fuenf-gewohnheiten-die-den-kopf-entlasten-zr-94660484.html",
+      "image_url": "https://www.fr.de/asset/junger-vater-der-waehrend-seines-vaterschaftsurlaubs-von-zu-hause-aus-mehrere-aufgaben-gleichzeitig-erledigt-2tll38d7hddw8vs64h7hqjk.webp",
+      "image_title": "Junger Vater, der während seines Vaterschaftsurlaubs von zu Hause aus mehrere Aufgaben gleichzeitig erledigt"
+    },
+    {
+      "title": "Strom und Wärme auf Vorrat – wie Deutschland Energie für Wochen und Monate speichern könnte",
+      "url": "https://www.fr.de/wissen/strom-und-waerme-auf-vorrat-wie-deutschland-energie-fuer-wochen-und-monate-speichern-koennte-zr-94660360.html",
+      "image_url": "https://www.fr.de/asset/windpark-bei-sonnenuntergang-2tll38d7hvvw8vs64h7hqjk.webp",
+      "image_title": "Windpark bei Sonnenuntergang"
+    },
+    {
+      "title": "Tabletten statt Spritzen: Mikroben aus heißen Schwefelquellen könnten einen Traum der Medizin erfüllen",
+      "url": "https://www.fr.de/wissen/tabletten-statt-spritzen-mikroben-aus-heissen-schwefelquellen-koennten-einen-traum-der-medizin-erfuellen-zr-94656451.html",
+      "image_url": "https://www.fr.de/asset/aus-der-getrockneten-biomasse-der-archaeen-gewinnen-fraunhofer-forscher-die-widerstandsfaehigen-fettmolekuele-fuer-neuartige-medikamente-fxd1pj5zyx9pnpwam2bzrfs.webp",
+      "image_title": "Aus der getrockneten Biomasse der Archaeen gewinnen Fraunhofer-Forscher die widerstandsfähigen Fettmoleküle für neuartige Medikamente."
+    },
+    {
+      "title": "Sonnenfinsternis, Planeten-Show und Sternschnuppen: Die großen Himmelsereignisse 2027",
+      "teaser": "Das Himmelsjahr 2027 verspricht spektakuläre kosmische Schauspiele – von einer seltenen Sonnenfinsternis bis zur strahlenden Morgenshow der Planeten.",
+      "url": "https://www.fr.de/wissen/sonnenfinsternis-planeten-show-und-sternschnuppen-die-grossen-himmelsereignisse-2027-zr-94660127.html",
+      "image_url": "https://www.fr.de/asset/den-blick-zu-den-sternen-gerichtet-das-jahr-2027-haelt-spektakulaere-himmelsereignisse-bereit-iaortokv3f1oczkx5rbdbcb.webp",
+      "image_title": "Den Blick zu den Sternen gerichtet: Das Jahr 2027 hält spektakuläre Himmelsereignisse bereit."
+    },
+    {
+      "title": "Wie Tauben einander vor Gefahr warnen",
+      "teaser": "Tauben warnen sich mit bloßen Blicken, direkt vor unseren Augen. Wie gelang den Forschern der Nachweis? Ein Experiment mit 32 Kameras gibt Antworten.",
+      "url": "https://www.fr.de/wissen/tauben-bemerken-wenn-artgenossen-eine-gefahr-entdecken-zr-94660126.html",
+      "image_url": "https://www.fr.de/asset/aufmerksame-taube-p5btwsprvyi1yx8v6xz0dmm.webp",
+      "image_title": "Aufmerksame Taube"
+    },
+    {
+      "title": "Menschen sind „Schwachköpfe“: Wirbel um Aussagen von Meta-KI-Chef",
+      "teaser": "Durchgesickerte Tonaufnahmen aus dem Silicon Valley sorgen für Aufmerksamkeit: Darin skizziert Metas KI-Chef Alexandr Wang eine von KI geprägte Zukunft.",
+      "url": "https://www.fr.de/wissen/meta-ki-chef-sorgt-mit-aussagen-fuer-wirbel-menschen-sind-schwachkoepfe-umverteilung-wie-in-norwegen-zr-94660034.html",
+      "image_url": "https://www.fr.de/asset/sorgt-mit-aussagen-ueber-kuenstliche-intelligenz-fuer-wirbel-alexandr-wang-2tll38d7155w8vs6zs7xgjk.webp",
+      "image_title": "Sorgt mit Aussagen über Künstliche Intelligenz für Wirbel: Alexandr Wang."
+    },
+    {
+      "title": "Stimmen hören, Dinge sehen: Jeder fünfte Befragte erlebt mindestens einmal im Monat Halluzinationen",
+      "teaser": "Halluzinationen sind nicht zwangsläufig krankhaft. Entscheidend ist, wie das Gehirn innere Eindrücke einordnet.",
+      "url": "https://www.fr.de/wissen/stimmen-hoeren-dinge-sehen-jeder-fuenfte-befragte-erlebt-mindestens-einmal-im-monat-halluzinationen-zr-94659163.html",
+      "image_url": "https://www.fr.de/asset/frau-hinter-einer-durchsichtigen-wand-jl7g16kdp2fy06jinkl2sxc.webp",
+      "image_title": "Frau hinter einer durchsichtigen Wand"
+    },
+    {
+      "title": "Kein Glas Wein fürs Herz: Neue Leitlinien räumen mit einem Mythos auf – auch bei Vapes und Cannabis",
+      "teaser": "Die neuen Herz-Leitlinien aus den USA räumen mit dem Mythos vom gesunden Glas Wein auf, warnen vor Vapes und Cannabis und raten auch zu Krafttraining.",
+      "url": "https://www.fr.de/wissen/alkohol-und-herz-das-raten-die-neuen-leitlinien-zur-vorbeugung-zr-94658862.html",
+      "image_url": "https://www.fr.de/asset/eine-frau-trinkt-ein-glas-wein-waehrend-ein-mann-vor-einem-glas-wasser-sitzt-vz2kxpoq5mx0mg04qx4s92g.webp",
+      "image_title": "Eine Frau trinkt ein Glas Wein, während ein Mann vor einem Glas Wasser sitzt."
+    },
+    {
+      "title": "Der weltweite Hunger nach Sand und Kies bedroht die Tierwelt – Forscher zeigen einen möglichen Ausweg",
+      "teaser": "Der weltweite Sandabbau bedroht die Artenvielfalt. Eine überraschend einfache Strategie könnte die ökologischen Folgen erheblich mindern.",
+      "url": "https://www.fr.de/wissen/der-weltweite-hunger-nach-sand-und-kies-bedroht-die-tierwelt-forscher-zeigen-einen-moeglichen-ausweg-zr-94659298.html",
+      "image_url": "https://www.fr.de/asset/offene-oberflaeche-sandgrube-ag1gvbenctvpjnui7tww8bt.webp",
+      "image_title": "offene Oberfläche Sandgrube"
+    },
+    {
+      "title": "Täglich Walnüsse: Wie sie auf den Darm wirken",
+      "teaser": "Walnüsse können offenbar schon innerhalb weniger Wochen entzündliche Prozesse im Darm beeinflussen. Wissenschaftler der University of California, Davis, haben untersucht, was bei einer täglichen Portion von 56 Gramm im Darm geschieht und welche Rolle die Darmbakterien dabei spielen",
+      "url": "https://www.fr.de/wissen/taeglich-walnuesse-wie-sie-auf-den-darm-wirken-zr-94659202.html",
+      "image_url": "https://www.fr.de/asset/walnuesse-schalen-lassen-sich-weiterverwenden-iaortokji9woczkx5rbdbcb.webp",
+      "image_title": "Knacken von Walnüssen. Die Schalen lassen sich weiterverwenden."
+    },
+    {
+      "title": "Wenn das Gehirn vorzeitig altert: Forscher entdecken einen natürlichen Schutzschalter",
+      "teaser": "Wie altert das Gehirn? Forscher entdecken einen Schutzmechanismus, der Entzündungen und damit die Hirnalterung bremsen könnte.",
+      "url": "https://www.fr.de/wissen/wenn-das-gehirn-vorzeitig-altert-forscher-entdecken-einen-natuerlichen-schutzschalter-zr-94659151.html",
+      "image_url": "https://www.fr.de/asset/aerztin-schaut-einen-hirn-scan-an-56ug6p6saujb5ez95p3rc71.webp",
+      "image_title": "Ärztin schaut einen Hirn-Scan an"
+    },
+    {
+      "title": "Jahre vor dem Herzinfarkt: Neue KI deckt verborgene Entzündungen im Routine-CT auf",
+      "teaser": "Verborgene Risiken im Körper bleiben oft jahrelang unentdeckt. Eine moderne Methode macht nun unsichtbare Signale sichtbar und eröffnet neue Wege der Vorsorge.",
+      "url": "https://www.fr.de/wissen/jahre-vor-dem-herzinfarkt-neue-ki-deckt-verborgene-entzuendungen-im-routine-ct-auf-94658948.html",
+      "image_url": "https://www.fr.de/asset/medizintechniker-mit-einem-patienten-am-ct-scanner-lfchk75dn3o4futxcxgx8cu.webp",
+      "image_title": "Medizintechniker mit einem Patienten am CT-Scanner."
+    },
+    {
+      "title": "Eine fast blinde 80-Jährige bekommt einen Solar-Chip ins Auge – erstmals nach europäischer Zulassung",
+      "teaser": "Eine 80-Jährige aus Celle hofft, wieder lesen zu können. Inzwischen bieten neun deutsche Augenzentren die Behandlung an.",
+      "url": "https://www.fr.de/wissen/eine-fast-blinde-80-jaehrige-bekommt-einen-solar-chip-ins-auge-erstmals-nach-europaeischer-zulassung-zr-94658044.html",
+      "image_url": "https://www.fr.de/asset/am-oktober-2026-testete-gisela-sudhop-80-erstmals-die-spezialbrille-die-bildinformationen-an-ihren-solar-chip-im-auge-uebertraegt-2tll38d7ubfw8vs6zs7xgjk.webp",
+      "image_title": "Am 8. Oktober 2026 testete Gisela Sudhop (80) erstmals die Spezialbrille, die Bildinformationen an ihren Solar-Chip im Auge überträgt"
+    },
+    {
+      "title": "Deutschlands Batteriespeicher fassen inzwischen mehr Strom, als ganz Berlin an einem Tag verbraucht",
+      "teaser": "Die Batteriespeicher in Deutschland boomen. Ihr weiterer Ausbau könnte die Strompreise senken und Verbraucher um Milliarden entlasten.",
+      "url": "https://www.fr.de/wissen/deutschlands-batteriespeicher-fassen-inzwischen-mehr-strom-als-ganz-berlin-an-einem-tag-verbraucht-zr-94657587.html",
+      "image_url": "https://www.fr.de/asset/ladestation-fuer-elektroauto-xjw4z3gafs9nl3fmega0cw2.webp",
+      "image_title": "Ladestation für Elektroauto"
+    },
+    {
+      "title": "Hubble beobachtet, wie ein junger Stern seinem Planeten die Atmosphäre entreißt",
+      "teaser": "Mit bis zu 1,44 Millionen km/h rast Wasserstoff auf einen jungen Stern zu. Magnetische Kräfte könnten den ungewöhnlichen Gasstrom erklären.",
+      "url": "https://www.fr.de/wissen/hubble-beobachtet-wie-ein-junger-stern-seinem-planeten-die-atmosphaere-entreisst-zr-94658078.html",
+      "image_url": "https://www.fr.de/asset/die-illustration-zeigt-wie-das-gas-wasserstoff-offenbar-entlang-magnetischer-feldlinien-zu-beiden-polen-des-sterns-stroemt-9nmorkjugb6ed3qj56rbsi5.webp",
+      "image_title": "Die Illustration zeigt, wie das Gas Wasserstoff offenbar entlang magnetischer Feldlinien zu beiden Polen des Sterns strömt"
+    },
+    {
+      "title": "Zombie-Ameisen-Pilz aus „The Last of Us“ zwingt seine Wirte zum Todesbiss",
+      "url": "https://www.fr.de/wissen/zombie-ameisen-pilz-aus-the-last-of-us-zwingt-seine-wirte-zum-todesbiss-zr-94658043.html",
+      "image_url": "https://www.fr.de/asset/der-zombie-ameisen-pilz-ophiocordyceps-lloydii-bildet-einen-fruchtkoerper-der-aus-dem-koerper-einer-infizierten-ameise-waechst-eraics0dr6mzq5aozs051b6.webp",
+      "image_title": "Der Zombie-Ameisen-Pilz (Ophiocordyceps lloydii) bildet einen Fruchtkörper, der aus dem Körper einer infizierten Ameise wächst."
+    },
+    {
+      "title": "KI braucht immer mehr Strom – für Elektriker beginnt eine neue Blütezeit",
+      "url": "https://www.fr.de/wissen/ki-braucht-immer-mehr-strom-fuer-elektriker-beginnt-eine-neue-bluetezeit-zr-94656107.html",
+      "image_url": "https://www.fr.de/asset/techniker-oeffnet-die-steuereinheit-um-die-waermepumpenanlage-im-haus-zu-ueberpruefen-r9gua41jeqx93jgdc5vzk67.webp",
+      "image_title": "Techniker öffnet die Steuereinheit, um die Wärmepumpenanlage im Haus zu überprüfen"
+    },
+    {
+      "title": "Jeden Winter kühlte ihr Körper auf 31 Grad ab – 30 Jahre lang fiel eine Frau in eine Art Winterschlaf",
+      "url": "https://www.fr.de/wissen/jeden-winter-kuehlte-ihr-koerper-auf-31-grad-ab-30-jahre-lang-fiel-eine-frau-in-eine-art-winterschlaf-zr-94656378.html",
+      "image_url": "https://www.fr.de/asset/nahaufnahme-einer-jungen-frau-die-in-eine-karierte-decke-gehuellt-ist-und-im-winter-vor-einem-lodernden-kaminfeuer-warmen-kakao-trinkt-fxd1pj5zyszpnpwahpbqlfs.webp",
+      "image_title": "Nahaufnahme einer jungen Frau, die in eine karierte Decke gehüllt ist und im Winter vor einem lodernden Kaminfeuer warmen Kakao trinkt"
+    },
+    {
+      "title": "US-Arzneimittelbehörde genehmigt ersten Bluttest zur Früherkennung Dutzender Krebsarten",
+      "url": "https://www.fr.de/wissen/us-arzneimittelbehoerde-genehmigt-ersten-bluttest-zur-frueherkennung-dutzender-krebsarten-zr-94657100.html",
+      "image_url": "https://www.fr.de/asset/eine-frau-mit-einer-blutprobe-im-labor-4y5scihanzy9hdi8pkm4l1s.webp",
+      "image_title": "Eine Frau mit einer Blutprobe im Labor."
+    },
+    {
+      "title": "Physiker berechnet 1,5 Milliarden Himmelsbahnen – keine passt zum biblischen Stern von Bethlehem",
+      "url": "https://www.fr.de/wissen/physiker-berechnet-milliarden-himmelsbahnen-keine-passt-zum-biblischen-stern-von-bethlehem-zr-94656317.html",
+      "image_url": "https://www.fr.de/asset/die-heiligen-drei-koenige-folgen-dem-stern-von-bethlehem-skqk8bobj3mqk8p6bx725xw.webp",
+      "image_title": "Die heiligen Drei Könige folgen dem Stern von Bethlehem"
+    },
+    {
+      "title": "Taumelnder Stern verrät womöglich das erdnächste Schwarze Loch",
+      "url": "https://www.fr.de/wissen/taumelnder-stern-verraet-womoeglich-das-erdnaechste-schwarze-loch-zr-94656101.html",
+      "image_url": "https://www.fr.de/asset/die-bewegungen-eines-sterns-koennen-ein-verborgenes-schwarzes-loch-verraten-7crlua3gqpavxuoxc2f41bd.webp",
+      "image_title": "Die Bewegungen eines Sterns können ein verborgenes Schwarzes Loch verraten"
+    },
+    {
+      "title": "600 Jahre Klimadaten zeigen, seit wann Europas Winter kürzer werden",
+      "url": "https://www.fr.de/wissen/600-jahre-klimadaten-zeigen-seit-wann-europas-winter-kuerzer-werden-zr-94656119.html",
+      "image_url": "https://www.fr.de/asset/winterliche-pfarrkirche-st-sebastian-ramsau-bei-berchtesgaden-bayern-u3v2loxjtu4p0jkoxnl7ut8.webp",
+      "image_title": "Winterliche Pfarrkirche St. Sebastian, Ramsau bei Berchtesgaden, Bayern"
+    },
+    {
+      "title": "NASA-Koronograf macht Fortschritte bei der direkten Abbildung ferner Planeten",
+      "url": "https://www.fr.de/wissen/nasa-koronograf-macht-fortschritte-bei-der-direkten-abbildung-ferner-planeten-zr-94655733.html",
+      "image_url": "https://www.fr.de/asset/der-koronograf-des-nancy-roman-welraumteleskop-im-einsatz-links-die-umgebung-des-sterns-11-ursae-minoris-nach-ausblendung-des-sterns-durch-eine-maske-r9gua41jidh93jgdc5vzk67.webp",
+      "image_title": "Der Koronograf des Nancy-Roman-Welraumteleskop im Einsatz: Links die Umgebung des Sterns „11 Ursae Minoris“ nach Ausblendung des Sterns durch eine Maske. Rechts nach zusätzlicher Unterdrückung des Streulichts."
+    },
+    {
+      "title": "Genetische Vorsorge: Was unsere Gene über Krankheitsrisiken verraten",
+      "url": "https://www.fr.de/wissen/genetische-vorsorge-was-unsere-gene-ueber-krankheitsrisiken-verraten-zr-94652161.html",
+      "image_url": "https://www.fr.de/asset/genstrang-tqf7nfcsq0oljcuo2rogcu.webp",
+      "image_title": "Genstrang"
+    }
+  ]
+}

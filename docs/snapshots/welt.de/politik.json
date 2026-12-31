@@ -1,0 +1,498 @@
+{
+  "timestamp": "2026-12-31T11:58:50+00:00",
+  "url": "https://www.welt.de/politik/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
+      "teaser": "Trotz der Feuerpause zum Jahreswechsel erhebt Moskau schwere Vorwürfe gegen die Ukraine. Deren Armeeführung zieht unterdessen eine positive Kriegsbilanz für 2026. Auch der größte Gefangenenaustausch seit Kriegsbeginn ist abgeschlossen.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b363669b4dce2e65c89e129/7264a6019e44ea078ee2acb2d9ac9ffc/ci23x11-w200/2026-12-31t105814z-325546901-rc2yipaqtdc8-rtrmadp-3-ukraine-crisis-prisoners-exchange-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Krieg"
+    },
+    {
+      "title": "Iran meldet 13 Schiffe, die auf Seeminen gelaufen sind – sieben sollen in Flammen stehen",
+      "teaser": "Teheran spricht von einer „eisernen Sperre aus Seeminen“ nahe der Straße von Hormus. Die USA widersprechen der Darstellung. Experten vermuten hinter den Angriffen eine andere Strategie des Iran.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b362fcfe383b776c4d3b8de/8326e8f8ba7496695c8981f31be5f33f/ci23x11-w200/dpa-com-261230-935-1838248-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Straße von Hormus"
+    },
+    {
+      "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
+      "teaser": "Lwiw liegt im Herzen Europas. Gerade deshalb ist die Geschichte der westukrainischen Stadt so blutig wie die kaum eines anderen Ortes auf dem Kontinent. Nun bringt Putins Krieg neues Leid – aber auch Chancen.",
+      "url": "https://www.welt.de/politik/ausland/plus6ae0733bdcd605c8d4cea15c/besuch-in-lwiw-hatte-nicht-realisiert-dass-mir-alle-gliedmassen-fehlten-wie-der-ukraine-krieg-in-den-westen-des-landes-kommt.html",
+      "image_url": "https://images.welt.de/6ae0733bdcd605c8d4cea15c/17524dc9a19ec0fc79571e963513eda7-master/ci23x11-w200/p1011612-jpg",
+      "image_title": "Verwundeter Soldat Mykola Shot",
+      "topic": "Ortsbesuch in Lwiw",
+      "author": "Florian Sädler"
+    },
+    {
+      "title": "„Das ist knallharter Haifisch-Imperialismus“",
+      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
+      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
+      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
+      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
+      "topic": "US-Außenpolitik",
+      "author": "Lara Jäkel"
+    },
+    {
+      "title": "23 Tote bei Busunglück im Osten der Türkei",
+      "teaser": "Bei einem schweren Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Menschen wurden verletzt. Die Straßen- und Wetterverhältnisse könnten zu dem Unfall geführt haben.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35f2c25a25007e0a3723f0/5ef61430d2026b2f83969e189445c8f9/ci23x11-w200/641764813-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Provinz Erzurum"
+    },
+    {
+      "title": "„Diese Ungleichbehandlung ist ungerecht“ – SPD drängt auf Reform der Erbschaftssteuer",
+      "teaser": "Ein Urteil des Bundesverfassungsgerichts zum Erbschaftsteuerrecht steht im kommenden Jahr an. Die SPD hofft auf Rückenwind für ihren Plan, Steuerprivilegien für große Vermögen abzuschaffen.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b35e4e85a25007e0a37237d/9f1fe681dde4f0118b231b189ff69d78-master/ci23x11-w200/dpa-com-20090101-260107-935-1061853-jpg",
+      "image_title": "SPD-Fraktionsvize Wiebke Esdar",
+      "topic": "Erbschaftssteuer-Reform"
+    },
+    {
+      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
+      "teaser": "Der katholische Bischof Michael Gerber warnt mit Blick auf die erste AfD-geführte Regierung: Ein „Wert wie der Schutz der Heimat“ dürfe nicht absolut werden. Er wirbt für einen stärkeren Dialog mit der Partei – zieht aber eine klare Grenze.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
+      "image_url": "https://images.welt.de/6b23cd852f70ce7336a317a8/00d0bc9eeee537dce2ef0b57fa4b9001-master/ci23x11-w200/2020bischofmichaelgerberfotojuliasteinbrecht-54-jpg",
+      "image_title": "Michael Gerber ist Bischof von Fulda",
+      "topic": "Katholische Kirche und AfD",
+      "author": "Sabine Menkens"
+    },
+    {
+      "title": "„Was früher als Hardcore wahrgenommen wurde, gilt heute als Blümchen-Sex“",
+      "teaser": "In der Sexualität stellt Therapeutin Heike Melzer eine „Verrohung“ fest – mit fatalen Folgen für das Beziehungsleben. Männer und Frauen treffe diese Entwicklung auf unterschiedliche Weise. Inzwischen behandele sie auffällig viele Sexualstraftäter.",
+      "url": "https://www.welt.de/politik/deutschland/plus695d261d8dd8bd1bb409883f/beziehung-und-sex-was-frueher-als-hardcore-wahrgenommen-wurde-gilt-heute-als-bluemchen-sex.html",
+      "image_url": "https://images.welt.de/695d261d8dd8bd1bb409883f/6aee21f7955263b5050891321572ef14/ci23x11-w200/dr-med-heike-melzer-gross-jpg",
+      "image_title": "Heike Melzer, Sexualtherapeutin",
+      "topic": "Sexuelle Verrohung",
+      "author": "Uma Sostmann"
+    },
+    {
+      "title": "„Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt",
+      "teaser": "Sachsen-Anhalts neuer Ministerpräsident bezeichnet die Finanzlage des Bundeslandes als desaströs – und fordert eine Kehrtwende. Seine Regierung muss sich erst beweisen.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b35ceb9a11b8fcd3184fd0a/aea03c2f734a71e7f60b108f8d993c1e/ci23x11-w200/dpa-com-261222-936-181634-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Erste Neujahrsansprache"
+    },
+    {
+      "title": "Fratzscher warnt vor Mehrwertsteuererhöhung – Steuerzahlerbund sieht 8000 Euro Schulden pro Sekunde",
+      "teaser": "Kanzler Merz schließt eine Erhöhung der Mehrwertsteuer nicht aus. DIW-Chef Fratzscher warnt vor diesem Schritt. Auch der Steuerzahlerpräsident sieht eine besorgniserregende Entwicklung bei der Finanzpolitik.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3533aea11b8fcd3184f698/266884852d4c65647d6cc0ad735e5eb4/ci23x11-w200/dpa-com-261225-935-1829033-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Haushalt"
+    },
+    {
+      "title": "„Maximal ungerecht und nicht zu erklären“, sagen die Grünen",
+      "teaser": "„Wirtschaftsweiser“ Truger erklärt eine Erhöhung der Mehrwertsteuer für kaum vermeidbar. Damit löst er Entrüstung in der Opposition im Bundestag aus. Die SPD erklärt, wofür sie jetzt bei der Union werben will.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-maximal-ungerecht-und-nicht-zu-erklaeren-sagen-die-gruenen.html",
+      "image_url": "https://images.welt.de/6b34ddc4c30273e51803e288/e98beaa1d24abea1ea527882af304465-master/ci23x11-w200/592776302-jpg",
+      "image_title": "Finanzminister Lars Klingbeil (SPD, l.) und Bundeskanzler Friedrich Merz (CDU)",
+      "topic": "Erhöhung der Mehrwertsteuer?",
+      "author": "Janne Thomsen"
+    },
+    {
+      "title": "„Hört doch mit dem Geheule auf!“ – Manuel Hagel tadelt Parteikollegen für Umgang mit der AfD",
+      "teaser": "Baden-Württembergs Innenminister Manuel Hagel setzt im Umgang mit der AfD auf Gelassenheit und konkrete Ergebnisse statt Empörung. Für ihn zeige deren Erfolg das Versagen der demokratischen Parteien.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b351a5ec30273e51803ea28/4e9252f381b76df0c3d4aa6eca4f8377-master/ci23x11-w200/dpa-com-261212-935-1804437-jpg",
+      "image_title": "„Unser Land bleibt eine stabile Demokratie und ein verlässlicher Rechtsstaat“, versichert Hagel",
+      "topic": "Baden-Württemberg"
+    },
+    {
+      "title": "Noch vor AfD-Regierungsübernahme – Pistorius entzog Sachsen-Anhalt geheime Militärpläne",
+      "teaser": "Verteidigungsminister Boris Pistorius ließ den geheimen „Operationsplan Deutschland“ schon im November aus Magdeburg abholen. Das Dokument enthält heikle Pläne für den Truppen-Transit an die Nato-Ostflanke.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3509d205caf6f0d9125fab/6b72e4a9777af2e6dacaf4d388525195-master/ci23x11-w200/dpa-com-261217-935-1816031-jpg",
+      "image_title": "17.12.2026, Berlin: Boris Pistorius (SPD), Bundesminister der Verteidigung, nimmt an der Eröffnung des Gemeindetags 2026 des Zentralrats der Juden in Deutschland im Hotel Intercontinental teil. Auf dem Programm stehen unter anderem Diskussionen über Antisemitismusbekämpfung, Israel und die Zukunft der Erinnerungskultur. (zu dpa: «Pistorius: Weidels Worte zu jüdischem Leben «niederträchtig»») Foto: Fabian Sommer/dpa +++ dpa-Bildfunk +++",
+      "topic": "Sorge vor Abfluss nach Russland"
+    },
+    {
+      "title": "Mindestens eine Affäre – Anwältin soll für China US-Diplomaten umgarnt haben",
+      "teaser": "Der Fall erinnert an die Affäre um Nvidia-Chef Jensen Huang: US-Regierungsvertreter werfen einer chinesischen Anwältin Verbindungen zum Geheimdienst vor. Peking weist die Vorwürfe zurück.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35d9d75a25007e0a37231f/78dc14284f66b29f182a915029378c8c-master/ci23x11-w200/dpa-com-261231-935-1839594-jpg",
+      "image_title": "Ein Sicherheitsbeamter hält vor der Botschaft der Vereinigten Staaten in Peking Wache",
+      "topic": "Medienberichte"
+    },
+    {
+      "title": "„Die Tür für eine Rückkehr bleibt offen“ – Austritt der USA aus Unesco wird wirksam",
+      "teaser": "Zum Jahreswechsel endet die US-Mitgliedschaft in der Unesco – zum dritten Mal seit 1984. Die Organisation hält die Tür für eine Rückkehr offen.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35ce635a25007e0a3722e1/f86854bd0595eafb6333efe631f874b6-master/ci23x11-w200/597732902-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "UN-Organisation"
+    },
+    {
+      "title": "Trump-Regierung erwägt offenbar neue Angriffe gegen den Iran",
+      "teaser": "Die US-Regierung berät laut Medienberichten über das weitere Vorgehen gegenüber dem Iran. Zur Debatte stünden auch größere Angriffe – zuletzt beschränkte sich das US-Militär auf einzelne Schläge. Eine Entscheidung stehe noch aus.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35af06a11b8fcd3184fc47/43cf7af3bad466fe594302f97fad2375-master/ci23x11-w200/dpa-com-261228-99-684418-jpg",
+      "image_title": "Der US-Präsident bei einer Presseonferenz in Mar-a-Lago nach Weihnachten",
+      "topic": "Medienberichte"
+    },
+    {
+      "title": "Kuba bestreitet formellen Dialog mit Washington – Schicksal von Regierungskritiker unklar",
+      "teaser": "Trump sprach zuletzt von täglichen Kontakten mit Havanna – Kubas Regierung bestreitet formelle Verhandlungen. Derweil berichten Menschenrechtler über stärkere Maßnahmen gegen kubanische Dissidenten. Einer bleibt bislang verschwunden.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35a06ea11b8fcd3184fc2e/30010f1b5c8cb28c7621f2b783337a4c-master/ci23x11-w200/dpa-com-261230-99-700955-jpg",
+      "image_title": "Demonstranten in New York halten bei einer Protestkundgebung nach den US-Militärschlägen Flaggen in die Höhe",
+      "topic": "Nach US-Militärschlag"
+    },
+    {
+      "title": "Zweite von drei Feuerpausen im Ukraine-Krieg läuft – nach heftigen gegenseitigen Angriffen",
+      "teaser": "Die zweite Waffenruhe im Ukraine-Krieg ist in Kraft getreten. Zunächst gab es keine Berichte über Luftangriffe. Vor dem Start jedoch kam es zu tödlichen Angriffen auf beiden Seiten.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35922ea11b8fcd3184fbf7/4adc8815b117e7843ca0c2716ef5b729-master/ci23x11-w200/dpa-com-261228-935-1832550-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester-Waffenruhe"
+    },
+    {
+      "title": "Putin sendet Neujahrsgrüße an den Papst, Trump, Schröder – und nur einen EU-Regierungschef",
+      "teaser": "Kurz vor dem Jahreswechsel hat Kreml-Chef Putin Neujahrsgrüße an Regierungschefs rund um den Globus übermittelt. Explizit wird dabei auch Altkanzler Schröder genannt.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3558b3a11b8fcd3184f90a/409f7a24c9ddbaa26e1dab26fdb36c6e-master/ci23x11-w200/apdpa-c16636e1921241e895fba15ac80ded8b-jpg",
+      "image_title": "Der russische Machthaber Wladimir Putin",
+      "topic": "Liste veröffentlicht"
+    },
+    {
+      "title": "„Bin nicht stolz auf die Ankündigung von Friedrich Merz, der mir eigentlich nur noch leidtut“",
+      "url": "https://www.welt.de/politik/deutschland/video6b362badb4dce2e65c89e05b/wolfgang-kubicki-kritisiert-friedrich-merz-und-sieht-bundesregierung-auf-der-intensivstation.html",
+      "image_url": "https://images.welt.de/6b362badb4dce2e65c89e05b/6def541154c950019eb0bdf1cbecde71-master/ci16x9-w200/kubicki-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Wolfgang Kubicki",
+      "author": "5 Min"
+    },
+    {
+      "title": "Medikamente auf Rezept werden teurer – Zuzahlung steigt auf bis zu 15 Euro",
+      "url": "https://www.welt.de/politik/deutschland/video6b362d8da11b8fcd318501f1/ab-januar-medikamente-auf-rezept-werden-teurer-zuzahlung-steigt-auf-bis-zu-15-euro.html",
+      "image_url": "https://images.welt.de/6b362d8da11b8fcd318501f1/d10ca693dc96b952bffdc235f64a4580-master/ci16x9-w200/dpa-com-261230-935-1837364-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Ab Januar",
+      "author": "28 Sek"
+    },
+    {
+      "title": "„Die Preise haben im Vergleich zu den letzten Wochen schon etwas angezogen“",
+      "url": "https://www.welt.de/politik/deutschland/video6b361f3fe383b776c4d3b7a7/spritpreise-die-preise-haben-im-vergleich-zu-den-letzten-wochen-schon-etwas-angezogen.html",
+      "image_url": "https://images.welt.de/6b361f3fe383b776c4d3b7a7/dfbcedffac021d31da6a63cd40f7ea2f-master/ci16x9-w200/dpa-com-261230-936-183910-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Spritpreise",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Ruft eindeutig zu Gewalttaten auf“ – Extremismusforscher über „Gen Z regelt“",
+      "url": "https://www.welt.de/politik/deutschland/video6b361d5fa11b8fcd318500a4/zu-silvester-ruft-eindeutig-zu-gewalttaten-auf-extremismusforscher-ueber-gen-z-regelt.html",
+      "image_url": "https://images.welt.de/6b361d5fa11b8fcd318500a4/8ae28fc24f98f8ba4bb3948f2b3b6494-master/ci16x9-w200/dpa-com-261212-935-1803281-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Zu Silvester",
+      "author": "5 Min"
+    },
+    {
+      "title": "„Wir haben eine ganze Menge vor“ – Ulrich Siegmund blickt auf 2027",
+      "url": "https://www.welt.de/politik/deutschland/video6b361e5e5a25007e0a3726f1/neujahrsansprache-wir-haben-eine-ganze-menge-vor-ulrich-siegmund-blickt-auf-2027.html",
+      "image_url": "https://images.welt.de/6b361e5e5a25007e0a3726f1/8d58f8c92463c621e7cf75385125f16f-master/ci16x9-w200/2026-12-22t110255z-1208120723-rc2bapal54di-rtrmadp-3-germany-politics-afd-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Neujahrsansprache",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Der Krieg wird 2027 weitergehen und sich sogar ausweiten“",
+      "teaser": "Obwohl der Vormarsch russischer Truppen in der Ukraine stockt, gerät Kiew zunehmend unter Druck. Sicherheitsexperten ziehen Bilanz dieses Kriegsjahres und erklären, was das für den weiteren Kriegsverlauf bedeutet.",
+      "url": "https://www.welt.de/politik/ausland/plus6b34f7eb05caf6f0d9125d60/ukraine-krieg-die-sieben-zentralen-lehren-aus-diesem-kriegsjahr.html",
+      "image_url": "https://images.welt.de/6b34f7eb05caf6f0d9125d60/bf0caac730dc6cc14eaa2dd20188acb0/ci23x11-w200/dpa-com-261223-99-659758-jpg",
+      "image_title": "23. Dezember: Feuerwehrkräfte bekämpfen nach einem russischen Drohnenangriff im Zentrum von Kiew einen Brand in einem Büro des Roten Kreuzes",
+      "topic": "Ukraine",
+      "author": "Christoph B. Schiltz"
+    },
+    {
+      "title": "Göring-Eckardt verlost Treffen – Grüne in Sachsen-Anhalt bitten um „Weihnachtsgeld von Omi“",
+      "teaser": "Ein Treffen mit Katrin Göring-Eckardt als Gewinn? Die Grünen-Politikerin will explizit auch Menschen besuchen, die ihre Partei nicht wählen. Doch ihre ungewöhnliche Aktion sorgt nicht nur für Zustimmung.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b34af3f5a25007e0a370db9/80ab3bf15e09f9883e2f6d1210a71e87/ci23x11-w200/261497164-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Partei wirbt um Bürgernähe"
+    },
+    {
+      "title": "Veraltete Militär-Lkw, Botschafter-Palais, Politiker-Flüge – die gewaltige Steuergeld-Verschwendung",
+      "teaser": "Der Bundesrechnungshof rügt eine extreme Vergeudung von Steuergeld. Oft fehlt die Planung, manchmal die Kontrolle. Besonders eklatante Fälle machen stutzig.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b2bea085a25007e0a3696ba/6416d77b0a965d8e3ef31627c0a4521c/ci23x11-w200/dwosb-ip-steuergeld-pd-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Bundesrechnungshof schlägt Alarm",
+      "author": "Valentin Weimer"
+    },
+    {
+      "title": "„Das macht es umso rätselhafter“ – Polens Hoffnung auf Kanzler Merz wurde enttäuscht",
+      "teaser": "In Berlin sind eigentlich alle dafür, die letzten Überlebenden des Nazi-Terrors in Polen zu entschädigen. Trotzdem wurde nun die wohl letzte Chance auf Wiedergutmachung vertan. Es gibt eine Vermutung, was der Grund dafür sein könnte.",
+      "url": "https://www.welt.de/politik/ausland/plus6b3250ecc4219ced89dc7b18/polen-hoffnung-auf-kanzler-merz-wurde-enttaeuscht-entschaedigung-fuer-nazi-terror.html",
+      "image_url": "https://images.welt.de/6b3250ecc4219ced89dc7b18/9be9cf9f2f38c57b43d697fbae97d207/ci23x11-w200/dpa-com-260605-936-6649-jpg",
+      "image_title": "Forderungen nach Wiedergutmachung bei einer Demonstration vor dem deutschen Generalkonsulat in Krakau im September 2026",
+      "topic": "Entschädigung für Nazi-Terror",
+      "author": "Philipp Fritz"
+    },
+    {
+      "title": "Bamf wirft ihnen Täuschung vor – Karlsruhe sieht Grundrecht von zwei Asylbewerberinnen verletzt",
+      "teaser": "Zwei Frauen scheiterten mit ihren Eilanträgen am Frankfurter Flughafen. Karlsruhe vermisst eine eigenständige Prüfung durch das Verwaltungsgericht. Das Bamf wirft den Asylbewerberinnen Täuschung vor.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b34c535a11b8fcd3184e985/1c0cc9a2b7276ea86dacfd1d27c5a7a9-master/ci23x11-w200/dpa-com-260626-936-26114-jpg",
+      "image_title": "Die beiden Frauen waren im Sommer aus China nach Frankfurt geflogen",
+      "topic": "Grenzverfahren am Flughafen"
+    },
+    {
+      "title": "„Ich schließe nicht aus, dass wir das 2027 erleben“ – Masala warnt vor diesem China-Szenario",
+      "teaser": "Eine chinesische Blockade Taiwans könnte die Weltwirtschaft schwer erschüttern. Militärexperte Carlo Masala hält eine Eskalation bereits 2027 für möglich und bezweifelt, dass die USA militärisch eingreifen würden.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b34b87a5a25007e0a370e51/18dc31f4333d8fb9ca1bc5797ae1eada-master/ci23x11-w200/523591529-jpg",
+      "image_title": "Carlo Masala befürchtet eine Eskalation in Taiwan",
+      "topic": "Drohende Eskalation"
+    },
+    {
+      "title": "Wenn der Linken-Abgeordnete zur Neonazi-Sprache greift",
+      "teaser": "Der Linken-Bundestagsabgeordnete Koçak bezeichnet Kritiker als „Zios“ – eine von Neonazis popularisierte antisemitische Beleidigung. Auf Widerspruch reagiert er in bemerkenswerter Weise.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b33a1bba11b8fcd3184d835/linke-wenn-der-linken-abgeordnete-zur-neonazi-sprache-greift.html",
+      "image_url": "https://images.welt.de/6b33a1bba11b8fcd3184d835/7f5c54902171e1a32e480a64cc010ca7-master/ci23x11-w200/558681314-jpg",
+      "image_title": "Linke-Bundestagsabgeordneter Ferat Koçak",
+      "topic": "Ferat Koçak",
+      "author": "Frederik Schindler"
+    },
+    {
+      "title": "Russland nennt die ersten beiden Länder, die es in einem Krieg mit der Nato angreifen würde",
+      "teaser": "Im Falle eines Nato-Angriffs sollen die ersten russischen Gegenschläge zwei Länder treffen, droht der Geheimdienst SWR. Anlass sind Radaranlagen, über deren Stationierung die Bundesregierung gerade verhandelt.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b34b06ba11b8fcd3184e81a/ed0ef8e02397c2768624a07546dbe8b4-master/ci23x11-w200/dpa-com-20090101-260206-99-408790-jpg",
+      "image_title": "Der russische Außenminister Sergej Lawrow (2.v.r) und der Direktor des Auslandsgeheimdienstes Sergej Naryschkin (r.) im Kreml",
+      "topic": "Drohung aus Moskau",
+      "author": "Robert Tannenberg"
+    },
+    {
+      "title": "Aktivisten sperren Linkspartei aus Eralps Büro aus – und fordern Abbruch der Koalitionsgespräche",
+      "teaser": "Aus Protest gegen die Räumung der Rigaer Straße 94 haben Aktivisten das Büro der Berliner Linken-Politikerin Elif Eralp besetzt. Inzwischen gehen ihre Forderungen sogar noch weiter.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b34ad3ca11b8fcd3184e7e2/e841b183d458005f55a214741da6a22d-master/ci23x11-w200/dpa-com-261223-936-181981-jpg",
+      "image_title": "Das Wahlkreisbüro der Berliner Linke-Fraktionsvorsitzenden Elif Eralp in Berlin-Kreuzberg",
+      "topic": "Berlin"
+    },
+    {
+      "title": "„Wenn diese Reform scheitert, ist die Koalition erledigt“, warnt Ifo-Chef Fuest",
+      "teaser": "Für Ifo-Präsident Clemens Fuest ist ein Regierungsvorhaben „zum Symbol der Reformfähigkeit“ geworden – ihr Scheitern gefährdet die Koalition.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b349ef3a11b8fcd3184e6d7/2f6de9f798becd1979dab042bedea9e6/ci23x11-w200/dpa-com-20090101-251211-935-1012766-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "„Showdown“ Anfang 2027"
+    },
+    {
+      "title": "Das nächste „Venezuela“-Szenario? Das sind die entscheidenden Unterschiede zu Kuba",
+      "teaser": "Ein Jahr nach dem Angriff auf Venezuela lässt ein Durchbruch weiter auf sich warten. Beobachter spekulieren bereits, ob Havanna nun das gleiche Schicksal bevorsteht. Doch in Kuba warten besondere Fallstricke.",
+      "url": "https://www.welt.de/politik/ausland/plus6b3369d85d6457bfe96408ce/usa-droht-kuba-das-naechste-venezuela-szenario-die-entscheidenden-unterschiede.html",
+      "image_url": "https://images.welt.de/6b3369d85d6457bfe96408ce/435eb37242df7f9d893178901b36ba65/ci23x11-w200/dpa-com-261229-99-693181-jpg",
+      "image_title": "Kubas Machthaber Miguel Díaz-Canel (M.) mit der kubanischen und der venezolanische Flagge am Tag des US-Angriffs auf Venezuela im Januar",
+      "topic": "US-Angriff",
+      "author": "Tobias Käufer"
+    },
+    {
+      "title": "Fast zwei Drittel der Deutschen erwarten weiteren Aufstieg der AfD",
+      "teaser": "Die AfD führt in Umfragen vor der Union. Die Werte der Rechtsaußenpartei dürften auch im neuen Jahr wachsen, glaubt eine Mehrheit der Bevölkerung. Auch zu Ulrich Siegmunds Amtszeit gibt es ein klares Bild.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b347bf3a11b8fcd3184e54e/cb9e3aa72bdd087e6e846e9167814403/ci23x11-w200/gyi-2308960800-jpg",
+      "image_title": "AfD-Chefin Alice Weidel",
+      "topic": "Umfrage"
+    },
+    {
+      "title": "„Immer einen Schritt voraus bleiben“ – Nato rüstet sich gegen russische Atomwaffen im Weltraum",
+      "teaser": "Man werde auch im Weltraum tun, was nötig ist, sagt Nato-Generalsekretär Rutte zu möglichen russischen Plänen, Atomwaffen im Weltraum zu stationieren. Russland weist die Vorwürfe zurück.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b347514a11b8fcd3184e4d4/a8d7323166d13b0ece788529b0a6fce0/ci23x11-w200/2026-12-02t161758z-856702976-rc2szoakrvet-rtrmadp-3-nato-diplomacy-jpg",
+      "image_title": "NATO Secretary General Mark Rutte gestures as he speaks during a press conference on the day of a NATO foreign ministers' meeting at the Alliance headquarters in Brussels, Belgium December 2, 2026. REUTERS/Yves Herman",
+      "topic": "Mark Rutte"
+    },
+    {
+      "title": "Kuba könnte Waffentechnik aus Iran haben, so Trump – Rubio betont, „keine Vorherrschaft“ anzustreben",
+      "teaser": "US-Außenminister Rubio führe „äußerst gute Gespräche“ mit der kubanischen Führung, so Trump. Er warnt: Die Geduld mit der „kubanischen Diktatur“ sei begrenzt. Der Inselstaat könnte Waffentechnik aus dem Iran bezogen haben.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3459ce5a25007e0a370ad9/d5c8ab7e0fa372b44e33f0933ff5501c/ci23x11-w200/2026-12-30t021206z-208604445-rc21ipaosief-rtrmadp-3-cuba-crisis-trump-security-jpg",
+      "image_title": "Donald Trump, Marco Rubio und Pete Hegseth (v. l.)",
+      "topic": "Nach US-Militärschlag"
+    },
+    {
+      "title": "„Gefährden Einsatzkräfte, Kinder, Unbeteiligte“ – Vizekanzler Klingbeil warnt vor illegalen Böllern",
+      "teaser": "Verbotenes Feuerwerk berge große Gefahren, sagt Finanzminister Klingbeil. Das betreffe nicht nur diejenigen, die es verwenden, sondern auch Kinder und Rettungskräfte. Der Zoll ziehe hochgefährliches Feuerwerk aus dem Verkehr.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b344a865a25007e0a370aa1/cad87a63e44730f8cb27ee48cbf3e83e/ci23x11-w200/dpa-com-261218-935-1817296-jpg",
+      "image_title": "Lars Klingbeil (SPD)",
+      "topic": "Silvester-Feuerwerk"
+    },
+    {
+      "title": "China kritisiert USA in UN-Sicherheitsrat – Russland warnt vor „Migrationskrise“",
+      "teaser": "In einer Dringlichkeitssitzung des UN-Sicherheitsrats gehen China und Russland die USA hart an. „Politico“-Korrespondentin Dasha Burns gibt Einblicke in ihr Telefonat mit dem US-Präsidenten.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3218065a25007e0a36deae/37cf9ebe79d701297ed61e860fa60a0f/ci23x11-w200/dpa-com-261229-99-692298-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Nach US-Angriff",
+      "author": "Leonhard Landes"
+    },
+    {
+      "title": "„Putin hat eine verschleierte nukleare Drohung ausgesprochen“, warnt der Ex-Geheimdienstchef",
+      "teaser": "Putin hat gegenüber Finnlands Präsident sein Bedauern über eine Luftraumverletzung ausgedrückt. Der Ex-Chef des finnischen Militärgeheimdiensts, Pekka Toveri, sieht eine andere Strategie des Kreml-Chefs.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b33cf485a25007e0a3702f4/337c47ed48137fc36cc8c729ac06fa58-master/ci23x11-w200/2026-12-28t185751z-690762937-rc25hpaur5vn-rtrmadp-3-ukraine-crisis-russia-finland-putin-jpg",
+      "image_title": "Russian President Vladimir Putin speaks during a meeting with journalists in Moscow, Russia, December 28, 2026. Sputnik/Mikhail Metzel/Pool via REUTERS ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY.",
+      "topic": "Telefonat mit Stubb"
+    },
+    {
+      "title": "Einst riskierte Moskau einen Atomkrieg – heute steht Kuba allein da",
+      "teaser": "Moskau und Peking verurteilen den US-Angriff auf Kuba scharf. Doch auf konkrete Unterstützung wartet Havanna vergeblich. Dahinter steckt mehr als nur die Angst vor einer Konfrontation mit Washington.",
+      "url": "https://www.welt.de/politik/ausland/plus6b337d4ba4f50cb842f6bafb/angriff-auf-havanna-einst-riskierte-moskau-einen-atomkrieg-heute-steht-kuba-allein-da.html",
+      "image_url": "https://images.welt.de/6b337d4ba4f50cb842f6bafb/44812034f23404243d3abcb0594cfa08/ci23x11-w200/126096985-jpg",
+      "image_title": "Russian President Vladimir Putin, right, and Cuban President Miguel Diaz-Canel attend their meeting at the Novo-Ogaryovo residence outside Moscow, Russia, Tuesday, Oct. 29, 2019. Putin hailed Cuba's resilience in the face of the U.S. pressure as he hosted Diaz-Canel for talks on expanding cooperation between the old allies. (Alexander Nemenov/Pool Photo via AP)",
+      "topic": "Angriff auf Havanna",
+      "author": "Pavel Lokshin"
+    },
+    {
+      "title": "Nach Telefonat mit Stubb – Tusk sieht bei Putin Strategie zur Spaltung der Nato",
+      "teaser": "Eine russische Geran-5-Kampfdrohne stürzte in Polen ab. Ministerpräsident Donald Tusk sieht Moskaus Ziel in der Spaltung der Nato – und will die Bündnispartner darüber informieren.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b33c2232e7f6136c9ba800e/32927b93c72c9ebde3b18b3fb496ca62-master/ci23x11-w200/dpa-com-261229-99-690355-jpg",
+      "image_title": "Ministerpräsident Donald Tusk erklärte am Dienstag, dass es sich bei der Drohne, die am Samstag im Osten Polens abgestürzt sei, um eine russische Drohne gehandelt habe",
+      "topic": "Absturz russischer Kampfdrohne"
+    },
+    {
+      "title": "Lawrow wirft Selenskyj vor, in Zusammenstoß zwischen Russland und Nato „seine Rettung“ zu sehen",
+      "teaser": "Moskau verschärft den Ton gegenüber der Nato. Außenminister Lawrow warnt vor einem direkten militärischen Zusammenstoß mit Russland und unterstellt dem Westen, eine Eskalation des Ukraine-Kriegs zu provozieren.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b33b668a11b8fcd3184dacc/ea6042bd2250a5deebfe84d37b1b0315-master/ci23x11-w200/dpa-com-261215-99-590797-jpg",
+      "image_title": "Der russische Außenminister Sergej Lawrow nach dem G-20-Gipfel in Miami (Archivbild)",
+      "topic": "Krieg in der Ukraine"
+    },
+    {
+      "title": "„Besteht das Risiko, dass sich das zu einem Fass ohne Boden entwickelt“ – Rubios riskante Kuba-Wette",
+      "teaser": "In Kuba scheint ein Wandel so nah wie seit Jahrzehnten nicht mehr. Ein Erfolg könnte US-Außenminister Marco Rubio den Weg ins Weiße Haus ebnen. Aber die Kritik wächst, auch in den eigenen Reihen.",
+      "url": "https://www.welt.de/politik/ausland/plus6b336d8ea11b8fcd3184d0d2/us-angriff-auf-havanna-besteht-das-risiko-dass-sich-das-zu-einem-fass-ohne-boden-entwickelt-rubios-riskante-kuba-wette.html",
+      "image_url": "https://images.welt.de/6b336d8ea11b8fcd3184d0d2/a074d0c010d8ea4925837fbc140b874c-master/ci23x11-w200/641449324-jpg",
+      "image_title": "In Little Havana in Miami genießt Marco Rubio (r.) volle Unterstützung",
+      "topic": "US-Angriff auf Havanna",
+      "author": "Meredith Lee Hill"
+    },
+    {
+      "title": "Russland plant laut Selenskyj neue Großangriffe – „Lage ist gefährlicher denn je“, warnt Ischinger",
+      "teaser": "Nach dem Abschuss eines russischen Marschflugkörpers über Finnland wächst die Sorge vor einer Ausweitung des Ukraine-Kriegs. Sicherheitsexperte Wolfgang Ischinger fordert eine gemeinsame Reaktion der Nato.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b339557a4f50cb842f6bed4/52ce51067963707fbf0c219a2eed06f7/ci23x11-w200/dpa-com-261225-99-668538-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "„Das Verhalten des Verteidigungsministeriums ist beschämend, ehr- und würdelos“",
+      "teaser": "Verletzt und traumatisiert im Bundeswehr-Einsatz: Eigentlich sollen betroffene Soldaten besser versorgt werden. Doch in Altfällen tut sich ein riesiges Problem auf.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b293d44369371d2290f09d2/bundeswehr-veteranen-das-verhalten-des-verteidigungsministeriums-ist-beschaemend-ehr-und-wuerdelos.html",
+      "image_url": "https://images.welt.de/6b293d44369371d2290f09d2/8fc7bbdac9351ab212cd642f76c38e11-master/ci23x11-w200/255582206-jpg",
+      "image_title": "Behandlung eines Soldaten während einer Militärübung in Leipzig",
+      "topic": "Bundeswehr-Veteranen",
+      "author": "Thorsten Jungholt"
+    },
+    {
+      "title": "„Ein gewisser gläserner Deckel“ – Throm sieht AfD am Umfrage-Limit",
+      "teaser": "Der innenpolitische Sprecher der Unionsfraktion, Alexander Throm, erwartet keinen weiteren Aufstieg der Partei und verteidigt die Bilanz der Koalition.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b34e93005caf6f0d9125b9c/20fab0a60c6b959422a9f01051ff895b/ci23x11-w200/dpa-com-260923-935-1629934-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "CDU-Innenpolitiker"
+    },
+    {
+      "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",
+      "teaser": "Eine Woche linear fernsehen: Dafür muss man hart im Nehmen sein – zumal beim Programm von ARD und ZDF. Unsere Autoren wagen es. Und gelangen zu Erkenntnissen wie: Am Ende ist immer Israel schuld. Und man kann auch über Abgründe des Islam berichten, ohne diesen je zu erwähnen.",
+      "url": "https://www.welt.de/politik/deutschland/plus256311628/ard-und-zdf-eine-woche-mit-den-oeffentlich-rechtlichen-der-selbstversuch.html",
+      "image_url": "https://images.welt.de/685d506383e6637b573fd627/c8340b9e58ad14a6607bafe5b9ddfa57/ci23x11-w200/dwosb-broder-mohr-tv-ms",
+      "image_title": "DWOSB_Broder_Mohr_TV_ms",
+      "topic": "ARD und ZDF",
+      "author": "Henryk M. Broder"
+    },
+    {
+      "title": "Das geheime Dokument, das den Ukraine-Krieg hätte beenden können",
+      "teaser": "Kurz nach Russlands Überfall auf die Ukraine hatten Unterhändler auf beiden Seiten einen Friedensvertrag entworfen. Das 17-seitige Papier liegt WELT AM SONNTAG exklusiv vor. Selbst nach mehr als zwei Jahren Krieg erscheint der Deal im Nachhinein immer noch vorteilhaft.",
+      "url": "https://www.welt.de/politik/ausland/plus251243756/Ukraine-und-Russland-Das-geheime-Dokument-das-den-Krieg-haette-beenden-koennen.html",
+      "image_url": "https://images.welt.de/662bb232170d590bdf8ffb10/09834e771bac7c8ed6c6c226ab7d151a/ci23x11-w200/dwo-teaser-dokument-jb-jpg",
+      "image_title": "Die Verhandlungen liefen in Istanbul unter Vermittlung des türkischen Präsidenten Recep Tayyip Erdogan",
+      "topic": "„Permanente Neutralität“",
+      "author": "Gregor Schwung"
+    },
+    {
+      "title": "Hier ist Mohammed der beliebteste Vorname – und hier Felix",
+      "teaser": "Sophia und Noah sind die beliebtesten Babynamen Deutschlands. Ein Blick auf die Landkarte zeigt jedoch große Unterschiede: Bayern setzt auf Felix, der Osten auf Matheo. Eine WELT-Auswertung mit interaktiver Karte und der kompletten Liste.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2555574a81c74d09009ecf/deutschland-hier-ist-mohammed-der-beliebteste-vorname-und-hier-felix.html",
+      "image_url": "https://images.welt.de/6b2555574a81c74d09009ecf/c5a3bb0e0e5f627410fa1bf8d8d7bf8a-master/ci23x11-w200/gettyimages-73230106-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Vornamen in Deutschland",
+      "author": "Valentin Weimer"
+    },
+    {
+      "title": "Wenn Mähroboter Igel verstümmeln – und AfD, Grüne und Linke gemeinsam für ein Verbot kämpfen",
+      "teaser": "Abgetrennte Gesichtspartien und Stachelmützen: Mähroboter fügen Igeln schwerste Verletzungen zu. Im Bundestag formiert sich deshalb eine ungewöhnliche Allianz für ein Verbot – gegen die Union.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2943a7369371d2290f0b0b/wenn-maehroboter-igel-verstuemmeln-und-afd-gruene-und-linke-gemeinsam-fuer-ein-verbot-kaempfen.html",
+      "image_url": "https://images.welt.de/6b2943a7369371d2290f0b0b/5079d62d31dd5b5ef1261161e063c72e-master/ci23x11-w200/dpa-com-20090101-251019-935-899922-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Grausame Verletzungen",
+      "author": "Jan Alexander Casper"
+    },
+    {
+      "title": "Dann wird es in Deutschland nur noch eine politische Richtung geben",
+      "teaser": "Wie könnte das neue Deutschland aussehen, das Deutschland nach dem AfD-Verbot? Am Anfang steht Repression gegen die Opposition. Nach ersten Erfolgen wächst der Appetit auf mehr.",
+      "url": "https://www.welt.de/politik/deutschland/harald-martenstein/plus6b2ba458a11b8fcd31846c78/afd-verbot-dann-wird-es-in-deutschland-nur-noch-eine-politische-richtung-geben.html",
+      "image_url": "https://images.welt.de/6b2ba458a11b8fcd31846c78/cff343df2d34ace49fb241e517ee8d58/ci23x11-w200/dwosb-martenstein-aw-cw-orange-jpg",
+      "image_title": "Harald Martenstein",
+      "topic": "AfD-Verbot",
+      "author": "Harald Martenstein"
+    },
+    {
+      "title": "Kretschmer will wieder Öl und Gas aus Russland beziehen – und stellt Sanktionen infrage",
+      "teaser": "CDU-Vize Michael Kretschmer hält den Ukraine-Krieg militärisch für nicht gewinnbar und fordert Verhandlungen mit Moskau. Deutschland dürfe sich in seiner Russlandpolitik nicht allein von moralischen Erwägungen leiten lassen, mahnt er.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3224e85a25007e0a36e00e/c21e7a920286d6026e9295e3df3c2f4e-master/ci23x11-w200/dpa-com-261221-936-180995-jpg",
+      "image_title": "Michael Kretschmer (CDU), Ministerpräsident von Sachsen, spricht sich gegen moralische Erwägungen in der Russlandpolitik aus",
+      "topic": "CDU-Ministerpräsident"
+    },
+    {
+      "title": "CDU in NRW nur noch fünf Punkte vor AfD – Wüst-Koalition erreicht hauchdünne Mehrheit",
+      "teaser": "In Nordrhein-Westfalen bleibt die CDU laut einer Forsa-Umfrage stärkste Kraft, doch die AfD rückt näher. Die schwarz-grüne Regierung von Ministerpräsident Hendrik Wüst hat darin nur noch eine knappe Mehrheit.",
+      "url": "https://www.welt.de/politik/",
+      "image_url": "https://images.welt.de/6b33e9f42e7f6136c9ba8414/aa6b561161351e17bd3e31265106a0b8-master/ci23x11-w200/627003136-jpg",
+      "image_title": "NRW-Ministerpräsident Hendrik Wüst",
+      "topic": "Forsa-Umfrage"
+    },
+    {
+      "title": "„Abschreckung durch Absorption“? Wie die Nato um Antworten auf die russischen Angriffe ringt",
+      "teaser": "Nach dem Abschuss eines russischen Marschflugkörpers warnt Helsinki vor einer Eskalation. An der Nato-Ostflanke nehmen die Auswirkungen des Ukraine-Kriegs immer bedrohlichere Ausmaße an. Doch bei der Frage der Gegenwehr sind die Verbündeten uneins.",
+      "url": "https://www.welt.de/politik/ausland/plus6b254c814a81c74d09009d85/nato-abschreckung-durch-absorption-wie-die-ostflanke-auf-russlands-angriffe-reagiert.html",
+      "image_url": "https://images.welt.de/6b254c814a81c74d09009d85/5fe2d432d724bbdd5f0b4620f0e78a11-master/ci23x11-w200/641273761-jpg",
+      "image_title": "Soldaten des finnischen Heeres bewachen eine Straßensperre in Havukkamäki, wo ein russischer Marschflugkörper abgeschossen wurde",
+      "topic": "Ostflanke",
+      "author": "Carolina Drüten"
+    }
+  ]
+}

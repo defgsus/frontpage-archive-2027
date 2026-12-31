@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-12-31T11:58:55+00:00",
+  "url": "https://web.de/magazine/services/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ferienkalender: Schulferien 2027 in Deutschland",
+      "url": "https://web.de/magazine/reise/ferientermine/",
+      "topic": "Schulferien",
+      "image_url": "https://i0.web.de/image/868/30880868,pd=3,f=responsive169-w950/ferien.jpg"
+    },
+    {
+      "title": "So stehen deine Sterne heute! Horoskop für alle Sternzeichen",
+      "url": "https://web.de/magazine/unterhaltung/lifestyle/horoskop/",
+      "topic": "Horoskope",
+      "image_url": "https://i0.web.de/image/278/34340278,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Gesetzliche Feiertage 2027 in Deutschland",
+      "url": "https://web.de/magazine/reise/feiertage/",
+      "topic": "Feiertage",
+      "image_url": "https://i0.web.de/image/138/33875138,pd=6,f=responsive169-w450/feiertage.jpg"
+    },
+    {
+      "title": "Unfall auf nasser Straße - A5 stundenlang gesperrt",
+      "url": "https://web.de/magazine/regio/baden-wuerttemberg/unfall-nasser-strasse-a5-stundenlang-gesperrt-43102394",
+      "topic": "Bühl/Achern",
+      "image_url": "https://i0.web.de/image/396/43102396,pd=1,f=responsive169-w450/sperrung.jpg"
+    },
+    {
+      "title": "Frau und Hund sterben bei Brand in Wohnhaus",
+      "url": "https://web.de/magazine/regio/bayern/hund-sterben-brand-wohnhaus-43102372",
+      "topic": "München",
+      "image_url": "https://i0.web.de/image/374/43102374,pd=1,f=responsive169-w450/symbolbild-feuerwehr.jpg"
+    },
+    {
+      "title": "Wüst nimmt an Trauerfeier in Leverkusen teil",
+      "url": "https://web.de/magazine/regio/nordrhein-westfalen/wuest-trauerfeier-leverkusen-teil-43102314",
+      "topic": "Leverkusen",
+      "image_url": "https://i0.web.de/image/316/43102316,pd=1,f=responsive169-w450/einsturz-wohnhauses-leverkusen.jpg"
+    },
+    {
+      "title": "Das neue Jahr beginnt mit Regen und Schnee",
+      "url": "https://web.de/magazine/regio/sachsen/jahr-beginnt-regen-schnee-43102310",
+      "topic": "Leipzig",
+      "image_url": "https://i0.web.de/image/312/43102312,pd=1,f=responsive169-w450/winter-sachsen.jpg"
+    },
+    {
+      "title": "Hessen erwartet steigende Pegel zum Jahreswechsel",
+      "url": "https://web.de/magazine/regio/hessen/hessen-erwartet-steigende-pegel-jahreswechsel-43102306",
+      "topic": "Wiesbaden",
+      "image_url": "https://i0.web.de/image/308/43102308,pd=1,f=responsive169-w450/hochwasser-hessen.jpg"
+    },
+    {
+      "title": "Özdemir rät Eltern, 2027 das Handy öfter mal wegzulegen",
+      "url": "https://web.de/magazine/regio/baden-wuerttemberg/oezdemir-raet-eltern-2027-handy-oefter-wegzulegen-43102302",
+      "topic": "Stuttgart",
+      "image_url": "https://i0.web.de/image/304/43102304,pd=1,f=responsive169-w450/cem-oezdemir.jpg"
+    }
+  ]
+}

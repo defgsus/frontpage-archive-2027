@@ -1,0 +1,331 @@
+{
+  "timestamp": "2026-12-31T11:59:12+00:00",
+  "url": "https://www.bild.de/lifestyle/startseite/lifestyle/lifestyle-15478526.bild.html",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.bild.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.bild.de/wwcoiz.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://html-load.com/sdk.js",
+      "id": "oKfbW",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.asadcdn.com/adlib/pages/bild.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://rosetta.prod.ps.bild.de/ps-rosetta.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://ast.bild.de/bild-bild.de/prod/utag.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://a.bildstatic.de/assets/index-DiQPUuvt.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "„Goethe? Ist das der mit der Faust?“: Was soll nur aus dir werden, mein Kind?",
+      "url": "https://www.bild.de/leben-wissen/erwartungen-an-kinder-warum-eltern-ihre-traeume-loslassen-sollten-6b17d8b1cdffd8080a37504d",
+      "image_url": "https://images.bild.de/6b17d8b1cdffd8080a37504d/61dd0bcf77c712c8e917d2a75780fc36,7b8ee89d?w=656",
+      "image_title": "Erwartungen an Kinder: Warum Eltern ihre Träume loslassen sollten"
+    },
+    {
+      "title": "Silvester 2026: Welches Land feiert zuerst Neujahr 2027?",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/silvester-2026-ein-komplett-unbekanntes-land-feiert-als-erstes-2027-kennen-sie-es-677282865d60421cc7503095",
+      "image_url": "https://images.bild.de/677282865d60421cc7503095/f7d8b522187f7d54981d0766c7cd4219,aa37225e?w=320",
+      "image_title": "Silvester 2026: Ein komplett unbekanntes Land feiert als Erstes 2027 – kennen Sie es?"
+    },
+    {
+      "title": "Smartphone ins Klo geplumpst: So können Sie Ihr Handy (vielleicht) noch retten",
+      "url": "https://hey.bild.de/x/handy-nass-was-tun-e35104a4",
+      "image_url": "https://images.bild.de/689d91c80872952345bf738a/fbceeea2dc3f2f0a6d26362093fd9052,d70277f2?w=320"
+    },
+    {
+      "title": "Das große Geld-Horoskop: Für diese Sternzeichen klingelt 2027 die Kasse",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/horoskop-2027-diese-sternzeichen-starten-im-job-richtig-durch-6acf9b2b77d7df6c69d6c3ba"
+    },
+    {
+      "title": "Das große Gesundheits-Horoskop: Für wen 2027 zum absoluten Power-Jahr wird",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/gesundheitshoroskop-2027-wann-ihr-sternzeichen-erholung-braucht-6acf9b8b8793815072940b36"
+    },
+    {
+      "title": "Ausgepackt, enttäuscht, ausgestellt: Hier landen die hässlichsten Weihnachtsgeschenke",
+      "url": "https://www.bild.de/news/ausland/ausgepackt-enttaeuscht-ausgestellt-hier-landen-die-haesslichsten-weihnachtsgeschenke-6b338d7d5d6457bfe9640c98"
+    },
+    {
+      "title": "Rentenexperte klärt auf:: Soll ich meinen Riester-Vertrag behalten oder wechseln?",
+      "url": "https://www.bild.de/leben-wissen/geld-finanzen/rentenexperte-klaert-auf-soll-ich-meinen-riester-vertrag-behalten-oder-wechseln-6b3506f1a11b8fcd3184f27d",
+      "image_url": "https://images.bild.de/6b3506f1a11b8fcd3184f27d/2216f1eb9592c4f6355b2a2ff5408c48-landscape,1e980c0?w=304",
+      "image_title": "Rentenexperte klärt auf:: Soll ich meinen Riester-Vertrag behalten oder wechseln?"
+    },
+    {
+      "title": "Rentenexperte klärt auf: Kann ich mein bisheriges Riester-Guthaben in das neue Altersvorsorgedepot übertragen?",
+      "url": "https://www.bild.de/leben-wissen/geld-finanzen/rentenexperte-klaert-auf-kann-ich-mein-bisheriges-riester-guthaben-in-das-neue-altersvorsorgedepot-uebertragen-6b35087c05caf6f0d9125f8e",
+      "image_url": "https://images.bild.de/6b35087c05caf6f0d9125f8e/65da98034bd89cd88c2f2ca76da1de35-landscape,50b24122?w=304",
+      "image_title": "Rentenexperte klärt auf: Kann ich mein bisheriges Riester-Guthaben in das neue Altersvorsorgedepot übertragen?"
+    },
+    {
+      "title": "Rentenexperte rechnet vor: Wie viel Rente bekomme ich aus dem Altersvorsorgedepot?",
+      "url": "https://www.bild.de/leben-wissen/geld-finanzen/rentenexperte-rechnet-vor-wie-viel-rente-bekomme-ich-spaeter-aus-meinem-altersvorsorgedepot-ausgezahlt-6b35034bc30273e51803e7e1",
+      "image_url": "https://images.bild.de/6b35034bc30273e51803e7e1/06bbef91e604da6f0af92fb89b2b792b-landscape,1e980c0?w=304",
+      "image_title": "Rentenexperte rechnet vor: Wie viel Rente bekomme ich aus dem Altersvorsorgedepot?"
+    },
+    {
+      "title": "Thomas Soltau: Wie viel monatlich einzahlen, damit sich das Altersvorsorgedepot lohnt?",
+      "url": "https://www.bild.de/leben-wissen/geld-finanzen/thomas-soltau-wie-viel-monatlich-einzahlen-damit-sich-das-altersvorsorgedepot-lohnt-6b34f027c30273e51803e501",
+      "image_url": "https://images.bild.de/6b34f027c30273e51803e501/608975287d2d23e7ad813c80fbf3f54e-landscape,3b54f8cc?w=304",
+      "image_title": "Thomas Soltau: Wie viel monatlich einzahlen, damit sich das Altersvorsorgedepot lohnt?"
+    },
+    {
+      "title": "Training, Ernährung, Meditation: Das Fitness-Geheimnis von Clint Eastwood (†96)",
+      "url": "https://www.bild.de/leben-wissen/fitness/clint-eastwood-so-hielt-er-sich-bis-ins-hohe-alter-fit-6b3252a8a11b8fcd3184bf6f",
+      "image_url": "https://images.bild.de/6b3252a8a11b8fcd3184bf70/821bb5816ba32b3bbf49dc07cecf93e8,5bb9a549?w=656",
+      "image_title": "Clint Eastwood: So hielt er sich bis ins hohe Alter fit"
+    },
+    {
+      "title": "Muckis für Minis: Ab wann darf mein Kind zum Krafttraining?",
+      "teaser": "Schon Grundschüler dürfen Muskeln stärken, wenn Übungen und Belastung zur Entwicklung passen.",
+      "url": "https://www.bild.de/leben-wissen/fitness/krafttraining-fuer-kinder-was-eltern-unbedingt-beachten-sollten-6b12d158ddca4313c1253607",
+      "image_url": "https://images.bild.de/6b12d158ddca4313c1253607/5f64fdf357d35499cf5938eb1fac52fd-landscape,38a17466?w=320",
+      "image_title": "Krafttraining für Kinder: Was Eltern unbedingt beachten sollten"
+    },
+    {
+      "title": "Für „Avengers: Doomsday“: So brachte sich Chris Hemsworth als Thor in Form",
+      "teaser": "Für „Avengers: Doomsday“ setzte der Schauspieler auf Ausdauer und Beweglichkeit.",
+      "url": "https://www.bild.de/leben-wissen/fitness/chris-hemsworth-so-sieht-sein-neues-thor-workout-aus-6b21a52a0a225cf940a83579",
+      "image_url": "https://images.bild.de/6b21a52a0a225cf940a83579/beedbd79de34ddf6bbb70662e2b7ca43-landscape,f5606992?w=320",
+      "image_title": "Chris Hemsworth: So sieht sein neues Thor-Workout aus"
+    },
+    {
+      "title": "Selbsttest: Wie viele Klimmzüge schaffen Sie?",
+      "teaser": "Vergleichen Sie Ihre Klimmzugleistung mit den Richtwerten für Frauen und Männer.",
+      "url": "https://www.bild.de/leben-wissen/fitness/selbsttest-sind-sie-solide-trainiert-6b17c53f5f60270cb3822940",
+      "image_url": "https://images.bild.de/6b17c53f5f60270cb3822940/1fde08e1fe3030b8691d0a25fc8621bb-landscape,159faaaa?w=320",
+      "image_title": "Selbsttest: Sind Sie solide trainiert?"
+    },
+    {
+      "title": "Schon 15.000 Abonnenten: Der Newsletter für gesunde Longevity und Fitness",
+      "teaser": "Jeden Sonntag kompakte Tipps, spannende Studien und persönliche Routinen von Nuno Alves.",
+      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-highway-to-health-der-newsletter-um-gesuender-laenger-zu-leben-679484d659448f2fa9a40724",
+      "image_url": "https://images.bild.de/679484d659448f2fa9a40724/19dfa08d584d5593e95f4f8d23dc1388,c51b5d5?w=320",
+      "image_title": "Highway to Health: Der Newsletter, um gesünder länger zu leben"
+    },
+    {
+      "title": "Um nicht zuzunehmen: So können Sie Weihnachtskalorien vor-verbrennen",
+      "teaser": "Mehr Bewegung vor den Feiertagen schafft rechnerisch Spielraum für Festessen.",
+      "url": "https://www.bild.de/leben-wissen/ernaehrung-diaet/um-nicht-zuzunehmen-wie-man-weihnachtskalorien-vorverbrennen-kann-6b26407f27544939c2f0f41b",
+      "image_url": "https://images.bild.de/6b26407f27544939c2f0f41b/f6be1f37c607142d51ee8ca9474d7847,ef37e4f9?w=320",
+      "image_title": "Um nicht zuzunehmen: So kann man Weihnachtskalorien „vor-verbrennen“"
+    },
+    {
+      "title": "Er lästerte über die eigenen Kunden: Gucci-Konzernchef kriecht zu Kreuze",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/gucci-skandal-luca-de-meo-entschuldigt-sich-fuer-melkkuh-spruch-6b351d8d05caf6f0d9126179",
+      "image_url": "https://images.bild.de/6b351d8d05caf6f0d9126179/ccca879ab9665838fe0e2770011e890f,1ac132fa?w=656",
+      "image_title": "Gucci-Skandal: Luca de Meo entschuldigt sich für Melkkuh-Spruch"
+    },
+    {
+      "title": "Vergleich mit Melkkühen: Gucci-Konzernchef bezeichnet Kunden als „verrückt“",
+      "teaser": "Gucci-Konzernchef Luca de Meo lästert über seine reichsten Kunden.",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/gucci-skandal-konzernchef-luca-de-meo-nennt-kunden-verrueckt-6b33e6622e7f6136c9ba83d4",
+      "image_url": "https://images.bild.de/6b33e6622e7f6136c9ba83d4/75f7cf405c1f42a6a957dcbc9a60a3c3,cbeade86?w=320",
+      "image_title": "Gucci-Skandal: Konzernchef Luca de Meo nennt Kunden „verrückt“"
+    },
+    {
+      "title": "Er kleidete Hollywood ein: Chefdesigner verlässt Luxushaus Saint Laurent",
+      "teaser": "Anthony Vaccarello verlässt das Luxuslabel nach zehn Jahren als Kreativchef.",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/chefdesigner-anthony-vaccarello-verlaesst-yves-saint-laurent-nach-zehn-jahren-6ac8a04320ea1ccf408fe76d",
+      "image_url": "https://images.bild.de/6ac8a04320ea1ccf408fe76d/f9f9d4a8106658d5342891a130698787,1809f8ea?w=320",
+      "image_title": "Chefdesigner Anthony Vaccarello verlässt Yves Saint Laurent nach zehn Jahren"
+    },
+    {
+      "title": "Oktoberfest-Outfit: Diese Dirndl-Trends sind 2026 besonders gefragt",
+      "teaser": "Midi-Dirndl, rote Farben und auffällige Blusen sind die Trends für das Oktoberfest 2026.",
+      "url": "https://www.bild.de/leben-wissen/mode-fashion/dirndl-trends-2026-diese-farbe-mischt-jetzt-das-oktoberfest-auf-68bfef3f784ebe32609e0ea7",
+      "image_url": "https://images.bild.de/68bfef3f784ebe32609e0ea7/a14746b5eb6a0e8a0c52367250e276f6,d23385a8?w=320",
+      "image_title": "Dirndl-Trends 2026: Mit diesen Accessoires wird der Look zum Hingucker"
+    },
+    {
+      "title": "Sie ist ein ganz besonderes Modell: Wirtz mit pinker Luxus-Handtasche beim DFB",
+      "teaser": "Florian Wirtz kommt mit pinker Designer-Tasche von Louis Vuitton zur DFB-Auswahl.",
+      "url": "https://www.bild.de/sport/fussball/florian-wirtz-mit-pinker-louis-vuitton-handtasche-beim-dfb-6ab91935a8b3f6fdb1edcfb2",
+      "image_url": "https://images.bild.de/6ab91935a8b3f6fdb1edcfb2/a50c946f3f293f88a2e3e7ff06a4e85d,eee7c674?w=320",
+      "image_title": "Florian Wirtz: Mit pinker Louis-Vuitton-Handtasche beim DFB"
+    },
+    {
+      "title": "Das große Jahres-Horoskop: 5 Sternzeichen knacken 2027 den Liebes-Jackpot",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/liebeshoroskop-2027-diese-monate-bringen-herzklopfen-6acf9b5efd6239b19ad418a7",
+      "image_url": "https://images.bild.de/6acf9b5efd6239b19ad418a7/b0636e735923a01023cfbb2977842fed,9ab95529?w=656",
+      "image_title": "Liebeshoroskop 2027: Diese Monate bringen Herzklopfen"
+    },
+    {
+      "title": "Tabuthema vorzeitiger Samenerguss: Wie Mann dank KI beim Sex länger durchhält",
+      "teaser": "Mit einem KI-Coaching lernt Manuel, seine Sex-Ängste zu verstehen und zu überwinden.",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/vorzeitiger-samenerguss-wie-eine-ki-manuel-beim-sex-half-6b0c5cd3741a4ef94784ccef",
+      "image_url": "https://images.bild.de/6b0c5cd3741a4ef94784ccef/bdb0f99870d584adfce03caa37ecebd5,5001c3f2?w=320",
+      "image_title": "Vorzeitiger Samenerguss: Wie eine KI Manuel beim Sex half"
+    },
+    {
+      "title": "Rauchstopp mit Rendite: Eine Schachtel weniger am Tag rauchen und Millionär werden",
+      "teaser": "ETF-Sparpläne können gespartes Zigarettengeld binnen 45 Jahren siebenstellig vermehren.",
+      "url": "https://www.bild.de/leben-wissen/medizin/rauchstopp-mit-zigarettengeld-zur-moeglichen-million-6b25119f6c464769a4e83d6d",
+      "image_url": "https://images.bild.de/6b25119f6c464769a4e83d6d/a813980232599b225eedb30735e2edd8-landscape,12534b95?w=320",
+      "image_title": "Rauchstopp: Mit Zigarettengeld zur möglichen Million"
+    },
+    {
+      "title": "Gute Menschen tun Schlimmes: Was Anwalt Ingo Lenßen in 37 Jahren gelernt hat",
+      "teaser": "Ingo Lenßen erklärt, wie falsche Entscheidungen Menschen auf den Weg zur Straftat bringen.",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/ingo-lenssen-warum-auch-gute-menschen-manchmal-schlimmes-tun-6af41f65e22aeb948141f64f",
+      "image_url": "https://images.bild.de/6af41f65e22aeb948141f64f/82fa534cfda8e1e520f47cf4aba1c3f2,f7ce60ce?w=320",
+      "image_title": "Ingo Lenßen: Warum auch gute Menschen manchmal Schlimmes tun"
+    },
+    {
+      "title": "Seitensprung im Büro: Weihnachtsfeier! Hat mein Partner fremdgeknutscht?",
+      "teaser": "Diese acht Anzeichen können auf einen Weihnachtsfeier-Seitensprung hindeuten.",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/weihnachtsfeier-8-warnzeichen-dass-sie-betrogen-wurden-6b210a67f68742fe093efe11",
+      "image_url": "https://images.bild.de/6b210a67f68742fe093efe11/eb8b785985d12cc4bd6d9d2f42e24cf0,835b5154?w=320",
+      "image_title": "Weihnachtsfeier: 8 Warnzeichen, dass Sie betrogen wurden"
+    },
+    {
+      "title": "Longevity-Guru: Ich bin der deutsche Bryan Johnson",
+      "teaser": "Wie ein Zahnarzt aus Herne mit einfachen Routinen länger gesund leben will.",
+      "url": "https://www.bild.de/leben-wissen/medizin/der-deutsche-bryan-johnson-ist-zahnarzt-aus-nrw-6a8d8708c3692834ff6dc32e",
+      "image_url": "https://images.bild.de/6a8d8708c3692834ff6dc32e/c4b0f6450ce855e8784472e35aa448c0,21e5becd?w=320",
+      "image_title": "Der deutsche Bryan Johnson ist Zahnarzt aus NRW"
+    },
+    {
+      "title": "Forscher entdeckt „neues“ Geburtsdatum: Ups! Feiern wir Rubens im falschen Jahr?",
+      "url": "https://www.bild.de/leben-wissen/kultur/forscher-entdeckt-neues-geburtsdatum-ups-feiern-wir-rubens-im-falschen-jahr-6b30dd3574e1f287882e8e00",
+      "image_url": "https://images.bild.de/6b30dd3574e1f287882e8e00/4bb83eb682d98d61eb9cba745ed19387,ddb8d0ee?w=656",
+      "image_title": "Forscher entdeckt „neues“ Geburtsdatum: Ups! Feiern wir Rubens im falschen Jahr?"
+    },
+    {
+      "title": "Kunsthistoriker schreibt Berliner Bild ab: Ist dieser berühmteVermeer nicht echt?",
+      "teaser": "Kunsthistoriker zweifelt an zwei Gemälden des holländischen Meisters.",
+      "url": "https://www.bild.de/leben-wissen/kultur/kunsthistoriker-schreibt-berliner-bild-ab-ist-dieser-beruehmte-vermeer-nicht-echt-6b154b5a74f0c32b518196a0",
+      "image_url": "https://images.bild.de/6b154b5a74f0c32b518196a0/b03eec079ffc6fa672fc3b96331aa4f8,acaa17f2?w=320",
+      "image_title": "Kunsthistoriker schreibt Berliner Bild ab: Ist dieser berühmteVermeer nicht echt?"
+    },
+    {
+      "title": "In Berlin: Box-Training mit Regina Halmich ersteigern",
+      "teaser": "Charity-Auktion bietet Training und signiertes Buch in Berlin.",
+      "url": "https://www.bild.de/news/ein-herz-fuer-kinder/regina-halmich-verraet-ihr-erfolgsgeheimnis-und-laedt-zum-boxtraining-6b0feb70d732f4e951de3696",
+      "image_url": "https://images.bild.de/6b0feb70d732f4e951de3696/e9c3946abb5ab81cde1241162ea1e298/EHFK,c3275f5f?w=320",
+      "image_title": "Regina Halmich verrät ihr Erfolgsgeheimnis und lädt zum Boxtraining"
+    },
+    {
+      "title": "Schon Goethe hat das Bild bewundert: Köln hat seine eigene Mona Lisa",
+      "teaser": "Eine Kopie von Leonardo da Vincis berühmtem Gemälde kommt bei Lempertz zur Auktion.",
+      "url": "https://www.bild.de/leben-wissen/kultur/schon-goethe-hat-das-bild-bewundert-koeln-hat-seine-eigene-mona-lisa-6af88a0e4495f9bd85b8007b",
+      "image_url": "https://images.bild.de/6af88a0e4495f9bd85b8007b/21d524507f2f83976b4a2e354204cd41,821d7393?w=320",
+      "image_title": "Schon Goethe hat das Bild bewundert: Köln hat seine eigene Mona Lisa"
+    },
+    {
+      "title": "Dino statt da Vinci: Saurier sind das neue Statussymbol",
+      "teaser": "Dino statt Leonardo! Was bisher Gemälde von da Vinci bis Picasso waren, sind nun auch die Skelette von Sauriern. Das neue Statussymb...",
+      "url": "https://www.bild.de/leben-wissen/kultur/dino-statt-da-vinci-saurier-sind-das-neue-statussymbol-6adf245d44ab625f2110bddf",
+      "image_url": "https://images.bild.de/6adf245d44ab625f2110bddf/7e644b938193f9f64c33797dbeb5b6e1-landscape,f4690202?w=320",
+      "image_title": "Dino statt da Vinci: Dinosaurier sind das neue Statussymbol"
+    },
+    {
+      "title": "An Silvester: Warum Sie nach dem Feuerwerk die Fenster zulassen sollten",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/fenster-oeffnen-an-silvester-wann-ist-lueften-wieder-moeglich-6b2a9da425b94238ad838e35",
+      "image_url": "https://images.bild.de/6b2a9da425b94238ad838e35/489299be1fee5cdbcde9cb2350e66eb4-square,c59a19bd?w=656",
+      "image_title": "Fenster öffnen an Silvester: Wann ist Lüften wieder möglich?"
+    },
+    {
+      "title": "Kurz vor Silvester: Zwei Strom-Anbieter kündigen 200.000 Kunden über Nacht",
+      "teaser": "Plan-B Net Zero stellt kurzfristig die Belieferung von bis zu 200.000 Haushalten ein.",
+      "url": "https://www.bild.de/leben-wissen/sparfochs/so-dreist-war-zuletzt-kein-versorger-zwei-stromanbieter-lassen-kunden-zu-silvester-sitzen-6b35036dc30273e51803e7e8",
+      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e8/6642293ded0b84d0f80e246ba9207166-landscape,b8d7254e?w=320",
+      "image_title": "So dreist war zuletzt kein Versorger: Zwei Stromanbieter lassen Kunden zu Silvester sitzen"
+    },
+    {
+      "title": "57.311 Euro weg: Einbruchsserie! Nur seine Versicherung zahlt nicht",
+      "teaser": "Ammerländer verweigert einem Offenbacher nach einem Diebstahl 57.311 Euro.",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/57-000-euro-weg-einbruchsserie-nur-seine-versicherung-zahlt-nicht-6b1f95058b14dffe6f15278a",
+      "image_url": "https://images.bild.de/6b1f95058b14dffe6f15278a/da2b64b01d881e6922480a562c06a63b-landscape,1a7369d8?w=320",
+      "image_title": "57 000 Euro weg: Einbruchsserie! Nur seine Versicherung zahlt nicht"
+    },
+    {
+      "title": "Inspiriert vom Ōsōji-Ritual: Diese Stellen vergessen viele beim Jahresendputz",
+      "teaser": "Der japanische Großputz Ōsōji schafft Ordnung und Platz für das neue Jahr.",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/osoji-das-japanische-ritual-fuer-einen-gruendlichen-jahresputz-6b1ba461cb5b5040a94f55da",
+      "image_url": "https://images.bild.de/6b1ba461cb5b5040a94f55da/95f6e1ea141e6232a368657badd4f6b5-landscape,3f41462?w=320",
+      "image_title": "Ōsōji: Das japanische Ritual für einen gründlichen Jahresputz"
+    },
+    {
+      "title": "Heizkosten sparen: Wie heizt man im Winter am effektivsten?",
+      "teaser": "Erfahren Sie Tipps und Tricks, was Sie beim Heizen beachten können, um Geld zu sparen.",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/muss-die-heizung-beim-stosslueften-aus-oder-kann-sie-an-bleiben-677bd0d5a68e5554d05ad56d",
+      "image_url": "https://images.bild.de/677bd0d5a68e5554d05ad56d/e5bc02f73d353c7adb89f464c4a94c08,461de06a?w=320",
+      "image_title": "Muss die Heizung beim Stoßlüften aus oder kann sie an bleiben?"
+    },
+    {
+      "title": "Richtig aufbewahren: Wohin mit Zuckerstreuseln nach dem Backen?",
+      "teaser": "Bei der Aufbewahrung süßer Backdekoration gibt es einiges zu beachten.",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/zuckerstreusel-schokostreusel-und-zuckerschrift-richtig-aufbewahren-6b3239285a25007e0a36e290",
+      "image_url": "https://images.bild.de/6b3239285a25007e0a36e290/b300ab5dff6d88cace60017a66cff8b4-landscape,6c682d27?w=320",
+      "image_title": "Zuckerstreusel, Schokostreusel und Zuckerschrift richtig aufbewahren"
+    },
+    {
+      "title": "Zwei einfache Zutaten: Dieser Trick macht Rotkohl besonders saftig",
+      "url": "https://www.bild.de/leben-wissen/food-essen-trinken-rezepte/dieser-trick-macht-rotkohl-besonders-saftig-6926e7c0b4508c8851a5196c",
+      "image_url": "https://images.bild.de/6926e7c0b4508c8851a5196c/cf9ce32e586b0277a3b6306686954569,79ebe824?w=656",
+      "image_title": "Dieser Trick macht Rotkohl besonders saftig"
+    },
+    {
+      "title": "Leckere Rezeptalternativen: So haben Sie Vanillekipferl noch nie probiert",
+      "teaser": "Vanillekipferl: Diese Varianten bringen Abwechslung auf den Plätzchenteller.",
+      "url": "https://www.bild.de/leben-wissen/food-essen-trinken-rezepte/vanillekipferl-mal-anders-mit-diesen-rezepten-schinden-sie-eindruck-692eeca246f39b6230ff8538",
+      "image_url": "https://images.bild.de/692eeca246f39b6230ff8538/8cb0f3fc044d8a89b99c0dc36e93241e,60d09444?w=320",
+      "image_title": "Vanillekipferl mal anders: Mit diesen Rezepten schinden Sie Eindruck"
+    },
+    {
+      "title": "So bleibt er fest: Der Stärke-Trick gegen matschigen Kartoffelsalat",
+      "teaser": "Wie verhindert man matschigen Kartoffelsalat? Diese Tricks können dabei helfen!",
+      "url": "https://www.bild.de/leben-wissen/food-essen-trinken-rezepte/dieser-staerke-trick-hilft-gegen-matschigen-kartoffelsalat-an-weihnachten-692d6434eb716dafb494b6a1",
+      "image_url": "https://images.bild.de/692d6434eb716dafb494b6a1/e81234f644a32b1739de41235c2443a2,3c5cef70?w=320",
+      "image_title": "Dieser Stärke-Trick hilft gegen matschigen Kartoffelsalat an Weihnachten"
+    },
+    {
+      "title": "Vor der Zubereitung: Muss man gefrorene Beeren waschen?",
+      "teaser": "Gefrorene Beeren sollte man vor dem Essen erhitzen, um Viren abzutöten.",
+      "url": "https://www.bild.de/leben-wissen/food-essen-trinken-rezepte/gefrorene-beeren-reicht-waschen-wirklich-aus-6b06dac0c75e09cb88d15845",
+      "image_url": "https://images.bild.de/6b06dac0c75e09cb88d15845/61a688437ac2d551abff3af29bfbd0e3,eae2dc9?w=320",
+      "image_title": "Gefrorene Beeren: Reicht Waschen wirklich aus?"
+    },
+    {
+      "title": "Luxus zu Weihnachten: Discounter verkauft Fleisch für 200 Euro pro Kilo",
+      "teaser": "Was das Besondere an diesem Rind ist und wie man es zubereitet.",
+      "url": "https://www.bild.de/news/inland/luxus-zu-weihnachten-discounter-verkauft-fleisch-fuer-200-euro-pro-kilo-6b21224904944194581bdcd7",
+      "image_url": "https://images.bild.de/6b21224904944194581bdcd7/36dadcfd74016fc07005958747f693b7,d3a0d5cd?w=320",
+      "image_title": "Luxus zu Weihnachten: Discounter verkauft Fleisch für 200 Euro pro Kilo"
+    }
+  ]
+}

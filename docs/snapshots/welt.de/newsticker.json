@@ -1,0 +1,365 @@
+{
+  "timestamp": "2026-12-31T11:58:47+00:00",
+  "url": "https://www.welt.de/newsticker/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
+      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
+      "topic": "Karriere"
+    },
+    {
+      "title": "Von der Bezirksliga in die Bundesliga – der unfassbare Aufstieg des Ralf Kettemann",
+      "url": "https://www.welt.de/sport/fussball/article6b33a2e85a25007e0a36fd9d/sc-paderborn-von-der-bezirksliga-in-die-bundesliga-der-unfassbare-aufstieg-des-ralf-kettemann.html",
+      "topic": "Trainer-Karriere"
+    },
+    {
+      "title": "„Eine stilistische Kapitulation“ – und eine Machtdemonstration",
+      "url": "https://www.welt.de/iconist/mode/article6b36286db4dce2e65c89e007/kim-jong-uns-tochter-auf-der-skipiste-eine-stilistische-kapitulation-und-eine-machtdemonstration.html",
+      "topic": "Kim Jong-uns Tochter auf Skipiste"
+    },
+    {
+      "title": "„El Mala? Wir hatten unser klares Preislimit“",
+      "url": "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b338c0d5d6457bfe9640c3f/bvb-lars-ricken-el-mala-wir-hatten-unser-klares-preislimit.html",
+      "topic": "Lars Ricken"
+    },
+    {
+      "title": "„Beste Entscheidung meines Lebens“ – wie ein Ex-Fußballprofi sein Glück in Afrika fand",
+      "url": "https://www.welt.de/sport/fussball/article6b34ca525a25007e0a37100c/auswanderer-im-fussball-beste-entscheidung-wie-ein-ex-profi-sein-glueck-in-afrika-fand.html",
+      "topic": "Fußball-Auswanderer"
+    },
+    {
+      "title": "Mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
+      "url": "https://www.welt.de/vermischtes/article6b363510e383b776c4d3b934/skigebiet-in-kaschmir-mehr-als-1000-touristen-in-sicherheit-gebracht-lawine-verschuettet-dorf-in-indien.html",
+      "topic": "Skigebiet in Kaschmir"
+    },
+    {
+      "title": "Dieser Satz ist im Vorstellungsgespräch ein absolutes No-Go",
+      "url": "https://www.welt.de/wirtschaft/plus6b211e7e0a225cf940a827b6/karriere-experte-dieser-satz-ist-im-vorstellungsgespraech-ein-absolutes-no-go.html",
+      "topic": "Karriere-Experte"
+    },
+    {
+      "title": "Auf diese Jubilare freuen wir uns 2027",
+      "url": "https://www.welt.de/kultur/literarischewelt/article6b1d57898324fcf23b741b9d/dichter-denker-musiker-auf-diese-jubilare-freuen-wir-uns-2027.html",
+      "topic": "Dichter, Denker, Musiker"
+    },
+    {
+      "title": "Alter Kirschbaum verhindert jahrelang Neubau einer Turnhalle – jetzt sägt Unbekannter Stamm an",
+      "url": "https://www.welt.de/vermischtes/article6b361ed0e383b776c4d3b79e/kassel-alter-kirschbaum-verhindert-jahrelang-neubau-einer-turnhalle-jetzt-saegt-unbekannter-stamm-an.html",
+      "topic": "Kassel"
+    },
+    {
+      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
+      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
+      "topic": "Ökonom Hans-Werner Sinn"
+    },
+    {
+      "title": "Wie lässt sich verhindern, dass die Depression zurückkehrt?",
+      "url": "https://www.welt.de/gesundheit/article6b360c665a25007e0a372570/depression-ueberwunden-diese-warnzeichen-sollten-sie-kennen.html",
+      "topic": "Psychische Gesundheit"
+    },
+    {
+      "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
+      "url": "https://www.welt.de/gesundheit/plus69df61ae4706f3bdb8a96b56/resilienzforscher-diese-faktoren-stabilisieren-die-psyche-staerker-als-viele-denken.html",
+      "topic": "Mentale Stärke"
+    },
+    {
+      "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
+      "url": "https://www.welt.de/politik/ausland/plus6ae0733bdcd605c8d4cea15c/besuch-in-lwiw-hatte-nicht-realisiert-dass-mir-alle-gliedmassen-fehlten-wie-der-ukraine-krieg-in-den-westen-des-landes-kommt.html",
+      "topic": "Ortsbesuch in Lwiw"
+    },
+    {
+      "title": "Silvester allein zu Hause ist die beste Idee",
+      "url": "https://www.welt.de/iconist/gesellschaft/article6954f25037152b5219a6f255/silvester-allein-zu-hause-feiern-warum-das-die-beste-idee-ist.html",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "BKA veröffentlicht Fahndungsbilder von gesuchten Hackern der Gruppe „NoName057(16)“",
+      "url": "https://www.welt.de/vermischtes/article6b3603b45a25007e0a3724ac/it-sicherheit-bka-veroeffentlicht-fahndungsbilder-von-gesuchten-hackern-der-gruppe-noname057-16.html",
+      "topic": "IT-Sicherheit"
+    },
+    {
+      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
+      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
+      "topic": "Kommunikation"
+    },
+    {
+      "title": "„Dann könnte der Kessler-Effekt eintreten. Ein großes Schreckensszenario der Weltraumforschung“",
+      "url": "https://www.welt.de/wissenschaft/plus6b1182c2d08af517bfabc17b/elon-musk-plant-eine-million-satelliten-im-all-astrophysiker-warnt-vor-den-folgen-fuer-die-erde.html",
+      "topic": "Satellitenflut im All"
+    },
+    {
+      "title": "„Tagesschau“-Moderatorin Susanne Holst verkündet überraschend ihren Abschied",
+      "url": "https://www.welt.de/vermischtes/article6b36046a5a25007e0a3724b8/ard-nachrichtensendung-tagesschau-moderatorin-susanne-holst-verkuendet-ueberraschend-ihren-abschied.html",
+      "topic": "ARD-Nachrichtensendung"
+    },
+    {
+      "title": "Jedes vierte Fahrzeug – mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.welt.de/wirtschaft/article6b360aa920b5bc5974c4ac61/mobilitaet-jedes-vierte-fahrzeug-mehr-als-800-000-neue-elektroautos-2026-zugelassen.html",
+      "topic": "Mobilität"
+    },
+    {
+      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
+      "topic": "Silvester mit Polenböller"
+    },
+    {
+      "title": "„Das ist knallharter Haifisch-Imperialismus“",
+      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
+      "topic": "US-Außenpolitik"
+    },
+    {
+      "title": "Leben wir in einer Computersimulation?",
+      "url": "https://www.welt.de/kultur/plus6b25318a34f03482bf1dac1d/leben-wir-in-einer-computersimulation-dumme-frage-bis-die-koenigliche-astronomin-von-schottland-sie-stellt.html",
+      "topic": "Bostrom-Problem"
+    },
+    {
+      "title": "Die Neuen von Tesla, Porsche, BMW & Co. – diese 9 Autos werden den Markt verändern",
+      "url": "https://www.welt.de/wirtschaft/plus6b325efbd4ca574e749cc47a/die-neuen-von-tesla-porsche-bmw-co-diese-9-autos-werden-den-markt-veraendern.html",
+      "topic": "Nächste Auto-Generation"
+    },
+    {
+      "title": "„Meine Frau ist mein Ein und Alles. Und ich betrüge sie seit Jahren“",
+      "url": "https://www.welt.de/iconist/partnerschaft/plus6a8eb37c0030825e3e9cca71/doppelleben-in-der-ehe-meine-frau-ist-mein-ein-und-alles-und-ich-betruege-sie-seit-jahren.html",
+      "topic": "Doppelleben"
+    },
+    {
+      "title": "23 Tote bei Busunglück im Osten der Türkei",
+      "url": "https://www.welt.de/politik/ausland/article6b35f2c25a25007e0a3723f0/provinz-erzurum-23-tote-bei-busunglueck-im-osten-der-tuerkei.html",
+      "topic": "Provinz Erzurum"
+    },
+    {
+      "title": "„Diese Ungleichbehandlung ist ungerecht“ – SPD drängt auf Reform der Erbschaftssteuer",
+      "url": "https://www.welt.de/politik/deutschland/article6b35e4e85a25007e0a37237d/erbschaftssteuer-reform-diese-ungleichbehandlung-ist-ungerecht-spd-draengt-auf-reform-der-erbschaftssteuer.html",
+      "topic": "Erbschaftssteuer-Reform"
+    },
+    {
+      "title": "„Manchmal will dich einer aus dem Publikum treten, da musst du schnell sein“",
+      "url": "https://www.welt.de/geschichte/article6b1aac16d2b3fb4def183ccd/ac-dc-manchmal-will-dich-einer-aus-dem-publikum-treten-da-musst-du-schnell-sein.html",
+      "topic": "AC/DC"
+    },
+    {
+      "title": "„Dieses Bild stach schon bei der allerersten Betrachtung hervor“",
+      "url": "https://www.welt.de/wissenschaft/article6b0857e809772de3718502dd/wetter-dieses-bild-stach-bei-der-allerersten-betrachtung-hervor-die-wetter-fotos-des-jahres.html",
+      "topic": "Wetter-Fotos 2026"
+    },
+    {
+      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
+      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
+      "topic": "Katholische Kirche und AfD"
+    },
+    {
+      "title": "Überwältigt von einer Welt aus Einsamkeit und Stille",
+      "url": "https://www.welt.de/reise/article6b24ebdb6c464769a4e83714/norwegens-kueste-im-winter-mit-dem-postschiff-in-die-einsamkeit-und-stille.html",
+      "topic": "Winter-Kreuzfahrt in Norwegen"
+    },
+    {
+      "title": "Unfall auf nasser Straße - A5 stundenlang gesperrt",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b364246e383b776c4d3ba1d/unfall-auf-nasser-strasse-a5-stundenlang-gesperrt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Nationalspielerin Lea Schüller auf Leihbasis nach Frankfurt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3641ceef50ed01116c6d3e/nationalspielerin-lea-schueller-auf-leihbasis-nach-frankfurt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b36411aef50ed01116c6d2e/auswaertiges-amt-keine-deutschen-bei-busunfall-in-der-tuerkei.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Frau und Hund sterben bei Brand in Wohnhaus",
+      "url": "https://www.welt.de/regionales/bayern/article6b3640dee383b776c4d3ba0f/frau-und-hund-sterben-bei-brand-in-wohnhaus.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wüst nimmt an Trauerfeier in Leverkusen teil",
+      "url": "https://www.welt.de/regionales/nrw/article6b363a8aa11b8fcd318502d8/wuest-nimmt-an-trauerfeier-in-leverkusen-teil.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Das neue Jahr beginnt mit Regen und Schnee",
+      "url": "https://www.welt.de/regionales/sachsen/article6b3639d6b4dce2e65c89e16f/das-neue-jahr-beginnt-mit-regen-und-schnee.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Hessen erwartet steigende Pegel zum Jahreswechsel",
+      "url": "https://www.welt.de/regionales/hessen/article6b363922a11b8fcd318502c1/hessen-erwartet-steigende-pegel-zum-jahreswechsel.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Özdemir rät Eltern, 2027 das Handy öfter mal wegzulegen",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b363742e383b776c4d3b95c/oezdemir-raet-eltern-2027-das-handy-oefter-mal-wegzulegen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b363616b4dce2e65c89e120/medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Dynamo-Profi nach Hirnblutung: Sohn im Arm der größte Sieg",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3635da5a25007e0a3728c7/dynamo-profi-nach-hirnblutung-sohn-im-arm-der-groesste-sieg.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Neuer Fall von Schweinepest in Brandenburg bestätigt",
+      "url": "https://www.welt.de/regionales/berlin/article6b3634ae5a25007e0a3728a4/neuer-fall-von-schweinepest-in-brandenburg-bestaetigt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Sturm, Regen und Schnee zum Start ins neue Jahr",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b36321aa11b8fcd31850245/sturm-regen-und-schnee-zum-start-ins-neue-jahr.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Fußballweltmeister Lahm spricht auf CDU-Klausur",
+      "url": "https://www.welt.de/regionales/nrw/article6b36303ae383b776c4d3b8f1/fussballweltmeister-lahm-spricht-auf-cdu-klausur.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien - Mindestens 28 Tote",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b362fc1b4dce2e65c89e0bd/lawine-verschuettet-dorf-in-indien-mindestens-28-tote.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Rentner fährt mit Auto in Fitnessstudio",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b362e1ee383b776c4d3b8ad/rentner-faehrt-mit-auto-in-fitnessstudio.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Schlechte Nachrichten? Kirchen rufen zum eigenen Handeln auf",
+      "url": "https://www.welt.de/regionales/nrw/article6b362cb6a11b8fcd318501d5/schlechte-nachrichten-kirchen-rufen-zum-eigenen-handeln-auf.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "22-Jähriger in Dresden durch Schüsse schwer verletzt",
+      "url": "https://www.welt.de/regionales/sachsen/article6b3629325a25007e0a3727ce/22-jaehriger-in-dresden-durch-schuesse-schwer-verletzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Frau in Hamburg von Partner verletzt – Mann festgenommen",
+      "url": "https://www.welt.de/regionales/hamburg/article6b3628065a25007e0a3727b6/frau-in-hamburg-von-partner-verletzt-mann-festgenommen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Dachstuhlbrand in Lampertheim: Kripo ermittelt zur Ursache",
+      "url": "https://www.welt.de/regionales/hessen/article6b36278ee383b776c4d3b820/dachstuhlbrand-in-lampertheim-kripo-ermittelt-zur-ursache.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Gesundheitsministerin mahnt zu Vorsicht beim Böllern",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b36269e5a25007e0a37279a/gesundheitsministerin-mahnt-zu-vorsicht-beim-boellern.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b362662a11b8fcd31850145/nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Minderjährige bewerfen Polizei mit Böllern und Eiern",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b3625eaaeb810d3e1b0ef0b/minderjaehrige-bewerfen-polizei-mit-boellern-und-eiern.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Ruhe vor dem Sturm» - Nacht vor Silvester noch recht ruhig",
+      "url": "https://www.welt.de/regionales/berlin/article6b362482a11b8fcd31850122/ruhe-vor-dem-sturm-nacht-vor-silvester-noch-recht-ruhig.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Diese Hype-Serien gehen 2027 weiter",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b3623ce5a25007e0a37275d/diese-hype-serien-gehen-2027-weiter.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Verdacht auf Wolf: Damwild in Oberfranken gerissen",
+      "url": "https://www.welt.de/regionales/bayern/article6b3622a287672aa97d28aeb5/verdacht-auf-wolf-damwild-in-oberfranken-gerissen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Fußgängerin wird von Bus überfahren und stirbt",
+      "url": "https://www.welt.de/regionales/bayern/article6b3622665a25007e0a37274d/fussgaengerin-wird-von-bus-ueberfahren-und-stirbt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "RB-Star Baumgartner verkündet: «Unsere Familie wächst»",
+      "url": "https://www.welt.de/regionales/sachsen/article6b36222aa11b8fcd318500fb/rb-star-baumgartner-verkuendet-unsere-familie-waechst.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bewölkt und nass - so startet im Nordwesten das neue Jahr",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b3621ee5a25007e0a372743/bewoelkt-und-nass-so-startet-im-nordwesten-das-neue-jahr.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Noch vor Silvester: Beschädigungen durch Pyrotechnik",
+      "url": "https://www.welt.de/regionales/thueringen/article6b361f5aa11b8fcd318500bf/noch-vor-silvester-beschaedigungen-durch-pyrotechnik.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Worum es bei der Darts-WM noch geht",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b361ee25a25007e0a3726f8/worum-es-bei-der-darts-wm-noch-geht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Zwei Tonnen Feuerwerk – 18-Jähriger hortet 81.000 Böller im Keller eines Einfamilienhauses",
+      "teaser": "Die Polizei hat in NRW einen 18-Jährigen vorläufig festgenommen, der in seinem Keller ein Feuerwerkslager eingerichtet hatte. Darin befanden sich auch tausende verbotene pyrotechnische Gegenstände.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-zwei-tonnen-feuerwerk-18-jaehriger-hortet-81-000-boeller-im-keller-von-einfamilienhaus.html",
+      "topic": "Silvester"
+    },
+    {
+      "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen – Magyar bricht Urlaub ab",
+      "teaser": "In Ungarn soll ein Mann aus rassistischen Motiven ein neunjähriges Roma-Mädchen aus seiner Nachbarschaft getötet haben. Der 56-Jährige hatte zuvor die Familie bedroht und war in ihr Haus eingedrungen.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "topic": "Nach rassistischen Drohbotschaften"
+    },
+    {
+      "title": "Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
+      "teaser": "Trotz der Feuerpause zum Jahreswechsel erhebt Moskau schwere Vorwürfe gegen die Ukraine. Deren Armeeführung zieht unterdessen eine positive Kriegsbilanz für 2026. Auch der größte Gefangenenaustausch seit Kriegsbeginn ist abgeschlossen.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "topic": "Krieg"
+    },
+    {
+      "title": "„Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt",
+      "teaser": "Sachsen-Anhalts neuer Ministerpräsident bezeichnet die Finanzlage des Bundeslandes als desaströs – und fordert eine Kehrtwende. Seine Regierung muss sich erst beweisen.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "topic": "Erste Neujahrsansprache"
+    },
+    {
+      "title": "Iran meldet 13 Schiffe, die auf Seeminen gelaufen sind – sieben sollen in Flammen stehen",
+      "teaser": "Teheran spricht von einer „eisernen Sperre aus Seeminen“ nahe der Straße von Hormus. Die USA widersprechen der Darstellung. Experten vermuten hinter den Angriffen eine andere Strategie des Iran.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "topic": "Straße von Hormus"
+    },
+    {
+      "title": "Ein Toter, mehrere Verletzte – 18-Jähriger nach Unfall wegen Mordverdachts in Haft",
+      "teaser": "Ein schwerer Unfall in Baden-Württemberg hat juristische Folgen für den mutmaßlichen Unfallverursacher. Der junge Fahrer soll bewusst rücksichtslos gefahren sein – und sich im psychischen Ausnahmezustand befunden haben.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "topic": "Baden-Württemberg"
+    }
+  ]
+}

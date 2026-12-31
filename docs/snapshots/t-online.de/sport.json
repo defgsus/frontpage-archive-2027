@@ -1,0 +1,398 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.t-online.de/sport/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Torhüter starb beim Versuch, sein Baby zu retten",
+      "url": "https://www.t-online.de/sport/fussball/id_101598414/neue-details-nach-unglueck-torhueter-starb-beim-versuch-sein-baby-zu-retten.html",
+      "image_url": "https://images.t-online.de/2026/12/OoSABp-9PCoF/453x102:1595x897/fit-in/1595x0/das-schicksal-des-santos-keepers-diogenes-vinicius-da-silva-bewegt-brasiliens-fussball-archivbild.jpg",
+      "image_title": "Santos-Torwart nach Bootsunfall vermisst"
+    },
+    {
+      "title": "Star-Spielerin kehrt in die Bundesliga zurück",
+      "url": "https://www.t-online.de/sport/fussball/frauenfussball/id_101598468/dfb-star-lea-schueller-wechselt-zu-eintracht-frankfurt.html",
+      "image_url": "https://images.t-online.de/2026/12/jkFQuMVVFYLQ/1290x140:1893x1262/fit-in/1893x0/newcastle-united-v-manchester-united-manu-subway-players-cup-2026-27-lea-schuller-of-manchester-united-woman-during-the-fa-women-s-league-cup-match-between-newcastle-united-and-manchester-united-at-st-james-s-park-newcastle-on-december-16-2026-newcastle-tyne-and-wear-united-kingdom-publicationxnotxinxfra-copyright-xmixnewsx-originalfilename-fletcher-newcastl261216-nph9h-jpg.jpg",
+      "image_title": "imago images 1087267812"
+    },
+    {
+      "title": "Torhüterlegende schummelte – jetzt drückt er wieder die Schulbank",
+      "url": "https://www.t-online.de/sport/fussball/id_101598320/gianluigi-buffon-torwart-legende-drueckt-wieder-die-schulbank.html",
+      "image_url": "https://images.t-online.de/2026/04/swO4Va7wGFGM/654x138:2985x1990/fit-in/1920x0/gianluigi-buffon-italiens-torwartdenkmal-war-zuletzt-delegationsleiter-der-nationalmannschaft-seines-landes.jpg",
+      "image_title": "Gianluigi Buffon: Italiens Torwartdenkmal war zuletzt Delegationsleiter der Nationalmannschaft seines Landes."
+    },
+    {
+      "title": "Formel-1-Boss deutet Maßnahmen an",
+      "url": "https://www.t-online.de/sport/formel-1/id_101598372/formel-1-boss-mohammed-ben-sulayem-kritisiert-zu-hohe-fahrergehaelter.html",
+      "image_url": "https://images.t-online.de/2026/12/paGugRL0rRjS/566x7:948x632/fit-in/948x0/max-verstappen-l-feierte-zum-saisonende-einen-emotionalen-sieg.jpg",
+      "image_title": "Max Verstappen"
+    },
+    {
+      "title": "Fußballprofi spricht über Schicksalsschlag",
+      "url": "https://www.t-online.de/sport/fussball/2-bundesliga/id_101598234/dynamo-dresden-fussball-star-aeussert-sich-zu-erlittener-hirnblutung.html",
+      "image_url": "https://images.t-online.de/2026/08/eDZlVLQxM8AY/1414x220:3295x2197/fit-in/1920x0/lars-buenning-sg-dynamo-dresden-23-2-fussball-bundesliga-saison-2025-2026-sg-dynamo-dresden-vs-1-fc-magdeburg-im-rudolf-harbig-stadion-in-dresden-fussball-mann-maenner-deutschland-09-082025-lars-buenning-sg-dynamo-dresden-23-2-soccer-bundesliga-season-2025-2026-sg-dynamo-dresden-vs-1-fc-magdeburg-at-rudolf-harbig-stadium-in-dresden-soccer-man-men-germany-09-08-2025.jpg",
+      "image_title": "imago images 1065028794"
+    },
+    {
+      "title": "Bayerns Liebling, der nie auf dem Platz steht",
+      "url": "https://www.t-online.de/sport/fussball/id_101583082/rodyse-munienge-so-wichtig-ist-kompanys-schattenmann-beim-fc-bayern.html",
+      "image_url": "https://images.t-online.de/authors/2022/08/EM1DACjCoKNv/284x0:1701x1701/fit-in/1701x0/image.jpg"
+    },
+    {
+      "title": "Nach Rückstand: Liverpool dreht Top-Duell – Wirtz stark",
+      "url": "https://www.t-online.de/sport/fussball/international/id_101598012/premier-league-wirtz-und-liverpool-drehen-top-duell-gegen-aston-villa.html",
+      "image_url": "https://images.t-online.de/2026/12/KsYB6DjOuFIS/57x44:1737x1158/fit-in/1737x0/florian-wirtz-er-zeigte-erneut-eine-starke-leistung-fuer-den-fc-liverpool.jpg",
+      "image_title": "Florian Wirtz: Er zeigte erneut eine starke Leistung für den FC Liverpool."
+    },
+    {
+      "title": "Meister Arsenal dreht das Spiel – ManUnited im Aufwind",
+      "url": "https://www.t-online.de/sport/fussball/international/id_101597998/premier-league-arsenal-auf-titel-kurs-manchester-united-im-aufwind.html",
+      "image_url": "https://images.t-online.de/2026/12/HNBprsJyXrwk/0x0:2048x1365/fit-in/1920x0/kai-havertz-links-jubelt-mit-christos-tzolis-sie-hatten-entscheidenden-anteil-am-sieg-arsenals.jpg",
+      "image_title": "Kai Havertz (links) jubelt mit Christos Tzolis: Sie hatten entscheidenden Anteil am Sieg Arsenals."
+    },
+    {
+      "title": "Torwart stirbt bei Bootsunglück – jetzt gibt es eine Festnahme",
+      "url": "https://www.t-online.de/sport/fussball/international/id_101597386/brasilien-santos-torwart-diogenes-nach-bootsunglueck-gestorben-festnahme.html",
+      "image_url": "https://images.t-online.de/2026/12/TGI4aTX6CIXP/1752x247:3189x2126/fit-in/1920x0/diogenes-der-torhueter-spielt-seit-beginn-seiner-profikarriere-beim-fc-santos.jpg",
+      "image_title": "Diógenes: Der Torhüter spielt seit Beginn seiner Profikarriere beim FC Santos."
+    },
+    {
+      "title": "Neuer Job für Ex-DFB-Coach",
+      "url": "https://www.t-online.de/sport/fussball/id_101597928/fc-bruegge-ex-dfb-assistent-alfred-schreuder-neuer-tresoldi-coach.html",
+      "image_url": "https://images.t-online.de/2026/06/fHwvIFXO7uMK/0x102:5867x3912/fit-in/1920x0/alfred-schreuder-er-ist-der-co-trainer-der-deutschen-fussballnationalmannschaft-der-maenner.jpg",
+      "image_title": "Alfred Schreuder: Er ist der Co-Trainer der deutschen Fußballnationalmannschaft der Männer."
+    },
+    {
+      "title": "Mehr Fußball bei t-online",
+      "url": "https://www.t-online.de/sport/ergebnisse-tabelle/fussball/bundesliga/ergebnisse/sdc_fmdo-22/bundesliga-aktueller-spieltag.html"
+    },
+    {
+      "title": "Premier League",
+      "url": "https://www.t-online.de/themen/bayer-04-leverkusen/"
+    },
+    {
+      "title": "\"Er hat sein Talent bisher noch nicht unter Beweis gestellt\"",
+      "url": "https://www.t-online.de/sport/fussball/champions-league/id_101570090/vfb-stuttgart-schweinsteiger-zerlegt-neuzugaenge-fuer-40-millionen.html",
+      "image_url": "https://images.t-online.de/2026/12/C5YXE3Sk1tJy/935x107:2428x1619/fit-in/1920x0/dzenan-pejcinovic-vfb-stuttgart-17-geste-mimik-zeichen-ger-vfb-stuttgart-vs-osc-lille-fussball-champions-league-6-spieltag-spielzeit-2026-2027-09-122026-dfl-regulations-prohibit-any-use-of-photographs-as-image-sequences-and-or-quasi-video-ger-vfb-stuttgart-vs-osc-lille-fussball-champions-league-6-spieltag-spielzeit-2026-2027-09-122026-stuttgart-dzenan-pejcinovic-vfb-stuttgart-17-gestures-facial-expressions-signs-ger-vfb-stuttgart-vs-osc-lille-soccer-champions-league.jpg",
+      "image_title": "imago images 1086983928"
+    },
+    {
+      "title": "Niederlage gegen den BVB: Keeper bricht in Tränen aus",
+      "url": "https://www.t-online.de/sport/fussball/champions-league/id_101570750/champions-league-inter-keeper-bricht-nach-bvb-sieg-in-traenen-aus.html",
+      "image_url": "https://images.t-online.de/2026/12/ccxAaxvrbfLL/94x77:4539x3026/fit-in/1920x0/josep-martinez-er-wechselte-2024-zum-italienischen-topklub.jpg",
+      "image_title": "Josep Martínez: Er wechselte 2024 zum italienischen Topklub."
+    },
+    {
+      "title": "\"Lebensgefährlich\": Elfmeter-Debatte beim BVB entbrannt",
+      "url": "https://www.t-online.de/sport/fussball/champions-league/id_101570428/champions-league-elfmeter-debatte-beim-bvb-entbrannt-lebensgefaehrlich-.html",
+      "image_url": "https://images.t-online.de/2026/12/p-dCTJFZRw9F/1012x78:2252x1501/fit-in/1920x0/niko-kovac-er-wechselte-maximilian-beier-in-der-59-minute-ein.jpg",
+      "image_title": "Niko Kovač: Er wechselte Maximilian Beier in der 59. Minute ein."
+    },
+    {
+      "title": "Wirtz-Tor reicht Liverpool nicht – Real-Superstar trifft doppelt",
+      "url": "https://www.t-online.de/sport/fussball/champions-league/id_101570092/cl-real-madrid-siegt-bei-arsenal-4-2-wirtz-tor-reicht-liverpool-nicht.html",
+      "image_url": "https://images.t-online.de/2026/12/lp0WcqEX-KfQ/1043x196:1264x843/fit-in/1264x0/uefa-champions-league-matchday-6-of-8-liverpool-v-fc-porto-florian-wirtz-of-liverpool-applauds-the-fans-after-the-game-during-the-uefa-champions-league-matchday-6-of-8-match-liverpool-vs-fc-porto-at-anfield-liverpool-united-kingdom-on-09-december-2026-photo-by-alfie-cosgrove-news-images-liverpool-anfield-merseyside-united-kingdom-copyright-xalfiexcosgrove-newsximagesx.jpg",
+      "image_title": "imago images 1086985721"
+    },
+    {
+      "title": "Last-Minute-Wahnsinn: BVB siegt in letzter Sekunde",
+      "url": "https://www.t-online.de/sport/fussball/champions-league/id_101570052/dortmund-in-der-cl-bvb-jubelt-ueber-last-minute-sieg-gegen-inter.html",
+      "image_url": "https://images.t-online.de/2026/12/FV6UXtunQYts/794x112:2202x1468/fit-in/1920x0/uefa-champions-league-6-spieltag-borussia-dortmund-vs-inter-mailand-am-09-122026-tor-zum-1-1-durch-serhou-guirassy-durch-elfmeter-hier-mit-fabio-silva-nico-schlotterbeck-wichtiger-hinweis-gemaess-den-vorgaben-der-dfl-und-des-dfb-ist-es-untersagt-in-dem-stadion-und-oder-vom-spiel-angefertigte-fotoaufnahmen-in-form-von-sequenzbildern-und-oder-videoaehnlichen-fotostrecken-zu-verwerten-bzw-verwerten-zu-lassen-uefa-champions-league-matchday-6-borussia-dortmund-vs-inter-milan-on-december-9-2026-ser.jpg",
+      "image_title": "imago images 1086985004"
+    },
+    {
+      "title": "Nach heftigem Sturz: Skisprung-Ass muss Tournee beenden",
+      "url": "https://www.t-online.de/sport/wintersport/skispringen/id_101597978/isak-andreas-langmo-muss-vierschanzentournee-nach-sturz-beenden.html",
+      "image_url": "https://images.t-online.de/2026/12/1Z1kTyR3nNlR/426x439:1389x926/fit-in/1389x0/isak-andreas-langmo-der-norweger-stuerzte-bereits-im-training.jpg",
+      "image_title": "Isak Andreas Langmo: Der Norweger stürzte bereits im Training."
+    },
+    {
+      "title": "Kritik nach Doping-Comeback: Carl arbeitet mit Mentaltrainer",
+      "url": "https://www.t-online.de/sport/wintersport/ski-nordisch/id_101597960/victoria-carl-olympiasiegerin-hat-wegen-doping-kritik-mit-mentaltrainer.html",
+      "image_url": "https://images.t-online.de/2026/12/xKeQuiQolcYm/678x54:2965x1977/fit-in/1920x0/victoria-carl-sie-konnte-nach-ihrem-doping-comeback-bereits-wieder-siegen.jpg",
+      "image_title": "Victoria Carl: Sie konnte nach ihrem Doping-Comeback bereits wieder siegen."
+    },
+    {
+      "title": "Deutsche Eishockey-Legende gestorben",
+      "url": "https://www.t-online.de/sport/wintersport/eishockey/id_101597576/eishockey-deg-legende-otto-schneitberger-ist-gestorben.html",
+      "image_url": "https://images.t-online.de/2026/12/d0-EAzxkQWo2/283x103:3444x2296/fit-in/1920x0/duesseldorf-deutschland-29-november-2019-1-del-19-20-sp22-duesseldorfer-eg-vs-koelner-haie-otto-schneitberger-ehemaliger-spieler-der-deg-wurde-fuer-seinen-lebenswerk-geehrt-mimik-starker-gesichtsausdruck-emotion-gestik-geste-gestikuliert-lachend-laechelnd-gut-gelaunt-grinst-grinsend-iss-dome-nordrhein-westfalen-duesseldorf-germany-29-november-2019-1-del-19-20-sp22-duesseldorfer-eg-vs-koelner-haie-otto-schneitberger-former-deg-player-was-honored-for-his-lifes-work-facial-expression-strong-f.jpg",
+      "image_title": "imago images 1000183331"
+    },
+    {
+      "title": "Krise bei Olympia-Held",
+      "url": "https://www.t-online.de/sport/wintersport/ski-alpin/id_101597442/franjo-von-allmen-olympia-held-spricht-ueber-krise-und-fehlenden-flow.html",
+      "image_url": "https://images.t-online.de/2026/12/W4C3zpRoBNCz/1x0:4176x2784/fit-in/1920x0/alpine-skiing-fis-wc-bormio-bormio-italy-28-dec-26-alpine-skiing-fis-world-cup-downhill-men-image-shows-franjo-von-allmen-sui-publicationxnotxinxautxsuixswe-gepaxpictures-xmaticxklansek.jpg",
+      "image_title": "imago images 1087567609"
+    },
+    {
+      "title": "Historischer Fehlstart – Diskussionen um Bundestrainer?",
+      "url": "https://www.t-online.de/sport/wintersport/id_101597076/vierschanzentournee-skispringer-wollen-keine-bundestrainer-diskussion.html",
+      "image_url": "https://images.t-online.de/2026/12/HzrIcNXSXFAn/1002x233:3401x2267/fit-in/1920x0/75-internationale-vierschanzentournee-skispringen-herren-weltcup-oberstdorf-wm-skisprung-arena-schatennbergschanze-4hills-mitter-andreas-aut-cheftrainer-bundestrainer-deutschland-geht-eine-treppe-hinunter-nachdenken-nachdenklich-75th-international-four-hills-tournament-ski-jumping-men-s-world-cup-oberstdorf-world-championship-ski-jumping-arena-schatennberg-hill-4hills-mitter-andreas-aut-head-coach-german-national-team-coach-walks-down-a-flight-of-stairs-thinking-pensive.jpg",
+      "image_title": "imago images 1087604806"
+    },
+    {
+      "title": "Wintersport bei t-online",
+      "url": "https://www.t-online.de/sport/ergebnisse-tabelle/wintersport/ski-alpin/sdc_wsss-2026/wintersportkalender-ski-alpin-der-saison-2026-2027.html"
+    },
+    {
+      "title": "\"Nach Imola war Michael anders\"",
+      "url": "https://www.t-online.de/sport/formel-1/id_101462328/netflix-doku-schumacher-94-wie-imola-den-rennfahrer-praegte.html",
+      "image_url": "https://images.t-online.de/authors/2024/03/YZfbqYOt-wgg/667x0:2667x2667/fit-in/1920x0/image.jpg",
+      "image_title": "David Digili"
+    },
+    {
+      "title": "Darum gibt es keine Infos zu Michael Schumacher",
+      "url": "https://www.t-online.de/sport/formel-1/id_100268910/michael-schumacher-anwalt-erklaert-warum-es-keine-gesundheits-infos-gibt.html",
+      "image_url": "https://images.t-online.de/2026/01/-DPMK0CmX1yW/579x569:2985x1990/fit-in/1920x0/michael-schumacher-hier-im-november-2012-der-siebenmalige-formel-1-weltmeister-war-im-dezember-2013-schwer-verunglueckt.jpg",
+      "image_title": "Michael Schumacher, hier im November 2012: Der siebenmalige Formel-1-Weltmeister war im Dezember 2013 schwer verunglückt."
+    },
+    {
+      "title": "\"Das hilft mir sehr\"",
+      "url": "https://www.t-online.de/sport/formel-1/id_101595564/mick-schumacher-wie-vater-michael-sein-leben-bis-heute-praegt.html",
+      "image_url": "https://images.t-online.de/2026/12/bfK5QNdF39QE/0x33:800x533/fit-in/800x0/motorsport-mick-schumacher-auf-dem-indianapolis-motor-speedway-archivbild.jpg",
+      "image_title": "Motorsport: Mick Schumacher auf dem Indianapolis Motor Speedway. (Archivbild)"
+    },
+    {
+      "title": "Nach TV-Aus: Experte kritisiert Ex-Sender RTL",
+      "url": "https://www.t-online.de/sport/formel-1/id_101592268/christian-danner-formel-1-experte-kritisiert-rtl-nach-tv-aus.html",
+      "image_url": "https://images.t-online.de/2026/12/h7WOPFPfk9eH/904x0:3464x2309/fit-in/1920x0/christian-danner-links-mit-heiko-wasser-jahrzehntelang-begleiteten-sie-die-formel-1-fuer-rtl.jpg",
+      "image_title": "Christian Danner (links) mit Heiko Wasser: Jahrzehntelang begleiteten sie die Formel 1 für RTL."
+    },
+    {
+      "title": "Michael Schumachers Bugatti wird versteigert",
+      "url": "https://www.t-online.de/sport/formel-1/id_101591866/michael-schumachers-bugatti-wird-fuer-millionen-in-paris-versteigert.html",
+      "image_url": "https://images.t-online.de/2026/12/oYr1rAaEcAS7/954x831:1789x1193/fit-in/1789x0/michael-schumacher-visits-bugatti-factory-to-collect-his-own-bugatti-eb110-1995-copyright-xsuttonxmotorsportsx.jpg",
+      "image_title": "imago images 1073577909"
+    },
+    {
+      "title": "GP USA - Las Vegas Strip Circuit20.11. - 22.11.2026",
+      "url": "https://www.t-online.de/sport/live-ticker/motorsport/formel-1/sdc_msr-566/grosser-preis-von-usa-formel-1-das-1-training-im-live-ticker-verfolgen.html",
+      "image_url": "https://sportbilder.t-online.de/global/flaggen/USA.svg",
+      "image_title": "USA"
+    },
+    {
+      "title": "Letzter Deutscher scheidet aus – Weltmeister wieder Favorit",
+      "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101549218/darts-wm-spielplan-2027-luke-littler-vor-weltmeister-duell-gegen-rob-cross.html",
+      "image_url": "https://images.t-online.de/2026/12/tzbdRAMYELPU/1012x92:2595x1730/fit-in/1920x0/2026-2027-world-darts-championship-luke-littler-reacts-in-his-round-four-match-against-cor-dekker-not-in-picture-during-the-2026-2027-paddy-power-world-darts-championship-from-the-29th-december-2026-3rd-january-2027-at-alexandra-palace-london-england-credit-ian-stephen-every-second-media-editorial-use-only-all-images-are-copyright-every-second-media-limited-no-images-may-be-reproduced-without-prior-permission-copyright-ximago-everyxsecondxmediax-esm-2352-1659-ianxstephenx-xeveryxsecondxmediax.jpg",
+      "image_title": "imago images 1087621018"
+    },
+    {
+      "title": "Deutsches Tennis-Ass muss Australian Open absagen",
+      "url": "https://www.t-online.de/sport/mehr-sport/tennis/id_101597984/eva-lys-deutsches-tennis-ass-verpasst-die-australian-open.html",
+      "image_url": "https://images.t-online.de/2026/12/1K4cYfRjTNhz/0x0:2739x1826/fit-in/1920x0/eva-lys-sie-erreichte-bei-den-australian-open-einst-das-achtelfinale.jpg",
+      "image_title": "Eva Lys: Sie erreichte bei den Australian Open einst das Achtelfinale."
+    },
+    {
+      "title": "Alexander Zverev setzt seine Negativserie fort",
+      "url": "https://www.t-online.de/sport/mehr-sport/tennis/id_101597950/alexander-zverev-pleite-gegen-alcaraz-beim-six-kings-slam.html",
+      "image_url": "https://images.t-online.de/2026/12/x0-MvX1rzr-W/479x115:1246x831/fit-in/1246x0/alexander-zverev-beim-six-kings-slam-verlor-er-das-spiel-um-platz-drei.jpg",
+      "image_title": "Alexander Zverev: Beim Six Kings Slam verlor er das Spiel um Platz drei."
+    },
+    {
+      "title": "Niederlage im Krimi: Schindler scheitert im Achtelfinale",
+      "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101596802/darts-wm-martin-schindler-scheitert-in-dramatischem-achtelfinale-.html",
+      "image_url": "https://images.t-online.de/2026/12/ftdwwTAcnZdU/25x0:2802x1868/fit-in/1920x0/martin-schindler-das-deutsche-darts-ass-scheiterte-in-einem-dramatischen-wm-achtelfinale.jpg",
+      "image_title": "Martin Schindler: Das deutsche Darts-Ass scheiterte in einem dramatischen WM-Achtelfinale."
+    },
+    {
+      "title": "Kuriose WM-Geschichte: Darts-Profi kündigt seinen Job",
+      "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101597792/darts-wm-alan-soutar-kuendigt-job-aber-nicht-fuer-darts.html",
+      "image_url": "https://images.t-online.de/2026/12/mA50BmxGNl5k/732x253:2417x1611/fit-in/1920x0/alan-soutar-der-schotte-arbeitet-als-feuerwehrmann.jpg",
+      "image_title": "Alan Soutar: Der Schotte arbeitet als Feuerwehrmann."
+    },
+    {
+      "title": "Hier gehört Mario Vuskovic schon zu den Besten der Bundesliga",
+      "url": "https://hamburg.t-online.de/region/hamburg/id_101568766/hsv-news-heute-hier-ist-mario-vuskovic-schon-bundesliga-spitze.html",
+      "image_url": "https://images.t-online.de/2026/12/zzOlVh1R-Ara/1585x293:2472x1648/fit-in/1920x0/mario-vuskovic-gibt-anweisungen-in-elversberg-der-verteidiger-hat-sich-schnell-als-hsv-abwehrchef-etabliert.jpg",
+      "image_title": "Mario Vuskovic gibt Anweisungen in Elversberg: Der Verteidiger hat sich schnell als HSV-Abwehrchef etabliert."
+    },
+    {
+      "title": "Profi-Debüt mit 16: Offensivtalent im Fokus des 1. FC Köln",
+      "url": "https://koeln.t-online.de/region/koeln/id_101564608/1-fc-koeln-17-jaehriger-gilt-als-supertalent-wechsel-im-winter-.html",
+      "image_url": "https://images.t-online.de/2026/12/VkpfjtvZDree/1101x39:1899x1266/fit-in/1899x0/marlon-ebietomere-im-trikot-von-oergyrte-is-der-16-jaehrige-gehoert-bereits-zur-festen-rotation-in-der-schwedischen-allsvenskan.jpg",
+      "image_title": "Marlon Ebietomere im Trikot von Örgyrte IS: Der 16-Jährige gehört bereits zur festen Rotation in der schwedischen Allsvenskan."
+    },
+    {
+      "title": "Zwei Bremer schrieben Geschichte – für einen hatte das bittere Folgen",
+      "url": "https://bremen.t-online.de/region/bremen/id_101596514/darts-wm-wie-zwei-bremer-geschichte-schrieben-und-einer-gesperrt-wurde.html",
+      "image_url": "https://images.t-online.de/2026/12/Dm2EmpBA4gRb/22x89:2912x1941/fit-in/1920x0/tomas-shorty-seyler-wirft-einen-pfeil-im-ally-pally-archivbild-der-bremerhavener-war-der-erste-deutsche-der-ein-spiel-bei-der-pdc-darts-wm-gewann.jpg",
+      "image_title": "Tomas \"Shorty\" Seyler wirft einen Pfeil im \"Ally Pally\" (Archivbild): Der Bremerhavener war der erste Deutsche, der ein Spiel bei der PDC-Darts-WM gewann."
+    },
+    {
+      "title": "Christian Titz steht offenbar vor Wechsel zu Europa-League-Klub",
+      "url": "https://hannover.t-online.de/region/hannover/id_101595250/hannover-96-ex-trainer-christian-titz-vor-wechsel-in-die-niederlande.html",
+      "image_url": "https://images.t-online.de/2026/12/LVTZn8R7e6lO/606x175:2672x1781/fit-in/1920x0/christian-titz-steht-vor-der-96-bank-archivbild-der-55-jaehrige-hat-offenbar-einen-neuen-arbeitgeber-in-aussicht.jpg",
+      "image_title": "Christian Titz steht vor der 96-Bank (Archivbild): Der 55-Jährige hat offenbar einen neuen Arbeitgeber in Aussicht."
+    },
+    {
+      "title": "Regional-Sport",
+      "url": "https://www.t-online.de/sport/ergebnisse-tabelle/fussball/regionalliga-nord/ergebnisse/sdc_fmdo-151/regionalliga-nord-aktueller-spieltag.html"
+    }
+  ]
+}

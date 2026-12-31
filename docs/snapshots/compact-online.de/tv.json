@@ -1,0 +1,226 @@
+{
+  "timestamp": "2026-12-31T11:58:43+00:00",
+  "url": "https://tv.compact-online.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/1768934114.js?ver=a995ca48fc30c2ca61b93fff61e8935f",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/469874833.js?ver=ff3b3ee306970d51fe002c1e54e37088",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/burst/js/burst.min.js?ver=1798700289",
+      "id": "burst-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "id": "jquery-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+      "id": "jquery-migrate-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.4.6",
+      "id": "font-awesome-4-shim-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/autoptimize/classes/external/js/lazysizes.min.js?ao_version=3.1.18",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/247259403.js?ver=46079dcb5d4f8d1b78ebd9848b40b3d5",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/themes/smart-mag/js/lazyload.js?ver=10.5.2",
+      "id": "smartmag-lazyload-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/download-monitor/assets/js/dlm-xhr.min.js?ver=5.4.0",
+      "id": "dlm-xhr-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "id": "jquery-ui-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/assets/js/main.min.js?ver=1.11.6",
+      "id": "qi-addons-for-elementor-script-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_ba6cf724c8bb1cf5b084e79ff230626e.php?ver=10.5.2",
+      "id": "magnific-popup-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_4d7c7efaef3434244613ec460710a0fd.php?ver=10.5.2",
+      "id": "theia-sticky-sidebar-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_bb0b5b98f2178dfb1124a6deada0a44e.php?ver=10.5.2",
+      "id": "smartmag-theme-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_9a41e69c9bbc567692c32afb129434bf.php?ver=10.5.2",
+      "id": "smartmag-slick-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.6",
+      "id": "elementor-webpack-runtime-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.6",
+      "id": "elementor-frontend-modules-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.6",
+      "id": "elementor-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+      "id": "wp-hooks-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+      "id": "wp-i18n-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/inc/plugins/elementor/assets/js/elementor.min.js?ver=7.2",
+      "id": "qi-addons-for-elementor-elementor-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=4.4.2",
+      "id": "elementor-pro-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=4.4.2",
+      "id": "pro-elements-handlers-js",
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Rückblick: Die 10 größten COMPACT-Skandale!",
+      "teaser": "COMPACT ist nicht mehr verboten – Doch wir waren auch im Jahr 2026 das skandalöseste Medium Deutschlands. Für Sie haben wir heute die skurrilsten und größten Schlagzeilen zusammengetragen, die unser Magazin dieses Jahr gemacht hat. Im Studio begrüßen Sie Chefredakteur Jürgen Elsässer und…"
+    },
+    {
+      "title": "Israel-Reise? Höcke spricht Klartext!29. Dezember 2026"
+    },
+    {
+      "title": "2027: Wie hoch ist die Kriegsgefahr?28. Dezember 2026"
+    },
+    {
+      "title": "Brisant: Wie RECHTS war die DDR?!27. Dezember 2026"
+    },
+    {
+      "title": "Putin & Väterchen Frost: Die Russen feiern ins neue Jahr!",
+      "teaser": "Geschenke, Tannenbaum & Putin-Rede: Moskau-Korrespondentin Katya zeigt uns, wie die Russen ins neue Jahr feiern. Es gibt einige Überraschungen! Unsere heutige Empfehlung, passend zur Sendung: Druschba Silbermedaille – Deutsch-Russische Freundschaft"
+    },
+    {
+      "title": "Flavio von Witzleben: «Die Luft in Berlin wird dünner!»"
+    },
+    {
+      "title": "Gipfel des Widerstands: Plötzlich ist Höcke in Prag!"
+    },
+    {
+      "title": "Serbien-Explosion: Merz beschuldigt mal wieder Russland!"
+    },
+    {
+      "title": "Sachsen-Anhalt: Hetz-Jagd auf AfD-Frauen!"
+    },
+    {
+      "title": "Lea & Eingollan: «Warum kämpfst Du für Deutschland?»"
+    },
+    {
+      "title": "Unheimlich: Jeffrey Epsteins tote Zeugen II"
+    },
+    {
+      "title": "Knall im Bundesrat: Siegmund blamiert AfD-Verbotspläne!18. Dezember 2026"
+    },
+    {
+      "title": "AfD-Innenminister: Sein Plan fürs Land18. Dezember 2026"
+    },
+    {
+      "title": "AfD & CDU: Geht da jetzt was?17. Dezember 2026"
+    },
+    {
+      "title": "Wittig & Siegmund: Der neue Rundfunk!17. Dezember 2026"
+    },
+    {
+      "title": "Endlich: AfD + BSW kündigen Medienstaatsvertrag!16. Dezember 2026"
+    },
+    {
+      "title": "Knall im Landtag: Siegmund verkündet Remigration!15. Dezember 2026"
+    },
+    {
+      "title": "Weichreite attackiert: Jetzt spricht sein enger Kollege!14. Dezember 2026"
+    },
+    {
+      "title": "Ungefiltert: Der Alltag im «bösen» Russland!13. Dezember 2026"
+    },
+    {
+      "title": "Stephanie Elsässer: «Ich stehe auf einer Terror-Liste!»12. Dezember 2026"
+    },
+    {
+      "title": "Hammer: BSW will mit Siegmund nach Moskau!11. Dezember 2026"
+    },
+    {
+      "title": "Siegmund-Regierung: Der Müllermilch-Geheimplan!10. Dezember 2026"
+    },
+    {
+      "title": "Nach Siegmund-Sieg: Chrupalla zerlegt Michel Friedman!9. Dezember 2026"
+    }
+  ]
+}

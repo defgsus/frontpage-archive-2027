@@ -1,0 +1,305 @@
+{
+  "timestamp": "2026-12-31T11:58:56+00:00",
+  "url": "https://web.de/magazine/sport/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Dynamo-Profi blickt nach Hirnblutung auf besonderen Meilenstein zurück",
+      "url": "https://web.de/magazine/sport/fussball/2-liga/dynamo-profi-blickt-hirnblutung-besonderen-meilenstein-zurueck-43102294",
+      "topic": "\"Der größte Sieg\"",
+      "image_url": "https://i0.web.de/image/296/43102296,pd=1,f=responsive169-w950/lars-buenning.jpg"
+    },
+    {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/deutscher-biathlet-eroeffnet-hotel-heim-weltcup-ausgebucht-43101680",
+      "topic": "Abseits der Loipe",
+      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "FIA-Präsident kritisiert Millionengehälter der Formel-1-Stars",
+      "url": "https://web.de/magazine/sport/formel-1/fia-praesident-kritisiert-millionengehaelter-formel-1-stars-43101488",
+      "topic": "Droht eine Gehaltsobergrenze?",
+      "image_url": "https://i0.web.de/image/490/43101490,pd=1,f=responsive169-w450/mohammed-ben-sulayem-kimi-antonelli.jpg"
+    },
+    {
+      "title": "Nationalspielerin Lea Schüller auf Leihbasis nach Frankfurt",
+      "url": "https://web.de/magazine/sport/fussball/nationalspielerin-lea-schueller-leihbasis-frankfurt-43102384",
+      "topic": "Fußball",
+      "image_url": "https://i0.web.de/image/386/43102386,pd=1,f=responsive169-w450/lea-schueller.jpg"
+    },
+    {
+      "title": "RB-Star Baumgartner verkündet: \"Unsere Familie wächst\"",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/rb-star-baumgartner-verkuendet-familie-waechst-43102086",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/088/43102088,pd=1,f=responsive169-w450/christoph-baumgartner.jpg"
+    },
+    {
+      "title": "Havertz baut mit Arsenal Vorsprung aus – Wirtz glänzt",
+      "url": "https://web.de/magazine/sport/fussball/international/havertz-baut-arsenal-vorsprung-wirtz-glaenzt-43101200",
+      "topic": "Fußball",
+      "image_url": "https://i0.web.de/image/202/43101202,pd=1,f=responsive169-w450/fc-fulham-fc-arsenal.jpg"
+    },
+    {
+      "title": "FC Bayern kämpft mit Millionen um Olise",
+      "url": "https://web.de/magazine/sport/videos/fussball/bundesliga/fc-bayern/fc-bayern-kaempft-millionen-olise-43100656",
+      "topic": "Video Droht ein Wechsel?",
+      "image_url": "https://i0.web.de/image/658/43100658,pd=1,f=responsive169-w450/bayern-kaempft-millionen-olise.jpg"
+    },
+    {
+      "title": "Der HSV zieht rote Linien, die niemand fürchtet",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
+      "topic": "Kolumne 1,35 Millionen Strafe",
+      "image_url": "https://i0.web.de/image/098/43100098,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Statt BVB beinahe Juventus: Götze verrät Details zu geplatztem Wechsel",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/bvb-juventus-goetze-verraet-details-geplatztem-wechsel-43099618",
+      "topic": "\"Es ist alles wahr\"",
+      "image_url": "https://i0.web.de/image/672/43099672,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Liebesglück bei Influencerin und BVB-Profi",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/liebesglueck-influencerin-bvb-profi-43097222",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/224/43097224,pd=1,f=responsive169-w450/alexander-meyer.jpg"
+    },
+    {
+      "title": "RB Leipzig: Ultimatum für Raum, Baku soll bleiben",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/rb-leipzig-ultimatum-raum-baku-43095328",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/330/43095330,pd=1,f=responsive169-w450/david-raum-ridle-baku.jpg"
+    },
+    {
+      "title": "Bundesliga-Torhüter Dahmen heiratet in Weihnachtspause",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/bundesliga-torhueter-dahmen-heiratet-weihnachtspause-43095238",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/240/43095240,pd=1,f=responsive169-w450/finn-dahmen.jpg"
+    },
+    {
+      "title": "\"Highlight\": Matthäus hebt Zverev bei Jahresrückblick hervor",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/highlight-matthaeus-hebt-zverev-jahresrueckblick-hervor-43095084",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/086/43095086,pd=1,f=responsive169-w450/lothar-matthaeus.jpg"
+    },
+    {
+      "title": "Was dieser Sieg ganz deutlich zeigt",
+      "url": "https://web.de/magazine/sport/fussball/champions-league/bayern-frauen-dominieren-barcelona-endlich-spitzenteam-43061236",
+      "topic": "Analyse Bayern-Frauen auf Höhenflug",
+      "image_url": "https://i0.web.de/image/338/43061338,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Famose Bayern-Frauen entzaubern Barça: Viertelfinale fix",
+      "url": "https://web.de/magazine/sport/fussball/champions-league/famose-bayern-frauen-entzaubern-barca-viertelfinale-fix-43060394",
+      "topic": "Champions League der Frauen",
+      "image_url": "https://i0.web.de/image/396/43060396,pd=2,f=responsive169-w450/bayern-muenchen-fc-barcelona.jpg"
+    },
+    {
+      "title": "Überragende Bayern entzaubern Barcelona",
+      "url": "https://web.de/magazine/sport/fussball/champions-league/liveticker-champions-league-frauen-bayern-frauen-barca-viertelfinale-40776556",
+      "topic": "Live-Ticker Champions League der Frauen",
+      "image_url": "https://i0.web.de/image/294/43060294,pd=2,f=responsive169-w450/bayern-muenchen-fc-barcelona.jpg"
+    },
+    {
+      "title": "Bayern-Frauen vor Barcelona: \"Glauben immer an die drei Punkte\"",
+      "url": "https://web.de/magazine/sport/videos/fussball/champions-league/bayern-frauen-barcelona-glauben-punkte-43056016",
+      "topic": "Video Champions League",
+      "image_url": "https://i0.web.de/image/022/43057022,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Bayern in der Krise – Trainer des Titelverteidigers lässt aufhorchen",
+      "url": "https://web.de/magazine/sport/videos/fussball/champions-league/bayern-krise-trainer-titelverteidigers-laesst-aufhorchen-43041190",
+      "topic": "Video Mutmachende Worte",
+      "image_url": "https://i0.web.de/image/192/43041192,pd=1,f=responsive169-w450/luis-enrique-fc-bayern-rueckendeckung.jpg"
+    },
+    {
+      "title": "Verliert der DFB das nächste Talent? Italien wirbt um Bundesliga-Shootingstar",
+      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/verliert-dfb-naechste-talent-italien-wirbt-bundesliga-shootingstar-43099442",
+      "topic": "Fünf Bundesliga-Tore",
+      "image_url": "https://i0.web.de/image/484/43099484,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "DFB verliert U21-Nationalspieler Ibrahimovic an den Kosovo",
+      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/dfb-verliert-u21-nationalspieler-ibrahimovic-kosovo-43093106",
+      "topic": "Spielt in Augsburg",
+      "image_url": "https://i0.web.de/image/126/43093126,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Klopp enthüllt, ab wann er den Bundestrainer-Job wirklich wollte",
+      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/klopp-enthuellt-bundestrainer-job-43082100",
+      "topic": "Schrieb sich selbst auf Liste",
+      "image_url": "https://i0.web.de/image/146/43082146,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Was Fans vor dem DFB-Ausrüsterwechsel wissen sollten",
+      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/fans-dfb-ausruesterwechsel-wissen-43081752",
+      "topic": "Nike statt Adidas",
+      "image_url": "https://i0.web.de/image/754/43081754,pd=7,f=responsive169-w450/dfb-trikots-adidas.jpg"
+    },
+    {
+      "title": "Wie Klopp mit Beckenbauer Kontakt hielt",
+      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/klopp-beckenbauer-kontakt-hielt-43081502",
+      "topic": "Würdigung des Kaisers",
+      "image_url": "https://i0.web.de/image/300/43082300,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Hettich-Walz verzichtet auf Weltcup-Start in Pokljuka",
+      "url": "https://web.de/magazine/sport/wintersport/hettich-walz-verzichtet-weltcup-start-pokljuka-43102356",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/358/43102358,pd=1,f=responsive169-w450/janina-hettich-walz.jpg"
+    },
+    {
+      "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-tv-sendezeiten-termine-43028352",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/450/43028450,pd=2,f=responsive169-w450/vierschanzentournee.jpg"
+    },
+    {
+      "title": "Nach Sturz in Oberstdorf: Norweger reist von Tournee ab",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/sturz-oberstdorf-norweger-reist-tournee-43101080",
+      "topic": "Skispringen",
+      "image_url": "https://i0.web.de/image/082/43101082,pd=1,f=responsive169-w450/vierschanzentournee-oberstdorf.jpg"
+    },
+    {
+      "title": "Biathlon-Event auf Schalke: Deutsche Teams verpassen Sieg",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon-event-schalke-deutsche-teams-verpassen-sieg-43101066",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/068/43101068,pd=1,f=responsive169-w450/biathlon-schalke.jpg"
+    },
+    {
+      "title": "Carl wappnete sich mit Mentaltrainer für Comeback-Kritik",
+      "url": "https://web.de/magazine/sport/wintersport/carl-wappnete-mentaltrainer-comeback-kritik-43101016",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/018/43101018,pd=1,f=responsive169-w450/victoria-carl.jpg"
+    },
+    {
+      "title": "Erfolgsjahr endet enttäuschend: Zverevs heikle 0:10-Bilanz",
+      "url": "https://web.de/magazine/sport/tennis/french-open/erfolgsjahr-endet-enttaeuschend-zverevs-heikle-010-bilanz-43101656",
+      "topic": "Tennis",
+      "image_url": "https://i0.web.de/image/658/43101658,pd=1,f=responsive169-w450/tennis-six-kings-slam.jpg"
+    },
+    {
+      "title": "Zverev verliert gegen Alcaraz und setzt Negativserie fort",
+      "url": "https://web.de/magazine/sport/tennis/french-open/zverev-verliert-alcaraz-negativserie-fort-43100970",
+      "topic": "Tennis",
+      "image_url": "https://i0.web.de/image/972/43100972,pd=1,f=responsive169-w450/tennis-six-kings-slam.jpg"
+    },
+    {
+      "title": "Frust-Abend für Zverev: Riesen-Preisgeld futsch",
+      "url": "https://web.de/magazine/sport/tennis/alexander-zverev-verpasst-riesen-preisgeld-43094054",
+      "topic": "Show-Turnier",
+      "image_url": "https://i0.web.de/image/056/43094056,pd=1,f=responsive169-w450/alexander-zverev.jpg"
+    },
+    {
+      "title": "Rybakina soll Skandaltrainer Vukov rausgeworfen haben",
+      "url": "https://web.de/magazine/sport/videos/tennis/rybakina-skandaltrainer-vukov-rausgeworfen-43096208",
+      "topic": "Video Tennis",
+      "image_url": "https://i0.web.de/image/210/43096210,pd=1,f=responsive169-w450/rybakina-skandaltrainer-vukov-rausgeworfen.jpg"
+    },
+    {
+      "title": "Djokovic verteidigt Zverevs Platz an der Weltranglistenspitze",
+      "url": "https://web.de/magazine/sport/tennis/djokovic-verteidigt-zverevs-platz-weltranglistenspitze-43095700",
+      "topic": "Tennis",
+      "image_url": "https://i0.web.de/image/702/43095702,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Zverev erspielt sich Halbfinal-Duell mit Djokovic",
+      "url": "https://web.de/magazine/sport/tennis/french-open/zverev-erspielt-halbfinal-duell-djokovic-43090678",
+      "topic": "Showevent in Riad",
+      "image_url": "https://i0.web.de/image/680/43090680,pd=3,f=responsive169-w450/tennis-atp-tour.jpg"
+    },
+    {
+      "title": "Formel 1 in Afrika: Ruandas Traum vom Wachstum",
+      "url": "https://web.de/magazine/sport/formel-1/formel-1-afrika-ruandas-traum-wachstum-43094872",
+      "topic": "Formel 1",
+      "image_url": "https://i0.web.de/image/874/43094874,pd=1,f=responsive169-w450/bergregenwald-ruanda.jpg"
+    },
+    {
+      "title": "Sie lässt die Formel-1-Vergangenheit ihres Vaters wieder aufleben",
+      "url": "https://web.de/magazine/sport/formel-1/laesst-formel-1-vergangenheit-vaters-aufleben-43081514",
+      "topic": "Interview Lea Frentzen",
+      "image_url": "https://i0.web.de/image/542/43081542,pd=8,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Mick Schumachers Ziele: Indy500 und den Titel gewinnen",
+      "url": "https://web.de/magazine/sport/formel-1/mick-schumachers-ziele-indy500-gewinnen-43091800",
+      "topic": "Formel 1",
+      "image_url": "https://i0.web.de/image/802/43091802,pd=1,f=responsive169-w450/mick-schumacher.jpg"
+    },
+    {
+      "title": "Michael Schumachers früherer gelber Bugatti wird versteigert",
+      "url": "https://web.de/magazine/sport/formel-1/michael-schumachers-frueherer-gelber-bugatti-versteigert-43085586",
+      "topic": "Formel 1",
+      "image_url": "https://i0.web.de/image/588/43085588,pd=1,f=responsive169-w450/schumachers-frueherer-bugatti-sportwagen-versteige.jpg"
+    },
+    {
+      "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt",
+      "url": "https://web.de/magazine/sport/formel-1/pedro-cueto-trotz-amputation-formel-1-traeumt-43081856",
+      "topic": "Formel 1",
+      "image_url": "https://i0.web.de/image/858/43081858,pd=1,f=responsive169-w450/pedro-cueto.jpg"
+    },
+    {
+      "title": "Todesfall in Japan: Darf so ein Sport olympisch werden?",
+      "url": "https://web.de/magazine/sport/mehr-sport/todesfall-sport-olympisch-43093458",
+      "topic": "Analyse MMA unter dem Brennglas",
+      "image_url": "https://i0.web.de/image/488/43093488,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "\"Meine Behinderung ist auch ein Geschenk\"",
+      "url": "https://web.de/magazine/sport/mehr-sport/behinderung-geschenk-43076408",
+      "topic": "Para-Star Josia Topf",
+      "image_url": "https://i0.web.de/image/108/43099108,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Das ist neu im Sportjahr 2027",
+      "url": "https://web.de/magazine/sport/mehr-sport/sportjahr-2027-43099234",
+      "topic": "Sport",
+      "image_url": "https://i0.web.de/image/236/43099236,pd=1,f=responsive169-w450/ausruesterwechsel-dfb.jpg"
+    },
+    {
+      "title": "Annett Kaufmann: \"Ich hatte Phasen, in denen ich wirklich aufhören wollte\"",
+      "url": "https://web.de/magazine/sport/mehr-sport/annett-kaufmann-phasen-aufhoeren-43085098",
+      "topic": "Interview Tischtennis-Star",
+      "image_url": "https://i0.web.de/image/428/43097428,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Angeschlagener Drittligist Havelse findet neuen Hauptsponsor",
+      "url": "https://web.de/magazine/sport/mehr-sport/angeschlagener-drittligist-havelse-hauptsponsor-43096796",
+      "topic": "Sport",
+      "image_url": "https://i0.web.de/image/798/43096798,pd=1,f=responsive169-w450/tsv-havelse.jpg"
+    }
+  ]
+}

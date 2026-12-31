@@ -1,0 +1,269 @@
+{
+  "timestamp": "2026-12-31T11:59:00+00:00",
+  "url": "https://web.de/magazine/wissen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Diese Therapien geben Millionen Menschen neue Hoffnung",
+      "url": "https://web.de/magazine/wissen/wissenschaft-technik/therapien-millionen-menschen-hoffnung-43082630",
+      "topic": "Galerie Medizin-Highlights 2026",
+      "image_url": "https://i0.web.de/image/692/43082692,pd=2,f=responsive169-w950/spritze-impfstoff-aufgezogen.jpg"
+    },
+    {
+      "title": "Überall nur Krisen und Kriege? Warum der Eindruck täuscht",
+      "url": "https://web.de/magazine/wissen/psychologie/ueberall-krisen-kriege-eindruck-taeuscht-43062798",
+      "topic": "Neue Podcast-Folge",
+      "image_url": "https://i0.web.de/image/800/43063800,pd=1,f=responsive169-w450/person-schatten-zeitung.jpg"
+    },
+    {
+      "title": "Warum böllern wir an Silvester?",
+      "url": "https://web.de/magazine/wissen/geschichte/ursprung-tradition-boellern-silvester-42833528",
+      "topic": "Böse Geister vertreiben",
+      "image_url": "https://i0.web.de/image/554/42833554,pd=3,f=responsive169-w450/silvester-feuerwerk.jpg"
+    },
+    {
+      "title": "Woher kommen eigentlich unsere Silvesterbräuche?",
+      "url": "https://web.de/magazine/wissen/geschichte/silvesterbraeuche-43093042",
+      "topic": "Traditionen zum Jahreswechsel",
+      "image_url": "https://i0.web.de/image/044/43093044,pd=2,f=responsive169-w450/bleigiessen.jpg"
+    },
+    {
+      "title": "Forscher graben gigantische alte Brot-Kugeln aus",
+      "url": "https://web.de/magazine/wissen/geschichte/forscher-graben-gigantische-alte-brot-kugeln-43100464",
+      "topic": "Fund im Amazonasgebiet",
+      "image_url": "https://i0.web.de/image/466/43100466,pd=2,f=responsive169-w450/brot-indigener-voelker.jpg"
+    },
+    {
+      "title": "Was es mit dem Brauch der Raunächte auf sich hat",
+      "url": "https://web.de/magazine/wissen/geschichte/raunaechte-alten-braeuchen-43078836",
+      "topic": "Brauchtum",
+      "image_url": "https://i0.web.de/image/460/43079460,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Warum der 1. Januar Neujahr ist",
+      "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
+      "topic": "Video Ein Papst spielt eine Rolle",
+      "image_url": "https://i0.web.de/image/678/43096678,pd=2,f=responsive169-w450/1-januar-neujahr.jpg"
+    },
+    {
+      "title": "Archäologen gelingt ein Sensationsfund",
+      "url": "https://web.de/magazine/wissen/geschichte/antike-mosaik-sensation-archaeologen-gelingt-bedeutender-durchbruch-30435420",
+      "topic": "Galerie Einmaliges Mosaik entdeckt",
+      "image_url": "https://i0.web.de/image/338/43082338,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "NASA-Astronaut filmt Polarlicht von der ISS",
+      "url": "https://web.de/magazine/wissen/videos/weltraum/nasa-astronaut-filmt-polarlicht-iss-43094702",
+      "topic": "Video Grünes Leuchten",
+      "image_url": "https://i0.web.de/image/692/43094692,pd=3,f=responsive169-w450/gruenes-leuchten-nasa-astronaut-filmt-polarlicht-i.jpg"
+    },
+    {
+      "title": "Raketensystem für \"Artemis\"-Mission zum Startplatz gerollt",
+      "url": "https://web.de/magazine/wissen/weltraum/raketensystem-artemis-mission-startplatz-gerollt-43094118",
+      "topic": "Weltraum",
+      "image_url": "https://i0.web.de/image/120/43094120,pd=1,f=responsive169-w450/artemis-rollout.jpg"
+    },
+    {
+      "title": "Raumfahrt 2027: Heizt sich das Rennen zum Mond weiter auf?",
+      "url": "https://web.de/magazine/wissen/weltraum/raumfahrt-2027-heizt-rennen-mond-43091066",
+      "topic": "Weltraum",
+      "image_url": "https://i0.web.de/image/068/43091068,pd=1,f=responsive169-w450/nasa-mondmission-artemis-2.jpg"
+    },
+    {
+      "title": "215 Tage im All – Raumfahrer stellt chinesischen Rekord auf",
+      "url": "https://web.de/magazine/wissen/weltraum/215-tage-all-raumfahrer-stellt-chinesischen-rekord-43087676",
+      "topic": "Weltraum",
+      "image_url": "https://i0.web.de/image/678/43087678,pd=1,f=responsive169-w450/china-schickt-besatzung-raumstation-tiangong.jpg"
+    },
+    {
+      "title": "ISS-Astronauten beim Außeneinsatz an Weihnachten",
+      "url": "https://web.de/magazine/wissen/videos/weltraum/iss-astronauten-ausseneinsatz-weihnachten-43086822",
+      "topic": "Video Heiligabend im All",
+      "image_url": "https://i0.web.de/image/820/43086820,pd=1,f=responsive169-w450/iss-astronauten-ausseneinsatz-weihnachten.jpg"
+    },
+    {
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/mitten-europa-groesste-unterirdische-thermalsee-welt-43096318",
+      "topic": "Verborgen in einer Höhle",
+      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w450/blick-see.jpg"
+    },
+    {
+      "title": "Böllern sorgt für Feinstaub-Rekorde",
+      "url": "https://web.de/magazine/wissen/videos/natur-umwelt/boellern-sorgt-feinstaub-rekorde-43098644",
+      "topic": "Video Dicke Luft zu Neujahr",
+      "image_url": "https://i0.web.de/image/642/43098642,pd=1,f=responsive169-w450/dicke-luft-neujahr-boellern-sorgt-feinstaub-rekord.jpg"
+    },
+    {
+      "title": "Schnee enthüllt Naturwunder in der Wüste Gobi",
+      "url": "https://web.de/magazine/wissen/videos/natur-umwelt/schnee-enthuellt-naturwunder-wueste-gobi-43094696",
+      "topic": "Video \"Baum der Erde\"",
+      "image_url": "https://i0.web.de/image/698/43094698,pd=3,f=responsive169-w450/baum-erde-schnee-enthuellt-naturwunder-wueste-gobi.jpg"
+    },
+    {
+      "title": "Landschaftsfotos wie aus einer anderen Welt",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/international-landscape-photographer-2026-schoensten-bilder-43032572",
+      "topic": "Galerie \"Landscape Photographer\"-Award",
+      "image_url": "https://i0.web.de/image/642/43032642,pd=5,f=responsive169-w450/international-landscape-photographer-of-the-year-2.jpg"
+    },
+    {
+      "title": "Wann Weihnachtsbeleuchtung zur Gefahr wird",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/weihnachtsbeleuchtung-gefahr-43077340",
+      "topic": "Für Tiere und Pflanzen",
+      "image_url": "https://i0.web.de/image/342/43077342,pd=1,f=responsive169-w450/weihnachtsbeleuchtung-linden-eingeschaltet.jpg"
+    },
+    {
+      "title": "Seltenes Zwergflusspferd-Baby kommt in Virginia zur Welt",
+      "url": "https://web.de/magazine/wissen/videos/tiere/seltenes-zwergflusspferd-baby-virginia-welt-43094718",
+      "topic": "Video Nur sechs Kilogramm schwer",
+      "image_url": "https://i0.web.de/image/714/43094714,pd=4,f=responsive169-w450/puenktlich-jahresende-seltenes-zwergflusspferd-bab.jpg"
+    },
+    {
+      "title": "Wie steht es um bedrohte Arten? Die Gewinner und Verlierer",
+      "url": "https://web.de/magazine/wissen/tiere/bedrohte-arten-gewinner-verlierer-43092016",
+      "topic": "Galerie WWF-Jahresbilanz",
+      "image_url": "https://i0.web.de/image/150/43092150,pd=1,f=responsive169-w450/baby-orangutan-tanjung-nationalpark-borneo.jpg"
+    },
+    {
+      "title": "2026 gab es ordentlich Nachwuchs in Deutschlands Zoos",
+      "url": "https://web.de/magazine/wissen/videos/tiere/2026-ordentlich-nachwuchs-deutschlands-zoos-43087514",
+      "topic": "Video Wahnsinnig niedlich",
+      "image_url": "https://i0.web.de/image/512/43087512,pd=1,f=responsive169-w450/tierkinder-2026-ordentlich-nachwuchs-deutschlands-.jpg"
+    },
+    {
+      "title": "Kegelrobben-Baby auf Helgoland wird dank Livestream zum Star",
+      "url": "https://web.de/magazine/wissen/tiere/kegelrobben-baby-internetstar-43071408",
+      "topic": "\"Herr Töpfer\"",
+      "image_url": "https://i0.web.de/image/410/43071410,pd=2,f=responsive169-w450/kegelrobben.jpg"
+    },
+    {
+      "title": "Warum Eisbären auf Island grundsätzlich getötet werden",
+      "url": "https://web.de/magazine/wissen/tiere/eisbaeren-island-grundsaetzlich-getoetet-43072948",
+      "topic": "Aktueller Fall",
+      "image_url": "https://i0.web.de/image/734/43074734,pd=4,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Mers-Fälle in China: So ordnet Christian Drosten die Lage ein",
+      "url": "https://web.de/magazine/wissen/wissenschaft-technik/christian-drosten-mers-stehen-moment-naechsten-pandemie-43095468",
+      "topic": "Interview Corona-Experte erklärt",
+      "image_url": "https://i0.web.de/image/854/43095854,pd=3,f=responsive169-w450/christian-drosten-rednerpult.jpg"
+    },
+    {
+      "title": "Labordiamanten setzen Branche unter Druck",
+      "url": "https://web.de/magazine/wissen/videos/wissenschaft-technik/guenstige-labordiamanten-china-branche-druck-43088426",
+      "topic": "Video Künstlich hergestellt",
+      "image_url": "https://i0.web.de/image/428/43088428,pd=1,f=responsive169-w450/labordiamanten-branche-druck.jpg"
+    },
+    {
+      "title": "Wie eine Naturkatastrophe ungeborene Kinder ihr Leben lang prägen kann",
+      "url": "https://web.de/magazine/wissen/wissenschaft-technik/naturkatastrophe-ungeborene-kinder-leben-lang-praegen-43087534",
+      "topic": "Vorgeburtlicher Stress",
+      "image_url": "https://i0.web.de/image/538/43087538,pd=3,f=responsive169-w450/wirbelsturm-sandy-new-york.jpg"
+    },
+    {
+      "title": "Gegen Schlaganfälle und Demenz: Forscher öffnen Schutzmauer des Gehirns",
+      "url": "https://web.de/magazine/wissen/wissenschaft-technik/schlaganfaelle-demenz-forscher-oeffnen-schutzmauer-gehirns-43074448",
+      "topic": "Vielversprechender Ansatz",
+      "image_url": "https://i0.web.de/image/204/43078204,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Neue Forschung deckt Verhältnis von Dopamin und Zeitgefühl auf",
+      "url": "https://web.de/magazine/wissen/videos/wissenschaft-technik/forschung-deckt-verhaeltnis-dopamin-zeitgefuehl-43071132",
+      "topic": "Video Aktuelle Studie",
+      "image_url": "https://i0.web.de/image/134/43071134,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Internationale Wissenschaftsinitiative zieht ernüchternde Jahresbilanz",
+      "url": "https://web.de/magazine/wissen/klima/einfluss-klimawandels-sichtbarer-43098332",
+      "topic": "Einfluss des Klimawandels",
+      "image_url": "https://i0.web.de/image/338/43098338,pd=2,f=responsive169-w450/wwa-klimabilanz.jpg"
+    },
+    {
+      "title": "Klimawende: Dieser Faktor wird von vielen unterschätzt",
+      "url": "https://web.de/magazine/wissen/klima/klimawende-faktor-unterschaetzt-43082766",
+      "topic": "Interview Soziologin erklärt",
+      "image_url": "https://i0.web.de/image/702/43083702,pd=2,f=responsive169-w450/fridays-future-bundesweiter-klimastreik-cop31-fran.jpg"
+    },
+    {
+      "title": "Wo der Klimawandel 2026 besonders zu spüren war",
+      "url": "https://web.de/magazine/wissen/klima/klimawandel-2026-spueren-43081668",
+      "topic": "Galerie Extremhitze und Dürren",
+      "image_url": "https://i0.web.de/image/950/43081950,pd=1,f=responsive169-w450/spanien-waldbraende-girona.jpg"
+    },
+    {
+      "title": "Bilder zeigen das dramatische Ausmaß von El Niño",
+      "url": "https://web.de/magazine/wissen/klima/el-nino-bilder-zeigen-dramatische-ausmass-43088378",
+      "topic": "Galerie Tödliche Wetterextreme",
+      "image_url": "https://i0.web.de/image/382/43088382,pd=3,f=responsive169-w450/ecuador-el-nino.jpg"
+    },
+    {
+      "title": "WMO: El Niño steht kurz vor seinem Höhepunkt",
+      "url": "https://web.de/magazine/wissen/klima/wmo-el-nino-kurz-hoehepunkt-43078636",
+      "topic": "Auch Auswirkungen auf Europa",
+      "image_url": "https://i0.web.de/image/638/43078638,pd=1,f=responsive169-w450/el-nino-steuert-hoehepunkt.jpg"
+    },
+    {
+      "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland",
+      "url": "https://web.de/magazine/wissen/psychologie/beliebteste-vornamen-jahr-2026-43094628",
+      "topic": "Zwei Aufsteiger-Namen",
+      "image_url": "https://i0.web.de/image/968/43094968,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Neue Studie räumt mit verbreiteter Annahme über Neujahrsvorsätze auf",
+      "url": "https://web.de/magazine/wissen/psychologie/studie-raeumt-verbreiteter-annahme-neujahrsvorsaetze-43099096",
+      "topic": "Wie lange halten sie?",
+      "image_url": "https://i0.web.de/image/208/43099208,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Was Menschen weltweit im Leben am wichtigsten ist",
+      "url": "https://web.de/magazine/wissen/psychologie/menschen-weltweit-leben-wichtigsten-43099996",
+      "topic": "Wertestudie",
+      "image_url": "https://i0.web.de/image/128/43100128,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Raunächte: Zwischen Trend und Tradition",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
+      "topic": "Video Geheimnisvolle Zeit",
+      "image_url": "https://i0.web.de/image/370/43100370,pd=1,f=responsive169-w450/vorproduktion-raunaechte-trend-tradition.jpg"
+    },
+    {
+      "title": "Weltbevölkerung wächst auf 8,34 Milliarden Menschen",
+      "url": "https://web.de/magazine/wissen/psychologie/weltbevoelkerung-waechst-834-milliarden-menschen-43099444",
+      "topic": "Wo die meisten leben",
+      "image_url": "https://i0.web.de/image/624/43099624,pd=2,f=responsive169-w450.jpg"
+    }
+  ]
+}

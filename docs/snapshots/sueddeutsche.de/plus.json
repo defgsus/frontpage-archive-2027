@@ -1,0 +1,559 @@
+{
+  "timestamp": "2026-12-31T11:58:40+00:00",
+  "url": "https://plus.sueddeutsche.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://wni4spsbqo.kameleoon.eu/engine.js",
+      "id": "kameleoonScript",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/szhp-pages/szde-pages/js/department-page-B_GWtdqn.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/js/header-vendors-bb95a201454bcfb10f84.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/js/header-full-6f750a07faf7db53f134.mjs",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "NSDAP-Mitgliederkartei:„Alle haben ein verbrecherisches Regime legitimiert“",
+      "teaser": "Opportunisten, überzeugte Nazis, spezielle Umstände – mit Hitlers Parteigenossen kennt sich der Forscher Jürgen W. Falter aus. Unwissentlich sei niemand eingetreten, sagt er. Ein Fall gibt ihm allerdings Rätsel auf.",
+      "url": "https://www.sueddeutsche.de/politik/nsdap-mitgliederkartei-nationalsozialismus-familie-falter-interview-li.3499186",
+      "image_url": "https://www.sueddeutsche.de/2026/06/23/c9dbd5d5-63db-4524-b9c2-880ac38866f1.jpg?rect=8,0,2441,1373&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "Umwelt:Der immergrüne Albtraum äthiopischer Bauern",
+      "teaser": "Ende der Siebzigerjahre brachten Entwicklungshelfer den Neltuma juliflora nach Äthiopien. Er sollte das Land vor der Wüste retten. Der Baum ist widerstandsfähig, anspruchslos. Und so anpassungsfähig, dass er zum immergrünen Albtraum der Bauern wurde.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/afrika-aethiopien-invasive-arten-entwicklungshilfe-umwelt-e064611/",
+      "image_url": "https://www.sueddeutsche.de/2026/07/09/6df1ad24-9c46-47bb-9b30-35ca8060ea8a.jpg?rect=0,375,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Hitze:Wir brauchen Städte, die kühlen",
+      "teaser": "Deutschland wird zum Hotspot und benötigt gegen zunehmende Hitzewellen viel mehr Klimaanlagen. Stimmt das? Nein. Eine Lösung sind klügere Häuser und Hitzemanagement im öffentlichen Raum.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/kultur/hitze-klimawandel-klimaanlagen-architektur-folgen-e621116/",
+      "image_url": "https://www.sueddeutsche.de/2026/07/12/3a063a5d-16fd-4747-90e2-cd4e68fb01f9.jpg?rect=0,170,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ MagazinEmotionale Verfügbarkeit:Wenn er der Richtige ist – warum fühlt es sich so falsch an?",
+      "teaser": "Unsere Autorin datete monatelang einen Mann, der es ernst meinte, aber ihr nie genug geben konnte. Dabei verlor sie sich selbst. Warum »Er meint es gut« kein Grund zum Bleiben ist – und wie man erkennt, wann es Zeit ist zu gehen.",
+      "url": "https://www.sueddeutsche.de/magazin/liebe-und-partnerschaft/dating-li.3512819",
+      "image_url": "https://www.sueddeutsche.de/2026/07/09/e8a5e1d4-be02-43da-8ff7-8261008dec86.jpg?rect=0,191,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusPodcast:Der verfluchte Kessel",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/bayern/goldkessel-chiemsee-kelten-nazi-beute-podcast-e996798/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/6a5a1c01-0719-4a64-b065-4b3f24c0514a.jpg?rect=456,0,2736,2052&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusPodcast:Wo ist Honeckers Asche?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/erich-honecker-asche-ddr-podcast-e961576/",
+      "image_url": "https://www.sueddeutsche.de/2026/11/09/ed039c37-a389-4bf2-b1d3-54ecfb61a6a7.png?rect=240,0,1440,1080&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusPodcast:Weidelland - Die AfD und ihr Weg zur Macht",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/weidelland-afd-alice-weidel-podcast-e385693/",
+      "image_url": "https://www.sueddeutsche.de/2026/09/03/0082d07b-657a-4064-ab59-3b95d46c58ee.jpg?rect=456,0,2736,2052&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusSüddeutsche Zeitung und Auf Ex Productions:Der Zug - Wie starb Hannes?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/podcast-der-zug-hannes-schindler-mord-auf-ex-leonie-bartsch-linn-schuetze-e887969/",
+      "image_url": "https://www.sueddeutsche.de/2026/07/19/b4cee5ca-9ef8-463a-875b-5f0c56862f4f.jpg?rect=320,0,1920,1440&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusSZ MagazinPodcast zum ersten Todestag:Eine Frau namens Naddel",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/magazin/nadja-abd-el-farrag-naddel-bohlen-podcast-e207245/",
+      "image_url": "https://www.sueddeutsche.de/2026/05/07/647b2a9d-5852-4bb4-bc93-13bf7c44644b.jpg?rect=456,0,2736,2052&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusPodcast:Am Abgrund - Staffel 2",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/kriminalfaelle-podcast-gerichtsprozesse-justiz-am-abgrund-e522163/",
+      "image_url": "https://www.sueddeutsche.de/2026/04/02/f019437e-8392-4fc5-854f-0ea0e5ef756d.jpg?rect=320,0,1920,1440&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusPodcast:Aschau – Ein Dorf sucht einen Mörder",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/podcast-eiskeller-fall-aschau-hanna-woerndl-e748926/",
+      "image_url": "https://www.sueddeutsche.de/2026/03/05/17662247-5879-4204-94a1-e6949ad5e123.jpg?rect=320,0,1920,1440&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusExklusivPodcast der Süddeutschen Zeitung und Auf Ex Productions:Die Jägerin – Staffel 2",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/jaegerin-staffel-2-fortsetzung-mord-auf-ex-bartsch-schuetze-e577412/",
+      "image_url": "https://www.sueddeutsche.de/2025/12/17/941ab44a-8ed2-4acb-a963-aafb11b401cd.jpg?rect=320,0,1920,1440&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusEine Podcast-Serie der Süddeutschen Zeitung:Greta - Die Geschichte einer Eskalation",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/greta-thunberg-fridays-for-future-gaza-israel-podcast-klimaaktivistin-e295746/",
+      "image_url": "https://www.sueddeutsche.de/2025/10/23/d64d12b0-8822-4712-b72f-99cd05a06a3d.jpg?rect=456,0,2736,2052&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusInterview-Podcast:Alles Liebe",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/magazin/podcast-interview-alles-liebe-e075693/",
+      "image_url": "https://www.sueddeutsche.de/2025/10/01/0e6de08d-a006-4e4b-ba2a-ceea8f0acf90.jpg?rect=320,0,1920,1440&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusDer Kampf um den seltensten Vogel der Welt:Der Papageienkönig",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/podcast-spix-ara-papageienkoenig-martin-guth-artenschutz-e688038/",
+      "image_url": "https://www.sueddeutsche.de/2025/05/28/f78fc414-762b-4f6e-a2c6-e917576f316c.png?rect=456,0,2736,2052&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusInterviewpodcast mit Ronen Steinke:Ist das gerecht?",
+      "url": "https://www.sueddeutsche.de/thema/Ist_das_gerecht%3F",
+      "image_url": "https://www.sueddeutsche.de/2025/05/21/62cbd234-f61c-49b2-af6c-761a110d6199.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusÜber die Fragen unserer Zeit:In aller Ruhe",
+      "url": "https://www.sueddeutsche.de/thema/In_aller_Ruhe",
+      "image_url": "https://www.sueddeutsche.de/2025/05/16/5975ec79-c538-4604-92bc-2ea592e31dca.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusZwei Korrespondenten beidseits des Atlantiks:Deutsch-Amerikanische Freundschaft",
+      "url": "https://www.sueddeutsche.de/thema/Deutsch-Amerikanische_Freundschaft",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/a28bfb7b-8656-409b-9321-5334e186e0c2.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusAuf der Suche nach einer geheimen Liebe:Die Kiste",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/verbotene-liebesbeziehung-alte-kiste-nazi-deutschland-china-podcast-e264211/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/48f87fb9-2c4f-46e7-93b1-1aab40aa382f.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusDie wirklich wahre Geschichte des größten Lügners von Amerika:Old Man Trump",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/podcast-donald-trump-luegner-amerika-wahrheit-us-wahl-2024-e958028/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/ed8a8608-32d7-451f-b9ee-dafb52372934.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusExklusivPodcast:Die Jagd nach der schnellsten Frau der Welt",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/sport/podcast-weltrekord-florence-griffith-joyner-100-meter-olympia-leichtathletik-flojo-e984143/",
+      "image_url": "https://www.sueddeutsche.de/2024/07/18/6dba6429-c4c2-41cc-ab8c-51ae89c96543.png?rect=456,0,2736,2052&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusDas System Rammstein und der Machtmissbrauch in der Musik:Feuerzone",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/kultur/podcast-rammstein-feuerzone-lindemann-e820426",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/29f13f5b-a30d-4763-9b54-e31453703b04.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusSZ MagazinDer Exorzist aus dem Internet:Dämon",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/magazin/podcast-daemon-exorzist-e871010/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/4b8004d1-8b71-40e0-8266-1418aa985cb6.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusExklusivSein Kampf um die Macht:Söders Endspiel",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/podcast-soeder-wahlkampf-kanzler-bayern-landtagswahl-e234790/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/e614d189-0f71-4bfe-9708-6ccff7f31e45.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusDie neue Lust am Untergang:German Angst",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/german-angst-podcast-e989005/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/d48f3133-8e75-42b2-9601-1a60370c975f.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusMeine Suche nach einem Phantom:Wer ist Joni?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/podcast-missbrauch-kriminalitaet-internet-e315467/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/ad18140b-96bf-4a50-9822-7aaf264fa208.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusAuf- und Abstieg von Alice Schwarzer:Who the f*** is Alice?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/alice-schwarzer-podcast-feminismus-e267062/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/76d2fc74-5053-49ba-ae88-233e57015118.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusEin unglaublicher Fall:Die Mafiaprinzessin",
+      "url": "https://projekte.sueddeutsche.de/artikel/medien/die-mafiaprinzessin-ein-podcast-des-sz-magazins-e745821/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/3e2e028b-bbdc-4e24-bcad-cfe95ad00218.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusEinbruch ins Grüne Gewölbe:Die Kunst zu stehlen",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/podcast-gruenes-gewoelbe-true-crime-e159845/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/50b6d544-a2ce-4b25-a38c-74b062d99af3.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusSexualisierte Gewalt an Kindern:Vor aller Augen",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/vor-aller-augen-podcast-serie-ueber-sexuelle-gewalt-an-kindern-e000844/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/b85cac5b-bcf0-4cc7-b002-bebb2eff4aa9.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusDie Löwen, die Arena und das Geld:Inside 1860",
+      "url": "https://projekte.sueddeutsche.de/artikel/medien/inside-1860-ein-podcast-ueber-den-tsv-1860-muenchen-e426953/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/470e03e5-fe53-4e57-abd4-dc584bdf698d.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusMein Leben nach dem Amoklauf von Erfurt:71 Schüsse",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/kultur/71-schuesse-mein-leben-nach-dem-amoklauf-von-erfurt-ein-podcast-e242927/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/35395d4b-ca2e-46f3-8ed0-4fa3e1a0e5cb.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusDie Ibiza-Affäre in Österreich:Going to Ibiza",
+      "url": "https://projekte.sueddeutsche.de/artikel/medien/artikel-e370761/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/d8b3cf06-36d2-4eb5-9212-b6a33e1dcef0.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusNSU und rechter Terror:Deutsche Abgründe",
+      "url": "https://projekte.sueddeutsche.de/artikel/medien/nsu-prozess-deutsche-abgruende-podcast-serie-der-sz-e669669/",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/da5a17a4-e5be-4b19-8d2a-436952bbd289.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "Wordle:Fünf Buchstaben, sechs Versuche – finden Sie das Wort?",
+      "url": "https://www.sueddeutsche.de/raetsel/aktuell/wordle",
+      "image_url": "https://www.sueddeutsche.de/2025/12/01/22c61208-59be-4a13-9042-f274578e99a4.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusKestli:Clever aufräumen – bringen Sie alle Steine unter?",
+      "url": "https://www.sueddeutsche.de/raetsel/kestli",
+      "image_url": "https://www.sueddeutsche.de/2026/08/11/0cab7283-a247-4483-a6c3-bb95f4bbd771.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusKreuzworträtsel:15 mal 15 - füllt Ihr Wissen alle Felder?",
+      "url": "https://www.sueddeutsche.de/raetsel/kreuzwortraetsel/",
+      "image_url": "https://www.sueddeutsche.de/2024/03/18/c2ba0d6b-b70e-4674-9ac5-b474e484824a.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusStr8ts:Bauen Sie Zahlenstraßen – kreuz und quer",
+      "url": "https://www.sueddeutsche.de/raetsel/aktuell/str8ts/",
+      "image_url": "https://www.sueddeutsche.de/2025/04/11/75a4b485-76c2-4e57-8e26-254aaa3171d4.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusDas Kreuz mit den Worten:Das Kult-Rätsel aus dem SZ-Magazin",
+      "url": "https://www.sueddeutsche.de/raetsel/aktuell/das-kreuz-mit-den-worten",
+      "image_url": "https://www.sueddeutsche.de/2026/07/09/bf23d084-652a-4173-8ea4-04a55cce51dd.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "Aktuelles Sudoku:1 bis 9 – bekommen Sie’s auf die Reihe?",
+      "url": "https://www.sueddeutsche.de/raetsel/aktuell/sudoku",
+      "image_url": "https://www.sueddeutsche.de/2025/12/01/c31ccf96-fe85-4b66-9834-413af080d9eb.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusBuchstabenring:Bilden Sie Wörter – je weniger, desto besser",
+      "url": "https://www.sueddeutsche.de/raetsel/buchstabenring/",
+      "image_url": "https://www.sueddeutsche.de/2024/03/18/53356549-9d8e-4c7a-a2e3-8d53c738d1fc.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusFutoshiki:Füllen Sie das Quadrat – so, dass alles passt",
+      "url": "https://www.sueddeutsche.de/raetsel/futoshiki/",
+      "image_url": "https://www.sueddeutsche.de/2024/03/18/42756151-dcb3-4eb0-bf1d-6b0c8f1d1e97.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusSchach:Sie sind am Zug – mit Tipps vom Großmeister",
+      "url": "https://www.sueddeutsche.de/raetsel/aktuell/schach/",
+      "image_url": "https://www.sueddeutsche.de/2024/03/18/ff819e61-ef13-46ce-b5e6-7fd5351b6a4d.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "SZ PlusQuartett:Vier Bilder, eine Gemeinsamkeit – welche?",
+      "url": "https://www.sueddeutsche.de/raetsel/quartett/",
+      "image_url": "https://www.sueddeutsche.de/2024/03/18/9bf7b4f6-c393-4613-867d-7aaac7e1de20.png?rect=0,0,832,624&width=217&fm=png&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:Why Did Trump Strike Cuba Now?",
+      "teaser": "The stated rationale for the operation doesn’t make much sense.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/why-did-trump-strike-cuba-now-e446543/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/99839a9e-129f-49f4-b2ec-60ddadc141bc.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticNational Security:The Russia-Size Hole in Trump’s Cuba Strategy",
+      "teaser": "Donald Trump is painting Cuba as a dangerous proxy of foreign powers, including Russia—while avoiding countering the source of that danger.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/the-russia-size-hole-in-trump-s-cuba-strategy-e870863/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/babf8712-475e-4f5d-9358-e6dbd33d912e.jpg?rect=361,0,3277,2458&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+      "teaser": "The president’s actions illuminate a disturbing set of truths.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/trump-s-attack-on-cuba-proves-that-he-s-no-jack-kennedy-e111937/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/e979d512-5a75-43a6-a19c-d9f66716ced1.jpg?rect=20,0,2957,2218&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+      "teaser": "Prepare to supervise your own AI doppelgänger.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/workers-aren-t-ready-for-what-s-about-to-happen-to-their-jobs-e068595/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/e6586545-fd12-463b-9965-6f7b143a8ae2.jpg?rect=282,0,3434,2576&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:The Island That Beckons to Cranks and Scientists Alike",
+      "teaser": "What I learned at the end of the world",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/the-island-that-beckons-to-cranks-and-scientists-alike-e162903/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/96e9bdd3-a1f1-47ec-9273-7c07dfe5450d.jpg?rect=0,0,3000,2250&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Neujahrsvorsatz:Wie man die Welt rettet",
+      "teaser": "Das Jahr 2027 ließe sich leicht mit Doomscrolling verbringen. Das Ende der Menschheit verhindert man so aber nicht. Deshalb: Zehn Regeln, wie sich alles wieder zum Guten wenden lässt. Garantiert.",
+      "url": "https://www.sueddeutsche.de/kultur/estis-weltuntergang-neujahrsvorsatz-klimawandel-ki-katastrophe-li.3603262",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/982b4681-729b-4749-8f7f-9453dc5a18db.jpg?rect=271,0,3001,2251&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungJahreswechsel:Beim Joggen und beim Regieren: Die Ziele sollten realistisch sein",
+      "teaser": "Wer Dinge ankündigt oder verspricht, sollte sie idealerweise auch einhalten können – und Erwartungen nicht nur an andere stellen. Womit man bei der Neujahrsansprache des Bundeskanzlers wäre.",
+      "url": "https://www.sueddeutsche.de/meinung/friedrich-merz-neujahrsansprache-kommentar-bundesregierung-2027-li.3602631",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/97b622de-f1db-4303-999f-ecc15c5e6375.jpg?rect=150,0,3557,2668&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ MagazinAxel Hacke:In schweißige Höhen",
+      "teaser": "Einmal auf den Mount Everest! Lange war dieser Traum für unseren Kolumnisten unerreichbar, nun hat er erfahren, wie er es doch schaffen kann – und zwar ohne München zu verlassen.",
+      "url": "https://www.sueddeutsche.de/magazin/das-beste-aus-aller-welt/axel-hacke-bergsteigen-everesting-li.3598322",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/a227bfc8-210c-4a36-92d4-99a586c497c0.jpg?rect=255,35,1125,844&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ MagazinChronologie der Brandkatastrophe:Der letzte Abend in Crans-Montana",
+      "teaser": "Vor einem Jahr starben 41 Menschen durch einen Brand in einer Bar im schweizerischen Crans-Montana. Wer waren die Opfer, was waren ihre Freuden, ihre Sorgen, ihre Träume?",
+      "url": "https://www.sueddeutsche.de/magazin/leben-und-gesellschaft/crans-montana-opfer-brand-bar-silvesternacht-flashover-li.3600422",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/abef2360-a90a-4ac5-bca4-e2a9b9ca5a39.jpg?rect=228,0,1368,1026&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Nick Woltemade im Interview:„Vielleicht bin ich ein Spieler für Liebe auf den zweiten Blick“",
+      "teaser": "Ist Nick Woltemade vom Kurs abgekommen oder weiter auf dem Weg zum internationalen Topstürmer? Ein Gespräch über zwei turbulente Jahre, seinen Spielstil und einen verschossenen WM-Elfmeter, der vielleicht für etwas gut war.",
+      "url": "https://www.sueddeutsche.de/sport/woltemade-interview-juventus-newcastle-li.3600088",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/12b4cc8e-77c7-466d-ab37-d645a64658ca.jpg?rect=207,0,3293,2470&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Werkstoffhöfe in München:„Ey, das ist Holzmöbel, Container 14“",
+      "teaser": "Nach den Feiertagen schreiten viele Münchner zur Tat: Sie stoßen angehäufte Dinge schwungvoll über den Containerrand, hinein in den ewig malmenden Schlund der Konsumgesellschaft. Von der Wonne des Wertstoffhofbesuchs.",
+      "url": "https://www.sueddeutsche.de/muenchen/wertstoffhof-muenchen-ausmisten-konsum-glosse-li.3552708",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/377ade41-5241-47d8-b863-365413339a4d.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Urlaubstipps:Coolcation. Frische Ziele für 2027",
+      "teaser": "Ans Meer, über die Berge oder in Städte reisen – 15 Empfehlungen für Regionen in Europa, die auch im Sommer angenehm und nicht überlaufen sind.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/reise/urlaub-2027-sommer-europa-coolcation-reiseziele-ideen-e793056/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/b2205cf4-c39f-4df5-8f30-7994796ce779.jpg?rect=445,0,3554,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Streit um den Deutschlandtakt:München – Ingolstadt: Woran der Bahnausbau scheitern könnte",
+      "teaser": "Eigentlich sollte der Münchner Flughafen an den Fernverkehr angeschlossen werden. Doch ein Gutachten schürt Zweifel am Ausbau der Strecke. Nun macht der Freistaat Druck.",
+      "url": "https://www.sueddeutsche.de/muenchen/muenchen-ingolstadt-flughafen-deutsche-bahn-fernverkehr-li.3602875",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/6f59252e-9578-431f-81bb-583c0956bb4c.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Leverkusen:Als wäre das Haus weggesprengt worden",
+      "teaser": "In Leverkusen ist ein vierstöckiges Haus explodiert, und es ist nichts mehr übrig, kein Fassadenrest, keine Mauerteile, nur Trümmer. Zwei Menschen sind gestorben, mehrere Menschen werden noch vermisst. Den Nachbarn fällt nur ein Wort ein: „Schock“.",
+      "url": "https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/646f3f7a-64e6-4b6c-95cc-e7fc78daf700.jpg?rect=314,0,3209,2407&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Nepal:„Für die Leute ist das wie ein Friedhof“",
+      "teaser": "Vier Monate nach der Sturzflut haben die Behörden in Nepal fast 4000 Vermisste für tot erklärt. Wie geht es jenen, die sich retten konnten? Zu Besuch bei Menschen, die um ein neues Leben kämpfen.",
+      "url": "https://www.sueddeutsche.de/panorama/nepal-sturzflut-nuwakot-rasuwa-klimawandel-ueberlebende-ortsbesuch-li.3591952",
+      "image_url": "https://www.sueddeutsche.de/2026/12/18/c05990fc-1a68-42c8-97cf-d6d7ba5296e2.jpg?rect=0,0,4000,3000&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Biotechnologie:Das Comeback der Biontech-Gründer beginnt mit einem Zerwürfnis",
+      "teaser": "Uğur Şahin und Özlem Türeci wollen mit ihrer neuen Firma Arife noch einmal Großes wagen. Doch die Trennung von Biontech verläuft offenbar alles andere als harmonisch.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/oezlem-tuereci-ugur-sahin-biontech-gruendung-arife-li.3602511",
+      "image_url": "https://www.sueddeutsche.de/2022/07/08/a8e39a4b-4d7d-4a90-8cc1-45349fe05b88.jpeg?rect=77,0,1200,900&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Politischer Ausblick:Was CSU und Freie Wähler 2027 beschäftigen dürfte",
+      "teaser": "Kita-Gesetz, finanzielle Lage der Kommunen, Amtszeitbegrenzung: Auf die schwarz-orange Koalition kommen im neuen Jahr in ein paar zentralen Bereichen Arbeit und Ärger zu.",
+      "url": "https://www.sueddeutsche.de/bayern/bayern-staatsregierung-csu-freie-waehler-2027-herausforderungen-li.3598250",
+      "image_url": "https://www.sueddeutsche.de/2026/12/18/e00dd017-49d9-4c92-8d66-1686d4901502.jpg?rect=81,0,3839,2879&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kommunalpolitik:„Ich würde lieber die Kosten der Legasthenie-Therapie für einen Millionärssohn streichen“",
+      "teaser": "Bayerns Landkreis-Präsident Thomas Karmasin erklärt, warum er stattdessen den Ärmsten Zulagen wegnehmen muss, die Krise der Kommunen ein Problem für den Staat ist und er nicht enttäuscht ist vom Bundeskanzler.",
+      "url": "https://www.sueddeutsche.de/muenchen/fuerstenfeldbruck/thomas-karmasin-landrat-fuerstenfeldbruck-kommunalfinanzen-interview-li.3587446",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/9d5ba975-477e-45d3-9c7e-202cb10681b7.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Tourismus:Widerstand gegen Hotelkomplex am Walchensee wächst",
+      "teaser": "Die Gemeinde Kochel ist eigentlich aufgeschlossen gegenüber den Plänen für einen Neubau mit 128 Zimmern. Doch die Anwohner wünschen sich eine Reduzierung der Bettenzahl – und der Investor aus Dachau vertritt den Standpunkt „Entweder ganz oder gar nicht“.",
+      "url": "https://www.sueddeutsche.de/muenchen/wolfratshausen/walchensee-hotelkomplex-widerstand-li.3593107",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/8cf5824f-c58f-44bd-a511-f42a8f0abf53.png?rect=119,478,639,479&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Jahreswechsel und Krähenplage:Auguri zum Spektakel",
+      "teaser": "Im alten Rom veranstaltete man zum Jahresbeginn Vogelschauen, um einen Blick in die Zukunft zu werfen. Im Ottobrunner Vogelviertel sieht man beim Schauen nach Vögeln vor allem Krähen. Das soll sich im neuen Jahr ändern.",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-kraehenplage-vogelviertel-silvester-kolumne-kreis-und-quer-li.3600074",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/779bd1c4-cb0e-4b7f-9b65-5313003baae6.jpg?rect=202,0,3596,2697&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Gastronomie:Starnberger Kulturcafé vor unsicherer Zukunft",
+      "teaser": "Die Stadt kündigt den Pachtvertrag für das „Ganz am Ufer“. Sie wirft den Betreibern vor, sich nicht an vertragliche Vereinbarungen zu halten. Die Pächter verweisen auf Umsatzeinbußen und Saisonabhängigkeiten.",
+      "url": "https://www.sueddeutsche.de/muenchen/starnberg/starnberg-bucentaurpark-kulturcafe-ganz-am-ufer-pachtvertrag-li.3602498",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/210c9cbc-a3cc-4dad-89d5-f2495a6d454b.jpg?rect=226,0,3548,2661&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Benzinpreis:„Unterm Strich bleiben uns im Kraftstoffgeschäft wenige Cent pro Liter“",
+      "teaser": "Der Spritpreisdeckel folgt auf Rabatt und Zwölf-Uhr-Regel. Christian Amberger, Miteigentümer der Allguth-Stationen, hält ihn für einen Rohrkrepierer, der an der falschen Stelle ansetzt und freie Tankstellen viel stärker belastet als Ölmultis.",
+      "url": "https://www.sueddeutsche.de/muenchen/fuerstenfeldbruck/spritpreisdeckel-tankstellen-allguth-energiekosten-interview-li.3597293",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/8f468838-5aec-4d88-a71e-61212fa81b5d.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Streaming:Das Törtchen unter den Krimis",
+      "teaser": "Für die neue Staffel wurde die Serie „Only Murders in the Building“ nach London verlegt. Das ist schön harmlos – und macht großen Spaß.",
+      "url": "https://www.sueddeutsche.de/medien/murders-in-the-building-selena-gomez-serie-disney-steve-martin-short-li.3602428",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/f948bcab-6b1c-490d-90d3-6b94cc68af0a.jpg?rect=167,0,2667,2000&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Vierschanzentournee:Die Deutschen springen nur noch um die goldene Bockwurst",
+      "teaser": "Nach dem historisch schlechten Ergebnis von Oberstdorf stellen Athleten und Verantwortliche klar: Eine Trainerdiskussion gibt es nicht. Doch woran liegt es, dass die Deutschen momentan chancenlos sind?",
+      "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-obsterstdorf-auftakt-skispringen-krise-deutsche-trainer-kritik-li.3602893",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/58865c9d-adae-436d-ad9d-634ad421a47a.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungSki alpin:Emma Aicher hat Probleme, die sich nicht mit Kantendruck beheben lassen",
+      "teaser": "Auf keiner deutschen Wintersportlerin lastet momentan so viel Druck wie auf der jungen Skirennläuferin. Das hinterlässt Spuren, die an ihrer von vielen bewunderten Lockerheit rütteln.",
+      "url": "https://www.sueddeutsche.de/sport/emma-aicher-ausgeschieden-ski-krise-weltcup-li.3602877",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/9fd7a9f6-34f0-4b3c-8ec6-b6177760a664.jpg?rect=734,590,1884,1413&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Nahost:Wie der Irak versucht, die Milizen im Land zu entwaffnen",
+      "teaser": "Der irakische Ministerpräsident Ali al-Saidi will das Gewaltmonopol durchsetzen und kampfbereite Gruppen unter Kontrolle bringen. Doch der Nachbar Iran arbeitet dagegen an.",
+      "url": "https://www.sueddeutsche.de/politik/irak-entwaffnung-milizen-iran-teheran-kataib-hisbollah-li.3602845",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/8b617248-78a0-4d2f-8a7f-4644d2e47ba6.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Prokrastination:Psychologie des Zuspätkommens: Warum manche Menschen nie pünktlich sind",
+      "teaser": "Mal wieder saumselig die Stunden verbummelt, wichtige Termine verpasst? Silvester macht das Verrinnen der Zeit besonders deutlich. Ein Essay über Prokrastination, „Zeitblindheit“ und die Kunst, zu spät zu kommen.",
+      "url": "https://www.sueddeutsche.de/muenchen/zuspaetkommen-puenktlichkeit-silvester-psychologie-prokrastination-li.3594052",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/4221d8db-8be8-46dd-9ecd-2f4177275373.jpg?rect=0,445,4000,3000&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Journalismus:Probier's mal mit Zuversicht",
+      "teaser": "Einmal im Jahr entdecken Politik und Medien die Möglichkeit des Optimismus. Aber das Beschwören von Hoffnung klingt zunehmend mühsamer.",
+      "url": "https://www.sueddeutsche.de/medien/neujahrsansprache-merz-steinmeier-zeit-di-lorenzo-zuversicht-li.3602042",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/19c3e114-f6e0-4f79-8ee2-5248090b0247.jpg?rect=371,0,3379,2534&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Serie „The Audacity“:Hier sterben alle Ideale",
+      "teaser": "Die Silicon-Valley-Serie „The Audacity“ fängt als völlig überzeichnete Satire auf Tech-Milliardäre an, wird dann aber immer bitterer. Was sind wir noch, außer ein paar Millionen Datenpunkte?",
+      "url": "https://www.sueddeutsche.de/medien/silicon-valley-satire-drama-the-audactiy-li.3598315",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/9e1adfc1-fd5b-415c-a1d9-d217f4a57b28.jpg?rect=295,128,1678,1259&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "„Tatort“ aus Hannover:Die Sache mit der Waffe",
+      "teaser": "Im neuen „Tatort“ aus Hannover versucht Charlotte Lindholm, eine Katastrophe auf dem Schützenfest zu verhindern. Ein extrem spannender Krimi.",
+      "url": "https://www.sueddeutsche.de/medien/tatort-hannover-schuetzenfest-charlotte-lindholm-ard-li.3583024",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/6131202c-a7f5-4674-82b1-2883fa7920a5.jpg?rect=572,0,3428,2571&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Streit um Gedenkstätte:Wie gedenkt man so vieler toter Jugendlicher?",
+      "teaser": "Hier starben 41 Menschen, viele von ihnen noch fast Kinder. Vor einem Jahr brannte in der Neujahrsnacht die Bar „Le Constellation“ in Crans-Montana. Und nun? Soll eine Gedenkstätte entstehen. Doch nicht alle möchten das.",
+      "url": "https://www.sueddeutsche.de/panorama/crans-montana-brand-gedenkstaette-schweiz-2026-li.3591000",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/77f0ecbe-43d3-4455-983c-73d74f9caa1d.jpg?rect=223,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Glosse:Das Streiflicht",
+      "teaser": "Bevor uns zum Jahreswechsel das Gewicht der Welt zu sehr drückt, sollten wir schauen, wie man in Nürtingen das Schwere leicht macht.",
+      "url": "https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3602863",
+      "image_url": "https://www.sueddeutsche.de/2026/11/20/0f88dc5a-6dc6-49f0-add7-63f11cff9556.png?rect=0,375,3000,2250&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Deutsche Bahn:„Der Arschloch-Faktor in der 1. Klasse ist gewaltig“",
+      "teaser": "Matthias Brandt und die Bahn verbindet eine epische Beziehung: Inzwischen wählt der Schauspieler Auftritte im Land danach aus, wo die Bahn gerade (nicht) baut. Zeit für ein Gespräch über das Jahr auf den Schienen.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/kultur/matthias-brandt-deutsche-bahn-interview-schauspieler-verspaetungen-e020747/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/0262e5ff-5bbb-4af1-9e0e-6f46e7df5411.jpg?rect=127,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungUSA:Donald Trump hat sein Land im Namen der Stärke geschwächt",
+      "teaser": "Das Jahr endet, wie es begann – mit einem Bruch des Völkerrechts und Bomben. Aber mit dem neuen Kongress in Washington besteht die leise Hoffnung, dass 2027 passiert, was schon mal geschah: Ein Präsident musste zurücktreten.",
+      "url": "https://www.sueddeutsche.de/meinung/usa-trump-kuba-voelkerrecht-kommentar-li.3596652",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/40c1ac81-0de1-442b-8573-e23939fd5a27.jpg?rect=268,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Ideengeschichte:Ein konservativer Optimist",
+      "teaser": "Hermann Lübbe ist der Last Man Standing der skeptischen Generation der deutschen Philosophie. Heute feiert er seinen 100. Geburtstag. Sein nervenstarker Liberalismus verdient es, wiederentdeckt zu werden.",
+      "url": "https://www.sueddeutsche.de/kultur/hermann-luebbe-100-geburtstag-philosoph-li.3602202",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/6b6225db-48db-4e7c-ab3e-ff2538ea1433.jpg?rect=0,0,2876,2157&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Meinung2027:Es wird knallen!",
+      "teaser": "Ulrich Siegmund setzt in seinen ersten 100 Tagen Versprechen aus 1000 Jahren um. Der Sommer wird bei 41 Grad superschön. Und Markus der Bescheidene übernimmt die Kanzlerschaft. Ein rückblickender Jahresvorausblick.",
+      "url": "https://www.sueddeutsche.de/meinung/2027-jahresvorschau-satire-siegmund-soeder-merz-kolumne-li.3600349",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/de824004-71de-4a09-aadc-a9fee1f1ba5f.jpg?rect=225,0,3549,2662&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Literatur:Kassensturz der Trauer",
+      "teaser": "Elfriede Jelinek veröffentlicht auf ihrer Homepage mit „Achtung, Abfahrt!“ ein Requiem zum Tod ihres Mannes: intim, weltumspannend, bewegend. Es soll, sagt die Dichterin, ihr letzter literarischer Text gewesen sein.",
+      "url": "https://www.sueddeutsche.de/kultur/elfriede-jelinek-letzter-text-achtung-abfahrt-homepage-li.3601879",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/90f022a3-8c99-40ca-bfcb-011c7565e8b8.jpg?rect=0,449,3000,2250&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kunst:Das Bodybildungsbürgertum",
+      "teaser": "Zentraler Gegenstand des Ausstellungsjahres 2026 war der menschliche Körper. Er performte, machte Gymnastik oder stand sich die Beine in den Bauch. Ein letztes Aufbäumen des Humanismus?",
+      "url": "https://www.sueddeutsche.de/kultur/kunst-museen-fitness-biennale-venedig-li.3590920",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/9f82c05e-e4c3-476c-8ee4-bf4d39787697.jpg?rect=351,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Chow-Chow im Vatikan:Der Hund Gottes",
+      "teaser": "Bei Papst Leo XIV. wohnt neuerdings ein flauschiger Welpe namens Max. Er wird mit einem Patchwork-Modell umsorgt und darf im Vatikan wohnen, obwohl Haustiere dort eigentlich verboten sind. Warum das Hoffnung spendet.",
+      "url": "https://www.sueddeutsche.de/kultur/papst-leo-haustier-der-hund-gottes-max-chow-chow-li.3602878",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/b504136f-931e-4d07-b2f3-8714a7c263b0.jpg?rect=0,0,4000,3000&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Sportpolitik:Das Jahr, in dem Gianni Infantino beinahe den Fußball zerstörte",
+      "teaser": "Der Fifa-Präsident verantwortete 2026 zahlreiche Skandale – dennoch könnte er 2027 wiedergewählt werden. Aber selbst wenn: In den USA hat Infantino im neuen Jahr ein massives Problem.",
+      "url": "https://www.sueddeutsche.de/sport/fifa-infantino-trump-korruption-affaeren-wiederwahl-ermittlungen-li.3600059",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/4ce2a50b-f705-4b15-bebf-d28ed185af7c.jpg?rect=101,0,3297,2473&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Reden wir über Geld:„Ich muss so malen, auch wenn keiner meine Arbeiten kaufen würde“",
+      "teaser": "Der Leipziger Maler Michael Triegel über seinen altmeisterlichen Stil, die Mechanismen des Kunstmarkts und darüber, warum er gerne das Porträt von Angela Merkel für das Bundeskanzleramt gemalt hätte.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010",
+      "image_url": "https://www.sueddeutsche.de/2026/12/14/abb672ba-55d0-462f-8506-936285308c3b.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Konsum:Schokolade im Supermarkt kostet mehr – doch die Kakaobauern verdienen weniger",
+      "teaser": "Um 57 Prozent hat die Elfenbeinküste den staatlich garantierten Erzeugerpreis für Kakao gesenkt. So bleibt bei den Bauern noch weniger hängen als bisher schon. Sind Fairtrade-Vereinbarungen eine Lösung?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/schokolade-preis-kakao-elfenbeinkueste-ghana-fairtrade-li.3599520",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/5d55c480-b89b-4195-a45d-973c7f996e21.jpg?rect=214,0,3403,2552&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Resozialisierung:Wie gelingt ein neues Leben nach dem Gefängnis?",
+      "teaser": "Nach zwei Haftstrafen wegen Diebstahls will Veronika Fischer ihr Leben ändern. Doch die Rückfallquote ist hoch – schafft sie den Neuanfang? Eine Begleitung.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/bayern/justiz-haft-resozialisierung-veronika-fischer-neuanfang-e392272/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/41dc78ca-c2b7-4aa2-ba31-031d52540a72.jpg?rect=424,0,3548,2661&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Pflegereform:Mama, morgen nicht so fit sein bitte",
+      "teaser": "Seit klar ist, dass es bei den Pflegegraden ab 2027 strenger zugeht, werden die Medizinischen Dienste überrannt mit Anfragen. Unterwegs mit einem Gutachter, der oft nur eine Stunde hat, um zu entscheiden: Wer kriegt Hilfe und wer geht leer aus?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/pflegegrad-pflegestufe-pflegereform-medizinischer-dienst-e365298/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/96e25636-ba45-45f4-bb30-be366abff405.jpg?rect=107,0,2236,1677&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Regionale Lebenserwartung:Warum Männer in Bayern länger leben als in Sachsen-Anhalt",
+      "teaser": "Die Lebenserwartung der Deutschen steigt weiter an, unterscheidet sich aber regional. Zwischen Sachsen-Anhalt und Bayern liegen für Männer mehr als drei Jahre. Warum ist das so? Eine Spurensuche.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/lebenserwartung-deutschland-bayern-sachsen-anhalt-regionale-unterschiede-e656567/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/68ec48e7-417b-4680-a9ae-2f1f5b57545e.png?rect=260,0,1558,1169&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Psychologie:Ohne Mühe wird es fad",
+      "teaser": "Gute Vorsätze scheitern oft daran, dass sie anstrengend sind. Dabei würden viele Menschen gerade aus Strapazen etwas Wichtiges schöpfen.",
+      "url": "https://www.sueddeutsche.de/wissen/psychologie-gute-vorsaetze-anstrengung-sinn-gewissenhaftigkeit-li.3602457",
+      "image_url": "https://www.sueddeutsche.de/2026/04/28/ff7fd099-22f1-40aa-9512-a1f5f03af5b8.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Energie:Was nach dem Tankrabatt kommt - und warum Strom 2027 billiger wird",
+      "teaser": "Mit dem Jahreswechsel gibt es nicht nur neue Regeln beim Sprit. Auf die Bürger kommen etliche Änderungen bei den Energiepreisen zu.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/tankrabatt-spritpreisdeckel-stromsteuer-autofahrer-li.3599506",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/3c81c795-570c-4118-ba45-011c133652e2.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Geldanlage:Drei Lehren aus 2026 für Privatanleger",
+      "teaser": "Wer in diesem Jahr häufig ins Depot geschaut hat, konnte leicht nervös werden: Von Rekorden bis zu heftigen Kursstürzen war alles dabei. Doch daraus kann man einiges lernen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/anleger-2026-rueckblick-lehren-tipps-li.3590996",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/e7bc0b92-f384-4e8f-947d-560b7a339864.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungArbeitswelt:Das Home-Office stirbt auch 2027 nicht aus",
+      "teaser": "Mercedes verordnet der Belegschaft vier Präsenztage pro Woche, auch andere Konzerne verschärfen ihre Regeln. Klingt nach einer harten Kehrtwende – dahinter steckt aber oft ein anderes Kalkül.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/home-office-mercedes-kommentar-arbeitswelt-praesenzpflicht-li.3599531",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/59f6ed18-9a67-4d8c-b2f6-cb3f34c48d08.jpg?rect=545,0,2911,2183&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Geschützte Herkunftsbezeichnungen:California-Camembert und Idaho-Brie: Trumps „Käsekrieg“ gegen Frankreich",
+      "teaser": "Frankreichs Bauern gehen auf die Barrikaden wegen eines neuen US-Gesetzes. Agrarprodukte können unter Herkunftsbezeichnungen verkauft werden, die in der EU geschützt sind. Gibt es bald Camembert oder Brie „made in the USA“?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/kaesekrieg-usa-frankreich-li.3602378",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/df4c4847-9901-42eb-8367-4814b3b28aa5.jpg?rect=222,0,3552,2664&width=240&fm=jpeg&q=60"
+    }
+  ]
+}

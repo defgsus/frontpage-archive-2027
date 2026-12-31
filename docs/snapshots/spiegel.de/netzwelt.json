@@ -1,0 +1,170 @@
+{
+  "timestamp": "2026-12-31T11:59:01+00:00",
+  "url": "https://www.spiegel.de/netzwelt/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/commons.b46ee0b518e9455776d6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/header.47598338c903eef5658a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.spiegel.de/c3650cdf-216a-4ba2-80b0-9d6c540b105e58d2670b-ea0f-484e-b88c-0e2c1499ec9bd71e4b42-8570-44e3-89b6-845326fa43b6",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/vendors.40170a23403dfb7c11c2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/index.fd65b685f816e871881c.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Sorge um Internetsicherheit NSA teilt mit, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
+      "teaser": "Anfang des Monats rief die NSA dazu auf, zeitnah auf sogenannte Post-Quanten-Verschlüsselung umzusteigen. Jetzt liefert der US-Geheimdienst mehr Details dazu, welche Verfahren als nicht mehr sicher genug gelten.",
+      "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/919185a4-0e92-4700-bd2d-c76fab6716d8_w488_r1.5_fpx43.49_fpy50.jpg",
+      "image_title": "NSA teilt mit, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind - Mark Felix / AFP"
+    },
+    {
+      "title": "KI-Boom Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
+      "teaser": "Es soll einen Streit um »verunreinigte Daten« gegeben haben, nun preist Elon Musk das Verhältnis zu Konkurrent Anthropic wieder. Sogar einen langfristigen Deal soll es geben.",
+      "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db",
+      "image_title": "Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt - Alain Jocard / AFP"
+    },
+    {
+      "title": "Nach Pleite eines Start-ups Wie Hacker einem E-Scooter neues Leben einhauchten",
+      "teaser": "Eigentlich waren die Scooter einer Berliner Firma nach dem Konkurs dazu verdammt, am Straßenrand zu verrosten. Doch dann schlossen sich Hacker zu einer Rettungsaktion zusammen. Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616",
+      "image_title": "Wie Hacker einem E-Scooter neues Leben einhauchten - Michelle Jekel / DER SPIEGEL",
+      "author": "Torsten Kleinz"
+    },
+    {
+      "title": "Meta, Google, Anthropic »Menschen sind so dämlich« – mit diesen KI-Aufregern endet das Jahr 2026",
+      "teaser": "Metas KI-Chef Alexandr Wang bezeichnet Menschen als »Vollidioten«, Google wird wichtiger Code gestohlen, und Anthropic muss sich für Schnüffelei verantworten. Das KI-Jahr endet wild, und es heißt: 2027 wird noch krasser. Von Markus Böhm",
+      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d",
+      "image_title": "»Menschen sind so dämlich« – mit diesen KI-Aufregern endet das Jahr 2026 - Jeff Chiu / AP",
+      "author": "Markus Böhm"
+    },
+    {
+      "title": "Defacementattacken auf Staatswebsites Frankreich laut Premierminister von beispielloser Welle von Cyberangriffen betroffen",
+      "teaser": "Nächtliche Hackerangriffe haben die Internetseite der französischen Nationalversammlung lahmgelegt, über Stunden war sie nicht erreichbar. Premierminister Sébastien Lecornu warnt vor einer neuen Dimension der Bedrohung.",
+      "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee",
+      "image_title": "Frankreich laut Premierminister von beispielloser Welle von Cyberangriffen betroffen - Lou Benoist / AFP / dpa"
+    },
+    {
+      "title": "Sicherheitsbedenken bei digitaler Brieftasche d-you Die App sollte Deutschlands Digitaldurchbruch sein – jetzt können Sie damit nicht mal ein Konto eröffnen",
+      "teaser": "Das Digitalministerium will am Samstag die amtliche digitale Brieftasche d-you starten. Anders als geplant lässt sich damit jedoch kein Konto eröffnen, offensichtlich wegen Sicherheitsbedenken. Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c",
+      "image_title": "Die App sollte Deutschlands Digitaldurchbruch sein – jetzt können Sie damit nicht mal ein Konto eröffnen - Bernd von Jutrczenka / dpa / picture alliance",
+      "author": "Torsten Kleinz"
+    },
+    {
+      "title": "Gemini 4 Hacker stiehlt Code von Google-KI-Modellen",
+      "teaser": "Ein Angreifer ist in eine Testumgebung von Google eingedrungen und hat Kopien des Codes der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon erbeutet. Wie schwer der Schaden ist, bleibt unklar. US-Behörden ermitteln.",
+      "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493",
+      "image_title": "Hacker stiehlt Code von Google-KI-Modellen - Rapeepong Puttakumwong / Moment / Getty Images"
+    },
+    {
+      "title": "Geheimdienst-Analyse Nordkorea hackt so erfolgreich wie nie",
+      "teaser": "Das Regime in Pjöngjang soll in diesem Jahr virtuelle Vermögenswerte in Höhe von 6,5 Milliarden Euro gestohlen haben. Der Angriff auf die Kryptobörse Binance brachte dabei Rekordsummen ein.",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea",
+      "image_title": "Nordkorea hackt so erfolgreich wie nie - KCNA / REUTERS"
+    },
+    {
+      "title": "Jetzt durchziehen, entspannt in 2027 starten Zehn Last-Minute-Erledigungen rund ums Handy und Internet",
+      "teaser": "Fotos sichern, auf dem Smartphone ausmisten, Newsletter um- oder abbestellen: Zehn Anregungen aus dem Netzwelt-Ressort, was Sie in Sachen Technik zum Jahresende schnell noch erledigen könnten. Von Markus Böhm",
+      "url": "https://www.spiegel.de/netzwelt/web/silvester-zehn-last-minute-erledigungen-rund-ums-handy-und-internet-a-6825b641-6245-4f1a-aab7-a15d4c32533e",
+      "image_title": "Zehn Last-Minute-Erledigungen rund ums Handy und Internet - Anna Efetova / Moment / Getty Images",
+      "author": "Markus Böhm"
+    },
+    {
+      "title": "Techfrust in der Arbeitswelt Wenn der KI-Agent mal eben beinahe den Lagerbestand löscht",
+      "teaser": "Künstliche Intelligenz soll die Wirtschaft revolutionieren. Doch in den Unternehmen breitet sich Enttäuschung aus. Die neue Technologie hält oft nicht, was sie verspricht. Manchmal macht sie alles nur noch schlimmer. Von Angela Gruber",
+      "url": "https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3",
+      "image_title": "Wenn der KI-Agent mal eben beinahe den Lagerbestand löscht - Isa Rus / DER SPIEGEL",
+      "author": "Angela Gruber"
+    },
+    {
+      "title": "Internethandel Amazon schmeißt Fake-Rezensenten raus",
+      "teaser": "Rezensionen im Internet sind essenziell für das Vertrauen zwischen Unternehmen und ihren Kunden. Doch fingierte Beurteilungen lassen diese Basis bröckeln. Amazon versucht gegenzusteuern – und kann jetzt Erfolge vermelden.",
+      "url": "https://www.spiegel.de/netzwelt/amazon-schmeisst-fake-rezensenten-raus-a-2a8897f1-3e35-4311-ada0-eef83638841e",
+      "image_title": "Amazon schmeißt Fake-Rezensenten raus - Jan Woitas / dpa"
+    },
+    {
+      "title": "Hacker kritisieren amtliche Wallet Wie der neue App-Ausweis d-you Geldwäschern Tür und Tor öffnet",
+      "teaser": "Die staatliche Wallet d-you soll Anfang Januar starten. Wenige Tage zuvor wird auf dem Jahrestreffen des Chaos Computer Clubs gezeigt, wie einfach die App von Kriminellen missbraucht werden kann. Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/d-you-wie-der-neue-app-ausweis-geldwaeschern-tuer-und-tor-oeffnet-a-a549f4e0-098e-4ccd-9fa2-7efae0605b8b",
+      "image_title": "Wie der neue App-Ausweis d-you Geldwäschern Tür und Tor öffnet - Kay Nietfeld / dpa",
+      "author": "Torsten Kleinz"
+    },
+    {
+      "title": "Verbotener Export von Nvidia-Chips Singapur klagt Cloudanbieter Megaspeed an",
+      "teaser": "Die Affäre um den Export von leistungsstarken KI-Chips nach China hat erste Folgen für den mutmaßlich beteiligten Cloudkonzern Megaspeed. Das Unternehmen muss sich nun in Singapur vor Gericht verantworten.",
+      "url": "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28",
+      "image_title": "Singapur klagt Cloudanbieter Megaspeed an - Taryn Ng / AFP"
+    },
+    {
+      "title": "GPS-Spoofing Russische Hacker sollen Daten von mehr als 2000 Flügen manipuliert haben",
+      "teaser": "Ein Flugzeug über Bulgarien wurde über der Krim angezeigt: Hacker haben einem Bericht zufolge im Laufe des Jahres die GPS-Daten zahlreicher Flüge britischer Airlines verändert. Womöglich hatten sie aber andere Ziele.",
+      "url": "https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-fluegen-britischer-airlines-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216",
+      "image_title": "Russische Hacker sollen Daten von mehr als 2000 Flügen manipuliert haben - Leon Neal / Getty Images"
+    },
+    {
+      "title": "Die besten Indiegames 2026 Lassen Sie sich diese zehn Spielehits nicht entgehen",
+      "teaser": "Es gibt ein Gaming jenseits der Blockbuster: Hier stellt unser Indiegame-Experte zehn Titel unabhängiger Entwicklerstudios vor, die Ihr Geld und Ihre Zeit garantiert wert sind. Von Rainer Sigl",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/die-besten-indiespiele-2026-das-sind-die-gaming-geheimtipps-des-jahres-a-1b1d25a4-2dd1-4185-a8f1-f04d1af2c84e",
+      "author": "Rainer Sigl"
+    },
+    {
+      "title": "Neues Video zu Weihnachten Das missmutige Einhorn Charlie ist zurück – mit einer Botschaft an junge trans Menschen",
+      "teaser": "Das YouTube-Video »Charlie the Unicorn« begeisterte Millionen Menschen weltweit. Nun kehrt das lethargische und zynische Einhorn zurück – und spricht plötzlich von Liebe und der Schönheit des Sonnenaufgangs.",
+      "url": "https://www.spiegel.de/netzwelt/charlie-the-unicorn-zynisches-einhorn-sendet-botschaft-an-junge-trans-menschen-a-0941ac91-c7b8-4118-a91b-05a9f39395c5",
+      "image_title": "Das missmutige Einhorn Charlie ist zurück – mit einer Botschaft an junge trans Menschen - @filmcow / youtube"
+    },
+    {
+      "title": "Smartphone einrichten Elf Tipps für iPhone-Neulinge",
+      "teaser": "Unterm Tannenbaum lag ein neues iPhone? Dann haben Sie jetzt ein paar Dinge zu tun. Unser Smartphone-Experte erklärt, welche Einstellungen er zuerst ändert. Von Matthias Kremp",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/iphone-neu-einrichten-elf-tipps-fuer-neulinge-a-bd4db982-e9e8-4456-942d-7136399585f7",
+      "image_title": "Elf Tipps für iPhone-Neulinge - Matthias Kremp / DER SPIEGEL",
+      "author": "Matthias Kremp"
+    },
+    {
+      "title": "Smartphone-Setup Mit diesen zehn Tipps richten Sie Ihr neues Android-Handy ein",
+      "teaser": "Unterm Tannenbaum lag ein Android-Smartphone? Dann empfiehlt unser Experte einige Feineinstellungen. So finden Sie Ihr Gerät im Notfall, behalten die Übersicht über Ihre Fotos – und schlafen womöglich besser. Von Matthias Kremp",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/android-handy-einrichten-zehn-tipps-fuer-das-neue-smartphone-a-32c12cc1-cc01-4ec2-a657-2ab273884b50",
+      "image_title": "Mit diesen zehn Tipps richten Sie Ihr neues Android-Handy ein - Matthias Kremp / DER SPIEGEL",
+      "author": "Matthias Kremp"
+    },
+    {
+      "title": "Mobile-Gaming-Highlights 2026 Die zehn besten Spiele für Ihr Handy oder Tablet",
+      "teaser": "Es geht um Kartentaktik, Vampirjagd oder Ballgewitter: 2026 sind einige exzellente Spiele für Smartphones und Tablets erschienen. Zehn handverlesene Download-Tipps unseres Mobile-Games-Experten. Von Rainer Sigl",
+      "url": "https://www.spiegel.de/netzwelt/games/die-besten-spiele-fuer-smartphone-und-tablet-unsere-jahres-tipps-fuer-2026-a-337bd398-b377-4012-86ec-4743dbdf3957",
+      "author": "Rainer Sigl"
+    },
+    {
+      "title": "Nach Sicherheitsvorfällen »Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung",
+      "teaser": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/kuenstliche-intelligenz-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e",
+      "image_title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung - Evelyn Hockstein / REUTERS"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "timestamp": "2026-12-31T11:58:54+00:00",
+  "url": "https://www.faz.net/aktuell/finanzen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Investmentbanking: US-Banken enteilt",
+      "teaser": "Dank Rekordbörsengängen von SpaceX und Anthropic und vielen Unternehmenskäufen war 2026 ein gutes Jahr für Investmentbanken. An der Deutschen Bank geht der Boom ein Stück weit vorbei.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/deutsche-bank-abgehaengt-wie-us-banken-das-investmentbanking-dominieren-201815148.html"
+    },
+    {
+      "title": "FAZ+Anlagejahr 2026: Was in diesem Jahr aus 100.000 Euro wurde",
+      "teaser": "Ein globaler Streifzug durch die rentabelsten Anlagen im vergangenen Jahr – und die großen Verlierer.",
+      "url": "https://www.faz.net/aktuell/finanzen/anlagejahr-2026-was-aus-100-000-euro-wurde-und-wer-verlor-accg-201814664.html",
+      "image_url": "https://media0.faz.net/image/w1200/8c6786fa06fe/w4267h2400x856y145/202404/43601.0.253946751/wer-in-diesem-jahr-den-blick.webp",
+      "image_title": "Wer in diesem Jahr den Blick über den Tellerrand beim Aktienkauf gewagt hat, kann sich freuen."
+    },
+    {
+      "title": "Unter 50.000: KI-Sorgen und Fed-Protokoll belasten Dow Jones",
+      "teaser": "An der ⁠Wall Street hat der Dow Jones am Mittwoch nachgegeben. ‌Der US-Standardwerteindex verliert ein Prozent auf 49.962 Punkte. Für Unsicherheit sorgt auch ein Bericht, wonach SpaceX-Ingenieure heimlich KI-Modelle von ⁠Anthropic genutzt hätten.",
+      "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/aktien-indizes/dow-jones-unter-druck-ki-sorgen-und-fed-protokoll-belasten-wall-street-201816928.html",
+      "image_url": "https://media0.faz.net/image/w1200/1d65be0ad6ce/w6000h3375x0y313/202612/907888b3-ce8d-4e07-96c3-45e3986784b9/haendler-an-der-new-york-stock.webp",
+      "image_title": "Händler an der New York Stock Exchange (Archivfoto)"
+    },
+    {
+      "title": "Vor dem neuen Börsenjahr: Breit streuen bewährt sich",
+      "teaser": "Der DAX beendet das Börsenjahr im Plus. In den USA liegen die Gewinne deutlich höher – sind aber auch mit Risiken verbunden.",
+      "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/dax-schliesst-2026-im-plus-warum-diversifikation-entscheidend-bleibt-201815648.html",
+      "image_url": "https://media0.faz.net/image/w1200/1d27815cf324/w4032h2268x0y304/202612/25767435-7358-478b-869d-cf908b27f261/der-handelssaal-der-boerse.webp",
+      "image_title": "Der Handelssaal der Börse"
+    },
+    {
+      "title": "Die Börse am Jahresende: Der DAX legt 2026 um 8,6 Prozent zu",
+      "teaser": "2026 wirkt wie ein unspektakuläres Börsenjahr – wenn die großen Schwankungen nicht gewesen wären. Bayer ist der große Gewinner, die Autoaktien abermals die großen Verlierer des Jahres.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/dax-legt-2026-um-8-6-prozent-zu-bayer-gewinnt-autoaktien-verlieren-accg-201815770.html",
+      "image_url": "https://media0.faz.net/image/w1100/ef72eee6ab72/w5182h2915x0y270/202609/43601.0.2565005687/mehr-als-30-prozent-hat-die-vw.webp",
+      "image_title": "Mehr als 30 Prozent hat die VW-Aktie im Jahr 2026 verloren und gehört damit zu den Schlusslichtern im DAX."
+    },
+    {
+      "title": "FAZ+Wechselkurs: Wie der Dollar so stark wurde – und der Euro so schwach",
+      "teaser": "Maß aller Währungsdinge bleibt der US-Dollar. Der Euro hingegen erlebte 2026 gegenüber der amerikanischen Währung den stärksten Absturz seit 2015. Und im nächsten Jahr warten neue Risiken.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/euro-mit-staerkstem-sturz-seit-2015-warum-der-dollar-2026-so-stark-wurde-accg-201812053.html",
+      "image_url": "https://media0.faz.net/image/w1100/e0cb4affc90e/w6144h3456x0y0/202612/892ee5d6-aade-415b-ae6f-7dac42e6d5eb/entwuerfe-fuer-die-neuen-euro.webp",
+      "image_title": "Entwürfe für die neuen Euro-Banknoten"
+    },
+    {
+      "title": "Immobilien: Teures Wohnen",
+      "teaser": "Die hohen Kosten fürs Wohnen machen kommunistische Ideen wieder salonfähig. Den Unmut kann man verstehen – aber die Lösungsversuche gehen in die falsche Richtung.",
+      "url": "https://www.faz.net/aktuell/finanzen/teures-wohnen-warum-mietendeckel-und-vergesellschaftung-keine-loesung-sind-accg-201812820.html",
+      "image_url": "https://media0.faz.net/image/w1100/9996c09d6eb8/w6062h3410x0y185/202605/43601.0.2154827351/sanierte-fassaden-der.webp",
+      "image_title": "Sanierte Fassaden der Altbauwohnungen im Berliner Bezirk Prenzlauer Berg"
+    },
+    {
+      "title": "Jahreswechsel: Benzinpreis-Schock",
+      "teaser": "Autofahrer dürften sich über den Anstieg der Spritpreise zum Jahreswechsel sehr ärgern. Das zeigt einen der vielen Nachteile des Tankrabatts.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-ende-benzinpreise-steigen-zum-jahreswechsel-spuerbar-201809995.html",
+      "image_url": "https://media0.faz.net/image/w100/f7ded4680e52/w1000h1000x0y136/201311/1.2906937/christian-siedenbiedel.webp",
+      "image_title": "Christian Siedenbiedel"
+    },
+    {
+      "title": "Testament: Vererben wie Warren Buffett",
+      "teaser": "Warren Buffett hat Mitarbeitern und Nachbarn Geld vererbt. In Deutschland müssten die Bedachten darauf hohe Steuern zahlen. Das muss sich ändern.",
+      "url": "https://www.faz.net/aktuell/finanzen/vererben-wie-warren-buffett-was-deutschland-dafuer-aendern-muesste-und-sollte-201784847.html",
+      "image_url": "https://media0.faz.net/image/w100/671b4afa9b5b/w391h391x294y84/202303/1.8726867/anna-sophie-kuehne.webp",
+      "image_title": "Anna Sophie Kühne"
+    },
+    {
+      "title": "Notenbank: Jahr der Entscheidung für die EZB",
+      "teaser": "Im neuen Jahr tritt eine neue EZB-Spitze ihr Amt an. Sie wird ihre Unabhängigkeit in einem bisher nicht gekannten Ausmaß beweisen müssen.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/ezb-neue-fuehrung-um-pablo-hernandez-de-cos-muss-unabhaengigkeit-beweisen-201802408.html",
+      "image_url": "https://media0.faz.net/image/w100/f7ded4680e52/w1000h1000x0y136/201311/1.2906937/christian-siedenbiedel.webp",
+      "image_title": "Christian Siedenbiedel"
+    },
+    {
+      "title": "Orlopp vor Rückzug: UniCredit in der Commerzbank an den Hebeln der Macht",
+      "teaser": "UniCredit ist der Sieger der Bankenübernahmeschlacht in Frankfurt – und nimmt sich alles, was geht. Auf die verbleibenden Aktionäre der Commerzbank wird wohl mehr abgewälzt als die Millionenabfindungen für vier Vorstandsmitglieder.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/unicredit-uebernimmt-commerzbank-was-droht-den-minderheitsaktionaeren-201799282.html",
+      "image_url": "https://media0.faz.net/image/w100/621f01b4c237/w469h469x275y83/201905/1.6185152/hanno-mussler.webp",
+      "image_title": "Hanno Mußler"
+    },
+    {
+      "title": "Cum-Cum-Geschäfte: Von einer Erwartung allein darf sich kein Staatsanwalt leiten lassen",
+      "teaser": "Frankfurts Generalstaatsanwaltschaft lehnt Ermittlungen zu älteren Cum-Cum-Geschäften ab. Dem Druck, endlich Schuldige zu präsentieren, darf sie nicht nachgeben.",
+      "url": "https://www.faz.net/aktuell/finanzen/cum-cum-ermittlungen-frankfurts-generalstaatsanwaltschaft-lehnt-verfahren-ab-201796065.html",
+      "image_url": "https://media0.faz.net/image/w100/6f4e0d1ab170/w397h397x268y78/201612/1.4587969/marcus-jung.webp",
+      "image_title": "Marcus Jung"
+    },
+    {
+      "title": "Bundesanleihen: Deutschlands guter Ruf",
+      "teaser": "Deutschlands guter Ruf ist an den Finanzmärkten viel wert. Er zeigt sich in den vergleichsweise niedrigen Renditen, aber auch anhand der geduldigen Gläubiger.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bundesanleihen-warum-deutschlands-guter-ruf-an-den-finanzmaerkten-so-viel-wert-ist-201785716.html",
+      "image_url": "https://media0.faz.net/image/w100/82dfdf1d4589/w506h506x241y62/202306/1.8965584/jakob-krembzow.webp",
+      "image_title": "Jakob Krembzow"
+    },
+    {
+      "title": "Digitaler Euro: Jeder hat die freie Wahl",
+      "teaser": "Der digitale Euro gibt den Menschen eine weitere Möglichkeit zum Bezahlen. Er ist eine Innovation für die Souveränität Europas.",
+      "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-eine-innovation-fuer-europas-souveraenitaet-201789315.html",
+      "image_url": "https://media0.faz.net/image/w100/1ed7496617bb/w385h385x313y77/201911/1.6494630/inken-schoenauer.webp",
+      "image_title": "Inken Schönauer"
+    },
+    {
+      "title": "Neues vom Finanzplatz: BayernLB besetzt ihre Spitze neu und Talanx wechselt die Form",
+      "teaser": "Die Frage, wer Stephan Winkelmeier an der Spitze der BayernLB folgt, ist entschieden, auch bei der Hannoverschen Lebensversicherung gibt es eine Personalie. Schon gehört, ...",
+      "url": "https://www.faz.net/aktuell/finanzen/bayernlb-andre-haag-folgt-auf-stephan-winkelmeier-als-chef-201787997.html",
+      "image_url": "https://media0.faz.net/image/w100/26bff745b725/w431h431x308y68/202206/1.8104775/archibald-preuschat.webp",
+      "image_title": "Archibald Preuschat"
+    },
+    {
+      "title": "Versicherungen: Der nächste Schritt für Trade Republic",
+      "teaser": "Trade Republic hat den Bankenmarkt aufgemischt, nun folgt die Versicherung. Die Banken haben längst reagiert. Die Kunden kann das freuen.",
+      "url": "https://www.faz.net/aktuell/finanzen/trade-republic-wird-versicherer-was-das-fuer-kunden-bedeutet-201777713.html",
+      "image_url": "https://media0.faz.net/image/w100/6be7c901c4f5/w484h484x280y67/2013/11/11/pp-1.2906485-886443960.jpeg/daniel-mohr.webp",
+      "image_title": "Daniel Mohr"
+    },
+    {
+      "title": "Merkur Privatbank: Vom Segen zum Fluch",
+      "teaser": "Die Merkur Privatbank muss gestützt werden. Das sollte nicht überraschen. Das Management hat zu viel auf eine Karte gesetzt – die falsche.",
+      "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-stuetzung-klumpenrisiko-bautraegergeschaeft-wird-zum-verhaengnis-201774360.html",
+      "image_url": "https://media0.faz.net/image/w100/26bff745b725/w431h431x308y68/202206/1.8104775/archibald-preuschat.webp",
+      "image_title": "Archibald Preuschat"
+    },
+    {
+      "title": "Immobilien: Wohnungen in Deutschland werden wieder erschwinglicher",
+      "teaser": "Eine Studie des Instituts der deutschen Wirtschaft zeigt: Leicht sinkende Kaufpreise für Wohnungen und steigende Einkommen gleichen höhere Zinsen mehr als aus. Wie immer kommt es aber auf die Lage an.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/wohnungen-in-deutschland-studie-zeigt-leichte-verbesserung-bei-erschwinglichkeit-201812112.html",
+      "image_url": "https://media0.faz.net/image/w880/7b75c486f27c/w3000h1687x0y154/202608/43601.0.2433592115/im-durchschnitt-werden.webp",
+      "image_title": "Im Durchschnitt werden Immobilien erschwinglicher."
+    },
+    {
+      "title": "Immobilien: Zwei Freundinnen wollen zwei Häuser auf einem Grundstück bauen. Geht das?",
+      "teaser": "Zwei Frauen sind seit 30 Jahren befreundet. Jetzt wollen sie gemeinsam ein Grundstück kaufen und darauf zwei kleine Häuser bauen. Doch es gibt ein paar Hürden.",
+      "url": "https://www.faz.net/aktuell/finanzen/gemeinsam-ein-grundstueck-kaufen-was-zwei-freundinnen-bei-ihrem-hausprojekt-beachten-muessen-accg-201795794.html",
+      "image_url": "https://media0.faz.net/image/w880/59eef773fa68/w3000h1687x0y284/202606/43601.0.2215685725/ob-es-hier-noch-freie.webp",
+      "image_title": "Ob es hier noch freie Grundstücke gibt?"
+    },
+    {
+      "title": "FAZ+Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
+      "teaser": "Bernard Krone leitet ein Familienunternehmen für Landtechnik und Nutzfahrzeuge. Er wünscht sich einen stärkeren Blick auf mittelständische Unternehmer – und spricht über die Bundespolitik und die Brandmauer.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/unternehmer-krone-zur-afd-und-regierung-ich-halte-eine-brandmauer-fuer-falsch-accg-201633072.html",
+      "image_url": "https://media0.faz.net/image/w1200/971892d1cf85/w5755h3237x0y300/202412/43601.0.748598877/bernard-krone-jahrgang-1977.webp",
+      "image_title": "Bernard Krone, Jahrgang 1977, führt das seit 1906 im Familienbesitz befindliche Unternehmen in vierter Generation und ist seit 2020 Vorsitzender des Aufsichtsrats der Bernard-Krone-Holding. Die Krone-Gruppe aus Spelle zählt zu den größten Trailerherstellern und führenden Erntemaschinenherstellern Europas."
+    },
+    {
+      "title": "FAZ+Gegen Pessimismus: Hört auf Merkel, geht an eure Grenzen!",
+      "teaser": "Die eigenen Möglichkeiten austesten, die Verantwortung nicht auf andere abschieben: Wir schaffen das! Warum wir zum Jahreswechsel der Altkanzlerin folgen sollten.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/angela-merkel-zum-jahreswechsel-geht-an-eure-grenzen-201800274.html",
+      "image_url": "https://media0.faz.net/image/w1100/34160d7cbbef/w2048h1152x0y121/202612/675195ff-a22c-4e4d-b2ac-890baa9ddb49/angela-merkel-cdu-ehemalige.webp",
+      "image_title": "Angela Merkel (CDU), ehemalige Bundeskanzlerin, nimmt an der Ausstellungseröffnung „Kokoschkas Adenauer. Warhols Brandt.“ im Marie-Elisabeth-Lüders-Haus teil."
+    },
+    {
+      "title": "Künstliche Intelligenz: Zuckerbergs KI-Chef bezeichnet Menschen als „dumm“ und unterlegen",
+      "teaser": "Alexandr Wang zeichnet in einer jetzt publik gewordenen Aufnahme eine düstere Zukunftsvision für KI auf und warnt vor einer Aushöhlung der Gesellschaft. Damit schlägt er ganz andere Töne an als Mark Zuckerberg.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-chef-alexandr-wang-bringt-meta-in-erklaerungsnot-201815522.html",
+      "image_url": "https://media0.faz.net/image/w1100/d124fb503013/w2000h1125x0y104/202606/43601.0.2182910540/als-wuerde-man-knochenmark.webp",
+      "image_title": "„Als würde man Knochenmark ausschlürfen“: Metas KI-Chef Alexandr Wang"
+    },
+    {
+      "title": "Wertvoller Rohstoff: Das Interesse der Amerikaner am kubanischen Kobalt",
+      "teaser": "Kobalt steckt in Smartphones und in E-Autos, ist schwer zu gewinnen und zu raffinieren. Das Metall liegt auch im Boden von Kuba und Kongo – und Amerika weiß, was es will.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
+      "image_url": "https://media0.faz.net/image/w1100/d21785974b1b/w3740h2104x0y35/202503/43601.0.897193306/das-blaugraue-metall-kobalt.webp",
+      "image_title": "Das blaugraue Metall Kobalt ist für die Herstellung von Lithium-Ionen-Batterien wichtig."
+    },
+    {
+      "title": "Kapital für Nachhaltigkeit: Familienvermögen wollen den Wandel",
+      "teaser": "Immer mehr Unternehmerfamilien wollen ihr Vermögen nutzen, um den wirtschaftlichen Wandel mitzugestalten. Doch ESG-Etiketten reichen ihnen nicht: Eine Studie zeigt, worauf es bei Transformationsinvestitionen wirklich ankommt.",
+      "url": "https://www.faz.net/premium/meine-finanzen/family-offices-wollen-den-wandel-finanzieren-accg-201799898.html",
+      "image_url": "https://media0.faz.net/image/w920/bdcfed658ed5/w3000h1285x0y284/202304/43600.0.1724614320/nach-dem-verkauf-der.webp",
+      "image_title": "Nach dem Verkauf der lukrativen Klimasparte investiert das Familienunternehmen Viessmann Wagniskapital in die ökologische Transformation der Wirtschaft."
+    },
+    {
+      "title": "Kolumne Märkte Inside: 2027: Mehr als KI an der Börse",
+      "teaser": "Gastbeitrag Ambitionierte Gewinnerwartungen, hohe Staatsschulden und geopolitische Risiken prägen das neue Kapitalmarktjahr. Bei Aktien wie bei Anleihen kommt es stärker auf Differenzierung an.",
+      "url": "https://www.faz.net/premium/meine-finanzen/vermoegensaufbau/kapitalmarktjahr-2027-warum-neue-gewinner-den-sp-500-praegen-koennten-accg-201810766.html",
+      "image_url": "https://media0.faz.net/image/w1100/8817b27e895a/w2960h1665x0y29/202612/12799042-50c0-4fa1-a4b7-8851e18f28be/vom-star-zum-krisenfall-nvidia.webp",
+      "image_title": "Vom Star zum Krisenfall: Nvidia-Chef Jensen Huang könnte symbolisch für einen Favoritenwechsel stehen."
+    },
+    {
+      "title": "Vermögensbildung: Wie ein zweistelliges Plus gelingt",
+      "teaser": "Ein Jahr, das sich anfühlte wie eine Dekade. Nach üppigen Gewinnen im ersten Halbjahr trüben zwei Aktien meine Bilanz. Mein eigentliches Problem liegt aber woanders.",
+      "url": "https://www.faz.net/premium/meine-finanzen/jahresbilanz-einer-investorin-plus-16-prozent-aber-doch-ein-problem-accg-201808974.html",
+      "image_url": "https://media0.faz.net/image/w1100/7179d2f4762c/w5460h3071x0y505/202612/be8f99e4-73c6-40db-bd45-bef17c88b9f0/boersenhaendler-stossen-an.webp",
+      "image_title": "Börsenhändler stoßen an"
+    },
+    {
+      "title": "FAZ+Teureres Benzin: Jetzt noch schnell volltanken?",
+      "teaser": "Zum Jahreswechsel endet der Tankrabatt. Der Benzinpreis könnte um 20 Cent je Liter steigen.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-endet-sollte-man-jetzt-noch-schnell-volltanken-accg-201809401.html",
+      "image_url": "https://media0.faz.net/image/w920/87ef35492a42/w4252h1822x0y506/angebote/b1d1a2d7-4958-49e8-99dc-2861e809a502-imago_st_1228_11120001_0891420368.jpg/wie-geht-es-mit-den.webp",
+      "image_title": "Wie geht es mit den Spritpreisen weiter?"
+    },
+    {
+      "title": "Lieferant zum KI-Boom: Jenoptik sticht 2026 unter den deutschen Aktien heraus",
+      "teaser": "Zwei Tage vor Handelsschluss ist Jenoptik ein Titel kaum mehr zu nehmen: Mit gut 90 Prozent Kursplus beste Aktie 2026 im MDAX. Was steckt hinter dem Aufschwung?",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/jenoptik-ist-2026-die-beste-deutsche-aktie-das-steckt-hinter-dem-aufschwung-accg-201809370.html",
+      "image_url": "https://media0.faz.net/image/w1100/e74ebdc24e1e/w7254h4080x0y368/202612/6d4f4416-ce00-46f2-a478-f43b7de1756c/die-jenoptik-ag-hat-ihren-sitz.webp",
+      "image_title": "Die Jenoptik AG hat ihren Sitz im Ernst-Abbe-Hochhaus in Jena."
+    },
+    {
+      "title": "Neues vom Finanzplatz: Finanzaufsicht warnt Altersvorsorgesparer vor übertriebener Eile",
+      "teaser": "Außerdem gibt es einen abrupten Abgang aus der Helaba, und vom Commerzbank-Vorstand könnte bald auch nur noch einer verbleiben. First Data, V-Bank und die Krypto-App Cash haben Ärger mit der Aufsicht. Dazu weitere Personalwechsel zu Weihnachten. Schon gehört, dass ...?",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bafin-warnt-altersvorsorgesparer-kein-zeitdruck-beim-vertragsabschluss-accg-201801507.html",
+      "image_url": "https://media0.faz.net/image/w1100/10c9f439af2f/w5842h3286x0y345/202612/7ad77009-1d0f-4e4d-8f23-d460568fdb62/altersvorsorge-ist-wichtig.webp",
+      "image_title": "Altersvorsorge ist wichtig, gerade für die Jüngeren. Aber sie braucht Sorgfalt und in vielen Fällen auch Beratung."
+    }
+  ]
+}

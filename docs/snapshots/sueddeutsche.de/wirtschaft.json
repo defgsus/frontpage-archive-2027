@@ -1,0 +1,335 @@
+{
+  "timestamp": "2026-12-31T11:58:49+00:00",
+  "url": "https://www.sueddeutsche.de/wirtschaft",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://wni4spsbqo.kameleoon.eu/engine.js",
+      "id": "kameleoonScript",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/szhp-pages/szde-pages/js/department-page-B_GWtdqn.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/js/header-vendors-bb95a201454bcfb10f84.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/js/header-full-6f750a07faf7db53f134.mjs",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Verkehr:Jeder vierte Neuwagen war 2026 ein Elektroauto",
+      "teaser": "800 000 neue Elektroautos: Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord. Auch die Lade-Infrastruktur soll weiter wachsen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/zulassung-rekord-elektro-praemie-automarkt-li.3603226",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/1df3f613-7ed1-45cc-8115-3151efa262a1.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "Biotechnologie:Das Comeback der Biontech-Gründer beginnt mit einem Zerwürfnis",
+      "teaser": "Uğur Şahin und Özlem Türeci wollen mit ihrer neuen Firma Arife noch einmal Großes wagen. Doch die Trennung von Biontech verläuft offenbar alles andere als harmonisch.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/oezlem-tuereci-ugur-sahin-biontech-gruendung-arife-li.3602511",
+      "image_url": "https://www.sueddeutsche.de/2022/07/08/a8e39a4b-4d7d-4a90-8cc1-45349fe05b88.jpeg?rect=77,0,1200,900&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Luxusmarke Gucci:Kunden beleidigen? Keine gute Idee",
+      "teaser": "Konzernchef de Meo nennt Gucci-Kunden „Verrückte“, die man „bis zur Erschöpfung wie die Kühe gemolken hat“. Das löst scharfe Kritik aus und lässt den Börsenkurs absacken.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/gucci-kering-chef-aeusserungen-li.3603054",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/17e796d5-a8f9-4893-a6b6-8e61a7d28141.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Reden wir über Geld:„Ich muss so malen, auch wenn keiner meine Arbeiten kaufen würde“",
+      "teaser": "Der Leipziger Maler Michael Triegel über seinen altmeisterlichen Stil, die Mechanismen des Kunstmarkts und darüber, warum er gerne das Porträt von Angela Merkel für das Bundeskanzleramt gemalt hätte.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010",
+      "image_url": "https://www.sueddeutsche.de/2026/12/14/abb672ba-55d0-462f-8506-936285308c3b.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Konsum:Schokolade im Supermarkt kostet mehr – doch die Kakaobauern verdienen weniger",
+      "teaser": "Um 57 Prozent hat die Elfenbeinküste den staatlich garantierten Erzeugerpreis für Kakao gesenkt. So bleibt bei den Bauern noch weniger hängen als bisher schon. Sind Fairtrade-Vereinbarungen eine Lösung?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/schokolade-preis-kakao-elfenbeinkueste-ghana-fairtrade-li.3599520",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/5d55c480-b89b-4195-a45d-973c7f996e21.jpg?rect=214,0,3403,2552&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Technologie:Hackerangriff auf Googles Kronjuwelen",
+      "teaser": "Am Weihnachtsabend stehlen Hacker Google womöglich zwei seiner fortschrittlichsten Sprachmodelle. Besonders eines davon kann in falschen Händen viel Schaden anrichten.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/hackerangriff-google-gemini-ki-modelle-cybersicherheit-li.3602868",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/cd386af7-6add-49f5-b7e3-1591874bb67f.jpg?rect=167,0,2667,2000&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Energie:Was nach dem Tankrabatt kommt - und warum Strom 2027 billiger wird",
+      "teaser": "Mit dem Jahreswechsel gibt es nicht nur neue Regeln beim Sprit. Auf die Bürger kommen etliche Änderungen bei den Energiepreisen zu.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/tankrabatt-spritpreisdeckel-stromsteuer-autofahrer-li.3599506",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/3c81c795-570c-4118-ba45-011c133652e2.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Geldanlage:Drei Lehren aus 2026 für Privatanleger",
+      "teaser": "Wer in diesem Jahr häufig ins Depot geschaut hat, konnte leicht nervös werden: Von Rekorden bis zu heftigen Kursstürzen war alles dabei. Doch daraus kann man einiges lernen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/anleger-2026-rueckblick-lehren-tipps-li.3590996",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/e7bc0b92-f384-4e8f-947d-560b7a339864.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungArbeitswelt:Das Home-Office stirbt auch 2027 nicht aus",
+      "teaser": "Mercedes verordnet der Belegschaft vier Präsenztage pro Woche, auch andere Konzerne verschärfen ihre Regeln. Klingt nach einer harten Kehrtwende – dahinter steckt aber oft ein anderes Kalkül.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/home-office-mercedes-kommentar-arbeitswelt-praesenzpflicht-li.3599531",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/59f6ed18-9a67-4d8c-b2f6-cb3f34c48d08.jpg?rect=545,0,2911,2183&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Geschützte Herkunftsbezeichnungen:California-Camembert und Idaho-Brie: Trumps „Käsekrieg“ gegen Frankreich",
+      "teaser": "Frankreichs Bauern gehen auf die Barrikaden wegen eines neuen US-Gesetzes. Agrarprodukte können unter Herkunftsbezeichnungen verkauft werden, die in der EU geschützt sind. Gibt es bald Camembert oder Brie „made in the USA“?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/kaesekrieg-usa-frankreich-li.3602378",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/df4c4847-9901-42eb-8367-4814b3b28aa5.jpg?rect=222,0,3552,2664&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Wohnen:„Den Bauturbo halte ich für einen echten Gamechanger“",
+      "teaser": "In Deutschland werden so wenige Wohnungen fertiggestellt wie seit vielen Jahren nicht. Dafür gibt es viele Gründe, aber auch Lösungen. Experten nennen ihre Vorschläge, wie der Wohnungsbau endlich vorankommen könnte.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/bauen-wohnungsbau-sozialer-wohnungsbau-mieten-li.3583573",
+      "image_url": "https://www.sueddeutsche.de/2026/12/17/66ee4592-94fd-4096-bb18-a76f509c0175.jpg?rect=367,0,2251,1688&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Währungsunion:„An Frankreich entscheidet sich die Zukunft des Euro“",
+      "teaser": "Vor 25 Jahren galt der Euro als „Teuro“ und hatte ein Vertrauensproblem. Jetzt soll er den US-Dollar als Weltwährung ablösen. Doch Europas Schwäche und Frankreichs Schuldenkrise stehen dem im Weg.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/euro-frankreich-waehrungsunion-ezb-inflation-teuro-li.3594146",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/fb454db2-0d99-4d18-b8af-9f6097fa7081.jpg?rect=195,0,3115,2336&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Tankrabatt endet:Ansturm auf Tankstellen vor Neujahr",
+      "teaser": "Zum 1. Januar wird ein Preissprung für Benzin und Diesel erwartet. Im ganzen Land staut es sich nun an den Tankstellen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-tankstelle-li.3602819",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/82589301-59dd-4806-ac2f-16896fb1c6a2.jpg?rect=36,901,1172,879&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "25 Jahre Euro:„Die Europäische Union war ein Erfolgsmodell. Der Euro war es nicht“",
+      "teaser": "Der Ökonom Hans-Werner Sinn hat den Euro immer kritisch gesehen. Auch zum 25-jährigen Bestehen kann er sich für die Gemeinschaftswährung nicht begeistern – und erklärt auch, warum.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/euro-hans-werner-sinn-ezb-eurozone-interview-2027-li.3594141",
+      "image_url": "https://www.sueddeutsche.de/2026/12/24/8d151178-e4de-4666-b7dd-6279d90f39b6.jpg?rect=0,0,3548,2661&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Podcast: „Auf den Punkt“:Feiertage sind Hochsaison für Cyberkriminelle",
+      "teaser": "Derzeit häufen sich Hackerangriffe, auch auf deutsche Firmen. Was das mit KI zu tun hat – und wo gerade besondere Vorsicht geboten ist.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/podcast-nachrichten-auf-den-punkt-cybersicherheit-it-sicherheit-hackerangriffe-li.3602427",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/4d031366-ad93-4b81-89dc-aa57357f2531.png?rect=400,0,2400,1800&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Änderungen 2027:Was 2027 für den Geldbeutel bedeutet",
+      "teaser": "Die Sozialabgaben für Gutverdiener steigen, für Medikamente erhöhen sich die Zuzahlungen. Wer nächstes Jahr mehr zahlen muss – und was besser wird.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/aenderungen-2027-krankenkassen-beitraege-zuzahlungen-steuern-li.3597934",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/7989aa47-926e-47d9-8bdf-92b0cdde9c82.jpg?rect=1360,113,2640,1980&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Medien:Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
+      "teaser": "Thomas Rabe war 25 Jahre lang bei Bertelsmann, 14 Jahre davon Vorstandschef. Jetzt übergibt er den Konzern zurück in Familienhände. Aber er hat nicht alles geschafft, was er wollte.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-konzernchef-uebergabe-li.3589864",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/2d597c19-0c45-44ef-9362-1e7d56615bed.jpg?rect=101,0,3899,2924&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Private Altersvorsorge:„Wer in den Aktienmarkt investiert, glaubt an die Menschheit“",
+      "teaser": "David Booth war dabei, als die ersten Indexfonds entstanden, die Vorläufer der heute beliebten ETFs. Ein Gespräch über eine revolutionäre Finanzidee – und die Bargeldvorräte seiner Eltern.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/david-booth-indexfonds-etf-altersvorsorge-interview-li.3597195",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/f9ab3727-85a6-4edb-a4ba-1c1c52d1de4e.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungWirtschaftspolitik:Die Regierung muss die Deutschen zum Geldausgeben motivieren",
+      "teaser": "Die Bundesrepublik ist ökonomisch zurückgefallen. Unternehmen und Regierung können das ändern. Dafür müssen die Reformen aber mehr beinhalten als nur Kürzungen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/wirtschaftspolitik-deutschland-kommentar-wirtschaftskrise-bundesregierung-inflation-china-trump-li.3594033",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/4db37281-b038-4ee5-abd0-69d4b385e474.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Autoindustrie:Was die E-Auto-Prämie wirklich gebracht hat",
+      "teaser": "Die staatlichen Zuschüsse haben zu einem echten Boom bei E-Autos geführt. Doch wie lange reicht das Geld noch? Und haben sie der deutschen Autoindustrie tatsächlich geholfen?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/e-auto-praemie-elektroauto-deutschland-2026-auswertung-li.3595761",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/5d3831b3-4613-4523-a358-018987b8fa6c.jpg?rect=173,0,3653,2740&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Elektromobilität:Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt",
+      "teaser": "Das Modell des Sozialleasings wurde in Frankreich eingeführt, um den Absatz französischer E-Autos bei Geringverdienern zu fördern. Inzwischen läuft das Programm so gut, dass Hersteller abspringen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/frankreich-e-autos-sozialleasing-elektromobilitaet-foerderung-li.3594192",
+      "image_url": "https://www.sueddeutsche.de/2026/10/13/a3c3e952-085a-4908-8a7e-546425a23a37.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Lebensmittelpreise:Billige Butter, teure Kartoffeln",
+      "teaser": "Gefühlt werden Lebensmittel ständig teurer. Die Statistik sagt etwas anderes. Bei einigen Produkten gibt es allerdings große Schwankungen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/lebensmittelpreise-butter-kartoffeln-inflation-2026-li.3602387",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/758b49a4-5705-4756-b87d-8556fae00f5f.jpg?rect=235,0,3529,2647&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Börsen:Deutsche Konzerne verlieren den Anschluss",
+      "teaser": "Die großen US-Unternehmen werden an der Börse immer wertvoller. Deutschland und Europa rutschen weiter ab. Sogar die teuersten deutschen Dax-Firmen landen nur noch weit hinten.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/boersenwert-sap-siemens-apple-dax-2026-li.3602414",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/92742bef-0bc0-4d87-97e2-75fe1d3849d6.jpg?rect=428,463,815,611&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kaufhauskette:Galgenfrist für Galeria",
+      "teaser": "Das Schicksal der insolventen Warenhauskette mit ihren 12 000 Beschäftigten wird sich im Januar entscheiden. Angeblich gibt es zwei Interessenten. Die Frage ist nur: zu welchen Konditionen?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/galeria-kaufhof-karstadt-insolvenz-uebernahme-januar-bieter-li.3602484",
+      "image_url": "https://www.sueddeutsche.de/2026/10/02/971a4e7d-2865-4fa6-8923-04b4f724ee7d.jpg?rect=856,386,3040,2280&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Immobilienmarkt:Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
+      "teaser": "Auch wenn die Finanzierung teurer wird, werden Immobilienkäufe erschwinglicher. Zu dem Schluss kommt eine Studie. Das gilt aber nicht überall.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/wohnen-immobilien-kaufen-eigentum-finanzierung-zinsen-kosten-li.3602390",
+      "image_url": "https://www.sueddeutsche.de/2026/05/08/768ee8ff-1377-4fd2-8661-79c402c750d1.jpg?rect=901,82,2617,1963&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Geldanlage:So kommt nach einem turbulenten Börsenjahr wieder Ordnung ins Depot",
+      "teaser": "Kriege, eine Energiekrise, der Skandal bei Nvidia: Für Anleger war 2026 alles andere als ruhig. Zum Jahresende lohnt es sich, das Portfolio wieder ins Gleichgewicht zu bringen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/rebalancing-etf-depot-portfolio-geldanlage-li.3594681",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/8017a3db-8788-43d0-9e8e-c32577f02712.jpg?rect=183,0,2933,2200&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Touchscreens im Auto:Ablenkung ist gefährlicher als 0,8 Promille",
+      "teaser": "Autos sind mittlerweile zu rollenden Smartphones mutiert, und das hat Folgen: Wenn wichtige Funktionen nur über einen Touchscreen gesteuert werden können, steigt das Unfallrisiko deutlich.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/touchscreens-auto-ablenkung-china-verkehrssicherheit-li.3601864",
+      "image_url": "https://www.sueddeutsche.de/2022/06/08/755c3759-70fc-4c7f-995c-73049fce0cfc.jpeg?rect=75,0,1200,900&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "IT-Sicherheit:Zahl der Cyberangriffe steigt in vielen Ländern Europas rasant",
+      "teaser": "In Spanien, Frankreich und Deutschland häufen sich Hackerangriffe. Behörden machen dafür neue KI-Werkzeuge verantwortlich.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/cyberangriffe-europa-ki-hacker-datenschutz-li.3601865",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/9329690e-d540-4221-9280-b6771d87ab06.jpg?rect=223,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungIT-Sicherheit:Je mehr Hacks, desto sicherer die Welt",
+      "teaser": "Fast jedes Unternehmen ist verwundbar. Dass KI-Hacking-Werkzeuge das gerade offenbaren, ist für viele Firmen schmerzhaft. Aber auch bitter nötig.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/it-sicherheit-ki-hacker-cybersicherheit-unternehmen-kommentar-li.3592704",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/6e892756-14f1-4542-a15e-a9d90123f506.jpg?rect=225,0,3549,2662&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Wirtschaftskrise:„Europa verfügt über viele Technologien, mit denen wir auf den Weltmärkten punkten können“",
+      "teaser": "Deutschland ist bei entscheidenden Indikatoren zurückgefallen, kritisiert der Ökonom Andreas Pinkwart – und macht Vorschläge für mehr Wachstum.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/andreas-pinkwart-europa-wirtschaftskrise-kuenstliche-intelligenz-china-usa-trump-li.3594029",
+      "image_url": "https://www.sueddeutsche.de/2026/12/24/72aa3053-c06e-4b6a-9ad2-27330f441c9e.jpg?rect=221,0,3557,2668&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Cyberkriminalität:Hier kommt die Kalaschnikow für Hacker",
+      "teaser": "„Es wird mich schon nicht erwischen“: Diese Hoffnung müssen Chefs aufgeben, seit KI-Hacking-Tools wie Artex potenziell jeden zum gefährlichen Angreifer machen. Verteidiger prüfen radikale Lösungen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/artex-ki-hacking-cybersicherheit-palo-alto-networks-microsoft-li.3599443",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/37e588c5-29c6-4d42-9efb-0187cb1b9640.jpg?rect=236,0,3000,2250&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Deutsche Bahn:Die Bahn bittet um zwei weitere Jahre Geduld",
+      "teaser": "Rund 20 Milliarden Euro wurden 2026 in die Sanierung des Schienennetzes gesteckt. Wer glaubt, alles wird jetzt besser, der irrt.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-sanierung-schienennetz-puenktlichkeit-baustellen-li.3601887",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/4d52c569-42aa-448b-b1d7-1b5c0d6b5d29.jpg?rect=210,608,2745,2059&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Energiepreise:Strom wird günstiger, Gas teurer",
+      "teaser": "Zum Jahreswechsel sinken die Stromkosten dank Steuersenkung, doch Erdgas wird deutlich teurer. Die Gründe und was noch kommen könnte.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/energiepreise-strom-gas-grundversorgung-2027-li.3601820",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/05fc7bed-a302-4771-abde-d128d9d7f8c1.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Konzernchefs:Diese Sätze sorgten 2026 für Aufsehen",
+      "teaser": "Der Nvidia-Chef verspricht, „ein besserer CEO“ zu sein, der Audi-Boss wittert in den USA „eine fantastische Chance“, die Trumpf-Chefin urteilt über die derzeitige Wirtschaftslage: „Corona war nichts dagegen.“ Das sind die Zitate des Jahres.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/konzernchefs-2026-zitate-li.3590791",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/5f61afb7-57a4-4046-bcf8-721fbbdbc91e.jpg?rect=228,0,3579,2684&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Silvester-Feuerwerk:Es wird weniger geböllert",
+      "teaser": "Silvester naht, doch der Knall verliert offenbar an Reiz: Zahlen von Feuerwerksfirmen legen nahe, dass der Trend zum „ästhetischen Erlebnis“ geht.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/silvester-feuerwerk-boeller-weco-2026-li.3601821",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/2a498302-017f-42b2-ad92-9e4ed5ee2307.jpg?rect=144,0,2161,1621&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Cyberkriminalität:Südkorea: Datenleck bei Samsung nach Hackerangriff auf Zulieferer",
+      "teaser": "Über einen Drittanbieter gelangen Hacker in die Cloud-Systeme von Samsung Electronics. Südkorea will sich künftig besser gegen solche Cyberangriffe wappnen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/samsung-hacker-suedkorea-datenleck-li.3601715",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/b0ccb984-cb19-4566-9ce1-403773572954.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Mode:„Beim Polopferd von Ralph Lauren schauen unsere Prüferinnen ganz genau auf die Beine“",
+      "teaser": "Die Secondhand-Plattform Momox kauft gebrauchte Kleidung an und verkauft sie weiter. Besuch im polnischen Warenlager, wo entschieden wird, was eine zweite Chance bekommt – und was nicht.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/second-hand-momox-kleidung-stettin-faelschungen-li.3589914",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/c1207324-9b2c-4433-9557-a4efce930005.jpg?rect=432,0,3136,2352&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Cartoon:Meissners Strategen",
+      "teaser": "Meissners Strategen",
+      "url": "https://www.sueddeutsche.de/wirtschaft/cartoon-meissners-strategen-li.3601592",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/9b33c494-c3d9-4e55-ad16-2f88c7fb4f7a.jpg?rect=561,0,2879,2159&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "London:Es stinkt und bröselt am Big Ben",
+      "teaser": "Der Palace of Westminster in London muss renoviert werden. Über die Kosten wird gestritten. Es gibt schon einen Vorschlag, wohin das Parlament während der Bauarbeiten ausweichen soll.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/palace-of-westminster-renovierung-grossbritannien-london-big-ben-li.3596076",
+      "image_url": "https://www.sueddeutsche.de/2026/12/14/a430df18-ebce-4254-9bd6-12e87749335e.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Finanzen:Wahrscheinlich zahlen Sie zu viel für Ihre Versicherung",
+      "teaser": "Wer beschäftigt sich schon gerne mit Versicherungsverträgen? Genau diese Trägheit nutzen Anbieter aus. Dabei ist es gar nicht so kompliziert, den Überblick zu behalten. Eine Handreichung in drei Schritten.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/versicherung-wohngebaeudeversicherung-autoversicherung-li.3590798",
+      "image_url": "https://www.sueddeutsche.de/2024/02/25/5bda9263-7f8a-47a1-a6ae-6155b8551d7a.jpeg?rect=75,0,1200,900&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Wettbewerb:Das Kartellamt braucht einen neuen Chef",
+      "teaser": "17 Jahre lang hat Andreas Mundt das Bundeskartellamt geführt, jetzt geht er in den Ruhestand. Unklar ist, wer ihm an der Spitze der Behörde folgen wird.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/bundeskartellamt-andreas-mundt-nachfolge-wettbewerb-2027-li.3600998",
+      "image_url": "https://www.sueddeutsche.de/2026/05/05/aaba847a-954d-4af9-8e47-6e1d882d7d14.jpg?rect=254,0,3389,2542&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungKonjunktur:Die Stimmung in Deutschland ist schlechter als die Lage",
+      "teaser": "Angesichts der großen Probleme schlägt sich die Wirtschaft in einigen Bereichen erstaunlich gut. Es gibt viele Argumente für den Standort Deutschland.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/standort-deutschland-konjunktur-kommentar-wirtschaft-deutsche-unternehmen-li.3592241",
+      "image_url": "https://www.sueddeutsche.de/2026/12/18/6f2f98a3-36c7-43ed-afdb-3aaa3288ab61.jpg?rect=190,0,3620,2715&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Vonovia-Chef:„Die Debatte um die Vergesellschaftung hat schon jetzt großen Schaden angerichtet“",
+      "teaser": "In Berlin will die Linke Deutschlands größtem Vermieter die Wohnungen abnehmen. Vonovia-Chef Mucic spricht über die Folgen – und erklärt, warum Mieten seiner Ansicht nach stärker ans Einkommen gekoppelt werden sollten.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/vonovia-mucic-berlin-linke-afd-mieten-li.3590796",
+      "image_url": "https://www.sueddeutsche.de/2026/12/18/6bb4cbea-d21d-49c3-a775-8c4f939e28f1.jpg?rect=449,237,3505,2629&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Arbeitsmarkt:Jeder vierte Industriebetrieb will 2027 Jobs abbauen",
+      "teaser": "Nach einer DIHK-Umfrage möchte sich mehr als jedes vierte Industrieunternehmen in den kommenden zwölf Monaten von Mitarbeitern trennen.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/dihk-buerokratie-industrie-energiepreise-li.3601517",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/88b51bd9-2170-4cf3-94ba-ecf1692cfbd3.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Autoindustrie:Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+      "teaser": "Die Volksrepublik exportiert so viele Autos wie nie zuvor. Doch auf dem Heimatmarkt steckt die Branche in einer Krise.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/china-autoindustrie-exporte-gewinne-preiskampf-li.3601519",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/fcd17ea1-7186-4cd5-9a83-74c1d71b456a.jpg?rect=262,0,3476,2607&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Schienennetz:Netzagentur kritisiert Baustellen-Management der Bahn",
+      "teaser": "Die Deutsche Bahn muss viel bauen, um den Investitionsstau abzubauen. Doch die Baustellen-Kommunikation hält der Chef der Netzagentur für nicht ausreichend.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/zug-reparatur-infrastruktur-fahrplan-verspaetung-gleise-baustelle-schienenersatzverkehr-li.3601437",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/75c35f14-8d28-4750-baf1-e7bf17be44d0.jpg?rect=344,262,3184,2388&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Datenschutz:Gericht verbietet Meta Verkauf von smarten Brillen in den Niederlanden",
+      "teaser": "Der Konzern argumentiert, Nutzer seien verantwortlich für den Missbrauch der filmenden Brillen. Das sehen die Richter in Amsterdam anders und schaffen möglicherweise einen Präzedenzfall für andere Länder.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/meta-smart-glasses-niederlande-datenschutz-ray-ban-li.3601022",
+      "image_url": "https://www.sueddeutsche.de/2026/12/24/1498fd96-624f-4408-ad86-a9a425471ccd.jpg?rect=149,0,3333,2500&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Generationenkonflikt:„Hört auf zu streiten, schmückt endlich den Baum fertig“",
+      "teaser": "An Heiligabend zoffen sich im Hause Mustermann drei Generationen um die Frage, wer es eigentlich schwerer hat im Leben. Kommt Ihnen bekannt vor? Ein paar wirtschaftliche Fakten, damit Sie für die Feiertage besser vorbereitet sind.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/wirtschaft/generationenkonflikt-rente-sozialabgaben-miete-aufstiegschancen-e513178/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/bc462555-1e78-43b4-a26a-21e93bba1c9e.jpg?rect=240,0,1440,1080&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Lindt:„Es tut mir weh, unsere Produkte im Ausverkauf zu sehen“",
+      "teaser": "Der Schweizer Schokoladenhersteller Lindt hat die Preise zu stark erhöht. Rabatte sollen die Trendwende bringen. Aber wird das reichen, um Kunden und Investoren zu beruhigen?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/lindt-schokolade-goldhase-preiserhoehung-ernst-tanner-li.3597912",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/5b720975-33ba-46b5-9afe-3902d03cd79e.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Sicherheit:Der Reichtum wächst, die Tresore werden schwerer",
+      "teaser": "Der Einbruch bei der Sparkasse Gelsenkirchen vor einem Jahr verunsicherte viele Menschen. Davon profitieren Hersteller von Panzerschränken wie Hartmann Tresore. Ihr Geschäft spiegelt wider, wie sich Ängste und Wohlstand entwickeln.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/hartmann-tresore-gelsenkirchen-einbruch-li.3590168",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/0eba0a28-0743-44b4-9009-545b44cf9301.jpg?rect=341,0,3556,2667&width=240&fm=jpeg&q=60"
+    }
+  ]
+}

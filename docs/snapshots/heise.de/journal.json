@@ -1,0 +1,188 @@
+{
+  "timestamp": "2026-12-31T11:58:52+00:00",
+  "url": "https://www.heise.de/newsticker/journal/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+      "teaser": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
+      "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html",
+      "image_title": "Helfer im Drohnenvisier - Ruben Neugebauer vor Cadus-Bulli"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "teaser": "Weniger Bildschirmzeit, mehr rausgehen, endlich rauchfrei – Vorsätze umzusetzen ist schwierig. c’t-Redakteure empfehlen Helfer, mit denen es wirklich klappt.",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
+    },
+    {
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
+      "image_title": "KI-Update-Logo"
+    },
+    {
+      "title": "OnePlus 15 wird zum FunklaborQualcomm-Modem funkt auch mit LoRa und DECT",
+      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem des OnePlus 15: Es funkt auch mit LoRa und DECT.",
+      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
+      "image_title": "Screenshot vom Vortrag auf dem 40C3"
+    },
+    {
+      "title": "RatgeberVorsicht, Kunde: MediaMarkt Tarifwelt liefert Galaxy mit griechischer Kennung",
+      "url": "https://www.heise.de/ratgeber/Vorsicht-Kunde-MediaMarkt-Tarifwelt-liefert-Galaxy-mit-griechischer-Kennung-11499857.html",
+      "image_title": "Ein Mann hält zwei Schachteln mit einer antiken Säule und einem Smartphone."
+    },
+    {
+      "title": "MeinungKlimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
+      "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
+      "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
+    },
+    {
+      "title": "UpdateHintergrundWie der CCC zur größten Hackerparty Europas wurde",
+      "url": "https://www.heise.de/hintergrund/Wie-der-CCC-gress-zur-groessten-Hackerparty-Europas-wurde-11558196.html",
+      "image_title": "Collage aus dem Schriftzug Eidelstedter Bürgerhaus und einem beleuchteten Veranstaltungsgebäude"
+    },
+    {
+      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
+      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
+      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+    },
+    {
+      "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
+      "teaser": "Motorolas MC68000-Prozessor war der Grundstein für die 16/32-Bit-Generation der Homecomputer und wäre fast das Herz des IBM-PCs geworden.",
+      "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html"
+    },
+    {
+      "title": "c’t-Webinar: Photovoltaik für Einsteiger",
+      "teaser": "Module, Wechselrichter, Speicher: Im Webinar lernen Einsteiger, wie sie ihre Photovoltaikanlage richtig planen und wirtschaftlich bewerten.",
+      "url": "https://www.heise.de/news/c-t-Webinar-Photovoltaik-fuer-Einsteiger-11559652.html",
+      "image_title": "Glühbirne mit einem kleinen Hausdach und Solarpanel als Symbol für Solarenergie, daneben das Logo 'c't webinar"
+    },
+    {
+      "title": "#FamilyAdminDay 2026 – Heute feiern wir die Technikhelfer mit Familiensinn",
+      "teaser": "Am 26. Dezember ist der FamilyAdminDay: der Tag für alle Technikhelfer, die bei ihren Liebsten die Technik am Laufen halten.",
+      "url": "https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html",
+      "image_title": "Hide-the-Pain-Harold als Weihnachtsmann"
+    },
+    {
+      "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+      "teaser": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+      "url": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html"
+    },
+    {
+      "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
+      "teaser": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
+      "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html",
+      "image_title": "KI-Update-Logo"
+    },
+    {
+      "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
+      "teaser": "Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Unser Browser-Tool simuliert Retro-Sounds – inklusive MIDI-Musik und Headcrash.",
+      "url": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html",
+      "image_title": "Unser \"Festplattenspieler\" in voller Pracht mit verschneiten Laufwerken, Modem, Mailbox und Spektrumgruß"
+    },
+    {
+      "title": "Software Testing: Driver, Navigator, Observer – 45 Minuten exploratives Testen",
+      "teaser": "Wie Entwicklerteams explorative Test-Sessions selbst organisieren und strukturieren, erklärt Felix Tensing im Podcast mit Richard Seidl.",
+      "url": "https://www.heise.de/blog/Software-Testing-Driver-Navigator-Observer-45-Minuten-exploratives-Testen-11570371.html",
+      "image_title": "Eine Person vor dunklem Hintergrund neben dem Text Bestellt, aber nicht gebraucht"
+    },
+    {
+      "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+      "teaser": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
+      "url": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html",
+      "image_title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma Mac & i-Podcast"
+    },
+    {
+      "title": "c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
+      "teaser": "KI muss nicht zwangsläufig bei Anthropic oder OpenAI laufen. Mit der richtigen Ausstattung erzeugt auch der eigene Rechner Token – ohne monatliche Kosten.",
+      "url": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html"
+    },
+    {
+      "title": "Kommentar: Selftracking und die Macht der Zahlen",
+      "teaser": "Schlafscore, Schrittziel, Aktivitätsring: Selftracking-Apps machen den Alltag messbar, doch die Zahlen sind weniger neutral, als sie wirken.",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "teaser": "Weniger Bildschirmzeit, mehr rausgehen, endlich rauchfrei – Vorsätze umzusetzen ist schwierig. c’t-Redakteure empfehlen Helfer, mit denen es wirklich klappt.",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
+    },
+    {
+      "title": "Gute Vorsätze und warum es so schwierig ist, sie einzuhalten",
+      "teaser": "Neues Jahr, neue Vorsätze: Doch warum fällt es so schwer, sie durchzuhalten – und was lässt sich dagegen tun? Hilfe verschafft ein Blick in die Wissenschaft.",
+      "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
+      "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
+    },
+    {
+      "title": "Die jüngsten Themen im heise newsticker",
+      "teaser": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
+      "url": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html",
+      "image_title": "Person tippt im Dunkeln auf Laptop; Mittwoch: Journalisten-Doxxing, Starship-Wiederverwendbarkeit, KI-Regulierungsgesetz, KI-Angriffsschutz & Govee-Lücken"
+    },
+    {
+      "title": "Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
+      "teaser": "„Ich mag Journalisten nicht”, begründet der Täter das umfassende Doxxing französischer Journalisten, samt Pseudonymen, Adressen und Ausweisfotos.",
+      "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html",
+      "image_title": "Französische Presseausweise"
+    },
+    {
+      "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "MeinungElektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    }
+  ]
+}

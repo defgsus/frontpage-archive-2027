@@ -1,0 +1,347 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.volksstimme.de/panorama",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://data-11c63b1cbc.volksstimme.de/iomm/latest/bootstrap/loader.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://applets.ebxcdn.com/ebx.js",
+      "id": "ebx",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/scripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/adScripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.dl.volksstimme.de/bineosmgm/content/Bineos_2_0/bineos.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Nationalspielerin Lea Schüller auf Leihbasis nach Frankfurt",
+      "url": "https://www.volksstimme.de/panorama/nationalspielerin-lea-schuller-auf-leihbasis-nach-frankfurt-4382186",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/97b465c6-009c-4fcc-8e6b-389d149cb291.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Lea Schüller (M) kommt auf Leihbasis zu Eintracht Frankfurt.",
+      "topic": "Fußball"
+    },
+    {
+      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
+      "url": "https://www.volksstimme.de/panorama/auswartiges-amt-keine-deutschen-bei-busunfall-in-der-turkei-4382183",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b0af7d25-299f-4625-beba-96848d1d7d96.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Das Dach des Busses wurde fast vollständig abgerissen.",
+      "topic": "Schwerer Unfall"
+    },
+    {
+      "title": "Südsee und Neuseeland begrüßen 2027 - Partys in aller Welt",
+      "url": "https://www.volksstimme.de/panorama/sudsee-und-neuseeland-begrussen-2027-partys-in-aller-welt-4382065",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/f69d7103-ac3d-49c3-ae9f-d5524c550260.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "In der Südsee und in Neuseeland hat 2027 bereits begonnen. (Symbolbild)",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Das neue Jahr beginnt mit Regen und Schnee",
+      "url": "https://www.volksstimme.de/panorama/das-neue-jahr-beginnt-mit-regen-und-schnee-4382176",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/458f7cfb-ee6a-4d70-9250-8c6063ef6806.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "2027 beginnt mit Regen im Flachland und Schnee in den Bergen. (Archivbild)",
+      "topic": "Wetter nach dem Jahreswechsel"
+    },
+    {
+      "title": "Dynamo-Profi nach Hirnblutung: Sohn im Arm der größte Sieg",
+      "url": "https://www.volksstimme.de/panorama/dynamo-profi-nach-hirnblutung-sohn-im-arm-der-grosste-sieg-4382167",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1d1ad636-a0fe-4bfa-818e-6b911c996d93.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Bünning musste im Mai notoperiert werden. (Archivbild)",
+      "topic": "2. Fußball-Bundesliga"
+    },
+    {
+      "title": "Staatsanwalt: Holt will nicht 20 Jahre in Dubai verbringen",
+      "url": "https://www.volksstimme.de/panorama/staatsanwalt-holt-will-nicht-20-jahre-in-dubai-verbringen-4381372",
+      "topic": "Geflüchteter Windkraftbetrüger"
+    },
+    {
+      "title": "Sachsen-Anhalt stellt trotz Haushaltssperre Referendare ein",
+      "url": "https://www.volksstimme.de/panorama/sachsen-anhalt-stellt-trotz-haushaltssperre-referendare-ein-4381777",
+      "topic": "Schulen"
+    },
+    {
+      "title": "Raketensystem für „Artemis“-Mission zum Startplatz gerollt",
+      "url": "https://www.volksstimme.de/panorama/raketensystem-fur-artemis-mission-zum-startplatz-gerollt-4380815",
+      "topic": "Raumfahrt"
+    },
+    {
+      "title": "AfD-Politiker Baumann: Wahl in Magdeburg nur Zwischenschritt",
+      "url": "https://www.volksstimme.de/panorama/afd-politiker-baumann-wahl-in-magdeburg-nur-zwischenschritt-4370078",
+      "topic": "Ministerpräsidentenwahl"
+    },
+    {
+      "title": "Die ollen Römer sind an allem Schuld",
+      "url": "https://www.volksstimme.de/panorama/aufgespiesst/die-ollen-romer-sind-an-allem-schuld-4381761",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/40809848-0372-49be-8f59-244fb1d101a1.jpeg?rect=115%2C0%2C600%2C471&width=100",
+      "image_title": "Schlagloch-Alarm!",
+      "topic": "Aufgespießt"
+    },
+    {
+      "title": "Morgenstund hat Stress im Mund",
+      "url": "https://www.volksstimme.de/panorama/aufgespiesst/morgenstund-hat-stress-im-mund-4381168",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/52f0fb91-4553-4843-a67d-c4421aa7e2d2.jpeg?rect=120%2C88%2C600%2C472&width=100",
+      "image_title": "Aufstehen!!!!!!!!!!!!",
+      "topic": "Aufgespießt"
+    },
+    {
+      "title": "Park-Not – Schuld sind die Autos",
+      "url": "https://www.volksstimme.de/panorama/aufgespiesst/park-not-schuld-sind-die-autos-4380592",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/de1b29c8-1074-4ada-b04f-10063336f604.jpeg?rect=120%2C0%2C598%2C471&width=100",
+      "image_title": "Drängel-Modus beim Parken.",
+      "topic": "Aufgespießt"
+    },
+    {
+      "title": "Er macht doch nur seinen Job",
+      "url": "https://www.volksstimme.de/panorama/aufgespiesst/er-macht-doch-nur-seinen-job-4380117",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/a9af3d65-bbf4-4662-9fc2-b498e395e7da.jpeg?rect=120%2C0%2C599%2C472&width=100",
+      "image_title": "Saugen bis die Polizei kommt.",
+      "topic": "Aufgespießt"
+    },
+    {
+      "title": "Auf die Gesundheit",
+      "url": "https://www.volksstimme.de/panorama/aufgespiesst/auf-die-gesundheit-4378367",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/22/8d9cb855-20c3-4d2a-8963-21e197037b7c.jpeg?rect=0%2C75%2C800%2C450&width=100",
+      "image_title": "Prost!",
+      "topic": "Aufgespießt"
+    },
+    {
+      "title": "Wie ein Wickelkleid eine Frau weltberühmt machte",
+      "url": "https://www.volksstimme.de/panorama/stars/wie-ein-wickelkleid-eine-frau-weltberuhmt-machte-4382105",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/71b4da15-ed73-4035-8532-e1c09834f76a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Designerin wird 80 Jahre alt. (Archivfoto)",
+      "topic": "Promi-Geburtstag"
+    },
+    {
+      "title": "„Liebeskummer lohnt sich nicht“: Siw Malmkvist wird 90",
+      "url": "https://www.volksstimme.de/panorama/stars/liebeskummer-lohnt-sich-nicht-siw-malmkvist-wird-90-4382066",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/99f784bd-1dcf-45df-8b15-deb15d29e942.jpeg?rect=0%2C197%2C2048%2C1152&width=100",
+      "image_title": "Mit „Liebeskummer lohnt sich nicht“ feierte die Schwedin in den 1960er Jahren ihren endgültigen Durchbruch in Deutschland. (Archivbild)",
+      "topic": "Runder Geburtstag"
+    },
+    {
+      "title": "Macher von „Wallace und Gromit“ wird zum Ritter geschlagen",
+      "url": "https://www.volksstimme.de/panorama/stars/macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-4381991",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/10126c3c-4b36-4160-8248-887048779f8f.jpeg?rect=0%2C136%2C2048%2C1152&width=100",
+      "image_title": "Nick Park wird für seine Verdienste mit dem Ritterschlag ausgezeichnet. (Archivbild)",
+      "topic": "Ehrungen des Königshauses"
+    },
+    {
+      "title": "„Boxhagener Platz“: Schauspielerin Gudrun Ritter ist tot",
+      "url": "https://www.volksstimme.de/panorama/stars/boxhagener-platz-schauspielerin-gudrun-ritter-ist-tot-4381809",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/d9456cf6-6d35-4a7d-b00c-90b9358a7147.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Schauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. (Archivbild)",
+      "topic": "Theater, Film und Fernsehen"
+    },
+    {
+      "title": "„Dune 3“ soll nach Wirbel um Dalai Lama in China starten",
+      "url": "https://www.volksstimme.de/panorama/stars/dune-3-soll-nach-wirbel-um-dalai-lama-in-china-starten-4381532",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/010f8de8-5093-4410-8d84-f7c9c8668376.jpeg?rect=0%2C109%2C2048%2C1152&width=100",
+      "image_title": "„Dune 3“ soll an Silvester in die chinesischen Kinos kommen. (Archivbild)",
+      "topic": "Kino"
+    },
+    {
+      "title": "Schulze kündigt Neuwahl des CDU-Landesvorstands an - Müller will kandidieren",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/cdu-wahl-niederlage-sven-schulze-sepp-mueller-kandidatur-4315685",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/07/d3bd7a0d-6ab3-44fc-9124-b8bca36ffcc0.jpeg?rect=0%2C14%2C2875%2C1617&width=100",
+      "image_title": "Sachsen-Anhalts derzeitiger Ministerpräsident Sven Schulze zieht Konsequenzen nach der Niederlage bei der Landtagswahl. Im Herbst soll es eine Neuwahl für den CDU-Landesvorstand geben.",
+      "topic": "Nach Landtagswahlen in Sachsen-Anhalt"
+    },
+    {
+      "title": "Revolverheld Merz",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/revolverheld-merz-4282764",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/07/09/c33015d6-94d6-4cd9-b39a-b82fd5ee8540.jpeg?rect=0%2C83%2C2048%2C1151&width=100",
+      "image_title": "<source><sha1>Tb1l2f9oYf6Wsb4oO0e6595tU5f</sha1><p>Das Entschlossene, das Django-Mäßige hat ihm schon immer ein bisschen gefehlt. So sehr er sich auch mühte – Bundeskanzler Friedrich Merz (CDU) kann einfach nicht glaubhaft die große Härte. Die es bei einem Staatenlenker definitiv manchmal braucht. </p><p>Das hat der türkische Präsident Recep Tayyip Erdogan offensichtlich messerscharf erkannt. Und unseren Kanzler umgehend mit ein paar einschlägigen Argumenten versorgt.</p><p>In Form eines scharfen Revolvers. Eine Schachtel Munition obendrauf, um auch komplexere Argumentationslinien durchsetzen zu können. Okay, nicht nur Merz bekam so eine Knarre, alle hochrangigen Teilnehmer des Nato-Gipfels in Ankara wurden damit versorgt. Briten-Premier Keir Starmer hat es ausgeplaudert.</p><p>Merz hat das Geschenk lieber dem deutschen Botschafter in der Türkei übergeben. Der soll es im Einklang mit allen waffenrechtlichen Bestimmungen ordnungsgemäß nach Deutschland transferieren, wo dem Revolver einen Platz im Devotionalien-Kabinett der Bundesregierung winkt. </p><p>Knallharte Kanzler-Entscheidung, fast ein bisschen Django-mäßig. </p>",
+      "topic": "Aufgespießt"
+    },
+    {
+      "title": "Nach Angriff in Dölzig: Das sagt Carmen Zander über erschossenen Tiger",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/carmen-zander-tiger-angriff-doelzig-statement-4253839",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/05/21/340c2eea-aa3f-41ba-b73b-f99afd6542e4.jpeg?rect=0%2C174%2C3088%2C1737&width=100",
+      "image_title": "\"Tiger-Königin\" Carmen Zander mit einem Tiger: Eines ihrer Tiere hat in Dölzig an der Grenze zu Sachsen-Anhalt zuletzt einen 72-jährigen Helfer angegriffen und schwer verletzt.",
+      "topic": "\"Ich hab' nichts falsch gemacht\""
+    },
+    {
+      "title": "DDR-Schiff aus dem Kalten Krieg: Wie die „Cottbus“ vor Indonesien versenkt wurde",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/ddr-schiff-kalter-krieg-volksmarine-cottbus-versenkt-indonesien-4246307",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/05/07/0294614f-f721-465a-87dc-af892efff31e.jpeg?rect=2%2C0%2C956%2C538&width=100",
+      "image_title": "Das ehemalige DDR-Landungsschiff \"Cottbus\" diente zuletzt als \"KRI Teluk Hading\" bei der indonesischen Armee.",
+      "topic": "Landungsschiff der Volksmarine"
+    },
+    {
+      "title": "Bauernregel widerlegt? Was hinter dem Mythos der Eisheiligen steckt",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/eisheilige-2026-bauernregel-mythos-frost-mai-joerg-kachelmann-dwd-3832400",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/05/11/8df5aa19-98d9-4288-8bd9-e929b189995d.jpeg?rect=225%2C333%2C3549%2C1996&width=100",
+      "image_title": "Die Eisheiligen sind eine alte Bauernregel. Doch was ist wirklich dran an der Wettervorhersage?",
+      "topic": "Frost Mitte Mai"
+    },
+    {
+      "title": "Neuer Fall von Schweinepest in Brandenburg bestätigt",
+      "url": "https://www.volksstimme.de/panorama/neuer-fall-von-schweinepest-in-brandenburg-bestatigt-4382166",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/4b09bc85-c0ec-4151-a896-c7ec37052221.jpeg?rect=0%2C92%2C2048%2C1152&width=100",
+      "image_title": "Im Landkreis Märkisch-Oderland ist ein neuer Schweinepest-Fall bei einem Wildschwein aufgetreten. (Archivbild)",
+      "topic": "Tierseuche"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien - Mindestens 28 Tote",
+      "url": "https://www.volksstimme.de/panorama/lawine-verschuttet-dorf-in-indien-mindestens-28-tote-4382136",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7fbd95ca-faa6-4a8c-ad44-9959c0e3d7c6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Arbeiter räumen am Ufer des Dal-Sees am Stadtrand von Srinagar im indisch kontrollierten Kaschmir Schnee. (Bild vom 29.12)",
+      "topic": "Notfälle"
+    },
+    {
+      "title": "Sturm, Regen und Schnee zum Start ins neue Jahr",
+      "url": "https://www.volksstimme.de/panorama/sturm-regen-und-schnee-zum-start-ins-neue-jahr-4382164",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7a7a23df-03c9-4b04-8b18-1bf3e64679d2.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Das neue Jahr startet wettertechnisch turbulent. (Symbolbild)",
+      "topic": "Wetter-Vorhersage"
+    },
+    {
+      "title": "22-Jähriger in Dresden durch Schüsse schwer verletzt",
+      "url": "https://www.volksstimme.de/panorama/22-jahriger-in-dresden-durch-schusse-schwer-verletzt-4382157",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/c530d104-e91a-4945-a0f0-3c87f207fa7f.jpeg?rect=0%2C112%2C2048%2C1152&width=100",
+      "image_title": "Erneut sind in Dresden Schüsse gefallen. (Symbolbild)",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "Minderjährige bewerfen Polizei mit Böllern und Eiern",
+      "url": "https://www.volksstimme.de/panorama/minderjahrige-bewerfen-polizei-mit-bollern-und-eiern-4382155",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/67dbd1fe-2c2f-412a-987d-d90253113f77.jpeg?rect=0%2C143%2C2048%2C1152&width=100",
+      "image_title": "In Bremen wird die Polizei mit Feuerwerkskörpern angegriffen. (Symbolbild)",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "„Ruhe vor dem Sturm“ - Nacht vor Silvester noch recht ruhig",
+      "url": "https://www.volksstimme.de/panorama/ruhe-vor-dem-sturm-nacht-vor-silvester-noch-recht-ruhig-4382151",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/0bf8ece9-d720-448c-b9a7-39accbc557f3.jpeg?rect=0%2C113%2C2048%2C1152&width=100",
+      "image_title": "„Eine richtig gute Nacht“: Die zwischenzeitliche Bilanz der Berliner Polizei fällt positiv aus. Doch die Silvesternacht kommt erst noch.",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "RB-Star Baumgartner verkündet: „Unsere Familie wächst“",
+      "url": "https://www.volksstimme.de/panorama/rb-star-baumgartner-verkundet-unsere-familie-wachst-4382146",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/c1e3c47b-62d6-4e22-befe-25259c5daf7a.jpeg?rect=0%2C104%2C2048%2C1152&width=100",
+      "image_title": "Baumgartner verkündete die Nachricht bei Instagram. (Archivbild)",
+      "topic": "Bei Instagram"
+    },
+    {
+      "title": "Bewölkt und nass - so startet im Nordwesten das neue Jahr",
+      "url": "https://www.volksstimme.de/panorama/bewolkt-und-nass-so-startet-im-nordwesten-das-neue-jahr-4382144",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/d6064f9a-9c0a-442c-976d-ec3f72cdeecb.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Im Nordwesten gestaltet sich der Übergang ins neue Jahr nass und bewölkt - mit Aussicht auf Schnee. (Symbolbild)",
+      "topic": "Wetter"
+    },
+    {
+      "title": "Noch vor Silvester: Beschädigungen durch Pyrotechnik",
+      "url": "https://www.volksstimme.de/panorama/noch-vor-silvester-beschadigungen-durch-pyrotechnik-4382139",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/2416a305-a1db-45e1-ade6-9758a1079fd2.jpeg?rect=0%2C102%2C2048%2C1152&width=100",
+      "image_title": "Noch vor Silvester gibt es erste Beschädigungen. (Symbolbild)",
+      "topic": "Feuerwerk"
+    },
+    {
+      "title": "Reisebus stürzt in der Türkei in den Abgrund - 23 Tote",
+      "url": "https://www.volksstimme.de/panorama/reisebus-sturzt-in-der-turkei-in-den-abgrund-23-tote-4382116",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/108c6dae-2bb0-4fb9-a06e-ec937860d17c.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Das Dach des Busses wurde fast vollständig abgerissen.",
+      "topic": "Schwerer Unfall"
+    },
+    {
+      "title": "Weniger Zugausfälle, aber mehr Verspätungen in Thüringen",
+      "url": "https://www.volksstimme.de/panorama/weniger-zugausfalle-aber-mehr-verspatungen-in-thuringen-4382134",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/e2c79a0e-ae12-4237-8e3c-c3bf5c05e192.jpeg?rect=0%2C13%2C2048%2C1152&width=100",
+      "image_title": "Auch mit bis zu fünf Minuten Verspätung gilt ein Nahverkehrszug noch als pünktlich. (Symbolbild)",
+      "topic": "Schienennahverkehr"
+    },
+    {
+      "title": "Böller durch Fenster geworfen - zwei 14-Jährige verletzt",
+      "url": "https://www.volksstimme.de/panorama/boller-durch-fenster-geworfen-zwei-14-jahrige-verletzt-4382131",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/234bd03d-9749-42ec-86da-1f56a33b0782.jpeg?rect=0%2C103%2C2048%2C1152&width=100",
+      "image_title": "Zwei 14-Jährige werden durch einen Böllerwurf verletzt. (Symbolbild)",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "Susanne Holst hört bei der „Tagesschau“ auf",
+      "url": "https://www.volksstimme.de/panorama/susanne-holst-hort-bei-der-tagesschau-auf-4382126",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/5dd3cca8-fd8a-430a-b769-1a801d1be910.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Susanne Holst kündigte ihren Abschied an. (Archivbild)",
+      "topic": "Schluss nach 25 Jahren"
+    },
+    {
+      "title": "Kann der „Dry January“ weg? Wie sich Alkoholkonsum wandelt",
+      "url": "https://www.volksstimme.de/panorama/kann-der-dry-january-weg-wie-sich-alkoholkonsum-wandelt-4382070",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/a9d8be24-7d65-4748-8a50-7de9d3934642.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Hochsaison des Anstoßens: Feste wie Weihnachten und Silvester sind weiterhin mit vielen Ritualen verbunden, bei denen Alkohol eine Rolle spielt. (Archivbild)",
+      "topic": "Bier, Wein und Co."
+    },
+    {
+      "title": "Kubicki will sich im Wahlkampf im Norden voll reinhängen",
+      "url": "https://www.volksstimme.de/panorama/kubicki-will-sich-im-wahlkampf-im-norden-voll-reinhangen-4382100",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/bb1606b1-02c4-4427-9758-4e13cb136e3b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "FDP-Parteichef Wolfgang Kubicki will sich vor allem auf den Wahlkampf in Schleswig-Holstein konzentrieren. (Archivbild)",
+      "topic": "„Das volle Programm“"
+    },
+    {
+      "title": "Erste Bilanz 2026: Weniger Fahrgäste von Diebstahl betroffen",
+      "url": "https://www.volksstimme.de/panorama/erste-bilanz-2026-weniger-fahrgaste-von-diebstahl-betroffen-4382103",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/93d84e11-3308-4d8a-bd7c-6a44c5b2ac78.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Tausende Sicherheitsmitarbeiter sind im Einsatz. (Symbolbild)",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "Pergamonmuseum: Rund 10.000 Tickets verkauft",
+      "url": "https://www.volksstimme.de/panorama/pergamonmuseum-rund-10-000-tickets-verkauft-4382107",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/501f5c26-2bb2-4719-9286-fdcc1fbe5618.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Der erste Teil des Pergamonmuseums soll im Juni 2027 wieder öffnen. (Archivbild)",
+      "topic": "Geplante Wiedereröffnung"
+    },
+    {
+      "title": "Warum sich Parteien schon für das Wahljahr 2029 vorbereiten",
+      "url": "https://www.volksstimme.de/panorama/warum-sich-parteien-schon-fur-das-wahljahr-2029-vorbereiten-4382108",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/690356e5-2760-4e02-80e6-44b365db6c14.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Halbzeit der Thüringer Landesregierung unter Ministerpräsident Mario Voigt (CDU) ist noch nicht erreicht. Doch die Parteien sortieren sich schon teils für den Wahlkampf 2029. (Symbolbild)",
+      "topic": "Langzeit-Strategien"
+    },
+    {
+      "title": "Biathlet Horn eröffnet Hotel – für Weltcup schon ausgebucht",
+      "url": "https://www.volksstimme.de/panorama/biathlet-horn-eroffnet-hotel-fur-weltcup-schon-ausgebucht-4382095",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/662e3047-bc77-4ca9-ab6c-dc073b9ba4f5.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Hat ein Hotel eröffnet: Biathlet Philipp Horn. (Archivbild)",
+      "topic": "Abseits der Loipe"
+    },
+    {
+      "title": "Notfalltipps für Japans tückische Neujahrsklöße",
+      "url": "https://www.volksstimme.de/panorama/notfalltipps-fur-japans-tuckische-neujahrsklosse-4382094",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/c296250c-5f09-43d8-bce3-b62d3cdc25d3.jpeg?rect=0%2C192%2C2048%2C1152&width=100",
+      "image_title": "Medien und Behörden in Japan geben Notfalltipps bei Erstickungsgefahr durch Mochi-Reisklöße. (Archivbild)",
+      "topic": "Erstickungsgefahr"
+    }
+  ]
+}

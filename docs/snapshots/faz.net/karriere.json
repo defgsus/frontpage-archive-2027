@@ -1,0 +1,231 @@
+{
+  "timestamp": "2026-12-31T11:58:58+00:00",
+  "url": "https://www.faz.net/aktuell/karriere-hochschule/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Kolumne „Mein Urteil“: Versetzungen wegen Konflikten sind möglich",
+      "teaser": "Ein neues Arbeitsrechtsurteil zeigt: Arbeitgeber dürfen Arbeitnehmer versetzen, um damit Streit in der Belegschaft zu lindern. Allerdings birgt diese Rechtsprechung auch Risiken.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/mein-urteil/versetzungen-wegen-konflikten-sind-moeglich-accg-201794969.html"
+    },
+    {
+      "title": "FAZ+Die Karrierefrage: Wie stocke ich meine Arbeitszeit auf?",
+      "teaser": "Steigende Lebenshaltungskosten oder das Ende einer Lebensphase: Viele, die in Teilzeit arbeiten, wollen ihre Stunden erhöhen. Aber der Arbeitgeber spielt nicht mit. Wie es trotzdem klappen kann.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/nach-elternzeit-oder-reduzierung-wie-stocke-ich-arbeitszeit-wieder-auf-201798854.html",
+      "image_url": "https://media0.faz.net/image/w1200/5c22a8db62fe/w6000h3375x0y107/202612/9c38419b-b201-4002-be5b-01c61a6665b9/wieder-mehr-stunden-arbeiten.webp",
+      "image_title": "Wieder mehr Stunden arbeiten – das zu erreichen, kann von gut platzierten Argumenten abhängen"
+    },
+    {
+      "title": "Soziologie-Debatte: Der große Wurf ist nahezu unmöglich",
+      "teaser": "Die Publikationspraxis in den Sozialwissenschaften verhindert das Entstehen großer Gedanken und Werke. Sich ihr zu entziehen, ist schwer.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/gefangen-im-detail-zur-laufenden-soziologie-debatte-accg-201795035.html",
+      "image_url": "https://media0.faz.net/image/w1200/faca7c274ec6/w3000h1687x0y154/201411/431.0.36350142/sammelstelle-der-staendig.webp",
+      "image_title": "Sammelstelle der ständig wachsenden Publlikationslasten: Blick in eine Universitätsbibliothek"
+    },
+    {
+      "title": "Urlaubsplanung 2027: Für Fans von Brückentagen ist kaum etwas zu holen",
+      "teaser": "Wer sich 2027 dank geschicktem Jonglieren mit Brückentagen mehr Urlaub verschaffen wollte, wird bitter enttäuscht. Die Feiertage liegen 2027 nicht arbeitnehmerfreundlich. Wann sich ein paar freie Tage am Stück rausschlagen lassen.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/brueckentage-2027-so-viele-feiertage-fallen-aufs-wochenende-accg-201650572.html",
+      "image_url": "https://media0.faz.net/image/w1200/b4ecc98529ff/w4000h2250x0y375/202304/43600.0.1684722874/ohne-brueckentage-an-den.webp",
+      "image_title": "Ohne Brückentage an den Strand: 2027 fallen viele Feiertage aufs Wochenende."
+    },
+    {
+      "title": "Selecta One: Weihnachtssterne für die Welt",
+      "teaser": "Selecta One ist einer der führenden Pflanzenzüchter der Welt. Chef Per Klemm erklärt, wie er eine der erfolgreichsten Zierpflanzensorten Europas geschaffen hat und wo „Europas China“ liegt.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/unternehmergespraech/selecta-one-weihnachtssterne-fuer-die-welt-accg-201806325.html",
+      "image_url": "https://media0.faz.net/image/w1100/dde687f25795/w5569h3133x0y585/ebcbd3e9-1bc9-4aaf-840b-c050fe9c6c51-VMue_SelectaOne_201647074_003.jpg/per-klemm-ist.webp",
+      "image_title": "Per Klemm ist Geschäftsführer von Selecta One."
+    },
+    {
+      "title": "FAZ+Überforderung im Schulalltag: Und nebenbei sollen Lehrer noch unterrichten",
+      "teaser": "Lehrkräfte sollen erziehen, therapieren und Konflikte schlichten. Bei all diesen Aufgaben drohen ausgerechnet die Lernwilligen aus dem Blick zu geraten.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/ueberforderung-von-lehrern-und-nebenbei-sollen-sie-noch-unterrichten-accg-201766470.html",
+      "image_url": "https://media0.faz.net/image/w1100/84a9bf39e46d/w4725h2658x0y251/202612/14454b2b-ed60-408f-a38f-196762d7b116/deutschunterricht-an-einem.webp",
+      "image_title": "Deutschunterricht an einem Gymnasium, undatiert, um 1970"
+    },
+    {
+      "title": "Archiv der Jugendkulturen: Das Gedächtnis der Subkultur",
+      "teaser": "Das Berliner Archiv der Jugendkulturen ist für die wissenschaftliche Erschließung der Subkultur unverzichtbar. Doch seine Finanzierung ist akut gefährdet.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/das-archiv-der-jugendkulturen-steht-vor-dem-aus-accg-201763244.html",
+      "image_url": "https://media0.faz.net/image/w1100/18c74eed2865/w3024h1701x0y799/202612/d8fec811-e560-4fb6-b533-a31f23778081/der-suedafrikanische-rapper.webp",
+      "image_title": "Der südafrikanische Rapper Patrick Mashegwana nutzte das Archiv zur Vorbereitung eines Culture Camps."
+    },
+    {
+      "title": "Kolumne „Uni live“: Was bringt Gruppenarbeit an der Uni?",
+      "teaser": "Viele Studis haben schlechte Erinnerungen an Gruppenarbeiten in Hochschulseminaren. Oft bleibt ein fades Gefühl zurück. Unsere Autorin hat nach den Gründen gesucht.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/wie-sinnvoll-ist-gruppenarbeit-an-hochschulen-201766245.html",
+      "image_url": "https://media0.faz.net/image/w920/5d0241aba9a6/w8012h4507x0y158/202612/f942b572-0d05-4d5d-892f-8cc4d0114846/die-gruppenarbeit-an.webp",
+      "image_title": "Die Gruppenarbeit an Hochschulen folgt eigenen Gesetzen."
+    },
+    {
+      "title": "Kolumne „Uni live“: Ein Studium sollte kein Wettbewerb sein",
+      "teaser": "Wie kann es sein, dass ausgerechnet Freunde an der Uni zu denjenigen werden, mit denen man sich ständig vergleicht? Eine Suche nach möglichen Gründen.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/freunde-als-konkurrenten-im-studium-201740811.html",
+      "image_url": "https://media0.faz.net/image/w1200/56bbfb465232/w5700h3206x0y594/202612/88098e9f-f342-41d4-8ec8-b507dc88926d/werden-wir-im-studium-zur.webp",
+      "image_title": "Werden wir im Studium zur Konkurrenz erzogen?"
+    },
+    {
+      "title": "Kolumne „Uni live“: Ein Studium sollte kein Wettbewerb sein",
+      "teaser": "Wie kann es sein, dass ausgerechnet Freunde an der Uni zu denjenigen werden, mit denen man sich ständig vergleicht? Eine Suche nach möglichen Gründen.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/freunde-als-konkurrenten-im-studium-201740811.html"
+    },
+    {
+      "title": "Kolumne „Uni live“: Studieren mit ADHS",
+      "teaser": "Jeder ist mal unkonzentriert oder zappelig. Unsere Autorin kennt es nicht anders. Für ihren Kampf mit der Bachelorarbeit hat sie sich therapeutische Hilfe geholt. In Medikamenten glaubt sie, die Lösung gefunden zu haben.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/studieren-mit-adhs-accg-201719381.html",
+      "image_url": "https://media0.faz.net/image/w1200/72faf2af2718/w3000h1687x0y204/201905/43600.0.658563247/der-weg-ist-oft-genauso-weit.webp",
+      "image_title": "Der Weg ist oft genauso weit weg wie das Ziel, wenn man mit einer ADHS-Diagnose studiert."
+    },
+    {
+      "title": "Kolumne „Uni live“: Studieren mit ADHS",
+      "teaser": "Jeder ist mal unkonzentriert oder zappelig. Unsere Autorin kennt es nicht anders. Für ihren Kampf mit der Bachelorarbeit hat sie sich therapeutische Hilfe geholt. In Medikamenten glaubt sie, die Lösung gefunden zu haben.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/studieren-mit-adhs-accg-201719381.html"
+    },
+    {
+      "title": "Neuorientierung im Job: Schaulaufen für den Jobwechsel",
+      "teaser": "Lohnt sich der Besuch einer Karrieremesse auch für Arbeitnehmer, die beruflich neu anfangen wollen? Ein Selbstversuch mit Tipps von einem Karrierecoach.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/schaulaufen-fuer-den-jobwechsel-accg-201761530.html",
+      "image_url": "https://media0.faz.net/image/w1200/b23982ee6fab/w4500h2531x0y261/202605/43601.0.2107777385/markt-der-moeglichkeiten-auf.webp",
+      "image_title": "Markt der Möglichkeiten: Auf Karrieretagen wie hier in Saarbrücken treffen Bewerber auf Unternehmen."
+    },
+    {
+      "title": "FAZ+Miteinander im Job: „Das Du kann ein Einfallstor für Übergriffigkeit sein“",
+      "teaser": "Du oder Sie: Die Anreden stehen für Begriffe wie Freundschaft oder Respekt – und die Aufregung darüber ist oft groß. Ein Linguist, eine Trainerin und ein Arbeitsrechtler erläutern, warum das so ist.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/richtige-anrede-im-job-wann-darf-ich-ein-du-ablehnen-201776036.html",
+      "image_url": "https://media0.faz.net/image/w1100/c674a365b9cf/w7952h4473x0y831/202407/43601.0.463160285/auch-im-beruf-laesst-sich.webp",
+      "image_title": "Auch im Beruf lässt sich Nähe nicht anordnen."
+    },
+    {
+      "title": "Entfernte Publikationen: Das seltsame Verschwinden von Fachartikeln",
+      "teaser": "Ein Juraprofessor publiziert dutzendfach Fachaufsätze, die danach still und leise wieder verschwinden. Der Fall wirft ein Schlaglicht auf eine zweifelhafte Verlagspraxis.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/die-zweifelhafte-publikationspraxis-eines-juraprofessors-accg-201697600.html",
+      "image_url": "https://media0.faz.net/image/w1100/de1451cece18/w3000h1688x0y155/201906/431.0.15017560/die-stille-depublikation-von.webp",
+      "image_title": "Die stille Depublikation von Fachartikeln kommt in Deutschland häufig vor, ist aber international unüblich"
+    },
+    {
+      "title": "Kolumne „Uni Live“: Mit Kränzen und Konfetti",
+      "teaser": "Während in Deutschland Studienabschlüsse eher nüchtern begangen werden, darf es in Italien etwas wilder und lauter werden. Ein Ansatz, der sich zu exportieren lohnt.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/wie-man-studienabschluesse-richtig-feiert-201696250.html",
+      "image_url": "https://media0.faz.net/image/w1100/5eec58c0c5f9/w4608h2592x0y360/202608/43601.0.2452620270/wer-in-italien-sein-studium.webp",
+      "image_title": "Wer in Italien sein Studium beendet, wird oft mit einem Lorbeerkranz gekrönt."
+    },
+    {
+      "title": "FAZ+Verschüttetes Wissen: „Ich kann mit meinem Englisch losreden – auch vor den Geschäftsführern“",
+      "teaser": "Wer nach langer Zeit wieder eine Fremdsprache anwenden muss, dem kann das Angst machen. Betroffene und Fachleute schildern, wie man die Sprachbremse wieder löst.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/alte-sprachkenntnisse-in-fremdsprachen-reaktivieren-welche-wege-zum-erfolg-fuehren-accg-201736699.html",
+      "image_url": "https://media0.faz.net/image/w920/3e8e54863a54/w6960h2982x0y177/202612/75846bfe-d9a0-4714-b47c-95e754beb846/manchmal-auch-eine-art.webp",
+      "image_title": "Manchmal auch eine Art Handarbeit: Sprachtraining mit Lehrbuch und Karteikarten"
+    },
+    {
+      "title": "FAZ+Richtig priorisieren: Nicht schon wieder eine Liste – oder doch?",
+      "teaser": "Manche schwören auf To-do-Listen, andere fühlen sich davon durch ihren Arbeitsalltag gehetzt. Was sie nützen, wie sie schaden und wie man vermeidet, dass sie zu Aufgabengräbern werden.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/to-do-listen-wie-sie-im-job-mehr-schaffen-ohne-sich-zu-stressen-accg-201708506.html",
+      "image_url": "https://media0.faz.net/image/w1100/9e8a7513db37/w7079h3982x1046y1382/202612/581c58a1-cf46-4a55-a2e2-6a15b3b75b25/manchen-hilft-die-haptik.webp",
+      "image_title": "Manchen hilft die Haptik: Aufgaben auf ein Post-it zu schreiben, kann die Erledigung erleichtern."
+    },
+    {
+      "title": "Phänomen „Robomobbing“: Wenn der Mensch die Maschine sabotiert",
+      "teaser": "Künstliche Intelligenz oder Roboter übernehmen mehr Aufgaben am Arbeitsplatz. Doch wird diese Entwicklung schlecht gemanagt, entstehen Konflikte – und manche Menschen gehen aus Angst gegen die Technik vor.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/robomobbing-warum-beschaeftigte-die-firmen-ki-sabotieren-accg-201673529.html",
+      "image_url": "https://media0.faz.net/image/w1100/ea8f37357739/w4817h2710x0y246/202611/d6862014-a223-4f15-bf40-0254014f9363/tanzende-maschinen.webp",
+      "image_title": "Tanzende Maschinen: Roboterpräsentation während des APEC-Gipfels im November in der chinesischen Stadt Shenzhen"
+    },
+    {
+      "title": "IT-Sicherheit: Training für die Cyber-Verteidiger",
+      "teaser": "Hacker werden immer dreister, aber an den Hochschulen bringen sich junge Abwehrspezialisten in Stellung. Dabei geht es auch um die Kernfrage in der IT-Sicherheit: Nutzt KI eher den Guten oder den Bösen?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/cyber-verteidiger-ausbilden-wie-ki-das-hacker-duell-veraendert-accg-201784840.html",
+      "image_url": "https://media0.faz.net/image/w920/36cfd99df2ea/w5910h2532x0y272/202610/43601.0.2672039185/treffpunkt-bochum-it.webp",
+      "image_title": "Treffpunkt Bochum: IT-Sicherheitstalente auf der European Cybersecurity Challenge im Ruhr Congress"
+    },
+    {
+      "title": "Geschichtswissenschaft: Braucht der Staat keine Historiker mehr?",
+      "teaser": "Gastbeitrag Absolventen der Geschichtswissenschaft sind bei den Bundesbehörden als Mitarbeiter nicht mehr gefragt. Was macht den Staat glauben, auf historische Kenntnisse und Kompetenzen verzichten zu können?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/historiker-werden-vom-oeffentlichen-dienst-uebergangen-accg-201762928.html",
+      "image_url": "https://media0.faz.net/image/w1100/bd588cc9bd62/w3000h1687x0y146/202503/43601.0.933751663/historisch-desinteressiert-der.webp",
+      "image_title": "Historisch desinteressiert: der Bundesnachrichtendienst in Berlin"
+    },
+    {
+      "title": "Hochschulen: Die Schulpädagogik schwänzt den Unterricht",
+      "teaser": "Gastbeitrag Das Fach verliert sich in abstrakten Konzepten, weil die Professoren den Unterricht nur aus dem Lehrbuch kennen. Verantwortlich für die Fehlentwickung ist die Überdehnung der Hochschulautonomie.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/kaus-zierer-ueber-die-praxisferne-der-schulpaedagogik-accg-201762884.html",
+      "image_url": "https://media0.faz.net/image/w1100/0c635901936f/w5513h3101x0y84/202609/43601.0.2550799123/rucksackparade-vor-einem.webp",
+      "image_title": "Rucksackparade vor einem Klassenzimmer in Hessen"
+    },
+    {
+      "title": "PISA ohne Folgen: Die Demontage des Bildungsbegriffs",
+      "teaser": "Gastbeitrag Vielleicht liegen die jüngsten PISA-Ergebnisse nicht trotz der vielen Schulreformen auf so niedrigem Niveau – sondern wegen ihnen. Ein Lehrer, der anonym bleiben möchte, blickt zurück auf die letzten 25 Jahre.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/gastbeitrag-eines-lehrers-die-demontage-des-bildungsbegriffs-accg-201744864.html",
+      "image_url": "https://media0.faz.net/image/w920/e189c397f694/w5444h2333x0y648/202604/43601.0.2010918926/in-diesem-klassenraum-beginnt.webp",
+      "image_title": "In diesem Klassenraum beginnt gleich der Unterricht in „Digitaler Bildung“."
+    },
+    {
+      "title": "FAZ+Schüler mit ADHs: Sitz still – und reiß dich endlich mal zusammen!",
+      "teaser": "Viele Kinder mit ADHS fallen im Unterricht ständig negativ auf. Um gut lernen zu können, brauchen sie aber verständnisvolle und vorurteilsfreie Lehrkräfte. Wie kann der schwierige Weg durch die Schule gelingen?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/sitz-still-und-reiss-dich-endlich-mal-zusammen-was-kindern-mit-adhs-wirklich-hilft-accg-201734686.html",
+      "image_url": "https://media0.faz.net/image/w1100/a1835e28a62b/w5756h3238x0y445/202612/dd1e3b5f-55a0-4a0a-b1e5-04ee3745f8ba/herausforderung-hausaufgaben.webp",
+      "image_title": "Herausforderung Hausaufgaben"
+    },
+    {
+      "title": "Politische Bildung: Rechtspopulisten deuten den Beutelsbacher Konsens um",
+      "teaser": "Aktuell hat sich die Debatte über den „Beutelsbacher Konsens“ verschoben. Inzwischen lässt sich von einem rechtspopulistischen Missbrauch sprechen.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/rechtspopulisten-deuten-den-beutelsbacher-konsens-um-accg-201624911.html",
+      "image_url": "https://media0.faz.net/image/w1100/07fb68a5a03c/w2835h1595x0y181/202610/d8d59167-6fbf-4d80-b905-88adf29952f4/gruppenbild-von-der.webp",
+      "image_title": "Gruppenbild von der Beutelsbacher Tagung 1986. Von links nach rechts: Klaus Hornung, Herbert Schneider, Bernhard Sutor, Walter Gagel, Dieter Grosser, Bernhard Claußen, Wolfgang Hilligen, Siegfried Schiele. Von der ersten Tagung im Jahr 1976 liegt leider kein Bildmaterial vor."
+    },
+    {
+      "title": "FAZ+Die Karrierefrage: Wie gestalte ich ein Gap Year?",
+      "teaser": "Ein Jahr Pause nach dem Schulabschluss – davon träumen Viele. Zwei Studentinnen schildern, wie sie ihr „Lückenjahr“ angegangen sind, ein Berufsberater sagt, welche Vorteile eine Auszeit haben kann.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/gap-year-nach-abi-wie-sich-ein-lueckenjahr-gestalten-laesst-accg-201809343.html",
+      "image_url": "https://media0.faz.net/image/w920/0d20443fc669/w6230h2670x0y417/202612/949fee24-c72a-40d2-a4b1-2834c46d4bb7/wandern-auf-anderen.webp",
+      "image_title": "Wandern auf anderen Kontinenten: Ein Gap Year kann einen auch bis nach Südafrika führen."
+    },
+    {
+      "title": "FAZ+Miteinander im Job: „Das Du kann ein Einfallstor für Übergriffigkeit sein“",
+      "teaser": "Du oder Sie: Die Anreden stehen für Begriffe wie Freundschaft oder Respekt – und die Aufregung darüber ist oft groß. Ein Linguist, eine Trainerin und ein Arbeitsrechtler erläutern, warum das so ist.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/richtige-anrede-im-job-wann-darf-ich-ein-du-ablehnen-201776036.html",
+      "image_url": "https://media0.faz.net/image/w1100/c674a365b9cf/w7952h4473x0y831/202407/43601.0.463160285/auch-im-beruf-laesst-sich.webp",
+      "image_title": "Auch im Beruf lässt sich Nähe nicht anordnen."
+    },
+    {
+      "title": "FAZ+Die Karrierefrage: Soll ich in eine Gewerkschaft eintreten?",
+      "teaser": "Das Grundgesetz schützt eine Mitgliedschaft für alle Beschäftigten in allen Berufen. Welche Vorteile bringt dem Einzelnen der Eintritt in eine Gewerkschaft – und gibt es auch Nachteile?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/gewerkschaft-lohnt-sich-der-eintritt-accg-201691057.html",
+      "image_url": "https://media0.faz.net/image/w1100/481ba5d0fd48/w6055h3406x0y176/202611/e9c1e5b9-1032-403b-9784-0953c545c4f2/verhandlungsfuehrer-der.webp",
+      "image_title": "Verhandlungsführer der Gewerkschaft für die Metall- und Elektroindustrie und den Volkswagen-Haustarifvertrag: IG Metall Bezirksleiter Thorsten Gröger"
+    }
+  ]
+}

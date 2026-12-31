@@ -1,0 +1,357 @@
+{
+  "timestamp": "2026-12-31T11:58:58+00:00",
+  "url": "https://www.t-online.de/klima/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "November verzeichnet historischen Rekord",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101563992/november-2026-deutschland-friert-global-faellt-dieser-historische-rekord.html",
+      "image_url": "https://images.t-online.de/2026/12/4YwlPvK8mU-h/0x394:6560x3690/fit-in/1920x0/russland-alltag-18-november-2026-ein-mann-spaziert-an-einem-herbsttag-am-ufer-des-ob-entlang-nahe-der-metrobruecke-in-nowosibirsk-russland-im-november-2026-liegen-die-lufttemperaturen-in-der-sibirischen-stadt-mehrere-grad-ueber-dem-durchschnitt.jpg",
+      "image_title": "Russland – Alltag, 18. November 2026: Ein Mann spaziert an einem Herbsttag am Ufer des Ob entlang, nahe der Metrobrücke in Nowosibirsk, Russland. Im November 2026 liegen die Lufttemperaturen in der sibirischen Stadt mehrere Grad über dem Durchschnitt."
+    },
+    {
+      "title": "Putin schmiedet rabenschwarze Allianz",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101525194/russland-gibt-show-wladimir-putin-schmiedet-rabenschwarze-allianz.html",
+      "image_url": "https://images.t-online.de/2026/11/3V4zB7cgxs1D/2670x867:1890x1261/fit-in/1890x0/image.jpg",
+      "image_title": "imago images 0882418012"
+    },
+    {
+      "title": "\"Es ist fürchterlich, das zu sehen\"",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101528682/neubauer-kritisiert-merz-und-reiche-es-ist-fuerchterlich-das-zu-sehen-.html",
+      "image_url": "https://images.t-online.de/2026/11/JaqlqipUO64T/2065x636:3283x2188/fit-in/1920x0/luisa-neubauer-sieht-wirtschaftsministerin-katherina-reiche-auf-fossilem-irrweg.jpg",
+      "image_title": "Luisa Neubauer sieht Wirtschaftsministerin Katherina Reiche auf fossilem Irrweg."
+    },
+    {
+      "title": "Ein Skandal mit Ansage",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101528790/cop-gastgeber-tuerkei-und-australien-fossile-giganten-regieren-klima-gipfel.html",
+      "image_url": "https://images.t-online.de/2026/11/1VdPKYQKQMxV/780x268:1492x995/fit-in/1492x0/image.jpg",
+      "image_title": "imago images 0882748247"
+    },
+    {
+      "title": "Merz blamiert Deutschland",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101523082/friedrich-merz-fehlt-bei-cop-in-tuerkei-kanzler-blamiert-deutschland.html",
+      "image_url": "https://images.t-online.de/2026/11/HIOpHByZL-fm/1679x1054:3030x2020/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0881407447"
+    },
+    {
+      "title": "Antalya versinkt in Giftwolke",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101518868/cop-31-antalya-erstickt-in-giftwolke-eklat-um-die-weltklimakonferenz.html",
+      "image_url": "https://images.t-online.de/2026/11/f5IM9BX5LMVT/0x3:6016x4011/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0847946771"
+    },
+    {
+      "title": "Eier von extrem seltener Tierart entdeckt",
+      "url": "https://www.t-online.de/nachrichten/panorama/tiere/id_100452316/kambodscha-eier-von-seltenem-siam-krokodil-entdeckt-.html",
+      "image_url": "https://images.t-online.de/2024/07/sS0XaZPPlYWZ/0x23:2048x1365/fit-in/1920x0/kardamom-nationalpark-junge-einer-seltenen-siamesischen-krokodilart.jpg",
+      "image_title": "Kardamom-Nationalpark: Junge einer seltenen siamesischen Krokodilart."
+    },
+    {
+      "title": "Ein Superreichen-Aufgebot mit Folgen",
+      "url": "https://www.t-online.de/klima/kolumne-sara-schurmann/id_100794752/jeff-bezos-hochzeit-in-venedig-luxus-pur-klima-egal.html",
+      "image_url": "https://images.t-online.de/authors/2024/01/r9JNCZeN8Ud6/674x415:1348x1348/fit-in/1348x0/image.jpg"
+    },
+    {
+      "title": "Mannheim wird zum Mahnmal",
+      "url": "https://www.t-online.de/klima/kolumne-sara-schurmann/id_100784922/sommer-mit-extremer-hitze-in-den-staedten-der-beton-raecht-sich-jetzt.html",
+      "image_url": "https://images.t-online.de/2025/06/0hiL50LOzYeA/0x0:4000x2667/fit-in/1920x0/thermometer-zeigt-38-grad-rekordhitze-in-muenchen-verdeutlicht-urbane-hitzebelastung.jpg",
+      "image_title": "Thermometer zeigt 38 Grad: Rekordhitze in München verdeutlicht urbane Hitzebelastung."
+    },
+    {
+      "title": "Arbeiten bei 34 Grad? Ernsthaft?",
+      "url": "https://www.t-online.de/klima/kolumne-sara-schurmann/id_100775744/hitzefrei-debatte-arbeiten-auch-bei-34-grad-ernsthaft-.html",
+      "image_url": "https://images.t-online.de/2025/06/YYj22P3RJEQL/1x0:3999x2666/fit-in/1920x0/frau-im-buero-mit-kuehlmassnahmen-symbol-fuer-die-debatte-um-hitzefrei-bei-steigenden-temperaturen.jpg",
+      "image_title": "Frau im Büro mit Kühlmaßnahmen: Symbol für die Debatte um Hitzefrei bei steigenden Temperaturen."
+    },
+    {
+      "title": "Warum fünf Jahre uns teuer zu stehen kommen",
+      "url": "https://www.t-online.de/klima/kolumne-sara-schurmann/id_100756538/klimawandel-ziele-verschieben-warum-kretschmer-falsch-liegt.html",
+      "image_url": "https://images.t-online.de/2025/06/PisCvSaXB4RM/1x0:3999x2666/fit-in/1920x0/windraeder-im-nebel-bei-sonnenaufgang-symbol-fuer-den-notwendigen-schnellen-ausbau-erneuerbarer-energien.jpg",
+      "image_title": "Windräder im Nebel bei Sonnenaufgang: Symbol für den notwendigen schnellen Ausbau erneuerbarer Energien."
+    },
+    {
+      "title": "Ausgerechnet Frankreich zeigt, wie es geht",
+      "url": "https://www.t-online.de/klima/kolumne-sara-schurmann/id_100746034/vinted-schlaegt-in-frankreich-sogar-amazon-secondhand-trend-fuer-das-klima.html",
+      "image_url": "https://images.t-online.de/2025/05/PyDh8NjgWVZy/866x441:2578x1719/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0442382597"
+    },
+    {
+      "title": "\"Was bleibt, ist Geröll und Schutt\"",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101580746/alpen-was-bleibt-ist-geroell-und-schutt-gletscherforscher-warnt.html",
+      "image_url": "https://images.t-online.de/authors/2023/11/gOI8HVIZZuUJ/366x0:952x952/fit-in/952x0/matti-hartmann.jpg",
+      "image_title": "Matti Hartmann"
+    },
+    {
+      "title": "Plastik im Kompost aus dem Baumarkt",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_83866662/plastik-im-kompost-baumarkt-erde-belastet-ihren-garten.html",
+      "image_url": "https://images.t-online.de/2021/05/83876918v4/150x139:1620x1080/fit-in/1620x0/kompost-zwischen-zwei-haenden-durch-komposterde-die-mit-kunststoffpartikeln-verunreinigt-ist-kann-unter-umstaenden-nanoplastik-auch-in-unser-gemuese-gelangen-symbolbild.jpg",
+      "image_title": "Hand mit Erde"
+    },
+    {
+      "title": "Super-El-Niño bedroht Tierwelt im Pazifik",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101564498/wetterphaenomen-super-el-nino-bedroht-tierwelt-im-pazifik.html",
+      "image_url": "https://images.t-online.de/2026/12/lE7hzrMZqt9A/0x1:2048x1365/fit-in/1920x0/ein-galapagos-pinguin-spheniscus-mendiculus-taucht-im-meer-eine-ungewoehnlich-hohe-meerestemperatur-bedroht-rund-um-die-galapagosinseln-insbesondere-pinguine-echsen-und-kormorane-zu-dpa-super-el-nino-bedroht-tierwelt-im-pazifik.jpg",
+      "image_title": "Super-El-Niño bedroht Tierwelt im Pazifik"
+    },
+    {
+      "title": "\"Ein Versagen sondergleichen\"",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101540910/cop31-weltklimakonferenz-endet-ohne-beschluss-versagen-sondergleichen-.html",
+      "image_url": "https://images.t-online.de/2026/11/3unM1bFB-Zza/0x0:4558x3039/fit-in/1920x0/murat-kurum-praesident-der-weltklimakonferenz-er-erklaerte-es-sei-nicht-gelungen-einen-konsens-zu-erarbeiten.jpg",
+      "image_title": "Murat Kurum, Präsident der Weltklimakonferenz: Er erklärte, es sei nicht gelungen, einen Konsens zu erarbeiten."
+    },
+    {
+      "title": "EU lehnt Abschlussentwurf ab",
+      "url": "https://www.t-online.de/klima/leben-umwelt/id_101540640/cop31-deutschland-will-klima-beschlusstext-nicht-zustimmen.html",
+      "image_url": "https://images.t-online.de/2026/11/p0tiyIxzvfD8/0x0:2048x1365/fit-in/1920x0/darragh-o-brien-irischer-minister-fuer-klima-energie-und-umwelt-spricht-waehrend-einer-abschliessenden-plenarsitzung-des-un-klimagipfels-cop31-per-videokonferenz.jpg",
+      "image_title": "Darragh O'Brien, irischer Minister für Klima, Energie und Umwelt, spricht während einer abschließenden Plenarsitzung des UN-Klimagipfels COP31 per Videokonferenz."
+    },
+    {
+      "title": "\"Ich wünschte, die Menschen hier würden verstehen, was wir erleben\"",
+      "url": "https://www.t-online.de/klima/politik-wirtschaft/id_101508678/klimakonferenz-cop31-sie-zahlen-den-preis-fuer-die-emissionen-anderer.html",
+      "image_url": "https://images.t-online.de/authors/2026/09/HSJHFcL5XGLt/304x84:671x671/fit-in/671x0/image.jpg"
+    },
+    {
+      "title": "Onlinehändler insolvent – bestellte Ware wird nicht mehr geliefert",
+      "url": "https://www.t-online.de/klima/politik-wirtschaft/id_101483454/insolvenz-onlinehaendler-liefert-nicht-kunden-in-deutschland-betroffen.html",
+      "image_url": "https://images.t-online.de/2026/10/tRehD8u7Cc7V/0x0:5616x3744/fit-in/1920x0/blue-rays-archivbild-der-handel-mit-filmen-und-spielen-veraendert-sich-seit-jahren-nun-ist-ein-bekannter-anbieter-insolvent.jpg",
+      "image_title": "imago images 105689759"
+    },
+    {
+      "title": "E-Auto-Prämie übertrifft alle Erwartungen",
+      "url": "https://www.t-online.de/klima/politik-wirtschaft/id_101465766/e-auto-praemie-foerderung-uebertrifft-alle-erwartungen-.html",
+      "image_url": "https://images.t-online.de/2026/10/Bw9Eb4cTtS9R/0x33:800x533/fit-in/800x0/ein-elektroauto-haengt-an-einer-elektro-ladesaeule-in-der-innenstadt-symbolbild.jpg",
+      "image_title": "Ein Elektroauto hängt an einer Elektro-Ladesäule in der Innenstadt. (Symbolbild)"
+    },
+    {
+      "title": "Netflix kritisiert Pläne von Staatsminister Weimer",
+      "url": "https://www.t-online.de/klima/politik-wirtschaft/id_101452412/investitionspflicht-fuer-netflix-weimer-erwartet-mehr-deutsche-filme.html",
+      "image_url": "https://images.t-online.de/2026/07/dMemuUmzxfQZ/230x0:7718x5145/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0199729298"
+    },
+    {
+      "title": "Deutscher Staat verkauft alle Anteile an Fluggesellschaft",
+      "url": "https://www.t-online.de/klima/politik-wirtschaft/id_101452374/condor-wird-vollstaendig-von-attestor-uebernommen.html",
+      "image_url": "https://images.t-online.de/2026/09/8IMleFQbAPdI/0x0:8134x5423/fit-in/1920x0/tower-flughafen-fra-frankfurt-am-main-hessen-deutschland-tower-fra-airport-frankfurt-am-main-hesse-germany.jpg",
+      "image_title": "imago images 0840024900"
+    },
+    {
+      "title": "Bayern will Satelliten ins All schicken",
+      "url": "https://www.t-online.de/klima/technik-ki/id_100516046/soeder-traum-nimmt-form-an-bayern-will-ende-2025-satelliten-ins-all-schicken.html",
+      "image_url": "https://images.t-online.de/2024/10/SlMBUaBY0NYN/0x121:2048x1365/fit-in/1920x0/mit-eigenen-satelliten-will-der-freistaat-nicht-nur-wichtige-bilder-fuer-hochwasserprognosen-oder-klimaveraenderungen-machen-auch-die-digitale-souveraenitaet-des-freistaates-soll-damit-verbessert-werden-symbolbild.jpg",
+      "image_title": "Planet Erde"
+    },
+    {
+      "title": "Neuer Satellit: \"Das hat sonst keiner\"",
+      "url": "https://www.t-online.de/klima/technik-ki/id_100405364/satellit-earthcare-soll-klimamodelle-verbessern-das-hat-sonst-keiner-.html",
+      "image_url": "https://images.t-online.de/2024/05/qBKREvGzI3v4/0x0:4000x2667/fit-in/1920x0/ein-satellit-kreis-um-die-erde-symbolbild-russland-hat-wohl-eine-waffe-entwickelt-um-andere-satelliten-zu-zerstoeren.jpg",
+      "image_title": "Ein Satellit Kreis um die Erde (Symbolbild): Russland hat wohl eine Waffe entwickelt, um andere Satelliten zu zerstören."
+    },
+    {
+      "title": "Größter CO₂-Filter der Welt geht in Betrieb",
+      "url": "https://www.t-online.de/klima/technik-ki/id_100402610/island-groesster-co2-filter-der-welt-geht-in-betrieb-.html",
+      "image_url": "https://images.t-online.de/2024/05/GCh-KIsWx3kD/0x53:2400x1600/fit-in/1920x0/mammoth-die-derzeit-groesste-aktive-co-abspaltungsanlage-der-welt.jpg",
+      "image_title": "Mammoth: Die derzeit größte aktive CO₂-Abspaltungsanlage der Welt."
+    },
+    {
+      "title": "Wird Fliegen bald klimaschonend?",
+      "url": "https://www.t-online.de/klima/technik-ki/id_100402504/umwelt-klima-wird-fliegen-bald-emissionsfrei-.html",
+      "image_url": "https://images.t-online.de/2024/05/1NZ2gcijzqC4/0x0:3936x2624/fit-in/1920x0/eine-familie-auf-dem-weg-zum-flughafen-archivbild-eine-absenkung-der-emissionen-scheint-im-flugverkehr-bisher-schwierig.jpg",
+      "image_title": "Eine Familie auf dem Weg zum Flughafen (Archivbild): Eine Absenkung der Emissionen scheint im Flugverkehr bisher schwierig."
+    },
+    {
+      "title": "So viel Schaden richten Blumen auf dem Balkon an",
+      "url": "https://www.t-online.de/klima/handbuch/id_100401274/klima-retter-moore-binden-mehr-co2-als-hundert-jahre-alter-wald-.html",
+      "image_url": "https://images.t-online.de/2024/05/Yl7hrv1wLfI7/0x0:4000x2667/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 161275574"
+    },
+    {
+      "title": "Fridays for Future – streiken für das Klima",
+      "url": "https://www.t-online.de/klima/handbuch/id_87404904/fridays-for-future-die-groesste-jugendbewegung-deutschlands-klima-lexikon.html",
+      "image_url": "https://images.t-online.de/2023/10/PsMInqBKOaLo/0x133:1769x1179/fit-in/1769x0/die-deutsche-gruppe-von-fridays-for-future-fff-hat-sich-klar-gegen-israelfeindliche-aeusserungen-positioniert.jpg",
+      "image_title": "Fridays for Future"
+    },
+    {
+      "title": "Permafrostböden – Die Kühltruhe der Welt",
+      "url": "https://www.t-online.de/klima/handbuch/id_87110736/permafrostboeden-die-kuehltruhe-der-welt-klima-lexikon.html",
+      "image_url": "https://images.t-online.de/2021/05/87111072v3/151x38:1617x1078/fit-in/1617x0/permafrostboden-in-norwegen-rund-ein-viertel-der-landflaechen-auf-der-nordhalbkugel-sind-permafrostboeden.jpg",
+      "image_title": "Permafrostboden in Norwegen: Rund ein Viertel der Landflächen auf der Nordhalbkugel sind Permafrostböden."
+    },
+    {
+      "title": "Verkehrswende – was ist das eigentlich?",
+      "url": "https://www.t-online.de/klima/handbuch/id_87405724/verkehrswende-was-ist-das-eigentlich-klima-lexikon.html",
+      "image_url": "https://images.t-online.de/2021/05/89145942v2/150x100:1620x1080/fit-in/1620x0/die-zulassung-von-verbrennern-wird-in-den-naechsten-jahren-verboten-autohersteller-sollen-auf-elektromotoren-setzen.jpg",
+      "image_title": "Die Zulassung von Verbrennern wird in den nächsten Jahren verboten: Autohersteller sollen auf Elektromotoren setzen,"
+    },
+    {
+      "title": "Sustainable Development Goals – für eine nachhaltige Zukunft",
+      "url": "https://www.t-online.de/klima/handbuch/id_87361726/sustainable-development-goals-sdgs-17-ziele-klima-lexikon.html",
+      "image_url": "https://images.t-online.de/2021/05/87362818v2/152x101:1615x1077/fit-in/1615x0/erneuerbare-energien-sollen-gefoerdert-werden.jpg",
+      "image_title": "Hausdach mit Solarzellen"
+    }
+  ]
+}

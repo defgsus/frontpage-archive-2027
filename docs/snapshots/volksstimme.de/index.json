@@ -1,0 +1,603 @@
+{
+  "timestamp": "2026-12-31T11:58:39+00:00",
+  "url": "https://www.volksstimme.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://data-11c63b1cbc.volksstimme.de/iomm/latest/bootstrap/loader.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://applets.ebxcdn.com/ebx.js",
+      "id": "ebx",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/scripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/adScripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.dl.volksstimme.de/bineosmgm/content/Bineos_2_0/bineos.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Magdeburger Brücken-Baustelle wird zur Geduldsprobe: Auch der nächste Fertigstellungstermin ist geplatzt",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3d2ee045-db37-4b84-bd7f-1ca02327d504.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Blick auf die Baustelle der neuen Schrotebrücke in der Liebermannstraße in Magdeburg. Eigentlich sollte der Neubau längst fertig sein.",
+      "topic": "Goetheanlagen in Stadtfeld-Ost"
+    },
+    {
+      "title": "Tank-Panik sorgt für Verkehrschaos in Halberstadt",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/822c0e57-e947-4270-9f15-e65a51317256.jpeg?rect=0%2C613%2C3648%2C2052&width=100",
+      "image_title": "Rückstau bis auf die Bundesstraße: Immer wieder bilden sich lange Warteschlangen an der Tankstelle in der Harzstraße.",
+      "topic": "Verkehr im Harz"
+    },
+    {
+      "title": "Flowerpower schließt: Magdeburger Kultkneipe verabschiedet sich mit emotionalen Worten und einer Bitte",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7d1d389b-f0c8-4cd0-93e3-1abbcbd0e4d6.jpeg?rect=449%2C189%2C3028%2C1705&width=100",
+      "image_title": "Ein letztes Mal Love, Peace & Rock’n’Roll: Die Magdeburger Kultkneipe Flowerpower verabschiedet sich an Silvester von ihren Gästen.",
+      "topic": "20 Jahre am Hasselbachplatz"
+    },
+    {
+      "title": "Einsturzgefahr für Jugendherberge: Aufmerksame Nachbarin hat offenbar noch Schlimmeres verhindert",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/einsturz-jugendherberge-sperrung-grosseinsatz-gefahr-4382020",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/58c687cd-e7fa-401f-8d91-bb090df9cfd0.jpeg?rect=524%2C39%2C3044%2C1711&width=100",
+      "image_title": "Einsatzort Jugendherberge Magdeburg. Die Feuerwehr sichert das Gebäude.",
+      "topic": "Großalarm für Feuerwehr und THW"
+    },
+    {
+      "title": "Magdeburger Wintermarkt an Silvester offen: Was Besucher wissen müssen",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/magdeburger-wintermarkt-an-silvester-offen-was-besucher-wissen-mussen-4381856",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/d52fb65f-25d5-4599-b0f0-4e7ef06b05b7.jpeg?rect=360%2C0%2C3280%2C1844&width=100",
+      "image_title": "In Magdeburg hat einer der Weihnachtsmärkte an Silvester bis Mitternacht geöffnet.",
+      "topic": "Glühwein trinken bis Mitternacht"
+    },
+    {
+      "title": "Wanzleben hat es ins ARD geschafft: Ein skurriler Fall aus der Börde beschäftigt Wotan Wilke Möhring",
+      "url": "https://www.volksstimme.de/lokal/wanzleben/wanzleben-hat-es-ins-ard-geschafft-ein-skurriler-fall-aus-der-borde-beschaftigt-wotan-wilke-mohring-4381910",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7c97796a-b157-44ad-9d9f-5ad13a92acc8.jpeg?rect=0%2C260%2C4000%2C2251&width=100",
+      "image_title": "Eine Straftat hat Wanzleben jetzt ein bisschen berühmter gemacht. Der skurrile Fall aus der Börde hat es nun sogar ins Fernsehen geschafft.",
+      "topic": "Mit Straftat ins TV"
+    },
+    {
+      "title": "Biogas aus acht Anlagen versammelt sich in Garlipp",
+      "url": "https://www.volksstimme.de/lokalsport/stendal/biogas-aus-acht-anlagen-versammelt-sich-in-garlipp-4381159",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/f66978ff-fb90-475f-8305-ea0b5d055a24.jpeg?rect=821%2C345%2C3051%2C1716&width=100",
+      "image_title": "An der Landesstraße 15 investiert die Firma Danpower im Gewerbegebiet Garlipp acht Millionen Euro in eine Biogasaufbereitungsanlage mit großen Speicherbecken. Fotos: Axel Junker",
+      "topic": "Altmärkisches Biomethan kann fossiles Erdgas ersetzen"
+    },
+    {
+      "title": "Wie Sachsen-Anhalts Polizisten auf ihren manchmal märchenhaften Dienstalltag blicken",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/polizei-kuriose-einsaetze-blitzer-ausreden-4381741",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/0bcdfa3f-d777-4ea3-ae35-156ec32c349f.jpeg?rect=0%2C183%2C3514%2C1977&width=100",
+      "image_title": "Ein Polizeiwagen im Einsatz",
+      "topic": "Sonderbare Fälle im Revier"
+    },
+    {
+      "title": "Von Knallerbsen bis zur Rakete: Diese Feuerwerks-Regeln gelten in Sachsen-Anhalt",
+      "url": "https://www.volksstimme.de/lokal/burg/von-knallerbsen-bis-zur-rakete-diese-feuerwerks-regeln-gelten-in-sachsen-anhalt-4381744",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/48640ce2-a67a-4aac-a9c8-9cabc9b9eede.jpeg?rect=0%2C699%2C3024%2C1700&width=100",
+      "image_title": "Feuerwerk gibt es in verschiedenen Kategorien. Pyrotechniker Stefan Treffkorn aus Biederitz erklärt, was erlaubt ist.",
+      "topic": "Silvester im Jerichower Land"
+    },
+    {
+      "title": "Mit Video: „Vielleicht muss man sich auch mal von Objekten trennen“ - OB Borris über Problem-Immobilien, Kiezärger und den Weihnachtsmarkt als Festung",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/borris-jahresendinterview-stadtentwicklung-4381149",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/f4c52ffd-b7af-437c-91cc-49d07c20a332.jpeg?rect=0%2C0%2C1600%2C900&width=100",
+      "image_title": "Das Amo Kultur- und Kongresshaus Magdeburg ist stark sanierungsbedürftig.",
+      "topic": "Jahresendinterview 2026"
+    },
+    {
+      "title": "E-Scooter in Magdeburg: 2027 ist Schluss mit wildem Parken",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/e-scooter-parken-abstellplaetze-4381147",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/b616287c-2a7a-4760-a4b8-2c4ae85965a4.jpeg?rect=0%2C417%2C4000%2C2250&width=100",
+      "image_title": "Noch gibt es in Magdeburg keine festen Standorte für die E-Scooter des Anbieters Voi. Das wird sich nun ändern.",
+      "topic": "Erste Abstellorte festgelegt"
+    },
+    {
+      "title": "Vahldorfer Neujahrswanderung: Wohin führt die Route diesmal?",
+      "url": "https://www.volksstimme.de/lokal/wolmirstedt/vahldorfer-neujahrswanderung-wohin-fuhrt-die-route-diesmal-4379047",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/6b50c0ae-05e2-4ff1-84ca-908957a21922.jpeg?rect=58%2C815%2C1478%2C831&width=100",
+      "image_title": "An der ersten Dorfwanderung im Jahr 2023 rund um Vahldorf hatten 80 Wanderfreunde teilgenommen. Nun steht der nächste Termin fest.",
+      "topic": "Dorfrundwanderung in Vahldorf geplant"
+    },
+    {
+      "title": "Böse Überraschung auf Netto-Parkplatz in Genthin-Süd: Warum Kunden jetzt genau aufpassen müssen",
+      "url": "https://www.volksstimme.de/lokal/genthin/netto-parkplatz-supermarkt-strafe-4381505",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/a6db39b4-8bea-4d63-93dc-9d82bea60ead.jpeg?rect=125%2C105%2C1732%2C1155&width=100",
+      "image_title": "Bereits an der Zufahrt zum Netto-Parkplatz in der Magdeburger Straße in Genthin wird auf die neuen Parkregeln hingewiesen.",
+      "topic": "Strenge Regeln auf Supermarkt-Parkplatz"
+    },
+    {
+      "title": "Seit zwei Tagen verschwunden: 12-jähriges Mädchen aus der Börde wird vermisst (Bild im Text)",
+      "url": "https://www.volksstimme.de/lokal/oschersleben/seit-zwei-tagen-verschwunden-12-jahriges-madchen-aus-der-borde-wird-vermisst-bild-im-text-4382188",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/eb260a00-c300-4039-acf3-dbd71703c0c3.jpeg?rect=0%2C413%2C4000%2C2251&width=100",
+      "image_title": "In der Börde wird bei Oschersleben ein zwölfjähriges Mädchen vermisst. Die Polizei bittet bei der Suche um Hilfe.",
+      "topic": "Aufruf zur Hilfe zu Silvester"
+    },
+    {
+      "title": "Wer spielt mit wem? Lose, „Geheimwaffen“ und überraschende Teams sorgen für Spannung am Netz",
+      "url": "https://www.volksstimme.de/lokal/haldensleben/wer-spielt-mit-wem-lose-geheimwaffen-und-uberraschende-teams-sorgen-fur-spannung-am-netz-4382147",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/5e12de39-1cdb-4a4e-9083-c60fb4278d87.jpeg?rect=0%2C408%2C3940%2C2217&width=100",
+      "image_title": "Beim Volleyballturnier der SG Calvörde werden die Mannschaften bunt zusammengewürfelt. Der gemeinsame Spaß am Sport steht dabei klar im Vordergrund.",
+      "topic": "Spaß, Teamgeist und jede Menge Volleyball"
+    },
+    {
+      "title": "Kein Feuerwerk am Bierer Berg: Was Schönebecker zu Silvester unbedingt beachten sollten",
+      "url": "https://www.volksstimme.de/lokal/schoenebeck/kein-feuerwerk-am-bierer-berg-was-schonebecker-zu-silvester-unbedingt-beachten-sollten-4381887",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3f4d63b8-1a94-483d-94c4-5bd7c7414846.jpeg?rect=0%2C201%2C4000%2C2251&width=100",
+      "image_title": "Feuerwerk darf nur im Freien gezündet werden.",
+      "topic": "Böller und Raketen"
+    },
+    {
+      "title": "Wenn zu Silvester in Havelberg die Korken knallen",
+      "url": "https://www.volksstimme.de/lokal/havelberg/wenn-zu-silvester-in-havelberg-die-korken-knallen-4382152",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/bfd7ea7c-7078-4d12-80bc-927d8b9dbd90.jpeg?rect=158%2C28%2C1364%2C767&width=100",
+      "image_title": "Korken für Sekt- oder Weinflaschen sind vielfach mit schönen Motiven verziert. In diesem Jahr hat Jella Schnirch vom Haus der Flüsse Havelberg zum Werben für die Sammelaktion Korken mit Vogelabbildungen ausgewählt.",
+      "topic": "Sammelaktion hat schon viele Mitstreiter"
+    },
+    {
+      "title": "Silvester in Osterwieck: Warum in einem Harz-Ort erstmals Feuerwerk verboten wird",
+      "url": "https://www.volksstimme.de/lokal/halberstadt/silvester-in-osterwieck-warum-in-einem-harz-ort-erstmals-feuerwerk-verboten-wird-4381493",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/0c59a9db-05ce-4a35-a2f9-f0dcf6908f8f.jpeg?rect=0%2C151%2C2912%2C1638&width=100",
+      "image_title": "Zum Jahreswechsel 2026/2027 gelten im Osterwiecker Ortsteil Veltheim erstmals Einschränkungen für das Abbrennen von Feuerwerk.",
+      "topic": "Neue Regelung"
+    },
+    {
+      "title": "„Wir appellieren an die Vernunft der Menschen“: Damit das Blaulicht aus bleibt",
+      "url": "https://www.volksstimme.de/lokal/haldensleben/silvester-einsatzkraefte-boerde-verrueckte-momente-respekt-fehlende-vernunft-damit-das-blaulicht-aus-bleibt-4381938",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/4e97e7d8-b773-40e6-9cb2-53f2ca389754.jpeg?rect=0%2C741%2C4000%2C2250&width=100",
+      "image_title": "In Magdeburg treffen sich die Rettungskräfte, die nicht zum Einsatz alarmiert sind, zum Jahreswechsel auf der Strombrücke. In der Börde wird dagegen unterschiedlich gefeiert.",
+      "topic": "Silvester für die Einsatzkräfte der Börde"
+    },
+    {
+      "title": "Harz: Wie drei Sportmuffel zu Wanderfans werden – und ein eigenes Online-Portal schaffen",
+      "url": "https://www.volksstimme.de/lokal/wernigerode/harz-wie-drei-sportmuffel-zu-wanderfans-werden-und-ein-eigenes-online-portal-schaffen-4381864",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7eb5e546-b26b-41ef-95d6-4961917a88fe.jpeg?rect=0%2C207%2C4000%2C2250&width=100",
+      "image_title": "Hinter einem neuen Wander-Tourenportal für den Harz stecken Justus (links) und Nadja Henke sowie Sebastian Hanke aus Gräfenhainichen.",
+      "topic": "Stempeljagd von Südharz bis Brocken"
+    },
+    {
+      "title": "Mit Video: „Katastrophe“ - Magdeburgs OB mit klaren Worten zur Karstadt/Galeria-Zukunft",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/ob-borris-interview-karstadt-galeria-4381852",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/8cebb9ef-9f69-4496-9f64-adc305c0ed80.jpeg?rect=0%2C0%2C1600%2C900&width=100",
+      "image_title": "Vor dem Karstadt/Galeria-Warenhaus in Magdeburg diskutieren OB Simone Borris und Volksstimme-Lokalchef Rainer Schweingel über die Zukunft des Standortes.",
+      "topic": "Jahresinterview 2026"
+    },
+    {
+      "title": "Absage von Trump, Macron antwortete: Salzwedeler Rentner zeigt seine Autogramm-Schätze",
+      "teaser": "Seit 1958 schreibt Jürgen Schnerk aus Salzwedel berühmte Persönlichkeiten an. In seinen Koffern lagern Erinnerungen an Politiker, Musiker und Sportstars. Darunter sind echte Raritäten, persönliche Begegnungen und eine überraschende Absage.",
+      "url": "https://www.volksstimme.de/lokal/salzwedel/absage-von-trump-macron-antwortete-salzwedeler-rentner-zeigt-seine-autogramm-schatze-4381554",
+      "topic": "Seit 1958 sammelt Jürgen Schnerk prominente Post aus aller Welt"
+    },
+    {
+      "title": "Neuer Stadtgutschein soll Einzelhandel in Klötze stärken",
+      "url": "https://www.volksstimme.de/lokal/kloetze/neuer-stadtgutschein-soll-einzelhandel-in-klotze-starken-4381826",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/e08e74ba-40cd-4cc6-8ffa-bcf52a100839.jpeg?rect=126%2C0%2C1611%2C906&width=100",
+      "image_title": "Klötzes Wirtschaftsförderin Annika Schwerin stellte den neuen Stadtgutschein beim Unternehmerstammtisch im Klötzer Rathaus vor.",
+      "topic": "Idee für Einkauf"
+    },
+    {
+      "title": "So feiern bekannte Sachsen-Anhalter",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/silvester-2026-siegmund-haseloff-biastoch-traditionen-4376201",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/18/aa74f625-9312-48fb-a4f3-2c9a4654e6c9.jpeg?rect=0%2C80%2C1536%2C864&width=100",
+      "image_title": "Rotkäppchen-Chefin Silvia Wiesner wünscht allen Volksstimme-Lesern ein gesundes neues Jahr.",
+      "topic": "Zu Hause oder weit weg - Heringssalat oder Frikassee?"
+    },
+    {
+      "title": "Öko-Guru einer Selbstversorgergruppe mit Messer ermordet?",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/mordprozess-ehepaar-selbstversorger-gericht-4381250",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/1d786ac3-8f74-4b30-8c6e-44b0d21877b1.jpeg?rect=0%2C76%2C4000%2C2250&width=100",
+      "image_title": "Die beiden Angeklagten neben ihren Verteidigern Thomas Breiter und Andreas Dahm am Magdeburger Landgericht.",
+      "topic": "Prozess am Magdeburger Landgericht"
+    },
+    {
+      "title": "Gut leben im Alter. Helfen Sie mit!",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/gut-leben-im-alter-helfen-sie-mit-4361145",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/23/61d8e7ae-48a5-4d78-a724-220e6d2a8c40.jpeg?rect=0%2C128%2C4000%2C2250&width=100",
+      "image_title": "Die aktuelle Aktion Volksstimme-Leser helfen 2026 bittet um Spenden für Projekte, die sich für ein gutes Leben im Alter stark machen.",
+      "topic": "Volksstimme-Aktion „Leser helfen 2026\""
+    },
+    {
+      "title": "CDU Sachsen-Anhalt sucht neuen Kurs im Umgang mit AfD und Linken",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/landespolitik/cdu-afd-brandmauer-stahlknecht-kommission-4381286",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/491b9ca2-a502-4f29-9fa7-69c4714448c8.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Der frühere Innenminister und einstige CDU-Landeschef von Sachsen-Anhalt Holger Stahlknecht leitet die Kommission.",
+      "topic": "Strategiedebatte"
+    },
+    {
+      "title": "Irrlichternde Außenpolitik",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/landespolitik/irrlichternde-aussenpolitik-4381010",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/12368442-361a-486c-b2a1-aff96efe4d51.jpeg?rect=0%2C0%2C1600%2C900&width=100",
+      "image_title": "Alexander Walter ist Reporter bei der Volksstimme.",
+      "topic": "US-Angriff auf Kuba"
+    },
+    {
+      "title": "Autofahrt endet in Burg: Ohne Kennzeichen und Versicherung erwischt",
+      "url": "https://www.volksstimme.de/blaulicht/burg/autofahrt-endet-in-burg-ohne-kennzeichen-und-versicherung-erwischt-4382169",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1b7e5f4f-80ab-4d35-9313-1fb0d7d61d85.jpeg?rect=0%2C143%2C3596%2C2023&width=100",
+      "image_title": "Die Polizei stoppte einen Autofahrer in Burg, der ohne Kennzeichen am Fahrzeug unterwegs war.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Polizeieinsatz in Gommern wegen Böllerei kurz vor Silvester",
+      "url": "https://www.volksstimme.de/blaulicht/burg/polizeieinsatz-in-gommern-wegen-bollerei-kurz-vor-silvester-4382173",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/515c668c-e2ef-4493-81dc-b8ba9c96a44f.jpeg?rect=0%2C202%2C4000%2C2249&width=100",
+      "image_title": "Die Polizei war am Silvestertag in Gommern wegen Böllerei von Jugendlichen im Einsatz.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Flammen in der Nacht: 47 Feuerwehrleute rücken zu Bauwagen aus",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/flammen-in-der-nacht-47-feuerwehrleute-rucken-zu-bauwagen-aus-4381818",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7a96fe90-a97a-4893-aaab-94af384e599e.jpeg?rect=0%2C124%2C774%2C435&width=100",
+      "image_title": "Ein Bauwagen ist in Riebau abgebrannt.",
+      "topic": "Nächtlicher Brand"
+    },
+    {
+      "title": "Einbruch in Magdeburg: Täter stehlen Schmuck und Bargeld aus Einfamilienhaus",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/einbruch-in-magdeburg-tater-stehlen-schmuck-und-bargeld-aus-einfamilienhaus-4381703",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/44517265-cac0-495e-9933-b7fa44f0dcf0.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
+      "image_title": "Nach einem Einbruch in Magdeburg ermittelt die Polizei.",
+      "topic": "Ermittlungen laufen"
+    },
+    {
+      "title": "Falsche Polizisten in Magdeburg: Betrüger wollen 86-Jährigen ausspionieren",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/falsche-polizisten-in-magdeburg-betruger-wollen-86-jahrigen-ausspionieren-4381699",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ffd32459-ebcc-49b1-bf57-a65b50f76532.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Wegen des Verdachts des Betruges ermittelt die Magdeburger Polizei.",
+      "topic": "Anzeige aufgenommen"
+    },
+    {
+      "title": "Landrat Markus Bauer tritt aus der SPD aus - weitere Genossen folgen ihm",
+      "url": "https://www.volksstimme.de/lokal/stassfurt/spd-landrat-markus-bauer-parteiaustritt-afd-4381710",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "Landrat Markus Bauer tritt aus der SPD aus - weitere Genossen folgen ihm",
+      "url": "https://www.volksstimme.de/lokal/stassfurt/spd-landrat-markus-bauer-parteiaustritt-afd-4381710",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "Neuer Finanzminister kündigt Groß-Investitionen in Sachsen-Anhalt an",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/finanzminister-wirtschaft-kurth-investitionen-4380720",
+      "topic": "Peter Kurth setzt auf wieder stärkere Wirtschaft"
+    },
+    {
+      "title": "Einsturzgefahr für Jugendherberge: Aufmerksame Nachbarin hat offenbar noch Schlimmeres verhindert",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/einsturz-jugendherberge-sperrung-grosseinsatz-gefahr-4382020",
+      "topic": "Großalarm für Feuerwehr und THW"
+    },
+    {
+      "title": "Sitzt da ein Goldschakal mitten in Schönebeck?",
+      "url": "https://www.volksstimme.de/lokal/schoenebeck/goldschakal-sichtung-wildtier-4381552",
+      "topic": "Tierische Sichtung"
+    },
+    {
+      "title": "Abgesagt! 1. FC Lok Stendal gegen Tennis Borussia Berlin: Wer wird gewinnen?",
+      "url": "https://www.volksstimme.de/live/fussball/lok-stendal-borussia-berlin-stream-live-4371533",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/06/3cc29322-458b-42bf-9601-ef7c13374be6.jpeg?rect=0%2C3%2C1419%2C798&width=100",
+      "image_title": "<strong>1. FC Lok Stendal&nbsp;</strong>trifft am Samstag, 19. Dezember 2026, auf den <strong>Tennis Borussia Berlin</strong>.",
+      "topic": "NOFV-OBerliga Nord"
+    },
+    {
+      "title": "Abgesagt! FC Einheit Wernigerode gegen VfB Germania Halberstadt: Duell der Harz-Vereine",
+      "url": "https://www.volksstimme.de/live/fussball/einheit-wernigerode-germania-halberstadt-stream-live-4371523",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/06/3cc29322-458b-42bf-9601-ef7c13374be6.jpeg?rect=0%2C3%2C1419%2C798&width=100",
+      "image_title": "<strong>FC Einheit Wernigerode&nbsp;</strong>trifft am Samstag, 19. Dezember 2026, auf den <strong>VfB Germania Halberstadt</strong>.",
+      "topic": "NOFV-OBerliga Süd"
+    },
+    {
+      "title": "FCM-Testspiel gegen MSV Duisburg in Belek live im Stream",
+      "url": "https://www.volksstimme.de/live/fussball/fcm-msv-duisburg-live-stream-testspiel-belek-trainingslager-4373874",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/5ad2d489-e72a-41cd-ac0c-bbd2ccab40c7.jpeg?rect=0%2C0%2C1920%2C1080&width=100",
+      "image_title": "Der 1. FC Magdeburg testet im Trainingslager gegen den MSV Duisburg. Wir übertragen die Partie am 9. Januar live im Stream aus Belek.",
+      "topic": "Am 9. Januar in der Türkei"
+    },
+    {
+      "title": "Der Pape-Cup 2027 exklusiv und kostenlos im Livestream",
+      "url": "https://www.volksstimme.de/live/fussball/pape-cup-2027-live-stream-hallenfussball-aus-magdeburg-9-10-januar-4374984",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/16/5cdf5467-dd16-49db-8838-9931c9b62716.jpeg?rect=0%2C0%2C1920%2C1080&width=100",
+      "image_title": "Am 9. und 10. Januar findet in Magdeburg der Pape Cup 2027 statt. Wir übertragen das Hallen-Fußballturnier an beiden Tagen exklusiv und kostenlos für alle Fans in unserem Streamingportal.",
+      "topic": "Zwei Tage, alle Spiele"
+    },
+    {
+      "title": "FC Einheit Wernigerode gegen den HFC im Livestream",
+      "url": "https://www.volksstimme.de/live/fussball/hfc-einheit-wernigerode-live-stream-landespokal-wer-uebertraegt-4374275",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/15/dc6dcfd9-2836-46a6-8edb-6140e81c74ab.jpeg?rect=0%2C0%2C1920%2C1080&width=100",
+      "image_title": "Im Landespokal Sachsen-Anhalt kommt es am 6. Februar zum Spiel FC Einheit Wernigerode gegen Titelverteidiger Hallescher FC. Wir zeigen das Viertelfinal-Duell exklusiv live auf unserem Streamingportal.",
+      "topic": "Viertelfinale im Landespokal"
+    },
+    {
+      "title": "In diesen Wintermarkt kann man heute Silvester feiern",
+      "url": "https://www.volksstimme.de/newsletter/mensch-magdeburg/in-diesen-wintermarkt-kann-man-heute-silvester-feiern-4381897",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/aef86414-5ef8-48ee-99e2-38a9f7e8f0c0.jpeg?rect=0%2C0%2C1000%2C562&width=100",
+      "image_title": "Karolin Aertel ist Volksstimme-Reporterin in Magdeburg.",
+      "topic": "Newsletter „Mensch, Magdeburg“ zum 31. Dezember"
+    },
+    {
+      "title": "Paukenschlag bei SPD: Landrat erklärt Austritt",
+      "url": "https://www.volksstimme.de/newsletter/update-sachsen-anhalt/paukenschlag-bei-spd-landrat-erklaert-austritt-4381861",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/2dd860e6-d738-4a2c-935a-ae60bd1ed095.jpeg?rect=0%2C0%2C1920%2C1080&width=100",
+      "image_title": "Update Sachsen-Anhalt",
+      "topic": "Update Sachsen-Anhalt vom 31. Dezember 2026"
+    },
+    {
+      "title": "Feste Stellplätze für E-Scooter kommen",
+      "url": "https://www.volksstimme.de/newsletter/mensch-magdeburg/feste-stellplatze-fur-e-scooter-kommen-4381140",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/dd7ea320-9774-4ed2-bf9f-d9eaabd5132e.jpeg?rect=0%2C0%2C1000%2C562&width=100",
+      "image_title": "Sabine Lindenau ist Reporterin bei der Volksstimme.",
+      "topic": "Newsletter „Mensch, Magdeburg“ zum 30. Dezember"
+    },
+    {
+      "title": "Mit Video: Von FCM-Bundesliga-Aufstieg bis Gratis-Kita der AfD - Wie denken Sie darüber, Frau OB Borris?",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/afd-fcm-bundesliga-aufstieg-gratis-kita-4380671",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/d722e025-146d-4529-92fa-1a5ea6aadc48.jpeg?rect=21%2C0%2C1559%2C900&width=100",
+      "image_title": "Magdeburgs OB Simone Borris (parteilos) ist bekennende Anhängerin des 1. FC Magdeburg und besucht so oft es geht auch dessen Spiele. Im Volksstimme-Interview spricht sie über die Herausforderungen für die Stadt Magdeburg, sollte der FCM den Aufstieg in die Bundesliga tatsächlich schaffen.",
+      "topic": "Jahresendinterview 2026"
+    },
+    {
+      "title": "Mit Video: Von Dienstwagen bis Getec-Arena: Mit OB Borris auf Stadtrundfahrt im Volksstimme-Reporterbus",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/dienstwagen-getec-arena-borris-4379987",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/a4b05b79-d834-489e-a6a6-87f429d8f486.jpeg?rect=51%2C21%2C1524%2C857&width=100",
+      "image_title": "Mit OB Simone Borris und dem Volksstimme-Reporterbus (Hintergrund) und Volksstimme-Lokalchef Rainer Schweingel auf Tour durch Magdeburg - hier an der Avnet-Arena.",
+      "topic": "Jahresendinterview an besonderem Ort"
+    },
+    {
+      "title": "Lichter, Lieder, Liebe: Das 9. Magdeburger Weihnachtssingen heute bei uns im Livestream",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/weihnachtssingen-2026-avnet-arena-livestream-4151374",
+      "image_url": "https://bmg-images.forward-publishing.io/2025/12/22/2ec75756-d4b6-446c-8de8-64db9536baef.jpeg?rect=0%2C0%2C1920%2C1080&width=100",
+      "image_title": "Das Weihnachtssingen in der Magdeburger Avnet-Arena ist zurück und auch in diesem Jahr via Livestream auf volksstimme.de verfügbar.",
+      "topic": "Weihnachtssingen kehrt zurück"
+    },
+    {
+      "title": "Mit Video: „Sie sind nicht allein“ - Wie Magdeburg zwei Jahre nach dem Anschlag der Opfer gedenkt",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/gedenken-anschlag-weihnachtsmarkt-4377456",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/8bff5457-b442-4596-a11c-832e2e93832d.jpeg?rect=0%2C0%2C1600%2C900&width=100",
+      "image_title": "Zwei Jahre nach dem Anschlag auf den Magdeburger Weihnachtsmarkt wurde den Opfern am Gedenkstein an der Ernst-Reuter-Allee gedacht.",
+      "topic": "Erinnerung an Weihnachtsmarkt-Attentat"
+    },
+    {
+      "title": "Mit Video: Bahnsanierung Berlin-Hannover: Gleisbett für Riesenweiche muss vorgeheizt werden",
+      "url": "https://www.volksstimme.de/lokal/havelberg/bahnsanierung-berlin-hannover-gleisbett-fur-riesenweiche-muss-vorgeheizt-werden-4374648",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/16/5fa0f394-92e8-4315-8b95-9807c37e2df6.jpeg?rect=0%2C0%2C1600%2C900&width=100",
+      "image_title": "Mit Hilfe eines Gleiswinkels muss an jeder Schwelle der rechte Winkel eingestellt werden.",
+      "topic": "Großbaustelle Schönhauser Damm"
+    },
+    {
+      "title": "Können Migranten dem Rechtsstaat nach AfD-Sieg noch vertrauen?",
+      "url": "https://www.volksstimme.de/podcast/podcast-2-1-millionen-koennen-migranten-dem-rechtsstaat-nach-afd-sieg-noch-vertrauen-4379023",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/1b514ac7-b679-4507-942f-9dc0ba375a38.png?rect=0%2C0%2C1280%2C720&width=100",
+      "image_title": "„2,1 Millionen – Der Politikpodcast für Sachsen-Anhalt“",
+      "topic": "Podcast „2,1 Millionen”"
+    },
+    {
+      "title": "AfD-Regierung: Wie lange kann sich Ulrich Siegmund Fehler leisten?",
+      "url": "https://www.volksstimme.de/podcast/podcast-2-1-millionen-afd-regierung-wie-lange-kann-sich-ulrich-siegmund-fehler-leisten-4376719",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/18/bb43b46e-dacf-4a57-a5a0-12dc6ea613ff.png?rect=0%2C0%2C1280%2C720&width=100",
+      "image_title": "„2,1 Millionen – Der Politikpodcast für Sachsen-Anhalt“&nbsp; &nbsp; &nbsp;",
+      "topic": "Podcast „2,1 Millionen”"
+    },
+    {
+      "title": "Der Kampf um den MDR: Was die AfD wirklich vorhat",
+      "url": "https://www.volksstimme.de/podcast/podcast-2-1-millionen-der-kampf-um-den-mdr-was-die-afd-wirklich-vorhat-4375844",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/17/b556bc4b-f375-40a4-a9b9-0e611237668c.png?rect=99%2C56%2C1303%2C733&width=100",
+      "image_title": "„2,1 Millionen – Der Politikpodcast für Sachsen-Anhalt“&nbsp; &nbsp; &nbsp;",
+      "topic": "Podcast „2,1 Millionen”"
+    },
+    {
+      "title": "Wahnsinns-Sieg, Ungeschlagen-Serie und der FC Bayern: Die Höhepunkte des FCM-Jahres",
+      "url": "https://www.volksstimme.de/sport/1-fc-magdeburg/fcm-jahr-2026-rueckblick-die-zehn-hoehepunkte-4381561",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/095a350a-e232-40ba-a084-44760abb9c0e.jpeg?rect=222%2C333%2C3556%2C2000&width=100",
+      "image_title": "Die Partie in München war für den FCM das Spiel des Jahres.",
+      "topic": "ZWEITER TEIL"
+    },
+    {
+      "title": "Kunstschuss, Heimgenuss, Meilenstein: Die Höhepunkte des FCM-Jahres",
+      "url": "https://www.volksstimme.de/sport/1-fc-magdeburg/fcm-jahr-2026-rueckblick-die-zehn-hoehepunkte-4381542",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/a399f0bd-30cd-42a0-be8a-35bc53639ec9.jpeg?rect=268%2C318%2C3732%2C2099&width=100",
+      "image_title": "Da lachte auch Baris Atik: Kunstvoll brachte der offensive Unterschiedsspielspieler des FCM die Kugel unter.",
+      "topic": "erster teil"
+    },
+    {
+      "title": "Von Schork zu Jaekel: 2026 war beim FCM ein Jahr der Veränderung",
+      "url": "https://www.volksstimme.de/sport/1-fc-magdeburg/fcm-peer-jaekel-fuehrung-befoerderung-geschaeftsfuehrer-4381238",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/bad35fea-50a4-4266-8806-1ab6bc29f083.jpeg?rect=554%2C328%2C1973%2C1110&width=100",
+      "image_title": "Auch nach dem Abschied als Sportgeschäftsführer fieberte Otmar Schork schon mehrfach bei Heimspielen des 1. FC Magdeburg auf der Tribüne mit.",
+      "topic": "WIRD DER SPORTDIREKTOR 2027 befördert?"
+    },
+    {
+      "title": "Hettich-Walz verzichtet auf Weltcup-Start in Pokljuka",
+      "url": "https://www.volksstimme.de/sport/hettich-walz-verzichtet-auf-weltcup-start-in-pokljuka-4382181",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/48874674-f3e9-4cc9-bea7-ce557e49c571.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Janina Hettich-Walz setzt zum Jahresbeginn beim Weltcup in Pokljuka aus.",
+      "topic": "Biathlon"
+    },
+    {
+      "title": "SV Allemannia 08 Jessen deutlich dominant im Spiel gegen HSV Gröbern – 4:0",
+      "teaser": "Fußball-Landesklasse 4: Mit einem beeindruckenden 4:0 (4:0) ging der SV Allemannia 08 Jessen von Coach Julius Sahr aus dem Spiel mit dem HSV Gröbern vom Platz.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-4-sachsen-anhalt/sv-allemannia-08-jessen-deutlich-dominant-im-spiel-gegen-hsv-grobern-4-0-4373042",
+      "topic": "Ergebnis 13. Spieltag"
+    },
+    {
+      "title": "Kantersieg für VfB Germania Halberstadt 2 gegen FC Einheit Wernigerode II mit 8:1",
+      "teaser": "Fußball-Landesklasse 3: Mit einem unglaublichen 8:1 (5:0) fegte die Mannschaft des VfB Germania Halberstadt 2 den FC Einheit Wernigerode II am Freitag vom Platz.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-3-sachsen-anhalt/kantersieg-fur-vfb-germania-halberstadt-2-gegen-fc-einheit-wernigerode-ii-mit-8-1-4372738",
+      "topic": "Ergebnis 13. Spieltag"
+    },
+    {
+      "title": "SV Lok Aschersleben klar überlegen im Spiel gegen SV Einheit Bernburg – 4:0",
+      "teaser": "Fußball-A-Junioren Landesliga Staffel II: Mit einem überzeugenden 4:0 (2:0) ging der SV Lok Aschersleben von Coach Florian Schmuck aus dem Kräftemessen mit dem SV Einheit Bernburg vom Platz.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesliga-2-a-sachsen-anhalt/sv-lok-aschersleben-klar-uberlegen-im-spiel-gegen-sv-einheit-bernburg-4-0-4372724",
+      "topic": "Ergebnis 12. Spieltag"
+    },
+    {
+      "title": "SG Reußen siegt gegen FC Hettstedt mit haushohem 7:0",
+      "teaser": "Fußball-Landesklasse 5: Am Samstag setzte sich der Gastgeber SG Reußen vor 22 Zuschauern gegen den FC Hettstedt mit einem überlegenen 7:0 (4:0) durch.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-5-sachsen-anhalt/sg-reussen-siegt-gegen-fc-hettstedt-mit-haushohem-7-0-4368714",
+      "topic": "Ergebnis 12. Spieltag"
+    },
+    {
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-erhohte-bereitschaft-in-israel-wegen-iran-spannungen-4382172",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/a6c0fd77-8f2c-430d-acfb-e6be8a572918.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der israelische Ministerpräsident Gadi Eisenkot versammelt das Sicherheitskabinett. (Archivbild)",
+      "topic": "Sicherheitskabinett einberufen"
+    },
+    {
+      "title": "Russland und Ukraine tauschen Gefangene aus",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/russland-und-ukraine-tauschen-gefangene-aus-4382053",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/78284465-0726-43f9-ac0a-11a2b2bd07e9.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
+      "image_title": "Die Ukraine und Russland haben jeweils noch einmal 350 Kriegsgefangene freigelassen und der Gegenseite übergeben. (Archivbild)",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-rassistischen-drohungen-roma-madchen-in-ungarn-getotet-4382156",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/92d6cc53-7423-4943-bc86-355504712d7a.jpeg?rect=0%2C99%2C2048%2C1152&width=100",
+      "image_title": "Ein Mann in Ungarn soll aus rassistischen Motiven ein neunjähriges Roma-Mädchen getötet haben",
+      "topic": "Minderheiten"
+    },
+    {
+      "title": "China protestiert gegen neues US-Autogesetz",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/china-protestiert-gegen-neues-us-autogesetz-4382124",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/dad66c16-9e7e-4876-8920-4ea8ebb05bb3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Ein neues US-Gesetz soll chinesische Autobauer für Jahre weitgehend vom amerikanischen Markt ausschließen. (Archivbild)",
+      "topic": "Handelsstreit"
+    },
+    {
+      "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/886b46f9-e860-407a-a25a-f209ca9fb31f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Britische Medien spekulieren darüber, ob Premier Andy Burnham das Ableben von Larry herbeisehnt. (Archivfoto)",
+      "topic": "Tiere im Regierungssitz"
+    },
+    {
+      "title": "Wie ein Wickelkleid eine Frau weltberühmt machte",
+      "url": "https://www.volksstimme.de/panorama/stars/wie-ein-wickelkleid-eine-frau-weltberuhmt-machte-4382105",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/71b4da15-ed73-4035-8532-e1c09834f76a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Designerin wird 80 Jahre alt. (Archivfoto)",
+      "topic": "Promi-Geburtstag"
+    },
+    {
+      "title": "2027 kommt „Wicked Deal“: Ballett als Sehnsuchtsort",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/2027-kommt-wicked-deal-ballett-als-sehnsuchtsort-4382099",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/69653ee7-ed92-446e-a431-b702f5c3b977.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Eine Tanzszene wird bei den Dreharbeiten zur TV-Serie „Wicked Deal“ auf Schloss Lednice (Eisgrub) in Tschechien geprobt. (Archivbild)",
+      "topic": "Besuch am Set für neue Serie"
+    },
+    {
+      "title": "„Liebeskummer lohnt sich nicht“: Siw Malmkvist wird 90",
+      "url": "https://www.volksstimme.de/panorama/stars/liebeskummer-lohnt-sich-nicht-siw-malmkvist-wird-90-4382066",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/99f784bd-1dcf-45df-8b15-deb15d29e942.jpeg?rect=0%2C197%2C2048%2C1152&width=100",
+      "image_title": "Mit „Liebeskummer lohnt sich nicht“ feierte die Schwedin in den 1960er Jahren ihren endgültigen Durchbruch in Deutschland. (Archivbild)",
+      "topic": "Runder Geburtstag"
+    },
+    {
+      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-4382058",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7c9e1034-f2ad-450b-b28c-6eab833ee187.jpeg?rect=0%2C126%2C2048%2C1152&width=100",
+      "image_title": "Das Deutschlandticket kostet vom 1. Januar an rund 6 Prozent mehr. (Archivbild)",
+      "topic": "Nahverkehr"
+    },
+    {
+      "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-andert-4382055",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7fb0c5f7-c852-40e3-91e8-38d38ef68a8a.jpeg?rect=0%2C93%2C2048%2C1152&width=100",
+      "image_title": "Es gibt 2027 Entlastungen, an anderen Stellen wird es aber auch teurer. (Symbolbild)",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",
+      "url": "https://www.volksstimme.de/leben/familie/dusseldorfer-tabelle-geld-trennungskinder-unterhalt-4377908",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/372b9644-d7cf-4d8d-b3ba-f9dd607a3624.jpeg?rect=5%2C0%2C1828%2C1028&width=100",
+      "image_title": "Düsseldorfe Tabelle sieht mehr Unterhalt für Trennungskinder vor. (Archivbild)",
+      "topic": "Düsseldorfer Tabelle"
+    },
+    {
+      "title": "Weihnachtslieder mitsingen, Weihnachtszirkus und Lichterwelt: Magdeburg ist ein Weihnachtsparadies für Familien",
+      "url": "https://www.volksstimme.de/leben/familie/magdeburg-tipps-weihnachtslieder-singen-weihnachtsmarkt-familientipps-sachsen-anhalt-4339318",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/17/b536abba-6664-49e4-84e3-2af2013754db.jpeg?rect=86%2C122%2C1820%2C1024&width=100",
+      "image_title": "Riesenrad-große Vorweihnachtsfreude: Magdeburg verwandelt sich in der Adventszeit in eine funkelnde Weihnachtsstadt.",
+      "topic": "Familientipps für Sachsen-Anhalt"
+    },
+    {
+      "title": "KI-Spielzeug unterm Baum: Schlau, aber auch sicher?",
+      "url": "https://www.volksstimme.de/leben/familie/ki-spielzeug-kuenstliche-intelligenz-weihnachtsgeschenk-4375673",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/03093163-a5f1-4e47-9e0b-f9416463316e.jpeg?rect=114%2C171%2C1820%2C1024&width=100",
+      "image_title": "KI-Spielzeug als Geschenk: Ein kleiner Begleiter mit künstlicher Intelligenz kann gemeinsam mit dem Kind Geschichten erfinden und Fragen beantworten - was nicht immer kindgerecht ausfällt.",
+      "topic": "Weihnachtsgeschenke"
+    },
+    {
+      "title": "Kuscheln ohne Schadstoffe: Tipps für den Spielzeugkauf",
+      "url": "https://www.volksstimme.de/leben/familie/schadstoffe-oekostandard-siegel-tipps-spielzeugkauf-4374641",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/e9e5c494-c305-47bb-a4d6-7e41ec44accd.jpeg?rect=153%2C27%2C1821%2C1024&width=100",
+      "image_title": "Augen, Nasen, Knöpfe und Schleifen müssen am Stoffspielzeug fest sitzen, da Babys und Kleinkinder alles in den Mund nehmen.",
+      "topic": "Geschenke für Weihnachten"
+    },
+    {
+      "title": "RKI warnt: Viele Kinder bekommen wichtige Impfungen zu spät – wann der Schutz fehlt",
+      "url": "https://www.volksstimme.de/leben/familie/kinderimpfung-impfquote-deutschland-rki-masern-kinder-keuchhusten-4372084",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/11/f4567215-ca24-47e0-9ba0-166b726b5a96.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Kombimpfungen wie die gegen Mumps, Masern und Röteln gehören in Deutschland zum Standard.&nbsp;",
+      "topic": "Warnung vor fehlendem Schutz"
+    },
+    {
+      "title": "Pikachu und Panoramablick: Schienenspaß auf Japanisch",
+      "url": "https://www.volksstimme.de/leben/reisen/pikachu-und-panoramablick-schienenspass-auf-japanisch-4382129",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/3f686271-e924-43c0-98ce-01bf9ba3753a.jpeg?rect=0%2C114%2C2048%2C1152&width=100",
+      "image_title": "Sieht abgefahren aus? Dann sollten Sie erst einmal die anderen Züge in Japan sehen. Dann kommt Ihnen der Hochgeschwindigkeitszug Shinkansen fast schon zu normal vor.",
+      "topic": "Erlebniszüge in Fernost"
+    },
+    {
+      "title": "Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
+      "url": "https://www.volksstimme.de/leben/technik/bitcoin-uber-50-000-dollar-hoffnung-auf-quantenschutz-4382122",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/a88ae1f2-bcae-4f22-80e5-7b90c844b870.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "In einer Jahresend-Rally stieg der Bitcoin wieder über 50.000 US-Dollar.",
+      "topic": "Jahresend-Rally"
+    },
+    {
+      "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/grune-happen-furs-brot-so-ziehen-sie-microgreens-zu-hause-4382119",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/614fcaec-bd88-4efe-b228-e5f161a6dd5e.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Direkt aufs Brot – aber erst nach dem Waschen: Microgreens wie Sprossen vor dem Essen gründlich abspülen.",
+      "topic": "Klappt auch im Winter"
+    },
+    {
+      "title": "Nachlassakte: Auch Nichtbeteiligte können Einblick erhalten",
+      "url": "https://www.volksstimme.de/leben/finanzen/nachlassakte-auch-nichtbeteiligte-konnen-einblick-erhalten-4382113",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b048842f-3ea1-4487-9c96-188a33fbfbb2.jpeg?rect=0%2C171%2C2048%2C1152&width=100",
+      "image_title": "Akteneinsicht im Erbfall ist nicht nur für Verfahrensbeteiligte möglich: Auch Außenstehende können sie erhalten, wenn sie ein berechtigtes Interesse glaubhaft machen.",
+      "topic": "Erbrecht"
+    },
+    {
+      "title": "Google schaltet Nest-App Ende Januar 2027 ab",
+      "url": "https://www.volksstimme.de/leben/technik/google-schaltet-nest-app-ende-januar-2027-ab-4382083",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/ebb66ab1-49db-41cf-b6ce-7c84030fa151.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Neues Zuhause für Nest-Geräte: In der Google Home-App werden künftig alle Smarthome-Geräte von Google gebündelt – die alte Nest-App verschwindet.",
+      "topic": "Digitaler Durchblick"
+    }
+  ]
+}

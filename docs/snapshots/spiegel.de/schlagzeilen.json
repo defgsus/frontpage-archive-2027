@@ -1,0 +1,1084 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.spiegel.de/schlagzeilen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/commons.b46ee0b518e9455776d6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/header.47598338c903eef5658a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.spiegel.de/c3650cdf-216a-4ba2-80b0-9d6c540b105e58d2670b-ea0f-484e-b88c-0e2c1499ec9bd71e4b42-8570-44e3-89b6-845326fa43b6",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/vendors.40170a23403dfb7c11c2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/index.fd65b685f816e871881c.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Lebenszufriedenheit Sind Sie glücklicher als andere Deutsche? Von Theresa Eingartner und Tom Kern",
+      "url": "https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche-a-15f458d7-81e0-4ce9-9bf2-7d4b785ba9b8"
+    },
+    {
+      "title": "Gewalttat in Zalaszentbalazs Mann tötet Roma-Mädchen in Ungarn",
+      "url": "https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010"
+    },
+    {
+      "title": "Steigende Preise Miersch sieht keinen Spielraum für neue Steuersenkung auf Kraftstoffe",
+      "url": "https://www.spiegel.de/politik/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5"
+    },
+    {
+      "title": "Sorge um Internetsicherheit NSA teilt mit, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
+      "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0"
+    },
+    {
+      "title": "Silvesterfeier auf dem Inselstaat Kiritimati begrüßt 2027 als Erstes",
+      "url": "https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111"
+    },
+    {
+      "title": "Zuversicht für 2027 Wie Menschen seelische Krisen überstehen – und was dabei helfen kann Von Maik Großekathöfer",
+      "url": "https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307"
+    },
+    {
+      "title": "Ein Jahr nach dem Brand in Crans-Montana Eine Katastrophe, die leicht hätte vermieden werden können Von Serafin Reiber",
+      "url": "https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte-a-0889ed6c-173a-4443-b8be-c3095fe1dfd1"
+    },
+    {
+      "title": "Dorf verschüttet Indische Behörden rechnen mit Dutzenden Toten bei Lawinenunglück",
+      "url": "https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1"
+    },
+    {
+      "title": "TV-Klassiker an Silvester Hier läuft heute »Dinner for One«",
+      "url": "https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d"
+    },
+    {
+      "title": "Nachruf auf Eishockeystar Schneitberger »Marmor, Stein und Eisen bricht, aber unser Otto nicht« Von Peter Ahrens",
+      "url": "https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235"
+    },
+    {
+      "title": "Überraschender Auftritt Susanne Holst verabschiedet sich nach 25 Jahren von der »Tagesschau«",
+      "url": "https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77"
+    },
+    {
+      "title": "Umgang mit Druck Comeback nach Dopingsperre – Langläuferin Carl wappnete sich mit Mentaltrainer für Kritik",
+      "url": "https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor-a-fed3f6b6-59f1-4acb-89bf-cf9145a1dff5"
+    },
+    {
+      "title": "Folgen der verschleppten Steuerreform Die Bundesregierung beschert uns den Januar-Blues Von Florian Diekmann",
+      "url": "https://www.spiegel.de/wirtschaft/service/steuerreform-verschleppt-die-bundesregierung-beschert-uns-den-januar-blues-a-6bebc6f4-28a9-4c8c-8793-20a2162cc643"
+    },
+    {
+      "title": "Wetter in der Nacht Dreckige Silvesterluft: Wo die Belastung am höchsten ist und worauf Sie achten können",
+      "url": "https://www.spiegel.de/gesundheit/silvester-wetter-wo-die-luftbelastung-am-hoechsten-ist-und-worauf-sie-achten-koennen-a-73a63ca1-5d3a-4cd5-a2dd-69178c4f118c"
+    },
+    {
+      "title": "Sturz in Böschung Mindestens 23 Menschen sterben bei Busunglück im Osten der Türkei",
+      "url": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5"
+    },
+    {
+      "title": "Konflikt mit Peking Trump unterzeichnet Gesetz für Verbot chinesischer Autos auf dem US-Markt",
+      "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db"
+    },
+    {
+      "title": "Sportquiz 2026 Wer gewann sechsmal Winter-Olympiagold, welche deutschen Fußballer scheiterten vom Punkt? Von Marco Fuchs",
+      "url": "https://www.spiegel.de/sport/fussball/sport-quiz-2026-wer-gewann-sechsmal-olympiagold-welche-deutschen-fussballer-scheiterten-vom-punkt-a-1ea41cee-4224-4f01-a0e6-cc130c7519cc"
+    },
+    {
+      "title": "Mehr Selbstbestimmung im Job Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft Von Stefan Boes",
+      "url": "https://www.spiegel.de/karriere/arbeitszeit-debatte-warum-uns-die-zeit-im-alltag-nie-zu-reichen-scheint-a-2c111259-fa66-46fc-9dde-369750b41657"
+    },
+    {
+      "title": "Rüstungs-Start-up Uforce »Wir wollen die militärische Erfahrung der Ukraine mit der industriellen Stärke Deutschlands verbinden« Von Martin Hesse",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a"
+    },
+    {
+      "title": "Zuflucht für Hunde in der Böllernacht »Wer an Silvester zu uns kommt, sucht Stille« Von Miriam Olbrisch",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/flughafen-paderborn-silvester-fuer-350-hunde-ohne-feuerwerk-und-boeller-a-29ac9882-8ba5-4790-86c8-ec5b3a6b03a9"
+    },
+    {
+      "title": "Schlafstörungen Wie kann ich es schaffen, endlich besser einzuschlafen? Von Mandoline Rutkowski",
+      "url": "https://www.spiegel.de/gesundheit/schlafstoerung-kann-ich-meine-einschlafprobleme-im-schlafretreat-loesen-a-8c6b8adc-b1e1-4fb6-9b8d-2ea1e2923185"
+    },
+    {
+      "title": "War die Windelhose für Frauen der seltsamste Modetrend des Jahres? Oder doch die Kittelschürze für 1800 Euro? Von Miriam Amro",
+      "url": "https://www.spiegel.de/stil/mode-trends-warum-windelhose-und-kittelschuerze-die-gemueter-spalteten-a-fd1cd41b-7bf6-49b7-a6e2-61800d43e053"
+    },
+    {
+      "title": "US-Angriff auf Havanna Marco Rubio soll schon als Kind geprahlt haben, das Castro-Regime eines Tages zu stürzen. Jetzt wird es ernst Von Britta Kollenbroich",
+      "url": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6"
+    },
+    {
+      "title": "Nahostkonflikt Trump erwägt Berichten zufolge neue Angriffe gegen Iran",
+      "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190"
+    },
+    {
+      "title": "Lebenseinstellung »Optimistischere Menschen leben länger« Von Tom Kern",
+      "url": "https://www.spiegel.de/gesundheit/optimismus-strategien-wie-wir-gluecklicher-und-gesuender-werden-a-14ebb624-76e9-4560-9df1-0e39b944fc86"
+    },
+    {
+      "title": "Konflikt in der Karibik Laut Kubas Regierung gibt es keinen formellen Dialog mit Washington",
+      "url": "https://www.spiegel.de/ausland/laut-kubas-regierung-gibt-es-keinen-formellen-dialog-mit-washington-a-edacd388-a515-4bc7-adaf-220931fa8d22"
+    },
+    {
+      "title": "Neuer Rekord Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59"
+    },
+    {
+      "title": "Sprengstoffwerk in Baric Zahl der Toten nach Explosionen in Serbien auf 21 gestiegen",
+      "url": "https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18"
+    },
+    {
+      "title": "Nick Park Macher von »Wallace und Gromit« wird zum Ritter geschlagen",
+      "url": "https://www.spiegel.de/panorama/leute/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713"
+    },
+    {
+      "title": "Brasiliens Ex-Staatschef Gericht weist Antrag von Bolsonaro auf Haftverkürzung zurück",
+      "url": "https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a"
+    },
+    {
+      "title": "Neujahrsansprache des Bundeskanzlers Friedrich Merz ruft zu »Geduld, Kompromissbereitschaft und Ausdauer« auf",
+      "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362"
+    },
+    {
+      "title": "KI-Boom Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
+      "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db"
+    },
+    {
+      "title": "Dissident Kubas Sicherheitsapparat holte Manuel Cuesta Morúa nach dem US-Luftschlag ab. Seither gibt es kein Lebenszeichen von ihm",
+      "url": "https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9"
+    },
+    {
+      "title": "Miguel Díaz-Canel Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio",
+      "url": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd"
+    },
+    {
+      "title": "Düstere Bilanz für 2026 Uno meldet mehr als 4400 Tote und Vermisste bei Flucht über das Meer",
+      "url": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a"
+    },
+    {
+      "title": "Massive russische Luftangriffe Große Teile von Kyjiw ohne Strom – Selenskyj fordert Reaktion der USA",
+      "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e"
+    },
+    {
+      "title": "Brandkatastrophe Crans-Montana »Ich sehe wieder ein wenig Licht« Von Birgit Großekathöfer",
+      "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6"
+    },
+    {
+      "title": "Ein Jahr nach der Katastrophe von Crans-Montana Arthur schrieb »Ich habe dich lieb«. Dann ging er nicht mehr ans Telefon Von Zoé Kammermann",
+      "url": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486"
+    },
+    {
+      "title": "Neuer Jahresbericht Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
+      "url": "https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a"
+    },
+    {
+      "title": "In zwei Sätzen Zverev verliert auch Spiel um Platz drei beim »Six Kings Slam«",
+      "url": "https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34"
+    },
+    {
+      "title": "Zentimeterdicke Kotschicht im Haus Vater, Mutter und Sohn halten 84 verwahrloste Hunde",
+      "url": "https://www.spiegel.de/panorama/justiz/england-ehepaar-und-sohn-nach-fund-von-84-verwahrlosten-hunden-verurteilt-a-fbc86fd3-9fe8-48f3-8bc7-c6c821f10be8"
+    },
+    {
+      "title": "Angebliche Drohneneinsätze Sudans Junta wirft Äthiopien Unterstützung der »Reitenden Teufel« vor",
+      "url": "https://www.spiegel.de/ausland/sudan-wirft-aethiopien-unterstuetzung-der-reitenden-teufel-rsf-vor-a-83da2e11-85cc-4164-b21a-1c179f19a7f8"
+    },
+    {
+      "title": "TV-Comedian »Nur nach Interviews mit AfD-Politikern« – Fabian Köster berichtet von Morddrohungen",
+      "url": "https://www.spiegel.de/kultur/tv/fabian-koester-berichtet-von-morddrohungen-nur-nach-interviews-mit-afd-politikern-a-43a964fa-9a2d-4f97-b7d5-58ce51700d7e"
+    },
+    {
+      "title": "Trumps Militärschlag in Havanna Rum, Rache, Regimewechsel – Bacardís langer Krieg gegen Kubas Machthaber Von Jens Brambusch",
+      "url": "https://www.spiegel.de/ausland/kuba-rum-rache-regimewechsel-bacardis-langer-krieg-gegen-die-machthaber-a-ed71f9a9-6c02-4f31-8caf-d439217db698"
+    },
+    {
+      "title": "Lawinen, Erdrutsche und vereiste Straßen Mindestens 28 Tote durch Schneestürme im Norden Indiens",
+      "url": "https://www.spiegel.de/ausland/indien-schneestuerme-im-norden-fordern-28-tote-urlauber-evakuiert-a-aa556105-aff2-49da-b6b7-8761b856fef2"
+    },
+    {
+      "title": "Autobombenexplosion in Teheran Er soll das iranische Chemiewaffenprogramm geleitet haben. Nun wirft Iran den Israelis seine Tötung vor",
+      "url": "https://www.spiegel.de/ausland/iran-wirft-israel-ermordung-von-wissenschaftlern-vor-beide-waren-wohl-chemiewaffen-experten-a-a75e1e19-a5fd-4d17-9468-00d288611a87"
+    },
+    {
+      "title": "Eskalation in der Karibik Trump begründet Militärschlag gegen Kuba nun mit Kampf gegen den Kommunismus",
+      "url": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261"
+    },
+    {
+      "title": "Im Nordlibanon Israel greift mutmaßliche Hisbollah-Schmuggler einen Tag vor Ende der Blauhelmmission Unifil an",
+      "url": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070"
+    },
+    {
+      "title": "Massive Stromausfälle In Rio schwitzen sie bei 40 Grad an Silvester",
+      "url": "https://www.spiegel.de/ausland/rio-de-janeiro-massive-stromausfaelle-nach-temperaturen-bis-zu-40-grad-a-1a7add94-98b3-44ce-b575-b4eb40e40eeb"
+    },
+    {
+      "title": "Wegen Brandgefahr Stadt Leverkusen erlässt Feuerwerksverbot rund um eingestürztes Haus",
+      "url": "https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d"
+    },
+    {
+      "title": "Genitalverstümmelte Frauen Sie sollten zurückgeschickt werden – nun siegten sie vor dem höchsten deutschen Gericht Von Jean-Pierre Ziegler",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172"
+    },
+    {
+      "title": "Bekannt aus Theater, Film und Serien Schauspielerin Gudrun Ritter ist tot",
+      "url": "https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96"
+    },
+    {
+      "title": "Selbsthilfe bei Schmerzen So können Betroffene lernen, Migräneattacken vorzubeugen Von Eva Saß und Antje Windmann",
+      "url": "https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f"
+    },
+    {
+      "title": "Was der Korrespondent rät So erleben Sie New York abseits der Massen – meine sechs Tipps nach 34 Jahren in der Stadt Von Marc Pitzke",
+      "url": "https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda"
+    },
+    {
+      "title": "Startklar-Newsletter Warum nehmen wir uns eigentlich vor, im neuen Jahr produktiver zu werden? Von Lukas Hildebrand 30. Dezember, 17.38 Uhr • Start • 3 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig-a-37aff0a9-984e-4a4e-a0c3-7594055c39d6",
+      "image_title": "Lukas Hildebrand"
+    },
+    {
+      "title": "Forstbergschule in Mühlhausen 14-Jährige soll Jugendlichen zu Amoktat angestiftet haben",
+      "url": "https://www.spiegel.de/panorama/justiz/muehlhausen-14-jaehrige-soll-jugendlichen-zu-amoktat-angestiftet-haben-a-cbb213b2-73aa-4b69-be66-0495e60715f5"
+    },
+    {
+      "title": "Angebliche Bedrohung aus Kuba »Jede kommerzielle Drohne kann zur Tötungsmaschine werden« Von Oliver Imhof",
+      "url": "https://www.spiegel.de/ausland/drohnen-aus-kuba-jede-kommerzielle-drohne-kann-zur-toetungsmaschine-werden-a-b645ee54-e188-434a-a858-e5c75e3e9852"
+    },
+    {
+      "title": "Best of Spitzengespräch 2026 »Nach jedem Rausch folgt auch irgendwann der Kater« Von Markus Feldenkirchen",
+      "url": "https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed"
+    },
+    {
+      "title": "Jahresrückblick »Smarter leben« »Manchmal ist es total sinnvoll, sich bei Ängsten und Sorgen aus der Komfortzone zu wagen« Von Rachelle Pouplier und Lenne Kaffka",
+      "url": "https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4"
+    },
+    {
+      "title": "Alternative zum Feuerwerk Schwarm ums Herz",
+      "url": "https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst-a-9682fd33-48db-4d87-934c-6ffd260c7559"
+    },
+    {
+      "title": "Solidarität mit Rigaer Straße Aktivisten besetzen seit über einer Woche das Büro von Elif Eralp – und wollen bleiben",
+      "url": "https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625"
+    },
+    {
+      "title": "Die Lage am Abend Plötzlich ist Google auf der Suche Von Oliver Trenkamp 30. Dezember, 17.05 Uhr • Politik • 7 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc",
+      "image_title": "Oliver Trenkamp"
+    },
+    {
+      "title": "Ausgeschieden gegen Angstgegner Letzter Deutscher ist raus – Martin Schindler verpasst bei Darts-WM Einzug ins Viertelfinale",
+      "url": "https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080"
+    },
+    {
+      "title": "18 Jahre nach Urteil Gericht rollt Prozess um »Parkhausmord« nicht neu auf",
+      "url": "https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006"
+    },
+    {
+      "title": "Nach Pleite eines Start-ups Wie Hacker einem E-Scooter neues Leben einhauchten Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen Tatverdächtiger suchte im Internet nach »Sprengen«, »Gas« und »Auswirkungen« Von Henrik Bahlmann, Tobias Großekemper und Benjamin Schulz",
+      "url": "https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc"
+    },
+    {
+      "title": "Deutsche Wetterbilanz 2026 Das Jahr mit den meisten Tornados an einem einzigen Tag",
+      "url": "https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3"
+    },
+    {
+      "title": "BKA-Bericht Mehr als 46.000 Gewalttaten gegen Polizisten",
+      "url": "https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten-a-2e3d98c2-2a1d-4ec3-b75b-32225f879dd4"
+    },
+    {
+      "title": "meinung •Abstimmung im Bundestag Die geheime Wahl des Bundeskanzlers sollte endlich abgeschafft werden Von Frank Decker 30. Dezember, 16.32 Uhr • Politik • 4 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/geheime-kanzlerwahl-warum-die-offene-abstimmung-ueberfaellig-ist-a-817944ef-908c-47d4-89d7-9b8907c05474",
+      "image_title": "Frank Decker"
+    },
+    {
+      "title": "Meta, Google, Anthropic »Menschen sind so dämlich« – mit diesen KI-Aufregern endet das Jahr 2026 Von Markus Böhm",
+      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d"
+    },
+    {
+      "title": "Beziehungen zu anderen Menschen Furtwängler hält Frauenfreundschaften für beständiger als die Liebe",
+      "url": "https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1"
+    },
+    {
+      "title": "Urteil in Karlsruhe Tesla-Fahrer bekommt nach Totalschaden kein teureres Modell als Ersatz",
+      "url": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b"
+    },
+    {
+      "title": "Defacementattacken auf Staatswebsites Frankreich laut Premierminister von beispielloser Welle von Cyberangriffen betroffen",
+      "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee"
+    },
+    {
+      "title": "Putins Angriffskrieg Größter Gefangenenaustausch zwischen Russland und Ukraine auf der Zielgeraden",
+      "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c"
+    },
+    {
+      "title": "Durchsuchung bei 18-Jährigem Polizisten finden in Dortmund 81.000 Feuerwerkskörper in Keller eines Wohnhauses",
+      "url": "https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58"
+    },
+    {
+      "title": "Beliebter Chief Mouser Downing Street dementiert, dass Premier Burnham auf den Tod von Larry dem Kater wartet",
+      "url": "https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca"
+    },
+    {
+      "title": "Teamkollege von Neymar Torwart des FC Santos bei Bootsunglück gestorben",
+      "url": "https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben-a-75af1355-2c7e-426b-b7a4-2c310d46b7f1"
+    },
+    {
+      "title": "Solarförderung ab 2027 EU-Genehmigung kommt nicht rechtzeitig zum Jahreswechsel",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7"
+    },
+    {
+      "title": "Nach abgesagter Premiere Neuer »Dune«-Film kommt in China doch ins Kino",
+      "url": "https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6"
+    },
+    {
+      "title": "Gestrichene Sender, geänderte Programme Das ändert sich bei ARD und ZDF im neuen Jahr",
+      "url": "https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e"
+    },
+    {
+      "title": "Anschlagspläne auf Rüstungsfirma Bundesregierung behält sich diplomatische Schritte gegen Drahtzieher vor",
+      "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99"
+    },
+    {
+      "title": "Gesundheit Warum geht jeder vierte Deutsche nicht zur Vorsorge? Von Antje Windmann",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09"
+    },
+    {
+      "title": "meinung •Berufliche Vorsätze Ich will 2027 nicht produktiver werden, nur ein bisschen gnädiger mit mir Von Sara Weber 30. Dezember, 13.51 Uhr • Start • 4 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/start/berufliche-vorsaetze-wenn-produktivitaetsziele-an-systemischen-problemen-scheitern-a-d41e40d7-083b-4533-9f17-eba832033564",
+      "image_title": "Sara Weber"
+    },
+    {
+      "title": "Militärschlag US-Angriff auf Kuba – Bundesregierung sieht keine Konformität mit Völkerrecht",
+      "url": "https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc"
+    },
+    {
+      "title": "meinung •Der gesunde Menschenverstand Vier Tipps gegen die AfD Von Markus Feldenkirchen 30. Dezember, 13.00 Uhr • Politik • 2 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-vier-tipps-wie-gesunder-menschenverstand-gegen-die-afd-wirkt-a-8822de6e-4937-4725-b0af-7d47b9f83c4a",
+      "image_title": "Markus Feldenkirchen"
+    },
+    {
+      "title": "Ermittlungen in Rostock Erwachsene sollen Böller auf Bahnreisende geworfen haben",
+      "url": "https://www.spiegel.de/panorama/silvester-zwischenfaelle-mit-feuerwerk-in-unna-rostock-und-brandenburg-a-cc7cb05b-8de5-4f15-844b-d96bb61422aa"
+    },
+    {
+      "title": "»Bergdoktor«-Schauspieler Hans Sigl hat keine Probleme mit dem Altern, die Branche vielleicht schon",
+      "url": "https://www.spiegel.de/panorama/leute/hans-sigl-hat-keine-probleme-mit-dem-altern-die-branche-vielleicht-schon-a-35315866-0402-49c8-abd3-3c09276925c5"
+    },
+    {
+      "title": "»Wie Kühe gemolken« Gucci-Konzernchef zieht über seine besten Kunden her",
+      "url": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a"
+    },
+    {
+      "title": "Schätzung der Bevölkerung Auf der Erde leben jetzt 8,34 Milliarden Menschen",
+      "url": "https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969"
+    },
+    {
+      "title": "Zum Jahreswechsel US-Wetterdienst warnt vor schweren Unwettern in Kalifornien",
+      "url": "https://www.spiegel.de/panorama/kalifornien-us-wetterdienst-warnt-vor-unwettern-zum-jahreswechsel-a-ea314b0f-66de-4eb7-a293-84000757a25e"
+    },
+    {
+      "title": "In der Nacht vom 31. Dezember Umweltexperten rechnen wegen Silvesterfeuerwerks mit Jahresfeinstaubrekord",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/feuerwerk-experten-rechnen-mit-feinstaub-rekord-in-der-silvesternacht-a-92e2b159-03e4-4cde-af20-d602f9516f86"
+    },
+    {
+      "title": "Anschlag in Wien Polizei ermittelt wegen mutmaßlicher Brandstiftung in SPÖ-Zentrale",
+      "url": "https://www.spiegel.de/panorama/wien-michael-ludwig-verurteilt-mutmasslichen-brandanschlag-auf-spoe-parteizentrale-a-47b3b17c-de36-4f64-b54c-295456072bde"
+    },
+    {
+      "title": "Verdächtiger Geruch Einkaufszentrum in Calw geräumt",
+      "url": "https://www.spiegel.de/panorama/calw-einkaufszentrum-wegen-verdaechtigen-geruchs-geraeumt-a-25817f76-1850-46ac-8911-619d9c9e9f32"
+    },
+    {
+      "title": "Mit 54 Jahren auf der Schanze Noriaki Kasai will »für immer Skispringer bleiben«",
+      "url": "https://www.spiegel.de/sport/noriaki-kasai-will-fuer-immer-skispringer-bleiben-a-b19b631b-a78b-4cab-bd4d-4a5d9bcfb033"
+    },
+    {
+      "title": "»Operationsplan Deutschland« Pistorius brachte geheimen Militärplan vor Regierungsübernahme der AfD in Sicherheit Von Matthias Gebauer",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-pistorius-brachte-geheimen-militaerplan-vor-regierungsuebernahme-der-afd-in-sicherheit-a-2e8c66b0-8080-4da6-bbf2-19a70120be12"
+    },
+    {
+      "title": "SpaceX Musk plant ein Satelliteninternet für den Mond",
+      "url": "https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26"
+    },
+    {
+      "title": "Vierfacher Deutscher Meister Düsseldorfer Eishockeylegende Otto Schneitberger ist tot",
+      "url": "https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot-a-20aa0ec9-c0d8-4ab5-be29-e1f74d2b178b"
+    },
+    {
+      "title": "Kommentare übers Aussehen Seth Rogens Mutter verteidigt ihren Sohn gegen Onlinemobbing",
+      "url": "https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing-a-36945834-422c-4fbf-8b01-9dd05ca5a18e"
+    },
+    {
+      "title": "Gegen Chinas Willen Ein Elfjähriger ist das neue spirituelle Oberhaupt der Buddhisten in der Mongolei",
+      "url": "https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten-a-cbdba987-12c5-477f-8f0d-d851fcec04e0"
+    },
+    {
+      "title": "Güterzug und S-Bahn Bahnunfälle in Leipzig und NRW – ein Toter",
+      "url": "https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter-a-42765af6-e5d9-4b35-b925-ed598a4453a2"
+    },
+    {
+      "title": "Nato-Streit über Raketenabwehr Türkei schafft russische S-400 außer Landes",
+      "url": "https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066"
+    },
+    {
+      "title": "Rekord für letzte Staffel »Babylon Berlin« holt zum Abschied 17 Millionen Abrufe",
+      "url": "https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c"
+    },
+    {
+      "title": "Festnahmen kurz vor Weihnachten Bundesanwaltschaft übernimmt Ermittlungen zu Anschlagsplänen in Baden-Württemberg",
+      "url": "https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f"
+    },
+    {
+      "title": "Darts-WM Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel",
+      "url": "https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f"
+    },
+    {
+      "title": "Neue US-Vermögensstudie Womit der Millionär nebenan sein Geld verdient Von Katharina Kort",
+      "url": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468"
+    },
+    {
+      "title": "meinung •Zukunft der Koalition Schwesig und Merz könnten sich gut ergänzen Von Susanne Beyer 30. Dezember, 09.32 Uhr • Politik • 4 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22",
+      "image_title": "Susanne Beyer"
+    },
+    {
+      "title": "Eingestürztes Haus in Leverkusen Letzte vermisste Person tot geborgen, Wohnungstür des Tatverdächtigen entdeckt",
+      "url": "https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d"
+    },
+    {
+      "title": "Sicherheitsbedenken bei digitaler Brieftasche d-you Die App sollte Deutschlands Digitaldurchbruch sein – jetzt können Sie damit nicht mal ein Konto eröffnen Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c"
+    },
+    {
+      "title": "Tochter der Schauspiellegende »Eine fast überirdische Ausstrahlung« – wie Francesca Eastwood sich an ihren Vater erinnert",
+      "url": "https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f"
+    },
+    {
+      "title": "Nabu-Auszeichnung »Dinosaurier des Jahres« – Bundesregierung erhält Negativpreis für ihre Energiepolitik",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4"
+    },
+    {
+      "title": "Nach russischem Angriff Ukraine meldet mehr als 220 eingeschlossene Bergleute",
+      "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b"
+    },
+    {
+      "title": "Warnungen vor russischer Atomwaffe im All Nato will Moskau im Weltraum »einen Schritt voraus« bleiben",
+      "url": "https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5"
+    },
+    {
+      "title": "Neue Abhängigkeit von Trump Was der Stopp russischer Gasimporte für die EU bedeutet Von Benedikt Müller-Arnold und Stefan Schultz",
+      "url": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94"
+    },
+    {
+      "title": "Rechtsextremismus Wie AfD-Anhänger uns Journalistinnen und Journalisten attackieren Von Ann-Katrin Müller",
+      "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de"
+    },
+    {
+      "title": "Im Trash-TV wurde 2026 emsig kopuliert, aber nirgendwo so folgenreich wie bei »Prominent verwandt«. Was macht einen guten Fernsehbums aus? Von Anja Rützel",
+      "url": "https://www.spiegel.de/kultur/tv/im-trash-tv-wurde-2026-emsig-kopuliert-aber-nirgendwo-so-folgenreich-wie-bei-prominent-verwandt-was-macht-einen-guten-fernsehbums-aus-a-ab3ae91d-04a3-427e-94f7-7900b2a112fc"
+    },
+    {
+      "title": "Panische Tiere »Silvester ist für Pferde wie eine Schlacht« Von Fiona Ehlers",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/boellerverbot-silvester-ist-fuer-pferde-wie-eine-schlacht-a-17a3c8a2-e4d2-4060-8752-50dbc0f38e32"
+    },
+    {
+      "title": "In schwierigen Zeiten Womit wir die Hoffnung ins neue Jahr retten? Mit diesem Sänger Von Markus Deggerich 30. Dezember, 07.09 Uhr • Familie • 7 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011",
+      "image_title": "Markus Deggerich"
+    },
+    {
+      "title": "Umweltfreundlich unterwegs Das ändert sich 2027 für Bahnreisende und Radfahrer Von Jürgen Pander",
+      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f"
+    },
+    {
+      "title": "Rennfahrerin Hannelore Werner »Die Männer sind in ihrer Ehre gekränkt, wenn eine Frau sie überholt« Von Nina Golombek",
+      "url": "https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2"
+    },
+    {
+      "title": "Klage zu kostenpflichtigen Beiträgen Richter sieht in Premiumzugang zu Trump-Posts mögliche Verfassungsverletzung",
+      "url": "https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung-a-b5970762-fda0-479b-93f7-924e8cfb5ed0"
+    },
+    {
+      "title": "Klammer Staat Wirtschaftsweiser hält höhere Steuern für kaum vermeidbar",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151"
+    },
+    {
+      "title": "Sicherheitsbedenken US-Behörde weitet Untersuchung von Teslas Türgriffen aus",
+      "url": "https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f"
+    },
+    {
+      "title": "»Gefährlicher Präzedenzfall« Trump gibt nach dem Angriff auf Kuba ein Dinner für seine lateinamerikanischen Freunde. Doch der Kontinent ist gespalten Von Jens Glüsing und Britta Kollenbroich",
+      "url": "https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22"
+    },
+    {
+      "title": "Die Lage am Morgen Brachte das Wahlgeheimnis AfD-Mann Siegmund an die Macht? Von Sebastian Fischer 30. Dezember, 05.37 Uhr • Politik • 7 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637",
+      "image_title": "Sebastian Fischer"
+    },
+    {
+      "title": "Stress mit dem Nachlass »In jeder Erbengemeinschaft mit Immobilien schlummert eine Zeitbombe« Von Matthias Kaufmann",
+      "url": "https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6"
+    },
+    {
+      "title": "Vorsorge Notfallordner – diese Dokumente sollten Sie immer parat haben Von Matthias Kaufmann",
+      "url": "https://www.spiegel.de/wirtschaft/service/vorsorge-welche-dokumente-in-ihren-notfallordner-gehoeren-a-5cd83c97-7e06-4748-8e1f-0b0f4a78f315"
+    },
+    {
+      "title": "Unglück in Leverkusen Letzter Vermisster tot aus eingestürztem Haus geborgen",
+      "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555"
+    },
+    {
+      "title": "Nach Luftschlägen auf Havanna Rubio verhandelt – und will kubanisches Volk wählen lassen",
+      "url": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7"
+    },
+    {
+      "title": "SPIEGEL-Streitgespräch Knallt Deutschland zu viel? Zwei Fachleute, zwei Meinungen Von Fiona Ehlers",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/silvester-was-spricht-fuer-ein-boellerverbot-was-dagegen-streitgespraech-a-75cb4be4-742e-4dd2-898a-4ca4d4cab454"
+    },
+    {
+      "title": "Nordkoreas Diktator Kim verurteilt US-Angriff auf Kuba und spricht über »gute Gefühle« für Trump",
+      "url": "https://www.spiegel.de/ausland/kim-jong-un-verurteilt-us-angriff-auf-kuba-und-spricht-ueber-gute-gefuehle-fuer-donald-trump-a-f0e0813e-2251-4ffd-a609-f2caae7c944f"
+    },
+    {
+      "title": "Benzin und Diesel im neuen Jahr Tankstellenverband rechnet mit Preissprung von 20 bis 25 Cent pro Liter",
+      "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1"
+    },
+    {
+      "title": "Übereinstimmende Medienberichte Anthony Davis vor Megadeal mit den Golden State Warriors",
+      "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579"
+    },
+    {
+      "title": "Wetter zum Jahreswechsel An Silvester wird es im Süden sonnig, der Rest der Republik kriegt wohl Grau",
+      "url": "https://www.spiegel.de/panorama/wetter-an-silvester-regen-sturm-und-gewitter-im-norden-prognostiziert-a-8d309cf0-233c-48f1-b4a5-e1b7e8a78d8f"
+    },
+    {
+      "title": "Unicef-Angaben 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen",
+      "url": "https://www.spiegel.de/ausland/unicef-2027-werden-rund-200-millionen-kinder-humanitaere-hilfe-brauchen-a-0dd010f2-e9e5-4ba4-a578-1a312ff631ff"
+    },
+    {
+      "title": "Krise in der Karibik Sie nennen ihn »die Krabbe«. Rubio hat offenbar nach Angriff mit Castro-Enkel telefoniert",
+      "url": "https://www.spiegel.de/ausland/kuba-news-donald-trump-ueberlegte-offenbar-raul-castro-von-spezialkommando-entfuehren-zu-lassen-a-414461d5-238e-4c4c-ac33-1651d8a139c1"
+    },
+    {
+      "title": "Trumps Schlag gegen Kuba »Er möchte das Regime gar nicht auflösen« Von Juan Moreno",
+      "url": "https://www.spiegel.de/ausland/kuba-was-donald-trump-mit-dem-angriff-bezweckt-und-was-er-fuer-havanna-bedeutet-podcast-a-40f56697-28ec-4a25-ad1f-f1574c0e5010"
+    },
+    {
+      "title": "US-Angriff auf Havanna Trump will Kuba gefügig machen. Aber wer regiert dort überhaupt? Von Jens Glüsing und Britta Kollenbroich",
+      "url": "https://www.spiegel.de/ausland/kuba-donald-trump-will-havanna-gefuegig-machen-aber-wer-regiert-dort-ueberhaupt-a-2827eeea-725c-4eae-a786-feb9bbd7f1b3"
+    },
+    {
+      "title": "Laut Menschenrechtsorganisationen 2026 sind mehr als 5700 Migranten auf dem Weg nach Spanien gestorben",
+      "url": "https://www.spiegel.de/ausland/spanien-2026-mehr-als-5700-migranten-auf-dem-weg-in-das-eu-land-gestorben-a-5dc80fc4-1016-4471-b96b-8cd5ee857ed9"
+    },
+    {
+      "title": "Verbot dynamischer Ticketpreise Linke will Eventim zerschlagen",
+      "url": "https://www.spiegel.de/politik/deutschland/eventim-linke-fordert-verbot-dynamischer-ticketpreise-a-f291b18d-235b-411f-982c-029ff7db61cf"
+    },
+    {
+      "title": "Tugan Sokhiev Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert",
+      "url": "https://www.spiegel.de/kultur/tugan-sokhiev-wiener-philharmoniker-verteidigen-wahl-von-russischem-dirigenten-fuer-neujahrskonzert-a-53e4c15d-4769-44fc-a577-058afbe0c2ee"
+    },
+    {
+      "title": "Zugeständnisse und Schulden Italien verabschiedet Haushalt für 2027",
+      "url": "https://www.spiegel.de/ausland/italien-parlament-verabschiedet-haushalt-fuer-2027-a-b6c58341-f72d-41e6-bd94-f8661f52d091"
+    },
+    {
+      "title": "Tournee-Auftakt in Oberstdorf Lindvik reißt Lücke zum Rest der Skisprungwelt – DSV-Adler so schlecht wie nie Von Cedric Voigt",
+      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba"
+    },
+    {
+      "title": "Anruf des russischen Machthabers in Finnland »Putin versucht, die Deutung des Vorfalls zu kontrollieren« Von Jan Petter",
+      "url": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b"
+    },
+    {
+      "title": "Wie Kinder trauern »Mein Papa ist gestorben, weil eine Ader geplatzt ist« Von Patricia Friedek",
+      "url": "https://www.spiegel.de/psychologie/mein-papa-ist-gestorben-weil-eine-ader-geplatzt-ist-a-38d17353-4060-47f7-8c3c-ff5da2a5a238"
+    },
+    {
+      "title": "Antisemitismus in Brandenburg Unbekannte stehlen Gedenktafel an ehemaliger Synagoge in Cottbus",
+      "url": "https://www.spiegel.de/panorama/justiz/antisemitismus-in-brandenburg-gedenktafel-an-synagoge-in-cottbus-verschwunden-a-244312ec-f8aa-49cf-a1c2-593aa565294c"
+    },
+    {
+      "title": "Israels Langzeitpremier Netanyahu will Staatsresidenz für Nachfolger Eisenkot vorerst nicht räumen",
+      "url": "https://www.spiegel.de/ausland/israel-benjamin-netanjahu-will-staatsresidenz-fuer-nachfolger-gadi-eisenkot-vorerst-nicht-raeumen-a-8b03e257-b613-4a0c-bdcb-d05db1633457"
+    },
+    {
+      "title": "Bericht der »New York Times« Die Hisbollah hat offenbar Chemiewaffenexperten von Assad rekrutiert",
+      "url": "https://www.spiegel.de/ausland/syrien-libanon-hisbollah-hat-offenbar-chemiewaffenexperten-von-baschar-al-assad-rektrutiert-a-32601b4a-f3c0-4a4e-bf84-336654377193"
+    },
+    {
+      "title": "Umstrittener Linkenpolitiker in Berlin Unbekannte attackieren Wahlkreisbüro von Ferat Koçak",
+      "url": "https://www.spiegel.de/panorama/neukoelln-unbekannte-beschmieren-wahlkreisbuero-von-ferat-kocak-a-02113bff-ad92-4c42-b6bf-fa5aabe4a0f6"
+    },
+    {
+      "title": "Gemini 4 Hacker stiehlt Code von Google-KI-Modellen",
+      "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493"
+    },
+    {
+      "title": "»Herabwürdigendes und grenzüberschreitendes Verhalten« Klinik suspendiert 17 Mitarbeiter nach schweren Vorwürfen vom Dienst",
+      "url": "https://www.spiegel.de/panorama/bernburg-17-klinikmitarbeiter-nach-schweren-vorwuerfen-vom-dienst-suspendiert-a-a675a3b3-c3d5-46b8-80a1-873181805957"
+    },
+    {
+      "title": "Schulze, Klingbeil, Roth Das sind die politischen Absteiger des Jahres",
+      "url": "https://www.spiegel.de/politik/deutschland/sven-schulze-lars-klingbeil-claudia-roth-die-politischen-absteiger-2026-a-ae89b0b8-a08d-4426-aad6-5603a0e57b69"
+    },
+    {
+      "title": "Start des Böllerverkaufs »Heute habe ich 300 Euro ausgegeben – und insgesamt 2500 Euro«",
+      "url": "https://www.spiegel.de/panorama/silvester-feuerwerk-kunden-geben-hunderte-euro-aus-trotz-verbotsdebatte-a-c03b791a-5fe7-420b-b91f-22eaba5ea3be"
+    },
+    {
+      "title": "Die Lage am Abend Trumps Märchen von der kubanischen Gefahr Von Philipp Wittrock 29. Dezember, 18.07 Uhr • Politik • 8 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-militaerschlag-gegen-kuba-silvesterboeller-beliebteste-vornamen-2026-a-ab7a7788-3901-43a0-ab16-187b646debe7",
+      "image_title": "Philipp Wittrock"
+    },
+    {
+      "title": "Vorfall an Schule in Hannover Schüler nach »Würge-Challenge« vom Unterricht ausgeschlossen",
+      "url": "https://www.spiegel.de/panorama/hannover-schueler-nach-wuerge-challenge-vom-unterricht-ausgeschlossen-a-9f7af150-a402-445e-bbf6-38855ab9268a"
+    },
+    {
+      "title": "Literaturagentin Lianne Kolf »Das Manuskript der ›Wanderhure‹ habe ich nur gelesen, weil es im Weg stand« Von Sebastian Hammelehle",
+      "url": "https://www.spiegel.de/kultur/literaturagentin-lianne-kolf-warum-sie-ihre-agentur-verkauft-hat-a-f7540172-73ad-4c4c-ad96-328e522be4fd"
+    },
+    {
+      "title": "meinung •US-Attacke auf Kuba Wenn selbst Russland und China das Völkerrecht verteidigen Von Dietmar Hipp 29. Dezember, 17.13 Uhr • Politik • 3 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/kuba-vs-usa-wenn-selbst-russland-und-china-das-voelkerrecht-verteidigen-kommentar-a-872d51f7-5ee1-444b-b640-a03f0030605b",
+      "image_title": "Dietmar Hipp"
+    },
+    {
+      "title": "USA auf Pekings Linie Im Schatten seines Kuba-Angriffs verrät Trump Taiwan Von Cornelius Dieckmann",
+      "url": "https://www.spiegel.de/ausland/usa-und-china-im-schatten-seines-kuba-angriffs-verraet-donald-trump-taiwan-a-f403dbf4-8061-4950-975d-eae94acac28a"
+    },
+    {
+      "title": "Erhaltungszucht Seltener Prinz-Alfred-Hirsch im Kölner Zoo geboren",
+      "url": "https://www.spiegel.de/panorama/koelner-zoo-seltenes-prinz-alfred-hirschkalb-amara-geboren-a-ad89c7b7-c16a-45f7-b91f-a9031e88c857"
+    },
+    {
+      "title": "Norwegische Monarchie Zwei Reisen von König Haakon kosteten mehr als eine halbe Million Euro",
+      "url": "https://www.spiegel.de/panorama/leute/norwegen-koenig-haakons-reisen-in-die-usa-und-nach-japan-kosteten-rund-eine-halbe-millionen-euro-a-6d373f77-a61a-48f7-ac41-e754308743f4"
+    },
+    {
+      "title": "Korruptionsprozess Haftstrafe von russischem Ex-Vizeverteidigungsminister verlängert",
+      "url": "https://www.spiegel.de/ausland/timur-iwanow-frueherer-russischer-vizeverteidigungsminister-bleibt-laenger-in-haft-a-6e2d483b-c259-443b-890d-42b17b28f7f6"
+    },
+    {
+      "title": "Explosion in Leverkusen Ermittlungen gegen 56-jährigen Hausbewohner eingeleitet",
+      "url": "https://www.spiegel.de/panorama/leverkusen-ermittlungen-gegen-56-jaehrigen-hausbewohner-wegen-explosion-in-leverkusen-eingeleitet-a-36ba5451-1553-4273-ac53-376c5e5e8a5f"
+    },
+    {
+      "title": "Debatte über Welpen im Vatikan Dieser Hund stiehlt dem Papst die Chow",
+      "url": "https://www.spiegel.de/panorama/welpe-im-vatikan-dieser-hund-stiehlt-dem-papst-die-chow-a-2e32884f-f320-4cdf-8e61-10534864f087"
+    },
+    {
+      "title": "Anzeige gegen Rentnerin 75-Jährige spaziert mit Schreckschusspistole durch Kempten",
+      "url": "https://www.spiegel.de/panorama/kempten-polizei-stellt-dolch-und-schreckschusspistole-bei-75-jaehriger-sicher-a-2b1856fe-7945-4d89-bd2d-0fc2be518548"
+    },
+    {
+      "title": "KI-Apokalypse Wie OpenAI und Anthropic mit der Angst vor dem Weltuntergang abkassieren wollen Von Simon Book",
+      "url": "https://www.spiegel.de/wirtschaft/kuenstliche-intelligenz-wie-der-streit-um-ki-von-wirtschaftlicher-macht-gepraegt-ist-a-c0e89443-be9f-4a0c-a88c-658aa752ea2a"
+    },
+    {
+      "title": "Leben mit spinaler Muskelatrophie »Das Leben muss nicht schwer sein. Ist es auch nicht!« Von Anna Dotti",
+      "url": "https://www.spiegel.de/psychologie/anastasia-umrik-mit-selbstbestimmung-zum-erfolg-a-64731db8-b243-453e-b5f0-76930f48414b"
+    },
+    {
+      "title": "Früher Olympionikin, jetzt DJ Carlottas neuer Rhythmus Von Marco Wedig",
+      "url": "https://www.spiegel.de/deinspiegel/neue-karriere-olympiaruderin-carlotta-nwajide-legt-jetzt-in-berliner-clubs-auf-a-a9443d94-d2f0-4581-b705-2293ad29933a"
+    },
+    {
+      "title": "Debatte in der Koalition CDU stellt sich gegen namentliche Kanzlerwahl",
+      "url": "https://www.spiegel.de/politik/deutschland/abschaffung-der-geheimen-kanzlerwahl-die-cdu-ist-dagegen-a-0052e404-c755-446d-8540-574555665a77"
+    },
+    {
+      "title": "18-Jähriger in Jülich vermisst Rettungskräfte bergen Leiche aus Keller nach Hausexplosion",
+      "url": "https://www.spiegel.de/panorama/juelich-rettungskraefte-bergen-leiche-aus-keller-nach-hausexplosion-a-36ee360f-685c-4bb8-9c72-adb0b88b3086"
+    },
+    {
+      "title": "Gut zu wissen Wie überstehen Hunde Silvester am besten? Von Antje Windmann 29. Dezember, 14.48 Uhr • Wissenschaft • 5 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/wissenschaft/mensch/der-hund-leidet-an-silvester-eine-tieraerztin-gibt-tipps-a-c02b6de3-6653-40b3-adcf-024ab5ac640c",
+      "image_title": "Antje Windmann"
+    },
+    {
+      "title": "Unfall in Australien Führerloser Jetski rast in Badende – Tote und Verletzte",
+      "url": "https://www.spiegel.de/panorama/australien-jetski-rast-in-badende-tote-und-verletzte-a-7b85239f-66b3-437f-8b1e-f7a932220392"
+    },
+    {
+      "title": "Nach Luftraumverletzungen durch Russland Finnland kauft Radarsystem zur Drohnenabwehr",
+      "url": "https://www.spiegel.de/ausland/finnland-regierung-reagiert-mit-radarsystem-auf-russische-luftraumverstoesse-a-787ce78f-7bfd-4580-9075-8507910f80c8"
+    },
+    {
+      "title": "Proteste nach US-Angriff auf Kuba »Dieses kleine Land soll eine Gefahr darstellen?«",
+      "url": "https://www.spiegel.de/ausland/kuba-demos-gegen-trump-in-berlin-jubel-bei-exilkubanern-in-miami-a-8955a673-fdf2-4c45-a48d-ef72aee67492"
+    },
+    {
+      "title": "meinung •SPD-Parteitag Die außenpolitischen Ideen der SPD? Ein ungenießbarer Presssack Von Paul-Anton Krüger 29. Dezember, 13.32 Uhr • Politik • 3 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/spd-leitantrag-zur-aussenpolitik-offenbart-orientierungslosigkeit-kommentar-a-eb5dc686-85f9-460e-ab73-05f5a99a7376",
+      "image_title": "Paul-Anton Krüger"
+    },
+    {
+      "title": "FITNESS Wo liegen die Grenzen menschlicher Leistung? Von Lukas Brems",
+      "url": "https://www.spiegel.de/fitness/wo-liegen-die-grenzen-menschlicher-leistung-a-b840b3ac-b54e-4934-9e12-0353801ffb3e"
+    },
+    {
+      "title": "Wunschzettel Weihnachtspostämter bekommen über eine halbe Million Briefe",
+      "url": "https://www.spiegel.de/wirtschaft/weihnachtspostaemter-menschen-schicken-ueber-eine-halbe-million-briefe-a-2da9dea6-852c-4d3a-a2d6-3e3f3e69b089"
+    },
+    {
+      "title": "Dreharbeiten zu »Platoon« Charlie Sheen fing wegen Johnny Depp mit dem Rauchen an",
+      "url": "https://www.spiegel.de/kultur/kino/charlie-sheen-raucherkarriere-begann-bei-platoon-wegen-johnny-depp-a-3f0b1a4b-1e3a-4450-ab94-3b9cb5f92c65"
+    },
+    {
+      "title": "Nebendarstellerin Samantha Morton Durch »Die Odyssee« hat sich ihr Leben geändert",
+      "url": "https://www.spiegel.de/kultur/kino/fuer-samantha-morton-hat-sich-durch-christopher-nolans-die-odyssee-ihr-leben-geaendert-a-1c445fb5-720a-46f0-aaf4-2eeb65bd0644"
+    },
+    {
+      "title": "Die Toten des Jahres Von diesen Prominenten mussten wir uns 2026 verabschieden",
+      "url": "https://www.spiegel.de/kultur/clint-eastwood-rita-suessmuth-und-co-von-diesen-prominenten-mussten-wir-uns-verabschieden-a-d97c0275-7e0f-4605-813b-da7198022134"
+    },
+    {
+      "title": "Unfall in Lübeck Jugendlicher verliert wegen Böllers Teile der Hand",
+      "url": "https://www.spiegel.de/panorama/luebeck-jugendlicher-verliert-wegen-boeller-teile-der-hand-a-4ba38a4e-fa38-45d9-bfdb-e824a73c7882"
+    },
+    {
+      "title": "Skandal in Südtirol Pfarrer soll mindestens 130.000 Euro an Erpresser gezahlt haben – Entlassung",
+      "url": "https://www.spiegel.de/panorama/suedtirol-pfarrer-soll-130-000-euro-aus-kirchenkasse-an-erpresser-gezahlt-haben-a-4ffa4cb3-7fcb-4684-aec0-4d5051aae059"
+    },
+    {
+      "title": "Was weiß ich? Das Quiz des Tages vom SPIEGEL",
+      "url": "https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c"
+    },
+    {
+      "title": "Deutsche Skihoffnung Tränen bei Emma Aicher nach verpatztem Jahresabschluss",
+      "url": "https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811"
+    },
+    {
+      "title": "Die Geschichte hinter dem Bild Ritt auf dem Seeungeheuer Von Max Polonyi",
+      "url": "https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825"
+    },
+    {
+      "title": "Streamingrekord für Serie 46,8 Millionen sehen »Harry Potter« in den ersten drei Tagen",
+      "url": "https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d"
+    },
+    {
+      "title": "Geheimdienst-Analyse Nordkorea hackt so erfolgreich wie nie",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea"
+    },
+    {
+      "title": "Wahl Ende Januar BSW schlägt Ex-General Kujat als Bundespräsidenten vor",
+      "url": "https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685"
+    },
+    {
+      "title": "Bad Teinach in Baden-Württemberg Nach Weihnachtsfeier – Bürgermeister suspendiert Feuerwehr",
+      "url": "https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e"
+    },
+    {
+      "title": "Weltweite Studie Diese drei schlechten Essgewohnheiten kosten die meisten Lebensjahre",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7"
+    },
+    {
+      "title": "Datenleak bei CleverReach Was über den Cyberangriff auf Newsletter von AfD und Union bekannt ist Von Marc Röhlig",
+      "url": "https://www.spiegel.de/politik/deutschland/cleverreach-was-ueber-den-cyberangriff-auf-afd-und-union-bekannt-ist-a-6b13f05b-d2f3-4b0d-bca9-387f149952d0"
+    },
+    {
+      "title": "Wohnungsnot Nahles fordert Bau von Azubi-Wohnheimen",
+      "url": "https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505"
+    },
+    {
+      "title": "Rossmanns humanoide Maschine Der chinesische 200.000-Euro-Roboter ringt mit einer Packung Kekse Von Kristina Gnirke",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81"
+    },
+    {
+      "title": "Schwächelnde Exporte Deutschlands Handelsbilanz mit China erreicht 2026 ein Rekorddefizit",
+      "url": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899"
+    },
+    {
+      "title": "Schnellschach-WM Magnus Carlsen verpasst Titel und klagt über seine Nervenschwäche",
+      "url": "https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a"
+    },
+    {
+      "title": "»The Further Mis-Adventures of Cliff Booth« Warum Elizabeth Debicki Angst hatte, Brad Pitt zu ohrfeigen",
+      "url": "https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf"
+    },
+    {
+      "title": "Vučić-Nachfolger Konservativ, unerfahren, Kriegsveteran – wer ist Radomir Saičić, Serbiens neuer Präsident? Von Francesco Collini",
+      "url": "https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569"
+    },
+    {
+      "title": "Desaster von Eyemouth Der Sturm machte 73 Frauen zu Witwen. 263 Kinder verloren ihre Väter Von Olaf Kanter",
+      "url": "https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen-a-6cc6da55-0672-4deb-89f0-56ca32f518bb"
+    },
+    {
+      "title": "Eskalation in der Karibik Menschen in Kuba fragen sich, warum ihre Regierung nach dem Angriff der Amerikaner so lange schwieg Von Jens Glüsing",
+      "url": "https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1"
+    },
+    {
+      "title": "Krieg in der Ukraine Russland plant laut Selenskyj weitere Großangriffe – Ischinger hält Lage für »gefährlicher denn je«",
+      "url": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793"
+    },
+    {
+      "title": "Trotz hoher Zinsen Wohnungen und Häuser sind überwiegend günstiger",
+      "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a"
+    },
+    {
+      "title": "Jenseits von Sophia und Noah Beliebteste Vornamen in Deutschland – das sind die Newcomer unter den Top Ten",
+      "url": "https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten-a-c11a7185-e084-4426-96c6-1c5f917ef4a0"
+    },
+    {
+      "title": "Reform des Gesundheitswesens Ärztechef warnt vor Terminknappheiten",
+      "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a"
+    },
+    {
+      "title": "Spritpreisdeckel, digitaler Führerschein, Abgasnorm Euro 7 Kommt zu Neujahr der nächste Tankschock? Das ändert sich 2027 für Autofahrer Von Jürgen Pander",
+      "url": "https://www.spiegel.de/mobilitaet/auto/spritpreise-fuehrerschein-euro-7-das-aendert-sich-2027-fuer-autofahrer-a-a136a6c1-1788-4f47-b055-b83f179bb707"
+    },
+    {
+      "title": "Wolftötung im Schwarzwald Jagd auf »Grindi« Von Kristin Haug",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten-a-ab07a6e1-c5f5-4c43-a03e-ab31e9ef69ce"
+    },
+    {
+      "title": "Internationales Börsenranking Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
+      "url": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5"
+    },
+    {
+      "title": "Rettungsarbeiten in Nordrhein-Westfalen Hauseinsturz in Leverkusen – in den Trümmern sollen sich noch sechs Vermisste befinden",
+      "url": "https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185"
+    },
+    {
+      "title": "US-Angriff auf Kuba Donald Trump geht es um sein Vermächtnis. Der Kongress könnte es ihm vermasseln Von Britta Kollenbroich",
+      "url": "https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54"
+    },
+    {
+      "title": "Diese Joachim-Fest-Biografie erzählt meisterhaft vom Wesen des Konservatismus. Ist es das Sachbuch des Jahres? Von Tobias Rapp",
+      "url": "https://www.spiegel.de/kultur/joachim-fest-biografie-von-franz-walter-ist-dies-das-sachbuch-des-jahres-a-50dbaa76-0068-42d0-bbb8-aff36a7c8d5f"
+    },
+    {
+      "title": "Die Lage am Morgen Die amerikanische Bomben-und-reden-Taktik Von Jonas Leppin 29. Dezember, 05.47 Uhr • Politik • 7 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474",
+      "image_title": "Jonas Leppin"
+    },
+    {
+      "title": "FITNESS Ein Muskelfaserriss kommt schnell, er geht langsam – was Sie jetzt tun können Von Victoria Kunzmann",
+      "url": "https://www.spiegel.de/fitness/sportverletzungen-was-gegen-einen-muskelfaserriss-hilft-wie-man-vorbeugt-a-358229cd-b3db-43c3-a05c-9173546eaed1"
+    },
+    {
+      "title": "Eingestürztes Haus Katze aus Trümmern in Leverkusen gerettet",
+      "url": "https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555"
+    },
+    {
+      "title": "Vorstoß von Dirk Wiese SPD-Politiker will geheime Kanzlerwahl abschaffen",
+      "url": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816"
+    },
+    {
+      "title": "Stürme, Fluten, Hitzewellen Klimakatastrophen sollen 2026 mindestens 136 Milliarden Dollar gekostet haben",
+      "url": "https://www.spiegel.de/wissenschaft/klimakatastrophen-sollen-2026-mindestens-136-milliarden-dollar-gekostet-haben-a-4a64d158-2143-47ab-9c00-fb0304d309e9"
+    },
+    {
+      "title": "Jetzt durchziehen, entspannt in 2027 starten Zehn Last-Minute-Erledigungen rund ums Handy und Internet Von Markus Böhm",
+      "url": "https://www.spiegel.de/netzwelt/web/silvester-zehn-last-minute-erledigungen-rund-ums-handy-und-internet-a-6825b641-6245-4f1a-aab7-a15d4c32533e"
+    },
+    {
+      "title": "Seit Monaten im Gefängnis In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
+      "url": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3"
+    },
+    {
+      "title": "Abgewählter Langzeitpremier Netanyahu facht die Proteste gegen Israels neue Regierung weiter an",
+      "url": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac"
+    },
+    {
+      "title": "2028 eine Million Drohnen und 10.000 Bodenroboter Heer, Marine, Luftwaffe – und nun Robotereinheiten: Israels Armee gründet neuen Militärzweig",
+      "url": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e"
+    },
+    {
+      "title": "Sportspektakel in Saudi-Arabien Zverev verpasst Finale beim umstrittenen »Six Kings Slam«",
+      "url": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd"
+    },
+    {
+      "title": "Bericht der »New York Times« Ukrainische Spezialeinheiten sollen beim Sturm auf Aleppo mitgekämpft haben",
+      "url": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5"
+    },
+    {
+      "title": "Saddam Haftar neuer Oberbefehlshaber Putins Wüstenfuchs installiert im Osten Libyens seinen Sohn als Nachfolger",
+      "url": "https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29"
+    },
+    {
+      "title": "Zwölf Tipps für die Glitzermetropole Dumplings, Drehrestaurant, Disco-Supermarkt: So entdecken Sie Shanghai Von Maria Stöhr",
+      "url": "https://www.spiegel.de/ausland/shanghai-zwoelf-tipps-fuer-die-glitzermetropole-zwischen-dumplings-und-skyline-a-9fa708a5-91b8-4a62-8337-fc3684149fb6"
+    },
+    {
+      "title": "Drei Erkenntnisse aus der Pressekonferenz So rechtfertigt Trump den Angriff auf Kuba – und so soll es weitergehen Von Britta Kollenbroich",
+      "url": "https://www.spiegel.de/ausland/usa-greifen-ziele-in-kuba-an-drei-erkenntnisse-aus-donald-trumps-pressekonferenz-a-d07a944a-f6e4-4323-b113-9f7e2f47878a"
+    },
+    {
+      "title": "Klausuren zum Jahresauftakt Diese Fragen zum Umgang mit der AfD muss die Union jetzt klären Von Paul-Anton Krüger und Peter Maxwill",
+      "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-diese-fragen-zum-umgang-mit-der-afd-muessen-der-kanzler-und-seine-cdu-jetzt-klaeren-a-8a00dee3-df50-408d-a1b2-6aa9b6aff77b"
+    },
+    {
+      "title": "Eskalation in der Karibik Chile, Nicaragua, Panama, Grenada – in Lateinamerika haben US-Präsidenten schon oft interveniert",
+      "url": "https://www.spiegel.de/ausland/kuba-nicaragua-panama-grenada-in-lateinamerika-haben-us-praesidenten-schon-oft-interveniert-a-a6c1795f-0139-497e-919e-d52b17a2bff1"
+    },
+    {
+      "title": "Eskalation in der Karibik Guantanamo Bay – der 117 Quadratkilometer große US-Außenposten in Kuba",
+      "url": "https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79"
+    },
+    {
+      "title": "Reaktionen aus Berlin »Der US-Präsident zeigt erneut, wie wenig das Völkerrecht für ihn zählt«",
+      "url": "https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba-a-0f48f4db-2234-4fd7-9037-4e3180ec6ff7"
+    },
+    {
+      "title": "Eskalation in Nahost Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant",
+      "url": "https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0"
+    },
+    {
+      "title": "Geopolitik Wie die Hormus-Krise die globalen Machtverhältnisse verändert Von Stefan Schultz",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3"
+    },
+    {
+      "title": "Sachsens Ministerpräsident Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
+      "url": "https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769"
+    },
+    {
+      "title": "Techfrust in der Arbeitswelt Wenn der KI-Agent mal eben beinahe den Lagerbestand löscht Von Angela Gruber",
+      "url": "https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3"
+    },
+    {
+      "title": "DAK-Umfrage Deutsche wollen 2027 ihr Stresslevel senken",
+      "url": "https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee"
+    },
+    {
+      "title": "Die Lage am Abend Trumps Kuba-Krise Von Philipp Wittrock 28. Dezember, 18.11 Uhr • Politik • 8 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472",
+      "image_title": "Philipp Wittrock"
+    },
+    {
+      "title": "Keine Spur von Tätern und Bademänteln Ermittler prüfen nach Schüssen in Therme Verbindung zu Organisierter Kriminalität",
+      "url": "https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c"
+    },
+    {
+      "title": "Abgeschossener Marschflugkörper in Finnland Finnischer Präsident Stubb telefoniert mit Putin nach Luftraumverletzung",
+      "url": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94"
+    },
+    {
+      "title": "Pferdesport-Sechsteiler im ZDF Das Schicksal ist ein wiehernder Verräter Von Wolfgang Höbel",
+      "url": "https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9"
+    },
+    {
+      "title": "Vierschanzentournee der Frauen Kvandal gewinnt Premiere in Oberstdorf, deutsche Skispringerin Freitag überrascht als Fünfte",
+      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7"
+    },
+    {
+      "title": "Winterlicher Speiseplan Opel-Zoo im Taunus verfüttert Weihnachtsbäume an Elefanten",
+      "url": "https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert-a-303d318a-6e17-46c4-8eb2-518509606053"
+    },
+    {
+      "title": "Expertin über Jens Spahn und die Leihmutterdebatte »Sein sehnlicher Wunsch nach einem Kind ist verständlich« Von Barbara Vorsamer",
+      "url": "https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf-a-a308fa36-a6b6-43a4-b479-031837a5bf0c"
+    },
+    {
+      "title": "Analyse zum US-Angriff auf Kuba »Es dürfte auch der Ausdruck einer gewissen Ohnmacht gewesen sein«",
+      "url": "https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608"
+    },
+    {
+      "title": "Darts-WM 2027 Majorsieg, Neundarter, Weltmeister? Für Martin Schindler scheint alles möglich Von Sven Scharf",
+      "url": "https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9"
+    },
+    {
+      "title": "Prozess um Kindesentführung Ein Urteil im Fall Block ist nahe (und für die Angeklagte sieht es schlecht aus) Von Julia Jüttner und Christopher Piltz",
+      "url": "https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus-a-61274dfd-5199-4763-bb84-2af6a0fc882d"
+    },
+    {
+      "title": "Suche nach Vermissten läuft Mindestens zwei Tote bei Hauseinsturz in Leverkusen",
+      "url": "https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9"
+    },
+    {
+      "title": "Geschichte hinter der Geschichte Menschenjagd in Sarajevo – die rätselhafteste Recherche meiner Laufbahn Von Walter Mayr",
+      "url": "https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg-a-d89c47e9-f60c-4224-8780-24227cbfcbbe"
+    },
+    {
+      "title": "Schockierender Fund Polizei entdeckt 43 Kugelbomben in Berliner Wohnung mit Baby",
+      "url": "https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen »Das ist ein trauriger und bedrückender Tag«",
+      "url": "https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4"
+    },
+    {
+      "title": "»Optische Verschmutzung« Dieser Bürgermeister hat genug von hässlichen KI-Plakaten Von Leo Klimm",
+      "url": "https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf"
+    },
+    {
+      "title": "Ganz in Weiß Kanye West gibt Einblicke in seine Hochzeitsfeier",
+      "url": "https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37"
+    },
+    {
+      "title": "Eingestürztes Mehrfamilienhaus in Leverkusen »Raus, raus, raus, wir müssen alle raus« Von Tobias Großekemper",
+      "url": "https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses-a-c06b88a5-134f-4a5a-8260-aa8b972f78ae"
+    },
+    {
+      "title": "SPIEGEL Debatte Haben wir die richtigen Serien ausgezeichnet? Diskutieren Sie hier mit Kulturautor Michail Hengstenberg",
+      "url": "https://www.spiegel.de/debatten/debatte/spiegel-serienkanon-haben-wir-die-richtigen-serien-ausgezeichnet-diskutieren-sie-mit-kulturautor-mi"
+    },
+    {
+      "title": "Welpe im Vatikan Bello Chow-Chow",
+      "url": "https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner-a-37058917-8189-41ab-9a6f-4a9204c44a38"
+    },
+    {
+      "title": "Lebensmittel Hersteller ruft ja!-Fischstäbchen zurück",
+      "url": "https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck-a-aa35cbcf-08bf-4cc3-ab27-d30ba9112733"
+    },
+    {
+      "title": "Neuverhandlungen erforderlich Lufthansa-Flugbegleiter lehnen Tarifeinigung ab",
+      "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573"
+    },
+    {
+      "title": "Tipps vom Karrierecoach Mit diesen vier Fragen werden Sie gelassener im Job Von Lena Wittneben",
+      "url": "https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google Ist das wirklich ein Herzinfarkt? Bei Nachfragen knicken KI-Modelle schnell ein",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2"
+    },
+    {
+      "title": "Augenblicke 2026 So schön können Bilder von Sportfotografen sein. Aber hat der Job noch Zukunft? Von Peter Ahrens",
+      "url": "https://www.spiegel.de/sport/sportfotos-2026-die-schoenheit-des-augenblicks-die-last-des-augenblicks-a-ca047228-0a8f-4ba5-aae1-070a1aa7052e"
+    },
+    {
+      "title": "Kontrolle an Grenzübergang in Sachsen Polizei entdeckt 1723 illegale Böller in einem Kofferraum",
+      "url": "https://www.spiegel.de/panorama/justiz/ludwigsdorf-sachsen-polizei-entdeckt-bei-kontrolle-1723-illegale-boeller-in-einem-kofferraum-a-11ed3e16-2584-46e2-99dd-e4816d3cce5d"
+    },
+    {
+      "title": "meinung •Militäraktion gegen das Regime in Havanna Trump erhöht mit seinem Angriff auf Kuba den Druck – auf sich selbst Von Claus Hecking 28. Dezember, 13.35 Uhr • Ausland • 3 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74",
+      "image_title": "Claus Hecking"
+    },
+    {
+      "title": "»Das ist der Wahnsinn irgendwie« und »God bless Germany« Badischer »Lake Ontario« wird zum Medienspektakel – und soll bleiben",
+      "url": "https://www.spiegel.de/panorama/lake-ontario-in-lahr-baggersee-wird-zum-medienspektakel-und-soll-bleiben-a-0c703a59-09db-42ec-be3e-5f80d42f0929"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "timestamp": "2026-12-31T11:58:41+00:00",
+  "url": "https://www.compact-online.de/plus/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/1768934114.js?ver=a995ca48fc30c2ca61b93fff61e8935f",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/469874833.js?ver=ff3b3ee306970d51fe002c1e54e37088",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/burst/js/burst.min.js?ver=1798700289",
+      "id": "burst-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "id": "jquery-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+      "id": "jquery-migrate-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.4.6",
+      "id": "font-awesome-4-shim-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/autoptimize/classes/external/js/lazysizes.min.js?ao_version=3.1.18",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/247259403.js?ver=46079dcb5d4f8d1b78ebd9848b40b3d5",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/themes/smart-mag/js/lazyload.js?ver=10.5.2",
+      "id": "smartmag-lazyload-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/download-monitor/assets/js/dlm-xhr.min.js?ver=5.4.0",
+      "id": "dlm-xhr-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "id": "jquery-ui-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/assets/js/main.min.js?ver=1.11.6",
+      "id": "qi-addons-for-elementor-script-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_ba6cf724c8bb1cf5b084e79ff230626e.php?ver=10.5.2",
+      "id": "magnific-popup-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_4d7c7efaef3434244613ec460710a0fd.php?ver=10.5.2",
+      "id": "theia-sticky-sidebar-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_bb0b5b98f2178dfb1124a6deada0a44e.php?ver=10.5.2",
+      "id": "smartmag-theme-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.6",
+      "id": "elementor-webpack-runtime-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.6",
+      "id": "elementor-frontend-modules-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.6",
+      "id": "elementor-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+      "id": "wp-hooks-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+      "id": "wp-i18n-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/inc/plugins/elementor/assets/js/elementor.min.js?ver=7.2",
+      "id": "qi-addons-for-elementor-elementor-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=4.4.2",
+      "id": "elementor-pro-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=4.4.2",
+      "id": "pro-elements-handlers-js",
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "«Ich kann nicht mehr schweigen!»",
+      "teaser": "Staatsfunk-Insider packen aus. Wie geht es intern beim Staatsfunk zu? Zwei Whistleblower haben erschreckende Einblicke gegeben. Dieser Artikel erschien im COMPACT-Spezial 34:…"
+    },
+    {
+      "title": "«Wir müssen Bewegungspartei bleiben»",
+      "teaser": "Björn Höcke über Fundamentalopposition. Der parlamentarische Erfolg birgt für jede Partei Gefahren: Ihre Vertreter können korrumpiert werden und sich vom Volk entfernen.…"
+    },
+    {
+      "title": "Opium fürs Volk",
+      "teaser": "Die Drogenkriege des Imperiums. Amerika wurde mit Geldern groß, die aus dem illegalen Handel mit Schlafmohn nach Asien stammten. Washington und London erzwangen Chinas Öffnung zum Westen durch Krieg. _…"
+    },
+    {
+      "title": "Besatzungsmacht und Kanzlerakte",
+      "teaser": "Die Kontrolle der Allierten über die BRD. Gibt es einen Geheimvertrag, der jeden deutschen Regierungschef an Befehle der West-Alliierten bindet? Eine Spurensuche. Dieser Artikel erschien im neuen COMPACT-Geschichte 27: „Verheimlichte…"
+    },
+    {
+      "title": "Wenn der Krampus an die Türe klopft",
+      "teaser": "Krippenzauber in Österreich. Österreich, ein Weihnachtsmärchen: Wer in der Adventszeit und an den Feiertagen noch richtig deutsche Bräuche erleben will, hat es in unserem Nachbarland leichter als bei uns. In…"
+    },
+    {
+      "title": "Zitate des Monats: Januar",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – fünf Tage, bevor die Ausgabe am Kiosk ist! Einer von uns «Siegmund hat um sich herum ein eigenes System der Gegenöffentlichkeit geschaffen. Was die…"
+    },
+    {
+      "title": "Pulverfass Nvidia",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – fünf Tage, bevor die Ausgabe am Kiosk ist! Absturz der US-Wirtschaft. Gerade erst haben sich Trump, Putin und XI bei ihrem Gipfel in Shenzen…"
+    },
+    {
+      "title": "Zwischen Hitler und Habeck",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – fünf Tage, bevor die Ausgabe am Kiosk ist! «Antifaschistische Wirtschaftspolitik». Die Linken basteln an einer «antifaschistischen Wirtschaftspolitik», um den Aufstieg der Rechten zu stoppen.…"
+    },
+    {
+      "title": "Phantomtod mit Prostata",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – fünf Tage, bevor die Ausgabe am Kiosk ist! Epsteins Leiche und ihre Anomalien. Starb Jeffrey Epstein am 10. August 2019 in seiner Zelle in…"
+    },
+    {
+      "title": "Leserbriefe, COMPACT Intern Januar",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – sechs Tage, bevor die Ausgabe am Kiosk ist! Zu COMPACT allgemein Eigentlich liebe ich politische Magazine. Über viele Jahre waren für mich Stern und…"
+    },
+    {
+      "title": "Das Schweigen hinter der Tür",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – sechs Tag, bevor die Ausgabe am Kiosk ist! Offene Fragen zu Aiwangers Tod. Ein toter Minister, Ermittler, die Details zurückhalten, und Spezialisten auf der…"
+    },
+    {
+      "title": "Präsident der Herzen",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – sechs Tag, bevor die Ausgabe am Kiosk ist! Thomas Berthold, Fußball und Politik. Ein Weltmeister als Staatsoberhaupt? Welch ein Coup der AfD, der Mainstream…"
+    },
+    {
+      "title": "Gestapo 2.0",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – sechs Tag, bevor die Ausgabe am Kiosk ist! Die neuen Geheimdienstbefugnisse. Als «Jahrhundertreform» preist Innenminister Alexander Dobrindt die neuen Befugnisse für die Geheimdienste, als…"
+    },
+    {
+      "title": "Sellners Revolution _ Aufstand der Alten",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – neun Tag, bevor die Ausgabe am Kiosk ist! Wir überschreiten einen Rubikon. In Deutschland sind rund 29,3 Millionen Einheimische 50 Jahre oder älter. Die…"
+    },
+    {
+      "title": "Die alte und die neue Querfront",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – siebenTag, bevor die Ausgabe am Kiosk ist! Links/Rechts-Regierungen im Faktencheck. Mit dem Q-Wort wird Propaganda betrieben: Die Antifa wettert, Linke wie Wagenknecht machten «Faschisten»…"
+    },
+    {
+      "title": "Hampels Rückblick _ Ruhe in Frieden",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – sieben Tag, bevor die Ausgabe am Kiosk ist! Hätte er den Beruf des Schauspielers gewählt, Günter Ederer wäre die Traumbesetzung für die Rolle des…"
+    },
+    {
+      "title": "Rot trifft Blau",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – sieben Tag, bevor die Ausgabe am Kiosk ist! Der Magdeburger Weg des BSW. Wagenknecht und Chrupalla beim Ochsenbäckchen-Dinner, dann AfD- und BSW-Politiker beim COMPACT-Abendessen,…"
+    }
+  ]
+}

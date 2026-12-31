@@ -1,0 +1,405 @@
+{
+  "timestamp": "2026-12-31T11:58:39+00:00",
+  "url": "https://www.compact-online.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/1768934114.js?ver=a995ca48fc30c2ca61b93fff61e8935f",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/469874833.js?ver=ff3b3ee306970d51fe002c1e54e37088",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/burst/js/burst.min.js?ver=1798700289",
+      "id": "burst-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "id": "jquery-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+      "id": "jquery-migrate-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.4.6",
+      "id": "font-awesome-4-shim-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/autoptimize/classes/external/js/lazysizes.min.js?ao_version=3.1.18",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/247259403.js?ver=46079dcb5d4f8d1b78ebd9848b40b3d5",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/themes/smart-mag/js/lazyload.js?ver=10.5.2",
+      "id": "smartmag-lazyload-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/download-monitor/assets/js/dlm-xhr.min.js?ver=5.4.0",
+      "id": "dlm-xhr-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "id": "jquery-ui-core-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/assets/js/main.min.js?ver=1.11.6",
+      "id": "qi-addons-for-elementor-script-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/assets/plugins/fslightbox/fslightbox.min.js?ver=7.2",
+      "id": "fslightbox-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/assets/plugins/swiper/8.4.5/swiper.min.js?ver=8.4.5",
+      "id": "swiper-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/inc/masonry/assets/js/plugins/isotope.pkgd.min.js?ver=3.0.6.1",
+      "id": "isotope-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/inc/masonry/assets/js/plugins/packery-mode.pkgd.min.js?ver=2.0.1",
+      "id": "packery-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_ba6cf724c8bb1cf5b084e79ff230626e.php?ver=10.5.2",
+      "id": "magnific-popup-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_4d7c7efaef3434244613ec460710a0fd.php?ver=10.5.2",
+      "id": "theia-sticky-sidebar-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/cache/autoptimize/autoptimize_single_bb0b5b98f2178dfb1124a6deada0a44e.php?ver=10.5.2",
+      "id": "smartmag-theme-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.6",
+      "id": "elementor-webpack-runtime-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.6",
+      "id": "elementor-frontend-modules-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.6",
+      "id": "elementor-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+      "id": "wp-hooks-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+      "id": "wp-i18n-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/qi-addons-for-elementor/inc/plugins/elementor/assets/js/elementor.min.js?ver=7.2",
+      "id": "qi-addons-for-elementor-elementor-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=4.4.2",
+      "id": "elementor-pro-frontend-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.compact-online.de/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=4.4.2",
+      "id": "pro-elements-handlers-js",
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Silvesternacht: Hier wird es heute eskalieren!",
+      "teaser": "Jahrzehntelang war die Silvesternacht ein Anlass zur Freude, zu Feierlichkeiten, zum Beisammensein. Doch mittlerweile herrscht…"
+    },
+    {
+      "title": "Fluch der Karibik",
+      "teaser": "1961: Landung auf Kuba. Die Machtübernahme Fidel Castros in Kuba löste in der Washingtoner US-Administration…"
+    },
+    {
+      "title": "Siegmund-Effekt? SPD-Landrat verlässt Partei",
+      "teaser": "Jetzt geht es Schlag auf Schlag: Seitdem Ministerpräsident Ulrich Siegmund sein Amt in Sachsen-Anhalt angetreten…"
+    },
+    {
+      "title": "Von wegen Ost und West …",
+      "teaser": "Zitat des Tages: «Die eigentliche Konfliktlinie in unserem Land verläuft nicht zwischen Ost und West, sondern zwischen…"
+    },
+    {
+      "title": "Gute Vorsätze? Warum die meisten schon früh scheitern",
+      "teaser": "Mehr Bewegung, gesünder essen, besser schlafen und endlich weniger Stress. Zum Jahreswechsel nehmen wir uns…"
+    },
+    {
+      "title": "Rückblick: Die 10 größten COMPACT-Skandale!",
+      "teaser": "COMPACT ist nicht mehr verboten – Doch wir waren auch im Jahr 2026 das skandalöseste…"
+    },
+    {
+      "title": "Immer wieder: US-Interventionen in Lateinamerika",
+      "teaser": "Wenn ein lateinamerikanisches Land sich weigert, den Befehlen aus Washington zu folgen, organisieren die USA…"
+    },
+    {
+      "title": "Immobilien & neue Märkte: Der US-Plan für Kuba",
+      "teaser": "Eine neue Recherche der US-Tageszeitung USA Today legt offen, was die tatsächlichen Gründe für den…"
+    },
+    {
+      "title": "Angriff auf COMPACT: Helfen Sie uns!",
+      "teaser": "COMPACT steht wieder unter Beschuss, nach einem Gerichtsurteil müssen wir den Kioskvertrieb unserer Januarausgabe stoppen.…"
+    },
+    {
+      "title": "Rigaer94: Berlin brennt schon vor Silvester",
+      "teaser": "Für die Silvesternacht mobilisiert die Antifa-Szene zum Mega-Krawall nach Friedrichshain, es drohen erneute Ausschreitungen. Doch…"
+    },
+    {
+      "title": "Medien, Macht und Massenwahn",
+      "teaser": "Lügenpresse: Propaganda für Greta. Zur Umsetzung der radikalen Klima-Agenda sind Propaganda-Organe unverzichtbar. Die gibt es…"
+    },
+    {
+      "title": "Minus 30 Grad! Uns droht Eiswinter wie 1942",
+      "teaser": "Sibirische Kälte, klirrende Frostnächte und explodierende Heizkosten: Deutschland könnte einer der härtesten Winter seit Jahrzehnten…"
+    },
+    {
+      "title": "Ausweitung der Kampfzone",
+      "teaser": "Der Rausschmiss bei DSDS wirkte befreiend auf Naidoo. In den folgenden Videobotschaften griff er weitere…"
+    },
+    {
+      "title": "«Ich kann nicht mehr schweigen!»",
+      "teaser": "Staatsfunk-Insider packen aus. Wie geht es intern beim Staatsfunk zu? Zwei Whistleblower haben erschreckende Einblicke…"
+    },
+    {
+      "title": "«Wir müssen Bewegungspartei bleiben»",
+      "teaser": "Björn Höcke über Fundamentalopposition. Der parlamentarische Erfolg birgt für jede Partei Gefahren: Ihre Vertreter können…"
+    },
+    {
+      "title": "Opium fürs Volk",
+      "teaser": "Die Drogenkriege des Imperiums. Amerika wurde mit Geldern groß, die aus dem illegalen Handel mit…"
+    },
+    {
+      "title": "Silvesternacht: Hier wird es heute eskalieren! Von Michael Brück31. Dezember 2026",
+      "teaser": "Jahrzehntelang war die Silvesternacht ein Anlass zur Freude, zu Feierlichkeiten, zum Beisammensein. Doch mittlerweile herrscht…"
+    },
+    {
+      "title": "Fluch der Karibik Von Federico Bischoff31. Dezember 2026",
+      "teaser": "1961: Landung auf Kuba. Die Machtübernahme Fidel Castros in Kuba löste in der Washingtoner US-Administration…"
+    },
+    {
+      "title": "Siegmund-Effekt? SPD-Landrat verlässt Partei Von S. Hofer31. Dezember 2026",
+      "teaser": "Jetzt geht es Schlag auf Schlag: Seitdem Ministerpräsident Ulrich Siegmund sein Amt in Sachsen-Anhalt angetreten…"
+    },
+    {
+      "title": "Immer wieder: US-Interventionen in Lateinamerika Von Valentina Schacht30. Dezember 2026",
+      "teaser": "Wenn ein lateinamerikanisches Land sich weigert, den Befehlen aus Washington zu folgen, organisieren die USA…"
+    },
+    {
+      "title": "Immobilien & neue Märkte: Der US-Plan für Kuba Von Michael Brück30. Dezember 2026",
+      "teaser": "Eine neue Recherche der US-Tageszeitung USA Today legt offen, was die tatsächlichen Gründe für den…"
+    },
+    {
+      "title": "Angriff auf COMPACT: Helfen Sie uns! Von Jürgen Elsässer30. Dezember 2026",
+      "teaser": "COMPACT steht wieder unter Beschuss, nach einem Gerichtsurteil müssen wir den Kioskvertrieb unserer Januarausgabe stoppen.…"
+    },
+    {
+      "title": "Rigaer94: Berlin brennt schon vor Silvester Von Michael Brück30. Dezember 2026",
+      "teaser": "Für die Silvesternacht mobilisiert die Antifa-Szene zum Mega-Krawall nach Friedrichshain, es drohen erneute Ausschreitungen. Doch…"
+    },
+    {
+      "title": "Von wegen Ost und West … Von COMPACT Redaktion30. Dezember 2026",
+      "teaser": "Zitat des Tages: «Die eigentliche Konfliktlinie in unserem Land verläuft nicht zwischen Ost und West,…"
+    },
+    {
+      "title": "Phantomtod mit Prostata",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – fünf Tage, bevor die…"
+    },
+    {
+      "title": "Unheimlich: Jeffrey Epsteins tote Zeugen II",
+      "teaser": "Epstein, Epstein, alles muss versteckt sein… Rund um den Fall…"
+    },
+    {
+      "title": "Dunkle Wölfe, weiße Schafe: Die Kinderschänder von Rotherham",
+      "teaser": "Die englische Stadt Rotherham steht für rassistisch grundierte Pädokriminalität in…"
+    },
+    {
+      "title": "Trotz Urteil: «White Tiger»-Abgrund bleibt unaufgeklärt",
+      "teaser": "Das Landgericht Hamburg hat im Fall „White Tiger“ ein Urteil…"
+    },
+    {
+      "title": "Unheimlich: Epsteins tote Zeugen!",
+      "teaser": "Epstein, Epstein, alles muss versteckt sein… Rund um den Fall…"
+    },
+    {
+      "title": "Lizenz zum Kassieren",
+      "teaser": "Jetzt schon die COMPACT-Novemberausgabe lesen – ein Tag, bevor die…"
+    },
+    {
+      "title": "Tote Zeugen reden nicht",
+      "teaser": "Jetzt schon die COMPACT-Dezemberausgabe lesen – ein Tag, bevor die…"
+    },
+    {
+      "title": "Krass! Epstein wie Rudolf Heß getötet",
+      "teaser": "Epstein ermordet, Heß auch! Ein Vergleich der Obduktionsberichte bringt es…"
+    },
+    {
+      "title": "Opium fürs Volk Von Gast Autor28. Dezember 2026",
+      "teaser": "Die Drogenkriege des Imperiums. Amerika wurde mit Geldern groß, die aus dem illegalen Handel mit…"
+    },
+    {
+      "title": "Besatzungsmacht und Kanzlerakte Von Jürgen Elsässer27. Dezember 2026",
+      "teaser": "Die Kontrolle der Allierten über die BRD. Gibt es einen Geheimvertrag, der jeden deutschen Regierungschef…"
+    },
+    {
+      "title": "23. Dezember 1946: Frankreichs Griff nach der Saar Von Daniell Pföhringer23. Dezember 2026",
+      "teaser": "Am 23. Dezember 1946 schafft die französische Besatzungsmacht vollendete Tatsachen: Eine Zollgrenze trennt das Saargebiet…"
+    },
+    {
+      "title": "Vor 70 Jahren: Knast für den Agentenchef Von Daniell Pföhringer22. Dezember 2026",
+      "teaser": "Er war der oberste Verfassungsschützer der Bundesrepublik, machte in die DDR rüber und kehrte wenig…"
+    },
+    {
+      "title": "Ab 1. Januar sind wir im Krieg",
+      "teaser": "Jetzt schon die COMPACT-Januarausgabe lesen – zehn Tage, bevor die Ausgabe am Kiosk ist! Stell…"
+    },
+    {
+      "title": "«Wir müssen Bewegungspartei bleiben» Von Gast Autor29. Dezember 2026",
+      "teaser": "Björn Höcke über Fundamentalopposition. Der parlamentarische Erfolg birgt für jede Partei Gefahren: Ihre Vertreter können…"
+    },
+    {
+      "title": "Brisant: Wie RECHTS war die DDR?! Von COMPACT-TV27. Dezember 2026",
+      "teaser": "So haben Sie die DDR noch nie gesehen! In seinem Skandal-Buch «Das rote Sparta» wirft…"
+    },
+    {
+      "title": "Flavio von Witzleben: «Die Luft in Berlin wird dünner!» Von COMPACT-TV25. Dezember 2026",
+      "teaser": "Wie kaputt sind die Altparteien nach dem AfD-Sieg von Magdeburg? Welche Herausforderungen kommen auf die…"
+    },
+    {
+      "title": "Heiligabend: Siegmund besucht Feuerwehr & Klinikum Von S. Hofer25. Dezember 2026",
+      "teaser": "Ulrich Siegmund ist ein echter Ministerpräsident des Volkes. Das unterstrich der AfD-Politiker auch an Heiligabend,…"
+    },
+    {
+      "title": "Noch kein Geschenk? Das kommt noch zum 24.12.! Von Jürgen Elsässer23. Dezember 2026",
+      "teaser": "Unser Angebot für die Vergesslichen! Damit machen Sie unter dem Tannenbaum eine super Figur! Am…"
+    },
+    {
+      "title": "Skandal: COMPACT muss Kioskvertrieb stoppen! Von Jürgen Elsässer23. Dezember 2026",
+      "teaser": "Nach Gerichtsurteil müssen wir den Kioskvertrieb unserer Januarausgabe stoppen. Die Schäden für COMPACT können sich…"
+    },
+    {
+      "title": "Jule Siegmund: Die Frau an Ulis Seite Von Kristin von Appen22. Dezember 2026",
+      "teaser": "Seit zehn Jahren gehen Julia und Ulrich Siegmund gemeinsam durchs Leben. Nun beginnt für das…"
+    },
+    {
+      "title": "Sachsen-Anhalt: Hetz-Jagd auf AfD-Frauen! Von COMPACT-TV21. Dezember 2026",
+      "teaser": "Die Linken geben sich feministisch und hetzen trotzdem gegen jede einzelne Frau in der neuen…"
+    },
+    {
+      "title": "Der Mensch aus der Retorte Von Daniell Pföhringer16. Dezember 2026",
+      "teaser": "Schwangerschaft ohne Mutterleib, Fortpflanzung ohne Sex: Was Aldous Huxley vor fast 100 Jahren in seinem…"
+    },
+    {
+      "title": "Energieverbrauch in Deutschland auf Rekordtief Von Daniell Pföhringer16. Dezember 2026",
+      "teaser": "Spar-Erfolg oder Industrie-Krise? Die Deutschen verbrauchen so wenig Strom und Gas wie noch nie seit…"
+    },
+    {
+      "title": "Und ewig lockt das Silikon Von Daniell Pföhringer2. Dezember 2026",
+      "teaser": "Sie sind anschmiegsam und nun auch gesprächig: Auf dem Humanoids Summit im Silicon Valley präsentiert…"
+    },
+    {
+      "title": "Digitale Auferstehung Von COMPACT Redaktion1. Dezember 2026",
+      "teaser": "Zitat des Tages: «Verstorbene als digitale Avatare auferstehen zu lassen, halte ich für eine der…"
+    },
+    {
+      "title": "Der neue Sex: Hat die Liebe noch eine Chance? Von COMPACT-TV29. November 2026",
+      "teaser": "Adam, Eva, Liebe, Lust – was seit Anbeginn der Menschheit eine symbiotische Verbindung war, löst…"
+    },
+    {
+      "title": "Der neue Sex Von Jürgen Elsässer21. November 2026",
+      "teaser": "Jetzt schon die COMPACT-Novemberausgabe lesen – sieben Tage, bevor die Ausgabe am Kiosk ist! Vom…"
+    },
+    {
+      "title": "Gute Vorsätze? Warum die meisten schon früh scheitern Von Matthias Lehmann31. Dezember 2026",
+      "teaser": "Mehr Bewegung, gesünder essen, besser schlafen und endlich weniger Stress. Zum Jahreswechsel nehmen wir uns regelmäßig vor, unser Leben gründlich…"
+    },
+    {
+      "title": "«Ich kann nicht mehr schweigen!» Von Gast Autor30. Dezember 2026",
+      "teaser": "Staatsfunk-Insider packen aus. Wie geht es intern beim Staatsfunk zu? Zwei Whistleblower haben erschreckende Einblicke gegeben. Dieser Artikel erschien im…"
+    },
+    {
+      "title": "Trockene Heizungsluft: Die unterschätzte Gefahr Von Matthias Lehmann29. Dezember 2026",
+      "teaser": "Draußen klirrende Kälte, drinnen wohlige Wärme. Wir sitzen gemütlich am Kamin, genießen eine Tasse Tee und freuen uns über unser…"
+    },
+    {
+      "title": "Der Zauber der Raunächte Von COMPACT Redaktion28. Dezember 2026",
+      "teaser": "Zitat des Tages: «Trotzdem ist das Wäscheverbot die sympathischste aller Raunachtsregeln. Kein Kurs, kein Räucherset, und eine bessere Ausrede gibt…"
+    },
+    {
+      "title": "Corona-Taten verschleiern? Ministerium löscht Daten!",
+      "teaser": "Es ist ein Skandal noch unbekannten Ausmaßes, den Ulrich Siegmund am Dienstagnachmittag auf einer Pressekonferenz…"
+    },
+    {
+      "title": "Stille Nacht",
+      "teaser": "Eingesperrt im ewigen Corona-Winter: Der zweite Lockdown bedeutet das Aus für das Weihnachtsfest. Und ein…"
+    },
+    {
+      "title": "Nur heute: «Impf-Tribunal» + Geschenk",
+      "teaser": "Handschellen müssen klicken! COMPACT legt mit dem Paket «Impf-Tribunal» die Anklageschrift gegen Lauterbach, Spahn, Drosten…"
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "timestamp": "2026-12-31T11:58:39+00:00",
+  "url": "https://www.heise.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Recht auf Reparatur ist vielen noch unbekannt",
+      "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html"
+    },
+    {
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html"
+    },
+    {
+      "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+      "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html"
+    },
+    {
+      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+      "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+      "url": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html"
+    },
+    {
+      "title": "Berlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",
+      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html"
+    },
+    {
+      "title": "Vom Morsefunk zum Remote-Betrieb: So krempelt Digitaltechnik den Amateurfunk um",
+      "url": "https://www.heise.de/hintergrund/Vom-Morsefunk-zum-Remote-Betrieb-So-krempelt-Digitaltechnik-den-Amateurfunk-um-11507930.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.newsticker.anrissliste.teaser.teaser"
+    },
+    {
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html"
+    },
+    {
+      "title": "Berlin, Leipzig, HeidelbergWasserstoff-Müllwagen massenhaft außer Betrieb",
+      "teaser": "Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still. Der Bund streicht die Förderung, Städte setzen auf Batterie.",
+      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
+      "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
+    },
+    {
+      "title": "KI-Jahresrückblick 2026Was lokale KI jetzt wirklich kann",
+      "teaser": "In diesem Jahr hat lokale KI einen großen Sprung gemacht. Der Grafikspeicher ist für starke Modelle nicht mehr der größte Hemmschuh.",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "Audio-LeakMetas KI-Chef hält Menschen für „so dumm“, warnt vor Jobverlust",
+      "teaser": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild. Der 29-Jährige hat sich jetzt entschuldigt.",
+      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html",
+      "image_title": "Porträt von Alexandr Wang"
+    },
+    {
+      "title": "Root-Zugriff auf StarlinkHacker knacken Satellitenschüssel",
+      "teaser": "Beim 40C3 wurde der erste vollständige Remote-Exploit des Starlink-Nutzerterminals gezeigt.",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "40C3-EinblickWie Datenhändler Bürger durchleuchten",
+      "teaser": "Kim Albrecht beleuchtet Daten-Broker wie Oracle und Acxiom – und deren Rolle beim KI-Training.",
+      "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html",
+      "image_title": "Kim Albrecht steht an einem Pult vor einer gemalten Wand."
+    },
+    {
+      "title": "Messe-UmzugCCC-Kongress kämpft mit Zusatzkosten",
+      "teaser": "Azubitag, Wiper-Malware und gehacktes Autoradio: Rückblick auf den dritten Kongresstag",
+      "url": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html",
+      "image_title": "Große Dekorationen an Traversen auf dem Congress: Der Schriftzug \"40C3\" ist auf stilisierten Platinen angebracht."
+    },
+    {
+      "title": "OnePlus 15 wird zum FunklaborQualcomm-Modem funkt auch mit LoRa und DECT",
+      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem des OnePlus 15: Es funkt auch mit LoRa und DECT.",
+      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
+      "image_title": "Screenshot vom Vortrag auf dem 40C3"
+    },
+    {
+      "title": "Angriffe durch KI-AgentenWie Sie sich schützen",
+      "teaser": "Agentenschwärme hacken schneller und auf breiter Front, aber über altbekannte Wege. So machen Sie es auch KI-Agenten schwer.",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "RobotikAgibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+      "teaser": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
+      "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "image_title": "Agitbots Nora auf der Bühne"
+    },
+    {
+      "title": "UpdateDigitale Wallet d-youBMDS und Sprind antworten auf 40C3-Kritik an d-you",
+      "teaser": "Antworten vom Digitalministerium und Sprind bestätigen zentrale 40C3-Befunde von Sicherheitsforschern. Banken sind außen vor.",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
+      "image_title": "Ein Samsung Galaxy S23 Ultra in den Händen einer Person"
+    },
+    {
+      "title": "Oura Ring vor RingconnTop 10: Der beste Smart Ring im Test",
+      "teaser": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.topteaser.startseite.teaser.teaser"
+    },
+    {
+      "title": "Speichern im eigenen NetzwerkSo wählen Sie das richtige NAS",
+      "teaser": "Ein Netzwerk-Speicher alias NAS kann viele Cloud- und Streaming-Funktionen ersetzen. Unsere Kaufberatung.",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    },
+    {
+      "title": "E-Auto als StromspeicherEin Blick auf Wallboxen für V2G und V2H",
+      "teaser": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt.",
+      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html",
+      "image_title": "Elektroauto an der heimischen Wallbox"
+    },
+    {
+      "title": "iOS auf Android-SmartphonesSo läuft Apples OS bei der Konkurrenz",
+      "teaser": "Das iDroid-Projekt startet iOS 27 nativ wie eine App auf einem Android, ohne dass Veränderungen am System nötig werden.",
+      "url": "https://www.heise.de/tests/iOS-auf-Android-Smartphones-So-laeuft-Apples-OS-bei-der-Konkurrenz-11564656.html",
+      "image_title": "Ein Google Pixel 10 mit der Oberfläche von iOS."
+    },
+    {
+      "title": "Abnehmen mit KIAndroid-App als Abnehm-Coach",
+      "teaser": "Die perfekte Abnehm-App gibt es nicht? Dann bauen Sie sie eben selbst – mit Claude Code und Android Studio.",
+      "url": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html",
+      "image_title": "Per Smartphone den inneren Schweinehund überwinden: Wir zeigen, wie Sie eine Abnehm-App vibecoden."
+    },
+    {
+      "title": "30.000 Kilometer ohne FahrerWas das Ende von Kira für den ÖPNV bedeutet",
+      "teaser": "Das Level-4-Projekt Kira in Hessen liefert Ernüchterung und Hoffnung: Fahrgäste fühlen sich sicher, fordern aber menschliche Leitstellen.",
+      "url": "https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html",
+      "image_title": "Ein SUV der Kira-Flotte steht auf einem Betriebshof."
+    },
+    {
+      "title": "Heizung, Strom, FörderungPlanungsleitfaden für 2027",
+      "teaser": "Das Jahr 2027 setzt bekannte Entwicklungen fort, wirft aber auch ein paar neue Fragen auf. Ein kleiner Planungsleitfaden für die wichtigsten Punkte.",
+      "url": "https://www.heise.de/hintergrund/Heizung-Strom-Foerderung-Planungsleitfaden-fuer-2027-11554427.html"
+    },
+    {
+      "title": "TheA1200 im TestWie viel Amiga im neuen, großen Amiga steckt",
+      "teaser": "Nach dem TheA500 Mini folgt ein Amiga 1200 in Originalgröße. Wir testen, wie nahe der TheA1200 dem vielseitigen Heimcomputer kommt.",
+      "url": "https://www.heise.de/tests/TheA1200-im-Test-Wie-viel-Amiga-im-neuen-grossen-Amiga-steckt-10359354.html"
+    },
+    {
+      "title": "Satelliteninternet „Lunarlink“SpaceX bedroht mit Mond-Internet die ruhigste Funkzone",
+      "teaser": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.",
+      "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
+      "image_title": "Die Erde geht über der Mondoberfläche auf."
+    },
+    {
+      "title": "Trump-Beiträge in EchtzeitRichter hält API-Zugang für wohl verfassungswidrig",
+      "teaser": "Man kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
+      "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html",
+      "image_title": "Ein Smartphone zeigt im App Store die Detailseite der App Truth Social."
+    },
+    {
+      "title": "Bafin-ChefCyberangriffe auf Banken werden gefährlicher",
+      "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Bafin-Chef sieht die Lage zunehmend bedrohlich.",
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+      "image_title": "Mehrere Dokumente mit dem BaFin-Logo"
+    },
+    {
+      "title": "Schilde hochWebserver und SSH auf sichere Verschlüsselung umstellen",
+      "teaser": "Nach einer NSA-Warnung sortieren Browser, CAs und Projekte 256-Bit-Kurven aus. Wir zeigen, wie Sie Nginx, Caddy, Traefik und OpenSSH absichern.",
+      "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html",
+      "image_title": "Eine Hand tauscht ein altes, rostiges Vorhängeschloss gegen ein neues aus"
+    },
+    {
+      "title": "Angriff auf GoogleCode zweier KI-Modelle entwendet",
+      "teaser": "Weihnachten stahl ein Angreifer Code zweier neuer Gemini-Modelle. Google sagt nicht, ob Modellgewichte betroffen sind.",
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
+      "image_title": "Das Symbol der Google-Gemini-App auf einem Smartphone."
+    },
+    {
+      "title": "UpdateCyberangriffDienstleister enthüllt Kontakte von Union und AfD",
+      "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "image_title": "Ein stilisierter Bildschirm auf dem ein Fenster angibt \"Exploit successfull\"."
+    },
+    {
+      "title": "E-Auto-SubventionChina erhöht Kaufprämien für E-Autos",
+      "teaser": "Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von E-Autos aus, streicht sie für Verbrenner.",
+      "url": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html",
+      "image_title": "BYD Atto"
+    },
+    {
+      "title": "Recht auf Reparatur ist vielen noch unbekannt",
+      "teaser": "Ein halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Dabei könnten sie viel Geld sparen.",
+      "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html",
+      "image_title": "Repairman,Is,Repairing,A,Washing,Machine,On,The,White,Background."
+    },
+    {
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
+      "image_title": "Bahn-Chefin Evelyn Palla"
+    },
+    {
+      "title": "Schlankes KI-Notebook fürs Büro und unterwegs",
+      "teaser": "16-Zoll-Bildschirm, rund zwei Kilo schwer und ein Prozessor, der KI-Aufgaben direkt auf dem Gerät erledigt: Wir haben GIGABYTE Aero X16 eine Woche lang im Arbeitsalltag eingesetzt.",
+      "url": "https://pubads.g.doubleclick.net/gampad/clk?id=7472719156&iu=%2F6514%2FClicktracking"
+    },
+    {
+      "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+      "teaser": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
+      "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html",
+      "image_title": "Helfer im Drohnenvisier - Ruben Neugebauer vor Cadus-Bulli"
+    },
+    {
+      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+      "teaser": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
+      "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "teaser": "Weniger Bildschirmzeit, mehr rausgehen, endlich rauchfrei – Vorsätze umzusetzen ist schwierig. c’t-Redakteure empfehlen Helfer, mit denen es wirklich klappt.",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
+    },
+    {
+      "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+      "teaser": "Lernen Sie, wie Sie Anwendungen in Kubernetes mit ArgoCD deklarativ verwalten und automatisiert bereitstellen.",
+      "url": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html",
+      "image_title": "Orangefarbener Oktopus mit großen Augen und Kopf unter einer Glaskuppel im Wasser schwimmend, links ein gelber Kreis mit weißer Schrift: \"iX-Workshops\""
+    },
+    {
+      "title": "Vom Morsefunk zum Remote-Betrieb: So krempelt Digitaltechnik den Amateurfunk um",
+      "teaser": "Computer und das Internet verändern das Gesicht des Amateurfunks auf allen Ebenen nachhaltig – und befeuern Konflikte innerhalb der Community.",
+      "url": "https://www.heise.de/hintergrund/Vom-Morsefunk-zum-Remote-Betrieb-So-krempelt-Digitaltechnik-den-Amateurfunk-um-11507930.html",
+      "image_title": "Konzentrische Kreise aus digitalen Ziffern auf blauem Hintergrund"
+    },
+    {
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "teaser": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html",
+      "image_title": "EU Kids Act vs. freies Internet"
+    },
+    {
+      "title": "Raus aus Öl und Gas?Die Energiewende 2026 im Realitätscheck",
+      "teaser": "Erneuerbare liefern 2026 so viel Strom wie nie. Doch das Rekordjahr zeigte auch alte und neue Schwächen beim Umbau des deutschen Energiesystems auf.",
+      "url": "https://www.heise.de/hintergrund/Raus-aus-Oel-und-Gas-Die-Energiewende-2026-im-Realitaetscheck-11543726.html",
+      "image_title": "Wind, Windkraft, Windenergie, Windrad"
+    },
+    {
+      "title": "WeihnachtsgeschenkeGünstig zocken trotz Konsolen-Preisexplosion",
+      "teaser": "Aktuelle PC- und Konsolen-Hardware scheinen unbezahlbar. Doch Spaß hat man auch mit gebrauchter und alter Hardware.",
+      "url": "https://www.heise.de/ratgeber/Guenstig-zocken-trotz-Konsolen-Preisexplosion-Diese-Alternativen-gibt-es-11501840.html",
+      "image_title": "Two,Children,Small,Caucasian,Brother,And,Sister,Happy,Children,Siblings"
+    },
+    {
+      "title": "Ikeas Liljebagge im TestFür wen sich das smarte Thermostat lohnt",
+      "teaser": "Ikea krempelt den Smart-Home-Markt mit dem günstigsten Matter-Thermostat um. Wir testen, ob Liljebagge auch gut ist.",
+      "url": "https://www.heise.de/tests/Ikeas-Liljebagge-im-Test-Fuer-wen-sich-das-guenstige-smarte-Thermostat-lohnt-11542445.html"
+    },
+    {
+      "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
+      "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html",
+      "image_title": "Eine Lupe liegt auf ausgedruckten Finanzdaten und Diagrammen."
+    },
+    {
+      "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
+      "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html"
+    },
+    {
+      "title": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html"
+    },
+    {
+      "title": "KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "Angriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Speichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
+      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"
+    },
+    {
+      "title": "Contra E-Autos schnell Laden: Faszinierend, aber nur selten tatsächlich wichtig",
+      "url": "https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html"
+    },
+    {
+      "title": "Tastatur & Monitor für mehrere PCsTop 10: Bester KVM-Switch im Test",
+      "teaser": "Maus, Tastatur und Monitor ohne Umstecken mit mehreren Computern verbinden: Wir zeigen die besten KVM-Switches.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
+    },
+    {
+      "title": "Gazelle vor EngweTop 10: Das beste Tiefeinsteiger-E-Bike",
+      "teaser": "Ein Tiefeinsteiger-E-Bike ist für Damen und Herren bequem, denn man muss das Bein beim Aufsteigen kaum heben.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tiefeinsteiger-e-bike-fuer-damen-und-herren-gazelle-vor-engwe/4x3lw9p?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
+    },
+    {
+      "title": "Warme Finger ab 15 EuroDer beste elektrische Handwärmer mit Akku",
+      "teaser": "Hand- und Taschenwärmer gibt es in vielen Formen. Wir zeigen die besten elektrischen Modelle aus unseren Tests.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-6-der-beste-elektrische-handwaermer-mit-akku-und-usb-warme-finger-ab-15-euro/9lw15kg?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
+    },
+    {
+      "title": "Hell, günstig & mit Netflix36 Full-HD-Beamer im Test – das sind die 10 besten",
+      "teaser": "Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen die besten.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/hell-guenstig-und-mit-netflix-36-full-hd-beamer-im-test-das-sind-die-10-besten/qpx0dvs?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
+    },
+    {
+      "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
+      "teaser": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
+      "url": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html",
+      "image_title": "Eine Lupe vergrößert den Facebook-Schriftzug auf einem Bildschirm."
+    },
+    {
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "teaser": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html",
+      "image_title": "Eine wellenförmige Oberfläche aus leuchtenden Punkten in den Landesfarben"
+    },
+    {
+      "title": "UpdateWebsite der französischen Nationalversammlung gekapert",
+      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Grafik der französischen Flagge"
+    },
+    {
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
+      "image_title": "KI-Update-Logo"
+    },
+    {
+      "title": "Die besten Indie-Spiele des Jahres 2026: Spannende Geschichten und gute Ideen",
+      "teaser": "Jedes Jahr erscheinen viele tausend Indie-Spiele. Manche sind richtig gut – aber welche? Wir haben Empfehlungen aus allen Genres für Sie.",
+      "url": "https://www.heise.de/tests/Die-besten-Indie-Spiele-des-Jahres-2026-Spannende-Geschichten-und-gute-Ideen-11509723.html",
+      "image_title": "Eine pyramidenartige Anordnung von Videospiel-Verpackungen und Kartons mit der Aufschrift 2026"
+    },
+    {
+      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+      "teaser": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
+      "image_title": "Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen."
+    },
+    {
+      "title": "iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+      "teaser": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
+      "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html",
+      "image_title": "Online-Workshop: Windows 10 und 11 im Unternehmen absichern"
+    },
+    {
+      "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+      "teaser": "Eine Kampagne auf Instagram und Facebook sollte vor der Wahl in Italien die Beteiligung erhöhen. Im Hintergrund wurden jedoch Daten gesammelt.",
+      "url": "https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html",
+      "image_title": "Meta-Logo an der Fassade eines Firmengebäudes vor blauem Himmel."
+    },
+    {
+      "title": "Kommentar: Selftracking und die Macht der Zahlen",
+      "teaser": "Schlafscore, Schrittziel, Aktivitätsring: Selftracking-Apps machen den Alltag messbar, doch die Zahlen sind weniger neutral, als sie wirken.",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "NHTSA weitet Tesla-Türgriffuntersuchung auf 3,7 Millionen Autos aus",
+      "teaser": "Fällt die 12-Volt-Versorgung aus, öffnen manche Teslas von außen nicht mehr. Die NHTSA prüft fünf Modellreihen vertieft – noch ohne Rückruf.",
+      "url": "https://www.heise.de/news/NHTSA-weitet-Tesla-Tuergriffuntersuchung-auf-3-7-Millionen-Autos-aus-11573413.html",
+      "image_title": "Tesla Model 3"
+    },
+    {
+      "title": "Semsrott im Interview: Warum er trotz Angriffen aufs IFG nicht klein beigibt",
+      "teaser": "Arne Semsrott zieht auf dem 40C3 Bilanz zu den Angriffen aufs IFG und erklärt im Interview mit c’t, warum er weitermacht.",
+      "url": "https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html",
+      "image_title": "Gefahr für Informationsfreiheit, 40C3 Logo, Foto von Özgür Uludaǧ und Arne Semsrott"
+    },
+    {
+      "title": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?",
+      "teaser": "Wie können wir die Zukunft mit KI aktiv mitgestalten? Ein CCC-Workshop sammelt Ideen von Public AI bis zu Öffentlichkeitskampagnen.",
+      "url": "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html",
+      "image_title": "Bild einer leeren Bühne beim Congress. Viele bunt beleuchtete Logos mit \"40C3\" hängen darüber."
+    },
+    {
+      "title": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz",
+      "teaser": "Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.",
+      "url": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html",
+      "image_title": "Das Huawei-Logo und Schriftzug an einem Gebäude"
+    },
+    {
+      "title": "Wie Sie HR- und Finanzdaten aus Silos befreien",
+      "teaser": "Oft sind HR- und Finanzdaten in Silos gefangen oder können nur über langsame Datenpipelines (ETL) in Analyse-Tools übertragen werden. In einem Webcast zeigen wir, wie sich diese Barriere zwischen den Fachabteilungen und der IT-Infrastruktur überwinden lässt – mit Live-Demo!",
+      "url": "https://business-services.heise.de/software/machine-learning-ki/beitrag/agentic-ai-im-soc-echter-fortschritt-oder-reiner-hype-5057/?source=hbsad-ersatz"
+    },
+    {
+      "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
+      "teaser": "Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.",
+      "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html",
+      "image_title": "Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde"
+    },
+    {
+      "title": "Android: Bildschirmzeit verringern per NFC",
+      "teaser": "Die kostenlose Lock-App und ein NFC-Tag können helfen, die Bildschirmzeit am Android-Handy zu reduzieren – und bei der Arbeit weniger abgelenkt zu sein.",
+      "url": "https://www.heise.de/ratgeber/Android-Bildschirmzeit-verringern-per-NFC-11550291.html"
+    },
+    {
+      "title": "iX-Workshop: Spurensicherung nach M365-Angriff ‒ Protokolle gezielt auswerten",
+      "teaser": "Lernen Sie, wie Sie mit Angriffen auf Ihre Microsoft-365-Umgebung richtig umgehen, digitale Spuren gezielt sichern und sich vor Angriffen schützen.",
+      "url": "https://www.heise.de/news/iX-Workshop-Spurensicherung-nach-M365-Angriff-Protokolle-gezielt-auswerten-11550495.html",
+      "image_title": "iX-Workshop M365 Forensik und Incident Response: Angriffe erkennen, eindämmen und forensisch untersuchen"
+    },
+    {
+      "title": "So wird Claude zum persönlichen Assistenten: Tipps für die Einrichtung",
+      "teaser": "Claude merkt sich Vorlieben und Regeln über einzelne Chats hinaus. Wie Sie den Chatbot einrichten, damit er nicht bei jedem Chat von vorn anfängt.",
+      "url": "https://www.heise.de/ratgeber/Claude-personalisieren-Gedaechtnis-Anweisungen-und-Projekte-einrichten-11362510.html",
+      "image_title": "Ein Mann sitzt am Schreibtisch vor einem Computer, neben ihm schwebt ein Geist mit Klemmbrett."
+    },
+    {
+      "title": "Rückblick auf das Motorrad-Jahr: Die Gewinner und Verlierer von 2026",
+      "teaser": "Ein gutes Jahr für Motorradhersteller: In Deutschland gab es bis November 2026 exakt 110.592 Neuzulassungen – ein Plus von 16,2 Prozent.",
+      "url": "https://www.heise.de/news/Rueckblick-auf-das-Motorrad-Jahr-Die-Gewinner-und-Verlierer-von-2026-11572826.html",
+      "image_title": "Kawasaki Z 900"
+    },
+    {
+      "title": "secIT 2027: Das ist die neue Bühne von c’t und heise security",
+      "teaser": "Auf der Kongressmesse im März 2027 gibt es Vorträge aus den Redaktionen – von Security-KI bis Quantensicherheit.",
+      "url": "https://www.heise.de/news/secIT-2027-Das-ist-die-neue-Buehne-von-c-t-und-heise-security-11566306.html"
+    },
+    {
+      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
+      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
+      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+    },
+    {
+      "title": "Durchbruch für Balkonkraftwerke in den USA",
+      "teaser": "Ab Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal. Die Vorschriftenvarianz macht es schwierig.",
+      "url": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html",
+      "image_title": "Photovoltaikpanel an einem Balkongeländer"
+    },
+    {
+      "title": "Spritpreisdeckel greift erstmals am 6. Januar",
+      "teaser": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel. Doch schon zum Jahreswechsel rechnet das Bundeskartellamt mit steigenden Spritpreisen.",
+      "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html",
+      "image_title": "Eine Tankstelle in der Dunkelheit mit beleuchteten Zapfsäulen"
+    },
+    {
+      "title": "Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act",
+      "teaser": "CCC und Bürgerrechtler warnen vor Altersprüfungen und Zensur im Netz: Die Kampagne „Digital Curfew“ richtet sich gegen den EU Kids Act.",
+      "url": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html",
+      "image_title": "Eine Frau steht an einem Rednerpult vor einer Leinwand mit Text"
+    },
+    {
+      "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+      "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
+    },
+    {
+      "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html",
+      "image_title": "OpenAI-Logo und -Schriftzug auf einer Visitenkarte"
+    },
+    {
+      "title": "2027: Welche Produkte Apple im kommenden Jahr plant",
+      "url": "https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html",
+      "image_title": "John Ternus bei der iPhone-Keynote im September 2026"
+    },
+    {
+      "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
+      "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html"
+    },
+    {
+      "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+      "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
+      "image_title": "Fehlermeldung 503 Service Unavailable von Springer Nature."
+    },
+    {
+      "title": "Kommentar: Selftracking und die Macht der Zahlen",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
+      "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html",
+      "image_title": "Claude-App mit Widget-Generator"
+    },
+    {
+      "title": "iOS-27-Leak: Apple wollte Homescreen-Editieren leichter machen",
+      "url": "https://www.heise.de/news/iOS-27-Leak-Apple-wollte-Homescreen-Editieren-leichter-machen-11572979.html",
+      "image_title": "Die „Reflow“-Funktion beließ Icons an ihrer aktuellen Stelle"
+    },
+    {
+      "title": "iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten",
+      "url": "https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html",
+      "image_title": "iPhone-Duo-Geräte in einem Apple-Laden"
+    },
+    {
+      "title": "Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem",
+      "url": "https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html",
+      "image_title": "Eine Grafik zeigt die neue Hifi-Anlage Moonshot 27 in einem Wohnzimmer."
+    },
+    {
+      "title": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5",
+      "url": "https://www.heise.de/news/Meta-Quest-statt-PS-VR2-Open-Source-Projekt-streamt-VR-Spiele-drahtlos-von-PS5-11572935.html",
+      "image_title": "Meta Quest 2 mit Touch-Controllern und Playstation VR2 mit Sense-Controllern vor weißem Hintergrund."
+    },
+    {
+      "title": "Tipp: Kabelgebundene EarPods nutzen",
+      "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
+      "image_title": "EarPods von Apple"
+    },
+    {
+      "title": "Ölkrise, E-Auto-Boom und die eindrücklichsten Tests: Ein Rückblick auf 2026",
+      "url": "https://www.heise.de/meinung/Oelkrise-E-Auto-Boom-und-die-eindruecklichsten-Tests-Ein-Rueckblick-auf-2026-11570292.html",
+      "image_title": "Der Leapmotor B10 steht auf einem Feldweg"
+    },
+    {
+      "title": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
+      "url": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html",
+      "image_title": "Frau schaut zu Riesenroboter auf."
+    },
+    {
+      "title": "UpdateCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+      "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html",
+      "image_title": "Digitale ID abgezockt, Martin und Christopher"
+    },
+    {
+      "title": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
+      "url": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html",
+      "image_title": "We value your heartbeat: This street & its trusted third parties use sensing to improve experience."
+    },
+    {
+      "title": "Sogar Chatverläufe: KI-Anbieter geben Daten ihrer Nutzer weiter",
+      "url": "https://www.heise.de/news/Diese-Daten-geben-ChatGPT-Gemini-Claude-und-Co-ueber-uns-an-Dritte-11476698.html",
+      "image_title": "Ein Schreibtisch mit Dokumenten, Stiften und einem Smartphone, überlagert von Börsenkursgrafiken."
+    },
+    {
+      "title": "Klimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
+      "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
+      "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
+    },
+    {
+      "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
+      "url": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html",
+      "image_title": "Unser \"Festplattenspieler\" in voller Pracht mit verschneiten Laufwerken, Modem, Mailbox und Spektrumgruß"
+    },
+    {
+      "title": "Gute Vorsätze und warum es so schwierig ist, sie einzuhalten",
+      "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
+      "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
+    },
+    {
+      "title": "GehaltsreportWas IT-Profis und KI-Spezialisten verdienen",
+      "url": "https://www.heise.de/hintergrund/Gehaltsreport-Was-IT-Profis-und-KI-Spezialisten-wirklich-verdienen-11244447.html"
+    },
+    {
+      "title": "Warum die Gehälter auf dem IT-Arbeitsmarkt stagnieren",
+      "url": "https://www.heise.de/hintergrund/Warum-die-Gehaelter-auf-dem-IT-Arbeitsmarkt-stagnieren-11069042.html",
+      "image_title": "!!!Platzhalter Aufmacher,"
+    },
+    {
+      "title": "Gehälter 2025Das verdienen IT-Berater in Deutschland",
+      "url": "https://www.heise.de/hintergrund/Gehaelter-2025-Das-verdienen-IT-Berater-in-Deutschland-10622753.html"
+    },
+    {
+      "title": "Freelancer-Studie 2025Was IT-Freiberufler verlangen können",
+      "url": "https://www.heise.de/ratgeber/Freelancer-Studie-2025-Das-verdienen-IT-Freiberufler-in-Deutschland-9958271.html"
+    },
+    {
+      "title": "Classroom | 11.02. - 11.03.27IT-Psychologie: Was Technologie mit uns macht",
+      "teaser": "Warum lösen neue Technologien oft Widerstand aus? Erfahre in 5 Live-Sessions, wie du psychologische Hürden erkennst und Veränderungen erfolgreicher gestaltest.",
+      "url": "https://heise-academy.de/kurs/classroom-it-psychologie-im-change-management-wie-technolo-32cc01?wt_mc=intern.academy.academy.cr_it-psychologie.academy-buehne-ho.teaser.teaser&utm_campaign=519140548-ha_2027_01-12_classrooms&utm_source=heise&utm_medium=buehne_ho&utm_content=buehne_ho_academy&utm_term=cr_it-psychologie"
+    },
+    {
+      "title": "Videokurs | Künstliche IntelligenzVibe Coding mit Claude Code",
+      "teaser": "Erfahren Sie, wie Sie per Vibe Coding mit Claude Code eigene Software in natürlicher Sprache entwickeln – bis zur eigenen KI-Chatanwendung.",
+      "url": "https://heise-academy.de/kurs/videokurs-claude-code-fuer-vibe-coding-5e499e?LPID=44743&wt_mc=intern.academy.academy.vk_claudecodevibe.academy-buehne-ho.teaser.teaser&utm_campaign=298497233-ha_videokurse_ab_2026_01&utm_source=heise&utm_medium=buehne_ho&utm_content=buehne_ho_academy&utm_term=vk_claudecodevibe"
+    },
+    {
+      "title": "Partnertipp | wirtschaft tvBerater – Leben auf der Überholspur",
+      "teaser": "Wie sieht der Alltag erfolgreicher Unternehmer aus? Staffel 5 der Doku-Serie bietet Einblicke in die Geschäftswelt von Börsenhandel, E-Commerce und Goldhandel.",
+      "url": "https://www.amazon.de/gp/video/detail/B0C14W9B75?ref_=atv_sr_fle_c_sr498442_pvsearchresults_1_1&mtm_campaign=Berater%20Heiser%20Academy"
+    },
+    {
+      "title": "c't 3003Ist Reverse Engineering wirklich so einfach?",
+      "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html"
+    },
+    {
+      "title": "Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick | #heiseshow",
+      "url": "https://www.heise.de/multimediadatei/Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-heiseshow-11565152.html"
+    },
+    {
+      "title": "Der optimale Selbstbau-PC – trotz Speicherkrise | c’t uplink",
+      "url": "https://www.heise.de/multimediadatei/Der-optimale-Selbstbau-PC-trotz-Speicherkrise-c-t-uplink-11564410.html"
+    },
+    {
+      "title": "Claude: Anthropic pulls surveillance feature after spyware allegations",
+      "url": "https://www.heise.de/en/news/Claude-Anthropic-pulls-surveillance-feature-after-spyware-allegations-11573196.html",
+      "image_title": "Anthropic’s Claude logo on a smartphone screen."
+    },
+    {
+      "title": "OnePlus 15 becomes a radio lab: Qualcomm modem adds LoRa and DECT",
+      "url": "https://www.heise.de/en/news/OnePlus-15-becomes-a-radio-lab-Qualcomm-modem-adds-LoRa-and-DECT-11573588.html",
+      "image_title": "Präsentationsfolie mit Netzwerkgrafik und Person an einem Pult daneben"
+    },
+    {
+      "title": "Nature.com down since Christmas Eve as publisher reports security incident",
+      "url": "https://www.heise.de/en/news/Nature-com-down-since-Christmas-Eve-as-publisher-reports-security-incident-11572260.html"
+    },
+    {
+      "title": "40C3: Researcher shows identity sharing and theft in d-you",
+      "url": "https://www.heise.de/en/news/40C3-Researcher-shows-identity-sharing-and-theft-in-d-you-11572370.html"
+    },
+    {
+      "title": "40C3: Apprentices’ Day, live gaming performance about the Capitol attack",
+      "url": "https://www.heise.de/en/news/40C3-Apprentices-Day-live-gaming-performance-about-the-Capitol-attack-11573516.html"
+    },
+    {
+      "title": "Bit-Rauschen: Intel plant starken Start ins Jahr 2027",
+      "teaser": "Im Januar stellt Intel den Core Ultra 4000 vor, der Apples M5 auf die Pelle rückt. Auch AMD und Apple planen neue Chips und viele Rechenzentren sind im Bau.",
+      "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
+      "image_title": "Aufmacher Kolumne Bit-Rauschen"
+    },
+    {
+      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
+      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
+      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+    },
+    {
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "teaser": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html",
+      "image_title": "EU Kids Act vs. freies Internet"
+    },
+    {
+      "title": "USB-CWarum Sie immer das falsche Kabel anschließen",
+      "teaser": "Das richtige Kabel für USB-C-Verbindungen zu finden, ist ein Glücksspiel. Was tun?",
+      "url": "https://www.heise.de/hintergrund/USB-C-Warum-Sie-eigentlich-immer-das-falsche-Kabel-anschliessen-11162436.html"
+    },
+    {
+      "title": "Lokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "teaser": "Kein Abo, keine Datenpreisgabe: Viel spricht dafür, KI-Modelle selbst zu betreiben statt für ChatGPT & Co. zu blechen. Was bezahlbare Macs dabei leisten.",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "UpdateVöllig kostenlos21 Freeware-Perlen für den Mac",
+      "teaser": "macOS-Helfer erleichtern lästige Aufgaben und erweitern das System.",
+      "url": "https://www.heise.de/ratgeber/Voellig-kostenlos-21-Freeware-Perlen-fuer-den-Mac-11215455.html",
+      "image_title": "Gute Software muss nichts kosten"
+    },
+    {
+      "title": "Live-Objekterkennung mit eigener KI ohne tiefgehende Kenntnisse",
+      "teaser": "Fertige Modelle und browserbasierte Oberfläche: Wie SenseCraft zusammen mit dem Grove Vision AI V2 den Einstieg in die Live-Objekterkennung zugänglich macht.",
+      "url": "https://www.heise.de/ratgeber/Live-Objekterkennung-mit-eigener-KI-ohne-tiefgehende-Kenntnisse-11527404.html",
+      "image_title": ","
+    },
+    {
+      "title": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
+      "teaser": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden.",
+      "url": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html",
+      "image_title": "Abstrakte Digitalgrafik mit einem Weihnachtsbaum und leuchtenden Kugeln auf dunklem Grund."
+    },
+    {
+      "title": "Schall und Rauch: Mit welchen Geräten man besondere Filmeffekte erzielt",
+      "teaser": "Mit Rauch-, Licht- und Soundeffekten erwachen Requisiten und Kostüme erst richtig zum Leben. Für manche Effekte muss man dabei ein wenig um die Ecke denken.",
+      "url": "https://www.heise.de/ratgeber/Schall-und-Rauch-Mit-welchen-Geraeten-man-besondere-Filmeffekte-erzielt-11536336.html",
+      "image_title": "Din.grondu"
+    },
+    {
+      "title": "Fotonews des Jahres 2026APS-C, KI und das echte Bild",
+      "teaser": "Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten Fotografie im Jahr 2026.",
+      "url": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html",
+      "image_title": "Aufmacherbild für den Fotojahresrückblick 2026."
+    },
+    {
+      "title": "Skulpturen aus Holz, Licht und Rauch: Die Bilder der Woche 52",
+      "teaser": "Von Lappland bis Bangkok, von der Wendeltreppe bis zum Fjord: Sieben Bilder über Form, Licht und den Blick fürs Wesentliche.",
+      "url": "https://www.heise.de/news/Skulpturen-aus-Holz-Licht-und-Rauch-Die-Bilder-der-Woche-52-11570483.html",
+      "image_title": "Schneebedeckte Nadelbäume in Lappland vor goldorangenem Sonnenuntergang, blaue Schatten im Schnee."
+    },
+    {
+      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
+      "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
+      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
+      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
+    },
+    {
+      "title": "Familienfotos: Tipps für stimmungsvolle Winter- und Weihnachtsbilder",
+      "teaser": "Ob mit Kamera oder Smartphone: Mit einfachen Kniffen und der richtigen Deko lassen sich stimmungsvolle Winter- und Weihnachtsfotos mit Kindern gestalten.",
+      "url": "https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html"
+    },
+    {
+      "title": "Die Authentifizierungsmethode Trusted Publishing bei npm, PyPI und crates.io",
+      "teaser": "Trusted Publishing ersetzt Registry-Tokens in CI/CD-Pipelines durch kurzlebige Identitätsnachweise. npm, PyPI und crates.io setzen dies unterschiedlich um.",
+      "url": "https://www.heise.de/hintergrund/Die-Authentifizierungsmethode-Trusted-Publishing-bei-npm-PyPI-und-crates-io-11504231.html",
+      "image_title": ","
+    },
+    {
+      "title": "AI Bill of Materials: KI-Bausteine im Inventar sichtbar machen",
+      "teaser": "Eine Softwarestückliste erfasst Pakete, Bibliotheken und mehr. Bestehende SBOMs lassen sich auch um wichtige KI-Daten erweitern – das Ergebnis ist eine AI-BOM.",
+      "url": "https://www.heise.de/hintergrund/AI-Bill-of-Materials-KI-Bausteine-im-Inventar-sichtbar-machen-11509380.html",
+      "image_title": ","
+    },
+    {
+      "title": "Die KI-ProduktivitätslügeWarum schnellerer Code nichts bringt",
+      "teaser": "Warum mehr Produktivität durch KI nicht automatisch zu schnellerer Software Delivery führt. Eine Analyse.",
+      "url": "https://www.heise.de/hintergrund/Die-KI-Produktivitaetsluege-Warum-schnellerer-Code-nichts-bringt-11511612.html",
+      "image_title": ","
+    },
+    {
+      "title": "Knöpfe und Hebel für einige FunktionenChina setzt Touchscreens im Auto Grenzen",
+      "teaser": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.",
+      "url": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html",
+      "image_title": "Xpeng X9 Cockpit"
+    },
+    {
+      "title": "MarktzahlenPreiskampf und schwache Nachfrage belasten Chinas Autohersteller",
+      "teaser": "China exportiert Rekordmengen an Autos, doch auf dem Heimatmarkt steckt die Branche in der Krise. Das hinterlässt Spuren in den Bilanzen.",
+      "url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html",
+      "image_title": "Ein Elektroauto XPeng P7 steht an einer Ladesäule."
+    },
+    {
+      "title": "Auf gefragte E-Autos gibt es weniger Rabatt",
+      "teaser": "Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen – und manche Modelle haben lange Lieferzeiten.",
+      "url": "https://www.heise.de/news/Auf-gefragte-E-Autos-gibt-es-weniger-Rabatt-11571893.html",
+      "image_title": "Rücklicht eines Elekroautos, in der geöffneten Ladebuchse steckt ein Ladekabel. Im Hintergrund eine Person an einer Haustür."
+    },
+    {
+      "title": "Schwere VorwürfeTödlicher Unfall: Klage gegen Tesla",
+      "teaser": "Eine Klage macht die Fahrassistenztechnologie des Autoherstellers Tesla für den Tod des Fahrers verantwortlich.",
+      "url": "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html"
+    },
+    {
+      "title": "CCS unter der Nordsee: Warum Deutschlands CO2-Speicherpläne scheitern könnten",
+      "teaser": "CCS soll fossile Kraftwerke retten, doch die Rechnung geht nicht auf: 150 bis 250 Euro Speicherkosten pro Tonne CO2 steht ein CO2-Preis von 74 Euro gegenüber.",
+      "url": "https://www.telepolis.de/article/CCS-unter-der-Nordsee-Warum-Deutschlands-CO2-Speicherplaene-scheitern-koennten-11493517.html",
+      "image_title": "Schematische Darstellung von CCS"
+    },
+    {
+      "title": "Alternative zu Microsoft? Das können die Office-Funktionen von Claude wirklich",
+      "teaser": "Claude übernimmt zunehmend auch klassische Office-Funktionen. Warum sich Anthropics Ansatz grundsätzlich von Microsofts Copilot unterscheidet.",
+      "url": "https://t3n.de/news/claude-office-1773849/"
+    },
+    {
+      "title": "Projektmanagement ohne US-Konzerne: 4 gute Alternativen",
+      "teaser": "Der Markt für Projektmanagement-Tools wird von US-Firmen dominiert. Wir zeigen euch drei Alternativen aus Europa und ein Offline-Tool für Freelancer und kleine Teams, die euch in der Basisversion keinen Cent kosten.",
+      "url": "https://t3n.de/news/kostenlose-projektmanagement-tools-ohne-us-cloud-alternativen-1726731/"
+    },
+    {
+      "title": "Worauf Freelancer 2027 achten sollten, um an Projekte zu kommen",
+      "teaser": "Besonders wenn bei der Vorauswahl von Freelancern KI mit im Spiel ist, müssen Freiberufler einige Punkte beachten.",
+      "url": "https://t3n.de/news/ki-ist-ein-geschichtenerzaehler-worauf-freelancer-2027-achten-sollten-um-an-projekte-zu-kommen-1779511/"
+    },
+    {
+      "title": "Cloud-Test: Die 10 besten Cloud-Speicher 2026 im Vergleich",
+      "teaser": "Wo gibt es den meisten Gratis-Speicher, wo den besten Datenschutz? Wir Cloud-Anbieter getestet und erklären, worauf bei der Auswahl zu achten ist.",
+      "url": "https://www.heise.de/download/specials/Die-10-besten-Cloud-Speicher-3149052"
+    },
+    {
+      "title": "ArtCraft",
+      "teaser": "Die Kreativ-Suite ArtCraft ist eine kostenlose, quelloffene Alternative zur Adobe Creative Cloud und Microsoft Office.",
+      "url": "https://www.heise.de/download/product/artcraft"
+    },
+    {
+      "title": "Vollmacht - Vorsorgevollmacht und Betreuungsverfügung (PDF-Vorlage)",
+      "teaser": "Kostenlose Vollmacht-Vorlage des Bundesministeriums für Justiz und Verbraucherschutz (BMJV) als PDF-Dokument.",
+      "url": "https://www.heise.de/download/product/bmjv-vollmacht-vorsorge"
+    },
+    {
+      "title": "Opera One (Browser)",
+      "teaser": "Opera ist ein kostenloser Browser mit Gratis-VPN und KI- sowie Whatsapp-Integration.",
+      "url": "https://www.heise.de/download/product/opera-1458"
+    },
+    {
+      "title": "H2testw",
+      "teaser": "H2testw erkennt gefälschte USB-Sticks, indem es deren tatsächliche Speicherkapazität ermittelt. Auch andere Wechselmedien sowie Festplatten lassen sich testen.",
+      "url": "https://www.heise.de/download/product/h2testw-50539"
+    },
+    {
+      "title": "CrystalDiskInfo",
+      "teaser": "Mit CrystalDiskInfo lassen sich Festplatten mithilfe der S.M.A.R.T.-Diagnosetechnik analysieren und überwachen.",
+      "url": "https://www.heise.de/download/product/crystaldiskinfo-59349"
+    },
+    {
+      "title": "Video und Audio Downloader Pro",
+      "teaser": "Mit dem Video und Musik Downloader Pro lassen sich Videos und Musik aus dem Internet herunterladen und auf dem eigenen Rechner speichern.",
+      "url": "https://www.heise.de/download/product/Video-und-Audio-Downloader-PRO"
+    }
+  ]
+}

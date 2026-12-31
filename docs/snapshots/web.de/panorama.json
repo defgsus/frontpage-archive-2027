@@ -1,0 +1,347 @@
+{
+  "timestamp": "2026-12-31T11:58:51+00:00",
+  "url": "https://web.de/magazine/panorama/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auswaertiges-amt-deutschen-busunfall-tuerkei-43102376",
+      "topic": "Unfälle und Unglücke",
+      "image_url": "https://i0.web.de/image/378/43102378,pd=1,f=responsive169-w950/tote-busunglueck-osten-tuerkei.jpg"
+    },
+    {
+      "title": "Wo das neue Jahr bereits begonnen hat",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/jahr-43101478",
+      "topic": "Hier wird schon gefeiert",
+      "image_url": "https://i0.web.de/image/198/43102198,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/lawine-verschuettet-dorf-indien-28-tote-43102012",
+      "topic": "Tagelange Schneefälle",
+      "image_url": "https://i0.web.de/image/266/43102266,pd=1,f=responsive169-w450/starken-schneefaellen-indien.jpg"
+    },
+    {
+      "title": "Italiens Polizei sprengt mehrere Tonnen illegale Pyrotechnik",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/italiens-polizei-sprengt-tonnen-illegale-pyrotechnik-43102232",
+      "topic": "Video Feuerwerk mal anders",
+      "image_url": "https://i0.web.de/image/234/43102234,pd=3,f=responsive169-w450/feuerwerk-italiens-polizei-sprengt-tonnen-illegale.jpg"
+    },
+    {
+      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/mongolei-elfjaehriger-buddhistischen-religionsoberhaupt-gekroent-43101742",
+      "topic": "Video In der Mongolei",
+      "image_url": "https://i0.web.de/image/744/43101744,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/polizei-stoppt-polisei-skurrilsten-einsaetze-2026-43010940",
+      "topic": "Galerie Von Würstchendieb bis \"Putin\"",
+      "image_url": "https://i0.web.de/image/146/43011146,pd=2,f=responsive169-w450.png"
+    },
+    {
+      "title": "Passagiermaschine in New York nach Landung evakuiert",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/passagiermaschine-new-york-landung-evakuiert-43101926",
+      "topic": "Video Bombendrohung beim Anflug",
+      "image_url": "https://i0.web.de/image/928/43101928,pd=4,f=responsive169-w450/bombendrohung-waehrend-anflug-passagiermaschine-ne.jpg"
+    },
+    {
+      "title": "Pilot überlebt Absturz eines Kleinflugzeugs in Michigan",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/pilot-ueberlebt-absturz-kleinflugzeugs-michigan-43101942",
+      "topic": "Video Bruchlandung auf Kreuzung",
+      "image_url": "https://i0.web.de/image/938/43101938,pd=3,f=responsive169-w450/bruchlandung-kreuzung-pilot-ueberlebt-absturz-klei.jpg"
+    },
+    {
+      "title": "Hunderte Enten legen Straße in China lahm",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/hunderte-enten-strasse-china-lahm-43101884",
+      "topic": "Video Vorfahrt für Tiere",
+      "image_url": "https://i0.web.de/image/880/43101880,pd=2,f=responsive169-w450/vorfahrt-enten-hunderte-tiere-strasse-china-lahm.jpg"
+    },
+    {
+      "title": "Der Tag, an dem die Kinderschönheitskönigin starb",
+      "url": "https://web.de/magazine/panorama/true-crime/jonbenet-ramsey-kinderschoenheitskoenigin-starb-weihnachten-42858432",
+      "topic": "True Crime",
+      "image_url": "https://i0.web.de/image/454/42858454,pd=2,f=responsive169-w450/jonbenet-ramsey.jpg"
+    },
+    {
+      "title": "Ihre Familie suchte ein Leben lang Antworten",
+      "url": "https://web.de/magazine/panorama/true-crime/raetsel-verschwundenen-sodder-kinder-43034638",
+      "topic": "Verschwundene Sodder-Kinder",
+      "image_url": "https://i0.web.de/image/836/43040836,pd=4,f=responsive169-w450/zeitungsausschnitt-beckley-post-herald.png"
+    },
+    {
+      "title": "Die wohl spektakulärste Flucht der österreichischen Kriminalgeschichte",
+      "url": "https://web.de/magazine/panorama/true-crime/spektakulaerste-flucht-oesterreichischen-kriminalgeschichte-42958760",
+      "topic": "True Crime",
+      "image_url": "https://i0.web.de/image/324/43027324,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Wie ein verstörender Einbruch eine Familie zerstörte",
+      "url": "https://web.de/magazine/panorama/true-crime/verstoerender-einbruch-familie-zerstoerte-41715996",
+      "topic": "Horror vor Weihnachten",
+      "image_url": "https://i0.web.de/image/084/43080084,pd=4,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Das Scheusal hinter einer Maske",
+      "url": "https://web.de/magazine/panorama/true-crime/franz-wurst-scheusal-maske-43049334",
+      "topic": "Franz Wurst",
+      "image_url": "https://i0.web.de/image/718/43063718,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Warum Mörder sich nie sicher fühlen können",
+      "url": "https://web.de/magazine/panorama/true-crime/moerder-fuehlen-42987874",
+      "topic": "Ermittlungen in Cold Cases",
+      "image_url": "https://i0.web.de/image/098/43073098,pd=2,f=responsive169-w450/mutmassliche-leichenteile-hamburg.jpg"
+    },
+    {
+      "title": "\"Das Gewaltpotenzial ist hoch\": Polizeigewerkschaft warnt vor Silvester",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/gewaltpotenzial-polizeigewerkschaft-warnt-silvester-43101450",
+      "topic": "Angriffe auf Beamte",
+      "image_url": "https://i0.web.de/image/452/43101452,pd=2,f=responsive169-w450/silvester.jpg"
+    },
+    {
+      "title": "Erste Bilanz 2026: Weniger Fahrgäste von Diebstahl betroffen",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/bilanz-2026-fahrgaeste-diebstahl-betroffen-43101706",
+      "topic": "Verbrechen und Prozesse",
+      "image_url": "https://i0.web.de/image/708/43101708,pd=1,f=responsive169-w450/sicherheit-bahnverkehr.jpg"
+    },
+    {
+      "title": "Haftbefehl gegen Beschuldigten nach Hauseinsturz",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/haftbefehl-beschuldigten-hauseinsturz-43100726",
+      "topic": "Acht Tote in Leverkusen",
+      "image_url": "https://i0.web.de/image/756/43100756,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "14-Jährige soll zu Amoktat angestiftet haben – Politische Motivlage?",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/14-jaehrige-amoktat-angestiftet-politische-motivlage-43100766",
+      "topic": "An Schule in Mühlhausen",
+      "image_url": "https://i0.web.de/image/768/43100768,pd=1,f=responsive169-w450/polizeieinsatz-forstbergschule-muehlhausen.jpg"
+    },
+    {
+      "title": "Molotowcocktails und Rauchgranaten: Mutmaßlicher Anschlagsplan im Schwarzwald",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/molotowcocktails-rauchgranaten-mutmasslicher-anschlagsplan-schwarzwald-43099082",
+      "topic": "Bundesanwaltschaft übernimmt",
+      "image_url": "https://i0.web.de/image/158/43099158,pd=1,f=responsive169-w450/bundesanwaltschaft.jpg"
+    },
+    {
+      "title": "Staatsanwalt will nicht mit Hendrik Holt verhandeln",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/staatsanwalt-hendrik-holt-verhandeln-43098200",
+      "topic": "Verbrechen und Prozesse",
+      "image_url": "https://i0.web.de/image/202/43098202,pd=1,f=responsive169-w450/oberstaatsanwalt-nils-leimbrock.jpg"
+    },
+    {
+      "title": "Gericht: Rückführung von Mutter trotz UN-Appells rechtmäßig",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/gericht-rueckfuehrung-mutter-trotz-un-appells-rechtmaessig-43093514",
+      "topic": "Pässe absichtlich entsorgt?",
+      "image_url": "https://i0.web.de/image/516/43093516,pd=1,f=responsive169-w450/bundespolizei.jpg"
+    },
+    {
+      "title": "\"Das ist ein Weihnachtswunder\": Dorf packt für Familie im Erzgebirge an",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/weihnachtswunder-dorf-packt-obdachlose-familie-erzgebirge-43089876",
+      "topic": "Explosion an Heiligabend",
+      "image_url": "https://i0.web.de/image/878/43089878,pd=1,f=responsive169-w450/explosion-wohnhaus.jpg"
+    },
+    {
+      "title": "Saßen wochenlang im Transitbereich fest: Mutter und Kind zurück in Syrien",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/sassen-wochenlang-transitbereich-fest-mutter-kind-zurueck-syrien-43087880",
+      "topic": "Flughafen München",
+      "image_url": "https://i0.web.de/image/150/43088150,pd=2,f=responsive169-w450/bundespolizei-muenchner-flughafen.jpg"
+    },
+    {
+      "title": "Mutter und Tochter hängen an Flughafen fest – nun schaltet sich UN-Ausschuss ein",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/mutter-tochter-haengen-flughafen-fest-schaltet-un-ausschuss-43085554",
+      "topic": "Seit Wochen im Transitbereich",
+      "image_url": "https://i0.web.de/image/574/43085574,pd=1,f=responsive169-w450/bundespolizei.jpg"
+    },
+    {
+      "title": "Sie fiel vom Himmel und überlebte: Wie Juliane Koepcke elf Tage dem Tod trotzte",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/fiel-himmel-ueberlebte-juliane-koepcke-trotzte-tage-tod-43074260",
+      "topic": "Vor 55 Jahren",
+      "image_url": "https://i0.web.de/image/322/43074322,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Eine Liebe, die der Krieg auf eine harte Probe stellt",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/liebe-krieg-harte-probe-stellt-43081380",
+      "topic": "Berührendes Schicksal",
+      "image_url": "https://i0.web.de/image/472/43081472,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Reisebus stürzt in der Türkei in den Abgrund – mehr als 20 Tote",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/reisebus-stuerzt-tuerkei-abgrund-20-tote-43101770",
+      "topic": "Tour über Silvester",
+      "image_url": "https://i0.web.de/image/018/43102018,pd=2,f=responsive169-w450/tote-busunglueck-osten-tuerkei.jpg"
+    },
+    {
+      "title": "\"Ein Haus kann man wieder aufbauen – aber die Menschen kommen nicht zurück\"",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/haus-aufbauen-menschen-zurueck-43099866",
+      "topic": "Leverkusen in Trauer",
+      "image_url": "https://i0.web.de/image/274/43100274,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Verdacht der Ermittler erhärtet sich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/verdacht-ermittler-erhaertet-43099668",
+      "topic": "Hauseinsturz in Leverkusen",
+      "image_url": "https://i0.web.de/image/616/43100616,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Baum kracht auf Regionalzug und durchschlägt Fenster",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/baum-kracht-regionalzug-durchschlaegt-fenster-43099332",
+      "topic": "Unfall in NRW",
+      "image_url": "https://i0.web.de/image/334/43099334,pd=1,f=responsive169-w450/baum-stuerzt-regionalbahn.jpg"
+    },
+    {
+      "title": "Letzter Vermisster tot geborgen – Ermittler haben einen Verdacht",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/letzter-vermisster-tot-geborgen-ermittler-verdacht-43097124",
+      "topic": "Haus in Leverkusen zerstört",
+      "image_url": "https://i0.web.de/image/698/43098698,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Nahe Leipzig: 13-Jähriger beim Trainsurfing schwer verletzt",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/nahe-leipzig-13-jaehriger-trainsurfing-schwer-verletzt-43098752",
+      "topic": "Unfall in Sachsen",
+      "image_url": "https://i0.web.de/image/104/43099104,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Warum beim Feuerwerk in diesem Jahr besondere Vorsicht gilt",
+      "url": "https://web.de/magazine/panorama/wetter/feuerwerk-jahr-besondere-vorsicht-gilt-43102252",
+      "topic": "DWD warnt",
+      "image_url": "https://i0.web.de/image/272/43102272,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Heißer Sommer und viele Tornados",
+      "url": "https://web.de/magazine/panorama/videos/wetter/heisser-sommer-tornados-43100278",
+      "topic": "Video So war das Wetter 2026",
+      "image_url": "https://i0.web.de/image/276/43100276,pd=1,f=responsive169-w450/heisser-sommer-tornados-wetter-2026.jpg"
+    },
+    {
+      "title": "Kalifornien steht heftiger Wintersturm bevor",
+      "url": "https://web.de/magazine/panorama/wetter/kalifornien-heftiger-wintersturm-43099820",
+      "topic": "Panorama",
+      "image_url": "https://i0.web.de/image/822/43099822,pd=1,f=responsive169-w450/unwetter-ueberschwemmungen-kalifornien.jpg"
+    },
+    {
+      "title": "Neues Jahr beginnt mit Sturm und Schnee",
+      "url": "https://web.de/magazine/panorama/wetter/wetter-silvester-jahr-beginnt-sturm-schnee-43099428",
+      "topic": "Wetter zu Silvester",
+      "image_url": "https://i0.web.de/image/430/43099430,pd=1,f=responsive169-w450/spaziergang-regen.jpg"
+    },
+    {
+      "title": "Hitze und Rekorde - So war das Wetter 2026",
+      "url": "https://web.de/magazine/panorama/wetter/dwd-2026-top-10-waermsten-jahren-1881-43098024",
+      "topic": "Panorama",
+      "image_url": "https://i0.web.de/image/894/43099894,pd=1,f=responsive169-w450/hitze-deutschland-baden-wuerttemberg.jpg"
+    },
+    {
+      "title": "Regen, Wind und Graupel: So wird das Wetter in der Silvesternacht",
+      "url": "https://web.de/magazine/panorama/wetter/regen-wind-graupel-wetter-silvesternacht-43095828",
+      "topic": "Vorsicht beim Feuerwerk",
+      "image_url": "https://i0.web.de/image/860/43095860,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Erdrutsch sperrt den Pacific Coast Highway",
+      "url": "https://web.de/magazine/panorama/videos/naturkatastrophen/erdrutsch-sperrt-pacific-coast-highway-43092704",
+      "topic": "Video Dauergefahr in Malibu",
+      "image_url": "https://i0.web.de/image/706/43092706,pd=2,f=responsive169-w450/dauergefahr-malibu-erdrutsch-sperrt-pacific-coast-.jpg"
+    },
+    {
+      "title": "Erdbebenserie beunruhigt Menschen auf Kreta und Kasos",
+      "url": "https://web.de/magazine/panorama/naturkatastrophen/erdbebenserie-beunruhigt-menschen-kreta-kasos-43091972",
+      "topic": "Naturkatastrophen",
+      "image_url": "https://i0.web.de/image/974/43091974,pd=1,f=responsive169-w450/erdbeben-erschuettert-griechische-inseln-kreta-kas.jpg"
+    },
+    {
+      "title": "Heftige Böe überrascht Party in Rio de Janeiro",
+      "url": "https://web.de/magazine/panorama/videos/naturkatastrophen/heftige-boee-ueberrascht-party-rio-de-janeiro-43091686",
+      "topic": "Video Plötzlich fliegen Tische",
+      "image_url": "https://i0.web.de/image/688/43091688,pd=2,f=responsive169-w450/ploetzlich-fliegen-tische-heftige-boee-ueberrascht.jpg"
+    },
+    {
+      "title": "Als ein Sturm an Weihnachten ganze Wälder verwüstete",
+      "url": "https://web.de/magazine/panorama/naturkatastrophen/orkan-lothar-sturm-weihnachten-waelder-verwuestete-43025662",
+      "topic": "Galerie Jahrhundertsturm \"Lothar\"",
+      "image_url": "https://i0.web.de/image/642/43025642,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Ölteppich auf Fluss durch El Niño-Starkregen in Ecuador",
+      "url": "https://web.de/magazine/panorama/videos/naturkatastrophen/oelteppich-flussdurch-el-nino-starkregen-ecuador-43088202",
+      "topic": "Video Mögliche Umweltkatastrophe",
+      "image_url": "https://i0.web.de/image/204/43088204,pd=1,f=responsive169-w450/oelteppich-flussdurch-el-nino-starkregen-ecuador.jpg"
+    },
+    {
+      "title": "Zahl der Toten in Peru steigt nach Katastrophe",
+      "url": "https://web.de/magazine/panorama/videos/naturkatastrophen/zahl-toten-peru-katastrophe-43087306",
+      "topic": "Video Nach Erdrutsch",
+      "image_url": "https://i0.web.de/image/308/43087308,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Das sind die aktuellen Lotto-Zahlen vom 30. Dezember 2026",
+      "url": "https://web.de/magazine/panorama/lotto/lotto-mittwoch-aktuellen-lotto-zahlen-30-dezember-2026-43096006",
+      "topic": "Lotto",
+      "image_url": "https://i0.web.de/image/782/39338782,pd=2,f=responsive169-w450/lottoschein.jpg"
+    },
+    {
+      "title": "Eurojackpot am Dienstag: Die aktuellen Gewinnzahlen vom 29. Dezember 2026",
+      "url": "https://web.de/magazine/panorama/lotto/eurojackpot-dienstag-aktuellen-gewinnzahlen-29-dezember-2026-43095970",
+      "topic": "Lotto",
+      "image_url": "https://i0.web.de/image/914/39044914,pd=6,f=responsive169-w450/eurojackpot.jpg"
+    },
+    {
+      "title": "Drei Lottoglückspilze über Weihnachten",
+      "url": "https://web.de/magazine/panorama/lotto/lottoglueckspilze-weihnachten-43092664",
+      "topic": "Lotto 6aus49",
+      "image_url": "https://i0.web.de/image/666/43092666,pd=1,f=responsive169-w450/lottomillionaere-nrw-weihnachten.jpg"
+    },
+    {
+      "title": "Lotto-Bilanz 2026: So viele Spieler wurden im Südwesten Millionäre",
+      "url": "https://web.de/magazine/panorama/lotto/lotto-bilanz-2026-spieler-suedwesten-millionaere-43090870",
+      "topic": "Baden-Württemberg",
+      "image_url": "https://i0.web.de/image/872/43090872,pd=1,f=responsive169-w450/tippscheine-lotto-6aus49.jpg"
+    },
+    {
+      "title": "Das sind die aktuellen Lotto-Zahlen vom 26. Dezember 2026",
+      "url": "https://web.de/magazine/panorama/lotto/aktuelle-lottozahlen-26-dezember-2026-gewinnzahlen-43086542",
+      "topic": "6aus49",
+      "image_url": "https://i0.web.de/image/880/40827880,pd=2,f=responsive169-w450/lotto.jpg"
+    },
+    {
+      "title": "Eurojackpot am Freitag: Die aktuellen Gewinnzahlen vom 25. Dezember 2026",
+      "url": "https://web.de/magazine/panorama/lotto/eurojackpot-gewinnzahlen-25-dezember-2026-43081586",
+      "topic": "Lotto",
+      "image_url": "https://i0.web.de/image/220/36460220,pd=3,f=responsive169-w450/lottoschein-eurojackpot-ausgefuellt.jpg"
+    }
+  ]
+}

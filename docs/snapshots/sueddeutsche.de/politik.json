@@ -1,0 +1,523 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.sueddeutsche.de/politik",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://wni4spsbqo.kameleoon.eu/engine.js",
+      "id": "kameleoonScript",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/szhp-pages/szde-pages/js/department-page-B_GWtdqn.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/js/header-vendors-bb95a201454bcfb10f84.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.sueddeutsche.de/szde-assets/js/header-full-6f750a07faf7db53f134.mjs",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://gfx.sueddeutsche.de/apps/e653442/www/embed.js",
+      "id": "szer-script-e653442",
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "US-Angriff auf Havanna:Für „little Marco“ könnte in Kuba ein Traum wahr werden",
+      "teaser": "Trumps Außenminister Marco Rubio wollte schon als Kind eine große Rolle auf der Heimatinsel seiner Eltern spielen. Nun entscheidet sich, ob er US-Präsident werden könnte – oder politisch abstürzt.",
+      "url": "https://www.sueddeutsche.de/politik/usa-rubio-trump-kuba-li.3602468",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/df3233dd-877f-46f5-af1f-35990ca196f2.jpg?rect=116,443,3801,2138&width=1000&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusMeinungKuba:Wer einen Regimewechsel in Havanna will, muss alles anders machen als Trump",
+      "url": "https://www.sueddeutsche.de/meinung/kuba-usa-trump-regime-umsturz-kommentar-li.3601837"
+    },
+    {
+      "title": "Militärschlag der USA:Bundesregierung sieht Angriff auf Kuba nicht im Einklang mit Völkerrecht",
+      "url": "https://www.sueddeutsche.de/politik/usa-angriff-kuba-voelkerrecht-bundesregierung-donald-trump-li.3602991"
+    },
+    {
+      "title": "Kuba:„Bomben bringen keine Freiheit“",
+      "teaser": "Was denken die Kubaner über Trumps Angriff auf Havanna? Stimmen von Menschen, die unter Schock stehen – und gleichzeitig hoffen, dass sich an ihrer Not nun endlich etwas ändert.",
+      "url": "https://www.sueddeutsche.de/politik/trump-angriff-havanna-kubaner-stimmen-li.3602205",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/8cf7debd-5bbb-49f6-ba7a-36a14d291338.jpg?rect=399,839,3250,1828&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kuba:Der Präsident, der nur wenig zu befürchten hat",
+      "teaser": "Miguel Díaz-Canel ist zwar Staatschef der Karibikinsel. Die Macht aber liegt ganz woanders. Und in seiner Amtszeit ist er ohnehin so blass geblieben, wie es die Idee der Revolution längst ist.",
+      "url": "https://www.sueddeutsche.de/politik/kuba-praesident-miguel-diaz-canel-raul-castro-li.3602209",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/3340e070-5c8f-473d-8eaa-7537321a7d12.jpg?rect=0,0,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Angriff auf Kuba:Das sind die Drohnen, die Trump der Welt als Bedrohung verkauft",
+      "teaser": "Der US-Präsident sagt, Kuba stelle „äußerst mächtige Waffen“ her, und zeigt Bilder von Flugdrohnen. Aber für wie gefährlich halten Experten diese Flugobjekte?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/kuba-trump-drohnen-e067019/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/be8d5de3-1fb3-45f3-be64-9b553debacc1.jpg?rect=0,0,2078,1169&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "US-Angriff auf Kuba:Warum China beharrlich zu Kuba hält",
+      "teaser": "Lebensmittel, Solarparks und mutmaßlich Spionageanlagen – Peking tritt auf der Karibikinsel als Widerpart zu den USA auf. Auch auf der anderen Seite der Welt wird der US-Angriff auf Kuba deshalb aufmerksam verfolgt: in Taiwan.",
+      "url": "https://www.sueddeutsche.de/politik/usa-angriff-kuba-china-taiwan-spionage-li.3602129",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/de0647fc-57f3-4e7d-a9cd-ef740737cc5a.jpg?rect=0,336,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Gewalt gegen Frauen:Als wären die Fußfesseln genug",
+      "teaser": "Wie ein Allheilmittel geistert die „Fußfessel nach dem spanischen Modell“ durchs Land, wenn es um Gewalt gegen Frauen geht. Im Juli wird es eine entscheidende Änderung geben. Und dann? Besuch bei denen, die alles im Blick haben, jedes Opfer, jeden Täter.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/fussfessel-elektronische-fussfessel-gewalt-gesetzesaenderung-e915473/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/8116bea7-4467-4323-a5b3-82c02be89e5a.jpg?rect=0,360,4000,2249&width=1000&fm=jpeg&q=60"
+    },
+    {
+      "title": "Wohnungspolitik:Was es bringt, Wohnungen zu vergesellschaften",
+      "teaser": "Große Wohnungsbestände zu Gemeineigentum machen: Schreckt das nur Investoren ab oder wird das Wohnen so wieder bezahlbar? Die wichtigsten Pro- und Contra-Argumente – und was ein Experte dazu sagt.",
+      "url": "https://www.sueddeutsche.de/politik/wohnungen-vergesellschaftung-pro-und-contra-li.3592054",
+      "image_url": "https://www.sueddeutsche.de/2026/12/18/65bc7cea-0449-4d71-9758-3758151c3ddc.jpg?rect=0,0,3097,1742&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Wohnungspolitik:„Die Mietpreisbremse wäre effektiver, wenn wir Bußgelder verhängen könnten“",
+      "teaser": "Frankfurt geht schon seit Jahren gezielt gegen Mietwucher vor. Auch mit Strafen. Wie läuft das ab – und was hält die Stadt von den Vorschlägen einer Expertengruppe an die Bundesregierung?",
+      "url": "https://www.sueddeutsche.de/politik/wohnungspolitik-mietwucher-expertenvorschlag-praxis-frankfurt-interview-li.3599584",
+      "image_url": "https://www.sueddeutsche.de/2026/12/21/e1c4de9f-aaec-436f-ae8d-a933e1496372.jpg?rect=0,120,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Bundeswehr:Der Truppe läuft die Zeit davon",
+      "teaser": "Die Bundeswehr müsse schneller wachsen, fordert Henning Otte, der Wehrbeauftragte des Bundestags. Denn einen russischen Angriff auf die Nato halten Experten schon 2029 für möglich.",
+      "url": "https://www.sueddeutsche.de/politik/henning-otte-wehrbeauftragter-bundeswehr-nato-russland-li.3594269",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/bdc29c36-e0d3-46a9-aae4-95b4495701b0.jpg?rect=0,209,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Arbeitsmarktpolitik:Was die neue Grundsicherung bewirkt",
+      "teaser": "Schärfere Sanktionen, schnellere Vermittlung in Jobs: Zum 1. Juli schaffte die Koalition das Bürgergeld ab und ersetzte es durch die neue Grundsicherung. Nun lassen sich erste Effekte feststellen.",
+      "url": "https://www.sueddeutsche.de/politik/arbeitsmarktpolitik-grundsicherung-effekte-jobcenter-li.3594213",
+      "image_url": "https://www.sueddeutsche.de/2023/11/30/78d6896b-a655-44a4-aa75-e2b30982a867.jpeg?rect=0,41,1392,783&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Asylverfahren am Flughafen:Bundesverfassungsgericht gibt Klagen zweier asylsuchender Frauen statt",
+      "teaser": "In beschleunigten Grenzverfahren am Frankfurter Flughafen wurden die Asylanträge von zwei genitalverstümmelten Frauen abgelehnt. Jetzt hat das Bundesverfassungsgericht über ihre Klagen entschieden.",
+      "url": "https://www.sueddeutsche.de/politik/bundesverfassungsgericht-asylverfahren-grenzverfahren-flughafen-frankfurt-geas-li.3602963",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/c57221fd-8967-4844-8d57-19f7c0f4c953.jpg?rect=0,209,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Matthias Miersch im Interview:„Wer auf den großen Ruck wartet, kann nur enttäuscht werden“",
+      "teaser": "Der SPD-Fraktionsvorsitzende will die Bürger rückwirkend mit Entlastungen beglücken, sieht wegen der Kosten Reformbedarf beim Sozialstaat – und wettet auf das Überleben der Koalition.",
+      "url": "https://www.sueddeutsche.de/politik/interview-miersch-spd-enttaeuschung-entlastung-buerger-li.3594221",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/a0f27116-9587-47f9-9712-17351d4b18e1.jpg?rect=101,483,3801,2138&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "„Was will man eigentlich wirklich wissen von damals?“",
+      "teaser": "In diesem Jahr haben Millionen Menschen die NSDAP-Kartei nach Verwandten durchsucht. Wie hat das die Aufarbeitung verändert? Und wo wollen die Deutschen lieber nicht so genau hinsehen?",
+      "url": "https://www.sueddeutsche.de/politik/nsdap-historiker-ahnenforschung-li.3594032"
+    },
+    {
+      "title": "Auf der Suche nach Antworten in der Familiengeschichte",
+      "teaser": "Die NSDAP-Kartei hat einen Treffer ergeben? Mehrere Angebote helfen dabei, noch tiefer in die Vergangenheit der Ahnen einzutauchen.",
+      "url": "https://www.sueddeutsche.de/politik/nsdap-mitgliederkartei-familie-recherche-tools-tipps-li.3600107"
+    },
+    {
+      "title": "Heraus aus der Sackgasse des Schweigens",
+      "teaser": "Was haben die eigenen Großeltern im „Dritten Reich“ getan? Zwei Bücher zeigen beispielhaft, wie wichtig es ist, die Karrieren von ganz normalen Menschen zu betrachten, die zu Nazis und zu Tätern wurden.",
+      "url": "https://www.sueddeutsche.de/politik/rezension-buch-nationalsozialismus-nsdap-vorfahren-li.3591915"
+    },
+    {
+      "title": "Schattenkrieg:„Das Risiko einer unbeabsichtigten Eskalation ist real“",
+      "teaser": "Erst Polen, nun Finnland. Wieder ist ein mutmaßlich russischer Marschflugkörper in Nato-Gebiet eingedrungen. Was der Vorfall für die Abschreckung der Allianz bedeutet.",
+      "url": "https://www.sueddeutsche.de/politik/finnland-russland-nato-marschflugkoerper-schattenkrieg-li.3601218",
+      "image_url": "https://www.sueddeutsche.de/2026/12/25/563bfeed-d264-4413-9c6a-4d40d27f35f0.jpg?rect=0,113,1200,675&width=1000&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusEU-Ratspräsidentschaft:Litauen schwört Europa auf Solidarität mit der Ukraine ein",
+      "url": "https://www.sueddeutsche.de/politik/litauen-eu-ratspraesidentschaft-ukraine-russland-eu-haushalt-li.3594848"
+    },
+    {
+      "title": "Ukraine:Unfriedliche Weihnachten in Kiew und Charkiw",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-russland-weihnachten-gebrochene-waffenruhe-li.3601558"
+    },
+    {
+      "title": "SZ PlusSicherheitspolitik:„Es ist noch zu wenig präsent, wie groß die Gefahr ist“",
+      "url": "https://www.sueddeutsche.de/politik/helga-schmid-interview-muenchner-sicherheitskonferenz-trump-putin-iran-li.3599469"
+    },
+    {
+      "title": "Nahost:Wie der Irak versucht, die Milizen im Land zu entwaffnen",
+      "teaser": "Der irakische Ministerpräsident Ali al-Saidi will das Gewaltmonopol durchsetzen und kampfbereite Gruppen unter Kontrolle bringen. Doch der Nachbar Iran arbeitet dagegen an.",
+      "url": "https://www.sueddeutsche.de/politik/irak-entwaffnung-milizen-iran-teheran-kataib-hisbollah-li.3602845",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/8b617248-78a0-4d2f-8a7f-4644d2e47ba6.jpg?rect=0,209,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Neuer Untersuchungsausschuss:Wie Israel die Wahrheit über den 7. Oktober erfahren will",
+      "teaser": "Israels neuer Ministerpräsident Gadi Eisenkot hat eine Kommission gebildet, die klären soll, wie das Massaker der Hamas im Herbst 2023 möglich war. Die Familien der Opfer haben lange darauf gewartet.",
+      "url": "https://www.sueddeutsche.de/politik/israel-hamas-7-oktober-2023-untersuchungsausschuss-gaza-li.3598068",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/655a1c58-665a-436c-a7ec-4702a20d2e5c.jpg?rect=0,209,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Roberta Metsola:„Wer, um Himmels willen, ist diese Frau von der winzigen Insel?“",
+      "teaser": "Roberta Metsola wird bald ihre dritte Amtszeit als Präsidentin des Europaparlaments antreten. Das hat vor ihr noch niemand geschafft. Begegnung mit einer Frau, die es noch weit bringen kann in der EU.",
+      "url": "https://www.sueddeutsche.de/politik/roberta-metsola-eu-parlament-praesidentin-portraet-li.3545394",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/5a78521a-e093-45b4-953c-88c6ff0ca493.jpg?rect=0,416,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Unicef-Jahresbilanz:203 Millionen Kinder benötigen 2027 Hilfe",
+      "teaser": "Hunger und Konflikte prägen laut Unicef das Leben von Millionen Kindern. Doch in manchen Bereichen sind große Fortschritte zu sehen.",
+      "url": "https://www.sueddeutsche.de/politik/hunger-ernaehrung-krise-un-vereinte-nationen-sudan-afghanistan-li.3602270",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/13f3424c-51d2-4111-bf40-4aa45b383c5a.jpg?rect=0,209,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Longevity:Er ist 90, er ist Bodybuilder, und das ist sein Geheimnis",
+      "teaser": "Toshisuke Kanazawa will zum zwanzigsten Mal Bodybuilding-Champion in Japan werden, mit neunzig Jahren. Ist das Größenwahn, der verwegene Traum von der Unsterblichkeit oder einfach nur: Vernunft?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/longevity-muskeln-toshisuke-kanazawa-japan-e438597/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/768d940e-d504-4e92-b15a-95193ef895d9.jpg?rect=154,0,3805,2140&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Großbritannien:Kinder ohne Instagram – ist das der richtige Weg?",
+      "teaser": "Das Gesetz ist rigoros: Vom 26. Mai 2027 an dürfen britische Kinder unter 16 Jahren keine Social-Media-Konten mehr haben. Die Befürworter des Verbots führen stichhaltige Argumente an – die Kritiker auch.",
+      "url": "https://www.sueddeutsche.de/politik/grossbritannien-social-media-verbot-kinder-li.3596869",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/2c2cdc47-e2fa-4f0a-82a8-e4ac6f9a6a8c.jpg?rect=0,208,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Das Politische Buch 2026:Die wichtigsten Bücher des Jahres",
+      "teaser": "Warnung vor dem Autoritären, Werben für die Demokratie: Die Top 20 des Ressorts „Das Politische Buch“ widmen sich den großen Themen Trump, AfD, Geostrategie – und der großen Frage, was sich aus Geschichte lernen lässt.",
+      "url": "https://www.sueddeutsche.de/politik/das-politische-buch-2026-demokratie-afd-ns-vergangenheit-li.3590429",
+      "image_url": "https://www.sueddeutsche.de/2026/12/10/a54937df-2019-41a9-a6dd-641907af859a.jpg?rect=0,0,3000,1687&width=1000&fm=jpeg&q=60"
+    },
+    {
+      "title": "Erschöpfung von jungen Frauen:Wo Mutterschaft hochpolitisch ist",
+      "teaser": "Für Frauen kann das Gefühl des Alleingelassenwerdens gravierende Folgen haben. Zwei aktuelle Bücher fordern: Nicht die Frauen müssen resilienter werden, sondern gesellschaftliche Strukturen müssen sich ändern.",
+      "url": "https://www.sueddeutsche.de/politik/muetter-erschoepfung-alleingelassen-diabate-dmello-li.3591094",
+      "image_url": "https://www.sueddeutsche.de/2024/05/02/f5c7620c-f1d3-478b-ab94-a55d35809249.jpeg?rect=0,70,1350,759&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "AfD-Verbotsverfahren:Hören die Politiker ihre eigenen Warnungen nicht?",
+      "teaser": "Ein aktueller Aufsatzband zeigt: Alle Argumente für ein AfD-Verbotsverfahren sind ausgetauscht. Und jetzt? Fehlt offenbar der Mut, sich zu entscheiden.",
+      "url": "https://www.sueddeutsche.de/politik/afd-verbotsverfahren-peter-unfried-sachsen-anhalt-bundesverfassungsgericht-rezension-li.3596525",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/1f9f1eeb-8f7f-4080-b191-7268aa02aec3.jpg?rect=0,163,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kampfschrift gegen Faschismus:Wenn die Nazis kommen, muss die Demokratie militant werden",
+      "teaser": "Staatsrechtler Karl Loewenstein schrieb seine Streitschrift über die wehrhafte Demokratie 1937 im Exil. Doch hilft seine luzide Betrachtung, die nun erstmals auf Deutsch verfügbar ist, auch bei der aktuellen AfD-Debatte?",
+      "url": "https://www.sueddeutsche.de/politik/karl-loewenstein-militante-demokratie-wehrhafte-demokratie-weimarer-republik-faschismus-li.3591926",
+      "image_url": "https://www.sueddeutsche.de/2026/12/07/258849e0-11df-4b63-a4b6-aab808da0ae7.jpg?rect=0,420,2832,1593&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Internationale Politik:Achtung, Männer mit Atomwaffen",
+      "teaser": "Ukraine, Nahost, Taiwan: Der britische Journalist Gideon Rachman versucht, die Gefahr eines dritten Weltkriegs zu bestimmen, und kommt dabei kaum über eine Bestandsaufnahme aktueller Konflikte hinaus.",
+      "url": "https://www.sueddeutsche.de/politik/gideo-rachman-krieg-rezension-li.3578842",
+      "image_url": "https://www.sueddeutsche.de/2026/12/07/d8f36a23-7c02-4686-b3d3-a5344b5f481f.jpg?rect=180,23,2672,1503&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Buch „Warnung an Deutschland“:Bevor es zu spät ist",
+      "teaser": "Wie sterben Demokratien? Wenn die Mitte nicht mehr für sie kämpft. Die Journalisten Marcus Bensmann und Can Dündar halten ein eindeutiges wie eindringliches Plädoyer: Alle verfügbaren Mittel sind erlaubt – auch Parteiverbote.",
+      "url": "https://www.sueddeutsche.de/politik/demokratie-afd-verbot-marcus-bensmann-can-duendar-warnung-an-deutschland-li.3566422"
+    },
+    {
+      "title": "Ukraine:Der unbedingte Wille zur Freiheit",
+      "teaser": "Der ukrainische Philosoph Wolodymyr Jermolenko erklärt in „Eine Kultur des Trotzdem“ den enormen Widerstandsgeist seiner Landsleute gegen Russlands Angriffskrieg und zeigt, wie Europa davon lernen kann.",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-wolodymyr-jermolenko-eine-kultur-des-trotzdem-russland-widerstand-li.3577818"
+    },
+    {
+      "title": "Familienforschung in Polen:Erzählen von hellen und dunklen Zeiten",
+      "teaser": "Andreas Kossert schreibt über seine Großmutter, die aus der Vielvölkerstadt Lodz stammt. Gelungen ist ihm nicht nur ein Buch über Polen und Deutsche, Naziterror und Vertreibung, sondern auch eine Mahnung gegen das Vergessen.",
+      "url": "https://www.sueddeutsche.de/politik/lodz-andreas-kossert-polen-zweiter-weltkrieg-vertreibung-elsas-welt-li.3586702"
+    },
+    {
+      "title": "Prestigebauten:Der Widerstand gegen Trumps korinthische Säulen nimmt zu",
+      "teaser": "Dem US-Präsidenten bleiben zwei Jahre, um sein Vermächtnis zu prägen – das sichtbare ist ihm besonders wichtig. Bald soll der Umbau des Kennedy Centers beginnen. Doch die Hauptstadt bekämpft Trumps Bauten – und der neue Kongress hat Fragen.",
+      "url": "https://www.sueddeutsche.de/politik/trump-washington-kennedy-center-prestigebauten-korinthische-saeulen-li.3601410",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/6e598a81-5c5d-43c4-bcaa-cb6c5a40fb6b.jpg?rect=0,28,832,624&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:Why Did Trump Strike Cuba Now?",
+      "teaser": "The stated rationale for the operation doesn’t make much sense.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/why-did-trump-strike-cuba-now-e446543/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/99839a9e-129f-49f4-b2ec-60ddadc141bc.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticNational Security:The Russia-Size Hole in Trump’s Cuba Strategy",
+      "teaser": "Donald Trump is painting Cuba as a dangerous proxy of foreign powers, including Russia—while avoiding countering the source of that danger.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/the-russia-size-hole-in-trump-s-cuba-strategy-e870863/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/babf8712-475e-4f5d-9358-e6dbd33d912e.jpg?rect=361,0,3277,2458&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+      "teaser": "The president’s actions illuminate a disturbing set of truths.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/trump-s-attack-on-cuba-proves-that-he-s-no-jack-kennedy-e111937/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/e979d512-5a75-43a6-a19c-d9f66716ced1.jpg?rect=20,0,2957,2218&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+      "teaser": "Prepare to supervise your own AI doppelgänger.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/workers-aren-t-ready-for-what-s-about-to-happen-to-their-jobs-e068595/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/e6586545-fd12-463b-9965-6f7b143a8ae2.jpg?rect=282,0,3434,2576&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "The AtlanticIdeas:The Island That Beckons to Cranks and Scientists Alike",
+      "teaser": "What I learned at the end of the world",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/the-island-that-beckons-to-cranks-and-scientists-alike-e162903/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/96e9bdd3-a1f1-47ec-9273-7c07dfe5450d.jpg?rect=0,0,3000,2250&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "LiveUSA:Chinesische Autos bis 2042 vom US-Markt verbannt",
+      "teaser": "Chinas Autobauer könnten sonst erhebliche Marktanteile gewinnen, argumentieren US-Politiker. Dies gefährde Arbeitsplätze und die nationale Sicherheit. Aus Peking kommt scharfe Kritik.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-autos-trump-li.3603183",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/8152ed13-3c8a-484e-8996-ae5e1073a261.jpg?rect=289,0,3423,2567&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ am Morgen:Nachrichten des Tages – die Übersicht für Eilige",
+      "teaser": "SZ am Morgen.",
+      "url": "https://www.sueddeutsche.de/politik/neujahrsansprache-des-kanzlers-leere-gasspeicher-kuba-bestreitet-dialog-mit-usa-li.3603180",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/857aaf2a-fb3a-4fd6-9e6e-562ad6d0eb2a.jpg?rect=223,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "AfD-Ministerpräsident:Siegmund bittet um eine „faire Chance“ und wirbt für mehr Kinder",
+      "teaser": "In seiner ersten Neujahrsansprache wiederholt der neue Ministerpräsident von Sachsen-Anhalt sein Mantra, er wolle Gräben zuschütten. Konkrete Ideen zur Lösung politischer Probleme kann er nicht vorweisen.",
+      "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-neujahrsansprache-sachsen-anhalt-afd-ministerpraesident-li.3602846",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/39fa5228-9d0e-49f6-a286-7ee17d3bd7a7.jpg?rect=223,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Neujahrsansprache:„Seien wir geduldig, wenn die Demokratie Zeit braucht“",
+      "teaser": "Der Kanzler bittet in seiner Neujahrsansprache um Vertrauen und einen zuversichtlichen Blick auf das eigene Land, trotz aller Krisen. Den Kurs seiner Regierung will er fortsetzen – in vielen kleinen Schritten.",
+      "url": "https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/9016d9e3-e8fd-4bb0-a009-42174987e2a7.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "LiveKrieg in der Ukraine:Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+      "teaser": "Rund um den Jahreswechsel war zwischen Moskau und Kiew eine Waffenruhe vereinbart worden. Allerdings gab es im Vorfeld heftige gegenseitige Angriffe mit Toten und Verletzten.",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-feuerpause-li.3597521",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/b000fa23-4974-4d11-b94f-c473a9407984.jpg?rect=226,0,3548,2661&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Linke in Berlin:Aktivisten besetzen seit einer Woche Eralps Wahlkreisbüro",
+      "teaser": "Seit einer Woche halten Sympathisanten der Hausbesetzer in der Rigaer Straße 94 das Wahlkreisbüro der Linke-Fraktionschefin besetzt. Bisher will Eralp die Polizei nicht einschalten.",
+      "url": "https://www.sueddeutsche.de/politik/elif-eralp-wahlkreisbuero-besetzt-rigaer-strasse-94-linke-berlin-li.3603146",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/cbd8d7d2-94df-41e1-9adc-92be6610b193.jpg?rect=1143,1307,1275,956&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "LiveKrieg in Nahost:Israelischer Angriff auf Bus nahe Tripoli – angebliche Waffenlieferung",
+      "teaser": "Eine israelische Drohne feuert im Norden Libanons zwei Raketen auf einen Bus, der Waffen für die Hisbollah transportiert haben soll.",
+      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-libanon-israel-drone-bus-waffenlieferung-hisbollah-li.3600447",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/9f15cfdc-dd53-4c56-bb44-2fdb57a22df5.jpg?rect=182,0,2908,2181&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ am Abend:News vom 30. Dezember 2026",
+      "teaser": "SZ am Abend.",
+      "url": "https://www.sueddeutsche.de/politik/news-ansturm-auf-tankstellen-suche-in-leverkusen-beendet-bundesregierung-kritisiert-us-angriff-auf-kuba-li.3603117",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/82589301-59dd-4806-ac2f-16896fb1c6a2.jpg?rect=186,0,2975,2231&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Rechtsextremismus:Was die AfD für 2027 plant. Mit Justus Bender",
+      "teaser": "Für die Rechtsextremen stehen jetzt Weichenstellungen bevor, meint der Journalist und Buchautor. Wo die AfD Chancen hat und was das für die CDU bedeutet.",
+      "url": "https://www.sueddeutsche.de/politik/afd-landtagswahlen-2027-cdu-podcast-li.3587346",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/40d3186d-05b1-4ea4-bd5a-d6820c667a47.jpg?rect=480,0,2880,2160&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Podcast „Auf den Punkt“:Israel: Wie Netanjahu die gewalttätigen Proteste anheizt",
+      "teaser": "In Israel setzen Massenproteste die neue Regierung unter Druck. Wer demonstriert da – und welche Rolle spielt Ex-Premier Netanjahu?",
+      "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-israel-demos-eisenkot-netanjahu-siedler-li.3602848",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/4d031366-ad93-4b81-89dc-aa57357f2531.png?rect=400,0,2400,1800&width=240&fm=png&q=60"
+    },
+    {
+      "title": "LiveBundespolitik:Wadephul besucht kommende Woche Israels neue Regierung",
+      "teaser": "Empfangen wird der Bundesaußenminister von seinem israelischen Amtskollegen Jair Lapid. Es ist sein erstes Treffen mit einem Vertreter der neuen israelischen Regierung unter Ministerpräsident Gadi Eisenkot.",
+      "url": "https://www.sueddeutsche.de/politik/bundesregierung-israel-wadephul-aussenminister-eisenkot-li.3600890",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/271f6766-3300-4d47-8e34-502aff262a53.jpg?rect=607,0,3209,2407&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Glosse:Das Streiflicht",
+      "teaser": "Bevor uns zum Jahreswechsel das Gewicht der Welt zu sehr drückt, sollten wir schauen, wie man in Nürtingen das Schwere leicht macht.",
+      "url": "https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3602863",
+      "image_url": "https://www.sueddeutsche.de/2026/11/20/0f88dc5a-6dc6-49f0-add7-63f11cff9556.png?rect=0,375,3000,2250&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Pflegereform:Mama, morgen nicht so fit sein bitte",
+      "teaser": "Seit klar ist, dass es bei den Pflegegraden ab 2027 strenger zugeht, werden die Medizinischen Dienste überrannt mit Anfragen. Unterwegs mit einem Gutachter, der oft nur eine Stunde hat, um zu entscheiden: Wer kriegt Hilfe und wer geht leer aus?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/pflegegrad-pflegestufe-pflegereform-medizinischer-dienst-e365298/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/96e25636-ba45-45f4-bb30-be366abff405.jpg?rect=107,0,2236,1677&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Aktuelles Lexikon:Was ist eine „Agententätigkeit zu Sabotagezwecken“?",
+      "teaser": "Zwei Letten sollen einen Brandanschlag im Schwarzwald vorbereitet haben – für Russland. Über einen besonderen und politisch heiklen Vorwurf.",
+      "url": "https://www.sueddeutsche.de/politik/agententaetigkeit-schwarzwald-russland-bundesanwaltschaft-li.3602910",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/305479f1-184c-4e73-a0ed-5aa0e77414fe.jpg?rect=225,0,3549,2662&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Raketenabwehr:Türkei: Russische „S-400“-Luftabwehrsysteme haben das Land verlassen",
+      "teaser": "Das Nato-Land Türkei hat das umstrittene russische Raketenabwehrsystem S-400 nach eigenen Angaben außer Landes gebracht. Die USA seien über den Schritt in einem entsprechenden Schreiben informiert worden, meldete die staatliche Nachrichtenagentur ...",
+      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
+    },
+    {
+      "title": "US-Angriff auf Kuba:UN-Sicherheitsrat tagt",
+      "teaser": "Im UN-Sicherheitsrat haben zahlreiche Länder den US-Angriff auf kubanische Militäranlagen verurteilt. „Es gibt und kann keine Rechtfertigung dafür geben“, sagte der russische UN-Botschafter Wassilij Nebensja bei einer auf Bitten Chinas und Russlands ...",
+      "url": "https://www.sueddeutsche.de/politik/us-angriff-auf-kuba-un-sicherheitsrat-tagt-li.3602949"
+    },
+    {
+      "title": "Grenzverfahren:Karlsruhe stärkt Rechtsschutz von Asylsuchenden",
+      "teaser": "Asylsuchende haben laut einer Entscheidung des Bundesverfassungsgerichts auch in den durch die europäische Asylreform eingeführten Grenzverfahren einen Anspruch auf effektiven Rechtsschutz. Das Gericht in Karlsruhe gab den Verfassungsbeschwerden von ...",
+      "url": "https://www.sueddeutsche.de/politik/grenzverfahren-karlsruhe-staerkt-rechtsschutz-von-asylsuchenden-li.3602929"
+    },
+    {
+      "title": "Terrorverdacht:Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden",
+      "teaser": "Die Behörde wirft den Verdächtigen vor, als Agenten einen Brandanschlag auf ein Unternehmen vorbereitet zu haben, das Bauteile für Drohnen herstellt. Als Drahtzieher vermuten die Ermittler Russland.",
+      "url": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/e00b74d7-7ef2-4158-a982-c1f34b23737b.jpg?rect=1006,246,2993,2245&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Klima:WWA-Bilanz 2026: Folgen des Klimawandels immer sichtbarer",
+      "teaser": "Die Folgen der Erderwärmung werden einem Bericht zufolge immer deutlicher, die 1,5-Grad-Schwelle ist gerissen. Ziel müsse nun eine rasche Senkung der CO₂-Emissionen sein.",
+      "url": "https://www.sueddeutsche.de/politik/wwa-bilanz-2026-folgen-klimawandel-li.3602841",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/33ae2d94-02a2-46b8-8eda-78d1664b2a53.jpg?rect=1002,664,2613,1960&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "USA:Rubio: Wollen keine Herrschaft über Kuba",
+      "teaser": "Das kubanische Volk habe es verdient, „selbst zu bestimmen, wer sie führt“, sagt der US-Außenminister. Im UN-Sicherheitsrat gibt es scharfe Kritik an den USA.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852"
+    },
+    {
+      "title": "SZ am Morgen:Nachrichten des Tages – die Übersicht für Eilige",
+      "teaser": "SZ am Morgen.",
+      "url": "https://www.sueddeutsche.de/politik/us-angriff-auf-kuba-hauseinsturz-in-leverkusen-vierschanzentournee-li.3602720",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/b872334d-1c85-43f8-bcd2-53e59b2c9292.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "LiveNewsblog zu KI:Unbekannte Hacker kopieren Softwarecode von zwei KI-Modellen von Google",
+      "teaser": "Es gebe keine Hinweise darauf, dass die Angreifer auf Nutzer- oder Trainingsdaten zugegriffen oder die Modelle manipuliert hätten. Betroffen gewesen seien die KI-Modelle „Gemini 4 Hydrogen“ und „Gemini 4 Carbon“.",
+      "url": "https://www.sueddeutsche.de/politik/newsblog-ki-google-hacker-sprachmodelle-li.3593860",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/f2d0f11c-fbaa-424d-bfaf-9468fc747db7.jpg?rect=577,325,2539,1904&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ am Abend:Nachrichten vom 29. Dezember 2026",
+      "teaser": "Was heute wichtig war.",
+      "url": "https://www.sueddeutsche.de/politik/news-kuba-usa-angriff-polen-drohne-russland-leverkusen-hauseinsturz-li.3602683",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/8cf7debd-5bbb-49f6-ba7a-36a14d291338.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Regierungsbildung in Spanien:Vox-Abgeordnete wollen geschlossen für Feijóo stimmen",
+      "teaser": "Mit Unterstützung der Rechtspopulisten von Vox steht der Wahl des Konservativen Alberto Núñez Feijóo zum neuen Ministerpräsidenten Spaniens nichts mehr im Wege. Vox-Chef Santiago Abascal kündigte an, dass alle 52 Abgeordneten seiner Fraktion für den ...",
+      "url": "https://www.sueddeutsche.de/politik/regierungsbildung-in-spanien-vox-abgeordnete-wollen-geschlossen-fuer-feijoo-stimmen-li.3602585"
+    },
+    {
+      "title": "Bürgerkrieg:Viele Tote bei Angriff auf Hafenstadt in Jemen",
+      "teaser": "Nach einem Luftangriff auf die jemenitische Hafenstadt Mokka ist die Zahl der Todesopfer nach Angaben der Huthi-Rebellen auf mindestens 28 gestiegen. Weitere zwölf Menschen seien verletzt worden, erklärte ein Sprecher der radikal-islamischen Miliz ...",
+      "url": "https://www.sueddeutsche.de/politik/buergerkrieg-viele-tote-bei-angriff-auf-hafenstadt-in-jemen-li.3602605"
+    },
+    {
+      "title": "Bundestag:SPD will geheime Kanzlerwahl abschaffen",
+      "teaser": "Aus der SPD-Fraktionsführung kommt ein Vorstoß, die Kanzlerwahl im Bundestag künftig nicht mehr geheim abzuhalten. „Die Bürgerinnen und Bürger haben ein Anrecht darauf zu erfahren, wie ihr örtlicher Abgeordneter bei wichtigen personellen ...",
+      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
+    },
+    {
+      "title": "Steinmeier-Nachfolge:BSW will Ex-General Kujat als Bundespräsidenten",
+      "teaser": "Das BSW nominiert den früheren Bundeswehrgeneral Harald Kujat für das Amt des Bundespräsidenten. Dies teilte Parteigründerin Sahra Wagenknecht mit. Die Kandidatur des 84-Jährigen hat allerdings geringe Chancen bei der Wahl Ende Januar: Das BSW ...",
+      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
+    },
+    {
+      "title": "Glosse:Das Streiflicht",
+      "teaser": "Trump schickt zum Jahreswechsel Raketen los. Dabei sind ältere Leute heute gar nicht mehr so wild auf Knallerei. Es sieht so aus, als müsste Silvester wieder einmal neu gedacht werden.",
+      "url": "https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3602429",
+      "image_url": "https://www.sueddeutsche.de/2026/11/20/0f88dc5a-6dc6-49f0-add7-63f11cff9556.png?rect=0,375,3000,2250&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Krieg im Sudan:UN warnen vor Eskalation der Kämpfe an Grenze zu Äthiopien",
+      "teaser": "Die Vereinten Nationen warnen vor einer weiteren Eskalation der Kämpfe an der Grenze zwischen dem Sudan und Äthiopien. Aus der sudanesischen Grenzregion Gedaref lägen Bericht über tote Zivilisten sowie die Flucht Tausender Menschen vor, teilte der ...",
+      "url": "https://www.sueddeutsche.de/politik/krieg-im-sudan-un-warnen-vor-eskalation-der-kaempfe-an-grenze-zu-aethiopien-li.3602549"
+    },
+    {
+      "title": "US-Angriffe:Nachrichten für Eilige: Was ist in den vergangenen 24 Stunden auf Kuba passiert?",
+      "teaser": "Bomben auf Havanna. Das US-Militär hat Kuba angegriffen – mit unklaren Folgen. Die wichtigsten Fragen und Antworten im Überblick.",
+      "url": "https://www.sueddeutsche.de/politik/kuba-us-angriffe-havanna-trump-faq-li.3602391",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/2965a0cf-2ae8-4387-ab59-0f58f32ce031.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Künstliche Intelligenz:Wie Unis besser mit KI umgehen könnten",
+      "teaser": "Vier Jahre nach dem Start von Chat-GPT sind deutsche Hochschulen immer noch überfordert: Wie viel KI dürfen Studierende nutzen? Welche Richtlinien braucht es für Prüfungen? Eine verlässliche Orientierung fehlt – aber es gibt Vorschläge.",
+      "url": "https://www.sueddeutsche.de/politik/ki-universitaeten-studium-pruefungen-hochschule-studierende-kuenstliche-intelligenz-vorschlaege-li.3594325",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/3f37f0dc-8ff4-4366-983c-8939b6df4e79.jpg?rect=133,0,3733,2800&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Rentenreform:Schweitzer bekennt sich zur Kapitalrente, kämpft aber weiter für Frühverrentungen",
+      "teaser": "Bundesarbeitsminister Alexander Schweitzer strebt die geplante Einführung der Kapitalrente weiterhin für Anfang 2028 an. „Mein Ziel ist, dass die Kapitalrente zum 1. Januar 2028 startet. Da müssen wir uns alle anstrengen“, sagte der SPD-Politiker am ...",
+      "url": "https://www.sueddeutsche.de/politik/rentenreform-schweitzer-bekennt-sich-zur-kapitalrente-kaempft-aber-weiter-fuer-fruehverrentungen-li.3602431"
+    },
+    {
+      "title": "SZ am Morgen:Nachrichten des Tages – die Übersicht für Eilige",
+      "teaser": "SZ am Morgen.",
+      "url": "https://www.sueddeutsche.de/politik/druck-auf-trump-waechst-unicef-ausblick-miersch-im-interview-li.3602334",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/2f5e8f06-a209-4991-87f4-df6ee45cdf40.jpg?rect=337,0,1375,1031&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Angriff auf Kuba:Kongress lädt Rubio nach Kuba-Angriff vor",
+      "teaser": "Auch Verteidigungsminister Hegseth soll unter Eid befragt werden. Anders als beim Iran-Krieg haben die Abgeordneten dieses Mal Druckmittel in der Hand.",
+      "url": "https://www.sueddeutsche.de/politik/kuba-angriff-usa-trump-kongress-rubio-hegseth-li.3602161",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/a7683afa-43ff-4d87-bbdb-77e0455753fa.jpg?rect=0,0,3555,2666&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kuba:„Wir brauchen nicht noch eine internationale Krise“: Reaktionen auf Trumps Militärschlag",
+      "teaser": "SPD und Grüne reagieren scharf auf Trumps Militärschlag in Kuba, die Union zeigt Verständnis. Iran verurteilt die Vorgehensweise des Weißen Hauses als „Gesetz des Dschungels“.",
+      "url": "https://www.sueddeutsche.de/politik/trump-kuba-militaerschlag-reaktionen-deutschland-frankreich-grossbritannien-china-russland-li.3602030",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/5562f102-04ca-4ba3-bade-9cee835f556d.jpg?rect=330,385,2117,1588&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Telefonat mit Präsident Stubb:Finnland: Putin räumt Eindringen russischer Rakete in Luftraum ein",
+      "teaser": "Putin habe sich bei Finnland für das Geschehene entschuldigt, erklärt der finnische Präsident Stubb nach einem Telefonat mit dem Kremlchef.",
+      "url": "https://www.sueddeutsche.de/politik/finnland-luftraum-rakete-russland-putin-stubb-ukraine-krieg-li.3599055",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/b48a641c-f77b-467a-83fc-37f21852bba8.jpg?rect=149,0,3833,2875&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ am Abend:News vom 28. Dezember 2026",
+      "teaser": "SZ am Abend.",
+      "url": "https://www.sueddeutsche.de/politik/news-us-angriff-auf-kuba-hauseinsturz-in-leverkusen-bauarbeiten-bei-der-bahn-li.3602235",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/0816b009-4cbf-444d-b81d-b694694e17eb.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Glosse:Das Streiflicht",
+      "teaser": "Das Porträt der Kanzlerin wird demnächst im Kanzleramt versteckt, und das Goethehaus in Weimar ist bereits geschlossen. Ausgerechnet jetzt müssen wir wieder das Warten lernen.",
+      "url": "https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3601675",
+      "image_url": "https://www.sueddeutsche.de/2026/11/20/0f88dc5a-6dc6-49f0-add7-63f11cff9556.png?rect=0,375,3000,2250&width=240&fm=png&q=60"
+    },
+    {
+      "title": "Attacke auf Militäranlagen:Die USA greifen Kuba an",
+      "teaser": "US-Präsident Donald Trump ordnet einen Militärschlag auf den Hafen von Havanna an. Ziel sei, das Programm für Angriffsdrohnen und Raketen zu zerschlagen, teilt er mit – und schickt weitere Drohungen hinterher.",
+      "url": "https://www.sueddeutsche.de/politik/usa-angriff-havanna-kuba-li.3601827",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/b110ed7a-7e60-48e8-96f7-9b1b4243e454.jpg?rect=634,20,3081,2311&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Podcast: „Auf den Punkt“:US-Militärschlag gegen Kuba: Eskalation mit Ankündigung",
+      "teaser": "Die Trump-Regierung hat militärische Ziele auf Kuba angegriffen. Steckt dahinter mehr als eine Demonstration von Stärke?",
+      "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-kuba-usa-angriff-trump-li.3601845",
+      "image_url": "https://www.sueddeutsche.de/2025/03/12/4d031366-ad93-4b81-89dc-aa57357f2531.png?rect=400,0,2400,1800&width=240&fm=png&q=60"
+    },
+    {
+      "title": "SPD-Generalsekretär Tim Klüssendorf:Und erneut gerät er in einen kleinen Shitstorm",
+      "teaser": "„Wieder mehr über Friedensperspektiven diskutieren“? Eine Aussage des Parteimanagers triggert etliche im Land. Ohnehin muss er gerade zeigen, dass er die Fußstapfen ausfüllen kann, die seine Vorgänger hinterließen.",
+      "url": "https://www.sueddeutsche.de/politik/tim-kluessendorf-spd-friedensperspektiven-ukraine-shitstorm-li.3601840",
+      "image_url": "https://www.sueddeutsche.de/2026/12/01/65784201-8821-4a9c-bd3a-69f2dcecd5c7.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Besuch in Moskau:Fico erneut zu Gesprächen bei Putin",
+      "teaser": "Der slowakische Ministerpräsident Robert Fico ist erneut zu einem Treffen mit dem russischen Präsidenten Wladimir Putin nach Moskau gereist. Zu Beginn der Gespräche im Kreml erklärte Putin, beide Seiten wollten sich über den Konflikt in der Ukraine ...",
+      "url": "https://www.sueddeutsche.de/politik/besuch-in-moskau-fico-erneut-zu-gespraechen-bei-putin-li.3602179"
+    },
+    {
+      "title": "Kuba:„Vaterland oder Tod. Wir werden siegen!“",
+      "teaser": "Am Morgen nach dem US-Angriff gibt sich Kubas Präsident Miguel Díaz-Canel kämpferisch. Doch schnell wird klar, dass sein Regime den US-Streitkräften wenig entgegenzusetzen hat.",
+      "url": "https://www.sueddeutsche.de/politik/kuba-praesident-diaz-canel-reaktion-us-angriff-li.3602038",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/086d7e01-8822-4587-a92d-b48c7755e218.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Reformen:Ko-Chef der Rentenkommission warnt vor „historischem Versagen“",
+      "teaser": "Der Ko-Vorsitzende der Alterssicherungskommission, Frank-Jürgen Weise, ist empört über die Verzögerungen bei der Rentenreform. „Der politische Wettstreit um die besten Ideen ist richtig und notwendig“, sagte er der Bild-Zeitung. „Aber Politik muss ...",
+      "url": "https://www.sueddeutsche.de/politik/reformen-ko-chef-der-rentenkommission-warnt-vor-historischem-versagen-li.3602141"
+    }
+  ]
+}

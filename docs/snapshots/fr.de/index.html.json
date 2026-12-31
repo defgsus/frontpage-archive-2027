@@ -1,0 +1,672 @@
+{
+  "timestamp": "2026-12-31T11:58:39+00:00",
+  "url": "https://www.fr.de/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://case.balancedradish.pro/x4cz/Kss-5p8/dz48r/ssx4/YKa3Z_Qv3-71479f1e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/LazyLoad.astro_astro_type_script_index_0_lang.0YWHOdLq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.module.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cl.k5a.io/614855c8e16cdd72901684f2.nomodule.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
+      "id": "idBrazeSetup",
+      "text": null
+    },
+    {
+      "type": "text/plain",
+      "src": "https://static.cleverpush.com/channel/loader/4Dc5cYweSTjQ74PY5.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Die Politik muss 2027 wieder träumen lernen",
+      "url": "https://www.fr.de/meinung/kommentare/die-politik-muss-2027-wieder-traeumen-lernen-der-fr-leitartikel-zu-silvester-94659381.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-mahnwache-nach-angriff-am-rande-des-csd-in-berlin-4y5scihtuxf9hdf89cmrz1s.webp",
+      "image_title": "Frankfurt - Mahnwache nach Angriff am Rande des CSD in Berlin"
+    },
+    {
+      "title": "„Kein Lebensbeweis“: Kubas Oppositionspolitiker Cuesta Morúa spurlos verschwunden",
+      "url": "https://www.fr.de/politik/cuesta-morua-vermisst-opposition-nach-us-schlag-unter-druck-zr-94660243.html",
+      "image_url": "https://www.fr.de/asset/fahrzeuge-fahren-nach-den-gemeldeten-us-angriffen-am-fruehen-28-dezember-2026-auf-einer-strasse-im-hafen-von-havanna-vz2kxp1ajjn0mgi4d64032g.webp",
+      "image_title": "Fahrzeuge fahren nach den gemeldeten US-Angriffen am frühen 28. Dezember 2026 auf einer Straße im Hafen von Havanna."
+    },
+    {
+      "title": "Kult-Kater Larry in Downing Street: Warum er für Premier Burnham zur Gefahr wird",
+      "url": "https://www.fr.de/politik/downing-street-kater-larry-wird-fuer-premier-burnham-zur-pr-gefahr-94660323.html",
+      "image_url": "https://www.fr.de/asset/der-kater-wurde-einst-von-ex-premier-david-cameron-aus-einem-tierheim-in-die-downing-street-geholt-archivfoto-eraics0d6wxzq5ao5e0dpb6.webp",
+      "image_title": "Der Kater wurde einst von Ex-Premier David Cameron aus einem Tierheim in die Downing Street geholt. (Archivfoto)"
+    },
+    {
+      "title": "„Lassen wir nicht zu, dass die Spaltung unser Land prägt“: Merz‘ Appell zum Jahreswechsel an das Land",
+      "url": "https://www.fr.de/politik/merz-wirbt-in-neujahrsansprache-fuer-politik-der-mitte-zr-94660186.html",
+      "image_url": "https://www.fr.de/asset/bundeskanzler-friedrich-merz-cdu-steht-in-der-skylobby-des-bundeskanzleramtes-nach-der-aufzeichnung-der-neujahrsansprache-vor-den-flaggen-der-30zjolmxvavovng4k1rfpcs.webp",
+      "image_title": "Bundeskanzler Friedrich Merz (CDU) steht in der Skylobby des Bundeskanzleramtes nach der Aufzeichnung der Neujahrsansprache vor den Flaggen der Bundesrepublik Deutschland und der EU."
+    },
+    {
+      "title": "Gehirngerechter leben: Neurologen empfehlen fünf Gewohnheiten, die den Kopf entlasten",
+      "url": "https://www.fr.de/wissen/gehirngerechter-leben-neurologen-empfehlen-fuenf-gewohnheiten-die-den-kopf-entlasten-zr-94660484.html"
+    },
+    {
+      "title": "Tödlicher Schuss auf Kind in Ungarn: Rassistischer Angriff weckt Erinnerungen an Terror gegen Roma",
+      "url": "https://www.fr.de/politik/schuss-auf-roma-maedchen-rassistische-tat-in-ungarn-zr-94660468.html"
+    },
+    {
+      "title": "Verkehr in Hessen aktuell: Vollsperrung auf A49 nach Unfall – Stau auf A7 und Unfall auf A66",
+      "url": "https://www.fr.de/hessen/verkehr-hessen-aktuell-vollsperrung-auf-a49-stau-auf-a7-94648662.html"
+    },
+    {
+      "title": "Trumps „tödliche Bedrohung“ im Daten-Check: 49.000 Soldaten gegen 1,3 Millionen",
+      "url": "https://www.fr.de/politik/trump-warnt-vor-kubas-toedlicher-bedrohung-so-sieht-die-realitaet-aus-94660407.html"
+    },
+    {
+      "title": "Silvesternacht: Innenminister Poseck stockt Polizei auf – Schwerpunkt Frankfurt",
+      "url": "https://www.fr.de/frankfurt/silvester-in-hessen-poseck-stockt-polizei-in-frankfurt-auf-zr-94660343.html"
+    },
+    {
+      "title": "Jahreswechsel 2026/2027: Putin hält heute seine traditionelle Neujahrsansprache",
+      "url": "https://www.fr.de/politik/putin-haelt-heute-seine-traditionelle-neujahrsansprache-zr-94660395.html"
+    },
+    {
+      "title": "Lichtblick für zwei Frauen aus Somalia",
+      "teaser": "Das Bundesverfassungsgericht rügt das Bamf zurecht für das Wegwischen der Asylanträge zweier somalischer Frauen. Der Kommentar.",
+      "url": "https://www.fr.de/meinung/kommentare/bverfg-stoppt-abschiebung-somalierinnen-mit-genitalverstuemmelung-duerfen-bleiben-94659950.html",
+      "image_url": "https://www.fr.de/asset/somalische-gefluechtete-in-einem-camp-in-mogadischu-yo667ciuorsgiy6nf3v7dbj.webp",
+      "image_title": "Somalische Geflüchtete in einem Camp in Mogadischu."
+    },
+    {
+      "title": "KI knackt 2027 alle Passwörter – und niemanden wird es scheren",
+      "teaser": "Und auch unser Kolumnist freut sich schon, dank KI im neuen Jahr als offenes Buch dazuliegen.",
+      "url": "https://www.fr.de/meinung/kolumnen/ki-knackt-2027-alle-passwoerter-und-niemanden-wird-es-scheren-94659452.html",
+      "image_url": "https://www.fr.de/asset/haussperlinge-auf-staketenzaun-nabu-erlebniszentrum-kranichwelten-altenpleen-guenz-landkreis-vorpommern-ruegen-yo667ciu72tgiy6nf3v7dbj.webp",
+      "image_title": "Haussperlinge auf Staketenzaun, NABU-Erlebniszentrum-Kranichwelten, Altenpleen-Günz, Landkreis Vorpommern-Rügen"
+    },
+    {
+      "title": "Enshittification auf der Schiene: Deutschlandticket wird teurer – die Bahn trotzdem nicht pünktlicher",
+      "teaser": "Das Deutschlandticket verteuert sich bis 2027 auf 66,80 Euro. Gleichzeitig meldet die Bundesnetzagentur einen neuen Tiefstand bei der Pünktlichkeit. Der Kommentar von Nils Thomas Hinsberger.",
+      "url": "https://www.fr.de/meinung/kommentare/deutschlandticket-kostet-2027-fast-67-euro-die-bahn-wird-trotzdem-nicht-puenktlicher-94659317.html",
+      "image_url": "https://www.fr.de/asset/das-ticket-auf-dem-display-eines-smartphones-fotomontage-themenfoto-vom-25-03-2023-das-deutschlandticket-gibt-es-seit-dem-mai-2023-es-kostete-anfangs-lfchk75dnbl4futxcxgx8cu.webp",
+      "image_title": "Das D-Ticket auf dem Display eines Smartphones (Fotomontage). Das Deutschlandticket gibt es seit dem 1. Mai 2023."
+    },
+    {
+      "title": "Schweres Busunglück im Osten der Türkei: Mindestens 23 Tote – viele Verletzte",
+      "teaser": "Im Osten der Türkei ist ein Reisebus verunglückt und 50 Meter in die Tiefe gestürzt. Mindestens 23 Menschen starben, 25 wurden verletzt.",
+      "url": "https://www.fr.de/panorama/busunglueck-in-der-tuerkei-23-tote-bei-sturz-von-eisglatter-strasse-zr-94660238.html",
+      "image_url": "https://www.fr.de/asset/ein-tuerkischer-krankenwagen-im-einsatz-symbolbild-neie8mb2uunjy3flizhtjqu.webp",
+      "image_title": "Ein türkischer Krankenwagen im Einsatz (Symbolbild)."
+    },
+    {
+      "title": "Putin schickt Neujahrsgrüße: Trump, Xi, Schröder und nur ein aktiver EU-Politiker auf der Liste",
+      "teaser": "Kurz vor Neujahr hat Russland eine Liste mit Namen veröffentlicht, an die Wladimir Putin Neujahrsgrüße schickt. Die Liste zeigt, wen er für wichtig oder befreundet hält.",
+      "url": "https://www.fr.de/politik/putin-schickt-neujahrsgruesse-an-politiker-nur-ein-eu-mann-auf-liste-zr-94660209.html",
+      "image_url": "https://www.fr.de/asset/auf-diesem-von-der-staatlichen-russischen-agentur-sputnik-via-ap-veroeffentlichten-foto-nimmt-der-russische-praesident-wladimir-putin-im-kreml-in-tqf7nf361epoljcuo2rogcu.webp",
+      "image_title": "Auf diesem von der staatlichen russischen Agentur Sputnik via AP veröffentlichten Foto nimmt der russische Präsident Wladimir Putin im Kreml in Moskau an einem Treffen mit dem Vorsitzenden der russischen Staatsduma, Wolodin, teil."
+    },
+    {
+      "title": "12 Geschichten aus dem September 2026 – das hat Sie bewegt",
+      "teaser": "Der September 2026 brachte in Hessen bemerkenswerte Ereignisse, juristische Auseinandersetzungen und größere Polizeieinsätze. Ein Rückblick auf zwölf Geschichten.",
+      "url": "https://www.fr.de/hessen/monatsrueckblick-hessen-12-geschichten-im-september-2026-zr-94660308.html",
+      "image_url": "https://www.fr.de/asset/die-meistgelesenen-texte-in-hessen-aus-dem-september-miyfxo4unce1vdakw4ai9us.webp",
+      "image_title": "Die meistgelesenen Texte in Hessen aus dem September."
+    },
+    {
+      "title": "Trump prüft neue US-Militärschläge gegen Iran: Straße von Hormus und Atomanlagen im Fokus",
+      "teaser": "US-Präsident Donald Trump berät in Mar-a-Lago über neue Militärschläge gegen den Iran. Im Fokus stehen Atomanlagen und die Lage in der Straße von Hormus.",
+      "url": "https://www.fr.de/politik/trump-erwaegt-neue-us-militaerschlaege-gegen-den-iran-zr-94660207.html",
+      "image_url": "https://www.fr.de/asset/donald-trump-in-seinem-anwesen-mar-lago-in-palm-beach-florida-symbolbild-r9gua41js5v93jgdc5vzk67.webp",
+      "image_title": "Donald Trump in seinem Anwesen Mar-a-Lago in Palm Beach, Florida (Symbolbild)."
+    },
+    {
+      "title": "BA-Chefin Nahles warnt vor Stellenabbau: Rund drei Millionen Arbeitslose 2027 erwartet",
+      "teaser": "Die Chefin der Bundesagentur für Arbeit sieht keine schnelle Besserung am Arbeitsmarkt. Der Stellenabbau in der Industrie setzt sich nach BA-Angaben auch 2027 fort.",
+      "url": "https://www.fr.de/wirtschaft/arbeitsmarkt-2027-nahles-warnt-vor-drei-millionen-arbeitslosen-zr-94660237.html",
+      "image_url": "https://www.fr.de/asset/ba-vorstandsvorsitzende-andrea-nahles-aeussert-sich-zur-lage-und-entwicklung-auf-dem-deutschen-arbeitsmarkt-8p0zeryriih5r4os4si17rb.webp",
+      "image_title": "BA-Vorstandsvorsitzende Andrea Nahles äußert sich zur Lage und Entwicklung auf dem deutschen Arbeitsmarkt."
+    },
+    {
+      "title": "Luxus oder Notwendigkeit? Verstappen und sein 50-Millionen-Euro-Jet",
+      "teaser": "Der Red-Bull-Fahrer besitzt eine Dassault Falcon 8X, die Berichten zufolge rund 50 Millionen Euro gekostet haben soll. Über Geld redet Max Verstappen ungern, über den Nutzen seines Flugzeugs dafür umso deutlicher: Es verschaffe ihm Zeit.",
+      "url": "https://www.fr.de/sport/sport-mix/max-verstappen-privatjet-jet-soll-50-millionen-euro-kosten-94660369.html",
+      "image_url": "https://www.fr.de/asset/max-verstappen-fliegt-am-liebsten-privat-56ug6p6sdceb5ez95p3rc71.webp",
+      "image_title": "Max Verstappen fliegt am liebsten privat."
+    },
+    {
+      "title": "Luke Littler im Viertelfinale der Darts-WM: Hier sehen Sie das Match live im TV und Stream",
+      "teaser": "Luke Littler greift bei der Darts-WM nach dem Halbfinale und trifft im Viertelfinale auf Rob Cross. Hier sehen Sie das Match live im Free-TV und Stream.",
+      "url": "https://www.fr.de/sport/sport-mix/darts-wm-luke-littler-gegen-rob-cross-live-im-tv-stream-94660353.html",
+      "image_url": "https://www.fr.de/asset/luke-littler-jubelt-bei-der-darts-wm-2027-yo667ciu3uegiy6nf3v7dbj.webp",
+      "image_title": "Luke Littler jubelt bei der Darts-WM 2027."
+    },
+    {
+      "title": "Woltemade haderte lange mit WM-Fehlschuss",
+      "teaser": "Nick Woltemade verschoss beim WM-Aus gegen Paraguay. Jetzt spricht der DFB-Stürmer über seine Entscheidung und erklärt, ob er es genauso wieder machen würde.",
+      "url": "https://www.fr.de/sport/fussball/nick-woltemade-ueber-wm-fehlschuss-wuerde-wieder-zum-elfmeter-antreten-94660224.html",
+      "image_url": "https://www.fr.de/asset/nick-woltemade-im-fokus-bei-juventus-turin-iaortokv337oczrx5rbdbcb.webp",
+      "image_title": "Nick Woltemade im Fokus bei Juventus Turin"
+    },
+    {
+      "title": "„Trump lügt uns wieder einmal dreist ins Gesicht“: Das ist der wahre Grund hinter dem Kuba-Angriff",
+      "teaser": "Trump führt die USA immer mehr wie eine Diktatur, kommentiert Sandra Navidi. Im Angriff auf Kuba sieht sie andere Motive als vom US-Präsidenten behauptet.",
+      "url": "https://www.fr.de/politik/der-wahre-grund-hinter-dem-kuba-angriff-trump-luegt-wieder-einmal-dreist-zr-94660066.html",
+      "image_url": "https://www.fr.de/asset/donald-trump-angriff-auf-kuba-sandra-navidi-cd9420m0u24dwcy56m4h1vu.webp",
+      "image_title": "Donald Trump Angriff auf Kuba Sandra Navidi"
+    },
+    {
+      "title": "„Hobby-Maxxing“: Bedenklicher Trend verändert den Alltag junger Menschen",
+      "teaser": "Aus guten Neujahrsvorsätzen kann Leistungsdruck entstehen. Die Gen Z treibt es mit „Hobby-Maxxing“ weiter und will die eigene Freizeit optimieren.",
+      "url": "https://www.fr.de/panorama/hobby-maxxing-bedenklicher-trend-veraendert-den-alltag-junger-menschen-zr-94658525.html",
+      "image_url": "https://www.fr.de/asset/eine-junge-frau-liest-ein-buch-vz2kxp1a58m0mgi4qx4s92g.webp",
+      "image_title": "Eine junge Frau liest ein Buch"
+    },
+    {
+      "title": "Trumps Angriff auf Kuba macht Taiwan Angst: Schlägt Xi als Nächster zu?",
+      "teaser": "Zwei Großmächte, zwei unliebsame Inseln vor der Küste: Warum Trumps Angriff auf Kuba die Gefahr für Taiwan erhöht.",
+      "url": "https://www.fr.de/politik/trumps-angriff-auf-kuba-macht-taiwan-angst-schlaegt-xi-als-naechster-zu-zr-94657615.html",
+      "image_url": "https://www.fr.de/asset/trump-und-xi-beim-g20-gipfel-in-miami-vz2kxp1an1w0mgi4qx4s92g.webp",
+      "image_title": "Trump und Xi beim G20-Gipfel in Miami"
+    },
+    {
+      "title": "Silvester 2026/27: Polizei-Großeinsatz steht bevor – Streit um Böller und Gen Z",
+      "teaser": "Wie verläuft Silvester 2026/27 in deutschen Städten? Sicherheitskräfte bereiten sich auf Großeinsätze vor. Alle Entwicklungen der Neujahrsnacht im Ticker.",
+      "url": "https://www.fr.de/panorama/silvester-2026-27-polizei-einsatz-boellerverbot-und-gen-94659498.html",
+      "image_url": "https://www.fr.de/asset/silvesterfeuerwerk-explodiert-waehrend-der-silvesternacht-in-neukoelln-vor-einem-polizeiauto-symbolbild-8p0zeryr1jm5r4os4si17rb.webp",
+      "image_title": "Silvesterfeuerwerk explodiert während der Silvesternacht in Neukölln vor einem Polizeiauto. (Symbolbild)"
+    },
+    {
+      "title": "Stromsteuer sinkt für alle: So viel sparen Haushalte in Hessen jetzt – Mainova reagiert",
+      "teaser": "Die Stromsteuer sinkt auf das EU-Mindestmaß. Private Haushalte und Betriebe in Hessen sparen Cent pro Kilowattstunde. Was das für Frankfurt und Rhein-Main bedeutet.",
+      "url": "https://www.fr.de/verbraucher/stromsteuer-sinkt-was-haushalte-in-hessen-und-frankfurt-sparen-94660393.html",
+      "image_url": "https://www.fr.de/asset/ein-stromzaehler-in-einem-wohnhaus-4y5scihtux69hdf8pkm4l1s.webp",
+      "image_title": "Ein Stromzähler in einem Wohnhaus"
+    },
+    {
+      "title": "Loaded Nachos: Der perfekte knusprige Party-Snack für den Silvesterabend",
+      "teaser": "Unser Rezept des Tages vom 31. Dezember sind Loaded Nachos mit Hackfleisch, Bohnen und cremigem Käse.",
+      "url": "https://www.fr.de/ratgeber/einfach-tasty/loaded-nachos-rezept-knuspriger-party-snack-mit-hackfleisch-zr-94650363.html",
+      "image_url": "https://www.fr.de/asset/nachos-mit-hackfleisch-bohnen-und-cremigem-kaese-ueberbacken-miyfxo4uwm61vdakw4ai9us.webp",
+      "image_title": "Nachos mit Hackfleisch, Bohnen und cremigem Käse überbacken."
+    },
+    {
+      "title": "USA greifen in Kuba auch nach Rohstoffschatz – Trump-Vertrauter im Mittelpunkt",
+      "teaser": "Nach dem US-Angriff auf Kuba geht die Aktie einer kanadischen Bergbaufirma durch die Decke. Ein Trump-Freund könnte die Kontrolle über wichtige Rohstoffe bekommen.",
+      "url": "https://www.fr.de/wirtschaft/usa-kuba-auch-nach-rohstoffschatz-trump-vertrauter-im-mittelpunkt-kobalt-94657785.html",
+      "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-kommt-im-mar-lago-club-zu-einer-pressekonferenz-ueber-die-us-militaerschlaege-in-kuba-skqk8bobw61qk8p6bx725xw.webp",
+      "image_title": "US-Präsident Donald Trump kommt im Mar-a-Lago-Club zu einer Pressekonferenz über die US-Militärschläge in Kuba."
+    },
+    {
+      "title": "Kurz vor EU-Deadline: Russland schickt LNG-Tanker auf riskante Arktis-Route",
+      "teaser": "Kurz vor dem EU-Importverbot für russisches Flüssigerdgas geht Moskau mit einem Spezialtanker im arktischen Wintereis ein hohes Risiko ein. Wie sich der Gashandel verschiebt.",
+      "url": "https://www.fr.de/wirtschaft/russland-schickt-lng-tanker-durch-arktisches-wintereis-zr-94659575.html",
+      "image_url": "https://www.fr.de/asset/ein-fluessiggastanker-im-hafen-von-sabetta-auf-der-jamal-halbinsel-im-norden-russlands-tqf7nf361dgoljcuo2rogcu.webp",
+      "image_title": "Ein Flüssiggastanker im Hafen von Sabetta auf der Jamal-Halbinsel im Norden Russlands."
+    },
+    {
+      "title": "Russlands Wirtschaft vor dem Kollaps? Ökonom prognostiziert „Auspressen, bis nichts mehr da ist“",
+      "teaser": "Russlands Wirtschaft wankt. Doch fallen wird sie wohl vorerst nicht. Das bestätigt nun auch ein russischer Ökonom. Dennoch zeigt er auf eine andauernde Abwärtsspirale.",
+      "url": "https://www.fr.de/wirtschaft/russland-wirtschaft-kollaps-auspressen-bis-nichts-mehr-da-ist-zr-94658505.html",
+      "image_url": "https://www.fr.de/asset/der-russische-praesident-wladimir-putin-trifft-im-shenzhen-international-communication-centre-zum-33-apec-gipfeltreffen-der-wirtschaftsfuehrer-und-zum-miyfxo4uqnc1vdakw4ai9us.webp",
+      "image_title": "Der russische Präsident Wladimir Putin trifft im Shenzhen International Communication Centre zum 33. Apec-Gipfeltreffen der Wirtschaftsführer und zum Begrüßungsbankett ein."
+    },
+    {
+      "title": "Diese Krankenkassen werden 2027 günstiger",
+      "teaser": "Endlich gibt’s mal gute Nachrichten bei der gesetzlichen Krankenversicherung (GKV): Nach den Erhöhungswellen der letzten Jahre wollen viele Kassen ihre Zusatzbeiträge 2027 stabil halten. Einige wollen sogar senken und nur wenige erhöhen, zeigt Ihnen eine aktuelle Finanztip-Recherche:",
+      "url": "https://www.fr.de/wirtschaft/diese-krankenkassen-werden-2027-guenstiger-wo-sie-sparen-koennen-zr-94660402.html",
+      "image_url": "https://www.fr.de/asset/zu-sehen-ist-eine-gesundheitskarte-und-geldsymbole-cd9420m0serdwcy56m4h1vu.webp",
+      "image_title": "Zu sehen ist eine Gesundheitskarte und Geldsymbole."
+    },
+    {
+      "title": "Altersvorsorge, Börse, Inflation: Was 2027 wichtig wird",
+      "teaser": "2026 war ein spannendes, aber auch stressiges Jahr für Ihre Finanzen:",
+      "url": "https://www.fr.de/wirtschaft/altersvorsorge-boerse-inflation-was-2027-wichtig-wird-zr-94660397.html",
+      "image_url": "https://www.fr.de/asset/zu-sehen-ist-ein-geldbeutel-beim-bleigiessen-w7edabe2mk1r0bf3t6dbl1z.webp",
+      "image_title": "Zu sehen ist ein Geldbeutel beim Bleigießen."
+    },
+    {
+      "title": "Russland blickt auf 2027: Jetzt geht die Zuversicht verloren",
+      "teaser": "Viele Menschen in Russland hoffen auf 2027, für die Wirtschaft überwiegt die Skepsis.",
+      "url": "https://www.fr.de/politik/russland-blickt-auf-2027-jetzt-geht-die-zuversicht-verloren-zr-94660334.html",
+      "image_url": "https://www.fr.de/asset/russland-blickt-auf-2027-jetzt-geht-die-zuversicht-verloren-30zjolmxyxeovng4lera3cs.webp",
+      "image_title": "Russland blickt auf 2027: Jetzt geht die Zuversicht verloren"
+    },
+    {
+      "title": "Traditions-Feuerwerkerei in Frankfurt schließt kurz vor ihrem 100. Geburtstag",
+      "teaser": "Peter Balzer verkauft in diesen Tagen in Frankfurt zum letzten Mal Silvesterfeuerwerk. Der Tod seiner Mutter machte den geplanten Weiterbetrieb zunichte.",
+      "url": "https://www.fr.de/frankfurt/traditions-feuerwerkerei-in-frankfurt-schliesst-kurz-vor-ihrem-100-geburtstag-94658687.html",
+      "image_url": "https://www.fr.de/asset/von-klassischen-raketen-bis-zur-professional-powerbox-peter-balzer-praesentiert-die-bandbreite-seines-sortiments-die-powerbox-rechts-bietet-mit-125-neie8mb2sbejy3flizhtjqu.webp",
+      "image_title": "Von klassischen Raketen bis zur „Professional Powerbox“: Peter Balzer präsentiert die Bandbreite seines Sortiments. Die Powerbox (rechts) bietet mit 125 Schuss in 90 Sekunden in 40 Metern Höhe ein imposantes Himmelsspektakel."
+    },
+    {
+      "title": "Plaßmanns Welt: Die täglichen Karikaturen aus der Feder des FR-Zeichners Thomas Plaßmann",
+      "url": "https://www.fr.de/meinung/karikaturen-von-thomas-plassmann-jeden-tag-neu-in-der-frankfurter-rundschau-90188918.html",
+      "image_url": "https://www.fr.de/asset/karikaturen-von-thomas-plassmann-jeden-tag-neu-in-der-frankfurter-rundschau-w7edabe2bhdr0bf3t6dbl1z.webp",
+      "image_title": "Karikaturen von Thomas Plaßmann, jeden Tag neu in der Frankfurter Rundschau."
+    },
+    {
+      "title": "Gefahren durch Feuerwerk an Silvester: Warum selbst Zuschauen böse enden kann",
+      "teaser": "An Silvester das Feuerwerk anschauen, darauf freuen sich viele. Doch auch Zuschauer sollten die Gefahren nicht unterschätzen, sonst riskieren sie schwere Verletzungen.",
+      "url": "https://www.fr.de/wissen/gefahren-durch-feuerwerk-an-silvester-warum-selbst-zuschauen-boese-enden-kann-zr-94656123.html",
+      "image_url": "https://www.fr.de/asset/blick-auf-das-silvesterfeuerwerk-ueber-salzburg-0bs7d2c0ohtjkbec1mgxebh.webp",
+      "image_title": "Blick auf das Silvesterfeuerwerk über Salzburg"
+    },
+    {
+      "title": "Sonnenfinsternis, Planeten-Show und Sternschnuppen: Die großen Himmelsereignisse 2027",
+      "teaser": "Das Himmelsjahr 2027 verspricht spektakuläre kosmische Schauspiele – von einer seltenen Sonnenfinsternis bis zur strahlenden Morgenshow der Planeten.",
+      "url": "https://www.fr.de/wissen/sonnenfinsternis-planeten-show-und-sternschnuppen-die-grossen-himmelsereignisse-2027-zr-94660127.html",
+      "image_url": "https://www.fr.de/asset/den-blick-zu-den-sternen-gerichtet-das-jahr-2027-haelt-spektakulaere-himmelsereignisse-bereit-iaortokv3f1oczkx5rbdbcb.webp",
+      "image_title": "Den Blick zu den Sternen gerichtet: Das Jahr 2027 hält spektakuläre Himmelsereignisse bereit."
+    },
+    {
+      "title": "Menschen sind „Schwachköpfe“: Wirbel um Aussagen von Meta-KI-Chef",
+      "teaser": "Durchgesickerte Tonaufnahmen aus dem Silicon Valley sorgen für Aufmerksamkeit: Darin skizziert Metas KI-Chef Alexandr Wang eine von KI geprägte Zukunft.",
+      "url": "https://www.fr.de/wissen/meta-ki-chef-sorgt-mit-aussagen-fuer-wirbel-menschen-sind-schwachkoepfe-umverteilung-wie-in-norwegen-zr-94660034.html",
+      "image_url": "https://www.fr.de/asset/sorgt-mit-aussagen-ueber-kuenstliche-intelligenz-fuer-wirbel-alexandr-wang-2tll38d7155w8vs6zs7xgjk.webp",
+      "image_title": "Sorgt mit Aussagen über Künstliche Intelligenz für Wirbel: Alexandr Wang."
+    },
+    {
+      "title": "Wetter wird extrem, Katastrophen macht der Mensch: Forschende ziehen bittere Klimabilanz für 2026",
+      "teaser": "Hitzerekorde, Waldbrände und Überschwemmungen prägten 2026. Klimaforschende warnen vor einer Entwicklung, die auch Deutschland betrifft.",
+      "url": "https://www.fr.de/panorama/extremwetter-2026-forscher-ziehen-bittere-klimabilanz-zr-94659483.html",
+      "image_url": "https://www.fr.de/asset/collage-wetter-683k903qi0566rzumi21yl5.webp",
+      "image_title": "Collage Wetter"
+    },
+    {
+      "title": "Seit 21 Monaten liegen Solarpanels zwischen den Gleisen: 280.000 Haushalte können dadurch Strom beziehen",
+      "teaser": "Solarmodule zwischen den Gleisen können große Mengen Strom liefern. Ein Schweizer Pilotversuch meistert das erste Betriebsjahr, stößt aber an Grenzen.",
+      "url": "https://www.fr.de/panorama/solarpanels-zwischen-den-gleisen-280-000-haushalte-koennen-daraus-strom-beziehen-94659118.html",
+      "image_url": "https://www.fr.de/asset/regionalzug-in-der-schweiz-faehrt-ueber-solarmodule-eraics0dmb3zq5aozs051b6.webp",
+      "image_title": "Regionalzug in der Schweiz fährt über Solarmodule"
+    },
+    {
+      "title": "Bescherung war schon im August: Familie feiert erstes Weihnachten mit Drillingen",
+      "teaser": "Maria Golz und Patrick Schneider aus Percha haben seit August drei eineiige Töchter. Zum ersten Weihnachtsfest kommt noch ein Umzug im Januar dazu.",
+      "url": "https://www.fr.de/panorama/sechst-drillinge-im-august-familie-aus-percha-feiert-erstes-weihnachten-zu-94658825.html",
+      "image_url": "https://www.fr.de/asset/percha11-12-2026-drillingsmama-li-papa-patrick-schneider-tochter-mathilda-mama-maria-golz-babys-li-thea-romy-leonie-vz2kxp1asag0mgi4qx4s92g.webp",
+      "image_title": "Percha,11.12.2026, Drillingsmama-(v.li.) Papa Patrick Schneider, Tochter Mathilda, Mama Maria Golz, Babys v.li.: Thea, Romy, Leonie"
+    },
+    {
+      "title": "Marktmacht am Strommarkt: Bundesregierung sieht keinen Handlungsbedarf – Linke übt scharfe Kritik",
+      "teaser": "Eine Kleine Anfrage der Linken zeigt: Trotz Preisrisiken lehnt Schwarz-Rot schärfere Kontrollen ab. Die Linke spricht von Untätigkeit.",
+      "url": "https://www.fr.de/politik/strommarkt-regierung-lehnt-schaerfere-kontrolle-ab-linke-uebt-kritik-zr-94660185.html",
+      "image_url": "https://www.fr.de/asset/berlin-deutschland-10-12-2026-deutscher-bundestag-115-bundestagssitzung-joerg-cezanne-linke-fxd1pj5zbd6pnpwahpbqlfs.webp",
+      "image_title": "Berlin, Deutschland, 10.12.2026: Deutscher Bundestag: 115. Bundestagssitzung: Jörg Cezanne, Linke"
+    },
+    {
+      "title": "In knapp sieben Stunden baut China einen Eisenbahnknoten um – wofür Deutschland Jahre braucht",
+      "teaser": "Mehr als 4000 Arbeiter bauen in Nanjing einen zentralen Eisenbahnknoten in knapp sieben Stunden um. Ein Projekt, das in Deutschland vermutlich Jahre dauern würde.",
+      "url": "https://www.fr.de/wirtschaft/bahnknoten-in-stunden-umgebaut-chinas-bautempo-im-fokus-zr-94660036.html",
+      "image_url": "https://www.fr.de/asset/hochgeschwindigkeitszuege-im-bahnhof-von-nanjing-miyfxo4ul5s1vdakw4ai9us.webp",
+      "image_title": "Hochgeschwindigkeitszüge im Bahnhof von Nanjing"
+    },
+    {
+      "title": "Bahn-Sperrungen 2027: Was Reisende in Hessen wissen müssen",
+      "url": "https://www.fr.de/hessen/bahn-baustellen-2027-in-hessen-vollsperrungen-und-ersatzbusse-94658685.html",
+      "image_url": "https://www.fr.de/asset/ein-ice-zug-der-deutschen-bahn-steht-an-einem-gleis-im-bahnhof-kassel-wilhelmshoehe-buk2a8b5a8d67chkd589u6a.webp",
+      "image_title": "Ein ICE-Zug der Deutschen Bahn steht an einem Gleis im Bahnhof Kassel Wilhelmshöhe."
+    },
+    {
+      "title": "„Hört auf das, was Paul sagt“: Silvester-Video von Polizei Hessen wird zum Netz-Hit",
+      "url": "https://www.fr.de/hessen/polizei-hessen-silvester-video-mit-polizist-paul-wird-zum-hit-94659025.html",
+      "image_url": "https://www.fr.de/asset/die-polizei-hessen-hat-einen-ironisches-video-zum-sicheren-feiern-an-silvester-gedreht-das-video-wurde-ueber-12-millionen-mal-geklickt-2tll38d7kcow8vs64h7hqjk.webp",
+      "image_title": "Die Polizei Hessen hat ein ironisches Video zum sicheren Feiern an Silvester gedreht. Das Video wurde über 12 Millionen mal geklickt."
+    },
+    {
+      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
+      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-aus-frankfurt-und-hessen-94659681.html",
+      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-7crlua3gs5svxuox7ofu6bd.webp",
+      "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
+    },
+    {
+      "title": "12 Geschichten aus dem August 2026 – das hat Sie bewegt",
+      "url": "https://www.fr.de/hessen/monatsrueckblick-hessen-12-geschichten-im-august-2026-zr-94658718.html",
+      "image_url": "https://www.fr.de/asset/die-meistgelesenen-texte-in-hessen-aus-dem-august-8p0zeryrqj65r4os1fidlrb.webp",
+      "image_title": "Die meistgelesenen Texte in Hessen aus dem August."
+    },
+    {
+      "title": "Buchempfehlungen der Redaktion: Fesselnde Thriller und emotionale Romane des Jahres",
+      "teaser": "Zwischen berührenden Lebensdramen, Justizthrillern und böser Gesellschaftssatire: Redaktionskollegen teilen ihre ganz persönlichen Lese-Highlights des Jahres.",
+      "url": "https://www.fr.de/ratgeber/buchtipps/buchempfehlungen-der-redaktion-persoenliche-lese-highlights-zr-94660300.html",
+      "image_url": "https://www.fr.de/asset/buchstapel-mit-aktuellen-bestsellern-und-neuerscheinungen-im-buchhandel-symbolbild-lfchk75d2fu4futxcxgx8cu.webp",
+      "image_title": "Buchstapel mit aktuellen Bestsellern und Neuerscheinungen im Buchhandel (Symbolbild)."
+    },
+    {
+      "title": "Vermisstenfall in „The Slip“: Warum das Krimi-Debüt von Lucas Schaefer fesselt",
+      "teaser": "Ein Teenager verschwindet 1998 spurlos in Texas. Das gefeierte US-Debüt „The Slip“ von Lucas Schaefer verbindet True-Crime-Spannung mit einer tiefen Charakterstudie.",
+      "url": "https://www.fr.de/ratgeber/buchtipps/krimi-hit-the-slip-bestseller-um-vermissten-teenager-zr-94658740.html",
+      "image_url": "https://www.fr.de/asset/neue-bestseller-und-packende-lektueretipps-diese-psychothriller-fesseln-bis-zur-letzten-seite-eraics0d565zq5aozs051b6.webp",
+      "image_title": "Neue Bestseller und packende Lektüretipps: Diese Psychothriller fesseln bis zur letzten Seite."
+    },
+    {
+      "title": "Raclette stressfrei vorbereiten: Was Sie schon am Vortag schnippeln und vorkochen können",
+      "teaser": "Vieles für den Silvesterabend lässt sich bereits einen Tag vorher herrichten – rohes Fleisch gehört aber nicht dazu. So teilen Sie die Vorbereitung sinnvoll auf.",
+      "url": "https://www.fr.de/ratgeber/einfach-tasty/raclette-am-vortag-vorbereiten-zutaten-vorkochen-und-schneiden-zr-94651302.html",
+      "image_url": "https://www.fr.de/asset/ein-gefuelltes-raclette-pfaennchen-das-vom-grill-genommen-wurde-neie8mb26pujy3flizhtjqu.webp",
+      "image_title": "Ein gefülltes Raclette-Pfännchen, das vom Grill genommen wurde."
+    },
+    {
+      "title": "Mehr Wolken in der Nacht könnten das Klima weiter aufheizen",
+      "teaser": "Eine neue Studie bringt Erkenntnisse über eine zentrale offene Frage in Klima-Modellen: Die Wechselwirkung der Erderwärmung mit der Wolkenbildung. Dass sich tropische Gewitterwolken häufiger nachts bilden, könnte zu stärker Aufheizung führen.",
+      "url": "https://www.fr.de/politik/gewitterwolken-wandern-in-die-nacht-und-heizen-das-klima-weiter-auf-94659011.html",
+      "image_url": "https://www.fr.de/asset/dramatische-wolken-ueber-einer-naechtlichen-wasserlandschaft-in-neuseeland-h2ju8yx095upu3qv0nfjt1t.webp",
+      "image_title": "Dramatische Wolken über einer nächtlichen Wasserlandschaft in Neuseeland."
+    },
+    {
+      "title": "39 Pakistaner verklagen RWE und Heidelberg Materials: Medico-Expertin erwartet Welle von Klimaklagen",
+      "teaser": "Pakistanische Flutopfer fordern von RWE Schadensersatz für die Überschwemmungskatastrophe 2022. Medico-Referentin Karin Zennig erklärt, warum schon wenige Urteile die fossile Industrie erschüttern könnten. Ein Interview von Sereina Donatsch.",
+      "url": "https://www.fr.de/politik/39-pakistaner-verklagen-rwe-expertin-erwartet-welle-von-klimaklagen-94658040.html",
+      "image_url": "https://www.fr.de/asset/menschen-fliehen-im-august-2022-vor-den-fluten-in-der-suedpakistanischen-provinz-sindh-vz2kxp1anqa0mgi4qx4s92g.webp",
+      "image_title": "Menschen fliehen im August 2022 vor den Fluten in der südpakistanischen Provinz Sindh."
+    },
+    {
+      "title": "Klimakrise: Erderhitzung verschärft Wetterextreme weltweit",
+      "teaser": "Das Forschungsnetzwerk WWA hat 142 Extremereignisse weltweit registriert und 24 davon genauer untersucht. Bei 19 davon lässt sich ein Einfluss des Klimawandels nachweisen.",
+      "url": "https://www.fr.de/politik/klimawandel-macht-braende-in-zentralspanien-20-mal-wahrscheinlicher-94656170.html",
+      "image_url": "https://www.fr.de/asset/viele-haeuser-am-ufer-des-trishuli-flusses-in-dhunge-im-distrikt-nuwakot-in-nepal-wurden-durch-die-sturzflut-im-august-beschaedigt-jl7g16kd19my06jinkl2sxc.webp",
+      "image_title": "Viele Häuser am Ufer des Trishuli-Flusses in Dhunge im Distrikt Nuwakot in Nepal wurden durch die Sturzflut im August beschädigt."
+    },
+    {
+      "title": "Schalke sieht sich wohl in der Türkei nach einer Offensiv-Verstärkung um",
+      "url": "https://www.fr.de/sport/fussball/transferticker-nene-cery-tuerkei-schalke-verstaerkung-fluegel-zr-94510227.html",
+      "image_url": "https://www.fr.de/asset/der-tscheche-vaclav-cerny-soll-auf-der-liste-von-schalke-04-stehen-4y5scihtuzq9hdf8y9m6r1s.webp",
+      "image_title": "Der Tscheche Vaclav Cerny soll auf der Liste von Schalke 04 stehen."
+    },
+    {
+      "title": "„Völlig verrückt“: Woltemade schaltet sich in Havertz-Debatte ein",
+      "url": "https://www.fr.de/sport/fussball/woltemade-verteidigt-havertz-debatte-voellig-verrueckt-94660280.html",
+      "image_url": "https://www.fr.de/asset/kai-havertz-links-und-nick-woltemade-rechts-sind-zwei-der-besten-deutschen-stuermer-fxd1pj5zhn6pnpsam2bzrfs.webp",
+      "image_title": "Kai Havertz (links) und Nick Woltemade (rechts) sind zwei der besten deutschen Stürmer"
+    },
+    {
+      "title": "Ex-Eintracht-Juwel mit überzeugenden Leistungen bei neuem Klub",
+      "url": "https://www.fr.de/eintracht-frankfurt/ex-eintracht-juwel-mit-ueberzeugenden-leistungen-bei-neuem-klub-94660133.html",
+      "image_url": "https://www.fr.de/asset/diant-ramaj-spielt-in-kopenhagen-8p0zeryrtsx5r4os1fidlrb.webp",
+      "image_title": "Diant Ramaj spielt in Kopenhagen."
+    },
+    {
+      "title": "Ex-Eintracht-Star kämpft bei Bundesliga-Konkurrenten um Stammplatz",
+      "url": "https://www.fr.de/eintracht-frankfurt/ex-eintracht-star-kaempft-bei-bundesliga-konkurrenten-um-stammplatz-94660132.html",
+      "image_url": "https://www.fr.de/asset/junior-dina-ebimbe-steht-beim-fc-schalke-04-unter-vertrag-dwn4q60pfz1t2bmvfve09ac.webp",
+      "image_title": "Junior Dina Ebimbe steht beim FC Schalke 04 unter Vertrag."
+    },
+    {
+      "title": "Ukraine-Krieg aktuell: Zweite Feuerpause über Silvester – Lage an der Front am Morgen",
+      "teaser": "News zum Ukraine-Krieg: In der Nacht zu Silvester ist die zweite befristete Waffenruhe rund um den Jahreswechsel angelaufen. In den ersten Stunden blieb es ruhig.",
+      "url": "https://www.fr.de/politik/ukraine-news-zweite-feuerpause-ueber-silvester-laeuft-zr-94660181.html",
+      "image_url": "https://www.fr.de/asset/symbolfoto-ukrainische-soldaten-feuern-eine-panzerhaubitze-auf-stellungen-an-der-front-qhx9024ujcq0an9jyam9wjo.webp",
+      "image_title": "Symbolfoto: Ukrainische Soldaten feuern eine Panzerhaubitze auf Stellungen an der Front."
+    },
+    {
+      "title": "Bauchpresse am Gerät: So trainieren Sie den Sixpack-Muskel effektiv an der Crunch Maschine",
+      "teaser": "Die Bauchpresse am Gerät stärkt gezielt den Rumpf. Fitnesstrainerin Alexandra Grauvogl zeigt die korrekte Technik im Video und erklärt typische Fehler.",
+      "url": "https://www.fr.de/ratgeber/fitness/bauchpresse-am-geraet-richtige-technik-ausfuehrung-zr-94656640.html",
+      "image_url": "https://www.fr.de/asset/teaserbild-bauchpresse-gm4yj3facrn0a5i64p8x5on.webp",
+      "image_title": "Teaserbild Bauchpresse"
+    },
+    {
+      "title": "Voller Trog, aber kaum Eier: Warum Hühner im Winter oft das falsche Futter bekommen",
+      "teaser": "Kälte fordert Hühnern viel Energie ab. Mit unserem einfachen Fahrplan stimmen Sie Alleinfutter, Körner und Grünfutter jetzt optimal aufeinander ab.",
+      "url": "https://www.fr.de/ratgeber/tiere/huehner-vor-kaelte-schuetzen-so-viel-mehr-energie-braucht-ihre-schar-bei-minusgraden-zr-94649110.html",
+      "image_url": "https://www.fr.de/asset/person-fuettert-huehnern-gruenzeug-zst0ydqrvpuwris8z9oeyg1.webp",
+      "image_title": "Person füttert Hühnern Grünzeug"
+    },
+    {
+      "title": "Das Politik-Jahr 2026 in 22 Bildern: Die chronologische Jahresbilanz",
+      "teaser": "22 prägende Momente in chronologischer Reihenfolge: Vom Start des Wehrdienst-Modells im Januar bis zu den weltpolitischen Erschütterungen im Dezember 2026.",
+      "url": "https://www.fr.de/politik/politik-2026-in-22-bildern-chronologischer-jahresrueckblick-zr-94659635.html",
+      "image_url": "https://www.fr.de/asset/bundeskanzler-friedrich-merz-cdu-im-deutschen-bundestag-qhx9024ujun0an9jyam9wjo.webp",
+      "image_title": "Bundeskanzler Friedrich Merz (CDU) im Deutschen Bundestag."
+    },
+    {
+      "title": "Galeria, Varta, Depot, Baumarkt-Kette: Die größten Insolvenzen 2026 in Deutschland",
+      "teaser": "Die wirtschaftliche Krise in Deutschland trifft kleine, mittlere und auch sehr große Unternehmen. Viele Firmen mussten 2026 den Gang in die Insolvenz antreten. Einen Überblick bietet unsere Fotostrecke.",
+      "url": "https://www.fr.de/wirtschaft/galeria-varta-baumarkt-kette-die-groessten-insolvenzen-2026-in-deutschland-zr-94659208.html",
+      "image_url": "https://www.fr.de/asset/hellweg-varta-und-depot-nur-drei-prominente-unternehmen-die-2026-in-die-insolvenz-abrutschten-collage-xjw4z3gamkenl3fmega0cw2.webp",
+      "image_title": "Hellweg, Varta und Depot: Nur drei prominente Unternehmen, die 2026 in die Insolvenz abrutschten. (Collage)"
+    },
+    {
+      "title": "Die 10 größten Kino-Hits und 5 spektakulärsten Flops des Jahres 2026",
+      "teaser": "Rekord-Milliarden und Kassenflops: Das sind laut Entertainment Weekly die zehn erfolgreichsten Filme und fünf größten Kassenenttäuschungen des Kinojahres 2026.",
+      "url": "https://www.fr.de/ratgeber/kinojahr-2026-die-10-groessten-box-office-hits-und-flops-zr-94657334.html",
+      "image_url": "https://www.fr.de/asset/top-oder-flop-2026-avengers-doomsday-digger-und-spider-man-brand-new-day-iaortokv8dmoczkx5rbdbcb.webp",
+      "image_title": "Top oder Flop 2026? „Avengers: Doomsday“, „Digger“ und „Spider-Man: Brand New Day“"
+    },
+    {
+      "title": "Die Top 8 – der Spielplan der Darts-WM im Überblick",
+      "teaser": "Die Darts-WM biegt in die heiße Phase ein. Die Top 8 kämpfen um den Titel. Der Spielplan um Titelverteidiger Luke Littler im Überblick.",
+      "url": "https://www.fr.de/sport/sport-mix/darts-wm-die-top-8-stars-der-spielplan-im-ueberblick-94651896.html",
+      "image_url": "https://www.fr.de/asset/luke-littler-ist-bei-der-darts-wm-bislang-makellos-unterwegs-0bs7d2c0554jkbec1mgxebh.webp",
+      "image_title": "Luke Littler ist bei der Darts-WM bislang makellos unterwegs."
+    },
+    {
+      "title": "Luke Littler ist der Gejagte – die Duelle der Superstars bei der Darts-WM",
+      "teaser": "Die Darts-WM ist in vollem Gange. Auf die Topstars der Szene warten interessante Duelle. Hier die Top-Acht im Überblick.",
+      "url": "https://www.fr.de/sport/sport-mix/darts-wm-littler-greaves-beeindrucken-van-veen-mvg-raus-spielplan-der-stars-94616259.html",
+      "image_url": "https://www.fr.de/asset/luke-littler-ist-dart-weltmeister-2026-neie8mhxpijy3flizhtjqu.webp",
+      "image_title": "Luke Littler ist Dart-Weltmeister 2026."
+    },
+    {
+      "title": "DFB-Star überrascht mit seiner Wahl: Wirtz verrät sein Kindheitsidol",
+      "teaser": "Florian Wirtz begeistert die Fußballwelt mit genialen Dribblings. Nun verriet der DFB-Star sein früheres Vorbild – und erhielt eine besondere Grußbotschaft.",
+      "url": "https://www.fr.de/sport/fussball/florian-wirtz-dfb-star-verraet-marko-marin-als-kindheitsidol-94660120.html",
+      "image_url": "https://www.fr.de/asset/florian-wirtz-verraet-sein-kindheitsidol-7crlua3gsf7vxuyxc2f41bd.webp",
+      "image_title": "Florian Wirtz verrät sein Kindheitsidol"
+    },
+    {
+      "title": "House of Galleries: 43 Galerien zeigen Kunst im Frankfurter Trianon",
+      "url": "https://www.fr.de/kultur/kunst/house-of-galleries-43-galerien-zeigen-kunst-im-frankfurter-trianon-94659927.html",
+      "image_url": "https://www.fr.de/asset/frankfurt-16-12-2026-oliver-kremershof-vom-urban-media-project-organisiert-mit-diesem-im-trianon-hochhaus-hier-im-foyer-desselbigen-die-kunstmesse-683k903qx8s66rzu1e234l5.webp",
+      "image_title": "Frankfurt 16.12.2026 Oliver Kremershof vom Urban Media Project organisiert mit diesem im Trianon Hochhaus (HIER im Foyer desselbigen) die Kunstmesse „House of Galleries“ in den 40ger Stockwerken hoch über der Stadt, sowie im 1.OG mit einem meetingpoint für Besucher und Galeristen.copyright: Monika MüllerTagessatz"
+    },
+    {
+      "title": "Lesch: „Hoffnungslosigkeit ist kein Zustand“ – Physiker über Klimawende",
+      "url": "https://www.fr.de/kultur/gesellschaft/lesch-hoffnungslosigkeit-ist-kein-zustand-physiker-ueber-klimawende-94659891.html",
+      "image_url": "https://www.fr.de/asset/harald-lesch-683k903qx3566rzu7e2dkl5.webp",
+      "image_title": "Harald Lesch."
+    },
+    {
+      "title": "Silvesterpredigt 1946: Als Kardinal Frings dazu aufrief, überall tapfer Kohle zu klauen",
+      "url": "https://www.fr.de/kultur/gesellschaft/silvesterpredigt-1946-wie-kardinal-frings-das-kohlen-stehlen-erlaubte-94659879.html",
+      "image_url": "https://www.fr.de/asset/blick-auf-das-zerstoerte-koeln-am-januar-1947-ein-tag-nach-der-rede-r9gua41j57z9zjgddnvgi67.webp",
+      "image_title": "Blick auf das zerstörte Köln am 1. Januar 1947, ein Tag nach der Rede."
+    },
+    {
+      "title": "Zeiten",
+      "url": "https://www.fr.de/kultur/timesmager/zeiten-94659841.html",
+      "image_url": "https://www.fr.de/asset/laden-zu-oder-so-fxd1pj5z8dspnpwam2bzrfs.webp",
+      "image_title": "Laden zu oder so?"
+    },
+    {
+      "title": "Kuba könnte laut Trump das nächste Venezuela werden. Doch der Gegner ist ein völlig anderer",
+      "teaser": "Nach Maduros Sturz übernahm seine Stellvertreterin. In Kuba ist ein solcher Machtwechsel schwer vorstellbar. Entscheidend ist, wie sich dort die Macht verteilt. Eine Analyse.",
+      "url": "https://www.fr.de/politik/trump-und-kuba-warum-ein-venezuela-szenario-kaum-moeglich-ist-zr-94660324.html",
+      "image_url": "https://www.fr.de/asset/demonstranten-bekunden-ihre-unterstuetzung-fuer-kuba-nachdem-die-trump-regierung-am-fruehen-morgen-einen-praezisionsschlag-durchgefuehrt-hatte-jl7g16kdtrwy06yinkl2sxc.webp",
+      "image_title": "Demonstranten bekunden ihre Unterstützung für Kuba, nachdem die Trump-Regierung am frühen Morgen einen Präzisionsschlag durchgeführt hatte (Symbolbild)."
+    },
+    {
+      "title": "„Menschlicher Schutzschild“: Russlands Geheimdienst attackiert Deutschland",
+      "teaser": "Russlands Geheimdienst erhebt schwere Vorwürfe gegen Deutschland und droht wegen geplanter Radaranlagen zwei europäischen NATO-Staaten.",
+      "url": "https://www.fr.de/politik/menschlicher-schutzschild-russlands-geheimdienst-attackiert-deutschland-zr-94660411.html",
+      "image_url": "https://www.fr.de/asset/menschlicher-schutzschild-russlands-geheimdienst-attackiert-deutschland-neie8mb2xwgjy3flizhtjqu.webp",
+      "image_title": "„Menschlicher Schutzschild“: Russlands Geheimdienst attackiert Deutschland"
+    },
+    {
+      "title": "Strom und Wärme auf Vorrat – wie Deutschland Energie für Wochen und Monate speichern könnte",
+      "teaser": "Harald Lesch rechnet mit 10 Jahren, bis Deutschland große Energiemengen über Tage speichern kann. Welche Energiespeicher helfen könnten.",
+      "url": "https://www.fr.de/wissen/strom-und-waerme-auf-vorrat-wie-deutschland-energie-fuer-wochen-und-monate-speichern-koennte-zr-94660360.html",
+      "image_url": "https://www.fr.de/asset/windpark-bei-sonnenuntergang-vz2kxp1aqll0mgi4qx4s92g.webp",
+      "image_title": "Windpark bei Sonnenuntergang"
+    },
+    {
+      "title": "1 Cent Einsatz für Ihre Chance auf die Eurojackpot-Millionen – nur bis 31. Januar!",
+      "teaser": "Zum Jahreswechsel reicht 1 Cent für die Millionen-Chance: LOTTO24 bietet Neukunden einen Silvester-Rabatt. Eurojackpot – 1 Feld für 1 Cent.",
+      "url": "https://www.fr.de/produktempfehlung/eurojackpot-silvester-deal-feld-fuer-cent-bei-lotto24-zr-94655834.html",
+      "image_url": "https://www.fr.de/asset/paar-schaut-feuerwerk-skqk8bob559qk8p6bx725xw.webp",
+      "image_title": "Paar schaut Feuerwerk"
+    },
+    {
+      "title": "Lotto 6aus49: Jetzt 3 Felder für nur 1 € tippen – und 13 Mio. Euro gewinnen",
+      "teaser": "Der Jackpot bei LOTTO 6aus49 steht auf 13 Millionen Euro – und merkur.de-Leser können jetzt besonders günstig mitspielen: 3 Spielfelder gibt es aktuell für nur 1 € statt 4,70 €.",
+      "url": "https://www.fr.de/produktempfehlung/mit-lotto24-6aus49-online-spielen-daumen-druecken-und-gewinnen-zr-93956326.html",
+      "image_url": "https://www.fr.de/asset/lotto24-ag1gvbbs6epjnui7tww8bt.webp",
+      "image_title": "Zwei Männer sitzen im Auto. Einer zeigt sein Handy, worauf LOTTO24 zu sehen ist."
+    },
+    {
+      "title": "Farbrolle mit Wechselbezug: Millionenidee-Produkt Rollfix bei LIDL",
+      "teaser": "Eingetrocknete Farbrollen nerven. Rollfix tauscht einfach den Bezug. Was der LIDL-Sieger für 14,99 Euro kann und was beim Angebot offenbleibt.",
+      "url": "https://www.fr.de/produktempfehlung/rollfix-bei-lidl-farbrolle-mit-wechselbezug-im-check-zr-94580535.html",
+      "image_url": "https://www.fr.de/asset/rollfix-gibt-jetzt-bei-lidl-cd9420mbyyydwcy56m4h1vu.webp",
+      "image_title": "Rollfix gibt‘s jetzt bei LIDL."
+    },
+    {
+      "title": "VfB Stuttgart gegen Austria Lustenau: Hier sehen Sie das Testspiel live im TV und Stream",
+      "url": "https://www.fr.de/sport/fussball/testspiel-vfb-stuttgart-gegen-austria-lustenau-live-im-tv-und-stream-94655603.html"
+    },
+    {
+      "title": "Borussia Mönchengladbach gegen SC Paderborn: Hier sehen Sie das Testspiel live im TV und Stream",
+      "url": "https://www.fr.de/sport/fussball/gladbach-gegen-paderborn-buli-testspiel-live-im-tv-und-stream-94658557.html"
+    },
+    {
+      "title": "Hansa Rostock gegen VfB Lübeck: Hier sehen Sie das Testspiel live im TV und Stream",
+      "url": "https://www.fr.de/sport/fussball/fc-hansa-rostock-gegen-vfb-luebeck-testspiel-live-im-tv-stream-94658560.html"
+    },
+    {
+      "title": "Schindler verliert Krimi gegen Gilding – Titelverteidiger Littler reagiert mit Spott",
+      "url": "https://www.fr.de/sport/sport-mix/darts-wm-schindler-scheidet-aus-littler-spottet-auf-instagram-94660042.html"
+    },
+    {
+      "title": "Nach WM-Aus mit dem DFB: Nagelsmann-Assistent hat neuen Cheftrainer-Job",
+      "url": "https://www.fr.de/sport/fussball/nach-wm-aus-mit-dem-dfb-team-nagelsmann-assistent-hat-neuen-job-94660112.html"
+    },
+    {
+      "title": "Eine „verrückte Sache“: Schaffen die US-Demokraten mit der neuen Mehrheit die Filibuster-Blockade ab?",
+      "url": "https://www.fr.de/politik/obama-will-den-filibuster-abschaffen-bremst-aber-selbst-94659608.html"
+    },
+    {
+      "title": "Vor Rot-Grün-Rot-Abschluss: Aktivisten besetzen Wahlkreisbüro von Linke-Politikerin Eralp",
+      "url": "https://www.fr.de/politik/rigaer-94-protest-im-wahlkreisbuero-von-elif-eralp-zr-94660098.html"
+    },
+    {
+      "title": "Martin Schindler nach Krimi ausgeschieden – alle deutschen Spiele bei der Darts-WM",
+      "url": "https://www.fr.de/sport/sport-mix/darts-wm-schindler-hopp-der-spielplan-der-deutschen-profis-94616220.html"
+    },
+    {
+      "title": "DFB-Stürmer Woltemade reagiert auf Kritik und glänzt nach schwerem Start bei Juventus",
+      "url": "https://www.fr.de/sport/fussball/nick-woltemade-kontert-kritik-nach-start-bei-juventus-turin-94660094.html"
+    },
+    {
+      "title": "Ex-Eintracht-Talent kämpft in der 3. Liga gegen den Abstieg",
+      "url": "https://www.fr.de/eintracht-frankfurt/ex-eintracht-talent-kaempft-in-liga-gegen-den-abstieg-94659951.html"
+    },
+    {
+      "title": "WM-Sensation: Dreifacher Darts-Weltmeister scheitert nach besorgniserregendem Auftritt",
+      "url": "https://www.fr.de/sport/sport-mix/darts-wm-michael-van-gerwen-scheitert-an-joyce-94658566.html"
+    },
+    {
+      "title": "Ehemaliges Eintracht-Talent mittlerweile in der Regionalliga gelandet",
+      "url": "https://www.fr.de/eintracht-frankfurt/ehemaliges-eintracht-talent-mittlerweile-in-der-regionalliga-gelandet-94660068.html"
+    },
+    {
+      "title": "„Dinosaurier des Jahres“: Merz-Regierung kassiert Nabu-Negativpreis für Energiepolitik",
+      "url": "https://www.fr.de/politik/nabu-kuert-bundesregierung-zum-dinosaurier-des-jahres-94659665.html"
+    },
+    {
+      "title": "Gefangene frei, Raketen im Anflug: Wie ernst ist es Moskau mit der Silvester-Waffenruhe?",
+      "url": "https://www.fr.de/politik/angriffe-vor-silvester-haelt-putins-neujahrs-feuerpause-zr-94660007.html"
+    },
+    {
+      "title": "Für harte Zeiten gewappnet",
+      "url": "https://www.fr.de/politik/jahreswechsel-fuer-harte-zeiten-gewappnet-94659982.html"
+    },
+    {
+      "title": "Woolworth schließt Filialen mit Ausverkauf und öffnet neue Läden: Der Überblick, auch für Hessen",
+      "url": "https://www.fr.de/wirtschaft/woolworth-schliessungen-und-neueroeffnungen-im-ueberblick-94659978.html"
+    },
+    {
+      "title": "Bundesverfassungsgericht stärkt Schutzrechte im Asyl-Grenzverfahren",
+      "url": "https://www.fr.de/politik/bundesverfassungsgericht-staerkt-schutzrechte-im-asyl-grenzverfahren-94659931.html"
+    },
+    {
+      "title": "Das Frankfurter Traditionsgeschäft Lorey muss aus Ladenfläche im Einkaufszentrum My Zeil raus",
+      "url": "https://www.fr.de/frankfurt/das-frankfurter-traditionsgeschaeft-lorey-muss-aus-ladenflaeche-im-einkaufszentrum-my-zeil-ausziehen-94659876.html"
+    },
+    {
+      "title": "Rhein-Main-Universitäten erhalten bis zu 155 Millionen Euro als Exzellenzverbund",
+      "url": "https://www.fr.de/rhein-main/rhein-main-universitaeten-erhalten-155-millionen-euro-als-exzellenzverbund-94659853.html"
+    },
+    {
+      "title": "Wetter in Hessen an Silvester: DWD erwartet Sturm, Glätte und Schnee im Bergland",
+      "url": "https://www.fr.de/hessen/wetter-in-hessen-dwd-erwartet-sturm-schnee-und-glaette-zr-94659680.html"
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "timestamp": "2026-12-31T11:58:47+00:00",
+  "url": "https://www.volksstimme.de/leben",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://data-11c63b1cbc.volksstimme.de/iomm/latest/bootstrap/loader.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://applets.ebxcdn.com/ebx.js",
+      "id": "ebx",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/scripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/adScripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.dl.volksstimme.de/bineosmgm/content/Bineos_2_0/bineos.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Pikachu und Panoramablick: Schienenspaß auf Japanisch",
+      "url": "https://www.volksstimme.de/leben/reisen/pikachu-und-panoramablick-schienenspass-auf-japanisch-4382129",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/3f686271-e924-43c0-98ce-01bf9ba3753a.jpeg?rect=0%2C114%2C2048%2C1152&width=100",
+      "image_title": "Sieht abgefahren aus? Dann sollten Sie erst einmal die anderen Züge in Japan sehen. Dann kommt Ihnen der Hochgeschwindigkeitszug Shinkansen fast schon zu normal vor.",
+      "topic": "Erlebniszüge in Fernost"
+    },
+    {
+      "title": "Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
+      "url": "https://www.volksstimme.de/leben/technik/bitcoin-uber-50-000-dollar-hoffnung-auf-quantenschutz-4382122",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/a88ae1f2-bcae-4f22-80e5-7b90c844b870.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "In einer Jahresend-Rally stieg der Bitcoin wieder über 50.000 US-Dollar.",
+      "topic": "Jahresend-Rally"
+    },
+    {
+      "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/grune-happen-furs-brot-so-ziehen-sie-microgreens-zu-hause-4382119",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/614fcaec-bd88-4efe-b228-e5f161a6dd5e.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Direkt aufs Brot – aber erst nach dem Waschen: Microgreens wie Sprossen vor dem Essen gründlich abspülen.",
+      "topic": "Klappt auch im Winter"
+    },
+    {
+      "title": "Nachlassakte: Auch Nichtbeteiligte können Einblick erhalten",
+      "url": "https://www.volksstimme.de/leben/finanzen/nachlassakte-auch-nichtbeteiligte-konnen-einblick-erhalten-4382113",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b048842f-3ea1-4487-9c96-188a33fbfbb2.jpeg?rect=0%2C171%2C2048%2C1152&width=100",
+      "image_title": "Akteneinsicht im Erbfall ist nicht nur für Verfahrensbeteiligte möglich: Auch Außenstehende können sie erhalten, wenn sie ein berechtigtes Interesse glaubhaft machen.",
+      "topic": "Erbrecht"
+    },
+    {
+      "title": "Google schaltet Nest-App Ende Januar 2027 ab",
+      "url": "https://www.volksstimme.de/leben/technik/google-schaltet-nest-app-ende-januar-2027-ab-4382083",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/ebb66ab1-49db-41cf-b6ce-7c84030fa151.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Neues Zuhause für Nest-Geräte: In der Google Home-App werden künftig alle Smarthome-Geräte von Google gebündelt – die alte Nest-App verschwindet.",
+      "topic": "Digitaler Durchblick"
+    },
+    {
+      "title": "2027 wird das große Jahr der kleinen Autos",
+      "url": "https://www.volksstimme.de/leben/auto/2027-wird-das-grosse-jahr-der-kleinen-autos-4382086",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/21a2d67e-ed35-4953-b765-e55cb6e17dd1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Kleiner Klassiker fast im Retro-Stil: der Smart #2.",
+      "topic": "Neue Modelle und Marken"
+    },
+    {
+      "title": "Mehr Ruhe, weniger Stress: So wird der Vorsatz Wirklichkeit",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/mehr-ruhe-weniger-stress-so-wird-der-vorsatz-wirklichkeit-4382081",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/053eada2-05cf-49ad-900e-5a79407200b1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "2027 möchte ich weniger Stress: Der Vorsatz ist beliebt, doch oft gar nicht so einfach umzusetzen. Aber es geht!",
+      "topic": "Weg mit den Kraftkillern"
+    },
+    {
+      "title": "Sie wollen 2027 weniger Stress im Job? So sprechen Sie es an",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/sie-wollen-2027-weniger-stress-im-job-so-sprechen-sie-es-an-4382082",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/add11e7e-c406-412b-b55a-2890f10fa899.jpeg?rect=0%2C119%2C2048%2C1152&width=100",
+      "image_title": "Den Wunsch nach weniger Stress geschickt beim Chef zu platzieren, ist oft gar nicht so einfach.",
+      "topic": "Work-Life-Balance"
+    },
+    {
+      "title": "Pikachu und Panoramablick: Schienenspaß auf Japanisch",
+      "url": "https://www.volksstimme.de/leben/reisen/pikachu-und-panoramablick-schienenspass-auf-japanisch-4382129",
+      "topic": "Erlebniszüge in Fernost"
+    },
+    {
+      "title": "Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
+      "url": "https://www.volksstimme.de/leben/technik/bitcoin-uber-50-000-dollar-hoffnung-auf-quantenschutz-4382122",
+      "topic": "Jahresend-Rally"
+    },
+    {
+      "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/grune-happen-furs-brot-so-ziehen-sie-microgreens-zu-hause-4382119",
+      "topic": "Klappt auch im Winter"
+    },
+    {
+      "title": "Nachlassakte: Auch Nichtbeteiligte können Einblick erhalten",
+      "url": "https://www.volksstimme.de/leben/finanzen/nachlassakte-auch-nichtbeteiligte-konnen-einblick-erhalten-4382113",
+      "topic": "Erbrecht"
+    },
+    {
+      "title": "Totalschaden: Versicherung muss teureren Tesla nicht zahlen",
+      "url": "https://www.volksstimme.de/leben/auto/totalschaden-versicherung-muss-teureren-tesla-nicht-zahlen-4381736",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/a87429cc-6070-41a2-a2d3-42b816dfde5a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wer nach einem unverschuldeten Totalschaden ein teureres, leistungsstärkeres Auto kauft, kann auf den Mehrkosten sitzen bleiben.",
+      "topic": "Was darf Ersatz kosten?"
+    },
+    {
+      "title": "VWs kleinster Stromer: ID.Up kommt 2027",
+      "url": "https://www.volksstimme.de/leben/auto/vws-kleinster-stromer-id-up-kommt-2027-4381059",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/446f150c-bac9-4a38-90b8-f18c20cbb30a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Volkswagen setzt auf einen vertrauten Namen: Der ID.Up knüpft an den früheren Kleinstwagen Up an – nur diesmal elektrisch.",
+      "topic": "Bekannter Name"
+    },
+    {
+      "title": "Diese beiden GT schickt AMG auf die elektrische Überholspur",
+      "url": "https://www.volksstimme.de/leben/auto/diese-beiden-gt-schickt-amg-auf-die-elektrische-uberholspur-4380831",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/6358be45-0bf1-44a0-b578-178ee7ef0d54.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Saus und Braus: Je nach Version kann das Mercedes-AMG GT 4-Türer Coupé in 2,1 Sekunden aus dem Stand auf Tempo 100 kommen.",
+      "topic": "Autotest"
+    },
+    {
+      "title": "Silvesterfeuerwerk: Wer zahlt für Schäden am Auto?",
+      "url": "https://www.volksstimme.de/leben/auto/silvesterfeuerwerk-wer-zahlt-fur-schaden-am-auto-4380641",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/495dced8-169e-498c-a3cd-7d5475e4700c.jpeg?rect=0%2C138%2C2048%2C1152&width=100",
+      "image_title": "Wenn der Böller dem Auto zu nahe kommt: Nach Silvester Schäden erst fotografieren, dann reinigen oder reparieren lassen.",
+      "topic": "Verirrte Böller"
+    },
+    {
+      "title": "Neujahrsverkehr: Auf diesen Autobahnen drohen lange Staus",
+      "url": "https://www.volksstimme.de/leben/auto/neujahrsverkehr-auf-diesen-autobahnen-drohen-lange-staus-4380549",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/1e6c445b-06ac-427e-97e6-80bd944c414e.jpeg?rect=0%2C179%2C2048%2C1152&width=100",
+      "image_title": "Ruhige Feiertage, volles Wochenende: Wer am 2. oder 3. Januar fährt, sollte Zeit einplanen. Die übrigen Tage bleiben laut ADAC und ACE moderat.",
+      "topic": "Langes Wochenende"
+    },
+    {
+      "title": "Gebrauchtwagen kaufen: Wie Sie Unfallschäden entdecken",
+      "url": "https://www.volksstimme.de/leben/auto/gebrauchtwagen-kaufen-wie-sie-unfallschaden-entdecken-4380391",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/ade4990f-084b-4a9f-87da-b7e82a928e34.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Manchmal sind kleine Schäden am Auto direkt ersichtlich - aber nicht immer.",
+      "topic": "Tipps für die Besichtigung"
+    },
+    {
+      "title": "E-Scooter per App frisieren? Worauf Eltern achten können",
+      "url": "https://www.volksstimme.de/leben/auto/e-scooter-per-app-frisieren-worauf-eltern-achten-konnen-4380000",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/6bbb73d3-1433-45d6-93cb-72f7053fd2ba.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Tuning birgt Gefahren: Manipulierte E-Scooter können schneller als erlaubt fahren und erhöhen das Unfallrisiko im Straßenverkehr.",
+      "topic": "Jugendliche Raser"
+    },
+    {
+      "title": "Sekundenschlaf am Steuer: Kippt Gericht Führerscheinentzug?",
+      "url": "https://www.volksstimme.de/leben/auto/sekundenschlaf-am-steuer-kippt-gericht-fuhrerscheinentzug-4379623",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/0a1ccad6-86a5-4549-86a1-41b71e71f8b2.jpeg?rect=0%2C37%2C2048%2C1152&width=100",
+      "image_title": "Die Augen fallen fast zu? Das sind eindeutige Zeichen für eine Übermüdung, die Autofahrer berücksichtigen müssen.",
+      "topic": "Ermüdung erkennbar?"
+    },
+    {
+      "title": "Gut und günstig: Der Audi Q8 E-tron als Gebrauchter",
+      "url": "https://www.volksstimme.de/leben/auto/gut-und-gunstig-der-audi-q8-e-tron-als-gebrauchter-4379622",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/afb15bc3-3a3e-494a-ab21-11a28c33e1cd.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Big Boy: Der Q8 E-Tron von Audi bringt immer mindestens gut 2,4 Tonnen auf die Waage - wie wirkt sich das im Alter beim TÜV aus?",
+      "topic": "Gebrauchtwagen-Check"
+    },
+    {
+      "title": "Was Ihr Auto über Sie weiß und wem es das verrät",
+      "url": "https://www.volksstimme.de/leben/auto/was-ihr-auto-uber-sie-weiss-und-wem-es-das-verrat-4379335",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/24/3e170805-0547-4083-9449-283073932edb.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wohin ging's - wohin geht's und wohin soll's gehen: Das kann das Auto nicht allein entscheiden, sich vieles davon aber merken.",
+      "topic": "Rechenzentren auf Rädern"
+    },
+    {
+      "title": "Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",
+      "url": "https://www.volksstimme.de/leben/familie/dusseldorfer-tabelle-geld-trennungskinder-unterhalt-4377908",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/372b9644-d7cf-4d8d-b3ba-f9dd607a3624.jpeg?rect=5%2C0%2C1828%2C1028&width=100",
+      "image_title": "Düsseldorfe Tabelle sieht mehr Unterhalt für Trennungskinder vor. (Archivbild)",
+      "topic": "Düsseldorfer Tabelle"
+    },
+    {
+      "title": "Weihnachtslieder mitsingen, Weihnachtszirkus und Lichterwelt: Magdeburg ist ein Weihnachtsparadies für Familien",
+      "url": "https://www.volksstimme.de/leben/familie/magdeburg-tipps-weihnachtslieder-singen-weihnachtsmarkt-familientipps-sachsen-anhalt-4339318",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/17/b536abba-6664-49e4-84e3-2af2013754db.jpeg?rect=86%2C122%2C1820%2C1024&width=100",
+      "image_title": "Riesenrad-große Vorweihnachtsfreude: Magdeburg verwandelt sich in der Adventszeit in eine funkelnde Weihnachtsstadt.",
+      "topic": "Familientipps für Sachsen-Anhalt"
+    },
+    {
+      "title": "KI-Spielzeug unterm Baum: Schlau, aber auch sicher?",
+      "url": "https://www.volksstimme.de/leben/familie/ki-spielzeug-kuenstliche-intelligenz-weihnachtsgeschenk-4375673",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/03093163-a5f1-4e47-9e0b-f9416463316e.jpeg?rect=114%2C171%2C1820%2C1024&width=100",
+      "image_title": "KI-Spielzeug als Geschenk: Ein kleiner Begleiter mit künstlicher Intelligenz kann gemeinsam mit dem Kind Geschichten erfinden und Fragen beantworten - was nicht immer kindgerecht ausfällt.",
+      "topic": "Weihnachtsgeschenke"
+    },
+    {
+      "title": "Kuscheln ohne Schadstoffe: Tipps für den Spielzeugkauf",
+      "url": "https://www.volksstimme.de/leben/familie/schadstoffe-oekostandard-siegel-tipps-spielzeugkauf-4374641",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/e9e5c494-c305-47bb-a4d6-7e41ec44accd.jpeg?rect=153%2C27%2C1821%2C1024&width=100",
+      "image_title": "Augen, Nasen, Knöpfe und Schleifen müssen am Stoffspielzeug fest sitzen, da Babys und Kleinkinder alles in den Mund nehmen.",
+      "topic": "Geschenke für Weihnachten"
+    },
+    {
+      "title": "RKI warnt: Viele Kinder bekommen wichtige Impfungen zu spät – wann der Schutz fehlt",
+      "url": "https://www.volksstimme.de/leben/familie/kinderimpfung-impfquote-deutschland-rki-masern-kinder-keuchhusten-4372084",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/11/f4567215-ca24-47e0-9ba0-166b726b5a96.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Kombimpfungen wie die gegen Mumps, Masern und Röteln gehören in Deutschland zum Standard.&nbsp;",
+      "topic": "Warnung vor fehlendem Schutz"
+    },
+    {
+      "title": "Mehr als 203 Millionen Euro für Schulen in Sachsen-Anhalt",
+      "url": "https://www.volksstimme.de/leben/familie/mehr-als-203-millionen-euro-fur-schulen-in-sachsen-anhalt-4374011",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/54977cdf-7347-4752-984f-45604e785043.jpeg?rect=100%2C173%2C1849%2C1040&width=100",
+      "image_title": "Mit Unterstützung eines Bundesprogramms wurden in Sachsen-Anhalt 203 Schulen saniert, erweitert oder neu gebaut. (Symbolbild)",
+      "topic": "Förderprogramm für Schulen"
+    },
+    {
+      "title": "Weihnachtsgeschenke für Kinder: Was sich Dreijährige, Schulkinder und Teenager wirklich wünschen",
+      "url": "https://www.volksstimme.de/leben/familie/geschenkideen-weihnachten-geschenke-nach-alter-weihnachtsgeschenke-teenager-enkelkinder-4373882",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/0a132fe0-26f3-4325-a6bd-15724605eee1.jpeg?rect=0%2C209%2C4000%2C2250&width=100",
+      "image_title": "Große Vorfreude auf Weihnachten: Kinder haben viele Wünsche. Wir zeigen, womit Eltern und Großeltern unter dem Weihnachtsbaum punkten können.",
+      "topic": "Geschenktipps aus der Redaktion"
+    },
+    {
+      "title": "Winnie Puuh, Vaiana und Spider-Man: Hier gibt es tolle Weihnachtsgeschenke zu gewinnen",
+      "url": "https://www.volksstimme.de/leben/familie/disney-weihnachtsgeschenk-gewinn-kostenfrei-4371678",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/10/9645b2ab-e995-4d6a-83fc-84b2760eda80.jpeg?rect=0%2C0%2C1050%2C591&width=100",
+      "image_title": "Wer noch Weihnachtsgeschenke sucht, dem kann unser Familiennewsletter weiterhelfen. Dort gibt es diese Woche tolle Disneyfiguren zu gewinnen.&nbsp;",
+      "topic": "Familiennewsletter"
+    },
+    {
+      "title": "Warum immer mehr Familien Weihnachten verreisen und warum sich das lohnt",
+      "url": "https://www.volksstimme.de/leben/familie/weihnachtsurlaub-weihnachten-verreisen-reiseziele-weihnachtsreise-familie-4371559",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/05/08f12f66-4470-4f8c-a7f7-2b04bde6b907.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Schöne Bescherung! Ein Strandurlaub über Weihnachten kann das schönste Geschenk für einen selbst sein.",
+      "topic": "Weihnachten einmal anders erleben"
+    },
+    {
+      "title": "„White Tiger“ ist kein Einzelfall - welche Warnsignale Eltern kennen müssen",
+      "url": "https://www.volksstimme.de/leben/familie/com-netzwerk-kinder-im-internet-cyber-grooming-sextortion-online-sicherheit-4370069",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/07/a6959b2a-72c6-43ab-904b-6c823e867d69.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Täter suchen auf Plattformen und Social Media gezielt junge Opfer, die sie durch Druck und Erpressung unter anderem zu Gewalt gegen sich selbst zwingen.",
+      "topic": "Digitale Gefahr für Kinder"
+    },
+    {
+      "title": "Betriebskostenabrechnung: Was Mieter zur Frist wissen müssen",
+      "url": "https://www.volksstimme.de/leben/finanzen/betriebskostenabrechnung-was-mieter-zur-frist-wissen-mussen-4381655",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/9ad49163-df89-45fb-adbc-dfb9edacb767.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Poststempel zählt nicht: Entscheidend ist, wann die Abrechnung tatsächlich ankommt.",
+      "topic": "Stichtag Silvester"
+    },
+    {
+      "title": "Gutscheine, Verträge, Zählerstände: Was 2026 noch zu tun ist",
+      "url": "https://www.volksstimme.de/leben/finanzen/gutscheine-vertrage-zahlerstande-was-2026-noch-zu-tun-ist-4372571",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/e0674d53-69ad-4e3c-bd0a-8ca532c70aa6.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Der Jahreswechsel ist ein guter Moment für den Zähler-Check: Strom, Gas und Wasser ablesen – so lassen sich Abrechnungen genauer erstellen.",
+      "topic": "Diese 5 Dinge sind wichtig"
+    },
+    {
+      "title": "Die Top 5 der Versicherungen für die Silvesternacht",
+      "url": "https://www.volksstimme.de/leben/finanzen/die-top-5-der-versicherungen-fur-die-silvesternacht-4381487",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/65afafca-3f0a-498b-9e9d-15e219622b1e.jpeg?rect=0%2C192%2C2048%2C1152&width=100",
+      "image_title": "Feuerwerk kann teuer enden: Welche Kfz-Versicherung bei Brandschäden oder Vandalismus greift, erklärt der Bund der Versicherten.",
+      "topic": "Leisten im Notfall"
+    },
+    {
+      "title": "Ab 2027 kommen Steuerbescheide automatisch digital",
+      "url": "https://www.volksstimme.de/leben/finanzen/ab-2027-kommen-steuerbescheide-automatisch-digital-4381409",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/f28798d5-02b5-42e6-97f9-3bc73c0f767d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die digitale Abgabe der Steuererklärung führt ab 2027 automatisch zur digitalen Bekanntgabe des Steuerbescheids.",
+      "topic": "Papier nur noch auf Antrag"
+    },
+    {
+      "title": "Silvesterparty: Wie laut darf es werden?",
+      "url": "https://www.volksstimme.de/leben/finanzen/silvesterparty-wie-laut-darf-es-werden-4381258",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/7823ac61-2fda-4677-8a2d-8c9c15a6d54d.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Party ja, Dauerbeschallung nein: Die gesetzliche Nachtruhe gilt grundsätzlich auch an Silvester ab 22 Uhr. Der Mieterbund hält die Toleranz an diesem Abend allerdings für größer.",
+      "topic": "Gegenseitige Rücksichtnahme"
+    },
+    {
+      "title": "Enterben per Testament - wann Kinder Geld verlangen können",
+      "url": "https://www.volksstimme.de/leben/finanzen/enterben-per-testament-wann-kinder-geld-verlangen-konnen-4381203",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/ac052a5e-8ac8-4e18-9016-89b0341634a8.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Enterben heißt nicht automatisch, dass alle leer ausgehen.",
+      "topic": "Cora Schumacher"
+    },
+    {
+      "title": "Keine Zusatz-Rentenpunkte mehr durch Pflege in Teilrente",
+      "url": "https://www.volksstimme.de/leben/finanzen/keine-zusatz-rentenpunkte-mehr-durch-pflege-in-teilrente-4380662",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/76e99c48-85f4-471b-a43b-8a17bedd8ee4.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Pflege und Rente hängen zusammen: Zum 1. Januar 2027 endet eine Regelung für pflegende Menschen im Ruhestand.",
+      "topic": "Änderung zum 1. Januar"
+    },
+    {
+      "title": "Weihnachtsgeschenk taugt nicht? So klappt der Umtausch",
+      "url": "https://www.volksstimme.de/leben/finanzen/weihnachtsgeschenk-taugt-nicht-so-klappt-der-umtausch-4380357",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/25d846a2-19e7-48cb-9e10-7b05646b9182.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Oh du Selige: Gefällt ein Weihnachtsgeschenk nicht, kommt es mitunter auf die Kulanz des Händlers an, ob und inwiefern das Produkt umgetauscht werden kann.",
+      "topic": "Beim Kauf vergriffen"
+    },
+    {
+      "title": "Böller, Raketen und Co: Kennen Sie diese Silvesterregeln?",
+      "url": "https://www.volksstimme.de/leben/finanzen/boller-raketen-und-co-kennen-sie-diese-silvesterregeln-4379613",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/c19b31ba-87eb-44f3-9158-cedf98ee1866.jpeg?rect=0%2C66%2C2048%2C1152&width=100",
+      "image_title": "Aus weiter Ferne nicht nur gut, sondern auch sicher zu beobachten: Silvesterfeuerwerk.",
+      "topic": "Feuerwerk zum Jahreswechsel"
+    },
+    {
+      "title": "So lange haben Sie Zeit, Ihre Gutscheine einzulösen",
+      "url": "https://www.volksstimme.de/leben/finanzen/so-lange-haben-sie-zeit-ihre-gutscheine-einzulosen-4379153",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/d04b2b4c-350c-421a-970c-5c4a7e729059.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Gutscheine sind beliebte Weihnachtsgeschenke, werden danach allerdings gern mal vergessen.",
+      "topic": "Geschenk-Klassiker"
+    },
+    {
+      "title": "Depressionen: Wann geht es mir wieder besser?",
+      "url": "https://www.volksstimme.de/leben/gesundheit/depressionen-wann-geht-es-mir-wieder-besser-4382074",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/f21bddc6-6031-4275-84a7-9fdfa6c19ff1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wenn eine Depression nachlässt, passiert das selten über Nacht. Oft bemerkt das Umfeld die ersten kleinen Fortschritte sogar früher als die Betroffenen selbst.",
+      "topic": "Wenn sich der Schleier lichtet"
+    },
+    {
+      "title": "Fit ins neue Jahr? Was Anti-Kater-Mittel wirklich können",
+      "url": "https://www.volksstimme.de/leben/gesundheit/fit-ins-neue-jahr-was-anti-kater-mittel-wirklich-konnen-4381580",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/02c8408d-d8b8-4cf7-8907-9bc6d66576ce.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Erst feiern, dann eine Kapsel gegen den Kater? Die Verbraucherzentrale rät, sich nicht auf solche Versprechen zu verlassen.",
+      "topic": "Nahrungsergänzungsmittel"
+    },
+    {
+      "title": "Altes Brot und was sonst so wegmuss? Perfekt für Brotlinge",
+      "url": "https://www.volksstimme.de/leben/gesundheit/altes-brot-und-was-sonst-so-wegmuss-perfekt-fur-brotlinge-4380841",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/1c133ca9-f9dc-4ee5-9095-796f210a1b1d.jpeg?rect=0%2C640%2C1365%2C768&width=100",
+      "image_title": "In der Pfanne knusprig gebraten, passen die Bratlinge mit Zwiebeln, Spinat, Oliven und sontigen Resten prima zu Ofenpommes.",
+      "topic": "Rezept für Reste"
+    },
+    {
+      "title": "Intimwaschlotionen: 8 sind „sehr gut“ – aber auch nötig?",
+      "url": "https://www.volksstimme.de/leben/gesundheit/intimwaschlotionen-8-sind-sehr-gut-aber-auch-notig-4381452",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ffd3ee08-1e36-4146-95f8-7bac9e79a794.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Spezielle Intimwaschlotion ist nicht automatisch sanft: Wer solche Pflegeprodukte kauft, sollte laut „Öko-Test“ genau auf die Inhaltsstoffe schauen.",
+      "topic": "Hygiene"
+    },
+    {
+      "title": "Öko-Test findet TFA in allen geprüften Weizenprodukten",
+      "url": "https://www.volksstimme.de/leben/gesundheit/oko-test-findet-tfa-in-allen-gepruften-weizenprodukten-4381467",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c76e0a74-a434-40f3-8bf4-f1bc9c96adc9.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ewigkeitschemikalien auf dem Teller: TFA kann über landwirtschaftliche Spritzmittel in Weizenprodukte gelangen und sich in der Nahrungskette anreichern.",
+      "topic": "Brötchen, Couscous und Co."
+    },
+    {
+      "title": "Gesünder essen: Starten wir mit diesen Mini-Schritten!",
+      "url": "https://www.volksstimme.de/leben/gesundheit/gesunder-essen-starten-wir-mit-diesen-mini-schritten-4381369",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/35c9da2a-df12-4915-84ef-95cf31622be9.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Eine Mini-Veränderung, die jeder angehen kann: eine Handvoll mehr Gemüse und/oder Obst am Tag essen.",
+      "topic": "Gute Vorsätze"
+    },
+    {
+      "title": "Feuerwerk: So vermeiden Sie schlimme Unfälle",
+      "url": "https://www.volksstimme.de/leben/gesundheit/feuerwerk-so-vermeiden-sie-schlimme-unfalle-4380893",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/885c0c99-cada-42f9-8caf-d232608e86e1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Für viele Menschen gehört zum Jahreswechsel ein großes Feuerwerk dazu. Und damit immer auch eine Gefahr, die man aber verringern kann.",
+      "topic": "Verheerende Folgen möglich"
+    },
+    {
+      "title": "Wird 2027 das Jahr, in dem ich einen Halbmarathon laufe?",
+      "url": "https://www.volksstimme.de/leben/gesundheit/wird-2027-das-jahr-in-dem-ich-einen-halbmarathon-laufe-4380888",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/f28bca52-43fe-4c18-8890-41d594cc70d4.jpeg?rect=32%2C0%2C1984%2C1116&width=100",
+      "image_title": "Wer einen Halbmarathon mitlaufen möchte, sollte mindestens drei bis vier Monate Training dafür einplanen.",
+      "topic": "Sportliche Ziele"
+    },
+    {
+      "title": "Gourmet oder alles mixen: Welcher Reste-Kochtyp sind Sie?",
+      "url": "https://www.volksstimme.de/leben/gesundheit/gourmet-oder-alles-mixen-welcher-reste-kochtyp-sind-sie-4380849",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/5e125579-e0b5-4f80-99b7-16046e48ca1f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wie lange war das haltbar? Wer seine Vorräte regelmäßig kontrolliert, kann sie wunderbar in der Resteküche unterjubeln oder neue Rezepte kreieren.",
+      "topic": "Genießen statt wegwerfen"
+    },
+    {
+      "title": "Rücken stärken, Schmerzen vermeiden: 3 Übungen für zu Hause",
+      "url": "https://www.volksstimme.de/leben/gesundheit/rucken-starken-schmerzen-vermeiden-3-ubungen-fur-zu-hause-4380534",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/a7910f30-2ac6-4a3c-a2f4-c42439c3efa2.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Rückentraining muss nicht kompliziert sein: Beim „Katzenbuckel“ wird der Rücken langsam gewölbt und wieder gelockert.",
+      "topic": "Stabiler und mobiler"
+    },
+    {
+      "title": "Weihnachtsbaum: Nach dem Fest in den Garten?",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/weihnachtsbaum-nach-dem-fest-in-den-garten-4381740",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7160ebc3-fa35-4a77-882f-94a3552c4b58.jpeg?rect=32%2C0%2C1984%2C1116&width=100",
+      "image_title": "Ein Weihnachtsbaum mit Wurzeln hat Chancen zum Gartenbaum werden: Besonders gut stehen sie bei fachgerecht verpflanzten Bäumen mit dichtem Wurzelballen.",
+      "topic": "Bye-bye, Tanne!"
+    },
+    {
+      "title": "Kosten und Co.: Wann sich ein hydraulischer Abgleich lohnt",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/kosten-und-co-wann-sich-ein-hydraulischer-abgleich-lohnt-4381675",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/f0245d40-e580-4e2d-aef2-acb92995cd91.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die eine Heizung wird warm, die andere nicht? Ein hydraulischer Abgleich durch einen Fachbetrieb kann helfen, die Wärme gleichmäßig zu verteilen.",
+      "topic": "Effizient heizen"
+    },
+    {
+      "title": "Nachbarbaum wächst über den Zaun - wann darf man sägen?",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/nachbarbaum-wachst-uber-den-zaun-wann-darf-man-sagen-4381620",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ffccff0e-fb38-4abb-8347-8d6e03886347.jpeg?rect=0%2C197%2C2048%2C1152&width=100",
+      "image_title": "Nachbars Baum wächst bis aufs eigene Grundstück? Unerlaubtes Entfernen könnte teuer werden.",
+      "topic": "Gericht entscheidet"
+    },
+    {
+      "title": "Ohne Schrubben: Wird so die Raclette-Grillplatte sauber?",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/ohne-schrubben-wird-so-die-raclette-grillplatte-sauber-4381367",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/a23598e6-c8a8-4e53-8a19-75df7c1c5fe8.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nach dem Fest warten Fett und Eingebranntes: Wie lässt sich die Raclette-Grillplatte einfach reinigen?",
+      "topic": "Lifehack-Check"
+    },
+    {
+      "title": "Kreise und Flächen: So funktioniert Color Zoning",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/kreise-und-flachen-so-funktioniert-color-zoning-4381212",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/dabbb7be-efab-46fc-881e-55ec8977ae62.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Color Zoning an der Wand kann einen Bereich im Zimmer optisch hervorheben – ganz ohne Raumteiler.",
+      "topic": "Neue Farbakzente für die Wand"
+    },
+    {
+      "title": "Heiß, fettig, lebensgefährlich: Wenn der Fonduetopf brennt",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/heiss-fettig-lebensgefahrlich-wenn-der-fonduetopf-brennt-4380697",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/d2ed8854-2c98-44e4-af34-68e0720c39f2.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Öl fürs Fondue erhitzen? Lieber die Temperatur im Blick behalten – raucht es, ist es schon zu heiß.",
+      "topic": "Silvester-Tradition"
+    },
+    {
+      "title": "Container oder Restmüll - wohin mit zerbrochenem Glas?",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/container-oder-restmull-wohin-mit-zerbrochenem-glas-4380362",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/26c8c7ae-b901-48b4-98cb-d28045082fa3.jpeg?rect=0%2C112%2C2048%2C1152&width=100",
+      "image_title": "Glas ist nicht gleich Glas: Nach der Party stellt sich beim Aufräumen die Frage, was in den Altglascontainer darf – und was nicht.",
+      "topic": "Richtig entsorgen"
+    },
+    {
+      "title": "Schärfen und pflegen: So achten Sie gut auf Messers Schneide",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/scharfen-und-pflegen-so-achten-sie-gut-auf-messers-schneide-4379640",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/2da30c00-20dd-49e9-be31-361a0de810c3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nicht erst warten, bis das Messer stumpf ist: Regelmäßiges Wetzen kann die Schärfe erhalten.",
+      "topic": "Tipps rund ums Messer"
+    },
+    {
+      "title": "Gartenplanung im Winter: So gelingt die nächste Saison",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/gartenplanung-im-winter-so-gelingt-die-nachste-saison-4379600",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/cb508527-413e-4032-89e9-e391eaecaa7f.jpeg?rect=0%2C122%2C2048%2C1152&width=100",
+      "image_title": "Wenn der Garten Winterpause macht: Jetzt ist Zeit, Ideen für die neue Saison zu sammeln.",
+      "topic": "Beete, Böden, Tiere"
+    },
+    {
+      "title": "Wochenendhaus gekauft: Schwarzbauten müssen weichen",
+      "url": "https://www.volksstimme.de/leben/haus-und-garten/wochenendhaus-gekauft-schwarzbauten-mussen-weichen-4379386",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/24/ea8526e9-5f65-45fb-8aca-af4107a70d02.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Schuppen, Werkstätten und andere Anbauten auf Wochenendgrundstücken benötigen eine baurechtliche Genehmigung. Fehlt diese, kann der Abriss drohen.",
+      "topic": "Gericht bestätigt Abriss"
+    },
+    {
+      "title": "Schlechtes Arbeitszeugnis: Das können Sie tun",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/schlechtes-arbeitszeugnis-das-konnen-sie-tun-4381410",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/afb57bd2-fae5-459a-abec-5d56266a314c.jpeg?rect=0%2C60%2C2048%2C1152&width=100",
+      "image_title": "Der Arbeitgeber hat rechtlich gesehen die Formulierungshoheit in Sachen Arbeitszeugnis - aber er darf nichts Falsches behaupten.",
+      "topic": "Unzufrieden mit Bewertung?"
+    },
+    {
+      "title": "Arbeitszeugnis: Was zählt es noch in Zeiten von KI?",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/arbeitszeugnis-was-zahlt-es-noch-in-zeiten-von-ki-4381411",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/aac1eca1-6778-4b6d-8a6d-5d748d2f9683.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Mithilfe von KI lassen sich Kompetenzen und Fähigkeiten aus Dokumenten herausfiltern.",
+      "topic": "Bewerbung"
+    },
+    {
+      "title": "„Frohes neues Jahr!“ - Wie lange ist das Jahr neu genug?",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/frohes-neues-jahr-wie-lange-ist-das-jahr-neu-genug-4381240",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/0e8e1850-a96b-4b3b-9a8f-3ba95d728e43.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "„Frohes Neues!“ – „Für das laufende Jahr oder schon für das nächste?“ Wie lange sind Neujahrsgrüße noch okay – und was antwortet man wann?",
+      "topic": "Bis ins Unendliche grüßen"
+    },
+    {
+      "title": "Neugier statt Frust: Das hilft bei der Jobsuche mit 50 plus",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/neugier-statt-frust-das-hilft-bei-der-jobsuche-mit-50-plus-4380973",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/9f3bbc68-0c6a-4412-bf99-2b2fd41c9880.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nicht nur zurückblicken, sondern neugierig nach vorn schauen: Karrierecoach Bernd Slaghuis empfiehlt Menschen über 50, sich zu fragen, was ihnen Energie gibt.",
+      "topic": "Berufliche Zukunft gestalten"
+    },
+    {
+      "title": "Minijob: Diese Änderungen kommen 2027",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/minijob-diese-anderungen-kommen-2027-4380377",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/a33147ac-d67e-4fd4-943b-8fba8aa1c6c8.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Mindestlohn steigt – die Minijob-Verdienstgrenze zieht mit.",
+      "topic": "Steigender Mindestlohn"
+    },
+    {
+      "title": "Duzen oder Siezen im Job: Was ein Chef vorschreiben kann",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/duzen-oder-siezen-im-job-was-ein-chef-vorschreiben-kann-4380306",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/21bfd1f2-0973-4feb-9b1d-67ad417900ac.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Umgangsformen im Betrieb: Der Chef oder die Chefin müssen die Persönlichkeitsrechte der Mitarbeitenden beachten.",
+      "topic": "Fragen aus dem Arbeitsrecht"
+    },
+    {
+      "title": "Beruflich Bilanz ziehen: Mit sieben Fragen 2027 durchstarten",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/beruflich-bilanz-ziehen-mit-sieben-fragen-2027-durchstarten-4379584",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/bf5ce4ea-abec-4060-a805-9c154fa8b662.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Was lief im letzten Jahr gut, was nicht? Der Blick zurück ist besonders wichtig für den Blick nach vorn.",
+      "topic": "Passt der Job noch?"
+    },
+    {
+      "title": "Selbstständiges Business: Was bei Existenzangst hilft",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/selbststandiges-business-was-bei-existenzangst-hilft-4379319",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/24/bac41b5d-32a5-47ba-a1de-8724c1e3f992.jpeg?rect=0%2C126%2C2048%2C1152&width=100",
+      "image_title": "Im Alarmzustand: Sorgen und Ängste können Selbstständige innerlich stark belasten.",
+      "topic": "Psychologin gibt Tipps"
+    },
+    {
+      "title": "Bröckelnde Branche: Soll ich gehen oder bleiben?",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/brockelnde-branche-soll-ich-gehen-oder-bleiben-4378701",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/5b6d211a-05c7-4bcf-86fc-6632d24e0641.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wo kann ich meine Fähigkeiten sinnvoll einbringen? Droht ein Stellenabbau, heißt es Ruhe zu bewahren und eine gründliche Bestandsaufnahme zu machen.",
+      "topic": "Arbeitsmarkt"
+    },
+    {
+      "title": "Mittagspause: Darf ich durcharbeiten und früher gehen?",
+      "url": "https://www.volksstimme.de/leben/job-und-bildung/mittagspause-darf-ich-durcharbeiten-und-fruher-gehen-4377502",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/970b167f-7a39-4c70-b629-09e9e566fb35.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Wenn eine Arbeitgeberin sagt, es gibt zwingend eine Stunde Mittagspause, dann muss man die auch einhalten.",
+      "topic": "Fragen aus dem Arbeitsrecht"
+    },
+    {
+      "title": "Experte: Sommerurlaub lieber früh buchen",
+      "url": "https://www.volksstimme.de/leben/reisen/experte-sommerurlaub-lieber-fruh-buchen-4381420",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/12937891-55b5-4751-bfd7-382f30b50072.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ruhiges Meer, Sandstrand, blauer Himmel: Wer früh bucht, kann sich auch umso länger auf seinen Traumurlaub freuen.",
+      "topic": "Reiseplanung"
+    },
+    {
+      "title": "So wird 2027 unser Urlaub",
+      "url": "https://www.volksstimme.de/leben/reisen/so-wird-2027-unser-urlaub-4381417",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/0bd5d5db-5868-4336-b93d-b5939604087d.jpeg?rect=0%2C129%2C2048%2C1152&width=100",
+      "image_title": "Strand auf Ibiza: Das Mittelmeer liegt in der Gunst der deutschen Reisenden weiter ganz vorn.",
+      "topic": "7 Thesen zum Reisen"
+    },
+    {
+      "title": "Schneemassen und Heißwasser: Warum Japans Skigebiete boomen",
+      "url": "https://www.volksstimme.de/leben/reisen/schneemassen-und-heisswasser-warum-japans-skigebiete-boomen-4381415",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/caddebdd-a456-4a53-86df-62f651471451.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Niseko United ist Hokkaidos größtes Skigebiet. Es setzt sich aus vier Resorts an den Flanken eines Vulkans zusammen.",
+      "topic": "Hokkaido und Honshu"
+    },
+    {
+      "title": "Weingut-Hopping in Kalifornien: Kann man da trocken bleiben?",
+      "url": "https://www.volksstimme.de/leben/reisen/weingut-hopping-in-kalifornien-kann-man-da-trocken-bleiben-4380047",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/80b19c18-f76b-4ed6-87b7-01bf94eb81e8.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Anwesen im Napa Valley: die Francis Ford Coppola Winery.",
+      "topic": "Roadtrip"
+    },
+    {
+      "title": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden",
+      "url": "https://www.volksstimme.de/leben/reisen/sri-lanka-verstoss-gegen-artenschutz-kann-teuer-werden-4378998",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/ceec07dd-314c-4f04-9ff7-5ac8c1012497.jpeg?rect=0%2C108%2C2048%2C1152&width=100",
+      "image_title": "Strenge Regeln: Sri Lanka ahndet Verstöße gegen den Natur- und Artenschutz mit hohen Geldstrafen.",
+      "topic": "Behörde warnt"
+    },
+    {
+      "title": "Rollstuhlfahrer gründet Plattform für barrierefreie Hotels",
+      "url": "https://www.volksstimme.de/leben/reisen/rollstuhlfahrer-grundet-plattform-fur-barrierefreie-hotels-4378751",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/72c05557-7d59-47fc-8ea3-cee697e10801.jpeg?rect=0%2C592%2C1536%2C864&width=100",
+      "image_title": "Mostafa Nageeb ist Gründer von Wheelie Travel - und reist selbst leidenschaftlich gern.",
+      "topic": "Wheelie Travel"
+    },
+    {
+      "title": "Hütten-Tour mit Karacho: Auf Skiern rund um den Hochkönig",
+      "url": "https://www.volksstimme.de/leben/reisen/hutten-tour-mit-karacho-auf-skiern-rund-um-den-hochkonig-4377793",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/9dbcd8fd-0102-49b1-9b96-31cf4e104274.jpeg?rect=0%2C0%2C2172%2C1687&width=100",
+      "image_title": "Als Erster auf der Piste. Manchmal trifft man sogar Ski-Star Niki Hosp.",
+      "topic": "Österreich"
+    },
+    {
+      "title": "Service Hochkönig",
+      "url": "https://www.volksstimme.de/leben/reisen/service-hochkonig-4377771",
+      "topic": "Info"
+    },
+    {
+      "title": "Meide den Mittwoch: Autobahnen füllen sich vor dem Fest",
+      "url": "https://www.volksstimme.de/leben/reisen/meide-den-mittwoch-autobahnen-fullen-sich-vor-dem-fest-4377715",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/6e398b3c-d189-45e9-bc93-7c3f58f9fe6b.jpeg?rect=0%2C178%2C2048%2C1152&width=100",
+      "image_title": "Erst zu den Liebsten, dann in den Winterurlaub: Direkt vor und nach den Weihnachtsfeiertagen wird's auf den Autobahnen eher voll, statt besinnlich.",
+      "topic": "Stauprognose"
+    },
+    {
+      "title": "Abgegriffener Reisepass, Flug verweigert - war das rechtens?",
+      "url": "https://www.volksstimme.de/leben/reisen/abgegriffener-reisepass-flug-verweigert-war-das-rechtens-4375565",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/17/23dd0ad4-ad3f-4655-97f7-3d6504c3b7a0.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ein abgegriffener Reisepass wird zum Problem: Wie unversehrt muss das Dokument sein, damit es noch gültig ist?",
+      "topic": "Reiserecht"
+    },
+    {
+      "title": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen",
+      "url": "https://www.volksstimme.de/leben/technik/snapchat-zahlt-bis-zu-500-millionen-dollar-nach-ermittlungen-4381946",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/6e4f51ba-ccf2-4144-9a9d-a63bd7de1365.jpeg?rect=0%2C182%2C2048%2C1152&width=100",
+      "image_title": "Snapchat wurde vor allem für von allein verschwindende Bilder bekannt. (Archivbild)",
+      "topic": "Online-Plattform"
+    },
+    {
+      "title": "Suchtreffer ohne KI wieder ganz nach vorn holen",
+      "url": "https://www.volksstimme.de/leben/technik/suchtreffer-ohne-ki-wieder-ganz-nach-vorn-holen-4381790",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/d7ca79d9-66ec-4e15-a2cf-690558abdd15.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nicht jede Suche braucht eine KI-Zusammenfassung. „Just the Links“ soll bei Google und Bing wieder die gewohnte Linkliste nach oben holen.",
+      "topic": "„Just the Links“"
+    },
+    {
+      "title": "US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
+      "url": "https://www.volksstimme.de/leben/technik/us-behorde-weitet-untersuchung-von-teslas-turschlossern-aus-4381336",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/e5d7c82a-5581-44a1-bc1a-e31b3841cd89.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die US-Untersuchung umfasst nun 3,7 Millionen Tesla-Fahrzeuge. (Archivbild)",
+      "topic": "Sicherheitsbedenken"
+    },
+    {
+      "title": "Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
+      "url": "https://www.volksstimme.de/leben/technik/lunarlink-musks-spacex-plant-satelliten-internet-fur-mond-4381325",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/fb96df75-86e8-4847-8d30-383c78c09ce5.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "SpaceX hat große Pläne für den Mond. (Archivbild)",
+      "topic": "Neues Projekt"
+    },
+    {
+      "title": "Google: Hacker erbeuten Softwarecode von zwei KI-Modellen",
+      "url": "https://www.volksstimme.de/leben/technik/google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen-4381313",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/03cb3df3-841c-4900-8e8e-5903df98e9cf.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Google vermarktet seine KI-Modelle unter dem Namen Gemini. (Archivbild)",
+      "topic": "Künstliche Intelligenz"
+    },
+    {
+      "title": "Führende KI-Chefs zu Anhörung im US-Kongress",
+      "url": "https://www.volksstimme.de/leben/technik/fuhrende-ki-chefs-zu-anhorung-im-us-kongress-4381291",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/ea067744-7504-4f4b-b249-b7ec411af9ce.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der US-Kongress will eine aktivere Rolle bei der Regulierung Künstlicher Intelligenz übernehmen. (Archivbild)",
+      "topic": "Künstliche Intelligenz"
+    },
+    {
+      "title": "T-Online-Mails lassen sich nicht abrufen? Was jetzt hilft",
+      "url": "https://www.volksstimme.de/leben/technik/t-online-mails-lassen-sich-nicht-abrufen-was-jetzt-hilft-4381142",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/787170f2-11d3-44bf-a9f4-d19a54402aa8.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wer derzeit Probleme mit T-Online-Mails hat, sollte Passwörter neu setzen, rät die Telekom.",
+      "topic": "Nachrichten kommen nicht durch"
+    },
+    {
+      "title": "Frohes Neues: Messenger-Nachrichten einfach planen",
+      "url": "https://www.volksstimme.de/leben/technik/frohes-neues-messenger-nachrichten-einfach-planen-4380899",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/3898e3d3-c771-4a8c-a184-7b0564d36fc4.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Was kommt nach Weihnachten? - Silvester, genau. Wer zwischen den Jahren schon die Neujahrsgrüße als Messenger-Nachricht vorbereitet, hat weniger Stress.",
+      "topic": "Terminierte Grüße gehen raus"
+    },
+    {
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+      "url": "https://www.volksstimme.de/leben/technik/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-4380784",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/67171759-bd7a-4836-a2c5-88db1e53a7ca.jpeg?rect=0%2C55%2C2048%2C1152&width=100",
+      "image_title": "Metas „Muse“ ist hierzulande seit Anfang Dezember für Nutzerinnen und Nutzer ab 18 Jahren verfügbar.",
+      "topic": "Kritik an Nutzungsbedingungen"
+    },
+    {
+      "title": "Kryptowerte unter Druck - Hackerangriff auf Coinbase",
+      "url": "https://www.volksstimme.de/leben/technik/kryptowerte-unter-druck-hackerangriff-auf-coinbase-4380657",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/1b3b867c-ba03-4ecf-bb31-04c6c6a659e5.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Coinbase zufolge ist die Sicherheitslücke inzwischen behoben worden. (Symbolbild)",
+      "topic": "Attacke auf Kryptobörse"
+    },
+    {
+      "title": "Verein für Bestattungskultur begrüßt Ausnahmen zur Sargpflicht",
+      "url": "https://www.volksstimme.de/leben/trauer/verein-fur-bestattungskultur-begrusst-ausnahmen-zur-sargpflicht-3178779",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/5/31/54e8d537-c00d-403b-b3ec-3778c092212b.jpeg?rect=4%2C18%2C1996%2C962&width=100",
+      "image_title": "Beisetzung ohne Sarg soll für alle Menschen möglich sein, auch wenn keine religiösen Gründe vorliegen.",
+      "topic": "Bestattung"
+    },
+    {
+      "title": "Den Tag X planen: Schon zu Lebzeiten an die Beerdigung denken",
+      "url": "https://www.volksstimme.de/leben/trauer/den-tag-x-planen-schon-zu-lebzeiten-an-die-beerdigung-denken-3178777",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/5/31/49385b6c-0e35-420e-8d26-904f66e80e92.jpeg?rect=3%2C1972%2C2991%2C1824&width=100",
+      "image_title": "Der Gedanke an den eigenen Tod ist für viele Menschen natürlich nicht angenehm.",
+      "topic": "Bestattung"
+    },
+    {
+      "title": "Recht: Was bei Bestattungen erlaubt ist",
+      "url": "https://www.volksstimme.de/leben/trauer/recht-was-bei-bestattungen-erlaubt-ist-1097500",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/3/be37c0b9-ad54-48bf-b38b-7ab2a203d39e.jpeg?width=100",
+      "image_title": "Recht: Was bei Bestattungen erlaubt ist",
+      "topic": "Friedhof"
+    },
+    {
+      "title": "Was im Todesfall zu tun ist",
+      "url": "https://www.volksstimme.de/leben/trauer/was-im-todesfall-zu-tun-ist-1004229",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/3/bcdccc4b-e0bf-40f8-8eb0-2bf93b7fd83e.jpeg?width=100",
+      "image_title": "Was im Todesfall zu tun ist",
+      "topic": "Hinterbliebene"
+    },
+    {
+      "title": "Tipps für die eigene Beerdigung",
+      "url": "https://www.volksstimme.de/leben/trauer/tipps-fur-die-eigene-beerdigung-884541",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/3/98d84f4d-42a2-4cbb-8594-32769d9a3480.jpeg?width=100",
+      "image_title": "Tipps für die eigene Beerdigung",
+      "topic": "Bestattung"
+    },
+    {
+      "title": "Bei der Grabpflege helfen lassen",
+      "url": "https://www.volksstimme.de/leben/trauer/bei-der-grabpflege-helfen-lassen-1937745",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/20/680f54ee-c313-481b-8662-77850da6c459.jpeg?width=100",
+      "image_title": "Bei der Grabpflege helfen lassen",
+      "topic": "Friedhof"
+    },
+    {
+      "title": "Den Tod nicht verdrängen",
+      "url": "https://www.volksstimme.de/leben/trauer/den-tod-nicht-verdrangen-1907417",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/20/c5d13c63-5f43-44df-86fa-3a184ef4ebe6.jpeg?width=100",
+      "image_title": "Den Tod nicht verdrängen",
+      "topic": "Trauer"
+    },
+    {
+      "title": "Wenn Trauer krank macht",
+      "url": "https://www.volksstimme.de/leben/trauer/wenn-trauer-krank-macht-734679",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/3/ecd98a6f-5038-44e6-b077-cdde32ebe891.jpeg?width=100",
+      "image_title": "Wenn Trauer krank macht",
+      "topic": "Trauerarbeit"
+    },
+    {
+      "title": "Erbvertrag kann Testament ersetzen",
+      "url": "https://www.volksstimme.de/leben/trauer/erbvertrag-kann-testament-ersetzen-693214",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/3/a8455531-7d9e-4dda-be0c-51dd36817c81.jpeg?width=100",
+      "image_title": "Erbvertrag kann Testament ersetzen",
+      "topic": "Erbrecht"
+    },
+    {
+      "title": "Über Leben, Tod und Sterben: \"Jenseite\" will Tod und Trauer aus dem Abseits holen",
+      "url": "https://www.volksstimme.de/leben/trauer/uber-leben-tod-und-sterben-jenseite-will-tod-und-trauer-aus-dem-abseits-holen-570571",
+      "image_url": "https://bmg-images.forward-publishing.io/2021/4/3/4e1e10bc-09c0-4329-99a9-8ad61d929d23.jpeg?width=100",
+      "image_title": "Über Leben, Tod und Sterben: \"Jenseite\" will Tod und Trauer aus dem Abseits holen"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "timestamp": "2026-12-31T11:59:00+00:00",
+  "url": "https://www.t-online.de/heim-garten/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Dieses heimische Gewächs verliert seinen Lebensraum",
+      "url": "https://www.t-online.de/heim-garten/aktuelles/id_101596472/gemeiner-wacholder-darum-kuert-naturgarten-ihn-zur-wildpflanze-2027.html",
+      "image_url": "https://images.t-online.de/2026/12/yHGfwN-IqCXw/0x268:5456x3069/fit-in/1920x0/gemeiner-wacholder-die-beeren-sind-violett-bis-schwarzblau.jpg",
+      "image_title": "Gemeiner Wacholder: Die Beeren sind violett bis Schwarzblau."
+    },
+    {
+      "title": "Das ändert sich beim Energieausweis",
+      "url": "https://www.t-online.de/heim-garten/aktuelles/id_101539080/das-aendert-sich-ab-2027-energieausweis-wird-strenger.html",
+      "image_url": "https://images.t-online.de/2021/09/64546572v3/50x0:540x360/fit-in/540x0/der-energieausweis-fuer-den-bereich-klimafreundlichen-neubau-gibt-es-qualifizierte-fachkraefte.jpg",
+      "image_title": "Der Energieausweis zeigt die Energieeffizienz Ihres Hauses an."
+    },
+    {
+      "title": "Müssen alte Ferraris-Zähler 2027 raus?",
+      "url": "https://www.t-online.de/heim-garten/aktuelles/id_101576124/ferraris-zaehler-muessen-diese-2027-wirklich-raus-.html",
+      "image_url": "https://images.t-online.de/2026/12/A7pdwBmB4mvA/6x0:6036x4024/fit-in/1920x0/energie-stromversorgung-stromzaehler-mit-zaehlwerk-und-drehscheibe-energieversorgung-energy-power-supply-electricity-meter-with-counter-and-turntable-energy-supply.jpg",
+      "image_title": "imago images 139177329"
+    },
+    {
+      "title": "EU verschärft ihre Trinkwasserrichtlinie",
+      "url": "https://www.t-online.de/heim-garten/aktuelles/id_101588532/eu-trinkwasserrichtlinie-neue-grenzwerte-fuer-blei-pfas-und-bpa-kommen.html",
+      "image_url": "https://images.t-online.de/2026/11/EggTPsjqhi7N/0x0:8256x5504/fit-in/1920x0/03-012024-trinkwasser-laeuft-aus-dem-wasserhahn-in-einer-kueche-in-bad-woerishofen-bayern-in-ein-glas-03-012024-wasser-aus-dem-wasserhahn-03-012024-wasser-aus-dem-wasserhahn-03-01-2024-drinking-water-runs-from-the-tap-into-a-glass-in-a-kitchen-in-bad-woerishofen-bavaria-03-01-2024-water-from-the-tap-03-01-2024-water-from-the-tap.jpg",
+      "image_title": "imago images 0383466367"
+    },
+    {
+      "title": "Heizen mit der Wärmepumpe wird 2027 günstiger",
+      "url": "https://www.t-online.de/heim-garten/aktuelles/id_101587334/ab-januar-heizen-mit-der-waermepumpe-wird-2027-guenstiger.html",
+      "image_url": "https://images.t-online.de/2026/11/7E5WFfLGeZzm/0x0:8256x5504/fit-in/1920x0/wa-rmepumpe-vor-einem-wohnhaus-im-winter-hamburg-deutschland-heat-pump-in-front-of-a-residential-building-in-winter-hamburg-germany-nur-fuer-redaktionelle-zwecke-editorial-use-only.jpg",
+      "image_title": "imago images 0844851773"
+    },
+    {
+      "title": "Das passiert, wenn Sie Bettwäsche nur bei 30 Grad waschen",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_100485650/bettwaesche-besser-nicht-nur-bei-30-grad-waschen-das-kann-passieren.html",
+      "image_url": "https://images.t-online.de/2021/11/88537504v6/150x102:1620x1080/fit-in/1620x0/die-passende-bettwaesche-sorgt-auch-in-kuehlen-winternaechten-fuer-ein-gutes-schlafklima.jpg",
+      "image_title": "Die passende Bettwäsche sorgt auch in kühlen Winternächten für ein gutes Schlafklima."
+    },
+    {
+      "title": "Darf man an Silvester oder Neujahr staubsaugen?",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_101578456/darf-man-an-silvester-oder-neujahr-staubsaugen-.html",
+      "image_url": "https://images.t-online.de/2026/12/nol1Au2YJVoJ/0x0:2121x1414/fit-in/1920x0/image.jpg",
+      "image_title": "Saubermachen nach Silvester"
+    },
+    {
+      "title": "So bleibt der Glücksklee jahrelang schön",
+      "url": "https://www.t-online.de/heim-garten/zimmerpflanzen/id_72181674/gluecksklee-richtig-pflegen-so-haelt-er-viele-jahre.html",
+      "image_url": "https://images.t-online.de/2021/09/84853414v2/136x92:1459x973/fit-in/1459x0/sauerklee-am-entsprechenden-standort-waechst-der-gluecksklee-schnell-und-stark.jpg",
+      "image_title": "Oxalis tetraphylla; four-bladed"
+    },
+    {
+      "title": "Den alten Weihnachtsbaum als Frostschutz nutzen",
+      "url": "https://www.t-online.de/heim-garten/garten/gartenarbeit/id_52889874/den-weihnachtsbaum-entsorgen-tipps-fuer-sinnvolle-nutzung.html",
+      "image_url": "https://images.t-online.de/2021/11/67226734v1/50x0:540x360/fit-in/540x0/den-alten-weihnachtsbaum-kann-man-sinnvoll-einsetzen.jpg",
+      "image_title": "Den alten Weihnachtsbaum kann man sinnvoll einsetzen."
+    },
+    {
+      "title": "Darum hängen mancherorts Schneebesen in Sträuchern",
+      "url": "https://www.t-online.de/heim-garten/garten/tiere/voegel/id_101051398/voegel-fuettern-im-winter-darum-haengen-schneebesen-in-straeuchern.html",
+      "image_url": "https://images.t-online.de/2025/12/6ShesTYWCgtR/0x0:1889x1259/fit-in/1889x0/schneebesen-koennen-nicht-nur-zum-kochen-verwendet-werden.jpg",
+      "image_title": "Schneebesen können nicht nur zum Kochen verwendet werden."
+    },
+    {
+      "title": "Vögel im Winter füttern: Finger weg von dieser Nahrung",
+      "url": "https://www.t-online.de/heim-garten/garten/tiere/voegel/id_52317388/voegel-richtig-fuettern-welche-nahrung-im-winter-vermieden-werden-sollte.html",
+      "image_url": "https://images.t-online.de/2021/09/76175680v2/150x135:1620x1080/fit-in/1620x0/meise-selbst-naturschuetzer-streiten-ob-das-fuettern-von-voegeln-im-winter-sinnvoll-ist-symbolbild.jpg",
+      "image_title": "Meise am Meisenknödel"
+    },
+    {
+      "title": "Piranhas: Wo leben sie und wie gefährlich sind sie?",
+      "url": "https://www.t-online.de/heim-garten/garten/tiere/id_100659838/piranhas-wo-leben-sie-und-wie-gefaehrlich-sind-sie-.html",
+      "image_url": "https://images.t-online.de/2025/06/gQAYRqIFfnlj/0x76:4000x2667/fit-in/1920x0/nahaufnahme-eines-piraya-piranhas-nahaufnahme-eines-piraya-piranhas-copyright-xzoonar-com-manfredxyx-22616224.jpg",
+      "image_title": "imago images 0795686314"
+    },
+    {
+      "title": "Ein Grünspecht im Garten – Bedeutung für Ihren Außenbereich",
+      "url": "https://www.t-online.de/heim-garten/garten/tiere/voegel/id_100631630/ein-gruenspecht-im-garten-bedeutung-fuer-ihren-aussenbereich.html",
+      "image_url": "https://images.t-online.de/2021/07/84601830v3/0x37:1920x1280/fit-in/1920x0/2014-gruenspecht.jpg",
+      "image_title": "2014: Grünspecht"
+    },
+    {
+      "title": "Wäschewaschen: Fehler kostet viel Geld",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_46554566/waeschewaschen-sechs-haeufige-fehler-treiben-die-stromrechnung-in-die-hoehe.html",
+      "image_url": "https://images.t-online.de/2021/08/88126814v2/150x213:1620x1080/fit-in/1620x0/waschmaschine-eine-verringerung-der-waschtemperatur-kann-bereits-energie-und-somit-kosten-sparen.jpg",
+      "image_title": "Waschmaschine: Eine Verringerung der Waschtemperatur kann bereits Energie und somit Kosten sparen."
+    },
+    {
+      "title": "Das passiert, wenn Sie nie gründlich putzen",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_100473118/hygiene-im-haushalt-das-passiert-mit-ihrem-leben-wenn-sie-selten-putzen.html",
+      "image_url": "https://images.t-online.de/2023/03/8piSZND91ofX/0x1:2119x1413/fit-in/1920x0/toilette-putzen-einige-hausmittel-reichen-um-urinstein-zu-entfernen.jpg",
+      "image_title": "Toilette putzen: Einige Hausmittel reichen, um Urinstein zu entfernen."
+    },
+    {
+      "title": "Darf man Schraubdeckel in den Glascontainer werfen?",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_73170638/muell-altglas-entsorgen-darf-der-schraubdeckel-drauf-bleiben-.html",
+      "image_url": "https://images.t-online.de/2021/09/86434926v2/37x62:396x264/fit-in/396x0/ein-schraubglas-mit-deckel-wie-trennt-man-altglas-und-co-eigentlich-richtig.jpg",
+      "image_title": "Ein Schraubglas mit Deckel: Wie trennt man Altglas und Co. eigentlich richtig?"
+    },
+    {
+      "title": "Küchenrolle: Das machen wir beim Entsorgen oftmals falsch",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_87634552/kuechenrolle-entsorgen-warum-viele-deutsche-hier-einen-fehler-machen.html",
+      "image_url": "https://images.t-online.de/2021/05/87642300v3/150x100:1620x1080/fit-in/1620x0/kuechenkrepp-zum-aufwischen-die-sogenannten-hygienepapiere-sind-beliebt-umweltschuetzer-beobachten-den-trend-mit-sorge-denn-er-geht-zu-lasten-der-umwelt.jpg",
+      "image_title": "Küchenkrepp zum Aufwischen: Die sogenannten Hygienepapiere sind beliebt. Umweltschützer beobachten den Trend mit Sorge, denn er geht zu Lasten der Umwelt."
+    },
+    {
+      "title": "Entkalkungsanlagen im Vergleich: Welche lohnt sich?",
+      "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_73675414/entkalkungsanlagen-im-vergleich-welche-methode-lohnt-sich-.html",
+      "image_url": "https://images.t-online.de/2021/09/80858460v4/152x203:1615x1077/fit-in/1615x0/kalk-die-ablagerungen-auf-den-armaturen-sind-nervig-aber-nicht-gefaehrlich.jpg",
+      "image_title": "Ein verkalkter Wasserhahn"
+    },
+    {
+      "title": "Haustypen im Vergleich: Was passt zu Ihnen?",
+      "url": "https://www.t-online.de/heim-garten/bauen/hausbau/id_100640230/haustypen-im-vergleich-diese-bauweisen-machen-ihr-eigenheim-bezahlbar.html",
+      "image_url": "https://images.t-online.de/authors/2024/08/ile5JG45dqB9/667x0:2667x2667/fit-in/1920x0/image.jpg",
+      "image_title": "T-Online"
+    },
+    {
+      "title": "Das sollten Sie nach einem Einbruch nicht tun",
+      "url": "https://www.t-online.de/heim-garten/bauen/einbruchschutz/id_100949118/einbruch-verarbeiten-diese-schritte-helfen-ihnen-jetzt-wirklich-weiter.html",
+      "image_url": "https://images.t-online.de/2021/05/84307940v6/1x0:1917x1278/fit-in/1917x0/eine-frau-weint-nur-wenige-menschen-kommen-mit-der-situation-dass-diebe-in-ihrem-haus-waren-klar-fuer-viele-opfer-ist-der-einbruch-eine-enorme-seelische-belastung-symbolbild.jpg",
+      "image_title": "Woman sitting on windowsill, looking out of window, crying"
+    },
+    {
+      "title": "Ist Schlösserknacken wirklich so einfach?",
+      "url": "https://www.t-online.de/heim-garten/bauen/einbruchschutz/id_100516000/schloesserknacken-warum-haarnadeln-meist-versagen-das-raten-profis.html",
+      "image_url": "https://images.t-online.de/2022/04/65508360v1001/0x0:600x400/fit-in/600x0/einbruchschutztechnik6.jpg",
+      "image_title": "Einbruchschutztechnik6"
+    },
+    {
+      "title": "Silikonfugen: Wie Sie die Trockenzeit beeinflussen können",
+      "url": "https://www.t-online.de/heim-garten/bauen/hausbau/id_67105786/silikon-trockenzeit-der-fugen-das-sollten-sie-beachten.html",
+      "image_url": "https://images.t-online.de/2021/09/70924168v2/50x0:540x360/fit-in/540x0/arbeiten-sie-zuegig-und-lassen-sie-dem-silikon-ausreichend-zeit-zum-trocknen.jpg",
+      "image_title": "Arbeiten Sie zügig und lassen Sie dem Silikon ausreichend Zeit zum Trocknen"
+    },
+    {
+      "title": "Unauffällige Geldverstecke: Gibt es sie? Und wenn ja, wo?",
+      "url": "https://www.t-online.de/heim-garten/bauen/einbruchschutz/id_92145206/geldverstecke-zu-hause-tipps-fuer-mehr-sicherheit-im-eigenheim.html",
+      "image_url": "https://images.t-online.de/2022/05/92146056v2/150x102:1620x1080/fit-in/1620x0/aufbewahrung-nahezu-jedes-geldversteck-ist-auch-bei-einbrechern-bekannt.jpg",
+      "image_title": "Aufbewahrung: Nahezu jedes Geldversteck ist auch bei Einbrechern bekannt."
+    },
+    {
+      "title": "Mit diesen Faltanleitungen entstehen schöne Serviettenfiguren",
+      "url": "https://www.t-online.de/heim-garten/wohnen/id_71548990/servietten-falten-so-gelingen-dekorative-figuren-fuer-festliche-tische.html",
+      "image_url": "https://images.t-online.de/2021/09/84857810v2/150x99:1620x1080/fit-in/1620x0/faltfiguren-am-besten-lassen-sich-servietten-aus-duennem-baumwollstofffalten.jpg",
+      "image_title": "Gefaltete Serviette"
+    },
+    {
+      "title": "Warum Sie Ihren Balkon jetzt aufräumen sollten",
+      "url": "https://www.t-online.de/heim-garten/wohnen/id_52720682/silvester-wie-sie-braende-vermeiden-und-ihre-wohnung-schuetzen.html",
+      "image_url": "https://images.t-online.de/2021/09/87060362v2/150x198:1620x1080/fit-in/1620x0/fahrrad-auf-balkon-verirrte-raketen-koennen-auf-vollgeraeumten-balkonen-braende-entfachen.jpg",
+      "image_title": "Fahrrad auf Balkon: Verirrte Raketen können auf vollgeräumten Balkonen Brände entfachen."
+    },
+    {
+      "title": "Mit diesen Tricks Eingebranntes vom Keramikkochfeld schnell entfernen",
+      "url": "https://www.t-online.de/heim-garten/wohnen/id_59521992/hausputz-keramikkochfeld-reinigen-die-besten-tipps-und-hausmittel.html",
+      "image_url": "https://images.t-online.de/2021/08/83459850v2/150x0:1620x1080/fit-in/1620x0/ceranfeld-angebranntes-laesst-sich-mit-den-richtigen-mitteln-leicht-entfernen.jpg",
+      "image_title": "Ceranfeld"
+    },
+    {
+      "title": "Schwarzer Schimmel: Das hilft gegen den Pilz an der Wand",
+      "url": "https://www.t-online.de/heim-garten/wohnen/id_100109322/schwarzer-schimmel-an-der-wand-ist-das-gefaehrlich-.html",
+      "image_url": "https://images.t-online.de/2023/01/WNtn5q33AwOV/0x86:2048x1365/fit-in/1920x0/feuchtigkeit-wasserschaden-in-einer-sanierungsbeduerftigen-wohnung-in-der-naehe-einer-steckdose.jpg",
+      "image_title": "Schimmel: Nach einem Wasserschaden steigt das Risiko für einen Schimmelbefall."
+    },
+    {
+      "title": "Nicht in den Restmüll: Wie Sie mit Kronkorken Geld verdienen",
+      "url": "https://www.t-online.de/heim-garten/wohnen/id_100596936/restmuell-kronkorken-nicht-wegwerfen-so-verdienen-sie-geld-mit-ihnen.html",
+      "image_url": "https://images.t-online.de/2025/02/ldc11VcFQ6-Q/7x0:3986x2657/fit-in/1920x0/drei-kronkorken.jpg",
+      "image_title": "imago images 0259378178"
+    },
+    {
+      "title": "Wärmeplanung: Diese Fristen müssen Hausbesitzer kennen",
+      "url": "https://www.t-online.de/heim-garten/energie/id_100894396/gasnetze-werden-stillgelegt-hier-erfahren-verbraucher-ob-es-sie-trifft.html",
+      "image_url": "https://images.t-online.de/authors/2025/10/23xLRK2nxFv4/284x0:1701x1701/fit-in/1701x0/image.jpg"
+    },
+    {
+      "title": "Ölheizung austauschen: Was macht man mit dem Heizöl?",
+      "url": "https://www.t-online.de/heim-garten/energie/id_100926894/heizoel-verkaufen-was-sie-beim-heizungstausch-wissen-sollten.html",
+      "image_url": "https://images.t-online.de/2023/12/9Tdd0aRbLvvT/0x32:4000x2667/fit-in/1920x0/heizoellieferung-fuer-ein-einfamilienhaus-symbolbild-die-preise-fuer-heizoel-sinken.jpg",
+      "image_title": "Heizöllieferung für ein Einfamilienhaus (Symbolbild): Die Preise für Heizöl sinken."
+    },
+    {
+      "title": "Biogas für die Gasheizung: Das sollten Verbraucher vorher wissen",
+      "url": "https://www.t-online.de/heim-garten/energie/id_101064958/gruene-gase-fuer-die-heizung-das-steckt-hinter-biogas-wasserstoff-und-sng.html",
+      "image_url": "https://images.t-online.de/2026/01/hav4PW6aX3pB/0x0:4000x2667/fit-in/1920x0/bavaria-germany-october-14-2025-an-information-sign-at-a-biogas-plant-in-bavaria-explains-how-energy-production-from-biomass-works-biogas-supplies-renewable-energy-and-actively-contributes-to-climate-protection-and-the-energy-transition-ein-informationsschild-an-einer-biogasanlage-in-bayern-erklaert-die-funktionsweise-der-energieerzeugung-aus-biomasse-biogas-liefert-erneuerbare-energie-und-traegt-aktiv-zum-klimaschutz-und-zur-energiewende-bei.jpg",
+      "image_title": "imago images 0837254796"
+    },
+    {
+      "title": "Für diese Heizarten fallen keine CO2-Abgaben an",
+      "url": "https://www.t-online.de/heim-garten/energie/heizung/id_100931374/klimaneutrale-heizung-diese-systeme-sparen-co2-abgaben-ein.html",
+      "image_url": "https://images.t-online.de/2025/09/KbEtG84MkJDK/0x0:4000x2667/fit-in/1920x0/heizkoerperventil-radiator-valve-nordrhein-westfalen-deutschland-germany-gms18563.jpg",
+      "image_title": "imago images 0803696308"
+    },
+    {
+      "title": "Katastrophenschutz: Auf lange Stromausfälle vorbereitet sein",
+      "url": "https://www.t-online.de/heim-garten/energie/heizung/id_100075340/blackout-so-legen-sie-wasser-und-lebensmittelvorraete-richtig-an.html",
+      "image_url": "https://images.t-online.de/2022/11/f1Fh4NgosDN9/0x0:4000x2667/fit-in/1920x0/ausgeloeschte-kerze-symbolfoto-blackout-extinguished-candle-symbol-photo-blackout.jpg",
+      "image_title": "imago images 192620059"
+    },
+    {
+      "title": "Was ein Geschenk wirklich besonders macht",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101532202/kleine-geschenke-fuer-grosse-momente.html",
+      "image_url": "https://images.t-online.de/2026/11/x9YRk99SJrDw/113x0:1215x810/fit-in/1215x0/ein-gutes-geschenk-passt-zu-dem-menschen-der-es-auspackt-und-macht-auch-nach-weihnachten-noch-lange-freude.jpg",
+      "image_title": "Ein gutes Geschenk passt zu dem Menschen, der es auspackt und macht auch nach Weihnachten noch lange Freude."
+    },
+    {
+      "title": "Tchibo: Kompakter Podocarpus-Bonsai fürs Zuhause",
+      "url": "https://www.t-online.de/ratgeber/haus-und-garten/gartengestaltung/id_101514348/tchibo-kompakter-podocarpus-bonsai-fuers-zuhause.html",
+      "image_url": "https://images.t-online.de/2026/11/HK-MZSiCz63L/0x84:900x600/fit-in/900x0/image.jpg",
+      "image_title": "Bonsai: Das Modell von Tchibo ist die ideale Zimmerpflanze."
+    },
+    {
+      "title": "Reifenwechsel – diese Werkzeuge brauchen Sie wirklich",
+      "url": "https://www.t-online.de/ratgeber/haus-und-garten/heimwerken/id_101441582/reifenwechsel-diese-vier-werkzeuge-brauchen-sie-wirklich.html",
+      "image_url": "https://images.t-online.de/2022/10/R3lMSnOXJEwC/4x0:3993x2662/fit-in/1920x0/vor-dem-reifenwechsel-achten-sie-auf-beschaedigungen-an-laufflaeche-flanke-ventil-und-felge.jpg",
+      "image_title": "Vor dem Reifenwechsel: Achten Sie auf Beschädigungen an Lauffläche, Flanke, Ventil und Felge."
+    },
+    {
+      "title": "Werkzeugkoffer: Reicht Lidl oder muss es Makita sein?",
+      "url": "https://www.t-online.de/ratgeber/haus-und-garten/heimwerken/id_101417472/werkzeugkoffer-vergleich-makita-bei-obi-vs-parkside-bei-lidl-.html",
+      "image_url": "https://images.t-online.de/2026/09/ytB11cX2faWG/130x0:1412x941/fit-in/1412x0/image.png",
+      "image_title": "Der Parkside-Werkzeugkoffer mit 80 Teilen kostet bei Lidl aktuell 29,99 Euro. Das 87-teilige Makita-Werkzeug-Set bei Obi liegt mit 139,99 Euro deutlich darüber."
+    }
+  ]
+}

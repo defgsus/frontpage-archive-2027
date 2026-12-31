@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.heise.de/newsticker/mobiles/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
+      "image_title": "Bahn-Chefin Evelyn Palla"
+    },
+    {
+      "title": "Trump-Beiträge in EchtzeitRichter hält API-Zugang für wohl verfassungswidrig",
+      "teaser": "Man kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
+      "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html",
+      "image_title": "Ein Smartphone zeigt im App Store die Detailseite der App Truth Social."
+    },
+    {
+      "title": "Juice Pack: Mophie verbessert bekannte Akkuhülle für iPhone 17 Pro und 18 Pro",
+      "teaser": "Mophie hat sein klassisches Battery Case deutlich überarbeitet. Die neuen Varianten kommen mit mehr Schutz, Aufsteller und MagSafe.",
+      "url": "https://www.heise.de/news/Juice-Pack-Mophie-verbessert-bekannte-Akkuhuelle-fuer-iPhone-17-Pro-und-18-Pro-11568930.html",
+      "image_title": "Juice Pack Extreme für das iPhone 18 Pro und 18 Pro Max"
+    },
+    {
+      "title": "30.000 Kilometer ohne FahrerWas das Ende von Kira für den ÖPNV bedeutet",
+      "teaser": "Das Level-4-Projekt Kira in Hessen liefert Ernüchterung und Hoffnung: Fahrgäste fühlen sich sicher, fordern aber menschliche Leitstellen.",
+      "url": "https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html",
+      "image_title": "Ein SUV der Kira-Flotte steht auf einem Betriebshof."
+    },
+    {
+      "title": "RatgeberBackup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",
+      "url": "https://www.heise.de/ratgeber/Backup-to-the-Future-So-nutzen-Sie-Apples-Time-Capsule-trotz-macOS-27-11554037.html",
+      "image_title": "Time Capsule: Doch noch kein Alteisen"
+    },
+    {
+      "title": "TestsVon gratis bis Abo: Sechs PDF-Programme für den Mac im Vergleich",
+      "url": "https://www.heise.de/tests/Von-gratis-bis-Abo-Sechs-PDF-Programme-fuer-den-Mac-im-Vergleich-11554031.html",
+      "image_title": "PDF-Apps brauchen alle (Symbolbild)"
+    },
+    {
+      "title": "RatgeberWorkshop kreativ gestalten mit Pages: So klappt ein Jahresrückblick",
+      "url": "https://www.heise.de/ratgeber/Workshop-kreativ-gestalten-mit-Pages-So-klappt-ein-Jahresrueckblick-11550644.html",
+      "image_title": "Pages auf einem iPad"
+    },
+    {
+      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+      "teaser": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "Tipp: Kabelgebundene EarPods nutzen",
+      "teaser": "Es müssen nicht immer teure AirPods sein. Mit den EarPods bietet Apple kostengünstige Ohrhörer mit Strippe an. Diese Modelle gibt es.",
+      "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
+      "image_title": "EarPods von Apple"
+    },
+    {
+      "title": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
+      "teaser": "Die mobile Claude-App kommt mit einer neuen Funktion, die per Prompting eigene Widgets baut. Diese können dann sofort verwendet werden.",
+      "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html",
+      "image_title": "Claude-App mit Widget-Generator"
+    },
+    {
+      "title": "iOS-27-Leak: Apple wollte Homescreen-Editieren leichter machen",
+      "teaser": "In frühen Betaversionen von iOS 27 finden sich Funktionen, die Apples oft nervige Homescreen-Anpassungen stark verbessert hätten. Ob sie noch kommen?",
+      "url": "https://www.heise.de/news/iOS-27-Leak-Apple-wollte-Homescreen-Editieren-leichter-machen-11572979.html",
+      "image_title": "Die „Reflow“-Funktion beließ Icons an ihrer aktuellen Stelle"
+    },
+    {
+      "title": "Apple Intelligence nun in China – mit iOS 27.3 und Co.",
+      "teaser": "Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.",
+      "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html",
+      "image_title": "Beispiel für Apple Intelligence in China"
+    },
+    {
+      "title": "Hue-Kameras bekommen HomeKit-Support",
+      "teaser": "Signify bietet im Rahmen seiner Philips-Hue-Serie auch verschiedene Sicherheitskameras an. Die können nun erstmals ins Apple-Home eingebunden werden.",
+      "url": "https://www.heise.de/news/Hue-Kameras-bekommen-HomeKit-Support-11568934.html",
+      "image_title": "Kabelgebundene Philips-Hue-Kamera"
+    },
+    {
+      "title": "2027: Welche Produkte Apple im kommenden Jahr plant",
+      "teaser": "Das Jahr endet – Zeit, einen Blick in die Zukunft zu wagen: Im kommenden Jahr hat Apple eine Menge auf dem Zettel. Los geht es vermutlich schon im Frühjahr.",
+      "url": "https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html",
+      "image_title": "John Ternus bei der iPhone-Keynote im September 2026"
+    },
+    {
+      "title": "Top 10: Das beste Tiefeinsteiger-E-Bike für Damen und Herren – Gazelle vor Engwe",
+      "teaser": "Ein Tiefeinsteiger-E-Bike ist für Damen und Herren bequem, denn man muss das Bein beim Aufsteigen kaum heben. Wir zeigen die zehn besten aus über 40 Tests.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tiefeinsteiger-e-bike-fuer-damen-und-herren-gazelle-vor-engwe/4x3lw9p?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "macOS: ChatGPT-App verliert Intel-Unterstützung",
+      "teaser": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.",
+      "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html",
+      "image_title": "Logo von OpenAI (mit Glitch)"
+    },
+    {
+      "title": "iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten",
+      "teaser": "Apples teuerstes iPhone überhaupt ist teilweise recht empfindlich. Die entsprechenden Bereiche trägt Apple in einem offiziellen Hilfsdokument zusammen.",
+      "url": "https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html",
+      "image_title": "iPhone-Duo-Geräte in einem Apple-Laden"
+    },
+    {
+      "title": "Tipp: HomeKit-Benachrichtigungen nach iPhone-Wechsel wiederherstellen",
+      "teaser": "Wer sich ein neues iPhone gekauft hat und Daten von einem älteren Modell überträgt, wird von seinem Heim nicht mehr benachrichtigt. Das können Sie tun.",
+      "url": "https://www.heise.de/ratgeber/Tipp-HomeKit-Benachrichtigungen-nach-iPhone-Wechsel-wiederherstellen-11558448.html",
+      "image_title": "Home-App auf dem iPhone"
+    },
+    {
+      "title": "Top 6: Der beste elektrische Handwärmer mit Akku und USB – warme Finger ab 15 €",
+      "teaser": "Hand- und Taschenwärmer gibt es in vielen Formen. Wir zeigen die besten elektrischen Modelle aus unseren Tests und geben praktische Tipps für den Kauf.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-6-der-beste-elektrische-handwaermer-mit-akku-und-usb-warme-finger-ab-15-euro/9lw15kg?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "Virtual Reality läuft die Zeit davon",
+      "teaser": "2026 war ein schwarzes Jahr für die VR-Branche. Im nächsten steht das Medium vor einer entscheidenden Bewährungsprobe.",
+      "url": "https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html",
+      "image_title": "Eine Hand greift nach den kompakten Meta VR Glasses, die per Kabel mit einem externen Taschencomputer verbunden sind."
+    },
+    {
+      "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
+      "teaser": "Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "USB-Handwärmer Gaiatop HW-16 im Test: Hunden und Avocados wärmen die Hände",
+      "teaser": "Die Akku-Handwärmer von Gaiatop sehen aus wie fröhliche Hunde. Hinter dem verspielten Design steckt ausgewachsene Technik. Wir haben sie getestet.",
+      "url": "https://www.heise.de/bestenlisten/testbericht/usb-handwaermer-gaiatop-hw-16-im-test-hunden-und-avocados-waermen-die-haende/52ts8ng?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
+    },
+    {
+      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "MeinungElektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
+      "image_title": "XPeng G9"
+    },
+    {
+      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
+      "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_title": "Ein NAS mit drei Einschüben für Festplatten"
+    }
+  ]
+}

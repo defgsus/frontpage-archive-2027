@@ -1,0 +1,180 @@
+{
+  "timestamp": "2026-12-31T11:59:06+00:00",
+  "url": "https://www.spiegel.de/tests/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/commons.b46ee0b518e9455776d6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/header.47598338c903eef5658a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.spiegel.de/c3650cdf-216a-4ba2-80b0-9d6c540b105e58d2670b-ea0f-484e-b88c-0e2c1499ec9bd71e4b42-8570-44e3-89b6-845326fa43b6",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/vendors.40170a23403dfb7c11c2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/index.fd65b685f816e871881c.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Siebträger-Kaffeemaschinen für unter 1000 Euro im Test »Sorry, das ist ein Spielzeug«",
+      "teaser": "Bekommt man für einen dreistelligen Betrag eine gute Siebträgermaschine? Mit einem Kaffeeprofi haben wir sechs Modelle getestet, die Sie zum Freizeit-Barista machen sollen. Von Veronika Silberg",
+      "url": "https://www.spiegel.de/tests/kueche/siebtraeger-kaffeemaschinen-im-test-delonghi-gaggia-lelith-sage-und-ninja-a-718dc7b0-0e51-4118-8c5f-7d695cd54661",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/a81693c6-a549-4101-be4d-50f6c5422780_w488_r1.5_fpx36_fpy50.jpg",
+      "image_title": "»Sorry, das ist ein Spielzeug« - Veronika Silberg / DER SPIEGEL",
+      "author": "Veronika Silberg"
+    },
+    {
+      "title": "Brettspiele für Halloween Ganz schön schauerlich",
+      "teaser": "Zu Halloween darf es gern mal gruselig werden, auch auf dem Spieltisch. Bei diesen Spielen bekommt die ganze Familie Gänsehaut. Von Diana Doert",
+      "url": "https://www.spiegel.de/tests/brettspiele/halloween-brettspiele-fuer-einen-schaurigen-spieleabend-a-434d95db-7dfb-454c-b47c-9a8130976961",
+      "image_title": "Ganz schön schauerlich - Diana Doert / DER SPIEGEL",
+      "author": "Diana Doert"
+    },
+    {
+      "title": "Neue Halterung im Test Wechselwillige Gepäckträgertaschen",
+      "teaser": "Fahrradtaschen, die elegant aussehen und die man auch gern umgehängt trägt: Das verspricht Thule mit seinen hakenlosen InLock-Taschen. Wir haben das neue Trägersystem ausprobiert und mit der etablierten Halterung von Ortlieb verglichen. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/fahrrad-zubehoer/gepaecktraegertaschen-neue-halterung-im-test-a-203ebbcf-a451-4579-a961-69062a9ce823",
+      "image_title": "Wechselwillige Gepäckträgertaschen - Markus Linden / DER SPIEGEL",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Kochmesser im Test Eine gute Klinge muss nicht teuer sein",
+      "teaser": "Messer gehören zu den wichtigsten Utensilien in der Küche. Wir haben fünf sehr unterschiedliche Exemplare getestet und festgestellt: Mit günstigen Modellen kann man einen guten Schnitt machen. Von Peter Wagner",
+      "url": "https://www.spiegel.de/tests/kueche/kochmesser-im-test-messer-von-hensslers-culilux-wmf-f-dick-und-chroma-a-40bdc150-406e-4fe4-9c9c-d47b7ed747d5",
+      "image_title": "Eine gute Klinge muss nicht teuer sein - Peter Wagner",
+      "author": "Peter Wagner"
+    },
+    {
+      "title": "Bike-Zubehör im Test Das sind die besten Smartphone-Halterungen fürs Fahrrad",
+      "teaser": "Wer beim Radfahren die Route auf dem Handy verfolgen will, muss es sichern. Wir haben Systeme getestet, die das teure Gadget fest am Lenker halten sollen, vom Silikonband bis zur Systemlösung. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/fahrrad-zubehoer/handyhalterungen-fuers-fahrrad-im-test-modelle-von-feschd-quad-lock-sp-connect-und-mehr-a-fff2ac20-52eb-4d5a-9d83-28946e6ff5d9",
+      "image_title": "Das sind die besten Smartphone-Halterungen fürs Fahrrad - Lilly Roadstones / Digital Vision / Getty Images",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Exoskelett Hypershell X Ultra im Test Hyperantrieb für schlappe Beine",
+      "teaser": "Wie wäre es mit ein paar elektronischen Extra-Muckis? Ein Exoskelett von Hypershell soll genau das liefern. Wir haben es beim Wandern, Skilaufen, Fahrradfahren und in einem Kirchturm getestet. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/elektronik/exoskelett-hypershell-x-ultra-elektronische-gehhilfe-im-test-a-91317851-eb92-4787-a850-e595960fab22",
+      "image_title": "Hyperantrieb für schlappe Beine - Markus Linden / DER SPIEGEL",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Toaster im Test Darauf einen Toast!",
+      "teaser": "Röstautomaten sind beliebt wie geschnitten Brot. Wir haben sieben Modelle getestet. Unser Ergebnis: Wer teuer toastet, toastet nicht unbedingt besser. Von Peter Wagner",
+      "url": "https://www.spiegel.de/tests/kueche/toaster-im-test-modelle-fuer-warmen-roestduft-und-krosses-brot-a-163f23dc-5d79-4e37-a6e5-080bfeba0199",
+      "image_title": "Darauf einen Toast! - Alexander Crispin / Johner Images / Getty Images",
+      "author": "Peter Wagner"
+    },
+    {
+      "title": "Hitzewelle Lohnt sich jetzt eine Klimaanlage?",
+      "teaser": "Im heißen Sommer liegt der Gedanke nahe, ein Klimagerät anzuschaffen. Ein Experte der Stiftung Warentest erklärt, warum das eine gute Idee sein kann, wie man sie noch besser macht und wie teuer das Ganze wird. Ein Interview von Arno Makowsky",
+      "url": "https://www.spiegel.de/tests/haushalt/klimaanlagen-im-test-der-stiftung-warentest-wann-lohnt-sich-die-anschaffung-a-6e0ff4de-5cd8-40b3-9e29-795594c89df0",
+      "image_title": "Lohnt sich jetzt eine Klimaanlage? - Manuel Kamuf / imageBROKER / picture alliance"
+    },
+    {
+      "title": "Notfallradios im Test Wer kurbelt, kann hören",
+      "teaser": "Mit einem Kurbelradio soll man auch bei Stromausfall informiert bleiben. Wir haben bei neun Modellen getestet, ob die Kurbelei im Krisenfall wirklich helfen kann. Das hat nicht bei allen geklappt. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/haushalt/kurbelradios-im-test-neun-modelle-von-albrecht-sangean-philips-midland-mesqool-renkforce-und-pearl-im-test-a-9b02e331-acb7-47dc-9e0c-898a4f8f0b8e",
+      "image_title": "Wer kurbelt, kann hören - Markus Linden / DER SPIEGEL",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Klassik im Fokus Die besten Kopfhörer für Philharmonie-Bedürftige",
+      "teaser": "Wer klassische Musik in bester Qualität hören möchte, ohne andere zu stören, sollte in einen guten Kopfhörer investieren. Wir haben fünf Modelle von 279 bis 1800 Euro getestet. Von Matthias Kreienbrink",
+      "url": "https://www.spiegel.de/tests/elektronik/kopfhoerer-fuer-klassik-im-test-fuer-philharmonie-beduerftige-a-19e1eb62-15c9-4aa4-be69-b641f535d75d",
+      "image_title": "Die besten Kopfhörer für Philharmonie-Bedürftige - Sennheiser",
+      "author": "Matthias Kreienbrink"
+    },
+    {
+      "title": "Grillbücher für Gourmets und Veganer Wenn es mal wieder lecker sein darf",
+      "teaser": "Sie möchten mal etwas anderes auf den Grill legen als Würstchen und Schweinenacken? Wie wäre es mit Fine Dining vom BBQ oder veganen Rostgenüssen? Unser Experte hat da ein paar Buchtipps. Von Peter Wagner",
+      "url": "https://www.spiegel.de/tests/kueche/grillbuecher-fuer-gourmets-und-veganer-wenn-es-mal-wieder-lecker-sein-darf-a-313326c7-019f-488b-8d29-f7718405798a",
+      "image_title": "Wenn es mal wieder lecker sein darf - GMVozd / E+ / Getty Images",
+      "author": "Peter Wagner"
+    },
+    {
+      "title": "Zubehör für Fisch und Feines Mit diesen Gadgets brennt beim Grillen nichts mehr an",
+      "teaser": "Es muss nicht immer Wurst und Karbonade sein. Doch wer auch mal Fisch, Meeresfrüchte und andere Köstlichkeiten grillen möchte, braucht die richtige Ausrüstung. Unser Autor hat ein paar Vorschläge. Von Peter Wagner",
+      "url": "https://www.spiegel.de/tests/kueche/grillen-zubehoer-fuer-fisch-und-meeresfruechte-im-test-a-74d14156-fda7-4300-84bb-e0c506441852",
+      "image_title": "Mit diesen Gadgets brennt beim Grillen nichts mehr an - RossHelen / iStockphoto / Getty Images",
+      "author": "Peter Wagner"
+    },
+    {
+      "title": "Schnell gelernt, leicht gepackt Neue Spiele für lange Bahnfahrten",
+      "teaser": "Wenn mal wieder das Internet überlastet ist, können die Stunden im ICE lang werden. Wer die richtigen Spiele dabeihat, kann sich trotzdem entspannen – und vielleicht sogar neue Leute kennenlernen. Von Maren Hoffmann",
+      "url": "https://www.spiegel.de/tests/brettspiele/cross-words-collect-dust-biters-und-andere-acht-spiele-fuer-die-zugfahrt-a-9fbcdefc-77d9-430a-b7d7-68754aaff2ad",
+      "image_title": "Neue Spiele für lange Bahnfahrten - Maren Hoffmann / DER SPIEGEL",
+      "author": "Maren Hoffmann"
+    },
+    {
+      "title": "Hier fliegt nichts weg Brettspiele für den Balkonsommer",
+      "teaser": "Ein lauer Abend macht Lust auf ein entspanntes Spiel im Freien. Doch der Spaß endet schnell, wenn Spielmaterial und Karten jäh davonfliegen. Bei diesen Spielen kann das nicht passieren. Von Maren Hoffmann",
+      "url": "https://www.spiegel.de/tests/brettspiele/brettspiele-fuer-den-balkon-schnelle-und-spannende-spiele-fuer-zwei-oder-mehr-personen-a-0004b41a-940e-44a5-a6a1-8b8a1b92ecaf",
+      "image_title": "Brettspiele für den Balkonsommer - Maren Hoffmann / DER SPIEGEL",
+      "author": "Maren Hoffmann"
+    },
+    {
+      "title": "Schwimmbrillen im Test Klare Sicht voraus!",
+      "teaser": "Eine Schwimmbrille schützt vor Chlor und Bakterien. Zusammen mit Triathleten haben wir acht Modelle für Anfänger und Profis getestet. Nur ein Exemplar fiel durch. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/schwimmbrillen-im-test-brillen-von-arena-speedo-und-zoggs-a-8c95a7e5-56a7-4150-8f26-a13511aae1d0",
+      "image_title": "Klare Sicht voraus! - Stephane Thomas / ZUMAPRESS.com / picture alliance",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Grill-Helfer im Test Schöner schneiden, grillen, schrubben",
+      "teaser": "Mit gutem Zubehör macht das Grillen noch mehr Spaß. Unser Autor hat Gadgets getestet, die Outdoor-Köchinnen und -köchen das Leben leichter machen sollen. Von Peter Wagner",
+      "url": "https://www.spiegel.de/tests/kueche/grillen-nuetzliches-grillzubehoer-im-test-so-gelingt-das-naechste-bbq-a-d4f4f9dd-c507-4f02-aeb7-023eca65936f",
+      "image_title": "Schöner schneiden, grillen, schrubben - Maskot / Getty Images",
+      "author": "Peter Wagner"
+    },
+    {
+      "title": "Gepäck für kurze Flugreisen Worauf kommt es bei einem guten Handgepäckkoffer an?",
+      "teaser": "Die Urlaubssaison geht bald los. Handgepäckkoffer müssen mitunter viel aushalten. Die Stiftung Warentest hat 17 Modelle von 35 bis mehr als 700 Euro geprüft. Ein Interview von Arno Makowsky",
+      "url": "https://www.spiegel.de/tests/haushalt/handgepaeck-koffer-im-test-worauf-kommt-bei-dem-gepaeck-fuer-kurze-flugreisen-an-a-904a8913-79a9-4acc-9e60-aedc5206050f",
+      "image_title": "Worauf kommt es bei einem guten Handgepäckkoffer an? - Lavju / iStockphoto / Getty Images"
+    },
+    {
+      "title": "Bikepacking-Taschen im Test Gut gepackt ist schnell gerollt",
+      "teaser": "Sportliche Fahrräder haben keinen Platz für normale Satteltaschen. Auf langen Touren muss das Gepäck anders verstaut werden. Wir haben sieben für solche Fälle konzipierte Bikepacking-Sets probegefahren. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/fahrrad-zubehoer/bikepacking-taschen-im-test-gepaecksets-von-ortlieb-cyclite-topeak-restrap-capsuled-a-c7f943e8-b2c2-4e9d-ba05-7885fa4fa934",
+      "image_title": "Gut gepackt ist schnell gerollt - Viaframe / Getty Images",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Blinker für Fahrräder Blinken oder winken?",
+      "teaser": "Blinker sollen das Radfahren bequemer machen. Doch fühlt man sich damit sicherer? Wir haben es getestet und sind mit gemischten Gefühlen abgebogen. Von Markus Linden",
+      "url": "https://www.spiegel.de/tests/fahrrad-zubehoer/blinklichter-fuer-fahrraeder-im-test-systeme-von-abus-motogadget-blnk-busch-mueller-a-765830e4-5817-4b4c-bf41-e0edfc2e7ef7",
+      "image_title": "Blinken oder winken? - Busch+Müller",
+      "author": "Markus Linden"
+    },
+    {
+      "title": "Wasserkocher im Test Heiße Teile!",
+      "teaser": "Wasser zu erhitzen, ist keine Kunst. Die richtige Temperatur zu erreichen, für Kaffee oder grünen Tee, schon. Im Test gingen einige Geräte dabei so enthusiastisch vor, dass Verbrennungsgefahr drohte. Von Peter Wagner",
+      "url": "https://www.spiegel.de/tests/kueche/wasserkocher-von-kitchenaid-aarke-ritter-russel-hobbs-und-gastroback-im-test-a-f40d3a39-6c9a-4d08-934a-ab9efcdc3c6e",
+      "image_title": "Heiße Teile! - Peter Wagner",
+      "author": "Peter Wagner"
+    }
+  ]
+}

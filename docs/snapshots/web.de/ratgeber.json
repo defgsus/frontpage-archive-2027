@@ -1,0 +1,467 @@
+{
+  "timestamp": "2026-12-31T11:58:54+00:00",
+  "url": "https://web.de/magazine/ratgeber/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Diese Änderungen treten ab Januar in Kraft",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-treten-januar-kraft-43042990",
+      "topic": "Wichtig für Verbraucher",
+      "image_url": "https://i0.web.de/image/438/43045438,pd=2,f=responsive169-w950.jpg"
+    },
+    {
+      "title": "Bestes Hotel Europas steht in Hamburg",
+      "url": "https://web.de/magazine/reise/videos/bestes-hotel-europas-hamburg-43100496",
+      "topic": "Video Laut Condé-Nast-Ranking",
+      "image_url": "https://i0.web.de/image/498/43100498,pd=1,f=responsive169-w450/hotel-europas-nummer.jpg"
+    },
+    {
+      "title": "Deshalb solltest du am besten jetzt schon den Sommerurlaub buchen",
+      "url": "https://web.de/magazine/reise/videos/besten-sommerurlaub-buchen-43099854",
+      "topic": "Video Tourismusforscher erklärt",
+      "image_url": "https://i0.web.de/image/588/43099588,pd=2,f=responsive169-w450/sommerurlaub-fruehes-buchen-lohnt.jpg"
+    },
+    {
+      "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
+      "url": "https://web.de/magazine/gesundheit/2027-sportliche-ziele-erreichen-haeltst-neujahrsvorsaetze-43101956",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/958/43101958,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Depressionen: Wann geht es mir wieder besser?",
+      "url": "https://web.de/magazine/gesundheit/depressionen-43101518",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/520/43101520,pd=1,f=responsive169-w450/zimmer-schaut-fenster.jpg"
+    },
+    {
+      "title": "Was unser Gehirn wirklich braucht, um lange fit zu bleiben",
+      "url": "https://web.de/magazine/gesundheit/kognitive-ergonomie-bleibt-gehirn-langfristig-fit-43096494",
+      "topic": "Kognitive Ergonomie",
+      "image_url": "https://i0.web.de/image/682/43096682,pd=2,f=responsive169-w450/neuronales-netzwerkkonzept-ki-cognitive-computing.jpg"
+    },
+    {
+      "title": "Silvesterläufe: Nationale Athleten im Fokus in Bozen und Trier",
+      "url": "https://web.de/magazine/gesundheit/silvesterlaeufe-nationale-athleten-fokus-bozen-trier-43100958",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/960/43100960,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Fit ins neue Jahr?",
+      "url": "https://web.de/magazine/gesundheit/fit-jahr-anti-kater-mittel-43099296",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/298/43099298,pd=1,f=responsive169-w450/haelt-kapseln-hand.jpg"
+    },
+    {
+      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
+      "topic": "Haben Sie es gewusst?",
+      "image_url": "https://i0.web.de/image/694/41660694,pd=3,f=responsive169-w450/sektkorken.jpg"
+    },
+    {
+      "title": "Schluss mit gewöhnlichem Raclette",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/zutaten-sorgen-abwechslung-raclette-42963422",
+      "topic": "Galerie Zutaten für mehr Abwechslung",
+      "image_url": "https://i0.web.de/image/424/43074424,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Mandarine oder Clementine: Das ist der Unterschied",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/mandarinen-clementinen-liegen-genauen-unterschiede-42924846",
+      "topic": "Zitrusfrüchte im Vergleich",
+      "image_url": "https://i0.web.de/image/880/42924880,pd=2,f=responsive169-w450/geschaelte-clementine-zitrusfruechten.jpg"
+    },
+    {
+      "title": "Die besten Gerichte der Welt: Wie schneidet Deutschland ab?",
+      "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/besten-gerichte-welt-so-schneidet-deutschland-ab-43100438",
+      "topic": "Video \"TasteAtlas\"-Ranking",
+      "image_url": "https://i0.web.de/image/440/43100440,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Öko-Test findet Ewigkeitschemikalien in allen geprüften Weizenprodukten",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/oeko-test-ewigkeitschemikalien-geprueften-weizenprodukten-43098498",
+      "topic": "Worauf man achten kann",
+      "image_url": "https://i0.web.de/image/318/43099318,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Gourmet oder alles mixen: Welcher Reste-Kochtyp sind Sie?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/gourmet-mixen-reste-kochtyp-43094362",
+      "topic": "Essen & Trinken",
+      "image_url": "https://i0.web.de/image/364/43094364,pd=1,f=responsive169-w450/kontrolliert-haltbarkeit-lebensmitteln.jpg"
+    },
+    {
+      "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/gruene-happen-fuers-brot-microgreens-hause-43101786",
+      "topic": "Finanzen & Verbraucher",
+      "image_url": "https://i0.web.de/image/788/43101788,pd=1,f=responsive169-w450/keimlinge-butterbrot.jpg"
+    },
+    {
+      "title": "Nachlassakte: Auch Nichtbeteiligte können Einblick erhalten",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/nachlassakte-nichtbeteiligte-einblick-43101754",
+      "topic": "Finanzen & Verbraucher",
+      "image_url": "https://i0.web.de/image/756/43101756,pd=1,f=responsive169-w450/justitia-statue-gegenlicht.jpg"
+    },
+    {
+      "title": "Warum man an Silvester noch mal den Stromzähler ablesen sollte",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/silvester-stromzaehler-abgelesen-43095768",
+      "topic": "Wichtiger Stichtag",
+      "image_url": "https://i0.web.de/image/858/43095858,pd=2,f=responsive169-w450/stromzaehler.jpg"
+    },
+    {
+      "title": "Achtung, Betrugsversuch: Extrem kurze Frist setzt Sparkassen-Kunden unter Druck",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/betrugsmasche-sparkassen-kunden-42893564",
+      "topic": "Aktuelle Betrugsmaschen",
+      "image_url": "https://i0.web.de/image/788/43095788,pd=2,f=responsive169-w450/logo-sparkassen-app-pushtan-display-smartphones.jpg"
+    },
+    {
+      "title": "So lange haben die Geschäfte an Silvester 2026 geöffnet",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/oeffnungszeiten-silvester-2026-supermaerkte-schliessen-43092594",
+      "topic": "Öffnungszeiten",
+      "image_url": "https://i0.web.de/image/300/43093300,pd=3,f=responsive169-w450/einkaufen-supermarkt.jpg"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-werfen-entsorgst-richtig-41910716",
+      "topic": "Recycling",
+      "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w450/kronkorken.jpg"
+    },
+    {
+      "title": "Weihnachtsbaum: Nach dem Fest in den Garten?",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/weihnachtsbaum-fest-garten-43100316",
+      "topic": "Haus & Garten",
+      "image_url": "https://i0.web.de/image/318/43100318,pd=1,f=responsive169-w450/weihnachtsbaeume-wurzeln-topf.jpg"
+    },
+    {
+      "title": "Das sind die häufigsten Fehler von Hobby-Handwerkern",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/heimwerker-fails-haeufigsten-fehler-hobby-handwerkern-40857730",
+      "topic": "Galerie Heimwerker-Fails",
+      "image_url": "https://i0.web.de/image/756/40857756,pd=2,f=responsive169-w450/verzwifelter.jpg"
+    },
+    {
+      "title": "Heizen mit Wärmepumpe wird 2027 günstiger",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/heizen-waermepumpe-2027-guenstiger-43096346",
+      "topic": "Energiekosten",
+      "image_url": "https://i0.web.de/image/454/43096454,pd=1,f=responsive169-w450/waermepumpe.jpg"
+    },
+    {
+      "title": "Weihnachtsstern düngen: Dieses einfache Hausmittel hilft",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/weihnachtsstern-duengen-hausmittel-gelingt-besten-42950188",
+      "topic": "Beliebte Winterpflanze",
+      "image_url": "https://i0.web.de/image/250/42950250,pd=1,f=responsive169-w450/weihnachtsstern.jpg"
+    },
+    {
+      "title": "1000 km Dauertest Chike E-Kids: Kann das Kindertaxi im Alltag überzeugen?",
+      "url": "https://web.de/magazine/auto/1000-km-dauertest-chike-e-kids-kindertaxi-alltag-ueberzeugen-43087684",
+      "topic": "Bike-X",
+      "image_url": "https://i0.web.de/image/686/43087686,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Toyota, Mazda und VW im Garantie-Ratgeber: Wer hilft, wenn der Neuwagen Mängel hat?",
+      "url": "https://web.de/magazine/auto/toyota-mazda-vw-garantie-ratgeber-hilft-neuwagen-maengel-43102368",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/370/43102370,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Die auto motor und sport Bestenliste 2026: Das waren die 7 besten Autos im ams-Test",
+      "url": "https://web.de/magazine/auto/auto-motor-sport-bestenliste-2026-7-besten-autos-ams-test-43102120",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/122/43102122,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "ZF vom Soden-Getriebe zum High Revolution Drive: Wie viel Zukunft steckt im Zahnrad?",
+      "url": "https://web.de/magazine/auto/zf-soden-getriebe-high-revolution-drive-zukunft-steckt-zahnrad-43102116",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/118/43102118,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Winterpause? Von wegen! : Mit diesen 13 Tricks kommen Mountainbiker fit durch den Winter",
+      "url": "https://web.de/magazine/auto/winterpause-13-tricks-mountainbiker-fit-winter-43101846",
+      "topic": "Bike-X",
+      "image_url": "https://i0.web.de/image/848/43101848,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Mehr Ruhe, weniger Stress: So wird der Vorsatz Wirklichkeit",
+      "url": "https://web.de/magazine/ratgeber/job-gehalt/ruhe-stress-vorsatz-wirklichkeit-43101586",
+      "topic": "Job & Gehalt",
+      "image_url": "https://i0.web.de/image/588/43101588,pd=1,f=responsive169-w450/trinkt-tee-schreibtisch.jpg"
+    },
+    {
+      "title": "Sie wollen 2027 weniger Stress im Job? So sprechen Sie es an",
+      "url": "https://web.de/magazine/ratgeber/job-gehalt/2027-stress-job-sprechen-43101582",
+      "topic": "Job & Gehalt",
+      "image_url": "https://i0.web.de/image/584/43101584,pd=1,f=responsive169-w450/mitarbeiterin-gespraech-chef.jpg"
+    },
+    {
+      "title": "Arbeitszeugnis: Was zählt es noch in Zeiten von KI?",
+      "url": "https://web.de/magazine/ratgeber/job-gehalt/arbeitszeugnis-zaehlt-zeiten-ki-43098252",
+      "topic": "Job & Gehalt",
+      "image_url": "https://i0.web.de/image/254/43098254,pd=1,f=responsive169-w450/schriftzug-ki-tablet.jpg"
+    },
+    {
+      "title": "Schlechtes Arbeitszeugnis: Das können Sie tun",
+      "url": "https://web.de/magazine/ratgeber/job-gehalt/schlechtes-arbeitszeugnis-43098248",
+      "topic": "Job & Gehalt",
+      "image_url": "https://i0.web.de/image/250/43098250,pd=1,f=responsive169-w450/person-unterschreibt-arbeitszeugnis.jpg"
+    },
+    {
+      "title": "\"Frohes neues Jahr!\" - Wie lange ist das Jahr neu genug?",
+      "url": "https://web.de/magazine/ratgeber/job-gehalt/frohes-jahr-lange-jahr-43097086",
+      "topic": "Job & Gehalt",
+      "image_url": "https://i0.web.de/image/088/43097088,pd=1,f=responsive169-w450/kollege-kollegin-begruessen.jpg"
+    },
+    {
+      "title": "Rotkohl wird beim Kochen blau: Welche Zutat sorgt dafür, dass er rot bleibt?",
+      "url": "https://web.de/magazine/ratgeber/utopia/rotkohl-kochen-blau-zutat-sorgt-dafuer-rot-bleibt-42996674",
+      "topic": "UTOPIA",
+      "image_url": "https://i0.web.de/image/676/42996676,pd=1,f=responsive169-w450/rotkohl-blau.jpg"
+    },
+    {
+      "title": "Ist deine Waschmaschine zu voll? Mit diesem einfachen Handgriff prüfst du es",
+      "url": "https://web.de/magazine/ratgeber/utopia/waschmaschine-voll-einfachen-handgriff-pruefst-42995674",
+      "topic": "UTOPIA",
+      "image_url": "https://i0.web.de/image/676/42995676,pd=1,f=responsive169-w450/waschmaschine-voll.jpg"
+    },
+    {
+      "title": "Nach Protest: NiUS-Wochenzeitung verliert ihre Druckerei",
+      "url": "https://web.de/magazine/ratgeber/utopia/protest-nius-wochenzeitung-verliert-druckerei-42991786",
+      "topic": "UTOPIA",
+      "image_url": "https://i0.web.de/image/788/42991788,pd=1,f=responsive169-w450/druckmaschine-zeitungen-magazine-hoher-geschwindig.jpg"
+    },
+    {
+      "title": "CO2-Preis reduziert vorzeitige Todesfälle deutlich – Studie überrascht selbst Forschende",
+      "url": "https://web.de/magazine/ratgeber/utopia/co2-preis-reduziert-vorzeitige-todesfaelle-deutlich-studie-ueberrascht-forschende-42990978",
+      "topic": "UTOPIA",
+      "image_url": "https://i0.web.de/image/980/42990980,pd=1,f=responsive169-w450/hoher-brauner-fabrikschornstein-weisse-rauchwolken.jpg"
+    },
+    {
+      "title": "Landschaftsschutzgebiet: Deshalb ist es so wichtig",
+      "url": "https://web.de/magazine/ratgeber/utopia/landschaftsschutzgebiet-42989486",
+      "topic": "UTOPIA",
+      "image_url": "https://i0.web.de/image/488/42989488,pd=1,f=responsive169-w450/landschaftsschutzgebiet.jpg"
+    },
+    {
+      "title": "So empfängst du den neuen Fernsehsender Sat.2",
+      "url": "https://web.de/magazine/digital/sat2-empfaengst-fernsehsender-43099690",
+      "topic": "Satellit, Kabel, Internet",
+      "image_url": "https://i0.web.de/image/764/43099764,pd=3,f=responsive169-w450/paar-sitzt-sofa-zeigt-fernbedienung-fernseher.jpg"
+    },
+    {
+      "title": "Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
+      "url": "https://web.de/magazine/digital/bitcoin-50000-dollar-hoffnung-quantenschutz-43101838",
+      "topic": "Digitales",
+      "image_url": "https://i0.web.de/image/840/43101840,pd=1,f=responsive169-w450/bitcoin-muenze.jpg"
+    },
+    {
+      "title": "Google schaltet Nest-App Ende Januar 2027 ab",
+      "url": "https://web.de/magazine/digital/google-schaltet-nest-app-januar-2027-43101626",
+      "topic": "Digitales",
+      "image_url": "https://i0.web.de/image/628/43101628,pd=1,f=responsive169-w450/logo-google-home-app-smartphone.jpg"
+    },
+    {
+      "title": "Silvestergrüße für WhatsApp: Die schönsten Sprüche",
+      "url": "https://web.de/magazine/digital/schoensten-silvestergruesse-whatsapp-co-verschicken-37456126",
+      "topic": "Grußbotschaften",
+      "image_url": "https://i0.web.de/image/650/38967650,pd=3,f=responsive169-w450/junger-smartphone-silvester.jpg"
+    },
+    {
+      "title": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen",
+      "url": "https://web.de/magazine/digital/snapchat-zahlt-500-millionen-dollar-ermittlungen-43101024",
+      "topic": "Digitales",
+      "image_url": "https://i0.web.de/image/026/43101026,pd=1,f=responsive169-w450/app-snapchat.jpg"
+    },
+    {
+      "title": "Vannon PopTop Roamer (USA): Vier Fahrräder, vier Schlafplätze, alle glücklich?",
+      "url": "https://web.de/magazine/reise/vannon-poptop-roamer-usa-fahrraeder-schlafplaetze-gluecklich-43102320",
+      "topic": "Promobil",
+      "image_url": "https://i0.web.de/image/322/43102322,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
+      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
+      "topic": "Video Neues Jahr",
+      "image_url": "https://i0.web.de/image/866/43098866,pd=1,f=responsive169-w450/orte-feiern-silvester.jpg"
+    },
+    {
+      "title": "Pikachu und Panoramablick: Schienenspaß auf Japanisch",
+      "url": "https://web.de/magazine/reise/pikachu-panoramablick-schienenspass-japanisch-43101948",
+      "topic": "Urlaub & Reise",
+      "image_url": "https://i0.web.de/image/950/43101950,pd=1,f=responsive169-w450/hochgeschwindigkeitszug-shinkansen-tokio.jpg"
+    },
+    {
+      "title": "Die angesagtesten Reiseziele 2027: 13 Camping-Trends für das neue Jahr",
+      "url": "https://web.de/magazine/reise/angesagtesten-reiseziele-2027-13-camping-trends-jahr-43101820",
+      "topic": "Promobil",
+      "image_url": "https://i0.web.de/image/822/43101822,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "So ungewöhnlich begrüßen verschiedene Länder der Welt das neue Jahr",
+      "url": "https://web.de/magazine/reise/ungewoehnlich-begruessen-verschiedene-laender-welt-jahr-43101782",
+      "topic": "Urlaub & Reise",
+      "image_url": "https://i0.web.de/image/784/43101784,pd=1,f=responsive169-w450/welt-begruessen-menschen-jahr-aussergewoehnlichen-.jpg"
+    },
+    {
+      "title": "So schützt du ängstliche Haustiere vor Stress bei Feuerwerk",
+      "url": "https://web.de/magazine/ratgeber/haustiere/aengstliche-haustiere-silvester-schuetzt-stress-39011304",
+      "topic": "Lärm an Silvester",
+      "image_url": "https://i0.web.de/image/592/43099592,pd=2,f=responsive169-w450/sick-playful-or-scared-cavalier-dog-covered-a-warm.jpg"
+    },
+    {
+      "title": "Katzenstreu im Test: 6 Produkte sind \"sehr gut\"",
+      "url": "https://web.de/magazine/ratgeber/haustiere/katzenstreu-test-6-produkte-gut-43098482",
+      "topic": "Haustiere",
+      "image_url": "https://i0.web.de/image/484/43098484,pd=1,f=responsive169-w450/katze-katzenklo-katzenstreu.jpg"
+    },
+    {
+      "title": "Angst vor Böllern: Was hilft Hunden und Katzen an Silvester?",
+      "url": "https://web.de/magazine/ratgeber/haustiere/angst-boellern-hilft-hunden-katzen-silvester-43091514",
+      "topic": "Haustiere",
+      "image_url": "https://i0.web.de/image/516/43091516,pd=1,f=responsive169-w450/chihuahua-pekinesen-mix-versteckt-sessel.jpg"
+    },
+    {
+      "title": "Feuerwerk stresst Wildtiere – Rücksicht hilft ihnen",
+      "url": "https://web.de/magazine/ratgeber/haustiere/feuerwerk-stresst-wildtiere-ruecksicht-hilft-43091378",
+      "topic": "Haustiere",
+      "image_url": "https://i0.web.de/image/380/43091380,pd=1,f=responsive169-w450/silvester-feuerwerk.jpg"
+    },
+    {
+      "title": "Was hinter der Schlafposition deines Hundes steckt",
+      "url": "https://web.de/magazine/ratgeber/haustiere/gluecklich-schlafpositionen-hund-42848252",
+      "topic": "Fühlt er sich wohl?",
+      "image_url": "https://i0.web.de/image/080/43062080,pd=1,f=responsive169-w450/verschlafenes-hundegesicht-bett-ruht.jpg"
+    },
+    {
+      "title": "Umzug mit Kind in anderen Ort: Was ist, wenn Ex nein sagt?",
+      "url": "https://web.de/magazine/ratgeber/kind-familie/umzug-kind-ort-ex-43100228",
+      "topic": "Kind & Familie",
+      "image_url": "https://i0.web.de/image/230/43100230,pd=1,f=responsive169-w450/mutter-kind-arm-schaut-umzug.jpg"
+    },
+    {
+      "title": "\"Ministerposten\" statt Meckern: So klappt es mit Teenagern im Haushalt",
+      "url": "https://web.de/magazine/ratgeber/kind-familie/ministerposten-meckern-klappt-teenagern-haushalt-43091152",
+      "topic": "Kein Bock auf gar nichts?",
+      "image_url": "https://i0.web.de/image/156/43091156,pd=1,f=responsive169-w450/toechter-helfen-vater-haushalt.jpg"
+    },
+    {
+      "title": "Kind unterbricht Gespräche: einbeziehen oder Grenzen setzen?",
+      "url": "https://web.de/magazine/ratgeber/kind-familie/kind-unterbricht-gespraeche-einbeziehen-grenzen-43095150",
+      "topic": "Kind & Familie",
+      "image_url": "https://i0.web.de/image/152/43095152,pd=1,f=responsive169-w450/uebermuetiges-kleinkind.jpg"
+    },
+    {
+      "title": "Erstes Weihnachten ohne geliebten Menschen – so finden Trauernde Halt",
+      "url": "https://web.de/magazine/ratgeber/kind-familie/erstes-weihnachten-geliebten-menschen-trauernde-halt-43005272",
+      "topic": "Interview Expertin gibt Tipps",
+      "image_url": "https://i0.web.de/image/274/43005274,pd=1,f=responsive169-w450/kerze-brennt-trauer-tod-menschen.jpg"
+    },
+    {
+      "title": "\"Bitte sagen Sie mir die Wahrheit: Gibt es einen Weihnachtsmann?\"",
+      "url": "https://web.de/magazine/ratgeber/kind-familie/bitte-wahrheit-weihnachtsmann-34293680",
+      "topic": "Brief prägte Virginias Leben",
+      "image_url": "https://i0.web.de/image/962/43053962,pd=1,f=responsive169-w450/silhouette-weihnachtsmann-schlitten-gezogen-rentie.jpg"
+    },
+    {
+      "title": "\"Hast du zugenommen?\": Wie du darauf schlagfertig kontern kannst",
+      "url": "https://web.de/magazine/ratgeber/kind-familie/zugenommen-schlagfertig-kontern-43033234",
+      "topic": "Nervige Familienfragen",
+      "image_url": "https://i0.web.de/image/748/43057748,pd=3,f=responsive169-w450/familie-genervt-weihnachtsessen.jpg"
+    },
+    {
+      "title": "So lange sollten sich Paare täglich umarmen",
+      "url": "https://web.de/magazine/liebe-partnerschaft/lange-paare-taeglich-umarmen-43062120",
+      "topic": "Interview Laut Pädagogin",
+      "image_url": "https://i0.web.de/image/072/43063072,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Wenn Gaming die Beziehung belastet",
+      "url": "https://web.de/magazine/liebe-partnerschaft/videos/gaming-beziehung-belastet-43070070",
+      "topic": "Video Kommunikation ist wichtig",
+      "image_url": "https://i0.web.de/image/072/43070072,pd=4,f=responsive169-w450/gaming-beziehung-belastet.jpg"
+    },
+    {
+      "title": "Warum \"Hatfishing\" beim Daten zum Problem werden kann",
+      "url": "https://web.de/magazine/liebe-partnerschaft/hatfishing-daten-problem-40567858",
+      "topic": "Galerie Das bedeuten Dating-Begriffe",
+      "image_url": "https://i0.web.de/image/110/43067110,pd=1,f=responsive169-w450/fishing.jpg"
+    },
+    {
+      "title": "Paartherapeut erklärt: Ein Warnsignal zeigt, dass eine Beziehung am Ende ist",
+      "url": "https://web.de/magazine/liebe-partnerschaft/videos/paartherapeut-erklaert-warnsignal-zeigt-beziehung-43024318",
+      "topic": "Video Streit ist es nicht",
+      "image_url": "https://i0.web.de/image/076/43024076,pd=4,f=responsive169-w450/streiten-beziehung-bedeuten.jpg"
+    },
+    {
+      "title": "39 Prozent der Singles betroffen: Was hinter \"Turtling\" steckt",
+      "url": "https://web.de/magazine/liebe-partnerschaft/39-prozent-singles-betroffen-turtling-steckt-43027844",
+      "topic": "Dating-Trend",
+      "image_url": "https://i0.web.de/image/876/43031876,pd=7,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Diese Änderungen bringen dir 2027 bares Geld zurück",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-2027-bares-geld-zurueck-43095730",
+      "topic": "Kolumne Finanztipps",
+      "image_url": "https://i0.web.de/image/766/43095766,pd=1,f=responsive169-w450/euro-banknoten-weissen-netzstecker-taschenrechner.jpg"
+    },
+    {
+      "title": "Zwölf Monate, zwölf virale Momente: Was vom Hype übrig blieb",
+      "url": "https://web.de/magazine/digital/zwoelf-monate-zwoelf-virale-momente-hype-uebrig-43089634",
+      "topic": "Kolumne Netzwelten",
+      "image_url": "https://i0.web.de/image/740/43089740,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Weihnachten bei den Schönen und Reichen",
+      "url": "https://web.de/magazine/unterhaltung/satirischer-wochenrueckblick/weihnachten-schoenen-reichen-43077972",
+      "topic": "Kolumne Satirischer Wochenrückblick",
+      "image_url": "https://i0.web.de/image/420/43078420,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "278 Polizisten wollen nach Sachsen-Anhalt wechseln? Eine andere Zahl ist korrekt",
+      "url": "https://web.de/magazine/politik/inland/278-23-polizeibeamte-sachsen-anhalt-wechseln-43075022",
+      "topic": "Faktencheck Behauptung kursiert",
+      "image_url": "https://i0.web.de/image/080/43075080,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Organspendeausweis und Patientenverfügung: Wie du am besten startest",
+      "url": "https://web.de/magazine/gesundheit/organspendeausweis-patientenverfuegung-besten-startest-43061856",
+      "topic": "Kolumne Drei praktische Tipps",
+      "image_url": "https://i0.web.de/image/122/43062122,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Wir lernen Uli Hoeneß neu kennen",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/ard-doku-lernen-uli-hoeness-kennen-43057520",
+      "topic": "Kolumne ARD-Doku",
+      "image_url": "https://i0.web.de/image/194/43059194,pd=2,f=responsive169-w450.jpg"
+    }
+  ]
+}

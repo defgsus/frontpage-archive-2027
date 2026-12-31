@@ -1,0 +1,185 @@
+{
+  "timestamp": "2026-12-31T11:58:53+00:00",
+  "url": "https://web.de/magazine/politik/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Merz wendet sich an Bürger: \"Ich kenne Ihre Erwartungen\"",
+      "url": "https://web.de/magazine/politik/inland/merz-wendet-buerger-kenne-erwartungen-43100706",
+      "topic": "In seiner Neujahrsansprache",
+      "image_url": "https://i0.web.de/image/708/43100708,pd=3,f=responsive169-w950/neujahrsansprache-bundeskanzler-merz.jpg"
+    },
+    {
+      "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
+      "url": "https://web.de/magazine/politik/inland/tankrabatt-miersch-bezieht-stellung-43101768",
+      "topic": "Steigende Spritpreise",
+      "image_url": "https://i0.web.de/image/850/43101850,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Warum Kriege heute deutlich länger dauern als früher",
+      "url": "https://web.de/magazine/politik/kriege-deutlich-laenger-dauern-frueher-43083174",
+      "topic": "Interview Friedensforschung analysiert",
+      "image_url": "https://i0.web.de/image/248/43083248,pd=1,f=responsive169-w450/krieg-symbolbild.jpg"
+    },
+    {
+      "title": "In sie setzt die SPD riesige Hoffnung – doch ihr Erfolgsrezept birgt ein Dilemma",
+      "url": "https://web.de/magazine/politik/inland/spd-riesige-hoffnung-erfolgsrezept-birgt-dilemma-43068226",
+      "topic": "Porträt Manuela Schwesig",
+      "image_url": "https://i0.web.de/image/390/43068390,pd=9,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "CDU-Innenminister mit Vorschlag: Wohngeld soll Heimbewohner entlasten",
+      "url": "https://web.de/magazine/politik/videos/inland/cdu-innenminister-vorschlag-wohngeld-heimbewohner-entlasten-43101434",
+      "topic": "Video Kosten in Pflegeheimen",
+      "image_url": "https://i0.web.de/image/436/43101436,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "SPD-Politiker attackiert Ministerin: \"Frau Reiche schützt die Ticket-Mafia\"",
+      "url": "https://web.de/magazine/politik/videos/inland/spd-politiker-attackiert-ministerin-reiche-schuetzt-ticket-mafia-43101538",
+      "topic": "Video Gesetz gegen Ticket-Wucher",
+      "image_url": "https://i0.web.de/image/540/43101540,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+      "url": "https://web.de/magazine/politik/inland/rente-mindestlohn-2027-geldbeutel-aendert-43101424",
+      "topic": "Inland",
+      "image_url": "https://i0.web.de/image/426/43101426,pd=1,f=responsive169-w450/steuern-rente-mindestlohn-2027-geldbeutel-aendert.jpg"
+    },
+    {
+      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird",
+      "url": "https://web.de/magazine/politik/inland/medikamente-zahnersatz-klinik-2027-teurer-43101396",
+      "topic": "Inland",
+      "image_url": "https://i0.web.de/image/398/43101398,pd=1,f=responsive169-w450/2027-gesetzlich-versicherte-aendert.jpg"
+    },
+    {
+      "title": "Das sind die politischen Auf- und Absteiger des Jahres",
+      "url": "https://web.de/magazine/politik/inland/politischen-absteiger-jahres-43097040",
+      "topic": "Galerie Wahlsiege und Rücktritte",
+      "image_url": "https://i0.web.de/image/354/43099354,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Russland und Ukraine tauschen Gefangene aus",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/russland-ukraine-tauschen-gefangene-43102186",
+      "topic": "Krieg in der Ukraine",
+      "image_url": "https://i0.web.de/image/188/43102188,pd=1,f=responsive169-w450/ukraine-krieg-gefangenenaustausch.jpg"
+    },
+    {
+      "title": "Russland soll Elon Musk mit Angriffen auf Starlink-Satelliten gedroht haben",
+      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/russland-elon-musk-angriffen-starlink-satelliten-gedroht-43101532",
+      "topic": "Video Ukraine-Krieg",
+      "image_url": "https://i0.web.de/image/534/43101534,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Nach Telefonat mit Putin: Trump teilt Vermutung zum Ukraine-Krieg",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/telefonat-putin-trump-teilt-vermutung-ukraine-krieg-43100846",
+      "topic": "Mehr als ein Gefühl?",
+      "image_url": "https://i0.web.de/image/852/43100852,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Größter Gefangenenaustausch seit Kriegsbeginn geht in finale Phase",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/groesster-gefangenenaustausch-kriegsbeginn-finale-phase-43098110",
+      "topic": "Krieg in der Ukraine",
+      "image_url": "https://i0.web.de/image/956/43099956,pd=4,f=responsive169-w450/ukraine-krieg-gefangenenaustausch.jpg"
+    },
+    {
+      "title": "Russische Angriffswelle trifft Ukraine",
+      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/russische-angriffswelle-trifft-ukraine-43099860",
+      "topic": "Video Kurz vor Feuerpause",
+      "image_url": "https://i0.web.de/image/862/43099862,pd=1,f=responsive169-w450/kurz-feuerpause-russische-angriffswelle-trifft-ukr.jpg"
+    },
+    {
+      "title": "Selenskyj rechnet vor Waffenruhe mit Großangriff",
+      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/selenskyj-rechnet-waffenruhe-grossangriff-43097796",
+      "topic": "Video \"Passt auf euch auf!\"",
+      "image_url": "https://i0.web.de/image/798/43097798,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+      "url": "https://web.de/magazine/politik/us-politik/medien-erhoehte-bereitschaft-israel-iran-spannungen-43102298",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/300/43102300,pd=1,f=responsive169-w450/regierung-israel.jpg"
+    },
+    {
+      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
+      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
+      "topic": "Analyse \"Hinterhof Lateinamerika\"",
+      "image_url": "https://i0.web.de/image/372/43085372,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Türkei: Russisches Flugabwehrsystem außer Landes gebracht",
+      "url": "https://web.de/magazine/politik/us-politik/tuerkei-russisches-flugabwehrsystem-landes-43099840",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/842/43099842,pd=1,f=responsive169-w450/tuerkischer-praesident-recep-tayyip-erdogan.jpg"
+    },
+    {
+      "title": "In einem entscheidenden Punkt widerspricht Außenminister Rubio seinem Chef Trump",
+      "url": "https://web.de/magazine/politik/videos/us-politik/entscheidenden-punkt-widerspricht-aussenminister-rubio-chef-trump-43097968",
+      "topic": "Video US-Angriff auf Kuba",
+      "image_url": "https://i0.web.de/image/970/43097970,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Trump bestätigt Gespräche mit Kuba",
+      "url": "https://web.de/magazine/politik/videos/us-politik/trump-bestaetigt-gespraeche-kuba-43097962",
+      "topic": "Video Nach Militärschlag",
+      "image_url": "https://i0.web.de/image/964/43097964,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Hat Russland heimlich eine Atomwaffe ins Weltall gebracht?",
+      "url": "https://web.de/magazine/politik/us-politik/russland-heimlich-atomwaffe-weltall-43098096",
+      "topic": "Unruhe in der Nato",
+      "image_url": "https://i0.web.de/image/098/43098098,pd=2,f=responsive169-w450/kosmodrom-plessezk-russland.jpg"
+    },
+    {
+      "title": "Kim Jong Un sichert Putin \"jede mögliche Unterstützung\" zu",
+      "url": "https://web.de/magazine/politik/videos/kim-jong-un-sichert-putin-moegliche-unterstuetzung-43101544",
+      "topic": "Video Zum neuen Jahr",
+      "image_url": "https://i0.web.de/image/546/43101546,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Verbraucherschützer kritisieren höhere Zuzahlungen für Medikamente",
+      "url": "https://web.de/magazine/politik/videos/inland/verbraucherschuetzer-kritisieren-hoehere-zuzahlungen-medikamente-43097974",
+      "topic": "Video Sparpaket im Gesundheitswesen",
+      "image_url": "https://i0.web.de/image/976/43097976,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Trump nennt Abgeordneten bei falschem Vornamen",
+      "url": "https://web.de/magazine/politik/videos/us-politik/trump-nennt-abgeordneten-falschem-vornamen-43096296",
+      "topic": "Video US-Präsident vertut sich",
+      "image_url": "https://i0.web.de/image/298/43096298,pd=2,f=responsive169-w450.jpg"
+    }
+  ]
+}

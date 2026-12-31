@@ -1,0 +1,280 @@
+{
+  "timestamp": "2026-12-31T11:59:01+00:00",
+  "url": "https://www.faz.net/aktuell/gesellschaft/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 28 Tote",
+      "teaser": "Die Region Kaschmir kämpft mit einem heftigen Wintereinbruch. Ein Dorf wurde offenbar komplett unter Schneemassen begraben. Etwa 60 Menschen könnten noch verschüttet sein.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html"
+    },
+    {
+      "title": "Bis zu 55 Grad: 37 Tote durch Hitzewelle in Argentinien",
+      "teaser": "Im Nordwesten des Landes herrschten rund um Weihnachten bis zu 55 Grad. Der stärkste El Niño seit Beginn der Aufzeichnungen verstärkt die Folgen des Klimawandels.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/hitzewelle-in-argentinien-37-tote-durch-extreme-temperaturen-accg-201817511.html",
+      "image_url": "https://media0.faz.net/image/w1200/4a75535dab52/w5500h3094x0y83/202605/43601.0.2161903887/erinnert-streckenweise-an-eine.webp",
+      "image_title": "Erinnert streckenweise an eine Wüste: die argentinische Provinz Jujuy"
+    },
+    {
+      "title": "Südsee-Atoll Kiritimati: Das Jahr 2027 hat begonnen",
+      "teaser": "Ein Atoll im Südpazifik hat schon ins neue Jahr gefeiert – 13 Stunden vor Deutschland. Bald folgen Neuseeland und Australien. An Sydneys Harbour Bridge wird das Mega-Feuerwerk so groß wie noch nie.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2027-kiritimati-feiert-zuerst-sydney-plant-rekordfeuerwerk-accg-201817545.html",
+      "image_url": "https://media0.faz.net/image/w1200/32ed69afb240/w5500h3094x0y302/202612/81f2ee18-81b6-4453-87bc-79fa9af06d5d/bei-einer-probe-des.webp",
+      "image_title": "Bei einer Probe des Riesenfeuerwerks kurz vor dem Jahreswechsel in Sydney"
+    },
+    {
+      "title": "Quiz zum Jahresende: Das war 2026. Waren Sie dabei?",
+      "teaser": "Auch zu diesem Jahresende können Sie Ihr Wissen testen: Welche Musik spielte Macron für Merz? Wer sucht die Lederjacken des Nvidia-Chefs aus? Und was wurde aus dem Kadaver von „Timmy“? Viel Spaß!",
+      "url": "https://www.faz.net/aktuell/gesellschaft/quiz-zum-jahr-2026-waren-sie-dabei-accg-201799321.html",
+      "image_url": "https://media0.faz.net/image/w1200/011093f0e0f5/w2502h1407x0y0/202612/18d17861-be53-4ac5-902b-fc959d46224f/taylor-swift-ist-immer-gut.webp",
+      "image_title": "Taylor Swift ist immer gut für Schlagzeilen; 2026 schaffte sie das vor allem durch ihre Hochzeit mit Travis Kelce. Aber was ist in den vergangenen zwölf Monaten noch passiert?"
+    },
+    {
+      "title": "Mit Klassik gegen Panik: „Bei Hundebesitzern ist die Sendung besonders beliebt“",
+      "teaser": "Die Böllerei an Silvester ist für Haustiere eine Belastung. Der Brite Dan Walker moderiert deshalb für sie die Radiosendung „Pet Classics“: Die Musik soll sie beruhigen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/gegen-panik-an-silvester-ein-britischer-radiosender-spielt-musik-fuer-haustiere-accg-201796071.html",
+      "image_url": "https://media0.faz.net/image/w1100/95312a8e5a8a/w6000h3375x0y625/202612/3e07fadd-86a6-4bb1-828d-1e9df563d5db/auch-hinterm-vorhang.webp",
+      "image_title": "Auch hinterm Vorhang verursachen die Knaller vor der Tür bei manchem Hund Panik. Vielleicht sollten es die Besitzer dann mal mit klassischer Musik versuchen."
+    },
+    {
+      "title": "50 Meter Abgestürzt: 23 Tote bei Busunglück im Osten der Türkei",
+      "teaser": "Ein Reisebus in der Türkei stürzt eine Böschung hinab, zahlreiche Menschen sterben. Was ist über den Unfallhergang bekannt?",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/busunglueck-in-der-tuerkei-mindestens-23-tote-nach-absturz-in-erzurum-accg-201817329.html",
+      "image_url": "https://media0.faz.net/image/w1100/84ab509eb8ac/w6144h3456x0y320/202612/c6e445bb-17e4-417f-b2d8-96b071cbcff2/ein-tuerkischer-krankenwagen.webp",
+      "image_title": "Ein türkischer Krankenwagen (Symbolbild)"
+    },
+    {
+      "title": "Sprengstoffwerk: Zahl der Toten nach Explosion in Serbien auf 21 gestiegen",
+      "teaser": "Die Ursache für die Explosionskatastrophe ist weiter unklar. Nun ist ein weiteres Opfer im Krankenhaus gestorben.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosion-in-serbien-zahl-der-todesopfer-steigt-auf-21-accg-201817055.html",
+      "image_url": "https://media0.faz.net/image/w1100/d7cb9f1587de/w4024h2263x0y210/202612/2b4941a2-1097-4c49-85a1-7f6e6ab1d642/in-den-schwelenden-truemmern.webp",
+      "image_title": "In den schwelenden Trümmern der Sprengstofffabrik „Prva Iskra Baric\" lodern Feuer."
+    },
+    {
+      "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
+      "teaser": "Zwanzig Jahre lang hatte unsere Kolumnistin keinen Kontakt zu ihrem Vater. Dann stirbt er. Und sie stellt fest: Da ist keine simple Trauer um „den Papa“, auch nicht Erleichterung, sondern etwas anderes.",
+      "url": "https://www.faz.net/aktuell/besser-leben/familie/tod-des-vaters-trauer-um-eine-beziehung-die-nie-war-accg-201646353.html",
+      "image_url": "https://media0.faz.net/image/w1200/6573a613c230/w5000h2813x0y522/202603/43601.0.1847007106/stefanie-de-velasco-schreibt.webp",
+      "image_title": "Stefanie de Velasco schreibt Romane und Essays – und die Kolumne „Midlife-Crisis“ auf FAZ.NET. Sie lebt in Berlin."
+    },
+    {
+      "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
+      "teaser": "Zwanzig Jahre lang hatte unsere Kolumnistin keinen Kontakt zu ihrem Vater. Dann stirbt er. Und sie stellt fest: Da ist keine simple Trauer um „den Papa“, auch nicht Erleichterung, sondern etwas anderes.",
+      "url": "https://www.faz.net/aktuell/besser-leben/familie/tod-des-vaters-trauer-um-eine-beziehung-die-nie-war-accg-201646353.html"
+    },
+    {
+      "title": "FAZ+„Hi, Baby“-Kolumne: Mein Partner, der emotionale Boxsack",
+      "teaser": "Mit dem Wintereinbruch kommt die schlechte Laune. Aber wie lässt man die am besten nicht am Kind aus? Unsere Kolumnistin musste feststellen, dass sie dafür ein anderes menschliches Ventil hat.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html",
+      "image_url": "https://media0.faz.net/image/w1200/f9985e08ca84/w5472h3078x0y494/202403/43601.0.226812400/kolumnistin-und-autorin-ubin.webp",
+      "image_title": "Kolumnistin und Autorin Ubin Eoh"
+    },
+    {
+      "title": "FAZ+„Hi, Baby“-Kolumne: Mein Partner, der emotionale Boxsack",
+      "teaser": "Mit dem Wintereinbruch kommt die schlechte Laune. Aber wie lässt man die am besten nicht am Kind aus? Unsere Kolumnistin musste feststellen, dass sie dafür ein anderes menschliches Ventil hat.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html"
+    },
+    {
+      "title": "Königliche Ehre: „Wallace & Gromit“-Schöpfer Nick Park wird zum Ritter geschlagen",
+      "teaser": "Königliches Lob: Der vierfache Oscarpreisträger wird für Kultur, Animationsfilm und wohltätiges Engagement geehrt.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wallace-gromit-schoepfer-nick-park-wird-zum-ritter-geschlagen-accg-201817009.html",
+      "image_url": "https://media0.faz.net/image/w880/8953c36f54b3/w7488h4212x0y391/202612/71bd99b1-732f-486e-bd25-64c4c131fce3/der-britische-filmemacher-und.webp",
+      "image_title": "Der britische Filmemacher und vierfache Oscarpreisträger Nick Park"
+    },
+    {
+      "title": "Böller und Raketen: Berliner Polizei findet fünf Tonnen Pyrotechnik in Lagerhalle",
+      "teaser": "Ein Werbeplakat machte die Polizei auf eine Halle neben einem Asia-Großmarkt aufmerksam. Dort lagerten mehrere Lkw-Ladungen Böller und Raketen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/berliner-polizei-beschlagnahmt-fuenf-tonnen-pyrotechnik-in-lagerhalle-201816933.html",
+      "image_url": "https://media0.faz.net/image/w880/6ff45d6bf635/w6144h3456x0y384/202612/9680be5f-4a55-4609-aad3-65e2bf316209/ein-fahrzeug-vom.webp",
+      "image_title": "Ein Fahrzeug vom Kampfmittelräumdienst steht vor einer Lagerhalle in Berlin-Lichtenberg, in der die Polizei bei der Kontrolle einer Feuerwerk-Verkaufsstelle große Mengen Pyrotechnik beschlagnahmt hat."
+    },
+    {
+      "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
+      "teaser": "Bernadine Bluntly wurde als Tradwife berühmt – dann trennte sie sich von ihrem Mann. Ein Gespräch über konservative Scheinwelten in den USA und häusliche Gewalt unter dem Deckmantel der Bibel.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bernadine-bluntly-war-mal-tradwife-wie-sieht-sie-konservative-heute-accg-201777194.html",
+      "image_url": "https://media0.faz.net/image/w1200/1cdcff2e1aa6/w5471h3077x0y230/202612/870ab0b1-2368-4c3e-b2f3-9378203e6c1d/heute-kann-ich-endlich-ich.webp",
+      "image_title": "„Heute kann ich endlich ich selbst sein“: die frühere Tradwife Bernadine Bluntly"
+    },
+    {
+      "title": "Skandal bei Gucci: „Diese Kunden sind Verrückte“",
+      "teaser": "Der Chef des Kering-Konzerns macht sich über die „Very Important Clients“ von Gucci lustig. Die unbedachten Sätze von Luca de Meo erschüttern die ohnehin gebeutelte italienische Luxusmarke.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/skandal-bei-gucci-luca-de-meo-macht-sich-ueber-kunden-lustig-201813970.html",
+      "image_url": "https://media0.faz.net/image/w1100/22da25160946/w5698h3205x909y0/202612/47f20d39-2432-4076-bcbe-cbbd87cfc68b/freund-des-offenen-wortes-luca.webp",
+      "image_title": "Freund des offenen Wortes: Luca de Meo, der CEO des Luxuskonzerns Kering"
+    },
+    {
+      "title": "Nach den Feiertagen: Das Fest der Liebe zum Müll",
+      "teaser": "Vor Weihnachten sind die Paketboten im Dauereinsatz, danach schieben die Müllwerker Extraschichten. Was vom Fest übrig bleibt, sind Reste des übersteigerten Konsums.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/weihnachten-und-der-muell-wie-das-fest-der-liebe-zur-verschwendung-wurde-201801896.html",
+      "image_url": "https://media0.faz.net/image/w1100/f357d7911a54/w6144h3456x0y586/202612/741d0919-4817-49a6-8909-42ee17c3996c/in-den-tagen-danach.webp",
+      "image_title": "In den Tagen danach: Städtische Mitarbeiter beseitigen den Müll des Weihnachtsmarkts auf dem Römerberg in Frankfurt."
+    },
+    {
+      "title": "Anna Wintour: Im Sommer beging sie den vielleicht größten Fehler",
+      "teaser": "Nie wurde die ehemalige Chefin der amerikanischen „Vogue“ so stark kritisiert wie in diesem Jahr. Kein Wunder: Schon im Januar zeigte sie sich mit der geschmacksbefreiten Lauren Sánchez Bezos. Und es wurde nicht besser.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/besiegelt-2026-anna-wintours-karriereende-accg-201813268.html",
+      "image_url": "https://media0.faz.net/image/w1100/beaae603ab97/w6144h3456x0y320/202612/a46017fa-a1e7-4da0-a545-73f300704689/beim-met-ball-im-mai-anna.webp",
+      "image_title": "Beim Met Ball im Mai: Anna Wintour eröffnet die Modeausstellung im Metropolitan Museum in New York."
+    },
+    {
+      "title": "„Verrückte“: Kering-Chef entschuldigt sich für Äußerungen über Gucci-Kunden",
+      "teaser": "Luca de Meo hatte sich bei einer Mitarbeiterversammlung über Gucci-Kunden lustig gemacht. Nun bittet er in einem Video um Entschuldigung.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/verrueckte-kering-chef-entschuldigt-sich-fuer-aeusserungen-ueber-gucci-kunden-201816596.html",
+      "image_url": "https://media0.faz.net/image/w920/8af077bd2e34/w2688h1152x0y189/202612/bed8bb53-2ab0-4aeb-b32d-9b403d7416ba/bittet-um-entschuldigung-luca.webp",
+      "image_title": "Bittet um Entschuldigung: Luca de Meo (Archivbild)"
+    },
+    {
+      "title": "Anzeige ist raus: Mann mit Fallschirm springt vom Schiefen Turm von Pisa",
+      "teaser": "Viele Touristen staunten nicht schlecht, als am Dienstag plötzlich ein Mann vom Schiefen Turm von Pisa sprang – und mit einem Fallschirm sicher landete. Erlaubt war die Aktion allerdings nicht.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/mann-mit-fallschirm-springt-vom-schiefen-turm-von-pisa-201816297.html",
+      "image_url": "https://media0.faz.net/image/w1100/baca01e5a705/w3072h1728x0y0/202608/43601.0.2400895348/eigentlich-kein-sprungturm-der.webp",
+      "image_title": "Eigentlich kein Sprungturm: der Schiefe Turm von Pisa (Archivbild)"
+    },
+    {
+      "title": "So isst Politik: Lieber Kekse statt Böller",
+      "teaser": "Chaoten wollen Silvester aufmischen. Die Berliner Polizei will das verhindern. Kurz vor dem Jahreswechsel arbeitet sie auf Hochtouren – Weihnachtsstimmung herrscht trotzdem noch.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/berliner-polizei-bereitet-sich-mit-4000-einsatzkraeften-auf-silvester-vor-und-serviert-kekse-accg-201813440.html",
+      "image_url": "https://media0.faz.net/image/w1100/65cda3d47ac0/w3271h1840x539y604/202612/d5f0b690-b56b-4148-ba56-76ae12321b74/polizeikeks-auf.webp",
+      "image_title": "Polizeikeks auf Polizeiserviette: Bewirtung bei der – genau – Polizei"
+    },
+    {
+      "title": "Drohte mit Stichwaffe: Mann stirbt nach Polizeischüssen in Berlin",
+      "teaser": "Bei einem Polizeieinsatz schießen die Einsatzkräfte auf einen Mann. Er soll mit einer mutmaßlichen Stichwaffe auf sie zugegangen sein. Nun ermittelt eine Mordkommission.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/mann-stirbt-nach-polizeischuessen-in-berlin-accg-201814094.html",
+      "image_url": "https://media0.faz.net/image/w920/671db518afae/w4756h2038x0y704/202612/dbca0035-19ff-4645-ac97-78d5e909b548/ein-mann-erlag-in-berlin.webp",
+      "image_title": "Ein Mann erlag in Berlin seinen bei einem Polizeieinsatz erlittenen Schussverletzungen. (Symbolbild)."
+    },
+    {
+      "title": "Einbruch bei Liz Mohn?: Schmuck im zweistelligen Millionenwert verschwunden",
+      "teaser": "In Gütersloh kam es zu einem Diebstahl in einem gesicherten Anwesen. Die Polizei ermittelt und schweigt bisher über die Umstände und den Namen des bekannten Opfers.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/liz-mohn-opfer-eines-diebstahls-schmuck-im-millionenwert-gestohlen-accg-201812218.html",
+      "image_url": "https://media0.faz.net/image/w1100/86d76358fa3b/w6144h3456x0y320/202609/43601.0.2537105786/opfer-eines-einbruchs-im-haus.webp",
+      "image_title": "Opfer eines Einbruchs: Im Haus von Liz Mohn soll Schmuck im zweistelligen Millionenwert gestohlen worden sein."
+    },
+    {
+      "title": "Nach Crans-Montana: „Es ist unfassbar, ein unglaublicher Schmerz“",
+      "teaser": "Das Unglück wäre vermeidbar gewesen: Ein Jahr nach der Brandkatastrophe von Crans-Montana fühlen sich viele Opfer alleingelassen. Nun drohen gewaltige Schadenersatzforderungen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/brandkatastrophe-in-crans-montana-ein-unglaublicher-schmerz-accg-201778286.html",
+      "image_url": "https://media0.faz.net/image/w1100/3998cd8c4b64/w7744h4356x0y404/202607/43601.0.2318438397/le-constellation-noch-immer.webp",
+      "image_title": "„Le Constellation“: Noch immer kleben die Fotos von jungen Opfern aus der Silvesternacht an der verbarrikadierten Tür der Bar."
+    },
+    {
+      "title": "Leverkusen: Haftbefehl gegen Beschuldigten nach Hauseinsturz erlassen",
+      "teaser": "Der 56 Jahre alte Mann soll den Tod der Hausbewohner zumindest „billigend in Kauf genommen haben“. Er ist derzeit nicht vernehmungsfähig.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-haftbefehl-gegen-hausbewohner-erlassen-accg-201811803.html",
+      "image_url": "https://media0.faz.net/image/w920/7044789c59fe/w5496h2355x0y840/202612/f7448c1d-0320-4185-9c12-476e89a02d7e/helfer-stehen-bei-der-bergung.webp",
+      "image_title": "Helfer stehen bei der Bergung einer weiteren Person aus den Trümmern des eingestürzten Hauses in Leverkusen."
+    },
+    {
+      "title": "Illegaler Handel: 81.000 Feuerwerkskörper in Keller von Einfamilienhaus entdeckt",
+      "teaser": "Aus seinem Kinderzimmer heraus soll ein 18-jähriger Dortmunder mit illegalen Feuerwerkskörpern gehandelt haben. Auch andernorts beschlagnahmte die Polizei Pyrotechnik.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/illegale-feuerwerkskoerper-18-jaehriger-lagerte-81-000-boeller-im-keller-201816537.html",
+      "image_url": "https://media0.faz.net/image/w1100/8f94c4601d0e/w710h399x0y274/202612/6d4db551-02c8-47e0-a840-9b04b8355b8e/ein-foto-der-polizei-zeigt-die.webp",
+      "image_title": "Ein Foto der Polizei zeigt die Kisten mit Feuerwerk im Keller eines Einfamilienhauses."
+    },
+    {
+      "title": "Erste Böllerunglücke: Mann stirbt – Jugendlicher verliert Teile der Hand",
+      "teaser": "Ein Mann stirbt beim Zünden einer Rohrbombe, ein Jugendlicher verliert beim Böllern Teile seiner Hand. Einsatzkräfte mahnen kurz vor dem Jahreswechsel zur Vorsicht – und die meisten Deutschen sind inzwischen für ein Böllerverbot.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/boeller-unfall-in-luebeck-14-jaehriger-verliert-teile-der-hand-accg-201812398.html",
+      "image_url": "https://media0.faz.net/image/w1100/d25e93d17292/w4980h2801x0y49/202612/2a6dc0cc-b6d0-4b77-9052-ca847a2ee727/ein-rettungswagen-faehrt-mit.webp",
+      "image_title": "Ein Rettungswagen fährt mit Blaulicht. (Symbolbild)"
+    },
+    {
+      "title": "FAZ+Arzt über Feuerwerk: „Nach jedem Jahreswechsel zählen wir, wie viele Menschen Finger verloren haben“",
+      "teaser": "Der Lungenfacharzt Cihan Çelik spricht über die aktuelle Infektlage, die Auswirkungen der Böllerei an Silvester und die Frage, ob sich sein politisches Engagement und seine Arbeit als Mediziner vertragen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/cihan-celik-ueber-afd-viele-meiner-kollegen-machen-sich-sorgen-201795231.html",
+      "image_url": "https://media0.faz.net/image/w920/030c8328ae1c/w3950h1692x0y578/202512/43601.0.1612616712/unter-anderem-wegen-der.webp",
+      "image_title": "Unter anderem wegen der „enormen Feinstaub­belastung“ befürwortet Cihan Çelik ein Böllerverbot an Silvester."
+    },
+    {
+      "title": "FAZ+Weihnachten im Krankenhaus: Den alten Vater abholen? Das sei jetzt ungünstig, sagen sie",
+      "teaser": "Ein kleiner Junge feiert auf der OP-Liege, ein junger Mann weiß nicht, dass Weihnachten ist, und ein älterer Herr will einfach seine Ruhe: Unsere Autorin ist Ärztin und weiß, was an Heiligabend in der Notaufnahme los ist.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/weihnachten-im-krankenhaus-was-an-heiligabend-in-der-notaufnahme-los-ist-accg-201752851.html",
+      "image_url": "https://media0.faz.net/image/w1100/44348745ffe3/w5997h3373x0y313/202612/7522d2fe-cd6e-4764-a05b-96f1f3afdeb1/an-weihnachten-kommen-menschen.webp",
+      "image_title": "An Weihnachten kommen Menschen nur in die Notaufnahme, wenn sie wirklich müssen."
+    },
+    {
+      "title": "Kolumne „Der Landarzt“: Diese drei Tage haben mich meinem Enkel nähergebracht",
+      "teaser": "Unser Kolumnist musste sich neulich drei Tage lang um sein Enkelkind kümmern. Dabei ist ihm einiges über sich selbst klar geworden.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/landarzt-kolumne-wie-ich-die-beziehung-zu-meinem-enkelkind-vertiefte-201794963.html",
+      "image_url": "https://media0.faz.net/image/w1100/93fcda5e35a9/w6000h3375x0y65/efc6e9a9-0713-48ce-a0f7-841c42c068f7-201656926_ROE_Lange_Nacht_FAS_229.jpg/thomas-assmann-internist-und-f.webp",
+      "image_title": "Thomas Aßmann, Internist und F.A.S. Kolumnist, bei einem Auftritt im F.A.Z.-Tower im November 2026."
+    },
+    {
+      "title": "PRinz-Alfred-Hirsch: Seltenster Hirsch der Welt im Kölner Zoo geboren",
+      "teaser": "Die Tiere stammen ursprünglich von den Philippinen. In freier Wildbahn leben nur noch 1400 Exemplare. Nun erblickt Amara in Köln das Licht der Welt.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/seltenster-hirsch-der-welt-koelner-zoo-begruesst-jungtier-amara-201813712.html",
+      "image_url": "https://media0.faz.net/image/w920/5ca3b71165a4/w900h385x0y348/202612/ab84c4d7-9717-4818-bedf-9b1f9eca8dcb/der-kleine-prinz-alfred-hirsch.webp",
+      "image_title": "Der kleine Prinz-Alfred-Hirsch namens Amara im Kölner Zoo."
+    },
+    {
+      "title": "Wer kümmert sich?: So kam Chow-Chow-Welpe Max zu Papst Leo XIV.",
+      "teaser": "Trotz Tierhaltungsverbot lebt im Vatikan seit Kurzem der Chow-Chow-Welpe Max. Nun gibt der Kirchenstaat Auskunft darüber, woher der Hund kam und wer sich um ihn kümmert. Bilder gibt es auch.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/so-kam-chow-chow-welpe-max-zu-papst-leo-xiv-accg-201812550.html",
+      "image_url": "https://media0.faz.net/image/w1100/37e0b8d8fb2c/w958h539x0y478/202612/d71b6057-73a2-4824-884a-b30c241e70e2/in-den-vatikanischen-gaerten.webp",
+      "image_title": "In den Vatikanischen Gärten: Hundewelpe Max"
+    },
+    {
+      "title": "Chow-Chow: Hundewelpe Max ist neuer Mitbewohner bei Papst Leo XIV.",
+      "teaser": "Eigentlich ist Tierhaltung im Vatikan verboten. Nun ist dort aber offenbar ein Hundewelpe namens Max eingezogen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/hundewelpe-max-ist-neuer-mitbewohner-bei-papst-leo-xiv-accg-201809884.html",
+      "image_url": "https://media0.faz.net/image/w1100/f841a22ab9e6/w1573h885x0y195/202612/04095b4a-428c-496f-b679-740bdcb23978/begeistert-viele-bewohner-des.webp",
+      "image_title": "Begeistert viele Bewohner des Vatikans: Chow-Chow-Welpe Max"
+    },
+    {
+      "title": "Diane von Fürstenberg 80: Das Wickelkleid hält sie jung",
+      "teaser": "Diane von Fürstenberg, die Tochter einer Holocaust-Überlebenden, wurde zur größten amerikanischen Modemacherin. Mit einer genialen Idee. Heute wird die Designerin 80 Jahre alt.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/diane-von-fuerstenberg-wird-80-die-frau-mit-dem-wickelkleid-accg-201816971.html",
+      "image_url": "https://media0.faz.net/image/w920/f147c93a2010/w3399h1456x0y254/200910/431.0.57099840/ueber-den-daechern-von.webp",
+      "image_title": "Über den Dächern von Manhattan: Diane von Fürstenberg 2009 zu Hause"
+    },
+    {
+      "title": "Chronik: Das waren die F.A.Z.-Titelbilder des Jahres 2026",
+      "teaser": "Proteste, Wahlen und Kriegsfolgen. Wir blicken auf ein bewegendes Jahr 2026 mit einer Auswahl der Titelbilder der Frankfurter Allgemeinen Zeitung.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/f-a-z-titelbilder-2026-das-jahr-von-trump-merz-und-der-afd-accg-201783789.html",
+      "image_url": "https://media0.faz.net/image/w1100/37119c12164e/w3895h2191x0y175/202602/43601.0.1765609230/verbotener-protest-von-den.webp",
+      "image_title": "Verbotener Protest: Von den Olympischen Winterspielen wurde Wladyslaw Heraskewytsch ausgeschlossen, auf die Titelseite vom 13. Februar hat er es geschafft."
+    },
+    {
+      "title": "FAZ+Qualität Sinkt: Selbst an einer 5000-Euro-Jacke hakt der Reißverschluss",
+      "teaser": "Der Reißverschluss ist zum Ärgernis des Alltags geworden. Selbst an teurer Kleidung geht er nach wenigen Tagen kaputt. Wie konnte es so weit kommen? Und wie kann man sich als Verbraucher gegen diese Misere wehren?",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-reissverschluesse-immer-schlechter-werden-und-was-dagegen-hilft-accg-201289125.html",
+      "image_url": "https://media0.faz.net/image/w1100/63fa33d61a1a/w3864h2173x0y201/202612/e4157523-b621-414c-b0b4-9dbf94bd325b/schliesst-er-oder-schliesst-er.webp",
+      "image_title": "Schließt er, oder schließt er nicht? Unzuverlässige Reißverschlüsse kosten Nerven, besonders im Winter."
+    }
+  ]
+}

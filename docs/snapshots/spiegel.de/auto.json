@@ -1,0 +1,169 @@
+{
+  "timestamp": "2026-12-31T11:59:05+00:00",
+  "url": "https://www.spiegel.de/auto/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/commons.b46ee0b518e9455776d6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/header.47598338c903eef5658a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.spiegel.de/c3650cdf-216a-4ba2-80b0-9d6c540b105e58d2670b-ea0f-484e-b88c-0e2c1499ec9bd71e4b42-8570-44e3-89b6-845326fa43b6",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/vendors.40170a23403dfb7c11c2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.prod.www.spiegel.de/public/shared/generated/js/index.fd65b685f816e871881c.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Neuer Rekord Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "teaser": "Jedes vierte in diesem Jahr in Deutschland zugelassene Auto war rein elektrisch. Eine Umfrage enthüllt, was hinter dem Boom der E-Mobilität steckt.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/c4e71112-89c6-477e-a04a-bf03b6230569_w488_r1.5_fpx33.34_fpy50.jpg",
+      "image_title": "Mehr als 800.000 neue Elektroautos 2026 zugelassen - Julian Stratenschulte / dpa"
+    },
+    {
+      "title": "Umweltfreundlich unterwegs Das ändert sich 2027 für Bahnreisende und Radfahrer",
+      "teaser": "Blinkerpflicht, Streckensperrungen, eine neue Parkregel für Radfahrer: Lesen Sie hier, was sich für Bahnreisende und Nutzer von Fahrrad, E-Scooter oder E-Bike ändert. Von Jürgen Pander",
+      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f",
+      "image_title": "Das ändert sich 2027 für Bahnreisende und Radfahrer - Maskot / Getty Images",
+      "author": "Jürgen Pander"
+    },
+    {
+      "title": "Spritpreisdeckel, digitaler Führerschein, Abgasnorm Euro 7 Kommt zu Neujahr der nächste Tankschock? Das ändert sich 2027 für Autofahrer",
+      "teaser": "Tankrabatt und Zwölf-Uhr-Regel enden, der Spritpreisdeckel kommt. Was Autofahrerinnen und Autofahrer sonst noch zum Jahreswechsel wissen müssen. Der Überblick. Von Jürgen Pander",
+      "url": "https://www.spiegel.de/mobilitaet/auto/spritpreise-fuehrerschein-euro-7-das-aendert-sich-2027-fuer-autofahrer-a-a136a6c1-1788-4f47-b055-b83f179bb707",
+      "image_title": "Kommt zu Neujahr der nächste Tankschock? Das ändert sich 2027 für Autofahrer - Micha Korb / picture alliance",
+      "author": "Jürgen Pander"
+    },
+    {
+      "title": "Größenwachstum von Pkw Wie Autoindustrie und Autofahrer Hunderttausende Parkplätze vernichten",
+      "teaser": "Neue Automodelle sind meist größer als ihre Vorgänger. Deshalb verschärft sich das Parkproblem in deutschen Städten massiv. Erste Kommunen reagieren. Von Jürgen Pander",
+      "url": "https://www.spiegel.de/mobilitaet/parken-in-staedten-wie-groessere-pkw-hunderttausende-stellplaetze-verdraengen-a-5a800568-4001-4d20-b7fb-042d4343befa",
+      "image_title": "Wie Autoindustrie und Autofahrer Hunderttausende Parkplätze vernichten - Richard Baker / In Pictures / Getty Images",
+      "author": "Jürgen Pander"
+    },
+    {
+      "title": "Deutschlandweiter Vergleich So gut (oder schlecht) ist der Nahverkehr in Ihrer Stadt",
+      "teaser": "Der ÖPNV ist in vielen deutschen Regionen besser als sein Ruf: 30 Millionen Menschen leben dort, wo alle paar Minuten ein Bus oder eine Bahn fährt. Schauen Sie in der interaktiven Karte, wie Ihr Wohnort abschneidet. Von Lukas Kissel und Guido Grigat",
+      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/oepnv-so-gut-sind-sie-mit-bus-und-bahn-angebunden-interaktive-karte-a-c224a659-179f-48d5-8b9c-be292f00705a",
+      "author": "Lukas Kissel und Guido Grigat"
+    },
+    {
+      "title": "Deutsche Pkw-Zulassungsstatistik Erstmals mehr als eine Million neuer SUV in einem Jahr",
+      "teaser": "Immer mehr neue Autos tragen eine SUV-Karosserie. 2026 markiert einen besonderen Rekord für diese Fahrzeugkategorie. Im Bestand alter Pkw liegt noch eine andere vorn – aber wohl nicht mehr lang.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c",
+      "image_title": "Erstmals mehr als eine Million neuer SUV in einem Jahr - Sina Schuldt / dpa / picture alliance"
+    },
+    {
+      "title": "Verkehrswende Dänemark erreicht E-Auto-Ziel für 2030 schon jetzt",
+      "teaser": "Im nördlichen Nachbarland kaufen Privatleute fast keine Benziner oder Diesel mehr. Inzwischen rollen dort 777.000 Stromer über die Straßen – drei Jahre früher als geplant.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/elektroautos-daenemark-erreicht-e-auto-ziel-fuer-2033-schon-jetzt-a-3787ed89-f51c-4e1d-aad2-e7445f3c977f",
+      "image_title": "Dänemark erreicht E-Auto-Ziel für 2030 schon jetzt - Dean Pictures / IMAGO"
+    },
+    {
+      "title": "Hände vom Steuer Verkehrsministerium erlaubt Teslas Fahrassistenzsystem im Straßenverkehr",
+      "teaser": "An Tesla Assisted Driving haben Kritiker einiges auszusetzen, trotzdem gab die EU zuletzt grünes Licht. Nun zieht das Bundesverkehrsministerium nach.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/tesla-verkehrsministerium-laesst-fahrassistenzsystem-auf-die-strasse-a-16dd5491-16f6-4e9b-b2e5-c5f0515e9cdb",
+      "image_title": "Verkehrsministerium erlaubt Teslas Fahrassistenzsystem im Straßenverkehr - Radovan Stoklasa / REUTERS"
+    },
+    {
+      "title": "Fahrdienst von Elon Musk Hamburg will 100 Tesla-Robotaxis auf die Straßen lassen",
+      "teaser": "Tesla könnte seinen Robotaxidienst bald in Europa anbieten: Der Konzern lotet nach SPIEGEL-Informationen einen Start in Hamburg aus. Die Hansestadt lockt weitere Betreiber und möchte München den Rang ablaufen. Von Lukas Kissel",
+      "url": "https://www.spiegel.de/mobilitaet/tesla-hamburg-will-100-robotaxis-auf-die-strassen-lassen-a-f145a72c-1b0d-4c52-9a74-4af77707f033",
+      "image_title": "Hamburg will 100 Tesla-Robotaxis auf die Straßen lassen - Brandon Bell / Getty Images",
+      "author": "Lukas Kissel"
+    },
+    {
+      "title": "Abstellen für einen Euro pro Stunde Umwelthilfe wirft Städten »Ramsch« vor und fordert deutlich höhere Parkgebühren",
+      "teaser": "In mehr als jeder zweiten großen Stadt in Deutschland kostet eine Stunde Parken höchstens einen Euro. Das hat die Umwelthilfe erhoben – und appelliert an die Kommunen, die Preise anzuheben. In Bayern ist das bald möglich.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd",
+      "image_title": "Umwelthilfe wirft Städten »Ramsch« vor und fordert deutlich höhere Parkgebühren - Arne Dedert/ dpa"
+    },
+    {
+      "title": "Reisewelle vor Weihnachten Sie wollen auch mit dem Wagen los? Das müssen Sie tun, um gut durchzukommen",
+      "teaser": "Kurz vor den Festtagen erwartet der ADAC volle Autobahnen. Erfahren Sie hier, wann es sich lohnt, in einen Stau hineinzufahren – und wann nicht. Von Sebastian Stoll",
+      "url": "https://www.spiegel.de/mobilitaet/auto/stau-auf-der-autobahn-wann-es-sich-lohnt-in-einen-stau-hineinzufahren-und-wann-nicht-a-6bbd809f-7fa6-4acf-a81c-1d7ba8aae018",
+      "image_title": "Sie wollen auch mit dem Wagen los? Das müssen Sie tun, um gut durchzukommen - Jochen Tack / IMAGO",
+      "author": "Sebastian Stoll"
+    },
+    {
+      "title": "Autogramm: Opel Combo Start Mehr Kasten wagen",
+      "teaser": "Bei Kastenwagen kommt es wenig aufs Äußere an. Der neue Opel Combo Start und baugleiche Modelle der Schwestermarken sind in erster Linie praktisch gedacht. Wäre da nicht ein seltsames Detail. Von Thomas Geiger",
+      "url": "https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68",
+      "image_title": "Mehr Kasten wagen - Mirko Re / Opel",
+      "author": "Thomas Geiger"
+    },
+    {
+      "title": "Auto von Zug erfasst Bahnverkehr wird nach ICE-Unfall bei Potsdam tagelang umgeleitet",
+      "teaser": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto bleibt der Streckenabschnitt mehrere Tage lang für Reparaturen gesperrt. Betroffen ist eine wichtige Zugverkehrsachse. Mehrere Stopps entfallen.",
+      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/ice-unfall-bei-potsdam-bahnverkehr-muss-tagelang-umgeleitet-werden-a-56283f3b-1055-47d0-b412-2d4a4f583969",
+      "image_title": "Bahnverkehr wird nach ICE-Unfall bei Potsdam tagelang umgeleitet - Fabian Sommer / dpa"
+    },
+    {
+      "title": "H-Kennzeichen Diese Automodelle werden 2027 zum Oldtimer",
+      "teaser": "Alte Autos sind beliebt wie nie, ab 30 Jahren winkt das H-Kennzeichen. 2027 kommen wieder einige Modelle hinzu, zum Beispiel Mercedes’ erstes SUV, der vielleicht beste VW Golf und der erste wassergekühlte Porsche 911.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/oldtimer-diese-automodelle-erhalten-2027-erstmals-ein-h-kennzeichen-a-4a2738a2-be3c-498c-ab4c-59a01d42fd4a",
+      "image_title": "Diese Automodelle werden 2027 zum Oldtimer - Mercedes-Benz AG"
+    },
+    {
+      "title": "Ab Januar Bundesrat beschließt Spritpreisdeckel",
+      "teaser": "Diesel und Benzin sind gerade besonders teuer. Ab dem neuen Jahr sollen die Preise gedeckelt werden – dem hat nun auch der Bundesrat zugestimmt. Was das für Autofahrer bedeutet.",
+      "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966",
+      "image_title": "Bundesrat beschließt Spritpreisdeckel - Sina Schuldt / dpa"
+    },
+    {
+      "title": "Prämie für E-Autos Jedes vierte geförderte E-Auto wird in China hergestellt",
+      "teaser": "Bis zu 6000 Euro: Wer sich ein neues Elektroauto zulegt, kann mit üppigen Zuwendungen vom Staat rechnen. Die bezuschussten Autos stammen jedoch meist nicht aus Deutschland. Kritiker fordern eine Neuregelung.",
+      "url": "https://www.spiegel.de/mobilitaet/e-autos-jeder-vierte-gefoerderte-elektro-neuwagen-stammt-aus-china-a-44dc5b85-5131-4716-99f5-d7190feee4a2",
+      "image_title": "Jedes vierte geförderte E-Auto wird in China hergestellt - Jochen Eckel / picture alliance"
+    },
+    {
+      "title": "Bahntechnisches Experiment Komplett digital ist besser? Mal sehen",
+      "teaser": "Das Großprojekt Stuttgart 21 verzögert sich um weitere Jahre, die digitale Leittechnik bereitet Probleme. Bringt sie wenigstens den ersehnten Gewinn, mehr Züge auf weniger Gleisen fahren zu lassen? Von Arvid Haitsch",
+      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/stuttgart-21-digitaler-knoten-als-testfall-fuer-deutsche-bahn-a-22b32c7e-e82a-4b0e-9ff8-0c31a222ecb8",
+      "image_title": "Komplett digital ist besser? Mal sehen - Klaus W. Schmidt / IMAGO",
+      "author": "Arvid Haitsch"
+    },
+    {
+      "title": "Schlechte Bewertung Renault Twingo enttäuscht im Sicherheitstest",
+      "teaser": "Das neue elektrische Twingo-Modell schneidet bei einem Sicherheitstest als Schlusslicht ab. Es gibt nur zwei von fünf Sternen. Hersteller Renault verteidigt sich.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c",
+      "image_title": "Renault Twingo enttäuscht im Sicherheitstest - Euro NCAP"
+    },
+    {
+      "title": "Prognosen der Autoclubs Wo rund um Weihnachten mit Staus zu rechnen ist",
+      "teaser": "Die Automobilclubs sagen zum Weihnachtsfest zahlreiche Staus voraus. Als verkehrsreichste Tage machen sie Freitag und Samstag aus. Hier steht, wann es auf den Straßen ruhiger ist und was die Deutsche Bahn empfiehlt.",
+      "url": "https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen-a-e33ce8bf-17ff-41b7-bb5a-04876c22484b",
+      "image_title": "Wo rund um Weihnachten mit Staus zu rechnen ist - Jan Woitas / dpa-tmn / dpa"
+    },
+    {
+      "title": "Microlino-Ableger Microverdi Hier rollt ein Geländewagen für 15-Jährige an",
+      "teaser": "Klein, leicht, elektrisch – Microcars trotzen dem SUV-Trend und sind auch für Teenager ohne Autoführerschein erhältlich. Der Hersteller des Microlino plant nun ein Modell, das deutlich robuster aussieht. Ist es das auch?",
+      "url": "https://www.spiegel.de/mobilitaet/auto/microlino-neues-modell-microverdi-kommt-in-gelaendewagen-optik-a-0da1b03b-4067-4509-8590-17ff12fb763e",
+      "image_title": "Hier rollt ein Geländewagen für 15-Jährige an - Micro Mobility"
+    }
+  ]
+}

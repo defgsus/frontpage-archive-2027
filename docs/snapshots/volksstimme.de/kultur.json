@@ -1,0 +1,319 @@
+{
+  "timestamp": "2026-12-31T11:58:47+00:00",
+  "url": "https://www.volksstimme.de/kultur",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://data-11c63b1cbc.volksstimme.de/iomm/latest/bootstrap/loader.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://applets.ebxcdn.com/ebx.js",
+      "id": "ebx",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/scripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/adScripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.dl.volksstimme.de/bineosmgm/content/Bineos_2_0/bineos.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Tausende Tickets verkauft: Pergamonmuseum kehrt 2027 zurück",
+      "url": "https://www.volksstimme.de/kultur/tausende-tickets-verkauft-pergamonmuseum-kehrt-2027-zuruck-4382123",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7c64c952-6753-45a7-87f0-990e578168a3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Das Pergamonmuseum wird seit Jahren saniert. (Archivbild)",
+      "topic": "Sanierung"
+    },
+    {
+      "title": "2027 kommt „Wicked Deal“: Ballett als Sehnsuchtsort",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/2027-kommt-wicked-deal-ballett-als-sehnsuchtsort-4382099",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/69653ee7-ed92-446e-a431-b702f5c3b977.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Eine Tanzszene wird bei den Dreharbeiten zur TV-Serie „Wicked Deal“ auf Schloss Lednice (Eisgrub) in Tschechien geprobt. (Archivbild)",
+      "topic": "Besuch am Set für neue Serie"
+    },
+    {
+      "title": "Andrea Kiewel: Bin eigentlich ein Silvestermuffel",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/andrea-kiewel-bin-eigentlich-ein-silvestermuffel-4382017",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/5d0ea595-5857-48c2-8dc7-e206b44a09c6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Populär jeden Sommer mit dem ZDF-„Fernsehgarten“: Andrea Kiewel. (Archivbild)",
+      "topic": "Moderatorin"
+    },
+    {
+      "title": "Baltische Sender boykottieren Wiener Neujahrskonzert",
+      "url": "https://www.volksstimme.de/kultur/baltische-sender-boykottieren-wiener-neujahrskonzert-4381917",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/54ae7b04-6328-4b6e-8a32-ad6d9ef533b1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Das Wiener Neujahrskonzert soll unter der Leitung von Tugan Sokhiev stattfinden.",
+      "topic": "Solidarität mit Ukraine"
+    },
+    {
+      "title": "„Rosenheim-Cops“ ermitteln erstmals im Quartett",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/rosenheim-cops-ermitteln-erstmals-im-quartett-4381501",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/66564bd8-4a92-4a55-a673-bd5e89ee82ca.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Zum ersten Mal ermitteln die vier amtierenden „Rosenheim-Cops“ zusammen.",
+      "topic": "TV-Ausblick"
+    },
+    {
+      "title": "Filmförderchef: Kinos holen junge Menschen zurück",
+      "url": "https://www.volksstimme.de/kultur/filmforderchef-kinos-holen-junge-menschen-zuruck-4381489",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7b10daf0-6f2e-417f-b8e5-fc41e8cc9670.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Tom Holland und Zendaya spielen im Blockbuster „Spider-Man: Brand New Day“ mit. (Archivbild)",
+      "topic": "Kinojahr 2026"
+    },
+    {
+      "title": "Das bockige NEINhorn stapft flauschig und frech durchs Kino",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/das-bockige-neinhorn-stapft-flauschig-und-frech-durchs-kino-4381485",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7aa91403-92ff-4ab0-924c-ce2e4fead6da.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Film lebt nicht nur von den schönen Animationen und der bekannten Geschichte, sondern auch von den Stimmen, die Torsten Sträter, Karoline Herfurth und Nora Tschirner den Figuren geliehen haben. (Archivbild)",
+      "topic": "Kinderbuch-Verfilmung"
+    },
+    {
+      "title": "Zärtliche Soldaten im Weltkrieg: „Coward“",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zartliche-soldaten-im-weltkrieg-coward-4381483",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/dc7f71c1-10da-4af3-a5a4-171f2850c6ee.jpeg?rect=0%2C41%2C2048%2C1152&width=100",
+      "image_title": "Der Kinofilm „Coward“ (auf Deutsch „Feigling“) ist ein Loblied auf Zärtlichkeit und echten Mut.",
+      "topic": "Neu im Kino"
+    },
+    {
+      "title": "100 Jahre Günter Grass: Was seine Bücher so aktuell macht",
+      "url": "https://www.volksstimme.de/kultur/100-jahre-gunter-grass-was-seine-bucher-so-aktuell-macht-4380945",
+      "topic": "Literatur"
+    },
+    {
+      "title": "Trotz harter Kritik an Wotan Wilke Möhring: \"Wer weiß denn sowas?\" punktet bei Zuschauern",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/wer-weiss-denn-sowas-wotan-wilke-moehring-kritik-quote-4230015",
+      "topic": "ARD-Quizshow"
+    },
+    {
+      "title": "ZDF-„heute-show“-Reporter Köster bekommt Morddrohungen",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zdf-heute-show-reporter-koster-bekommt-morddrohungen-4381228",
+      "topic": "Medien"
+    },
+    {
+      "title": "\"In aller Freundschaft\": Diese IaF-Stars sind bereits gestorben",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/in-aller-freundschaft-iaf-darsteller-stars-tot-becker-bellmann-karusseit-delmare-4233999",
+      "topic": "Kultige Sachsenklinik in Leipzig"
+    },
+    {
+      "title": "Harry Potter: Rowling verteidigt Essiedu gegen Rassismus",
+      "url": "https://www.volksstimme.de/kultur/buch/harry-potter-rowling-verteidigt-essiedu-gegen-rassismus-4379928",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/8367ff19-660d-4cb3-ac97-a4f9fc3bdc16.jpeg?rect=0%2C162%2C2048%2C1152&width=100",
+      "image_title": "J.K. Rowling verteidigt einen Schauspieler der neuen Harry-Potter-Serie. (Archivbild)",
+      "topic": "Harry-Potter-Serie"
+    },
+    {
+      "title": "Darum geht es in der Boykott-Debatte um „Harry Potter“",
+      "url": "https://www.volksstimme.de/kultur/buch/darum-geht-es-in-der-boykott-debatte-um-harry-potter-4379803",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/4cd3dd4c-a85f-4e75-85f1-81aaaa5074be.jpeg?rect=0%2C173%2C2048%2C1152&width=100",
+      "image_title": "J.K. Rowling wird seit Jahren kritisiert. (Archivbild)",
+      "topic": "Trans- und Frauenrechte"
+    },
+    {
+      "title": "Rilke sollte als Weihnachtsmann Bedürftige beschenken",
+      "url": "https://www.volksstimme.de/kultur/buch/rilke-sollte-als-weihnachtsmann-bedurftige-beschenken-4379213",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/4f05736b-d68f-4cbe-a3e6-8c4569cad7aa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Eine Büste erinnert auf einer Prager Einkaufsmeile an den Schriftsteller Rainer Maria Rilke (1875-1926).",
+      "topic": "Berühmter Dichter"
+    },
+    {
+      "title": "Nicht nur Prosa: Bachmann-Wettlesen öffnet sich für Gedichte",
+      "url": "https://www.volksstimme.de/kultur/buch/nicht-nur-prosa-bachmann-wettlesen-offnet-sich-fur-gedichte-4378973",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/4b01d1fd-5a89-4684-84c7-4f556c511d8e.jpeg?rect=0%2C319%2C2048%2C1152&width=100",
+      "image_title": "Es gibt Veränderungen beim Bachmann-Preis (Archivbild)",
+      "topic": "30.000 Euro Preisgeld"
+    },
+    {
+      "title": "Tausend Seiten, null Termine: Bücher für den Jahresausklang",
+      "url": "https://www.volksstimme.de/kultur/buch/tausend-seiten-null-termine-bucher-fur-den-jahresausklang-4377593",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/0eac54d9-6dee-41d4-afd4-60cc1c0038d7.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Buchpreisträgerin Shida Bazyar liest in ihrer Geburtsstadt aus ihrem Roman „Die Lücken“. (Archivbild)",
+      "topic": "Große Bücher, lange Tage"
+    },
+    {
+      "title": "Stewart, Clapton, Pink Floyd: Rockstars und ihre Autos",
+      "url": "https://www.volksstimme.de/kultur/buch/stewart-clapton-pink-floyd-rockstars-und-ihre-autos-4377179",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/20/3752bd42-1612-4959-82d7-1910cfb7446f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Rod Stewart verlangte für sein erstes Soloalbum genau so viel Geld, wie sein Traumauto kostete. (Archivbild)",
+      "topic": "Statussymbole der Musikikonen"
+    },
+    {
+      "title": "„Batman“ und „Daredevil“: Comic-Autor Frank Miller ist tot",
+      "url": "https://www.volksstimme.de/kultur/buch/batman-und-daredevil-comic-autor-frank-miller-ist-tot-4370648",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/08/f35ea7ad-4e9c-4a56-b49e-3cb7b815c479.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Frank Miller war für düstere Comic-Figuren bekannt. (Archivfoto)",
+      "topic": "Trauer um Comic-Größe"
+    },
+    {
+      "title": "Die Liebe eines Priesters und einer Rebellin",
+      "url": "https://www.volksstimme.de/kultur/buch/die-liebe-eines-priesters-und-einer-rebellin-4368907",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/06/a81105dd-034f-4fde-bffc-653565360504.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Stephanie Sy-Quia ist ein elegantes, poetisches Buch gelungen. (Foto: Illustration)",
+      "topic": "Neuer Roman"
+    },
+    {
+      "title": "Wiederentdeckung eines Thrillers von Caroline Blackwood",
+      "url": "https://www.volksstimme.de/kultur/buch/wiederentdeckung-eines-thrillers-von-caroline-blackwood-4368906",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/06/cb041e75-1ef1-45c4-81b0-861ab4043816.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Caroline Blackwoods Roman „Das Schicksal von Mary Rose“ liegt nun erstmals auf Deutsch vor. (Foto: Illustration)",
+      "topic": "Roman-Entdeckung"
+    },
+    {
+      "title": "Neue Lust auf Literatur? Warum Netflix & Co. Romane lieben",
+      "url": "https://www.volksstimme.de/kultur/buch/neue-lust-auf-literatur-warum-netflix-and-co-romane-lieben-4368911",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/06/f3723625-c2b2-42b2-9e15-66fdf7207505.jpeg?rect=0%2C105%2C2048%2C1152&width=100",
+      "image_title": "Streamingdienste suchen immer neue Geschichten – und werden in Romanen fündig.",
+      "topic": "Literatur und Film"
+    },
+    {
+      "title": "„Last Christmas“ mit Tagesrekord bei Streams",
+      "url": "https://www.volksstimme.de/kultur/musik/last-christmas-mit-tagesrekord-bei-streams-4380713",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/aa715eb1-763c-4536-975d-c6189e0e6371.jpeg?rect=0%2C188%2C2048%2C1152&width=100",
+      "image_title": "Das britische Pop-Duo Wham! Mitte der 80er: Andrew Ridgeley (links) und George Michael. (Archivbild)",
+      "topic": "Streaming zum Fest"
+    },
+    {
+      "title": "Billy Joels Motorradsammlung für Millionen versteigert",
+      "url": "https://www.volksstimme.de/kultur/musik/billy-joels-motorradsammlung-fur-millionen-versteigert-4360863",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/22/60c9d6d5-b888-4ee2-92c4-a34081617236.jpeg?rect=0%2C400%2C2048%2C1152&width=100",
+      "image_title": "Den höchsten Preis erzielte eine Triumph Bonneville aus dem Jahr 1978.",
+      "topic": "Auktion"
+    },
+    {
+      "title": "Preisdeckel für Konzerttickets? - Top-Jurist hat Bedenken",
+      "url": "https://www.volksstimme.de/kultur/musik/preisdeckel-fur-konzerttickets-top-jurist-hat-bedenken-4354600",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/11/3261f768-27c1-494d-90a9-96669df12be4.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Justizministerin Stefanie Hubig nannte die horrenden Preise, die in Ticketbörsen aufgerufen würden, „Abzocke“. (Archivbild)",
+      "topic": "Viagogo und Co."
+    },
+    {
+      "title": "„Everything Under The Sun“ - Neues von Nickelback",
+      "url": "https://www.volksstimme.de/kultur/musik/everything-under-the-sun-neues-von-nickelback-4345670",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/27/571d6f03-4470-4c61-9059-a25dcd8939c7.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Belächelt, gehasst - aber Nickelback sind immer noch da. (Archivbild)",
+      "topic": "Musik"
+    },
+    {
+      "title": "Die neue Seite von Queens of the Stone Age",
+      "url": "https://www.volksstimme.de/kultur/musik/die-neue-seite-von-queens-of-the-stone-age-4345648",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/27/b23a73a4-b4d1-4cf0-88b4-cc4dc6bbfc7c.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Bringen jetzt ihr neuntes Album heraus: die US-Rocker Queens of the Stone Age. (Handout)",
+      "topic": "Neues Album"
+    },
+    {
+      "title": "Fleetwood Mac bekommt Doku mit unveröffentlichtem Material",
+      "url": "https://www.volksstimme.de/kultur/musik/fleetwood-mac-bekommt-doku-mit-unveroffentlichtem-material-4343525",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/22/29e26a4a-b720-49df-9112-cf5fc6cd5819.jpeg?rect=0%2C148%2C2048%2C1152&width=100",
+      "image_title": "Ende der 70er Jahre gewann die Band einen Grammy für ihr Album Rumours. (Archibild)",
+      "topic": "Musik"
+    },
+    {
+      "title": "Australien-Auszeit nur „ein Joke“? Ski Aggu mit neuem Album",
+      "url": "https://www.volksstimme.de/kultur/musik/australien-auszeit-nur-ein-joke-ski-aggu-mit-neuem-album-4339839",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/16/8b22752c-7928-4560-a8f3-14cf526b9a32.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ski Aggu hat sein neues Album „Ski Aggu Musik“ herausgebracht. (Archivbidl)",
+      "topic": "Musik"
+    },
+    {
+      "title": "YouTube führt Kennzeichnung für KI-Musik ein",
+      "url": "https://www.volksstimme.de/kultur/musik/youtube-fuhrt-kennzeichnung-fur-ki-musik-ein-4339231",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/15/c7cf2c6a-30b5-4ab4-93d3-8f69b3cf735d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Bei YouTube soll künftig per KI generierte oder veränderte Musik gekennzeichnet werden. (Archivbild)",
+      "topic": "Künstliche Intelligenz"
+    },
+    {
+      "title": "Futuristisch, aber düster: Neues Album von Fontaines D.C.",
+      "url": "https://www.volksstimme.de/kultur/musik/futuristisch-aber-duster-neues-album-von-fontaines-d-c-4337997",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/13/3ca5b479-e10e-4f14-af63-33387b47124f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Stimme von Leadsänger Grian Chatten kommt auf dem Album leiser und melodischer zu Klang. (Archivbild)",
+      "topic": "„Dopamine Chamber“"
+    },
+    {
+      "title": "Indonesien: Gospelauftritt wegen Israel-Solidarität abgesagt",
+      "url": "https://www.volksstimme.de/kultur/musik/indonesien-gospelauftritt-wegen-israel-solidaritat-abgesagt-4333887",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/06/b1f93628-02f1-4f9a-9b3a-1d14c18d2901.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Weil es bei früheren Auftritten Solidaritätsbekundungen für Israel gab, darf der US-Gospelmusiker Israel Houghton Ende Oktober nicht in Indonesien auftreten. (Archivbild)",
+      "topic": "Konzert von US-Sänger"
+    },
+    {
+      "title": "Barbara Sukowa brilliert in Tragikomödie „Eurotrash“",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/barbara-sukowa-brilliert-in-tragikomodie-eurotrash-4381481",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3cf9b35e-58f0-4eb8-a8b5-45735ef0ebf0.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "„Eurotrash“ dreht sich um die komplizierte Beziehung eines erwachsenen Sohnes zu seiner exzentrischen Mutter.",
+      "topic": "Neu im Kino"
+    },
+    {
+      "title": "„Spider-Man“ wohl erfolgreichster Film 2026",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/spider-man-wohl-erfolgreichster-film-2026-4381477",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/e5201c14-a0d5-46ca-bf6f-151a2d150b97.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Tom Holland und Zendaya spielen im Blockbuster „Spider-Man: Brand New Day“ mit. (Archivbild)",
+      "topic": "Kinojahr"
+    },
+    {
+      "title": "ZDF-„heute-show“-Reporter Köster bekommt Morddrohungen",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zdf-heute-show-reporter-koster-bekommt-morddrohungen-4381228",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/0bbb5db3-7ad3-4f4e-90db-f7e581500b67.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "„Die politische Lage im Land ist unterirdisch“, sagte Köster im Interview mit der „Zeit“. (Archivbild)",
+      "topic": "Medien"
+    },
+    {
+      "title": "Ukrainischer Boykott: Wiener Neujahrskonzert mit Dissonanzen",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/ukrainischer-boykott-wiener-neujahrskonzert-mit-dissonanzen-4381195",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/fc3728ea-fdb7-4f47-bee0-f5db2e9b1538.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Dirigent Sokhiev betont die positive Kraft der Musik.",
+      "topic": "Walzer und Polka"
+    },
+    {
+      "title": "Suppe für alle - „Das Traumschiff“ in Vietnam",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/suppe-fur-alle-das-traumschiff-in-vietnam-4380604",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/3fc913b7-37d2-4292-b447-b6811aabe038.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Beim Landgang auf Phu Quoc freut sich die Traumschiff-Crew über Suppe. (Handout)",
+      "topic": "Fernsehen"
+    },
+    {
+      "title": "Beutezug im Blumenbeet: Walter Sittler beichtet Jugendsünde",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/beutezug-im-blumenbeet-walter-sittler-beichtet-jugendsunde-4380521",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/cc125522-80d2-475a-84bc-f0734cd63003.jpeg?rect=0%2C181%2C2048%2C1152&width=100",
+      "image_title": "Walter Sittler legt nach fast 60 Jahren ein Geständnis ab. (Archivbild)",
+      "topic": "TV-Ermittler"
+    },
+    {
+      "title": "TV-Tipps für den sogenannten dritten Feiertag",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/tv-tipps-fur-den-sogenannten-dritten-feiertag-4379859",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/f77ffc41-1f21-4f09-a1a8-7e4fdc3ba460.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "TV mit Tannenbaum im Zimmer ist auch am sogenannten dritten Feiertag - Sonntag, 27. Dezember - möglich. (Symbolbild)",
+      "topic": "Sonntag, 27. Dezember"
+    },
+    {
+      "title": "„The Trust“: Wie Charles jungen Menschen Hoffnung gibt",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/the-trust-wie-charles-jungen-menschen-hoffnung-gibt-4379847",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/8e79293f-923e-46eb-8bbf-875023955e7f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "König Charles und Schauspieler Idris Elba machen für eine Netflix-Doku gemeinsame Sache.",
+      "topic": "Herzensprojekt des Königs"
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "timestamp": "2026-12-31T11:58:53+00:00",
+  "url": "https://www.welt.de/wirtschaft/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
+      "teaser": "Noch vor wenigen Jahren konnten sich junge Akademiker ihre Arbeitgeber aussuchen. Inzwischen fürchten selbst Studenten einer deutschen Spitzenuniversität um ihren Berufseinstieg. Eine exklusive Umfrage zeigt, wie grundlegend sich ihre Prioritäten verschoben haben.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
+      "image_url": "https://images.welt.de/6b2bdcbfe9cfd9da2668f37a/522597e27d03ccdfa0b44628d347c83f-master/ci23x11-w200/gettyimages-1938282145-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Karriere",
+      "author": "Inga Michler"
+    },
+    {
+      "title": "Dieser Satz ist im Vorstellungsgespräch ein absolutes No-Go",
+      "teaser": "Wer einen neuen Job sucht, muss sich gegen zahlreiche Konkurrenten durchsetzen. Ein Karriere-Experte erklärt, welche Fehler Bewerber unbedingt vermeiden sollten und wie sie ihre Chancen mit einfachen Tricks deutlich verbessern.",
+      "url": "https://www.welt.de/wirtschaft/plus6b211e7e0a225cf940a827b6/karriere-experte-dieser-satz-ist-im-vorstellungsgespraech-ein-absolutes-no-go.html",
+      "image_url": "https://images.welt.de/6b211e7e0a225cf940a827b6/d2e25271b81ba6ec4d17c545630353dd-master/ci23x11-w200/gettyimages-2170470504-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Karriere-Experte",
+      "author": "Felix Seifert"
+    },
+    {
+      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
+      "teaser": "Deutschland verliert seine wirtschaftliche Stärke, während Kosten für Rente, Soziales und Verteidigung steigen. Der Ökonom Hans-Werner Sinn erklärt, warum die Deutschen auf Wohlstand verzichten müssen und welche unbequemen Wahrheiten die Politik verschweigt.",
+      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
+      "image_url": "https://images.welt.de/6b290c84cb4650fa248ac9c6/819dcb9c942385da63a7ee6dca665225-master/ci23x11-w200/641603710-jpg",
+      "image_title": "Hans-Werner Sinn",
+      "topic": "Ökonom Hans-Werner Sinn",
+      "author": "Michael Höfling"
+    },
+    {
+      "title": "KI steht vor dem nächsten großen Sprung – 3 brisante Prognosen für 2027",
+      "teaser": "Künstliche Intelligenz entwickelt sich immer schneller. Drei führende Köpfe aus dem Silicon Valley erwarten für 2027 tiefgreifende Veränderungen. Eine Entwicklung könnte dabei alles verändern.",
+      "url": "https://www.welt.de/wirtschaft/businessinsider/",
+      "image_url": "https://images.welt.de/6b361996e383b776c4d3b764/0551f1ee8d716c58066a81538881f111/ci23x11-w200",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Technologie"
+    },
+    {
+      "title": "Fast 1600 Euro im Monat vom Staat – Südkorea bezahlt Unternehmen für neue KI-Jobs",
+      "teaser": "Immer mehr Unternehmen setzen auf KI statt auf Berufseinsteiger. Südkorea will diesem Trend entgegenwirken und zahlt Firmen dafür hohe Zuschüsse. Doch die Förderung hat eine entscheidende Bedingung.",
+      "url": "https://www.welt.de/wirtschaft/businessinsider/",
+      "image_url": "https://images.welt.de/6b3618a4a11b8fcd31850042/07cc8dc325075e58c2fc171cbf604ea9/ci23x11-w200",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Arbeitsmarkt"
+    },
+    {
+      "title": "Ich kündigte mit 24 und ging auf Reisen – eine Erkenntnis hat mich danach überrascht",
+      "teaser": "Mit 24 gab ich meinen Bürojob auf und reiste acht Wochen mit dem Rucksack durch Europa. Ich wollte herausfinden, wie es beruflich weitergeht. Doch die Reise verlief völlig anders als erwartet.",
+      "url": "https://www.welt.de/wirtschaft/businessinsider/",
+      "image_url": "https://images.welt.de/6b3614835a25007e0a372624/4e52cff0780ca2c635a94a35fdd45934/ci23x11-w200",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Selbstfindung"
+    },
+    {
+      "title": "Wohnen bei Mama und Papa trotz Job – immer mehr junge Menschen ziehen nicht aus",
+      "teaser": "Mit Mitte 20 oder Anfang 30 noch bei den Eltern wohnen? Für Millionen junge Erwachsene ist das längst Realität. Für manche bietet das Zusammenleben überraschende Vorteile.",
+      "url": "https://www.welt.de/wirtschaft/businessinsider/",
+      "image_url": "https://images.welt.de/6b360fb620b5bc5974c4accd/521e611fb4a26092fd8a89f226ea918f/ci23x11-w200",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Immobilienpreise"
+    },
+    {
+      "title": "Ohne Sicherheit keine KI",
+      "teaser": "Wer glaubt, für Cyberkriminelle nicht interessant genug zu sein, könnte sich täuschen, sagt Marc Lehmeier. Der Geschäftsführer des KI- und Digitalisierungsspezialisten NXTGN erklärt im Interview, welche neuen Risiken KI dabei mit sich bringt und warum Sicherheit und Innovation immer zusammen gedacht werden sollten.",
+      "url": "https://www.welt.de/sponsored/welt-ai-summit-vodafone/article6aec7667c7da7601aa4f896b/anzeige-cyber-security-ohne-sicherheit-keine-ki.html",
+      "image_url": "https://images.welt.de/6aec7667c7da7601aa4f896b/eac7680e62dd6db161722bfc897e8895/ci23x11-w200/12824-vf-business-hero-man-on-tablet-in-server-room-original-jpeg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Cyber Security"
+    },
+    {
+      "title": "Wer KI nur zur Automatisierung nutzt, verschenkt ihr Potenzial",
+      "teaser": "Automatisieren, Prozesse beschleunigen, KI-Agenten einsetzen: Für Jonas Andrulis greift das zu kurz. Im Interview erklärt der Gründer von CNTR, warum menschliche Kreativität für Unternehmen weiterhin entscheidend bleibt.",
+      "url": "https://www.welt.de/sponsored/welt-ai-summit-cntr/article6b0ecae5741a4ef94785890e/jonas-andrulis-wer-ki-nur-zur-automatisierung-nutzt-verschenkt-ihr-potenzial.html",
+      "image_url": "https://images.welt.de/6b0ecae5741a4ef94785890e/855310e7489db2d4536ab65aca9a8853/ci23x11-w200/5fragen-welt-outbrain-m01-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Jonas Andrulis"
+    },
+    {
+      "title": "„Relativ günstig“ – Warum Goldman Sachs jetzt eine Kaufchance bietet",
+      "url": "https://www.welt.de/wirtschaft/video6b3515725a25007e0a3719c6/aktien-relativ-guenstig-warum-goldman-sachs-jetzt-eine-kaufchance-bietet.html",
+      "image_url": "https://images.welt.de/6b3515725a25007e0a3719c6/57f554ec58d51afe41a1d6edcd7f744c-master/ci16x9-w200/holger-zschaepitz-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Aktien",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Es ist wirklich so wunderbar und wir können alle Aktionäre werden“",
+      "url": "https://www.welt.de/wirtschaft/video6b34fc8805caf6f0d9125e16/neues-altersvorsorgedepot-es-ist-wirklich-so-wunderbar-und-wir-koennen-alle-aktionaere-werden.html",
+      "image_url": "https://images.welt.de/6b34fc8805caf6f0d9125e16/255c100795ad8e292dda365215c9c248/ci16x9-w200/holger-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Neues Altersvorsorgedepot",
+      "author": "Holger Zschäpitz4 Min"
+    },
+    {
+      "title": "„Ich erwarte eine gewisse Entspannung an den Ölmärkten“",
+      "url": "https://www.welt.de/wirtschaft/video6b34f193a11b8fcd3184efcc/berenberg-chefvolkswirt-holger-schmieding-erklaert-warum-er-trotz-iran-krieg-und-hoher-energiepreise-optimistisch-auf-das-boersenjahr-2027-blickt.html",
+      "image_url": "https://images.welt.de/6b34f193a11b8fcd3184efcc/a3f4115cd0ae8cc86741645b8dc2c3ee-master/ci16x9-w200/dpa-com-261230-936-183925-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Iran-Krieg",
+      "author": "8 Min"
+    },
+    {
+      "title": "„Jede Tankpreiserhöhung, die am 1. Januar kommt, ist Abzocke“",
+      "url": "https://www.welt.de/wirtschaft/video6b34df64a11b8fcd3184ecd6/tankstellen-interessenverband-jede-tankpreiserhoehung-die-am-1-januar-kommt-ist-abzocke.html",
+      "image_url": "https://images.welt.de/6b34df64a11b8fcd3184ecd6/f1a555da82b42f1f7f779720ef6bf464/ci16x9-w200/dpa-com-261118-936-148709-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Tankstellen-Interessenverband",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Bis zur Erschöpfung wie Kühe gemolken“ – Gucci-Chef äußert sich abfällig über wohlhabende Kunden",
+      "url": "https://www.welt.de/wirtschaft/video6b34d144a11b8fcd3184ea9e/eklat-bei-luxus-marke-bis-zur-erschoepfung-wie-kuehe-gemolken-gucci-chef-aeussert-sich-abfaellig-ueber-wohlhabende-kunden.html",
+      "image_url": "https://images.welt.de/6b34d144a11b8fcd3184ea9e/4056a5b84525c7ce695b1343ca161144/ci16x9-w200/2026-01-22t113831z-1491113434-rc296jahznqv-rtrmadp-3-kering-strategy-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Eklat bei Luxus-Marke",
+      "author": "58 Sek"
+    },
+    {
+      "title": "Klimaanlagen für die Wohnung – diese Geräte kühlen Räume effektiv ab",
+      "teaser": "Im Sommer sehnen sich viele nach kühlen Räumen – doch wann ist der Kauf eines Klimageräts sinnvoll? Experten unterscheiden vor allem zwei Arten von Geräten. Worauf Verbraucher beim Kauf achten sollten.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/682dce4fedb69e10df6976b7/b832f97cb24be2ff36a52be6ad4924a4/ci23x11-w200/eine-frau-und-ihr-kind-vor-einer-klimaanlage",
+      "image_title": "ILLUSTRATION - Schnelle Abkühlung: Monoblock-Klimaanlagen sind einfach aufzustellen - verbrauchen aber viel Strom und sind laut. (zu dpa: «Räume effektiv abkühlen - wie sinnvoll sind Klimageräte?») Foto: Christin Klose/dpa-tmn - ACHTUNG: Nur zur redaktionellen Verwendung im Zusammenhang mit dem genannten Text - Honorarfrei nur für Bezieher des dpa-Themendienstes +++ dpa-Themendienst +++",
+      "topic": "Sommertemperaturen"
+    },
+    {
+      "title": "Von der Haftung bei Kleinanzeigen freimachen – diese Sätze sollten in der Anzeige stehen",
+      "teaser": "„Privatverkauf: Garantie und Rücknahme ausgeschlossen.“ Sätze wie diesen liest man bei Kleinanzeigen häufiger. Dass diese den Verkäufer von der Haftung entbinden, ist jedoch ein Irrtum. Die Experten von „Stiftung Warentest“ verraten, wie es richtig geht.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/682dc985784ae1415a42669e/79213c138588aacdb68671ebc815dd73/ci23x11-w200/a-kleinanzeigen-dea-auf-einem-smartphone",
+      "image_title": "ILLUSTRATION - Ein Mann hat am 25.04.2025 in Berlin die App Â«Kleinanzeigen.deÂ» auf seinem Smartphone geoeffnet. Foto: Zacharie Scheurer",
+      "topic": "Tipps für Verkäufer"
+    },
+    {
+      "title": "Zulassung, Versicherung, Preis – Worauf Sie beim Kauf eines E-Scooters achten sollten",
+      "teaser": "Für den Weg zum Bahnhof oder zum Supermarkt: Ein eigener E-Scooter kann den Alltag erleichtern. Wer sich für einen Kauf interessiert, sollte in jedem Fall die Straßenzulassung des Rollers checken. Von zwei Ausstattungsmerkmalen raten Experten ab.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/682dc610591a8020512211cc/95af1900abefbf230a70326f637a4ebf/ci23x11-w200/crop-view-of-man-riding-push-scooter-at-sunset",
+      "image_title": "Lleida, Catalonia, Spain",
+      "topic": "Elektro-Tretroller"
+    },
+    {
+      "title": "E-Kleinwagen für 20.000 Euro – dieses China-Auto ist eine Kampfansage an VW und Co.",
+      "teaser": "Bislang bleiben günstige europäische E-Autos oft nur Ankündigungen. Die Chinesen machen aber Ernst: mit dem Dolphin Surf bringt BYD ein Elektroauto für 20.000 Euro in den Handel. Der Test zeigt: Der Kleinwagen ist nicht perfekt – und könnte trotzdem zur großen Nummer werden.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6835c104ab81fd1d6dbf5c6b/a75f89a24b320a851e481a961dd1cfbe/ci23x11-w200/frontansicht-byd-dolphin-surf",
+      "image_title": "HANDOUT - Kleiner Stromer mit großem Erfolg? Wird man sehen, aber mit günstigen Preisen und verhältnismäßig viel Platz scheint er in ganz hoffnungsvoller Startposition. (zu dpa: «BYD Dolphin Surf: Große Welle bei der Generation E?») Foto: BYD/dpa-tmn - ACHTUNG: Nur zur redaktionellen Verwendung im Zusammenhang mit dem genannten Text und nur bei vollständiger Nennung des vorstehenden Credits - Honorarfrei nur für Bezieher des dpa-Themendienstes +++ dpa-Themendienst +++",
+      "topic": "BYD Dolphin Surf im Test"
+    },
+    {
+      "title": "Ausrichtung, Stromverbrauch, Nutzen – für wen sich eine Solaranlage fürs Dach lohnt",
+      "teaser": "Eine Photovoltaik-Anlage auf dem Dach kann Geld sparen. Doch damit sich die Investition auch wirklich lohnt, sollte man vor der Installation einige Faktoren beachten. Die Antworten auf die wichtigsten Fragen.",
+      "url": "https://www.welt.de/wirtschaft/immobilien/",
+      "image_url": "https://images.welt.de/681879f293978f2260023d60/7d00188bf655c4106eb4aaf13e8c5468-master/ci23x11-w200/solar-panels-on-household-roof",
+      "image_title": "Solar panels on household roof",
+      "topic": "Photovoltaik"
+    },
+    {
+      "title": "Warum Erfahrung nicht mehr zählt – und worauf Unternehmen jetzt wirklich achten",
+      "teaser": "Das richtige Personal ist ein entscheidender Faktor für den Erfolg junger Firmen. Doch welche Fähigkeiten brauchen Talente? Wie rekrutiert man sie? Und wie misst man ihre Leistung? Die Firma des Revolut-Gründers Nikolay Storonsky liefert Antworten. Im Fokus steht eine knallharte Auslese.",
+      "url": "https://www.welt.de/wirtschaft/gruenderszene/plus256170008/Karriere-Zeug-zum-Top-Mitarbeiter-Diese-harten-Kriterien-legt-der-Revolut-Chef-an.html",
+      "image_url": "https://images.welt.de/683410187f7de9084f87acef/34206b95483000501fba7b524ef258b8/ci23x11-w200/000-36n49t2",
+      "image_title": "Revolut Pressefoto Nikolay Storonsky",
+      "topic": "Revolut-Chef Storonsky",
+      "author": "Nicole Plich"
+    },
+    {
+      "title": "Branchen, Bedingungen, No-Gos – Das sind die Investmentkriterien eines Anlage-Profis",
+      "teaser": "Der Ontario Teachers’ Pension Plan verwaltet die Renten pensionierter Lehrer aus der kanadischen Region um Toronto. Ein Teil des Milliardenfonds fließt in junge Unternehmen. Avid Larizadeh Duggan ist dafür mitverantwortlich. Sie erklärt, nach welchen Kriterien Investments ausgewählt werden.",
+      "url": "https://www.welt.de/wirtschaft/gruenderszene/plus255199942/Anlage-Branchen-Bedingungen-No-Gos-Die-Investmentkriterien-eines-Profis.html",
+      "image_url": "https://images.welt.de/678fb4b55808b878aecd1c1b/85fa378f1c4e7a620cb7fa9cc40e960c/ci23x11-w200/businesswoman-standing-looking-out-office-window",
+      "image_title": "Businesswoman adult woman standing alone by oneself in private office in contemporary modern glass room looking out of window ahead downtown city urban thinking of the future with hands clasped behind contemplation problems serious struggle uncertainty worried shame challenge depression despair failure guilt rejection sadness solitude opportunity wonder scale the bigger picture executive",
+      "topic": "Experten-Strategie",
+      "author": "Nina Anika Klotz"
+    },
+    {
+      "title": "Aufgerieben zwischen USA und China? Wo Europas KI-Gründer noch echte Chancen haben",
+      "teaser": "Europa liegt beim Thema künstliche Intelligenz gegenüber den USA und China zurück. Doch das gilt nicht für alle Bereiche der neuen Technologie. Eine Expertin erklärt, wo europäische Unternehmen mithalten können, welche vier Vorteile es hier gibt und was das für Investoren bedeutet.",
+      "url": "https://www.welt.de/wirtschaft/gruenderszene/plus255490132/Kuenstliche-Intelligenz-Wo-Europas-Start-ups-noch-echte-Chancen-haben.html",
+      "image_url": "https://images.welt.de/67b7403c19756d1c4d18c9e4/d882ae4dca7929705d34dc99d4681933-master/ci23x11-w200/reflection-of-a-circuit-board-on-glasses",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Künstliche Intelligenz",
+      "author": "Nicole Plich"
+    },
+    {
+      "title": "Bis zu 30 Cent mehr pro Liter – Reiche nimmt Autofahrern Hoffnung auf Entlastung durch Spritdeckel",
+      "teaser": "Der Tank-Rabatt läuft am 31. Dezember 2026 um Mitternacht aus. Bereits am 30. Dezember verzeichneten Tankstellen Preissprünge. An den Tankstellen bilden sich zudem lange Schlangen.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b34fd29a11b8fcd3184f14b/3d8be7c75f7242902b1932ab3b9a4197/ci23x11-w200/dpa-com-261118-936-148709-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Benzin und Diesel"
+    },
+    {
+      "title": "Das historische Strompreis-Paradoxon liefert den Deutschen jetzt die teure Rechnung",
+      "teaser": "In den gesamten Zehnerjahren kostete die Megawattstunde Strom an der Börse nur einmal mehr als 100 Euro, 2026 an 244 Tagen. Das zeigt eine WELT‑Auswertung. Auf die Deutschen wartet jetzt – trotz der Ökostrom-Rekorde – eine doppelte Rechnung.",
+      "url": "https://www.welt.de/wirtschaft/plus6b3289f2d4ca574e749cc8d2/das-historische-strompreis-paradoxon-liefert-den-deutschen-jetzt-die-teure-rechnung.html",
+      "image_url": "https://images.welt.de/6b3289f2d4ca574e749cc8d2/e6d8dd4f3e212702c1fce4c0c3b20e47/ci23x11-w200/dwosb-wi-gas-vs-kohle-sk-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Energiewende-Folgen",
+      "author": "Holger Zschäpitz"
+    },
+    {
+      "title": "Die große Gaskrise ist erstmal abgesagt – doch eine Sorge bleibt",
+      "teaser": "Mitten im Winter geschieht etwas Ungewöhnliches: Die Gaspreise brechen ein, die Speicher werden wieder aufgefüllt. Warum Deutschland vorerst aufatmen kann und welche Gefahr im Februar droht.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2924a2369371d2290f056f/gaspreise-fallen-mitten-im-winter-doch-im-februar-koennte-deutschland-ein-problem-bekommen.html",
+      "image_url": "https://images.welt.de/6b2924a2369371d2290f056f/68fdf7e7278086f1ee119df12a32a6d4/ci23x11-w200/633371317-jpg",
+      "image_title": "Über das fünfte deutsche LNG-Terminal \"Energos Force\" in Stade können seit November weitere Flüssiggas-Lieferungen ins deutsche Netz einspeist werden",
+      "topic": "Speicherfüllstände",
+      "author": "Daniel Wetzel"
+    },
+    {
+      "title": "Ökonom fordert andere Energiepolitik und Bau von zehn neuen Atomkraftwerken",
+      "teaser": "Hohe Strompreise, schwächelnde Industrie und eine unsichere Energieversorgung: Hans-Werner Sinn sieht dringenden Handlungsbedarf. Der Ökonom setzt auf eine Lösung, die er sich vom Norden Europas abgeschaut hat.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b27b40e0cf392f75acba2cb/2c4956e033405e7b34e70a7608b05784-master/ci23x11-w200/559850216-jpg",
+      "image_title": "Hans-Werner Sinn (Ökonom)",
+      "topic": "Für geringere Stromkosten"
+    },
+    {
+      "title": "„Werden über den Winter kommen“ – Reiche erwartet ausreichende Gasversorgung",
+      "teaser": "Die deutschen Gasspeicher sind ungewöhnlich leer, zugleich bleibt Gas auf dem Weltmarkt teuer. Wirtschaftsministerin Katherina Reiche setzt auf langfristige Lieferverträge – und hält Deutschland für den Winter gerüstet.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b24abe3c696b5361dcb32fb/e4d63e643abb162cf7835e491139416a/ci23x11-w200/dpa-com-261217-936-178289-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Energiepolitik"
+    },
+    {
+      "title": "Auswandern in die Schweiz? Wer gesucht wird, und welche Gehälter auf Sie warten",
+      "teaser": "Die Schweiz ist die erste Adresse für deutsche Auswanderer. Die Eidgenossen locken mit im Schnitt 60 Prozent höheren Einkommen. Auch nach Abzug aller Kosten bleibt mehr Geld zum Leben. WELT zeigt, welche Jobs im Nachbarland gerade gefragt sind und welche Gehälter gezahlt werden.",
+      "url": "https://www.welt.de/wirtschaft/plus255019618/Auswandern-in-die-Schweiz-Wer-besonders-gesucht-wird.html",
+      "image_url": "https://images.welt.de/6776ae78e899d90e8878c7fd/84c8cc154bca9b4bfe5a2ef5ffcaa620/ci23x11-w200/young-businessman-with-laptop-on-a-walkway-over-a-lake-and-mountains",
+      "image_title": "The mountains are reflected in the lake and the sun is rising through the distant clouds",
+      "topic": "Attraktive Verdienstchancen",
+      "author": "Sandra Hackenberg"
+    },
+    {
+      "title": "„Ich kaufte mit kleinem Gehalt zwei Wohnungen – heute besitze ich 300 Immobilien“",
+      "teaser": "Seine erste Wohnung kaufte Sven Schwarzat noch während des Studiums – und das ohne Eigenkapital oder Vollzeitjob. Inzwischen besitzt der junge Mann Anfang 30 rund 300 Immobilien. Bei den Mietern setzt er vor allem auf eine Gruppe.",
+      "url": "https://www.welt.de/wirtschaft/plus253800750/Immobilien-Ich-kaufte-mit-kleinem-Gehalt-zwei-Wohnungen-heute-besitze-ich-300.html",
+      "image_url": "https://images.welt.de/66fc0d68ff575473f05b5857/3996afcabd659b2f9b02baf95d84777f/ci23x11-w200/gettyimages-1351881151",
+      "image_title": "90 Prozent der Immobilien befinden sich in Leipzig (Symbolbild)",
+      "topic": "Anleger berichtet",
+      "author": "Lea Oetjen"
+    },
+    {
+      "title": "„Millionär zu werden, ist keine Magie“",
+      "teaser": "Mit Anfang 50 ging er in Rente, als mehrere Hunderttausend Euro an Dividenden pro Jahr auf sein Konto flossen. Seitdem reist Helmut Jonen mit seiner Frau um die Welt. Ein Studium hat er nie absolviert, seine Sparquote lag sein ganzes Leben bei nur zehn Prozent. Wie er trotzdem zum Millionär wurde.",
+      "url": "https://www.welt.de/wirtschaft/plus254495352/finanzielle-freiheit-millionaer-zu-werden-ist-keine-magie.html",
+      "image_url": "https://images.welt.de/6735de287b15411c7fa552dc/1f9dc025adb7a24f903bc64669eabd72/ci23x11-w200/f97e25e5-369f-482a-8fdc-f474d171c030",
+      "image_title": "Helmut Jonen (65) aus Bonn",
+      "topic": "Finanziell frei",
+      "author": "Cornelia Hendrich"
+    },
+    {
+      "title": "10 der gefragtesten Jobs der Zukunft – und was man dafür können muss",
+      "teaser": "In den kommenden Jahren werden weltweit Millionen neue Jobs entstehen. Doch welche Tätigkeiten sind in Zukunft gefragt? Arbeitsmarktexperten haben Berufe identifiziert, die schon bald gefragt sein könnten. WELT stellt zehn Tätigkeiten vor – und sagt, was man für sie können muss.",
+      "url": "https://www.welt.de/wirtschaft/plus256344858/Jobs-der-Zukunft-Diese-10-spannenden-Berufe-sind-bald-gefragt.html",
+      "image_url": "https://images.welt.de/686696a254567238fcf31f26/ec1aec1ab86ef5b6cecfab66efad28bf-master/ci23x11-w200/a-young-handsome-man-is-talking-on-the-phone-in-neon-light-close-up-vibrant-portrait",
+      "image_title": "A young handsome man is talking on the phone in neon light. Close-up vibrant portrait.",
+      "topic": "Neue Berufe",
+      "author": "Hendrikje Rudnick"
+    },
+    {
+      "title": "Jedes vierte Fahrzeug – mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.welt.de/wirtschaft/article6b360aa920b5bc5974c4ac61/mobilitaet-jedes-vierte-fahrzeug-mehr-als-800-000-neue-elektroautos-2026-zugelassen.html",
+      "topic": "Mobilität"
+    },
+    {
+      "title": "Die Neuen von Tesla, Porsche, BMW & Co. – diese 9 Autos werden den Markt verändern",
+      "url": "https://www.welt.de/wirtschaft/plus6b325efbd4ca574e749cc47a/die-neuen-von-tesla-porsche-bmw-co-diese-9-autos-werden-den-markt-veraendern.html",
+      "topic": "Nächste Auto-Generation"
+    },
+    {
+      "title": "„Das Böllerverbot ist zum Synonym für alles geworden“",
+      "url": "https://www.welt.de/wirtschaft/plus6b33cc855a25007e0a37029d/feuerwerk-zu-silvester-das-boellerverbot-ist-zum-synonym-fuer-alles-geworden.html",
+      "topic": "Feuerwerk"
+    },
+    {
+      "title": "Vom Kneipensport zum Millionengeschäft – Der unglaubliche Aufstieg von Darts",
+      "url": "https://www.welt.de/wirtschaft/article6b337e6aa4f50cb842f6bb1e/darts-wm-vom-kneipensport-zum-millionengeschaeft-der-unglaubliche-aufstieg-von-darts.html",
+      "topic": "Darts-WM"
+    },
+    {
+      "title": "Beim Hauskauf folgen die reichsten Menschen der Welt einer simplen Regel",
+      "url": "https://www.welt.de/wirtschaft/plus6a2e9e1e7e682fc37fbf9775/ferienimmobilien-was-superreiche-beim-hauskauf-anders-machen-und-normale-kaeufer-lernen-koennen.html",
+      "topic": "Ferienhäuser"
+    },
+    {
+      "title": "Drei Tage, 200 Millionen Euro – Wer am deutschen Feuerwerksgeschäft verdient",
+      "url": "https://www.welt.de/wirtschaft/plus6b2521c427544939c2f0e1d3/pyrotechnik-drei-tage-200-millionen-euro-das-erstaunliche-geschaeftsmodell-hinter-silvester.html",
+      "topic": "Pyrotechnik"
+    },
+    {
+      "title": "Deutschland bald allein? Jetzt plant sogar Frankreich den Rückzug vom Klimaschutz",
+      "url": "https://www.welt.de/wirtschaft/plus6b32424aa11b8fcd3184bd86/emissionshandel-deutschland-bald-allein-jetzt-plant-sogar-frankreich-den-rueckzug-vom-klimaschutz.html",
+      "topic": "Emissionshandel"
+    },
+    {
+      "title": "Erfolg ist kein Zufall – Diese Eigenschaften entscheiden darüber, wie weit Sie kommen",
+      "url": "https://www.welt.de/wirtschaft/plus6ada0d7d7d7d59c2a19ee529/diese-eigenschaften-verhelfen-zum-aufstieg-und-koennen-spaeter-die-karriere-zerstoeren.html",
+      "topic": "Persönlichkeitstests"
+    },
+    {
+      "title": "„Menschen sind so dumm“ – Meta-KI-Chef sorgt mit drastischen Aussagen für Aufsehen",
+      "url": "https://www.welt.de/wirtschaft/article6b34cf18a11b8fcd3184ea71/facebook-menschen-sind-so-dumm-meta-ki-chef-sorgt-mit-aussagen-fuer-aufsehen.html",
+      "topic": "Technologiekonzern"
+    },
+    {
+      "title": "„Bis zur Erschöpfung wie Kühe gemolken“ – Gucci-Chef äußert sich abfällig über wohlhabende Kunden",
+      "url": "https://www.welt.de/wirtschaft/article6b34d191a11b8fcd3184eaae/gucci-bis-zur-erschoepfung-wie-kuehe-gemolken-konzernchef-aeussert-sich-abfaellig-ueber-wohlhabende-kunden.html",
+      "topic": "Eklat bei Luxus-Marke"
+    },
+    {
+      "title": "Neue Ausweis-App soll am 2. Januar starten – doch ein Konto eröffnen können Sie damit nicht",
+      "url": "https://www.welt.de/wirtschaft/article6b34c747a11b8fcd3184e9c2/d-you-neue-ausweis-app-soll-am-2-januar-starten-doch-ein-konto-eroeffnen-koennen-sie-damit-nicht.html",
+      "topic": "„d-you“"
+    },
+    {
+      "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code",
+      "url": "https://www.welt.de/wirtschaft/article6b34abd75a25007e0a370d91/google-hacker-dringt-ueber-mitarbeiterzugang-ein-und-stiehlt-gemini-code.html",
+      "topic": "FBI ermittelt"
+    },
+    {
+      "title": "Die große Netto-Illusion – 2027 verlieren selbst die Gewinner",
+      "url": "https://www.welt.de/wirtschaft/plus6b33d156a11b8fcd3184dd56/steuern-die-grosse-netto-illusion-2027-verlieren-selbst-die-gewinner.html",
+      "topic": "Steuern und Abgaben"
+    },
+    {
+      "title": "„Koalition hat einmal mehr nicht geliefert“ – Wirtschaft rechnet mit Bundesregierung ab",
+      "url": "https://www.welt.de/wirtschaft/article6b34a326a11b8fcd3184e71f/deutsche-konjunktur-koalition-hat-einmal-mehr-nicht-geliefert-wirtschaft-rechnet-mit-bundesregierung-ab.html",
+      "topic": "Deutsche Konjunktur"
+    },
+    {
+      "title": "Die Aktienfavoriten der Deutschen – und auf welche Gewinner die Finanzprofis jetzt setzen",
+      "url": "https://www.welt.de/wirtschaft/plus6b3231d7c4219ced89dc7700/ausblick-2027-die-aktienfavoriten-der-deutschen-und-auf-welche-gewinner-die-finanzprofis-jetzt-setzen.html",
+      "topic": "Ausblick 2027"
+    },
+    {
+      "title": "Wirtschaftsweiser hält Erhöhung von Einkommen- oder Mehrwertsteuer für kaum vermeidbar",
+      "url": "https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-fuer-kaum-vermeidbar.html",
+      "topic": "Achim Truger"
+    },
+    {
+      "title": "Türschloss-Fehlfunktion – US-Behörde will 3,7 Millionen Tesla-Fahrzeuge prüfen",
+      "url": "https://www.welt.de/wirtschaft/article6b3444695a25007e0a370a92/elektroautos-tuerschloss-fehlfunktion-us-behoerde-will-3-7-millionen-tesla-fahrzeuge-pruefen.html",
+      "topic": "Elektroautos"
+    },
+    {
+      "title": "20 bis 25 Cent pro Liter – Tankstellenverband rechnet mit drastischem Preissprung ab Neujahr",
+      "url": "https://www.welt.de/wirtschaft/article6b344165a11b8fcd3184e45c/benzin-und-diesel-20-bis-25-cent-pro-liter-tankstellenverband-rechnet-mit-drastischem-preissprung-ab-neujahr.html",
+      "topic": "Benzin und Diesel"
+    },
+    {
+      "title": "Rente, Strom, Spritpreise – diese 14 Neuerungen sollten Sie für 2027 kennen",
+      "url": "https://www.welt.de/wirtschaft/plus6b2a8d855a25007e0a367d00/rente-strom-tanken-diese-14-neuerungen-sollten-sie-2027-kennen.html",
+      "topic": "Neue Regeln und Gesetze"
+    },
+    {
+      "title": "Der große Ansturm auf Rheinmetall und Co. – Der Rüstungsboom erreicht den Arbeitsmarkt",
+      "url": "https://www.welt.de/wirtschaft/plus6b3276955a25007e0a36ea6d/ansturm-auf-rheinmetall-und-co-der-ruestungsboom-erreicht-den-arbeitsmarkt.html",
+      "topic": "Rüstungskonzerne"
+    },
+    {
+      "title": "„Gefährlich für nationale Sicherheit“ – Was hinter Trumps dramatischer Chip-Warnung steckt",
+      "url": "https://www.welt.de/wirtschaft/plus6b328b1ad4ca574e749cc8e8/ki-exportkontrollen-gefaehrlich-fuer-nationale-sicherheit-was-hinter-trumps-dramatischer-chip-warnung-steckt.html",
+      "topic": "KI-Exportkontrollen"
+    },
+    {
+      "title": "Anstieg um mehr als zehn Prozent – Arbeitslosigkeit kostet Deutschland fast 85 Milliarden Euro",
+      "url": "https://www.welt.de/wirtschaft/article6b33606fa4f50cb842f6b866/arbeitslosigkeit-kostet-deutschland-fast-85-milliarden-euro-hoechster-stand-seit-2005.html",
+      "topic": "Höchster Stand seit 2005"
+    },
+    {
+      "title": "„Lohnerhöhung in Lebenszeit“ – wie dieser Mittelständler die 4-Tage-Woche zum Erfolg machte",
+      "url": "https://www.welt.de/wirtschaft/plus6b26666fb95cbfb855acc074/4-tage-woche-zehn-prozent-weniger-arbeiten-bei-gleichem-gehalt-wie-diese-firma-das-schafft.html",
+      "topic": "Arbeitszeit-Modell"
+    },
+    {
+      "title": "Deutsche Konzerne sacken in weltweitem Börsen-Ranking ab – USA hängen Rest der Welt ab",
+      "url": "https://www.welt.de/wirtschaft/article6b3338775a25007e0a36f306/ey-analyse-deutsche-konzerne-sacken-im-boersen-ranking-ab-usa-haengen-rest-der-welt-ab.html",
+      "topic": "EY-Analyse"
+    },
+    {
+      "title": "Zweitwohnungssteuer erhöhen, Rekordniveau bei Grunderwerbsteuer – neue Details über Pläne in Berlin",
+      "url": "https://www.welt.de/wirtschaft/article6b3285d75a25007e0a36ebce/rot-gruen-rote-regierung-zweitwohnungssteuer-erhoehen-rekordniveau-bei-grunderwerbsteuer-neue-details-ueber-plaene-in-berlin.html",
+      "topic": "Rot-grün-rote Regierung"
+    },
+    {
+      "title": "Deutsche Rüstungsexporte erreichen Rekordwert – Ukraine auf Platz eins, Israel auf Platz sechs",
+      "url": "https://www.welt.de/wirtschaft/article6b3201e95a25007e0a36dc97/deutsche-ruestungsexporte-auf-rekordhoch-mehr-als-20-milliarden-euro-genehmigt.html",
+      "topic": "20 Milliarden Euro"
+    },
+    {
+      "title": "Jetzt beginnt die nächste Verkaufswelle im deutschen Mittelstand",
+      "url": "https://www.welt.de/wirtschaft/plus6aedf803320931eb80f5c96b/deutschlands-unternehmen-warum-immer-mehr-familienunternehmen-verkauft-werden.html",
+      "topic": "Unternehmensnachfolge"
+    },
+    {
+      "title": "„24 weitere Monate Geduldsprobe“ – Deutsche Bahn schwört Kunden auf harte Zeiten ein",
+      "url": "https://www.welt.de/wirtschaft/article6b31cf4da11b8fcd3184b22a/deutsche-bahn-24-weitere-monate-geduldsprobe-unternehmen-schwoert-kunden-auf-harte-zeiten-ein.html",
+      "topic": "Baustellen und Verspätungen"
+    },
+    {
+      "title": "Nahles sieht Erfolge beim Jobturbo – Zahl der Flüchtlinge in Grundsicherung sinkt",
+      "url": "https://www.welt.de/wirtschaft/article6b313ff65a25007e0a36d455/buergergeld-reform-nahles-sieht-erfolge-beim-jobturbo-zahl-der-fluechtlinge-in-grundsicherung-sinkt.html",
+      "topic": "Bürgergeld-Reform"
+    },
+    {
+      "title": "So teuer ist Deutschlands Beamtenstaat wirklich",
+      "url": "https://www.welt.de/wirtschaft/plus6a2bf2a06bb5c7fe2e1c37ca/beamte-kosten-deutschland-milliarden-wie-teuer-der-beamtenstaat-wirklich-ist.html",
+      "topic": "Öffentlicher Dienst"
+    },
+    {
+      "title": "China protestiert gegen neues US-Autogesetz",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b360baaa11b8fcd3184ff8d/china-protestiert-gegen-neues-us-autogesetz.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b35c7ed5a25007e0a3722c7/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b35c5d25a25007e0a372265/auch-2027-wird-auf-dem-arbeitsmarkt-ein-schwieriges-jahr.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Stimmung in Chinas Industrie bessert sich leicht",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b35c55a5a25007e0a372259/stimmung-in-chinas-industrie-bessert-sich-leicht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b359ba25a25007e0a3721cb/bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Über Premium-Kunden gelästert - Gucci-Chef entschuldigt sich",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3556065a25007e0a371eb7/ueber-premium-kunden-gelaestert-gucci-chef-entschuldigt-sich.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Regierung: Kuba-Krise bisher ohne Folgen für Gasversorgung",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3508ae5a25007e0a37188f/regierung-kuba-krise-bisher-ohne-folgen-fuer-gasversorgung.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "EU-Genehmigung für Förderung neuer Solaranlagen fehlt noch",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34ff125a25007e0a37175c/eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Chef der Finanzaufsicht warnt vor wachsender Cyberbedrohung",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34f2e2c30273e51803e568/chef-der-finanzaufsicht-warnt-vor-wachsender-cyberbedrohung.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Teurerer Sprit: Autofahrern droht Preissprung ab Neujahr",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34b71e5a25007e0a370e35/teurerer-sprit-autofahrern-droht-preissprung-ab-neujahr.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "«Nicht geliefert»: Unternehmer unzufrieden mit Regierung",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b349ebea11b8fcd3184e6c7/nicht-geliefert-unternehmer-unzufrieden-mit-regierung.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Altersvorsorge über die Börse: Mehr Chance als Risiko?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b349e825a25007e0a370cbf/altersvorsorge-ueber-die-boerse-mehr-chance-als-risiko.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Huawei warnt vor anhaltenden Engpässen bei der Chipfertigung",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b349215a11b8fcd3184e64c/huawei-warnt-vor-anhaltenden-engpaessen-bei-der-chipfertigung.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Ministerin Reiche dämpft Erwartungen an Spritpreisdeckel",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3482da5a25007e0a370bb9/ministerin-reiche-daempft-erwartungen-an-spritpreisdeckel.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Kfz-Steuer auf E-Autos? Lies stellt Bedingung",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b347b1ea11b8fcd3184e531/kfz-steuer-auf-e-autos-lies-stellt-bedingung.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Tankrabatt endet: Lieber noch mal vollmachen - und dann?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34766ea11b8fcd3184e514/tankrabatt-endet-lieber-noch-mal-vollmachen-und-dann.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bauern besorgt wegen «desaströser Preislage»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34757ea11b8fcd3184e4eb/bauern-besorgt-wegen-desastroeser-preislage.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Ex-Ermittlerin Brorhilker will mehr Härte gegen Steuerbetrug",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3474caa11b8fcd3184e4ce/ex-ermittlerin-brorhilker-will-mehr-haerte-gegen-steuerbetrug.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Verbraucherzentralen: Keine Eile bei neuen Vorsorgedepots",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b346d0ea11b8fcd3184e4b3/verbraucherzentralen-keine-eile-bei-neuen-vorsorgedepots.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Keine neue Schokolade aus Kakao von gerodeten Flächen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3462bea11b8fcd3184e4a4/keine-neue-schokolade-aus-kakao-von-gerodeten-flaechen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "China will mit Kaufprämien den Absatz von E-Autos ankurbeln",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34620a5a25007e0a370af5/china-will-mit-kaufpraemien-den-absatz-von-e-autos-ankurbeln.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Verband: Sprit könnte ab Neujahr 30 Cent teurer werden",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b33e15e2e7f6136c9ba8369/verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Mehr Fördermittel aus eigener Kraft: KfW entlastet Bund",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b33bf262e7f6136c9ba7fc2/mehr-foerdermittel-aus-eigener-kraft-kfw-entlastet-bund.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Galeria-Insolvenz startet zum 1. Januar - Mehrere Angebote",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3398f25a25007e0a36fc96/galeria-insolvenz-startet-zum-1-januar-mehrere-angebote.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Commerzbank-Aufsichtsrat warnt vor Unicredit-Übermacht",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3383daa4f50cb842f6bbc9/commerzbank-aufsichtsrat-warnt-vor-unicredit-uebermacht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Mindestlohn steigt - Minister erwartet Impulse",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3364aea11b8fcd3184cff6/mindestlohn-steigt-minister-erwartet-impulse.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3332ffa11b8fcd3184cd78/trotz-hoher-zinsen-wohnungskauf-vielerorts-guenstiger.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3332c25a25007e0a36f2b9/ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Bei diesen Lebensmitteln schwanken die Preise am stärksten",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3329daa11b8fcd3184ccc5/bei-diesen-lebensmitteln-schwanken-die-preise-am-staerksten.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Wohnheimbau für Azubis soll Ausbildungsmarkt stabilisieren",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b33243a5a25007e0a36f208/wohnheimbau-fuer-azubis-soll-ausbildungsmarkt-stabilisieren.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Der große Abschied vom Billigfliegen – Warum Eurowings jetzt auf eine neue Formel setzt",
+      "teaser": "Während Ryanair auf niedrige Kosten setzt, investiert Eurowings in mehr Komfort. Im Interview erklärt Chef Max Kownatzki, warum sich weniger Sitzplätze trotzdem rechnen und weshalb Fliegen bald teurer wird.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2623357d9347410472d20c/eurowings-verabschiedet-sich-vom-billigfliegen-das-ist-die-neue-strategie.html",
+      "image_url": "https://images.welt.de/6b2623357d9347410472d20c/6ad709bfd7a98e7d45c4f37008c095f4-master/ci23x11-w200/5a-5797-jpg",
+      "image_title": "Eurowings-CEO Max Kownatzki",
+      "topic": "Low-Cost-Krise",
+      "author": "Steffen Fründt"
+    },
+    {
+      "title": "„Für uns ist immer weniger verständlich, was die Politik macht. Was da passiert, ist ideologisch“",
+      "teaser": "Lambertz-Chef Hermann Bühlbecker führt einen Gebäck-Weltmarktführer mit 759 Millionen Euro Umsatz. Doch eine neue Fabrik in Deutschland kommt für ihn kaum noch infrage. Stattdessen prüft er eine Investition in Afrika.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2915e1369371d2290f02e6/deutschland-waere-so-ziemlich-das-letzte-wo-wir-investieren-wuerden-sagt-lambertz-chef-buehlbecker.html",
+      "image_url": "https://images.welt.de/6b2915e1369371d2290f02e6/6ff7a2556fb0a4644745de95d4a6fe0b-master/ci23x11-w200/470885305-jpg",
+      "image_title": "Hermann Bühlbecker ist seit 50 Jahren Chef der Lambertz-Gruppe",
+      "topic": "Lambertz-Chef Bühlbecker",
+      "author": "Justus Enninga"
+    },
+    {
+      "title": "Wenn Uhlenhaut mit dem 300 SLR in Stuttgart zur Arbeit fuhr, „hat man das gehört, definitiv“",
+      "teaser": "Im Stuttgarter Mercedes-Museum blickt Firmenchef Källenius auf eine glorreiche Vergangenheit. Kann man daraus etwas für die Zukunft lernen? Dem Auto-Liebhaber Ulf Poschardt gab er Antworten.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2a610c85328b2dcf4ea986/mercedes-wenn-uhlenhaut-mit-dem-300-slr-zur-arbeit-fuhr-hat-man-das-gehoert-definitiv.html",
+      "image_url": "https://images.welt.de/6b2a610c85328b2dcf4ea986/678d7fc6d4897cdeef861babf1b39a65-master/ci23x11-w200/19a3063-jpg",
+      "image_title": "Der CEO von Mercedes, Ola Källenius (rechts), im Stuttgarter Firmenmuseum Stuttgart. Das Interview führte Ulf Poschardt",
+      "topic": "Mercedes",
+      "author": "Ulf Poschardt"
+    },
+    {
+      "title": "Als Pilot zurück nach Aleppo – dieser Flug erzählt die andere Geschichte der Migration",
+      "teaser": "Mit 19 Jahren floh Roland Khoury aus Syrien. Heute kehrt er als Airbus-Pilot zurück. Bleiben will er nicht – wie die meisten seiner Passagiere. WELT hat ihn und seine Passagiere begleitet. Auf einer Reise, die die deutsche Rückkehrdebatte in ein ganz anderes Licht rückt.",
+      "url": "https://www.welt.de/wirtschaft/plus6afc27cb9893cadb7bd15c56/migration-als-pilot-zurueck-nach-aleppo-die-deutsche-rueckkehrdebatte-in-einem-neuen-licht.html",
+      "image_url": "https://images.welt.de/6afc27cb9893cadb7bd15c56/205a0cbad975cf9ba9c0d10d2f2b6818-master/ci23x11-w200/2a17df65-919e-4bbe-bd94-f4766fbdd646-srgb",
+      "image_title": "Roland Khouri in einem Flugzeug der Airline Leav",
+      "topic": "Neue Heimat Deutschland",
+      "author": "Steffen Fründt"
+    },
+    {
+      "title": "Der Niedergang einer Weinlegende",
+      "teaser": "Die Nachfrage nach schweren Rotweinen bricht ein, Winzer roden ihre Reben, traditionsreiche Weingüter verlieren dramatisch an Wert. Um zu überleben, müssen die Winzer mit jenen Traditionen brechen, die ihren Ruhm einst begründeten.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2ba2ec756b1eb7ae8ac847/bordeaux-in-der-krise-der-niedergang-einer-rotwein-legende.html",
+      "image_url": "https://images.welt.de/6b2ba2ec756b1eb7ae8ac847/72293df9713ae9d5779cdf129d97ec8a-master/ci23x11-w200/gettyimages-138513910-jpg",
+      "image_title": "Weinreben im Winter in Bordeaux von Schnee umgeben: ein seltenes Ereignis",
+      "topic": "Bordeaux",
+      "author": "Tobias Kaiser"
+    },
+    {
+      "title": "Die unsichtbare Gefahr, die in Millionen deutschen Häusern lauert",
+      "teaser": "Es ist unsichtbar, geruchlos und gelangt durch Risse in Wohnhäuser: 2800 Lungenkrebstodesfälle gehen rechnerisch auf das radioaktive Gas Radon zurück. Was Besitzer auch von modernen Immobilien tun können.",
+      "url": "https://www.welt.de/wirtschaft/plus6aef32f180d3a1c6aa66c3fb/radioaktives-gas-im-eigenheim-warum-auch-moderne-haeuser-betroffen-sein-koennen.html",
+      "image_url": "https://images.welt.de/6aef32f180d3a1c6aa66c3fb/d59453f3c67e85746bd22821b6bf6099/ci23x11-w200/97d420af-edd5-4a06-9ffe-1586fe837eb6-srgb-kopie-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Radioaktives Gas",
+      "author": "Michael Höfling"
+    }
+  ]
+}

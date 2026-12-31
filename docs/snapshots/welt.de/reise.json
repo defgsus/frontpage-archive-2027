@@ -1,0 +1,499 @@
+{
+  "timestamp": "2026-12-31T11:59:04+00:00",
+  "url": "https://www.welt.de/reise/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Überwältigt von einer Welt aus Einsamkeit und Stille",
+      "teaser": "Nordlicht-Sichtungen und totaler Ruhe: Eine Kreuzfahrt entlang der norwegischen Küste im Winter ist eine Reise für die Sinne. Ganz unesoterisch erlebt man, dass der Mensch Teil von etwas Größerem ist.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b24ebdb6c464769a4e83714/e51d19d52089c210a0f055cec9fea24a/ci23x11-w200/34d2e814-e391-4ab4-9f27-d5e2a01b70cf-img-3210-jpeg",
+      "image_title": "Vor schneeverzierten Bergen: die \"Kong Harald\" unterwegs auf der Postschiffroute in Norwegen",
+      "topic": "Winter-Kreuzfahrt in Norwegen",
+      "author": "Peter Schelling"
+    },
+    {
+      "title": "Zeit für ein Ende der „Buena Vista Social Club“-Nostalgie",
+      "teaser": "Kuba ist am Ende – auch touristisch. Lange haben vor allem Linke die sozialistisch beherrschte Insel verklärt als eine Art „gallisches Dorf“ mit DIY-Mentalität, guter Laune und Musik. Doch davon ist wenig übrig.",
+      "url": "https://www.welt.de/reise/Fern/article6b34e1f7a11b8fcd3184ed49/kuba-tourismus-zeit-fuer-ein-ende-der-buena-vista-social-club-nostalgie.html",
+      "image_url": "https://images.welt.de/6b34e1f7a11b8fcd3184ed49/2c71a51ece4d185cabfeca8c56c3109d/ci23x11-w200/dpa-com-20090101-260211-935-1145300-jpg",
+      "image_title": "Kein Sprit, keine Energie, keine Touristen – Havanna ist nur noch marode",
+      "topic": "Kuba-Tourismus",
+      "author": "Volker Corsten"
+    },
+    {
+      "title": "Hier kommen die 10 aufregendsten neuen Kreuzfahrtschiffe für 2027",
+      "teaser": "Der nächste Jahrgang will die Grenzen des Möglichen auf dem Wasser neu vermessen. Die Kreuzfahrtbranche präsentiert ihre Neuheiten – von schwimmenden Giganten bis zu elegant geschnittenen Superyachten.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b196e3fc5abb272d628f3e2/5eae3732b241644b39b417b8206dbcbe/ci23x11-w200/amangati-exterior-09-2880x1780px-jpg",
+      "image_title": "Planschen im „Hideawy Pool“ am Heck der \"Hero of the Seas\"",
+      "topic": "Auf Meer und Fluss",
+      "author": "Sara Macefield"
+    },
+    {
+      "title": "Von Familienspaß bis Familienentertainment – Neun neue Kreuzfahrtschiffe",
+      "teaser": "Rutschenparks, Autoscooter und mehr Restaurants als in manchem Kiez: Auch im kommenden Jahr entlassen MSC, Royal Caribbean und Co. werftfrische Ozeanriesen aufs Wasser. Eine der angestammten Reedereien expandiert auf die Flüsse.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6aeb3d5c8379e9b057e16a36/251551d69d90b029d83339a701d4765d/ci23x11-w200/dpa-com-261029-935-1706103-jpg",
+      "image_title": "Royal Caribbean setzt mit der „Hero of the Seas“ die Icon-Klasse fort. Wie auf den anderen Schiffen sticht auch hier ein bunter Rutschenpark ins Auge",
+      "topic": "Schwimmende Neubauten",
+      "author": "Tom Nebe"
+    },
+    {
+      "title": "Wer nur wegen der „Big Five“ kommt, verpasst das Beste",
+      "teaser": "In KwaZulu-Natal stehen die Chancen gut, auf einer einzigen Safari Löwen, Leoparden, Elefanten, Büffel und Nashörner zu sehen. Mindestens ebenso faszinierend sind die Begegnungen mit den Menschen im Land der Zulu, das bis heute einen eigenen König hat.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b200d45f2ae1d5916e09706/4818e17bd835bb44febb013a719c28e0/ci23x11-w200/zulu-tanzerinnen-links-in-rot-sangoma-phezulu-kzn-februar-2026-foto-von-michael-braun-alexander-jpeg",
+      "image_title": "Zulu-Tänzerinnen in KwaZulu-Natal",
+      "topic": "Südafrika",
+      "author": "Michael Braun Alexander"
+    },
+    {
+      "title": "Wer kann sich Amerikas schönste Nationalparks noch leisten?",
+      "teaser": "Ausgerechnet in elf der beliebtesten US-Nationalparks fällt für ausländische Gruppenreisende eine beliebte Sparmöglichkeit weg. Künftig zahlen sie 100 Dollar extra – pro Person und Park.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b28eab2d2f7b28c0d09f1d9/28c5602adc89dfe49b90433cb2e92d77-master/ci23x11-w200/gettyimages-1194026115-jpg",
+      "image_title": "++ WS Reise US-Nationalparks ++ Grand Canyon",
+      "topic": "Teure US-Reisen",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Einfach mal abhängen auf Thailands Ruheinsel",
+      "teaser": "Thailand hat der Massentourismus fest im Griff. Ganz Thailand? Nein, im Südosten gibt es einen Archipel, auf dem die Tage in tiefer Entspannung so dahingehen.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b095e364f5d4fcd0acd3057/5966e457fe3291290250ea2a6e0529e0/ci23x11-w200/gettyimages-2152129780-jpg",
+      "image_title": "Wie aus dem Prospekt: Strand auf Koh Kood",
+      "topic": "Koh Kood",
+      "author": "Joachim Hauck"
+    },
+    {
+      "title": "Mit Karacho durch den Eiskanal – was La Plagne außer Skifahren bietet",
+      "teaser": "Bobfahren wie die Profis, Rodeln auf der Luftmatratze: La Plagne bietet Winterurlaubern ungewöhnliche Abenteuer. Da gerät das Skifahren in einem der Austragungsorte der Olympischen Winterspiele 2030 fast zur Nebensache. Aber nur fast.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b044e525842ff528b9e5d72/ca7cd16bba02a1696815a37e1838c99c/ci23x11-w200/bc9b6b53-df5e-4d0c-b126-26bd567deca8-srgb",
+      "image_title": "Achterbahn aus Eis: Bobbahn in La Plagne. Der Ort ist bekannt für seine vielen Winteraktivitäten",
+      "topic": "Winterurlaub in Frankreich",
+      "author": "Silvia Stammer"
+    },
+    {
+      "title": "Der kroatische „Jakobsweg“ auf Krk ist zwar Fake, aber trotzdem erhebend",
+      "teaser": "Der „kroatische Jakobsweg“ ist 152 Kilometer lang und teils ganz zauberhaft. Komisch nur, dass eine Anbindung zum berühmten Pilgerpfad nach Santiago de Compostela fehlt.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6ad1fb26199dc15f1abd6277/e6803186fbaf23c4378947362a2595ad/ci23x11-w200/622390606-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Kvarner Bucht",
+      "author": "Andreas Drouve"
+    },
+    {
+      "title": "Wird Skifahren zum Luxus?",
+      "teaser": "Die Preise für Lifttickets steigen – doch für viele Gäste ist das kein Problem. Das Geschäft in den Skigebieten brummt. Folgen bei den Besucherzahlen hat es überraschenderweise auch kaum.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b043f8639a3e8110f0e8958/def01c27797c92e72de93572c33ea0d6/ci23x11-w200/gettyimages-2257037446-jpg",
+      "image_title": "Wer kann sich das noch leisten?",
+      "topic": "Inflation auf der Piste",
+      "author": "Albert Otti"
+    },
+    {
+      "title": "„Trinken, Rauchen, Dampfen, Essen - Deutschland trägt die Krone der Freiheit“",
+      "teaser": "Entspannte Grundhaltung, vergleichsweise niedrige Steuern auf Genussmittel, kaum Videoüberwachung – für Briten ist Deutschland ein Vorbild für Freiheit. Sie empfinden ihr Land dagegen als gängelnden „Nanny State“. Wie kommen sie zu diesem Lob?",
+      "url": "https://www.welt.de/reise/plus6abf5ccc863d7086e227316a/deutschland-traegt-die-krone-der-freiheit-trinken-rauchen-dampfen-essen.html",
+      "image_url": "https://images.welt.de/6abf5ccc863d7086e227316a/0b285d3f03041da10937ba91be107ac1/ci23x11-w200/dpa-com-20090101-250926-911-024815-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Lob von Briten",
+      "author": "William Cook"
+    },
+    {
+      "title": "Familien den Spaß am Skiurlaub zu bewahren – so geht es",
+      "teaser": "Winterurlaub ist ultrateuer, vor allem für Familien. Im Skigebiet Serfaus-Fiss-Ladis in Tirol haben sie ein paar gute Ideen, damit Eltern und Kinder dem Pistenspaß die Treue halten. Ideen, die auch anderswo Karriere machen.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b00229ab237b5b41c9a250d/30a7d82f7007a2443f97ef3e58a5f187/ci23x11-w200/gettyimages-1047000574-jpg",
+      "image_title": "Skigebiet mit Weitsicht: Serfaus-Fiss-Ladis setzt viel daran, um Kinder für Wintersport zu begeistern",
+      "topic": "Skigebiet in Tirol",
+      "author": "Jörn Lauterbach"
+    },
+    {
+      "title": "Betten rücken, Duschgel mopsen – So weit dürfen Hotelgäste gehen",
+      "teaser": "Party auf dem Zimmer? Nicht gänzlich tabu. Den Bademantel mitnehmen? Schon. Was Übernachtungsgäste dürfen, hängt auch vom Konzept der Unterkunft ab. Doch manches Benehmen geht dann doch zu weit.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6afefc46c1e8003ef73c4742/d8c31f039f3fb299f7815adeab2fbe5a/ci23x11-w200/gettyimages-75461878-jpg",
+      "image_title": "Bademäntel auf einem Hotelbett",
+      "topic": "Regeln auf Reisen",
+      "author": "Tom Nebe"
+    },
+    {
+      "title": "Dubai macht jetzt in Fitness – eine echte Challenge",
+      "teaser": "Das Emirat ist berühmt für Hochhäuser, Shopping-Malls, bequemen Strandurlaub. Nun hat Dubai den Sport als neue Attraktion für Touristen und Einheimische ausgerufen – wie immer wird geklotzt.",
+      "url": "https://www.welt.de/reise/Fern/",
+      "image_url": "https://images.welt.de/6b2a31d066f4895ef19b844f/610deff7257a400b8901e576a0c7e0dc-master/ci23x11-w200/dji-20261122071022-0406-jpg",
+      "image_title": "310.000 Teilnehmer nahmen am Dubai Run 2026 Ende November teil. Hier der Start am „Museum der Zukunft“ – eine Flugzeugstaffel malt die Farben Dubais in den Himmel",
+      "topic": "Für Selbstoptimierer",
+      "author": "Volker Corsten"
+    },
+    {
+      "title": "Wie Sie Peking ohne Chinesischkenntnisse und Reiseleitung entdecken",
+      "teaser": "Eine Städtereise nach 北京 auf eigene Faust? Peking, spuckt die Übersetzungs-App sofort aus. Mit den richtigen digitalen Helfern ist vieles einfacher als gedacht. Was Sie vor der Reise wissen und herunterladen sollten.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b1ff6b0f2ae1d5916e0942e/ba33d4f37cd8d68087a5aaecb00281ec/ci23x11-w200/gettyimages-1356311683-jpg",
+      "image_title": "Hall of Prayer for Good Harvests",
+      "topic": "China für Individualreisende",
+      "author": "Françoise Hauser"
+    },
+    {
+      "title": "No way! 25 Dinge, die man in den USA besser bleiben lässt",
+      "teaser": "Die USA sind das meistgebuchte Fernreiseziel der Deutschen, auch wenn die Nachfrage zuletzt spürbar nachgelassen hat. Wer den American Way of Life hautnah erleben möchte, sollte allerdings wissen, was jenseits des Atlantiks zum guten Ton gehört – und womit man sich schnell unbeliebt macht.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6affeb5339a3e8110f0e3401/d0c2bd04a4a49d5e9a603e6d6ed09f91/ci23x11-w200/gettyimages-523463560-jpg",
+      "image_title": "Ort gefühlter Freiheit: Grand Canyon National Park. Landschaftliche Weite heißt aber nicht, dass es keine Etikette gäbe im Land",
+      "topic": "Knigge",
+      "author": "Claus Schweitzer"
+    },
+    {
+      "title": "So geheimnisvoll ist Nordkoreas abgeschotteter Norden",
+      "teaser": "Wo Nordkorea an China und Russland grenzt, darf kaum jemand hinreisen. In der Gegend bebt die Erde häufig – verursacht durch Atomtests des Regimes. Auch der Zugang zu Skiresorts und dem heiligen Berg Paektu ist streng limitiert.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6afdd43bb24a4360fead9d94/0f1d5165942239678c678de9328b13d4-master/ci23x11-w200/127358605-jpg",
+      "image_title": "Diktator auf Ausritt: Nordkoreas Diktator Kim Jong-un mit Entourage beim Ausritt im verschneiten Norden nahe des Bergs Paek. Korean leader visits Mt. Paektu This photo, released by the Korean Central News Agency on Dec. 4, 2019, shows North Korean leader Kim Jong-un (C), alongside the North's senior officials, riding a white horse up a snow-covered Mount Paektu, a volcano on the North Korean-Chinese border. Kim looked around revolutionary battle sites on the highest peak on the Korean Peninsula, considered sacred by Koreans. (For Use Only in the Republic of Korea. No Redistribution) (Yonhap)/2019-12-04 08:44:31/",
+      "topic": "Kommunistische Diktatur",
+      "author": "Sönke Krüger"
+    },
+    {
+      "title": "Am Ohr kratzen beim Fahren? Auch das kann teuer werden!",
+      "teaser": "Griechenland und Spanien haben ihre Verkehrsregeln deutlich verschärft. In den Urlaubsländern setzt man verstärkt auf KI-Kameras zur Überwachung der Verkehrsregeln. Das aber hat Tücken.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6a995473ca00b4462f069e97/0d5c1faf92a49b3d7b37300032a09283/ci23x11-w200/dpa-com-20090101-251006-935-875183-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Überwachte Verkehrsregeln",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Das ist das neue Weltkulturerbe an der Ostsee",
+      "teaser": "Perfekt für den nächsten Kurzurlaub: Vor 100 Jahren machte Polen aus dem Fischerdorf Gdingen eine moderne Hafenstadt. Jetzt wurde sie von der Unesco wegen ihrer wegweisenden Architektur ausgezeichnet.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6a6a3b4e26a4195685884c1d/2b225ff9158949256c5b3e9886b4900d/ci23x11-w200/gdynia-od-strony-morza-fot-j-plichta-jpg",
+      "image_title": "Polens „weiße Stadt“: Gdingen erhielt 1926 Stadtrechte und wurde rasant schnell zu einer modernen Hafenstadt ausgebaut",
+      "topic": "Polen",
+      "author": "Sönke Krüger"
+    },
+    {
+      "title": "Wuppertal als „Moppertal“ – warum das Genörgel jetzt Touristen anzieht",
+      "teaser": "Die Bewohner sollen zuverlässig schlechte Laune haben: Wuppertal landet in Städte-Rankings oft am Ende der Tabelle. Jetzt dreht man den Spieß um: Mit einer „Moppertour“ zu ihren hässlichsten Ecken macht die Stadt sich den Spott zunutze.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6a47c7150b14ed961bb50d26/d9e366432cf8f088fdf39494c5d9d61d/ci23x11-w200/dpa-com-20090101-251122-935-971038-jpg",
+      "image_title": "ARCHIV - 20.06.2025, Nordrhein-Westfalen, Wuppertal: Ein Wagen der Schwebebahn fährt über dem Straßenverkehr in Wuppertal. (zu dpa: «Silbermünze zur Schwebebahn noch in der Schwebe») Foto: Federico Gambarini/dpa +++ dpa-Bildfunk +++",
+      "topic": "Unbeliebtes Städteziel",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "„Ich muss Euch sagen, es windet sehr“ – Husum bleibt undenkbar ohne Theodor Storm",
+      "teaser": "Als grau empfand der Dichter seine Heimatstadt, der sich Storm dennoch verbunden fühlte. Vor Ort erfährt man, wie er lebte, was ihn inspirierte. Sein „Knecht Ruprecht“ aber, ein bekanntes Weihnachtsgedicht, entstand woanders.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6af43175e22aeb948141f7c3/b9f23c7187d118883f9d6a2c217a90e3/ci23x11-w200/571761314-jpg",
+      "image_title": "Erinnert an Kopenhagens Christianshavn: Der Binnenhafen Husums zählt zu den schönsten Ecken der norddeutschen Kreisstadt",
+      "topic": "Nordfriesland",
+      "author": "Bernd F. Meier"
+    },
+    {
+      "title": "Warum Landkarten und Reiseführer dem Smartphone überlegen sind",
+      "teaser": "Reisebücher und gedruckte Pläne funktionieren auch bei Stromausfall und schärfen den Blick auf die Welt, findet Regine Kiepert. Bevor sie sich irgendwo verirrt, nutzt die vielgereiste Buchhändlerin aber auch mal Google Maps.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b0d8c6f741a4ef94784e419/925f5a3f549b9168a7228c24af8f81c4-master/ci23x11-w200/ec7ce46a-3428-4761-a800-4607a51896eb-srgb",
+      "image_title": "Sie liebt Globen, gedruckte Pläne und Reiseführer: Regine Kiepert in ihrem Berliner Fachgeschäft Schropp Land und Karte",
+      "topic": "Ideal für den Urlaub",
+      "author": "Sönke Krüger"
+    },
+    {
+      "title": "Fünf Sterne schützen nicht vor Käfern und verdorbenem Fisch",
+      "teaser": "„Lachs mit leicht grünlicher Verfärbung und einem unangenehmen Geruch“ stellte das Ordnungsamt im Kühlraum eines Frankfurter Fünf-Sterne-Hotels fest. Auch international häufen sich Hygieneverstöße in Luxushäusern.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b113383cfe3cdaee39fa778/4c79fa1093e7ae974becb79060ee6ad2/ci23x11-w200/gettyimages-2291917455-jpg",
+      "image_title": "Hygienekontrolle im Hotel: Gastrobetriebe werden unangemeldet inspiziert und Lebensmittel wie Fisch auf Mängel beprobt",
+      "topic": "Hygiene in Luxushotels",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Wildschwein-Taktik gegen Badegäste – so wehren sich Bewohner gegen Massentourismus",
+      "teaser": "Überfüllte Strände, verstopfte Straßen, genervte Anwohner: In einem Badeort nahe Amsterdam wehren sich Bewohner gegen den Übertourismus – mit einem Trick, der Navis aus dem Tritt bringt und die Massen weg manövriert. Ganz so wie es Landwirte es mit Sauen machen.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6899c31097e8ab260eca82dc/dcd4e0b2312fdf556ba100fa76b98e4e/ci23x11-w200/zandvoort-stellt-warnschilder-auf-nachdem-anwohner-von-der-navigation-ausgetrickst-wurden",
+      "image_title": "2025-07-16 12:16:15 ZANDVOORT - Ein Warnschild an den ZufahrtsstraÃ?en weist darauf hin, dass die Verkehrsteilnehmer ihr NavigationsgerÃ_t ausschalten sollten. Die Gemeinde hat nach einer Aktion von Anwohnern des Parkviertels mehrere Warnschilder aufgestellt. Sie haben so viele Meldungen an Google Maps geschickt, dass die Navigations-App nun meldet, dass die StraÃ?en dort gesperrt sind. ANP ROBIN VAN LONKHUIJSEN",
+      "topic": "Niederlande",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Ein Wiedersehen mit Büsum nach 40 Jahren",
+      "teaser": "Wie fühlt es sich an, nach Jahrzehnten wieder an den Urlaubsort zurückzukehren, in dem man als Kind mit den Eltern die Ferien verbrachte? Unsere Autorin hat sich an der Nordsee auf Spurensuche begeben.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/680a33b0afb6aa49f3dc68be/df109587a5b2a6655e86b0187ad25b33/ci23x11-w200/gruener-strandabschnitt-in-buesum",
+      "image_title": "Gruener Strandabschnitt in Buesum",
+      "topic": "An der Nordsee",
+      "author": "Tanja Breukelchen"
+    },
+    {
+      "title": "„Wer hier Urlaub macht, übt sich in Verzicht“",
+      "teaser": "Sie sind vom Meer umflossen, bei Sturmflut werden sie fast komplett überspült – die Halligen der Nordsee. Hooge ist einer dieser merkwürdigen Orte. Ein Kenner verrät, was den besonderen Reiz ausmacht.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/67fcf58a2be3ce37c1b96a9d/62e8e242cec7f920cf67afbd32858eab/ci23x11-w200/hallig-hooge",
+      "image_title": "HOOGE 10.06.2023 Wattenmeer der Nordsee- Küste in Hallig Hooge im Sonnenaufgang im Bundesland Schleswig-Holstein, Deutschland. // Wadden Sea of the North Sea coast in Hallig Hooge at sunrise in the state Schleswig-Holstein, Germany. Foto: Martin Elsen (Luftbild, Luftaufnahme) ACHTUNG: KEINE BILDFUNKVERWENDUNG und KEIN POD || Mindestpreis 80 Euro",
+      "topic": "Hallig Hooge",
+      "author": "Bettina Seipp"
+    },
+    {
+      "title": "Nicht nur für Wal-Spotter – 26 ultimative Tipps für den Ostsee-Urlaub",
+      "teaser": "Die Ostsee verbindet Deutschland und Polen mit Skandinavien und dem Baltikum. Wir haben Highlights rund um das Binnenmeer zusammengestellt – von A wie Aquarien über L wie Lübeck bis Z wie Zickfelder Meeresbrise.",
+      "url": "https://www.welt.de/reise/plus69c15133f9a4badb241d2546/26-ultimative-tipps-fuer-den-ostsee-urlaub.html",
+      "image_url": "https://images.welt.de/69c15133f9a4badb241d2546/e065214013f82a27746bfdfc79d00646/ci23x11-w200/484611772-jpg",
+      "image_title": "Tourists walk on a beach late in the afternoon as the sun sets on a sand beach by Baltic Sea near Leba, famous pomeranian tourist resort in northernÂ Poland as Autumn begins on September 22, 2024. (Photo by Dominika Zarzycka/NurPhoto)",
+      "topic": "Meeres-ABC",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Wismar – das ist Weltklasse im Kleinformat",
+      "teaser": "Wismar mag backsteinbrav und ziemlich übersichtlich scheinen, die kompakten Maße stehen aber in keinem Verhältnis zur historischen Größe der Hansestadt. Sie ist zweifelsohne eines der interessantesten Urlaubsziele an der deutschen Ostseeküste.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/67f51fe402a01f6aa27143c0/ad4e16dd0a91177b8e86f7f8cc1ca67b/ci23x11-w200/germany-wismar-market-square-with-wasserkunst-at-twilight",
+      "image_title": "Altbauten, Kirche St. Nikolai, Frische Grube, Altstadt, Wismar, Mecklenburg-Vorpommern, Deutschland",
+      "topic": "An der Ostsee",
+      "author": "Nicole Quint"
+    },
+    {
+      "title": "Die Kurtaxe ist ein Ärgernis im Aufwärtstrend",
+      "teaser": "Auch dieses Jahr haben zahlreiche deutsche Ferienorte die Kurtaxe wieder angehoben, teilweise sogar verdoppelt. Bis zu 5,50 Euro werden mancherorts täglich berechnet. Vergleicht man die Preise, werden die Unterschiede zwischen Nord- und Süddeutschland deutlich.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/67ea90f41fbfdc58b2a63b92/9bb7655ac28c7b9d3c277e0fb7833290/ci23x11-w200/germany-mecklenburg-western-pomerania-ruegen-sellin-sellin-pier",
+      "image_title": "Drei Jahre nach der Flutkatastrophe vom 14. und 15. Juli 2021 ist die Innenstadt von Bad Münstereifel ( Kreis Euskirchen NRW ) weitgehend wiederhergestellt.",
+      "topic": "Ranking 2025",
+      "author": "Hans-Werner Rodrian"
+    },
+    {
+      "title": "Wo ist die Ostsee schöner – im Osten oder Westen?",
+      "teaser": "Soll es Urlaub an den Küsten Schleswig-Holsteins sein oder doch lieber an den Gestaden Mecklenburg-Vorpommerns? Ein Vergleich verschiedener Faktoren zeigt: Die Antwort auf diese Frage hängt ab von persönlichen Vorlieben – und davon, wie gut das Portemonnaie gefüllt ist.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/67dc2bb8fbe9af1751bb3113/53042f7a8ba81c295786cb92457ab4dd-master/ci23x11-w200/mouth-of-the-trave-priwall-potenizer-wiek-bay-of-lubeck-travemunde-lubeck-schleswig-holstein-germany",
+      "image_title": "EYW8YA Mouth of the Trave, Priwall, Potenizer Wiek, Bay of Lubeck, Travemunde, Lubeck, Schleswig-Holstein, Germany",
+      "topic": "Urlaub an der Küste",
+      "author": "Nicole Quint"
+    },
+    {
+      "title": "Österbotten ist der perfekte Ort für Naturgenießer",
+      "teaser": "Die schmalste Stelle des Bottnischen Meerbusens tüpfeln Tausende Inselchen: der Kvarken-Archipel. Hier kann man wunderbar herumschippern. Finnlands Küstenregion Österbotten hat Urlaubern aber noch mehr zu bieten, darunter einen ungewöhnlichen Karneval.",
+      "url": "https://www.welt.de/reise/ostsee/",
+      "image_url": "https://images.welt.de/67de631e19ceb0496e3507ec/5690c8eba923125a0b9cf4d1b0737a97/ci23x11-w200/red-boathouses-in-svedjehamn-fishing-harbour-idyll-on-the-baltic-coast-bjoerkoeby-korsholm-mustasaari-kvarken-archipelago-nature-reserve-unesco-world-heritage-site-ostrobothnia-finland",
+      "image_title": "Finnland: Der Kvarken-Archipel, hier Svedjehamn, gehört zum Unesco-Welterbe",
+      "topic": "Länderkunde",
+      "author": "Rita Schulze"
+    },
+    {
+      "title": "Wie Kreuzfahrtunternehmen endlich mehr Europäer in die Karibik locken wollen",
+      "teaser": "Europäer wollen nicht nur an Bord übernachten in der Karibik: Das erste Kreuzfahrtunternehmen reagiert und investiert drei Milliarden Dollar in eigene Beach-Resorts. Andere dürften nachziehen.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6ac8e45c5528343575dfe347/aabd832f810663ec5584f9e7da59b788/ci23x11-w200/569273723-jpg",
+      "image_title": "In Sichtweite: Ein Schiff der Reederei Costa liegt am Pier in Cabo Rojo in der Dominikanischen Republik",
+      "topic": "Vom Schiff direkt ins Hotel",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "In Krisenzeiten boomen die Starthäfen in Deutschland",
+      "teaser": "Die Nachfrage nach Urlaub auf dem Schiff bleibt hoch, doch die Zielgebiete haben sich verschoben. Besonders beliebt sind Regionen, die von deutschen Seehäfen erreichbar sind. Die Reedereien reagieren.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/69ca37d1b33459bf527741b8/82b96d3f49c378a97efcb42278aa1f14/ci23x11-w200/aida-warnemuende-c-felix-gaensicke-jpg",
+      "image_title": "AIDA Warnemünde",
+      "topic": "Kreuzfahrttrend",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Kurz mal hinfliegen – die Antarktis als Ziel für Bequeme und Angsthasen",
+      "teaser": "Expeditionen ins ewige Eis für Eilige werden beliebter. Antarktis-Besucher ersparen sich öfter die Anreise mit dem Schiff durch die schaukelige Drake-Passage. Viele Anbieter reagieren – und bieten Fly-in-Fly-out-Expeditionen an.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/69c26f688f5761671715da2e/8f89452a6c2b8ae8947acddad1fe373f/ci23x11-w200/dpa-com-20090101-260124-935-1102225-jpg",
+      "image_title": "ARCHIV - 24.11.2025, Antarktis: Adeliepinguine stehen auf einem schwimmenden Eisblock auf den Yalour-Inseln in der Antarktis. (zu dpa: «Werner Herzog von Pinguin-Hype fasziniert - und Trump?») Foto: Mark Baker/AP/dpa +++ dpa-Bildfunk +++",
+      "topic": "Expeditionstrend",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Langlaufen wie die Profis in Südtirol",
+      "teaser": "Das Pustertal rund um Toblach und das benachbarte Antholzer Tal zählen zu den besten Loipenrevieren der Alpen. Wintersportler können hier Olympialuft schnuppern, es gibt aber auch einfache Strecken für gemütliche Fahrer. Die Magie der Dolomitenkulissen genießen sie alle.",
+      "url": "https://www.welt.de/reise/winter/",
+      "image_url": "https://images.welt.de/67bdd22dfddb7503d768b531/3292d973bb3e027f5c8d6d6a641f6c4c/ci23x11-w200/050-idm-dns-kottersteger-201213-kot-2815",
+      "image_title": "Südtirol: Toblach bietet 200 Loipenkilometer, die sich durch die spektakuläre Dolomitenlandschaft ziehen",
+      "topic": "Italien",
+      "author": "Helmut Luther"
+    },
+    {
+      "title": "Wandern im Schweizer Winterwunderland",
+      "teaser": "Kilometerweit durch stille, verschneite Berglandschaften wandern, ohne dabei lästiges Gepäck zu schleppen: Im Unterengadin ist das möglich. Zwischendurch bleibt genug Zeit für Abstecher in uralte Dörfer, in denen bis heute Rätoromanisch gesprochen wird.",
+      "url": "https://www.welt.de/reise/winter/",
+      "image_url": "https://images.welt.de/67b2e7517da76e6629a078fd/a799c25125d09a0c9fb54a63c209695a/ci23x11-w200/sunrise-on-snowy-village-of-guarda-in-winter-switzerland",
+      "image_title": "Sunrise on snowy village of Guarda in winter, Switzerland",
+      "topic": "Engadin",
+      "author": "Gerhard Fitzthum"
+    },
+    {
+      "title": "Adrenalinkick auf der längsten beleuchteten Rodelbahn der Welt",
+      "teaser": "Über eine Länge von 14 Kilometern zieht sich die Rodelstrecke im Skigebiet Wildkogel-Arnea. Dutzende Laternen sorgen dafür, dass man die rasante Abfahrt auch nach Sonnenuntergang genießen kann. Unser Autor hat sie ausprobiert – stilecht am Abend und inklusive einer Einkehr.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/67ab169a1aeb2534badc9bf5/47472b225a7f6a9dbf34aa5efc566dbb/ci23x11-w200/neukirchen",
+      "image_title": "SRT-Bild Archivnummer: 1223561213, NEUKIRCHEN, SRT-Archivbild, Beschreibung: Die längste beleuchtete Rodelbahn der Welt Foto: L. Budimaier/Wildkogel-Arena Rodelbahn der Welt Foto: L. Budimaier/Wildkogel-Arena Honorarpflichtiges Motiv, www.srt-bild.de, Tel. 08171/4186-6, Fax 4186-85, Konto Postbank München IBAN DE73700100800384573808, BIC PBNKDEFF. Orig.-Name: RODELN_WILDKOGELARENA_2.JPG, Motiv max. verfügbar in 2500 x 1667 px.",
+      "topic": "Salzburger Land",
+      "author": "Christian Haas"
+    },
+    {
+      "title": "Zypern: 8 Tage 5-Sterne-Studienreise – antike Hochkultur & Kreuzritter-Erbe ab 249 €",
+      "teaser": "Auf Zypern begegnen sich Antike, frühes Christentum und das Erbe der Kreuzritter auf engstem Raum. Zwischen der geteilten Hauptstadt Nikosia, den Ruinen von Salamis und dem Kloster Bellapais erleben Sie eine Insel, deren vielschichtige Geschichte bis heute sichtbar geblieben ist.",
+      "url": "https://www.welt.de/reise/studienreisen/article6a71b61b47f8c988ecd6154b/studienreisen-zypern-8-tage-5-sterne-studienreise-antike-hochkultur-kreuzritter-erbe.html",
+      "image_url": "https://images.welt.de/6a71b61b47f8c988ecd6154b/fcb81e2c3849d861b17465b6b49afd4a-master/ci23x11-w200/rsd-zypern-aufmacher-png",
+      "image_title": "Festung von Kyrenia: Die mächtige mittelalterliche Anlage prägt seit Jahrhunderten das Bild der historischen Hafenstadt.",
+      "topic": "STUDIENREISEN"
+    },
+    {
+      "title": "Azoren: 8 Tage 4-Sterne-Studienreise – Vulkane & Kraterseen ab 899 €",
+      "teaser": "Wo einst Vulkane die Insel formten, schimmern heute blaue und grüne Kraterseen. Auf São Miguel warten Atlantikküsten, Wasserfälle und portugiesische Kultur. Die Reise umfasst Flug und 4-Sterne-Hotel.",
+      "url": "https://www.welt.de/reise/studienreisen/article6b2253792390cebdff15f85e/studienreisen-azoren-8-tage-4-sterne-studienreise-vulkane-kraterseen-ab-899.html",
+      "image_url": "https://images.welt.de/6b2253792390cebdff15f85e/c298bc60f63088f06a775fdf62f10108-master/ci23x11-w200/lagoa-do-fogo-png",
+      "image_title": "Lagoa do Fogo: Der Kratersee ist von den grünen Höhen São Miguels umgeben. Sein Besuch ist Teil des optionalen Entdeckerpakets.",
+      "topic": "STUDIENREISEN"
+    },
+    {
+      "title": "„Quetschen Sie doch Ihren Kram unter den Vordersitz!“",
+      "teaser": "Die EU wollte Handgepäck im Flugzeug verbraucherfreundlicher regeln. Das Ergebnis nach jahrelangen Verhandlungen wird 2027 noch nerviger. Gesetzlich garantiert ist kostenlos nur ein einziger persönlicher Gegenstand.",
+      "url": "https://www.welt.de/reise/article6b212956f68742fe093f02a5/handgepaeckregeln-ab-2027-warum-reisende-enttaeuscht-sein-duerften.html",
+      "image_url": "https://images.welt.de/6b212956f68742fe093f02a5/d272a3b731da8c8f3cfa861f2b0b6989-master/ci23x11-w200/gettyimages-2184971452-jpg",
+      "image_title": "Fliegen mit einem persönlichen Gegenstand: Die EU macht es nicht leichter",
+      "topic": "Neue EU-Handgepäckregeln",
+      "author": "Kira Hanser"
+    },
+    {
+      "title": "Auch der Petersdom braucht mal göttlichen Beistand – und Künstliche Intelligenz",
+      "teaser": "Seit 400 Jahren ist der Petersdom in Rom das Herz der Christenheit. Bei täglich 45.000 Besuchern gerät es bisweilen nah an den Infarkt. Nun soll modernste Technik das Meisterwerk schützen.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6aff1aa3c1e8003ef73c4b17/8690cb157b90ba1c8abf6d5df4704836/ci23x11-w200/622620352-jpg",
+      "image_title": "Papst Leo XIV. feiert in der Petersbasilika die Messe zum 400. Jahrestag der Weihe des Petersdoms",
+      "topic": "Vatikanstadt und Rom"
+    },
+    {
+      "title": "Wie Bergwanderer auf die wachsende Gefahr von Felsstürzen in den Alpen reagieren",
+      "teaser": "Die massive Sturzflut vom Sommer 2026 in Nepal und Tibet kann als Warnzeichen gelten: Auch in den Alpen steigt aufgrund des Klimawandels das Risiko von Fels- oder Gletscherstürzen. Was das für das Bergwandern und Touren im Hochalpinen bedeutet.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6ad1fbe451e5094f7a56e8ab/faa2d982c88e8deafa0a4dd9f5ed8cb1/ci23x11-w200/gettyimages-805115294-jpg",
+      "image_title": "Setzt im Gebirge Starkregen ein, sollte bei Wanderern auch alle Notleuchten angehen",
+      "topic": "Klimawandel",
+      "author": "Tom Nebe"
+    },
+    {
+      "title": "Fast menschenleer und kaum teurer als die Alpen – der Skiurlaub in Kanada",
+      "teaser": "Wintersportler haben die Alpen hierzulande praktisch vor der Haustür. Dennoch ist ein Skiurlaub in Kanada allein wegen des berühmten Puderschnees für viele ein Traum.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b0d1fcb741a4ef94784d505/c1dfc68e353e6f3cd21e46aecc302558/ci23x11-w200/dpa-com-261125-935-1765347-jpg",
+      "image_title": "Auf dem berühmten kanadischen Pulverschnee fährt jeder eine Klasse besser, sagen lokale Skilehrer",
+      "topic": "Traumhafter Puderschnee",
+      "author": "Bernhard Krieger"
+    },
+    {
+      "title": "Urlaubsstress adieu! So planen Sie mit KI ganz entspannt Ihre Reisen",
+      "teaser": "Urlaub ist schön, die Planung davor jedoch oft Stress. Der WELT KI-Pass zeigt Ihnen, wie mit KI aus spontanen Ideen ohne Aufwand ein konkreter Plan wird. Inklusive Spartipps sowie Handout mit 50 Prompts, die Sie einfach kopieren und direkt verwenden können.",
+      "url": "https://www.welt.de/premium/plus256204340/welt-ki-pass-urlaubsstress-adieu-so-planen-sie-mit-ki-ganz-entspannt-ihre-reisen.html",
+      "image_url": "https://images.welt.de/683edcb22087972c1a97e29d/cba66f631e0879b36203558ddc53b81c/ci23x11-w200/dwosb-ki-pass-schnittbogen-folge-05",
+      "image_title": "KI-Pass Folge 5 banner",
+      "topic": "WELT KI-Pass",
+      "author": "Niloufar Behradi-Ohnacker"
+    },
+    {
+      "title": "Mafia-Villen in Sizilien - Anstalt von Pennhurst - Insel Hiiumaa zwischen Hitler und Stalin",
+      "url": "https://www.welt.de/mediathek/dokumentation/technik-und-wissen/lost-places/sendung6aec299ad913494ed7629996/lost-places-folge-134-mafia-villen-in-sizilien-anstalt-von-pennhurst-insel-hiiumaa-zwischen-hitler-und-stalin.html",
+      "image_url": "https://images.welt.de/6aec299ad913494ed7629996/6bc77483655afc54f301fe0fbbd84912-master/ci16x9-w200/id-lost-places-folge-134-1920x1080-welt-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Lost Places - Folge 134",
+      "author": "42 Min"
+    },
+    {
+      "title": "Atom-Basis in den USA - Antike Kyhmer-Stadt in Kambodscha - Festung an der Maginot-Linie",
+      "url": "https://www.welt.de/mediathek/dokumentation/technik-und-wissen/lost-places/sendung6aec299cd913494ed762999a/lost-places-folge-133-atom-basis-in-den-usa-antike-kyhmer-stadt-in-kambodscha-festung-an-der-maginot-linie.html",
+      "image_url": "https://images.welt.de/6aec299cd913494ed762999a/80b6288f80179505368081fb4ff57d28-master/ci16x9-w200/id-lost-places-folge-133-1920x1080-welt-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Lost Places - Folge 133",
+      "author": "42 Min"
+    },
+    {
+      "title": "Theresienstadt als NS-Propagandakulisse - Gefängnis von Reading - Prunkbau in Mepmhis",
+      "url": "https://www.welt.de/mediathek/dokumentation/technik-und-wissen/lost-places/sendung6ae2ef192b12699033dfdc46/lost-places-folge-132-theresienstadt-als-ns-propagandakulisse-gefaengnis-von-reading-prunkbau-in-mepmhis.html",
+      "image_url": "https://images.welt.de/6ae2ef192b12699033dfdc46/86640fbb5dc32b22d26b8029f6df2000-master/ci16x9-w200/00000-lost-places-folge-132-1920x1080-welt-00000-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Lost Places - Folge 132",
+      "author": "42 Min"
+    },
+    {
+      "title": "Nirgendwo ist es karibischer als auf den Seychellen",
+      "teaser": "Reggae, Rum und keinen Jetlag, dazu ein Way of Life, der lässiger nicht sein könnte. Die Hauptinseln Mahé, Praslin und La Digue sind das ideale Ziel für Europäer, die eine Auszeit brauchen.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6ab2a553b1857e86757ab2e7/ab058ad503b0db7d9a0064ba1ce6a2bd-master/ci23x11-w200/gettyimages-1847868326-jpg",
+      "image_title": "Tropical landscape with palm trees and granite rocks. Sunset beach at Seychelles, Mahe",
+      "topic": "Perfekte Auszeit",
+      "author": "Volker Corsten"
+    },
+    {
+      "title": "An den zweitgrößten, völlig unbekannten Wasserfällen Afrikas",
+      "teaser": "Angola drängt mit Wucht und Attraktionen auf die touristische Weltkarte. Auf 400 Meter Breite etwa stürzen die Kalandula-Fälle in der Region Malanje in die Tiefe. Bislang sind sie weitgehend unbekannt.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6aeb3d7b8379e9b057e16a3c/7a6c8272b1e3449ad80ef268ec8483c5/ci23x11-w200/gettyimages-1791491273-jpg",
+      "image_title": "Das Sturzbecken der Kalandulafälle - etwas dahinter fließt das Wasser wieder ruhiger dahin",
+      "topic": "Angola",
+      "author": "Julian Hilgers"
+    },
+    {
+      "title": "Preise für Pauschalurlaube steigen moderat – ein Ziel aber zieht kräftig an",
+      "teaser": "Eine neue Vergleichsanalyse zeigt, wie viel der Pauschalurlaub in der Hochsaison 2027 für Paare und Familien in den beliebtesten Regionen kosten wird. In einem Land wird es deutlich teurer.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b167bea78b8fe1a6fcb240d/9a94cfcdf0974996fbe8c2c68843f61b-master/ci23x11-w200/rsd-agypten-tag7-v3-png",
+      "image_title": "Der Sommer 2027 kann kommen: landestypisches Fortbewegungsmittel am Roten Meer bei Hurghada, Ägypten.",
+      "topic": "Sommer 2027"
+    },
+    {
+      "title": "„Ein Jahr in Island hat mich geheilt – von meinem Traum vom Auswandern“",
+      "teaser": "Island zu bereisen: großartig! Island zu bewohnen: eine ganz andere Geschichte – erst recht mit einem Baby im Gepäck. Warum der Auswanderungstraum unserer Autorin platzte und sie der Vulkaninsel trotzdem verfallen bleibt.",
+      "url": "https://www.welt.de/reise/plus6abf7a6d85d64113fb06ca2e/ein-jahr-in-island-hat-mich-geheilt-von-meinem-traum-vom-auswandern.html",
+      "image_url": "https://images.welt.de/6abf7a6d85d64113fb06ca2e/dd337e9c3de93342db44d7893be2c553/ci23x11-w200/img-1626-jpeg",
+      "image_title": "„Kahl, aber mit skurrilen Sehenswürdigkeiten“, lautet das Urteil der Autorin über die Insel Leros",
+      "topic": "Entsetzlich viele Regeln",
+      "author": "Annabel Fenwick Elliott"
+    },
+    {
+      "title": "Wo die Strände der Normandie in Blut getränkt wurden",
+      "teaser": "Die berühmten Küstenabschnitte im Norden Frankreichs, an denen 1944 die Alliierten landeten, sind nun Unesco-Welterbe. An Omaha Beach eröffnet bald ein neuer Gedenkweg – nur eines der neuen Projekte.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b093c8b46039c5f0be5bdd5/7de663b3e44f30696615c3244c9fc78e/ci23x11-w200/dpa-com-261115-935-1743645-jpg",
+      "image_title": "Bei Strandspaziergängen sind die Reste des Mulberry-Hafens nicht zu übersehen",
+      "topic": "D-Day-Projekte 2027",
+      "author": "Andreas Drouve"
+    },
+    {
+      "title": "Ich zog für ein besseres Leben nach Italien – deshalb gab ich wieder auf",
+      "teaser": "Landschaft, Essen, Preise, Kultur – es gibt tausend gute Gründe, die für das Land am Mittelmeer sprechen. Vielleicht ist Italien aber zu perfekt für mich. Am Ende verließen wir Bella Italia. Hier erzähle ich, warum.",
+      "url": "https://www.welt.de/reise/plus6aa7da83ff39bd7ec154a3be/italien-ich-wanderte-fuer-ein-besseres-leben-aus-doch-nach-6-monaten-war-ich-zermuerbt.html",
+      "image_url": "https://images.welt.de/6aa7da83ff39bd7ec154a3be/6ca4b6becbbf10c91e1dddd29e34a53d/ci23x11-w200/telemmglpict000447475498-17621720490386-trans-nvbqzqnjv4bqqvzuuqpflyliwib6ntmjwfqcykyvnee4uyvdczomdo0-webp",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Glücklos auswandern",
+      "author": "Annabel Fenwick Elliott"
+    }
+  ]
+}

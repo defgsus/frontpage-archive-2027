@@ -1,0 +1,277 @@
+{
+  "timestamp": "2026-12-31T11:59:05+00:00",
+  "url": "https://www.faz.net/aktuell/reise/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Was uns amüsiert: Kurioses aus der Reisewelt",
+      "teaser": "Eislaufen in New York für 400.000 Dollar, ein Heldentod mit vielen Tatorten, faule Reiseleiter, ein gefaktes Amphitheater und Hummer über den Wolken: Verrückter geht’s nicht.",
+      "url": "https://www.faz.net/aktuell/reise/kurioses-aus-der-reisewelt-eislaufen-in-new-york-fuer-400-000-dollar-accg-201809861.html"
+    },
+    {
+      "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
+      "teaser": "Sophie Galvagnon hat einen Traum: Die Kapitänin will die Arktis bereisen, ohne der Natur zu sehr zur Last zu fallen. Dafür baut sie ein neues Schiff, das fast nur mit Wind und Sonne fährt. Warum hat das vor ihr niemand geschafft?",
+      "url": "https://www.faz.net/aktuell/reise/reise-zum-polarkreis-die-frau-die-in-die-kaelte-will-201795051.html",
+      "image_url": "https://media0.faz.net/image/w1200/d6593f26495c/w2274h1279x0y72/202612/b77e50ad-844e-4e0d-be6e-6d915df2afce/ein-schiff-das-weder-natur.webp",
+      "image_title": "Ein Schiff, das weder Natur noch Tiere stören soll: Das Bild ist computergeneriert, denn noch ist die Captain Arctic nicht fertig"
+    },
+    {
+      "title": "Hangover-Hotel in Bangkok: Es ist schon wieder passiert",
+      "teaser": "Das Lebua-Hotel in Bangkok ist durch den Film „Hangover 2“ berühmt geworden. Auf der Dachterrasse im 64. Stock stehen die Gäste auch nach 15 Jahren Schlange, um die berühmte Filmszene nachzustellen. Ein Besuch.",
+      "url": "https://www.faz.net/aktuell/reise/hangover-fuer-alle-gast-im-lebua-hotel-in-bangkok-accg-201778435.html",
+      "image_url": "https://media0.faz.net/image/w1200/ded08407098d/w1899h1068x0y0/202612/3f826bfe-eb6c-4a19-ab31-5870f55f84e2/die-beruehmte-szene-aus.webp",
+      "image_title": "Die berühmte Szene aus „Hangover 2“ auf dem Dach des Lebua-Hotels in Bangkok – der Mann am Telefon ist Bradley Cooper."
+    },
+    {
+      "title": "Schlechte gewohnheiten: Der letzte Brummschädel",
+      "teaser": "Ohne Sekt ins neue Jahr: Unsere Autorin trinkt seit zweieinhalb Jahren keinen Alkohol mehr und fühlt sich von einer Last befreit. Ein nüchterner Blick auf Sinn und Unsinn von Verzicht, Detox und Heilkuren.",
+      "url": "https://www.faz.net/aktuell/reise/fasten-ist-der-neue-kater-nuechterne-gedanken-zum-alkohol-accg-201789589.html",
+      "image_url": "https://media0.faz.net/image/w1200/430262bb2d92/w4962h2791x0y299/202612/11491dff-7dd5-4cc7-8312-991f19a55c76/einfach-mal-lockermachen.webp",
+      "image_title": "Einfach mal lockermachen: deutsche Touristen im Jahr 1958 in einer Bodega auf Mallorca."
+    },
+    {
+      "title": "Virtuelles Reisen: Nur mal kurz durch die Welt jetten",
+      "teaser": "Sie sind äußerst umweltfreundlich, günstig, zeitsparend und barrierefrei: Virtual-Reality-Reisen versprechen viel, aber können sie eine Alternative zum echten Urlaub sein? Ein Blick durch die VR-Brille in ferne Welten.",
+      "url": "https://www.faz.net/aktuell/reise/virtuelles-reisen-loest-es-probleme-im-tourismus-accg-201155820.html",
+      "image_url": "https://media0.faz.net/image/w1100/5e3f3b2c2549/w7360h4140x0y386/202608/43601.0.2471166599/mature-woman-standing-on-the.webp",
+      "image_title": "Mature woman standing on the beach wearing VR glasses"
+    },
+    {
+      "title": "Pisco Sour in Peru: Mit dem Kopf in den Wolken",
+      "teaser": "Der Pisco Sour ist das Nationalgetränk Perus und einer der besten Silvesterdrinks auf der ganzen Welt. Aber was macht sein Geheimnis aus? Und wie mixt man ihn perfekt? Auf zum Studium nach Südamerika!",
+      "url": "https://www.faz.net/aktuell/reise/einer-der-besten-silvesterdrinks-das-geheimnis-des-pisco-sour-aus-peru-accg-201779062.html",
+      "image_url": "https://media0.faz.net/image/w1100/fb19c6d17e5d/w1680h945x0y440/202612/e40dfb7b-3874-4c93-8158-8df34219dd59/es-gibt-auch-eine.webp",
+      "image_title": "Es gibt auch eine familienfreundliche, alkoholfreie Variante, den „Papa Sour“."
+    },
+    {
+      "title": "Weihnachtsbeleuchtung: Wie Blachère Städte in aller Welt zum Leuchten bringt",
+      "teaser": "Die Manufaktur Blachère Illumination aus der Provence lässt zu Weihnachten Tausende von Städten mit Millionen Lichtern und einer Partitur aus Farbe und Bewegung erstrahlen.",
+      "url": "https://www.faz.net/aktuell/reise/blachere-illumination-eine-manufaktur-fuer-weihnachtsbeleuchtung-accg-201785872.html",
+      "image_url": "https://media0.faz.net/image/w1100/c969f29dcac6/w5741h3229x0y554/202612/3b636958-2a5b-44a8-aeff-5af15c09e709/nirgendwo-glitzert-weihnachten.webp",
+      "image_title": "Nirgendwo glitzert Weihnachten schöner als hier: der Showroom der Lichtkunstfirma Blachère Illumination in der Provence."
+    },
+    {
+      "title": "Ungewöhnliches Hotel: Schlaflos in Florenz",
+      "teaser": "Das Porta Rossa Hotel in Florenz gilt als ältestes Hotel Italiens. Der Ort, der schon Drehort für einen Thriller wurde, hält allerhand Kuriositäten parat, die einen wach und munter halten.",
+      "url": "https://www.faz.net/aktuell/reise/das-wohl-aelteste-hotel-von-florenz-porta-rossa-accg-201775464.html",
+      "image_url": "https://media0.faz.net/image/w880/23a0b7ce04c5/w4032h2268x0y378/202612/25fc567d-ec0b-4db2-9fa0-38da37ed54f4/praechtig-einst-diente-das.webp",
+      "image_title": "Prächtig: Einst diente das Haus als Unterkunft für reisende Seiden- und Tuchkaufleute, die mit den Florentiner Gilden Handel trieben."
+    },
+    {
+      "title": "Weihnachtsstadt Wien: Vier Engel in dunkler Nacht",
+      "teaser": "Von weit gereisten Fichten, goldenen Flügeln, einer roten Schleife auf Abwegen und seltsamen Tänzen rund um einen geschmückten Christbaum: Weihnachtsgeschichten aus Wien.",
+      "url": "https://www.faz.net/aktuell/reise/weihnachten-in-wien-accg-201779233.html",
+      "image_url": "https://media0.faz.net/image/w880/bc02e9bcbc0d/w6739h3791x0y303/202612/2f043d26-0e9f-40e5-983f-93e3698742e0/ein-31-meter-hohes.webp",
+      "image_title": "Ein 31 Meter hohes Prachtstück: Die Fichte auf dem Christkindlmarkt vor dem Wiener Rathaus kommt in diesem Jahr aus dem Bundesland Vorarlberg."
+    },
+    {
+      "title": "Irland: Von Knoten und Zöpfen",
+      "teaser": "Das Aranmuster ist benannt nach der irischen Insel Arainn – aber wo zum Teufel liegt die? Zu Besuch in der romantischen Gottverlassenheit des Nordatlantik, wo das Beste entsteht, was man an kalten Tagen tragen kann.",
+      "url": "https://www.faz.net/aktuell/reise/kuscheliges-irland-die-insel-von-der-die-schoensten-strickpullis-kommen-201682268.html",
+      "image_url": "https://media0.faz.net/image/w900/26c6504ad1b1/w1200h675x0y225/202611/3ce7d7a3-9c7c-4e1e-89ea-28476fdf0899/inis-m-r-was-so-viel-heisst.webp",
+      "image_title": "Inis Mór, was so viel heißt wie „große Insel“, ist eine der drei bewohnten irischen Aran-Inseln."
+    },
+    {
+      "title": "Deutsche im Outback: „Ich dachte mir immer wieder: Ich darf einfach nicht sterben“",
+      "teaser": "Wie ist das, wenn man zwölf Tage lang allein durch das australische Outback irrt, mit nichts als einem Kleid und einem Schal? Carolina Wilga hat in der Wildnis überlebt und ein Buch darüber geschrieben. Ein Interview.",
+      "url": "https://www.faz.net/aktuell/reise/dem-outback-entkommen-carolina-wilga-schreibt-ueber-ihren-ueberlebenskampf-201294098.html",
+      "image_url": "https://media0.faz.net/image/w900/b2245e02d0fd/w3099h1743x818y381/201810/431.0.17887693/verwirrende-vegetation-und.webp",
+      "image_title": "Verwirrende Vegetation und weite Ebenen: das Outback"
+    },
+    {
+      "title": "Alpentourismus: Geld zurück, wenn der Schnee fehlt?",
+      "teaser": "Grüne Hänge statt weißer Pisten schaden dem Image von Skigebieten. Einige reagieren mit sogenannten Schneegarantien auf zunehmend unsichere Winter – und versprechen Entschädigungen, wenn der Schnee fehlt.",
+      "url": "https://www.faz.net/aktuell/reise/geld-zurueck-wenn-der-schnee-fehlt-skigebiete-denken-um-accg-201764290.html",
+      "image_url": "https://media0.faz.net/image/w900/d33d9557a90b/w6000h3375x0y390/202603/43601.0.1865981505/was-tun-wenn-der-schnee-fehlt.webp",
+      "image_title": "Was tun, wenn der Schnee fehlt? So sah die Piste in Buching im Allgäu im vergangenen Januar aus."
+    },
+    {
+      "title": "Kpm-Hotel in Berlin: Elegant im Porzellanladen",
+      "teaser": "Zur Königlichen Porzellan-Manufaktur in Berlin gehört seit einigen Jahren auch ein Hotel. Zentral, ruhig und geradezu versteckt liegt es zwischen den großen grünen Oasen des Westens.",
+      "url": "https://www.faz.net/aktuell/reise/geheimtipp-fuer-berlin-versteckt-und-zentral-kpm-hotel-201775115.html",
+      "image_url": "https://media0.faz.net/image/w900/0a50bbe1b1d3/w5000h2813x0y522/202612/ea9a287a-ca91-4824-9ce9-cc30cce31267/der-alte-fritz-bekommt-eine.webp",
+      "image_title": "Der alte Fritz bekommt eine neue Schleife: in den Werkstätten der Königlichen Porzellan-Manufaktur in Berlin."
+    },
+    {
+      "title": "Porzellanstrasse: Eine zerbrechliche Welt",
+      "teaser": "Zum Glück gibt es noch Orte, die mit deutschem Porzellan innig verbunden sind, wie Selb in Oberfranken. Hier im Fichtelgebirge wurde das „weiße Gold“ erstmals auch für das Bürgertum erschwinglich.",
+      "url": "https://www.faz.net/aktuell/reise/eine-zerbrechliche-welt-reise-zum-fraenkischen-porzellan-201659859.html",
+      "image_url": "https://media0.faz.net/image/w900/3118f7c11b80/w3936h2214x0y205/202610/43601.0.2663539338/die-geschaefte-mit-porzellan.webp",
+      "image_title": "Die Geschäfte mit Porzellan liefen auch hier schon mal besser: Schaufenster in Selb."
+    },
+    {
+      "title": "Royale Ferienhäuser: Ein Königreich für eine Hütte",
+      "teaser": "Das rosenumrankte englische Cottage ist das Idealbild einer heimeligen Zuflucht in einer hektischen Welt. Ein neues Buch über Ferienhäuser der britischen Krone gibt diesem Wohntraum neues Futter.",
+      "url": "https://www.faz.net/aktuell/reise/buch-a-kingdom-of-cottages-versammelt-royale-ferienhaeuser-accg-201755617.html",
+      "image_url": "https://media0.faz.net/image/w900/852a08ea7b98/w4803h2702x0y421/202612/2cdd00d8-5868-4d26-b04d-5503b43dd9d0/sieht-aus-wie-eine-kulisse-aus.webp",
+      "image_title": "Sieht aus wie eine Kulisse aus einer Fernsehschmonzette, ist aber zu mieten."
+    },
+    {
+      "title": "Kloster Beuerberg: Seelentrost im Hotel",
+      "teaser": "Im oberbayerischen Beuerberg erwartet die Reisenden ein ganz besonderes Erlebnis: Sie können das klösterliche Leben nachempfinden, ohne dabei auf die Annehmlichkeiten eines Hotels verzichten zu müssen.",
+      "url": "https://www.faz.net/aktuell/reise/kloster-beuerberg-in-oberbayern-ist-jetzt-ein-besonderes-hotel-accg-201713084.html",
+      "image_url": "https://media0.faz.net/image/w900/e9fdcaa3d8d8/w3000h1687x0y158/202611/e090bd64-0b69-4ebb-82a5-ca86fb41f4ea/selbst-nach-nur-einer-nacht.webp",
+      "image_title": "Selbst nach nur einer Nacht verlässt man Kloster Beuerberg in anderer Stimmung, als man angekommen ist."
+    },
+    {
+      "title": "Wandern in Nordzypern: Optimisten tanzen Syrtos zusammen",
+      "teaser": "Zypern ist seit mehr als fünfzig Jahren geteilt. Wer durch den türkisch besetzen Norden der Insel wandert, entdeckt menschenleere Buchten, eine Geiserstadt und Größenwahn – erlebt aber auch, dass die Menschen sich auf beiden Seiten nach Versöhnung sehnen.",
+      "url": "https://www.faz.net/aktuell/reise/zypern-wandern-durch-ein-geteiltes-land-accg-201647343.html",
+      "image_url": "https://media0.faz.net/image/w900/0ef81ae56db6/w2748h1546x0y258/202611/9267c346-29de-4abe-affa-d6c3561c52e1/heimaterinnerung-im-bergdorf.webp",
+      "image_title": "Heimaterinnerung: Im Bergdorf Karmi haben sich britische Auswanderer niedergelassen."
+    },
+    {
+      "title": "Deutsches Lieblingsziel: „Wir hätten dem Clooney am Gardasee einfach eine schöne Villa schenken sollen“",
+      "teaser": "Der Gardasee ist eine beliebte Drei- und Vier-Sterne-Destination. Doch der Lago bekommt Zuwachs: Fünfsternehotels machen sich breit. Und viele Hotels öffnen jetzt auch im Winter. Was ist da los?",
+      "url": "https://www.faz.net/aktuell/reise/am-gardasee-eroeffnen-immer-mehr-5-sterne-haeuser-accg-201644395.html",
+      "image_url": "https://media0.faz.net/image/w900/69328928d179/w2844h1600x0y149/202611/b90460cb-42d7-4e1c-abb4-a467a1270417/blick-von-der-terrasse-des.webp",
+      "image_title": "Blick von der Terrasse des Park-Resorts Lake Garda"
+    },
+    {
+      "title": "Viehscheid in der Arktis: Die Wahrheit über Rudolph",
+      "teaser": "Adventszeit ist Rentierzeit, auch in Finnlands hohem Norden, wo in diesen Tagen Tausende Tiere zum Viehscheid in der Arktis zusammenkommen. Nur rote Nasen sind nirgends zu sehen. Und Rudolph heißt auch keines.",
+      "url": "https://www.faz.net/aktuell/reise/bei-den-rentieren-am-polarkreis-die-wahrheit-ueber-rudolph-201733631.html",
+      "image_url": "https://media0.faz.net/image/w900/198d8c419c45/w2048h1152x0y211/202612/7efe92ee-3e6e-4318-aaf2-17182dfda6d1/die-sonne-zeigt-sich-jetzt.webp",
+      "image_title": "Die Sonne zeigt sich jetzt kaum im Land der Rentiere."
+    },
+    {
+      "title": "ursprüngliches Thailand: Koh Phayam, nicht Koh Phangan!",
+      "teaser": "Koh Phayam ist eine zauberhaft verschlafene Insel und wirkt wie Thailand vor zwanzig Jahren. Noch ist sie überwiegend von Schlangen, Affen, Fischottern und Flughunden bevölkert.",
+      "url": "https://www.faz.net/aktuell/reise/koh-phayam-thailands-verschlafene-insel-abseits-des-massentourismus-accg-201668810.html",
+      "image_url": "https://media0.faz.net/image/w900/c5ff536230c7/w8192h4608x0y1424/202611/3b58111a-49e1-40c2-8b3e-037f0d02e5af/auf-koh-phayam-scheint-die.webp",
+      "image_title": "Auf Koh Phayam scheint die Zeit stehengeblieben zu sein."
+    },
+    {
+      "title": "Kopenhagener Weihnacht: Ein bisschen Zauber",
+      "teaser": "Im Advent soll es geruhsam zugehen. Aber wer scheitert zum Jahresabschluss nicht am Gebot der Gemütlichkeit? Die Lösung könnte sein, nach Kopenhagen zu reisen – in die Hauptstadt der Hyggelianer.",
+      "url": "https://www.faz.net/aktuell/reise/glitzerwelt-im-norden-kopenhagen-im-advent-accg-201751804.html",
+      "image_url": "https://media0.faz.net/image/w900/b4b502712dd3/w6000h3375x0y209/202612/a4986f72-695c-4a07-b323-cd09fbcd6f9e/leichter-sah-der-advent-nie.webp",
+      "image_title": "Leichter sah der Advent nie aus: Kopenhagen zur Weihnacht 2026"
+    },
+    {
+      "title": "Neues Bond-Buch: Mit 007 um die Welt",
+      "teaser": "Von „Dr. No“ bis „Keine Zeit zu sterben“, von Connery bis Craig, von Jamaika bis zu den Färöer-Inseln: Ein neues Buch entführt in die große weite Welt der James-Bond-Drehorte.",
+      "url": "https://www.faz.net/aktuell/reise/mit-007-um-die-welt-neuer-bond-bildband-erschienen-accg-201742045.html",
+      "image_url": "https://media0.faz.net/image/w900/08a49885572f/w2400h1350x0y39/202612/63eed830-86a4-4ddd-a7f8-14c02fa11d30/roger-moore-als-james-bond-in.webp",
+      "image_title": "Roger Moore als James Bond in „Im Angesicht des Todes“ von 1985"
+    },
+    {
+      "title": "Advent in Paris: Wolliges Weihnachten",
+      "teaser": "Schöne Bescherung: Am Boulevard Haussmann in Paris konkurrieren die benachbarten Kaufhäuser Printemps und Lafayette mit ihrer ausgefallensten Schaufensterdekoration des Jahres.",
+      "url": "https://www.faz.net/aktuell/reise/weihnachtsdekoration-in-pariser-kaufhaeusern-accg-201751402.html",
+      "image_url": "https://media0.faz.net/image/w900/f76bb065ca17/w5441h3061x0y293/202611/d5a6af45-8c9b-411e-8616-aa52d03e207e/kuschelig-haben-jv-decors-und.webp",
+      "image_title": "Kuschelig haben JV Decors und das Atelier Montex die Fenster von Printemps eingerichtet."
+    },
+    {
+      "title": "Folgen der REvo-Pleite: In diesem Vier-Sterne-Hotel tragen die Mitarbeiter Badelatschen",
+      "teaser": "Das Dorint-Hotel in Augsburg war jahrelang ein verlässlicher Ort für Reisende. Nach der Übernahme durch den indischen Konzern Prism ist davon wenig geblieben. Ein letzter Besuch.",
+      "url": "https://www.faz.net/aktuell/reise/entlassungen-nach-revo-pleite-verkommen-hotels-zu-absteigen-201759044.html",
+      "image_url": "https://media0.faz.net/image/w900/24ebd0797495/w8030h4517x0y320/202612/4f95d5b6-e57d-44d0-8407-ff2c5b8a531f/maiskolben-seit-1972-praegt.webp",
+      "image_title": "Maiskolben: Seit 1972 prägt der Hotelturm das Stadtbild in Augsburg."
+    },
+    {
+      "title": "Schwäbische Alb: Ganz nah an Grönland",
+      "teaser": "Gespurte Loipen sind praktisch und komfortabel, doch einfach in der verschneiten Natur mit Langlaufskiern loszuziehen, hat seinen eigenen Reiz. Besonders gut geht das auf der Schwäbischen Alb.",
+      "url": "https://www.faz.net/aktuell/reise/ganz-nah-an-groenland-langlaufen-auf-der-schwaebischen-alb-accg-201709984.html",
+      "image_url": "https://media0.faz.net/image/w900/85785afb672c/w4915h2765x0y249/202611/32f10ae1-2dbb-475c-ba93-6ff7f5f1862c/jeder-findet-seinen-eigenen.webp",
+      "image_title": "Jeder findet seinen eigenen Weg: selbst gelegte Langlaufspuren auf der Schwäbischen Alb."
+    },
+    {
+      "title": "Syrakus auf Sizilien: Die Stadt der Nymphen und Tyrannen",
+      "teaser": "Syrakus ist seit Johann Gottfried Seumes berühmtem Spaziergang ein Sehnsuchtsort deutscher Reisender. Und es ist verblüffend, wie gut und glücklich man seinen Spuren bis heute in der sizilianischen Stadt folgen kann.",
+      "url": "https://www.faz.net/aktuell/reise/sizilien-was-syrakus-noch-heute-zu-einem-deutschen-seelenort-macht-201654482.html",
+      "image_url": "https://media0.faz.net/image/w900/bd1b00f82659/w5272h2965x0y507/202611/4734b0de-3cbb-47a9-93dd-c04faf79ea0a/einst-die-reichste-und.webp",
+      "image_title": "Einst die reichste und prachtvollste Stadt der gesamten antiken Welt: Syrakus auf Sizilien."
+    },
+    {
+      "title": "Berühmter Skiort: Ein Stück Alpen in den Rocky Mountains",
+      "teaser": "Spitze Dächer, holzverkleidete Fassaden: Vail, auf rund 2450 Meter Höhe gelegen, ist einer der berühmtesten und teuersten Skiorte der USA. Entstanden ist er aus der Vision eines Träumers.",
+      "url": "https://www.faz.net/aktuell/reise/vail-ist-beruehmt-und-teuer-und-hat-alpinen-charme-accg-201681706.html",
+      "image_url": "https://media0.faz.net/image/w900/548ae01e21cb/w10000h5625x0y903/202611/29af8b60-31d8-4597-ab54-c477f8944e6d/alpiner-charme-und.webp",
+      "image_title": "Alpiner Charme und amerikanische Großzügigkeit: Vail"
+    },
+    {
+      "title": "Gefahr in den Alpen: Droht ein neuer Lawinenwinter?",
+      "teaser": "In den Alpen beginnt die Wintersaison – und damit die Lawinengefahr. Nach den vielen tödlichen Unfällen in der vergangenen Skisaison sind Experten nun alarmiert und raten zur Vorsicht.",
+      "url": "https://www.faz.net/aktuell/reise/lawinengefahr-in-den-alpen-was-es-jetzt-zu-beachten-gilt-accg-201734308.html",
+      "image_url": "https://media0.faz.net/image/w900/d4c67d7113fc/w4024h2263x0y0/202612/593f1dde-a420-4c46-8b76-100d80383a2d/wer-lawinensuchhuendin-amira.webp",
+      "image_title": "Wer Lawinensuchhündin Amira aus dieser Perspektive in die Augen blicken kann, darf sich glücklich schätzen. Auch, wenn es sich bei diesem Einsatz nur um einen Kurs der Allgäuer Bergwacht handelte."
+    },
+    {
+      "title": "Winterzauber in Mailand: Auf Schlittschuhen ist die Welt am schönsten",
+      "teaser": "Wo dreht man im Advent stilvoll seine Runden auf Kufen? Im Innenhof des Portrait Hotels in Mailand löst der Winter sein eisiges Versprechen ein, nicht nur für Kinder.",
+      "url": "https://www.faz.net/aktuell/reise/portrait-milano-die-schoenste-eisbahn-des-advent-liegt-in-mailand-accg-201740649.html",
+      "image_url": "https://media0.faz.net/image/w900/5aa604a682eb/w6647h3739x0y516/202610/c32a725d-84c5-409a-8217-786405b40030/eiskunstlaeuferin-im-innenhof.webp",
+      "image_title": "Eiskunstläuferin im Innenhof des Hotels Portrait in Mailand"
+    },
+    {
+      "title": "Litauen im Advent: Lass uns ein Wunder sein",
+      "teaser": "Vilnius feiert den Advent entschieden, aber entspannt. Weil in Litauen jeder weiß, dass dunkle Zeiten eine Extraportion Licht gebrauchen können. Ein Besuch auf dem friedlichsten Weihnachtsmarkt der Welt.",
+      "url": "https://www.faz.net/aktuell/reise/weihnachten-in-litauen-ein-glitzern-in-dunklen-zeiten-accg-201730477.html",
+      "image_url": "https://media0.faz.net/image/w900/a76502b36e76/w5913h3326x0y391/202611/e81e408b-f1ad-4061-93d2-eb315f0c911f/der-weihnachtsbaum-vor-der.webp",
+      "image_title": "Der Weihnachtsbaum vor der Kathedrale"
+    },
+    {
+      "title": "Nacktheit verboten: Wellness in der Wüste",
+      "teaser": "Im Zulal Resort in Qatar dreht sich alles um die Gesundheit: Zwischen Bauchmassage, Physiotherapie und gesundem Essen steht auch arabische Heilkunde auf dem Programm. Doch manchmal kollidieren die westliche und die muslimische Wellness-Kultur.",
+      "url": "https://www.faz.net/aktuell/reise/zulal-wellness-resort-in-qatar-entspannung-in-der-wueste-accg-201712036.html",
+      "image_url": "https://media0.faz.net/image/w900/98964913d16e/w7826h4402x0y690/202611/32ad1304-99cc-4004-b8cd-95ff1fb8920f/zulal-heisst-auf-arabisch.webp",
+      "image_title": "Zulal heißt auf Arabisch „reines Wasser“. Das passt zu den künstlichen Wasserflächen des Hotels."
+    },
+    {
+      "title": "Auf den Spuren Monets: Ich bin verrückt nach dieser Küste",
+      "teaser": "Am 5. Dezember 1926 starb Claude Monet. Und kein Ort seines Schaffens in der Normandie und der Île-de-France lässt sich diese Gelegenheit nehmen, den Gründervater des Impressionismus gebührend zu feiern.",
+      "url": "https://www.faz.net/aktuell/reise/auf-den-spuren-von-claude-monet-zu-seinem-100-todestag-am-5-12-2026-accg-201295770.html",
+      "image_url": "https://media0.faz.net/image/w900/afbf462d606b/w5000h2812x0y260/202610/43601.0.2638005596/dramatische-schoenheit-die.webp",
+      "image_title": "Dramatische Schönheit: die ikonischen Klippen von Étretat in der Normandie"
+    },
+    {
+      "title": "Edo-Tokyo-Museum: Die Menschheitsmetropole",
+      "teaser": "Alles ist immer im Fluss, und trotzdem kommt nichts aus der Ruhe: Wer die größte Stadt der Welt verstehen will, fängt damit am besten im wiedereröffneten Edo-Tokyo-Museum an.",
+      "url": "https://www.faz.net/aktuell/reise/beruehmtes-stadtmuseum-in-tokio-wiedereroeffnet-accg-200958233.html",
+      "image_url": "https://media0.faz.net/image/w900/20d998c3d7c2/w8137h4577x0y1163/202606/43601.0.2260399067/gedaechtnis-der-stadt-das-edo.webp",
+      "image_title": "Gedächtnis der Stadt: das Edo-Tokyo-Museum in Tokio nach seiner Renovierung."
+    },
+    {
+      "title": "Reisebücher 2026: Bücher, die uns weit weg führen",
+      "teaser": "Fantastische Geschichten, magische Karten, irrsinnige Radtouren und tiefgründige Meere: Fünf Bücher, die uns mitnehmen in die zauberhafte Welt des Reisens.",
+      "url": "https://www.faz.net/aktuell/reise/fuenf-reisebuecher-die-uns-ganz-weit-weg-fuehren-accg-201654960.html",
+      "image_url": "https://media0.faz.net/image/w900/4d37c07b8720/w1817h1022x52y0/202611/410dfda5-3b77-43e0-a9e7-863c71b919a7/in-die-weite-welt-wenigstens.webp",
+      "image_title": "In die weite Welt – wenigstens mit diesen neuen Büchern."
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "timestamp": "2026-12-31T11:58:49+00:00",
+  "url": "https://www.volksstimme.de/blaulicht",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": "text/javascript",
+      "src": "https://data-11c63b1cbc.volksstimme.de/iomm/latest/bootstrap/loader.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://applets.ebxcdn.com/ebx.js",
+      "id": "ebx",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/scripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.volksstimme.de/static/scripts/adScripts.854d8e8e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdn.dl.volksstimme.de/bineosmgm/content/Bineos_2_0/bineos.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Autofahrt endet in Burg: Ohne Kennzeichen und Versicherung erwischt",
+      "url": "https://www.volksstimme.de/blaulicht/burg/autofahrt-endet-in-burg-ohne-kennzeichen-und-versicherung-erwischt-4382169",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1b7e5f4f-80ab-4d35-9313-1fb0d7d61d85.jpeg?rect=0%2C143%2C3596%2C2023&width=100",
+      "image_title": "Die Polizei stoppte einen Autofahrer in Burg, der ohne Kennzeichen am Fahrzeug unterwegs war.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Polizeieinsatz in Gommern wegen Böllerei kurz vor Silvester",
+      "url": "https://www.volksstimme.de/blaulicht/burg/polizeieinsatz-in-gommern-wegen-bollerei-kurz-vor-silvester-4382173",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/515c668c-e2ef-4493-81dc-b8ba9c96a44f.jpeg?rect=0%2C202%2C4000%2C2249&width=100",
+      "image_title": "Die Polizei war am Silvestertag in Gommern wegen Böllerei von Jugendlichen im Einsatz.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Flammen in der Nacht: 47 Feuerwehrleute rücken zu Bauwagen aus",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/flammen-in-der-nacht-47-feuerwehrleute-rucken-zu-bauwagen-aus-4381818",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7a96fe90-a97a-4893-aaab-94af384e599e.jpeg?rect=0%2C124%2C774%2C435&width=100",
+      "image_title": "Ein Bauwagen ist in Riebau abgebrannt.",
+      "topic": "Nächtlicher Brand"
+    },
+    {
+      "title": "Einbruch in Magdeburg: Täter stehlen Schmuck und Bargeld aus Einfamilienhaus",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/einbruch-in-magdeburg-tater-stehlen-schmuck-und-bargeld-aus-einfamilienhaus-4381703",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/44517265-cac0-495e-9933-b7fa44f0dcf0.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
+      "image_title": "Nach einem Einbruch in Magdeburg ermittelt die Polizei.",
+      "topic": "Ermittlungen laufen"
+    },
+    {
+      "title": "Falsche Polizisten in Magdeburg: Betrüger wollen 86-Jährigen ausspionieren",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/falsche-polizisten-in-magdeburg-betruger-wollen-86-jahrigen-ausspionieren-4381699",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ffd32459-ebcc-49b1-bf57-a65b50f76532.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Wegen des Verdachts des Betruges ermittelt die Magdeburger Polizei.",
+      "topic": "Anzeige aufgenommen"
+    },
+    {
+      "title": "Gas-Alarm in Burg: 90 Feuerwehrleute rücken zu Großeinsatz im Gewerbegebiet aus",
+      "url": "https://www.volksstimme.de/blaulicht/burg/gas-alarm-in-burg-90-feuerwehrleute-rucken-zu-grosseinsatz-im-gewerbegebiet-aus-4380998",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/390fd657-d919-4375-aed2-35f44c0c9d70.jpeg?rect=0%2C800%2C3000%2C1688&width=100",
+      "image_title": "Im Chemikalienschutzanzug kontrollierten Feuerwehrleute das Postverteilzentrum.",
+      "topic": "Auf Ursachensuche"
+    },
+    {
+      "title": "Transporter aufgebrochen: Polizei sucht nach Diebstahl aus Fahrzeug nach Zeugen in Burg",
+      "url": "https://www.volksstimme.de/blaulicht/burg/transporter-aufgebrochen-polizei-sucht-nach-diebstahl-aus-fahrzeug-nach-zeugen-in-burg-4381233",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/578defa8-02fb-43a7-8ebd-384eb007d7e1.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "In Burg wurde ein Transport aufgebrochen und mehrere Werkzeuge entwendet. Nun sucht die Polizei nach Zeugen der Tat.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Bei Einsatz: Unbekannte zerstechen in Magdeburg Reifen von Polizeiauto",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/bei-einsatz-unbekannte-zerstechen-in-magdeburg-reifen-von-polizeiauto-4381162",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/9e4d8c6e-524e-4563-acad-fb7edaf9b0e7.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Unbekannte haben in Magdeburg den Reifen eines Polizeiautos zerstochen.",
+      "topic": "Ermittlungen laufen"
+    },
+    {
+      "title": "Dreister Coup in Magdeburg: Diebe erbeuten Traktor im Wert von mehreren Zehntausend Euro",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/dreister-coup-in-magdeburg-diebe-erbeuten-traktor-im-wert-von-mehreren-zehntausend-euro-4380795",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/2335b245-8fea-4894-832b-d8aa68d7775e.jpeg?rect=0%2C183%2C3514%2C1977&width=100",
+      "image_title": "Nach dem Diebstahl eines Kompakttraktors nahe der Lübecker Straße ermittelt die Magdeburger Kriminalpolizei."
+    },
+    {
+      "title": "Illegales Autorennen in Magdeburg: Polizei beendet wilde Raserei",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/illegales-autorennen-in-magdeburg-polizei-beendet-wilde-raserei-4380788",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/399ed7fc-f656-4b4a-8190-461b65ff23ce.jpeg?rect=0%2C205%2C4000%2C2250&width=100",
+      "image_title": "Die Polizei beendete in der Magdeburger Innenstadt ein mutmaßliches Autorennen.",
+      "topic": "Verfolgungsjagd in der Nacht"
+    },
+    {
+      "title": "Mehrere Keller in Burg aufgebrochen: Diebe machen Beute in Mehrfamilienhaus",
+      "url": "https://www.volksstimme.de/blaulicht/burg/mehrere-keller-in-burg-aufgebrochen-diebe-machen-beute-in-mehrfamilienhaus-4380706",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/9bce6c99-8374-4a45-aa41-ec6cc8db1748.jpeg?rect=0%2C177%2C4000%2C2251&width=100",
+      "image_title": "In Burg sucht die Polizei nach Zeugen, nachdem Einbrecher in mehreren Kellerabteilen eines Mehrfamilienhauses zugeschlagen haben.",
+      "topic": "Zeugenaufruf"
+    },
+    {
+      "title": "Rollator in Burg angezündet: Polizei sucht Eigentümer und bittet um Zeugenhinweise",
+      "url": "https://www.volksstimme.de/blaulicht/burg/rollator-in-burg-angezundet-polizei-sucht-eigentumer-und-bittet-um-zeugenhinweise-4380689",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/2b47bfc7-6bdc-4f64-8313-37bd6c9ab747.png?rect=0%2C198%2C441%2C248&width=100",
+      "image_title": "In Burg wurde ein Rollator in Brand gesteckt. Nun sucht die Polizei sowohl nach dem Eigentümer der Gehhilfe als auch den Tätern.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Gruppe sorgt für Stress in der Innenstadt: Polizei wird bei Einsatz wegen Krach in Fußgängerzone attackiert",
+      "url": "https://www.volksstimme.de/blaulicht/burg/gruppe-sorgt-fur-stress-in-der-innenstadt-polizei-wird-bei-einsatz-wegen-krach-in-fussgangerzone-attackiert-4380155",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/8a2e0f5d-cc9e-4747-8c23-9cdf2ae0a2ce.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Die Polizei ist regelmäßig in der Innenstadt von Burg präsent - auch nachts.",
+      "topic": "Morgens am Weihnachtstag"
+    },
+    {
+      "title": "Sattelzug kommt auf A2 von der Fahrbahn ab: Fahrstreifen für Stunden gesperrt",
+      "url": "https://www.volksstimme.de/blaulicht/burg/sattelzug-kommt-auf-a2-von-der-fahrbahn-ab-fahrstreifen-fur-stunden-gesperrt-4379412",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/24/eefcb4a9-6e7d-46cc-8248-fbb656f6b086.jpeg?rect=0%2C201%2C2031%2C1142&width=100",
+      "image_title": "Auf der Autobahn 2 bei Theeßen in Fahrtrichtung Berlin ist es zu einem Unfall gekommen. Ein Sattelzug kam von der Fahrbahn ab.",
+      "topic": "Riesenglück bei Theeßen"
+    },
+    {
+      "title": "Dramatische Suchaktion in der Nacht: Vermisste Frau aus Loburg von Hundestaffel und Hubschrauber aufgespürt",
+      "url": "https://www.volksstimme.de/blaulicht/burg/dramatische-suchaktion-in-der-nacht-vermisste-frau-aus-loburg-von-hundestaffel-und-hubschrauber-aufgespurt-4378847",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/42224711-714b-4caa-bde6-2a1ebfac433f.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Die Polizei hat im Landkreis Jerichower Land eine großangelegte Suche nach einer vermissten Frau organisiert.",
+      "topic": "Gesuchte ins Krankenhaus eingeliefert"
+    },
+    {
+      "title": "Gasgeruch an der Stendaler Straße in Kalbe",
+      "url": "https://www.volksstimme.de/blaulicht/gardelegen/gasgeruch-an-der-stendaler-strasse-in-kalbe-4378389",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/22/28d8d4a2-ad15-48ad-a596-2a2aff400776.jpeg?rect=0%2C211%2C4000%2C2250&width=100",
+      "image_title": "Einsatzleiter Christopher Koke besprach mit den Atemschutzgeräteträgern das weitere Vorgehen, unmittelbar, bevor sie sich in das betreffende Haus begaben.",
+      "topic": "Feuerwehreinsatz"
+    },
+    {
+      "title": "26 Unfälle in drei Jahren auf wenigen Hundert Metern",
+      "url": "https://www.volksstimme.de/blaulicht/gardelegen/26-unfalle-in-drei-jahren-auf-wenigen-hundert-metern-4373972",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/00774404-9739-4fab-b765-6cab7951387f.jpeg?rect=0%2C205%2C4000%2C2250&width=100",
+      "image_title": "Dieser Unfall, bei dem ein Mensch schwer verletzt wurde, hat sich im März 2026 ereignet.",
+      "topic": "L21 am Ortsausgang Kalbe"
+    },
+    {
+      "title": "Containerbrand in Gardelegen: Feuerwehr rückt aus",
+      "url": "https://www.volksstimme.de/blaulicht/gardelegen/containerbrand-in-gardelegen-feuerwehr-ruckt-aus-4373379",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/13/367f33ac-e8fd-4410-8fa3-b7fe285cf6c6.jpeg?rect=0%2C144%2C1536%2C864&width=100",
+      "image_title": "Elf Einsatzkräfte der Freiwilligen Feuerwehr waren bei dem Brand in der Straße der Republik im Einsatz.",
+      "topic": "Feuerwehreinsatz in der Altmark"
+    },
+    {
+      "title": "Unfall in Kalbe: Atemalkoholtest ergibt 2,87 Promille",
+      "url": "https://www.volksstimme.de/blaulicht/gardelegen/unfall-in-kalbe-atemalkoholtest-ergibt-2-87-promille-4364836",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/29/038c2b14-0d58-419e-910a-c7b509b26cb8.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Ein freiwilliger Atemalkoholtest bei dem 45-jährigen Autofahrer ergab nach dem Unfall in Kalbe laut Polizei 2,87 Promille.",
+      "topic": "Führerschein sichergestellt"
+    },
+    {
+      "title": "Unfall in Jeggau: Atemalkoholtest ergibt 2,05 Promille",
+      "url": "https://www.volksstimme.de/blaulicht/gardelegen/unfall-in-jeggau-atemalkoholtest-ergibt-2-05-promille-4364797",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/29/0e91cd1a-03f4-4268-b702-4aed66f67869.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Nach einem Unfall in Jeggau ergab der Atemalkoholtest bei der 63-jährigen Fahrerin 2,05 Promille. Die Polizei stellte ihren Führerschein sicher.",
+      "topic": "Polizeieinsatz in Gardelegen"
+    },
+    {
+      "title": "Ungewöhnlicher Wildunfall im Jerichower Land: Biber sorgt auf der L52 für böse Überraschung",
+      "url": "https://www.volksstimme.de/blaulicht/genthin/ungewohnlicher-wildunfall-im-jerichower-land-biber-sorgt-auf-der-l52-fur-bose-uberraschung-4380700",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/e311493b-827b-4cdc-9a61-7e4e3613a864.jpeg?rect=0%2C32%2C2482%2C1396&width=100",
+      "image_title": "In Elbe-Parey ist ein Biber mit einem Auto zusammengestoßen.",
+      "topic": "Auto nicht mehr fahrtauglich"
+    },
+    {
+      "title": "So versuchte ein Autofahrer in Jerichow, die Kennzeichen seines Pkw zu manipulieren",
+      "url": "https://www.volksstimme.de/blaulicht/genthin/so-versuchte-ein-autofahrer-in-jerichow-die-kennzeichen-seines-pkw-zu-manipulieren-4379080",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/97ed37c7-cea9-4b56-a6f7-0749b5a8ba62.jpeg?rect=131%2C170%2C1759%2C1172&width=100",
+      "image_title": "Ein junter Autofahrer macht wieder einmal Bekanntschaft mit der Polizei. Er hatte die Kennzeichen seines Pkw in Jerichow manipuliert.",
+      "topic": "Urkundenfälschung"
+    },
+    {
+      "title": "Falsche Bankmitarbeiter in Genthin: Polizei warnt vor Telefonbetrügern",
+      "url": "https://www.volksstimme.de/blaulicht/genthin/falsche-bankmitarbeiter-in-genthin-polizei-warnt-vor-telefonbetrugern-4373894",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/fcbae6ee-f530-411a-ac6f-bf21a4e745a6.jpeg?rect=112%2C75%2C3832%2C2555&width=100",
+      "image_title": "Falsche Bankmitarbeiter haben in Genthin per Telefon versucht, an Geld und Schmuck zu gelangen.",
+      "topic": "Dreiste Betrugsmasche"
+    },
+    {
+      "title": "Cannabisgeruch und positiver Test: Nächtliche Kontrollfahrt in Genthin endet mit Blutentnahme",
+      "url": "https://www.volksstimme.de/blaulicht/genthin/cannabisgeruch-und-positiver-test-nachtliche-kontrollfahrt-in-genthin-endet-mit-blutentnahme-4369432",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/07/e3b36117-067b-449d-a828-52391a35d66e.jpeg?rect=0%2C14%2C2048%2C1151&width=100",
+      "image_title": "Unter Drogen war eine Frau in Genthin unterwegs.",
+      "topic": "Polizeibericht"
+    },
+    {
+      "title": "Grüner Transporter unterwegs: Polizei warnt vor unseriösen Handwerkern rund um Jerichow",
+      "url": "https://www.volksstimme.de/blaulicht/genthin/gruner-transporter-unterwegs-polizei-warnt-vor-unseriosen-handwerkern-rund-um-jerichow-4367403",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/03/b199d4fb-f342-4e7a-b099-a6cb36b44a32.jpeg?rect=0%2C211%2C4000%2C2251&width=100",
+      "image_title": "Unseriöse Handwerksangebote sind kürzlich in Redekin unterbreitet worden. Die Familie reagierte vorbildlich.",
+      "topic": "Darauf ist zu achten"
+    },
+    {
+      "title": "Müde am Steuer? Autofahrer richtet in Halberstadt 15.000 Euro Schaden an",
+      "url": "https://www.volksstimme.de/blaulicht/halberstadt/mude-am-steuer-autofahrer-richtet-in-halberstadt-15-000-euro-schaden-an-4360489",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/21/9305da38-7b22-491e-9c7b-b6c7336937b8.jpeg?rect=0%2C205%2C4000%2C2249&width=100",
+      "image_title": "Bei diesem Einsatz hatten es die Beamten des Polizeireviers Harz in Halberstadt nicht weit.",
+      "topic": "Unfall im Harz"
+    },
+    {
+      "title": "92-jährige Fußgängerin in Halberstadt angefahren",
+      "url": "https://www.volksstimme.de/blaulicht/halberstadt/92-jahrige-fussgangerin-in-halberstadt-angefahren-4340983",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/18/d5a39ba0-7246-4a80-b66b-24719474d199.jpeg?rect=0%2C98%2C4000%2C2250&width=100",
+      "image_title": "Eine Seniorin in Halberstadt ist bei einem Unfall verletzt worden.",
+      "topic": "Unachtsamkeit im Verkehr"
+    },
+    {
+      "title": "Halberstadt: Zwei Radfahrer bei Kollisionen mit Autos verletzt",
+      "url": "https://www.volksstimme.de/blaulicht/halberstadt/halberstadt-zwei-radfahrer-bei-kollisionen-mit-autos-verletzt-4340887",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/18/4bb30d2c-4836-4ce5-a56b-d713bc95ee15.jpeg?rect=172%2C0%2C3652%2C2055&width=100",
+      "image_title": "In Halberstadt sind am Freitag Radfahrer bei zwei Unfällen verletzt worden.",
+      "topic": "Unfall im Harz"
+    },
+    {
+      "title": "Tödliches Unglück in Halberstadt: Warum übersah der Lkw-Fahrer das Moped?",
+      "url": "https://www.volksstimme.de/blaulicht/halberstadt/unfall-lkw-moped-4339406",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/15/267be83c-573f-4f0d-8c22-1a962e99aeab.jpeg?rect=0%2C501%2C2856%2C1606&width=100",
+      "image_title": "Lkw überrollt Moped: Ein tödlicher Unfall hat sich am Donnerstag an der B81-Kreuzung in Halberstadt ereignet.",
+      "topic": "Schwerer Unfall an B81-Kreuzung"
+    },
+    {
+      "title": "Zwei schwerverletzte Biker nach Stürzen im Harz",
+      "url": "https://www.volksstimme.de/blaulicht/halberstadt/zwei-schwerverletzte-biker-nach-sturzen-im-harz-4327109",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/26/1fc04cb6-a35b-4143-b83e-64735fd17fdf.jpeg?rect=0%2C134%2C1428%2C803&width=100",
+      "image_title": "Schwer verletzt wurde ein 16-jähriger Motorradfahrer bei diesem Zusammenstoß mit einem Postfahrzeug in Halberstadt.",
+      "topic": "Unfälle im Harz"
+    },
+    {
+      "title": "Räuberische Erpressung in Haldensleber Bank: Junger Mann bedroht Opfer",
+      "url": "https://www.volksstimme.de/blaulicht/haldensleben/rauberische-erpressung-in-haldensleber-bank-junger-mann-bedroht-opfer-4377376",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/20/1333231a-508e-4dc3-a34a-4b6baafbc5b3.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
+      "image_title": "Die Polizei hat eine Beschreibung des unbekannten Täters veröffentlicht.",
+      "topic": "Zeugen gesucht"
+    },
+    {
+      "title": "Um Schlüssel abzuholen: Mann fährt betrunken zur Polizeiwache",
+      "url": "https://www.volksstimme.de/blaulicht/haldensleben/um-schlussel-abzuholen-mann-fahrt-betrunken-zur-polizeiwache-4357357",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/16/b84b370c-946c-4c1e-9923-4e7cef91cf96.jpeg?rect=17%2C0%2C800%2C450&width=100",
+      "image_title": "Mit 1,1 Promille im Blut fuhr ein 49-Jähriger bei der Polizei in Haldensleben vor.",
+      "topic": "Mit 1,1 Promille zur Polizei"
+    },
+    {
+      "title": "Auf Rastplatz an der A2: Diebe stehlen tausende Beauty-Adventskalender aus Lkw",
+      "url": "https://www.volksstimme.de/blaulicht/haldensleben/auf-rastplatz-an-der-a2-diebe-stehlen-tausende-beauty-adventskalender-aus-lkw-4333537",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/05/86d5aa0b-54f3-42e3-a535-faac30cea44a.jpeg?rect=0%2C69%2C4000%2C2251&width=100",
+      "image_title": "Diebe haben die komplette Ladung eines Lkw gestohlen, der auf einem Rastplatz an der A2 stand.",
+      "topic": "Dreister Diebstahl an der Autobahn"
+    },
+    {
+      "title": "52.000 Euro Schaden: Kupferdiebe verwüsten ehemalige Produktionshalle in Haldensleben",
+      "url": "https://www.volksstimme.de/blaulicht/haldensleben/52-000-euro-schaden-kupferdiebe-verwusten-ehemalige-produktionshalle-in-haldensleben-4332143",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/02/7ad7e5d2-37b4-41c8-b729-03cbba60c686.jpeg?rect=0%2C100%2C1920%2C1080&width=100",
+      "image_title": "Die unbekannten Täter verschafften sich gewaltsam Zutritt zu der Produktionshalle.",
+      "topic": "Hoher Schaden angerichtet"
+    },
+    {
+      "title": "Alkoholisierter Besucher greift Sicherheitsmitarbeiter im Elbepark an",
+      "url": "https://www.volksstimme.de/blaulicht/haldensleben/alkoholisierter-besucher-greift-sicherheitsmitarbeiter-im-elbepark-an-4330090",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/01/736130ae-d997-4d13-89f4-e1ebdbbc474d.jpeg?rect=699%2C538%2C909%2C512&width=100",
+      "image_title": "Im Elbepark ist es zu einer Auseinandersetzung gekommen.",
+      "topic": "Polizeieinsatz in Einkaufszentrum"
+    },
+    {
+      "title": "600 Euro Geldstrafe nicht bezahlt: Mann muss in Magdeburg in Haft",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/600-euro-geldstrafe-nicht-bezahlt-mann-muss-in-magdeburg-in-haft-4380225",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/599bc0fb-0136-4bf5-a5f5-084040d6cefd.jpeg?rect=0%2C120%2C1280%2C720&width=100",
+      "image_title": "Emblem der Bundespolizei an einem Dienstfahrzeug in Magdeburg.",
+      "topic": "Bei Kontrolle aufgeflogen"
+    },
+    {
+      "title": "Wie aus einem Diebstahl in Magdeburg eine Serie von Anzeigen wurde",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/wie-aus-einem-diebstahl-in-magdeburg-eine-serie-von-anzeigen-wurde-4380223",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/db758627-655f-4d29-8f6a-fd37b08585ee.jpeg?rect=0%2C0%2C1280%2C720&width=100",
+      "image_title": "In Magdeburg sitzt eine Inspektion der Bundespolizei.",
+      "topic": "Einsatz der Bundespolizei"
+    },
+    {
+      "title": "Hyundai in Magdeburg gestohlen: Polizei sucht nach Zeugen",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/hyundai-in-magdeburg-gestohlen-polizei-sucht-nach-zeugen-4379659",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/7a2beafb-0093-4967-a1cb-b1725ce73b2c.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Die Magdeburger Polizei sucht nach Zeugen.",
+      "topic": "Autodiebstahl in Magdeburg"
+    },
+    {
+      "title": "Laserpointer auf Passanten in Magdeburg gerichtet: Polizei stoppt 18-Jährige",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/laserpointer-auf-passanten-in-magdeburg-gerichtet-polizei-stoppt-18-jahrige-4378975",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/1e61a1f8-03a1-439b-9607-0563ce4dde79.jpeg?rect=0%2C171%2C4000%2C2251&width=100",
+      "image_title": "In Magdeburg sind mehrere Menschen mit einem Laserpointer geblendet worden.",
+      "topic": "Strafverfahren eingeleitet"
+    },
+    {
+      "title": "Kurioser Raub in Magdeburg: Unbekannter bedroht Mann und fordert seinen Gürtel",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/kurioser-raub-in-magdeburg-unbekannter-bedroht-mann-und-fordert-seinen-gurtel-4378968",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/62b5703b-a802-43e9-be84-913c2ccb0f56.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Die Polizei ermittelt in Magdeburg wegen einer räuberischen Erpressung.",
+      "topic": "Polizei ermittelt"
+    },
+    {
+      "title": "Eigentliche Verkehrskontrolle in Hötensleben eskaliert: Eltern gehen auf Polizisten los",
+      "url": "https://www.volksstimme.de/blaulicht/oschersleben/verkehrskontrolle-hoetensleben-eskalation-angriff-polizei-4380170",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/03938846-2512-4e64-be07-3ceae78f7347.jpeg?rect=0%2C356%2C4000%2C2250&width=100",
+      "image_title": "Am ersten Weihnachtsfeiertag klicken die Handschellen bei einer Familie in Hötensleben. Dabei waren die Polizeibeamten aus einem anderen Grund im Einsatz.",
+      "topic": "Handschellen klicken an Weihnachten"
+    },
+    {
+      "title": "Unfall in Oschersleben: Müllfahrzeug reißt Telefonleitung und mehrere Masten um",
+      "url": "https://www.volksstimme.de/blaulicht/oschersleben/unfall-in-oschersleben-mullfahrzeug-reisst-telefonleitung-und-mehrere-masten-um-4359367",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/19/585f0639-7579-4780-a089-7ac0ae586d75.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Das Telefonkabel konnte durch die Einsatzkräfte sicher entfernt werden.",
+      "topic": "Feuerwehr im Einsatz"
+    },
+    {
+      "title": "18 Jahre ohne Führerschein am Steuer?",
+      "url": "https://www.volksstimme.de/blaulicht/oschersleben/18-jahre-ohne-fuhrerschein-am-steuer-4342671",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/21/2936c46b-4f34-45c4-bfd3-4435ee64a345.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Obwohl er schon seit Jahren keinen gültigen Führerschein besaß, soll ein Mann aus Osterweddingen regelmäßig mit seinem Auto gefahren sein.",
+      "topic": "Nach Zeugenhinweis"
+    },
+    {
+      "title": "Mit der Faust ins Gesicht geschlagen: Streit zwischen Familienvätern eskaliert",
+      "url": "https://www.volksstimme.de/blaulicht/oschersleben/mit-der-faust-ins-gesicht-geschlagen-streit-zwischen-familienvatern-eskaliert-4325900",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/24/d21a1d22-22b1-420a-b756-42f473eeb88d.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Einer der Männer soll seinem Kontrahenten mit der Faust ins Gesicht geschlagen haben.",
+      "topic": "Handfeste Auseinandersetzung nach Schulstreit"
+    },
+    {
+      "title": "Mit Haftbefehl gesucht: Bundespolizei nimmt Mann in Oschersleben fest",
+      "url": "https://www.volksstimme.de/blaulicht/oschersleben/mit-haftbefehl-gesucht-bundespolizei-nimmt-mann-in-oschersleben-fest-4324537",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/22/76156bc7-6ea4-4b18-98d6-e124f5c8eca4.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Die Bundespolizei nahm in Oschersleben einen Mann fest, der wegen einer nicht gezahlten Geldstrafe mit einem Haftbefehl gesucht wurde.",
+      "topic": "Nicht gezahlte Geldstrafe"
+    },
+    {
+      "title": "Täter scheitern an Zigarettenautomaten in Salzwedel",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/tater-scheitern-an-zigarettenautomaten-in-salzwedel-4380504",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/759bc239-12d2-48b2-96b0-cd18e4810423.jpeg?rect=0%2C208%2C4000%2C2250&width=100",
+      "image_title": "Beim Versuch, einen Zigarettenautomaten in Salzwedel aufzubrechen, verursachten Unbekannte einen Sachschaden im niedrigen vierstelligen Bereich.",
+      "topic": "Polizei sucht Zeugen"
+    },
+    {
+      "title": "Mann trinkt trotz Hausverbot Alkohol und greift Polizisten an",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/mann-trinkt-trotz-hausverbot-alkohol-und-greift-polizisten-an-4379203",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/ef66b218-ece7-476f-b669-cd5e37801a10.jpeg?rect=0%2C237%2C4000%2C2251&width=100",
+      "image_title": "Ein Mann betrat eine Supermarkt, obwohl er dort Hausverbot hatte. In der Spirituosenabteilung konsumierte er dann Alkohol.",
+      "topic": "Eskalation im Supermarkt"
+    },
+    {
+      "title": "Wohl kurz eingenickt: 19-Jähriger verursacht Unfall",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/wohl-kurz-eingenickt-19-jahriger-verursacht-unfall-4377368",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/20/b251e7a9-3bc6-4e8b-b129-56fa77783e36.jpeg?rect=0%2C199%2C4000%2C2249&width=100",
+      "image_title": "Symbolfoto: Anja Guse",
+      "topic": "Polizei ermittelt"
+    },
+    {
+      "title": "Unfall auf B 71 bei Sallenthin: Drei Menschen schwer verletzt",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/unfall-auf-b-71-bei-sallenthin-drei-menschen-schwer-verletzt-4373380",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/13/3e912c8a-d193-468f-b37e-b4e0c5602da6.jpeg?rect=0%2C65%2C569%2C320&width=100",
+      "image_title": "Bei dem Zusammenstoß zweier Geländewagen auf der Bundesstraße 71 entstand ein Sachschaden im unteren fünfstelligen Bereich.",
+      "topic": "Verkehrsunfall in der Altmark"
+    },
+    {
+      "title": "Schwerer Unfall auf der B71: Transporterfahrer eingeklemmt",
+      "url": "https://www.volksstimme.de/blaulicht/salzwedel/schwerer-unfall-auf-der-b71-transporterfahrer-eingeklemmt-4362736",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/25/a414c7f6-b187-4c44-b7f2-24bd49f77d2f.jpeg?rect=289%2C259%2C2466%2C1396&width=100",
+      "image_title": "Unfall B71 Baars Sallenthin Mahlsdorf Winterfeld",
+      "topic": "Rettungshubschrauber im Einsatz"
+    },
+    {
+      "title": "Calbenser fährt betrunken und ohne Fahrerlaubnis zum Ladendiebstahl",
+      "url": "https://www.volksstimme.de/blaulicht/schoenebeck/calbenser-fahrt-betrunken-und-ohne-fahrerlaubnis-zum-ladendiebstahl-4341053",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/18/a9867539-a142-43e5-8ad3-72938a4f5b43.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Betrunken und ohne Fahrerlaubnis zum Ladendiebstahl: Das passierte am Freitag in Calbe.",
+      "topic": "Polizei meldet"
+    },
+    {
+      "title": "Zweimal Alarm in Schönebeck: Feuerwehren löschen Wald- und Kellerbrand",
+      "url": "https://www.volksstimme.de/blaulicht/schoenebeck/zweimal-alarm-in-schonebeck-feuerwehren-loschen-wald-und-kellerbrand-4316545",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/09/4b367b82-f521-459a-a04f-d2d5e7bd7b74.jpeg?rect=0%2C0%2C809%2C455&width=100",
+      "image_title": "Die Feuerwehren von Schönebeck waren am Dienstag zu zwei Einsätzen ausgerückt.",
+      "topic": "Feuerwehr stark gefordert"
+    },
+    {
+      "title": "Suche nach vermisstem Mädchen im Salzlandkreis eingestellt",
+      "url": "https://www.volksstimme.de/blaulicht/schoenebeck/suche-nach-vermisstem-maedchen-im-salzlandkreis-eingestellt-4314641",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/06/30c63990-0c77-48d4-a0b8-32d3d664990d.jpeg?rect=0%2C183%2C3514%2C1977&width=100",
+      "image_title": "Die Polizei des Salzlandkreises suchte im Raum Schönebeck nach einer 15-Jährigen.",
+      "topic": "Fahndung aufgehoben"
+    },
+    {
+      "title": "Schönebeck: Strohballen auf Freifläche am Bierer Berg brennen lichterloh",
+      "url": "https://www.volksstimme.de/blaulicht/schoenebeck/schonebeck-strohballen-auf-freiflache-am-bierer-berg-brennen-lichterloh-4301089",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/08/13/e763d407-9255-4f55-9965-970b2e328c45.jpeg?rect=76%2C216%2C3768%2C2121&width=100",
+      "image_title": "Auf Freifläche in der Nähe vom Bierer Berg brannte die dortige Ernte.",
+      "topic": "Brand auf Acker"
+    },
+    {
+      "title": "Feldbrand in Schönebeck: Flammen greifen auf Gebäude über",
+      "url": "https://www.volksstimme.de/blaulicht/schoenebeck/feldbrand-in-schonebeck-flammen-greifen-auf-gebaude-uber-4298937",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/08/09/9f3bc552-9173-410d-805f-80a1bdd0efc4.jpeg?rect=0%2C106%2C4000%2C2249&width=100",
+      "image_title": "Die Feuerwehr war mit mehreren Fahrzeugen im Einsatz. Hinter dem Vereinsgelände der WSG 10 brannte ein Feld, die Flammen griffen auch auf ein Gebäude über.",
+      "topic": "Blaulicht"
+    },
+    {
+      "title": "Durchsuchung in Staßfurt, Hecklingen und Magdeburg: Über 150 Einsatzkräfte stellen Drogen und Waffen sicher",
+      "url": "https://www.volksstimme.de/blaulicht/stassfurt/durchsuchung-in-stassfurt-hecklingen-und-magdeburg-uber-150-einsatzkrafte-stellen-drogen-und-waffen-sicher-4285705",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/07/15/d726b44a-bcd8-44df-b1ee-52cec4c0fb8b.jpeg?rect=44%2C0%2C3037%2C1709&width=100",
+      "image_title": "Zu den Funden bei der Durchsuchungsaktion in Staßfurt, Hecklingen und Magdeburg zählen unter anderem 133 Cannabispflanzen.",
+      "topic": "Gebäude, Grundstücke und Fahrzeuge im Visier"
+    },
+    {
+      "title": "Auf Wohnhaus geschossen: Mann mit Waffe sorgt für SEK-Einsatz im Staßfurter Ortsteil Löderburg",
+      "url": "https://www.volksstimme.de/blaulicht/stassfurt/sek-waffe-schiessen-polizei-loederburg-4277055",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/06/30/e802fa81-7a83-4535-b55c-d6c454f45200.jpeg?rect=0%2C213%2C4000%2C2250&width=100",
+      "image_title": "Das SEK war in Löderburg wegen eines Mannes mit Waffe im Einsatz.",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "Tödlicher Unfall bei Güsten: Auto überschlägt sich bei A36",
+      "url": "https://www.volksstimme.de/blaulicht/stassfurt/todlicher-unfall-bei-gusten-auto-uberschlagt-sich-bei-a36-4271555",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/06/21/e6af299c-66cb-4954-9670-53f5a1b8e9c1.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Bei einem schweren Unfall auf der A 36 bei Güsten ist eine 68-jährige Mitfahrerin ums Leben gekommen. Vier weitere Menschen wurden verletzt.",
+      "topic": "Blaulicht im Salzlandkreis"
+    },
+    {
+      "title": "Unfall am Kaufland-Parkplatz: Mann fährt gegen Reklametafel und wird schwer verletzt",
+      "url": "https://www.volksstimme.de/blaulicht/stassfurt/unfall-am-kaufland-parkplatz-mann-fahrt-gegen-reklametafel-und-wird-schwer-verletzt-4251442",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/05/17/a961325d-40ec-4816-a030-8be96adef7f8.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Bei einem Verkehrsunfall am Staßfurter Kaufland in Richtung Hecklingen wurde ein 53-Jähriger schwer verletzt.",
+      "topic": "Verkehrsunfall"
+    },
+    {
+      "title": "Alarm in der Nacht: Feuerwehren löschen Brand in Groß Börnecke",
+      "url": "https://www.volksstimme.de/blaulicht/stassfurt/alarm-in-der-nacht-feuerwehren-loschen-brand-in-gross-bornecke-4231447",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/04/13/cb9581ec-8e5c-405e-a194-7ad6e360559e.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Feuerwehren löschen den Dachstuhlbrand in Groß Börnicke.",
+      "topic": "War es Brandstiftung?"
+    },
+    {
+      "title": "Brand in CJD Tagesgruppe \"Sonnenkinder\" in Stendal",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/brand-in-cjd-tagesgruppe-sonnenkinder-in-stendal-4376891",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/19/5554a43a-4928-4080-b8a1-3a40b885ad63.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "In einem Raum der CJD Tagesgruppe \"Sonnenkinder\" brach am Freitagabend, 18. Dezember 2026 ein Brand aus.",
+      "topic": "Hilfe für Kinder und Familien"
+    },
+    {
+      "title": "Brand in Stendal: 60 Menschen müssen Wohnungen verlassen",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/brand-in-stendal-60-menschen-mussen-wohnungen-verlassen-4373748",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/14/39c64bf6-dbd0-428d-a200-f17efc58fa78.jpeg?rect=336%2C366%2C1712%2C963&width=100",
+      "image_title": "Aufgrund eines Brandes mussten rund 60 Menschen das Gebäude in der Max-Liebermann-Straße in Stendal verlassen.",
+      "topic": "Einsatz in der Nacht"
+    },
+    {
+      "title": "Stendalerin verliert ihr Zuhause: Wohnung brennt komplett aus",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/stendalerin-verliert-ihr-zuhause-wohnung-brennt-komplett-aus-4368536",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/05/613b43af-d825-4772-9467-c948039913a7.jpeg?rect=0%2C610%2C900%2C506&width=100",
+      "image_title": "Eine Wohnung in einem Mehrfamilienhaus in der Scharnhorststraße in Stendal ist am Abend des 4. Dezember 2026 komplett ausgebrannt.",
+      "topic": "Brand in der Scharnhorststraße"
+    },
+    {
+      "title": "Zugbegleiterin in der S-Bahn nach Stendal angegriffen und verletzt",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/zugbegleiterin-in-der-s-bahn-nach-stendal-angegriffen-und-verletzt-4368235",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/04/3eb73788-6764-4e83-a74a-f85d79a11c74.jpeg?rect=0%2C159%2C4000%2C2249&width=100",
+      "image_title": "Nach dem Angriff auf eine Zugbegleiterin wurde die Bundespolizei in Stendal alarmiert.",
+      "topic": "Ermittlung wegen sexueller Belästigung und Körperverletzung"
+    },
+    {
+      "title": "Drohanrufe sorgen für Polizeieinsatz an Berufsschule in Stendal",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/drohanrufe-sorgen-fur-polizeieinsatz-an-berufsschule-in-stendal-4367863",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/04/c5b5888f-4c07-446f-8063-e17e79f33f85.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Die Polizei in Stendal musste wegen Drohanrufen und Drohmails am Freitag, 4. Dezember, zum Berufsschulzentrum in Stendal ausrücken.",
+      "topic": "Geringe Gefahr"
+    },
+    {
+      "title": "Brand durch Pyrotechnik: Mobile Toilette in Wernigerode beschädigt",
+      "url": "https://www.volksstimme.de/blaulicht/wernigerode/brand-durch-pyrotechnik-mobile-toilette-in-wernigerode-beschadigt-4364973",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/29/c3a32a3d-8049-4e3e-9737-450a3dea531c.jpeg?rect=0%2C144%2C2000%2C1125&width=100",
+      "image_title": "Die Feuerwehr Wernigerode rückte am 28. November zu einem Einsatz aus. Grund war ein Brand in einer mobilen Toilette.",
+      "topic": "Schaden im dreistelligen Bereich"
+    },
+    {
+      "title": "Spektakulärer Überschlag in Wernigerode: 21-Jährige landet mit Golf auf dem Dach",
+      "url": "https://www.volksstimme.de/blaulicht/wernigerode/spektakularer-uberschlag-in-wernigerode-21-jahrige-landet-mit-golf-auf-dem-dach-4360492",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/21/bff3e554-f398-471c-b1fb-7d8a7838ff3a.jpeg?rect=0%2C76%2C997%2C561&width=100",
+      "image_title": "Ein unerwartetes Bild: In Wernigerodes Friedrichstraße hat sich am Samstag ein Auto mitten in der Stadt bei einem Unfall überschlagen und liegt auf dem Dach.",
+      "topic": "Kurioser Unfall im Harz"
+    },
+    {
+      "title": "Überholmanöver im Harz endet tödlich: Motorradfahrer stirbt auf B242",
+      "url": "https://www.volksstimme.de/blaulicht/wernigerode/uberholmanover-im-harz-endet-todlich-motorradfahrer-stirbt-auf-b242-4328006",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/28/628639ad-ba28-4af5-9419-677ea176793f.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Für einen Motorradfahrer kam nach einem Unfall auf der Bundesstraße 242 jede Hilfe zu spät.",
+      "topic": "Schwerer Unfall bei Hasselfelde"
+    },
+    {
+      "title": "Kokain am Steuer: Motorradfahrer stirbt nach Unfall mit Transporter",
+      "url": "https://www.volksstimme.de/blaulicht/wernigerode/unfall-tot-l85-harz-stapelburg-ilsenburg-motorrad-4273105",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/06/24/72e35ff7-98bb-45d6-938b-a8ae67c805a3.jpeg?rect=74%2C340%2C2667%2C1500&width=100",
+      "image_title": "Ein Motorradfahrer ist bei einem Unfall im Harz gestorben.",
+      "topic": "Crash im Harz"
+    },
+    {
+      "title": "Schwerer Motorradunfall auf der B81 bei Hasselfelde – 33-Jähriger stürzt in Kurve",
+      "url": "https://www.volksstimme.de/blaulicht/wernigerode/unfall-b81-motorrad-hasselfelde-harz-4270448",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/06/19/fae30f83-b1df-466f-84c0-c0209c5b9873.jpeg?rect=0%2C343%2C4000%2C2250&width=100",
+      "image_title": "Bei Hasselfelde ist ein Motorradfahrer in einer Kurve gestürzt und schwer verletzt worden.",
+      "topic": "Kontrolle verloren"
+    },
+    {
+      "title": "Brand bei Spedition, Einsatzkräfte nachgefordert: Mehrere Lkw stehen vor Weihnachten in Flammen",
+      "url": "https://www.volksstimme.de/blaulicht/wolmirstedt/brand-spedition-einsatzkraefte-nachgefordert-mehrere-lkw-stehen-weihnachten-flammen-4379134",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/3699e8ca-d71d-48d0-889c-d1d370925beb.jpeg?rect=0%2C462%2C1200%2C675&width=100",
+      "image_title": "Am Morgen des 23. Dezember ist in Groß Ammensleben ein Kühllaster in Flammen aufgegangen. Das Feuer sprang auf zwei Sattelauflieger über.",
+      "topic": "Feuerwehreinsatz in Groß Ammensleben"
+    },
+    {
+      "title": "Mit Steinwurf gedroht: Aggressiver Fahrgast legt Bahnverkehr lahm",
+      "url": "https://www.volksstimme.de/blaulicht/wolmirstedt/mit-steinwurf-gedroht-aggressiver-fahrgast-legt-bahnverkehr-lahm-4337715",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/10/12/d44ffce8-0df9-4b50-8967-d55b64f1cfc4.jpeg?rect=0%2C159%2C4000%2C2249&width=100",
+      "image_title": "Wegen des aggressiven Verhaltens eines 19-Jährigen musste die Bundespolizei am Bahnhof von Groß Ammensleben eingreifen.",
+      "topic": "222 Minuten Verspätung"
+    },
+    {
+      "title": "Politisch motivierte Tat? LKA steht nach abgefackelten Bundeswehr-Lkw vor einem Rätsel",
+      "url": "https://www.volksstimme.de/blaulicht/wolmirstedt/politisch-motivierte-tat-lka-steht-nach-abgefackelten-bundeswehr-lkw-vor-einem-ratsel-4328122",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/28/f4b55f34-93aa-4283-8a8f-bf6c903b803f.jpeg?rect=0%2C135%2C1440%2C810&width=100",
+      "image_title": "Die Feuerwehren aus Barleben und Ebendorf hatten die drei brennenden Bundeswehrfahrzeuge auf dem MAN-Gelände schnell gelöscht. Doch nun steht fest: Der Brand der Lkw war kein Unfall.",
+      "topic": "Spekulation um einen Anschlag"
+    },
+    {
+      "title": "Mann beschmiert Statue auf der Schlossdomäne",
+      "url": "https://www.volksstimme.de/blaulicht/wolmirstedt/mann-beschmiert-statue-auf-der-schlossdomane-4325288",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/23/7cee25d6-a349-4b22-aea3-7b451ab5528b.jpeg?rect=0%2C128%2C4000%2C2250&width=100",
+      "image_title": "Auf der Schlossdomäne in Wolmirstedt wurde eine Statue beschmiert.",
+      "topic": "Polizeieinsatz in Wolmirstedt"
+    },
+    {
+      "title": "Mit 2,34 Promille unterwegs: Polizei stoppt betrunkenen Lkw-Fahrer auf der B71",
+      "url": "https://www.volksstimme.de/blaulicht/wolmirstedt/mit-2-34-promille-unterwegs-polizei-stoppt-betrunkenen-lkw-fahrer-auf-der-b71-4324647",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/09/22/d3735960-9f85-4b76-958d-a79cdc7dc9c9.jpeg?rect=17%2C0%2C800%2C450&width=100",
+      "image_title": "Bei der Kontrolle hatte der Lkw-Fahrer offenbar Schwierigkeiten, aus seinem Fahrzeug auszusteigen.",
+      "topic": "Trunkenheit im Verkehr"
+    },
+    {
+      "title": "Unsichere Fahrt auf der B 184: Was ein Autofahrer bei einer Polizeikontrolle in Zerbst gesteht",
+      "url": "https://www.volksstimme.de/blaulicht/zerbst/unsichere-fahrt-auf-der-b-184-was-ein-autofahrer-bei-einer-polizeikontrolle-in-zerbst-gesteht-4377581",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/21/4d10ede6-d46c-4ab5-a297-079a58a61755.jpeg?rect=0%2C208%2C4000%2C2250&width=100",
+      "image_title": "Die Polizei kontrollierte in Zerbst einen Autofahrer mit dem Ergebnis, dass auf diesen nun mehrere Ermittlungsverfahren zukommen.",
+      "topic": "Blaulicht"
+    },
+    {
+      "title": "Polizeieinsatz an Schule in Zerbst: Mann sorgt für bedrohliche Szenen",
+      "url": "https://www.volksstimme.de/blaulicht/zerbst/polizeieinsatz-an-schule-in-zerbst-mann-sorgt-fur-bedrohliche-szenen-4375063",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/16/81a56953-f252-41dd-b9be-5294d526f293.jpeg?rect=0%2C202%2C4000%2C2249&width=100",
+      "image_title": "Die Polizei wurde in Zerbst gerufen, weil ein Mann Jugendliche bedrohte.",
+      "topic": "Aufregung auf Schulhof"
+    },
+    {
+      "title": "Polizei will Audi kontrollieren: Dann drückt der Fahrer bei Zerbst aufs Gas",
+      "url": "https://www.volksstimme.de/blaulicht/zerbst/audi-polizei-verfolgungsjagd-b187a-steutz-bias-4369619",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/07/58dc125f-ef95-49f8-a372-55a40667afd2.jpeg?rect=0%2C51%2C4000%2C2250&width=100",
+      "image_title": "Mit eingeschaltetem Blaulicht und Sondersignal verfolgte die Polizei nahe Zerbst einen Audi-Fahrer.",
+      "topic": "Blaulicht"
+    },
+    {
+      "title": "Suche nach einem Auto: 22-Jähriger Zerbster gerät an Betrüger",
+      "url": "https://www.volksstimme.de/blaulicht/zerbst/suche-nach-einem-auto-22-jahriger-zerbster-gerat-an-betruger-4358669",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/18/0c3c1090-2e93-4fa2-8e58-4925ca229e9f.jpeg?rect=1%2C0%2C997%2C561&width=100",
+      "image_title": "Streifenwagen der Polizei",
+      "topic": "Online-Betrug"
+    },
+    {
+      "title": "Polizei sucht nach Zeugen: Junger Mann raubt Seniorin in Zerbst die Handtasche",
+      "url": "https://www.volksstimme.de/blaulicht/zerbst/polizei-sucht-nach-zeugen-junger-mann-raubt-seniorin-in-zerbst-die-handtasche-4358057",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/11/18/aab0148c-7331-42e4-ae00-126dfc3d3cf7.jpeg?rect=1%2C0%2C997%2C561&width=100",
+      "image_title": "Streifenwagen der Polizei,",
+      "topic": "84-Jährige Frau verletzt"
+    }
+  ]
+}

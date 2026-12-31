@@ -1,0 +1,606 @@
+{
+  "timestamp": "2026-12-31T11:59:00+00:00",
+  "url": "https://www.welt.de/kultur/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.welt.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://jnt.welt.de/6pzfc2.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.D54FEDce.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Auf diese Jubilare freuen wir uns 2027",
+      "teaser": "Hesse, Grass und Walser, aber auch Kleist und Beethoven, Elvis und Johanna Spyri, die Erfinderin von „Heidi“. Welche runden Geburts- oder Todestage 2027 Anlass geben, Klassiker der Hoch- und Populärkultur neu zu entdecken.",
+      "url": "https://www.welt.de/kultur/literarischewelt/",
+      "image_url": "https://images.welt.de/6b1d57898324fcf23b741b9d/2549b386668e069d2b69b14596fce227-master/ci23x11-w200/dwosb-ku-jubilaeen-pd-jpg",
+      "image_title": "Walser, Grass, Lindgren, Beethoven, Presley, Hesse, Kleist",
+      "topic": "Dichter, Denker, Musiker",
+      "author": "Marc Reichwein"
+    },
+    {
+      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
+      "teaser": "Die negative Seite des Schweigens ist ein entscheidender Faktor bei vielen Trennungen, sagt der Psychologe Reinhard Haller. Er hat einen Tipp, wie man auf alltägliches Ghosting reagieren sollte.",
+      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
+      "image_url": "https://images.welt.de/69807d4afa531953d5218e94/1c94b74bdad2ff5e68fd44ccbc12f668-master/ci23x11-w200/gettyimages-159955152-jpg",
+      "image_title": "Serious brunette woman and man on the beach",
+      "topic": "Kommunikation",
+      "author": "Marie-Luise Goldmann"
+    },
+    {
+      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
+      "teaser": "Silvester ist der höchste Feiertag der Low-Trust-Society: Kein Wunder, dass die verängstigte Beuteklasse nach Verboten für feierfreudige Regelbrecher und neue Sitten ruft.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
+      "image_url": "https://images.welt.de/6b353ad8fe4745e33048ffb2/520bd2aadb37fc8989444eae55e0ea36/ci23x11-w200/dwosb-don-alphonso-bol201226-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester mit Polenböller",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "Leben wir in einer Computersimulation?",
+      "teaser": "Ob uns eine mächtige Intelligenz unsere Existenz bloß vorgaukeln könnte, ist eine dumme Frage – bis die „Königliche Astronomin von Schottland“ sie stellt. Catherine Heymans ist Spezialistin für Dunkle Materie. Und ihre Antworten sind verblüffend.",
+      "url": "https://www.welt.de/kultur/plus6b25318a34f03482bf1dac1d/leben-wir-in-einer-computersimulation-dumme-frage-bis-die-koenigliche-astronomin-von-schottland-sie-stellt.html",
+      "image_url": "https://images.welt.de/6b25318a34f03482bf1dac1d/738752f0153effc85b38259481827c3e-master/ci23x11-w200/428974771-jpg",
+      "image_title": "Keanu Reeves Characters: Neo Film: The Matrix (USA/AUS 1999) Director: The Wachowski Brothers 31 March 1999 Date: 31 March 1999 Copyright (c) Mary Evans Picture Library 2020. Credit: Mary Evans/AF Archive/Warner Bros.",
+      "topic": "Bostrom-Problem",
+      "author": "Norbert Zähringer"
+    },
+    {
+      "title": "Ihr könnt euch gehackt legen mit eurem Umami",
+      "teaser": "Geschmack ist etwas Wunderbares: Heimat, Wärme, Menschlichkeit. Reden über Geschmack hingegen ist furchtbar. Mit jedem Jahr wächst die Liste von Gourmetbegriffen, die man verbieten müsste. Ganz oben steht immer derselbe.",
+      "url": "https://www.welt.de/kultur/plus6b2a422766f4895ef19b866d/ihr-koennt-euch-gehackt-legen-mit-eurem-umami.html",
+      "image_url": "https://images.welt.de/6b2a422766f4895ef19b866d/0bb179b52436d1d8b767c5c6099acbe0-master/ci23x11-w200/dpa-com-261212-935-1803334-jpg",
+      "image_title": "Geschmackskrönung: Steckrübeneintopf",
+      "topic": "Getue ums Essen",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "WELT TV mit stärkstem Marktanteil der Sendergeschichte",
+      "teaser": "Danke an unsere treuen Zuschauer! WELT TV feiert im Jahr 2026 den stärksten Marktanteil der Sendergeschichte. Auch auf YouTube erreicht der Nachrichtensender Rekordwerte.",
+      "url": "https://www.welt.de/kultur/medien/",
+      "image_url": "https://images.welt.de/6b3542555a25007e0a371d68/5b286dfb903608c006c8719f1b6ac2e6/ci23x11-w200/newsletter-welt-n24doku-jpg",
+      "image_title": "Logo WELT Nachrichtensender / Weiterer Text über ots und www.presseportal.de/nr/59680 / Die Verwendung dieses Bildes für redaktionelle Zwecke ist unter Beachtung aller mitgeteilten Nutzungsbedingungen zulässig und dann auch honorarfrei. Veröffentlichung ausschließlich mit Bildrechte-Hinweis.",
+      "topic": "Jahresbilanz"
+    },
+    {
+      "title": "Als das Lottospielen Lessing keine Sofortrente bescherte – ihn aber von seiner Angst befreite",
+      "teaser": "Vergesst die spanische Weihnachtslotterie! Ein aufgeklärter deutscher Dichter spielte vor jeder größeren Anschaffung Lotto. Kurz vor seinem Tod diktierte er seine persönliche Schicksalszahl.",
+      "url": "https://www.welt.de/kultur/literarischewelt/",
+      "image_url": "https://images.welt.de/6b1132aa13f5a0b3ce01214d/f03a685234953a775aa1f9bfcb493b3a-master/ci23x11-w200/gettyimages-1265655036-jpg",
+      "image_title": "Gotthold Ephraim Lessing, 22 January 1729 – 15 February 1781, was a German writer, philosopher, dramatist, publicist and art critic, and one of the most outstanding representatives of the Enlightenment era, / Gotthold Ephraim Lessing, 22. Januar 1729 - 15. Februar 1781, war ein deutscher Schriftsteller, Philosoph, Dramatiker, Publizist und Kunstkritiker und einer der herausragendsten Vertreter der Aufklärung, Historisch, digital improved reproduction of an original from the 19th century / digitale Reproduktion einer Originalvorlage aus dem 19. Jahrhundert. (Photo by: Bildagentur-online/Universal Images Group via Getty Images)",
+      "topic": "Actionszenen der Weltliteratur",
+      "author": "Marc Reichwein"
+    },
+    {
+      "title": "Warum dieser Philosoph heute so wichtig werden könnte wie Sigmund Freud im 20. Jahrhundert",
+      "teaser": "Der Philosoph René Girard ist heute so wichtig, wie es Freud zu Beginn des 20. Jahrhunderts war. Für ihn hält ausgerechnet das Christentum Antworten auf die Fragen der Gegenwart bereit. Rechte lesen ihn schon. Warum das auch Linke dringend tun sollten.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b33a3a8a11b8fcd3184d85d/rene-girard-fuer-ihn-sind-abtreibung-und-sterbehilfe-nahe-bei-heidnischen-menschenopfern.html",
+      "image_url": "https://images.welt.de/6b33a3a8a11b8fcd3184d85d/04fff463e24f8e161b395e1b6ee91b2f-master/ci23x11-w200/dpapicture-2-498736940-jbh-jpg",
+      "image_title": "René Girard (1923-2015)",
+      "topic": "René Girard",
+      "author": "Jakob Hayner"
+    },
+    {
+      "title": "„Du musst das Leben nicht verstehen, dann wird es werden wie ein Fest“",
+      "teaser": "Vor genau 100 Jahren starb Rainer Maria Rilke. Pünktlich zum Todestag ist ein Buchporträt über ihn erschienen, das sich aufs Wesentliche konzentriert. Sein Paris-Erlebnis, sein Leben als „Luxusbettler“ und seine Überwindung der Angst.",
+      "url": "https://www.welt.de/kultur/literarischewelt/",
+      "image_url": "https://images.welt.de/6b113134406e8c051a3be502/6bbca86d0108c1cb83916bb0f16540a7-master/ci23x11-w200/dpapicture-2-564058373-jbh-jpg",
+      "image_title": "Rainer Maria Rilke (1875–1926)",
+      "topic": "Rainer Maria Rilke",
+      "author": "Tilman Krause"
+    },
+    {
+      "title": "Die auffällige Stille um Habermas und Kluge",
+      "teaser": "Sie waren die letzten beiden Großintellektuellen. Doch schon jetzt ist es verdächtig ruhig geworden um Jürgen Habermas und Alexander Kluge. Warum sie so schnell aus der Zeit fallen – und bei welchen deutschen Denkern es anders ist.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b2a1f0e369371d2290f150b/deutscher-geist-die-auffaellige-stille-um-habermas-und-kluge.html",
+      "image_url": "https://images.welt.de/6b2a1f0e369371d2290f150b/5cc9686217f0a2c7ce7de32cc149f202/ci23x11-w200/dwosb-habermas-kluge-aw-jpg",
+      "image_title": "Collage",
+      "topic": "Deutscher Geist",
+      "author": "Thomas Schmid"
+    },
+    {
+      "title": "„Lauter Kriegsfilme. Ein sehr guter dabei, über ein Schiff voller Flüchtlinge“",
+      "teaser": "Ich war 13, als ich George Orwells „1984“ in die Finger bekam. Dieses Jahr habe ich die Geschichte zum dritten Mal gelesen. Leider kommt sie mir immer näher.",
+      "url": "https://www.welt.de/kultur/plus6b1275daddca4313c1252a1c/doppeldenk-2026-lauter-kriegsfilme-ein-sehr-guter-dabei-ueber-ein-schiff-voller-fluechtlinge.html",
+      "image_url": "https://images.welt.de/6b1275daddca4313c1252a1c/34d52856d67abc5a134fc8f2b53f45ff-master/ci23x11-w200/93651386-jpg",
+      "image_title": "Hasswoche im „Miniwahr“? John Hurt in „1984“ von 1984",
+      "topic": "„Doppeldenk“ 2026",
+      "author": "Norbert Zähringer"
+    },
+    {
+      "title": "„Gut zwölf Millionen Flüchtlinge teilten sein Schicksal“",
+      "teaser": "Böhmische, schlesische oder ostpreußische Deutsche sterben aus. Doch in der Erinnerung der Enkelgeneration leben sie fort. Jetzt hat der Historiker Philipp Ther das Fluchttagebuch seiner Großeltern ausgewertet.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b23b2072864999b0c269fa1/deutsche-vertriebene-gut-zwoelf-millionen-fluechtlinge-teilten-sein-schicksal.html",
+      "image_url": "https://images.welt.de/6b23b2072864999b0c269fa1/a6eb1fd845ef3eb7582eebab63684851/ci23x11-w200/won-43324-01-004-ther-abb008-jpg",
+      "image_title": "WON __ Aus dem Buch: Philipp Ther: „Der Schatz“",
+      "topic": "Deutsche Vertriebene",
+      "author": "Marc Reichwein"
+    },
+    {
+      "title": "„Zum Sterben ist es hier jedenfalls besser als in dem Shithole, in dem du wohnst“",
+      "teaser": "Eine Alki-Mutter und ihr Sohn bereisen die Schweiz – und entdecken die Geldmacken der Familie: Frauke Finsterwalder hat den Roman „Eurotrash“ ihres Mannes Christian Kracht kongenial verfilmt. Für Fans gibt's Cameo-Auftritte.",
+      "url": "https://www.welt.de/kultur/kino/",
+      "image_url": "https://images.welt.de/6b2a454e9418357c2b2fc758/85b1db5d5aae11b9d5e92f6b1eb1c5c7-master/ci23x11-w200/eurotrash-helene-philipp-i-c-salvatorevinci-walkerwormfilm-jpg",
+      "image_title": "Bergluft Barbara Sukowa und Alexander Fehling",
+      "topic": "Romanverfilmung „Eurotrash“",
+      "author": "Marc Reichwein"
+    },
+    {
+      "title": "Zum Christfest gibt es Bio-Brötchen",
+      "teaser": "Tod eines Teigmeisters: Der Kölner Weihnachts-„Tatort“ kommt diesmal ganz ohne Christbaumkugeln und Kerzenschein aus. „Die guten Leute“ erzählt vom Untergang einer Bäcker-Familie.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b16ee6eafc00a40414b9380/cfeabb27e3d3546c9a67ac77aa7adb05-master/ci23x11-w200/7-tatort-die-guten-leute-jpg",
+      "image_title": "Biobäcker Bernd Emmrich (Ronald Kukulies), und Adoptivsohn Joey (Filip Schnack)",
+      "topic": "So wird der Kölner „Tatort“",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "So zärtlich liebt man in Singapur",
+      "teaser": "Wie soll man mit der neuen Stiefmutter und der schwangeren Freundin friedlich unter einem Dach leben? Der Regisseur Anthony Chen erzählt vom Leben einer unwahrscheinlichen Familie – und porträtiert eine schwierige Stadt.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b293237f553008fdbbe0582/0d84563e3fff7704dbadb366860a6675-master/ci23x11-w200/gross-we-are-all-strangers-feuerwerk-jpeg",
+      "image_title": "Sozialbau mit Aussicht: Szene aus „We are all Strangers“",
+      "topic": "„We Are All Strangers“",
+      "author": "Lena Karger"
+    },
+    {
+      "title": "Der metrosexuelle Alphamann als Millennial",
+      "teaser": "In der sechsten und letzten Staffel der Erfolgsserie stöckelt Emily Cooper in Paris erneut von einem dreitagebärtigen Verführer zum nächsten. Fragt sich, was Emmanuel Macron daran findet.",
+      "url": "https://www.welt.de/kultur/article6b2a4a75b3d7a2398e63f95b/finalw-staffel-von-emily-in-paris-der-metrosexuelle-alphamann-als-millennial.html",
+      "image_url": "https://images.welt.de/6b2a4a75b3d7a2398e63f95b/8d38807e055b09341711b8cf1b878e5c-master/ci23x11-w200/614992240-jpg",
+      "image_title": "Diese undatierte Aufnahme zeigt die Schauspielerin Lily Collins in der sechsten Staffel der Serie \"Emily in Paris\". Die Netflix-Hitserie kehrt zur Weihnachtszeit mit einer finalen Staffel zurück. +++ dpa-Bildfunk +++",
+      "topic": "„Emily in Paris“ macht Schluss",
+      "author": "Mara Delius"
+    },
+    {
+      "title": "Hakenkreuzbrezeln fürs Bonzenbankett – darf man über die „Reichskristallnacht“ lachen?",
+      "teaser": "In seiner Zeitgeschichtsgroteske „Kochschule Schwarz“ über einen Anwalt, der Juden zur Flucht vor den Nazis verhalf, will Dani Levy aus der Betroffenheitsfalle der Aufarbeitungsdramen entkommen. Geht das?",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b2a47919418357c2b2fc7b0/e4ec6df5ed7d4423b25e404432d6fcb0/ci23x11-w200/259d4384-016f-4002-80c9-5e27f76849d9-srgb",
+      "image_title": "Florian David Fitz und Sunnyi Melles in „Kochschule Schwarz“",
+      "topic": "„Kochschule Schwarz“",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "Diese 16 Ausstellungen sind 2027 eine Reise wert",
+      "teaser": "Das erste Halbjahr 2027 bringt spektakuläre Wiederentdeckungen, große Jubiläen und überraschende Perspektiven auf die Kunstgeschichte. Unser Wegweiser zu den wichtigsten Ausstellungen in Deutschland, Österreich und der Schweiz.",
+      "url": "https://www.welt.de/kultur/plus6b1a9ba272a0119dd88e6b60/kunst-diese-16-ausstellungen-sind-2027-eine-reise-wert.html",
+      "image_url": "https://images.welt.de/6b1a9ba272a0119dd88e6b60/9da95ca97121f0442cc9d07393670890/ci23x11-w200/st-presse-meister-des-frankfurter-paradiesgaertlein-um-1410-20-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Kahlo, Rubens, Böcklin & Co.",
+      "author": "Marcus Woeller"
+    },
+    {
+      "title": "Der Mann, der die düsterste Zukunft in Rosa malte",
+      "teaser": "Er war ein Exzentriker des Osloer Nachtlebens und schuf düstere Visionen einer vollkommen durchorganisierten Welt. Der Künstler Hariton Pushwagner ist in Norwegen ein Volksheld, international aber kaum bekannt. Eine Entdeckung.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b2b89bc5a25007e0a368a3e/b178d1bf514f65b009d2cdf479d520e5-master/ci23x11-w200/gettyimages-598102308-jpg",
+      "image_title": "Kultfigur in Norwegen: Hariton Pushwagner im Jahr 2016",
+      "topic": "Wer war Hariton Pushwagner?",
+      "author": "Boris Pofalla"
+    },
+    {
+      "title": "„Kann das Leben groß genug werden, um dem gerecht zu werden, was ich in mir spüre?“",
+      "teaser": "Der New Yorker Maler Lorenzo Amos ist 24. Er verehrt die alten Meister und will besser werden als Gerhard Richter. Beim Treffen erzählt der Rebell von heftigen Gefühlen zu Tizian.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b2b9f42a11b8fcd31846bb8/0a00842b482023ae8fbc273ae7711270-master/ci23x11-w200/lorenzo-amos-photo-lara-somoroff-courtesy-of-gratin-jpg",
+      "image_title": "Lorenzo Amos",
+      "topic": "Kommender Kunststar",
+      "author": "Cornelius Tittel"
+    },
+    {
+      "title": "Der Sündenfall hatte auch kosmetische Konsequenzen",
+      "teaser": "Von Rembrandts wenig paradiesischen Körpern bis zu Tizians Anmut, von Warhol bis Mapplethorpe: Eine Ausstellung im Frankfurter Städel Museum zeigt, wie Künstler seit der Antike auf das größte Organ des Menschen schauen.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b12cd9166480c799eaa4ea7/9754c78c5cb95e81dd077d3706413dce/ci23x11-w200/st-presse-tizian-bildnis-eines-jungen-mannes-ca-1510-jpg",
+      "image_title": "st_presse_tizian_bildnis-eines-jungen-mannes_ca-1510",
+      "topic": "Kunstgeschichte der Haut",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "„Umso wichtiger ist es, jeder zunächst noch so abwegigen Überlegung nachzugehen“",
+      "teaser": "Keine Signatur und vor 1938 unbekannt: Ist der berühmte „Wanderer über dem Nebelmeer“ gar nicht von Caspar David Friedrich? Wir haben Christina Grummt gefragt, die ein Friedrich-Werkverzeichnis verfasst hat.",
+      "url": "https://www.welt.de/kultur/plus6b27af5588e7817d80a9f180/wanderer-ueber-dem-nebelmeer-von-caspar-david-friedrich-warum-so-viel-preussischblau-frau-grummt.html",
+      "image_url": "https://images.welt.de/6b27af5588e7817d80a9f180/8a9d3e92af5c976ba76d4eb66c2b35ba/ci23x11-w200/ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer-jpg",
+      "image_title": "CDF hatte es nicht so mit Preußischblau",
+      "topic": "Streit um Friedrichs „Wanderer“",
+      "author": "Boris Pofalla"
+    },
+    {
+      "title": "Die Operette lebt!",
+      "teaser": "Von wegen unsexy! Passau, München und Würzburg beleben die vermeintlich unzeitgemäße Operette wieder. Mit höchst unterschiedlichen Methoden, aber durchschlagendem Erfolg.",
+      "url": "https://www.welt.de/kultur/plus6b2a70ca5a25007e0a3678f0/operette-drei-vergessene-werke-feiern-ihr-comeback-auf-deutschen-buehnen.html",
+      "image_url": "https://images.welt.de/6b2a70ca5a25007e0a3678f0/31b9917d5774afb77142f69812cc2849-master/ci23x11-w200/fan09-jpg",
+      "image_title": "Spiel, Satz, Sieg: Offenbachs „Fantasio“ in Passau",
+      "topic": "Comeback einer geschmähten Form",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "Zwölf unvergessliche Theaterbesuche im Jahr 2026",
+      "teaser": "Unser Theaterkritiker hat 2026 Tschechow, Molière und Mann gesehen, Castorf, Eidinger und Hinrichs – aber auch Milo Rau und seinen „Prozess gegen Deutschland“ zum AfD‑Verbotsverfahren. Was war brillant? Und was bloß lehrreich?",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b2b9ae1a11b8fcd31846a77/a20959e809ba61cf4e1f683f3cfe8e5e/ci23x11-w200/5671a429-a604-40eb-8df7-dcc6b99ec2fd-srgb",
+      "image_title": "Das Stück im Schauspielhaus Bochum sorgte für heftige Debatten",
+      "topic": "Von Klassikern bis Antifa-Spiel",
+      "author": "Jakob Hayner"
+    },
+    {
+      "title": "Warum die Briten plötzlich so verrückt nach deutscher Vergangenheit sind",
+      "teaser": "Stasi-Drama mit Keira Knightley, Familiengroteske mit Ben Whishaw, Agentenkomödie im Kalten Krieg: Deutsche Geschichte erlebt in Großbritannien gerade einen Boom. Dahinter steckt mehr als die Lust an historischen Abgründen.",
+      "url": "https://www.welt.de/kultur/plus6b255c3e4a81c74d09009f6b/warum-die-briten-ploetzlich-so-verrueckt-nach-deutscher-vergangenheit-sind.html",
+      "image_url": "https://images.welt.de/6b255c3e4a81c74d09009f6b/54480f0d863c86d5200b52ddf916fe77-master/ci23x11-w200/142-tloo-pamela-raith-photography-scaled-jpg",
+      "image_title": "WS Kultur Florian Henckel von Donnersmarck’s THE LIVES OF OTHERS, adapted and directed by Robert Icke",
+      "topic": "Geschichte als Exportschlager",
+      "author": "Anne McElvoy"
+    },
+    {
+      "title": "Mythos Meiningen, aber als Musical",
+      "teaser": "Das thüringische Residenzstädtchen Meiningen blickt auf eine sagenhafte Theatergeschichte zurück. Fast noch schöner ist es, wie es diese jetzt mit einem Musical feiert.",
+      "url": "https://www.welt.de/kultur/plus6b23ce88551c32674851f1b7/der-herzog-ich-meiningens-theatergeschichte-jetzt-als-musical.html",
+      "image_url": "https://images.welt.de/6b23ce88551c32674851f1b7/a6c3a61a22c3239948df1c9770a47284/ci23x11-w200/13-der-herzog-und-ich-p-05-12-2026-berner-chor-foto-christina-iberl-jpg",
+      "image_title": "Ein bisschen Sisi: „Der Herzog & Ich“ in Meiningen",
+      "topic": "„Der Herzog & Ich“",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "Werther als Urbild des „Performative Male“",
+      "teaser": "Das Schauspielhaus Zürich verwandelt Goethes Klassiker in eine polyamouröse Utopie. Doch will man Lotte und Werther rummachen sehen, als wären sie im Fetischclub? Bei allem Charme geht ein Kernbestandteil verloren.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b22934c10ac5a83e014b1f6/dd6c3d966f95982e4f55210595677163-master/ci23x11-w200/2627-werther-0v4a7314-c-luna-zscharnt-jpg",
+      "image_title": "Werter, Albert und Lotte im KitKat: Lev Friedmann, David Rothe und Edith Saldanha",
+      "topic": "Schauspielhaus Zürich",
+      "author": "Jakob Hayner"
+    },
+    {
+      "title": "„Dieses Gespräch sollte bereits im Alter von acht oder neun Jahren stattfinden“",
+      "teaser": "Wir müssen Söhne anders erziehen als Töchter, sagt die Psychologin Shefali Tsabari. Der Algorithmus habe das längst erkannt. Im Gespräch nennt sie kindergerechte Einstiegssätze für ein Gespräch über Pornografie und kritisiert das Label ADHS.",
+      "url": "https://www.welt.de/kultur/plus6b23efec2f70ce7336a31d29/erziehung-dieses-gespraech-sollte-bereits-im-alter-von-acht-oder-neun-jahren-stattfinden.html",
+      "image_url": "https://images.welt.de/6b23efec2f70ce7336a31d29/5a04f078afe09afd9a6e38ba6333b720-master/ci23x11-w200/unbenannt-2-jpg",
+      "image_title": "Kinder brauchen kein Social Media: Autorin Shefali Tsabary",
+      "topic": "Erziehung",
+      "author": "Lena Karger"
+    },
+    {
+      "title": "Die Pflege als Verbrechen an alten, sparsamen Menschen",
+      "teaser": "Die Pflegeversicherung wurde 1995 für ein Land eingeführt, das es heute nicht mehr gibt. Mit erzwungenen Hausverkäufen ruiniert sie die bürgerlichen Tugenden.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b2ecf72a11b8fcd3184907d/pflegeversicherung-warum-jahrzehntelanges-sparen-im-pflegefall-zum-problem-werden-kann.html",
+      "image_url": "https://images.welt.de/6b2ecf72a11b8fcd3184907d/fec5b671f7e3fd6648a3277a70153539/ci23x11-w200/dwosb-don-alphonso-hauteas-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Deutsch-russisches Roulette",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "In dieser Lebensphase entscheiden Sie selbst, ob Sie verbittert altern – oder versöhnlich",
+      "teaser": "Manche Menschen werden mit dem Alter milder, andere verbittern. Tatsächlich ist das kein Schicksal, sondern eine Entscheidung, die in der Lebensmitte fällt. Fünf Eigenschaften helfen. Und eine Fähigkeit schlägt alle anderen.",
+      "url": "https://www.welt.de/kultur/plus6b0fa7b939eb86163fa32c16/psychologie-verbittert-oder-zufrieden-alt-werden-diese-faehigkeit-entscheidet.html",
+      "image_url": "https://images.welt.de/6b0fa7b939eb86163fa32c16/42ca51cbb14963b10c1ede9868870028/ci23x11-w200/gettyimages-113174382-jpg",
+      "image_title": "Man leaning against tree with eyes closed.",
+      "topic": "Psychologie",
+      "author": "Michael Pilz"
+    },
+    {
+      "title": "„Ich kenne keinen erfolgreichen Menschen, der nicht paranoid ist“",
+      "teaser": "Einst wollten junge Männer so aussehen wie Tim Gabel, heute wollen sie so viel wissen wie er. Der ehemalige Fitnessinfluencer ist zu einem der mächtigsten Talkmaster des Landes aufgestiegen. Doch eine Angst ist geblieben. Ein Besuch.",
+      "url": "https://www.welt.de/kultur/plus6b213b63f68742fe093f04a8/tim-gabel-ich-kenne-keinen-erfolgreichen-menschen-der-nicht-paranoid-ist.html",
+      "image_url": "https://images.welt.de/6b213b63f68742fe093f04a8/cd5d68c3a900ef70d3453eae90dad5dd/ci23x11-w200/tim-gabel-011-jpg",
+      "image_title": "Drückt „nur“ noch 100 Kilo, ist nun Podcaster: Tim Gabel",
+      "topic": "YouTube-Star Tim Gabel",
+      "author": "Julian Theilen"
+    },
+    {
+      "title": "Wann verliert die Gesellschaft die Geduld mit aktivistischer Wissenschaft?",
+      "teaser": "20 Minuten nach Diskussionsbeginn können an Deutschlands ältester Universität nur noch Polizeikräfte helfen: Nach dem „Tag von Heidelberg“ stellt sich eine zentrale Frage.",
+      "url": "https://www.welt.de/kultur/plus6b22ac3e03a87499c1e43d03/universitaet-heidelberg-wie-ein-auftritt-von-olaf-scholz-zum-streit-um-die-wissenschaftsfreiheit-wurde.html",
+      "image_url": "https://images.welt.de/6b22ac3e03a87499c1e43d03/f622ddac551ea88796b3e4c362b47811-master/ci23x11-w200/gettyimages-93226197-jpg",
+      "image_title": "„We judge you for Palestine“: Universitätsbibliothek Heidelberg",
+      "topic": "Hochschulen",
+      "author": "Michael Sommer"
+    },
+    {
+      "title": "Die Eleven sprachen feinstes Cicero-Latein, dann kamen die Carabinieri",
+      "teaser": "Die Accademia Vivarium novum bei Rom galt als Refugium des Humanismus. Jetzt ermittelt die Justiz wegen schwerster Verbrechen, darunter Bildung einer kriminellen Vereinigung mit dem Ziel der Versklavung. Unser Autor war dort.",
+      "url": "https://www.welt.de/kultur/plus6b28e09ab95cbfb855ace48a/accademia-vivarium-novum-die-eleven-sprachen-feinstes-cicero-latein-dann-kamen-die-carabineri.html",
+      "image_url": "https://images.welt.de/6b28e09ab95cbfb855ace48a/b489e59d7f2093498158f027519bf515/ci23x11-w200/ropi-00297075-jbh-jpg",
+      "image_title": "Villa Frascati bei Rom, Sitz der Accademia Vivarium novum",
+      "topic": "„Akademie des Grauens“",
+      "author": "Michael Sommer"
+    },
+    {
+      "title": "Dein rassistischer, unerträglicher, brauner Onkel mit SPD-Hintergrund",
+      "teaser": "Früher hat Dieter nur genervt, heute gewinnt er Wahlen: Wie überleben junge Menschen Weihnachten mit Verwandten, vor denen sie von Hamburger Medien gewarnt wurden?",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b2a1eeb369371d2290f14f9/mann-des-jahres-dein-rassistischer-unertraeglicher-brauner-onkel-mit-spd-hintergrund.html",
+      "image_url": "https://images.welt.de/6b2a1eeb369371d2290f14f9/8ba97caf03669498e59fac30362b3260/ci23x11-w200/dwosb-don-alphonso-cw-weihnachten-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mann des Jahres",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "„CEO-Ehemann, vier Kinder, seit über zehn Jahren aus dem Beruf raus“",
+      "teaser": "Seit wir in den Vorort gezogen sind, versuche ich manisch, eine „gute“ Mutter zu sein. Doch woher kommt mein neuer Drang zum Basteln, Kochen und Kinder-Chauffieren? Hier draußen, erklärt mir eine andere Mutter, seien Frauen genau drei Berufe erlaubt.",
+      "url": "https://www.welt.de/kultur/plus6b193f6fdc60c704fe70b6c4/feminismus-seit-ich-im-vorort-wohne-ertappe-ich-mich-dabei-wie-ich-zur-hausfrau-werde.html",
+      "image_url": "https://images.welt.de/6b193f6fdc60c704fe70b6c4/4729494c4c59f52c7764715023f796a4/ci23x11-w200/gettyimages-82249586-jpg",
+      "image_title": "Children arriving at birthday party with gifts",
+      "topic": "Was Vororte aus Frauen machen",
+      "author": "Hannah Lühmann"
+    },
+    {
+      "title": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
+      "teaser": "Erst türmt eine Frau aus seiner Lesung, dann fehlt ihm seine Playstation und dann kommen wir endlich zu seiner Depression. Wir haben Tony Tulathimutte getroffen, der der Millennial-Generation aus der wunden Seele spricht.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-wir-kommen-an-einen-punkt-an-dem-menschen-lernen-therapie-als-waffe-einzusetzen.html",
+      "image_url": "https://images.welt.de/6b1003fcd732f4e951de62a7/30ce2a6f020c3e0f04aca48f719332c9-master/ci23x11-w200/gwe00178-jpg",
+      "image_title": "18.11.2026, Hamburg: US-amerikanischer Schriftsteller Tony Tulathimutte anlässlich eines Interviews im Hotel Reichshof. Foto: Georg Wendt/Welt",
+      "topic": "Millennial-Star Tony Tulathimutte",
+      "author": "Julian Theilen"
+    },
+    {
+      "title": "Harry-Potter-Serie bricht Zuschauerrekord",
+      "url": "https://www.welt.de/kultur/video6b339d38a11b8fcd3184d78f/hbo-fernsehserie-harry-potter-serie-bricht-zuschauerrekord.html",
+      "image_url": "https://images.welt.de/6b339d38a11b8fcd3184d78f/aac0949e6a0261a611ebc6ee003b7b26/ci16x9-w200/639450859-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "HBO-Fernsehserie",
+      "author": "40 Sek"
+    },
+    {
+      "title": "„Ich liebe es, Dinge zu erschaffen“ – Anton Corbijn gestaltet die WELT AM SONNTAG",
+      "url": "https://www.welt.de/kultur/video6b1c18e968370b80b0982349/welt-talk-spezial-ich-liebe-es-dinge-zu-erschaffen-anton-corbijn-gestaltet-die-welt-am-sonntag.html",
+      "image_url": "https://images.welt.de/6b1c18e968370b80b0982349/45006b0f63813edc659fd80156fbb200/ci16x9-w200/o0a2953-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "WELT Talk Spezial",
+      "author": "Helge Fuhst9 Min"
+    },
+    {
+      "title": "Dianas „Rachekleid“ in New York versteigert",
+      "url": "https://www.welt.de/kultur/video6b19abbf97dbfc886198d8ae/prinzessin-diana-rachekleid-in-new-york-in-millionenhoehe-versteigert.html",
+      "image_url": "https://images.welt.de/6b19abbf97dbfc886198d8ae/4c7e86ffba2eccce416deceedd2c9d86/ci16x9-w200/dpa-com-261209-935-1795983-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "In Millionenhöhe",
+      "author": "47 Sek"
+    },
+    {
+      "title": "„Eine junge Generation hat grandios übernommen. Lächerlich da etwas zu skandalisieren“",
+      "url": "https://www.welt.de/kultur/video6b15485874f0c32b51819661/wetten-dass-selbst-die-groessten-kritiker-sagen-ey-das-war-nicht-so-schlecht.html",
+      "image_url": "https://images.welt.de/6b15485874f0c32b51819661/4e3f319f6fbf4273d089ed17255ae930/ci16x9-w200/dennis-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Wetten, dass..?",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Ich bin dafür, den Kaulitz-Brüdern eine faire Chance zu geben“",
+      "url": "https://www.welt.de/kultur/video6b151f5774f0c32b518192ee/wetten-dass-neuauflage-ich-bin-dafuer-den-kaulitz-bruedern-eine-faire-chance-zu-geben.html",
+      "image_url": "https://images.welt.de/6b151f5774f0c32b518192ee/70b91ac0494b53bea40056772746ca55/ci16x9-w200/gyi-2308458739-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "„Wetten, dass..?“-Neuauflage",
+      "author": "Dennis Sand5 Min"
+    },
+    {
+      "title": "7 Indizien, dass wir 2026 endgültig verblödet sind",
+      "teaser": "„Timmy“, die „Superintelligenz“ oder die Generation Schieß-mich-tot: Auch jenseits der Politik war 2026 ein alarmierendes Jahr. Auf dem Prüfstand: unsere geistige Gesundheit.",
+      "url": "https://www.welt.de/kultur/plus6b323cfba11b8fcd3184bd00/jahresrueckblick-von-ki-wahnsinn-bis-protein-hype-sieben-indizien-dass-wir-2026-verbloedet-sind.html",
+      "image_url": "https://images.welt.de/6b323cfba11b8fcd3184bd00/e0c78014d051bca0323d782bc34102fd-master/ci23x11-w200/dpa-com-261223-935-1826446-jpg",
+      "image_title": "Timmys Schuld war es nicht, dass die Deutschen den Verstand verloren",
+      "topic": "Von „Timmy“ bis „Protein“",
+      "author": "Marcus Woeller"
+    },
+    {
+      "title": "Zuschauer randalieren bei „faschistischem Monolog“ – Theater muss Security verstärken",
+      "teaser": "Ein Schauspieler hält 20 Minuten lang einen faschistischen Monolog – Teile des Publikums buhen und rufen „Halt’s Maul!“. Das Münchner Volkstheater setzt bei Aufführungen nun Sicherheitskräfte ein.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b33a9495a25007e0a36fe5b/74edd92db2bc05044ac91b5cf450afb3-master/ci23x11-w200/dpa-com-261229-935-1836300-jpg",
+      "image_title": "ARCHIV - 13.10.2021, Bayern, München: Die Aussenfassade des Neubau des Volkstheaters im Schlachthofviertel. (zu dpa: «Stück über Faschisten - Volkstheater verstärkt Security») Foto: Peter Kneffel/dpa +++ dpa-Bildfunk +++",
+      "topic": "München"
+    },
+    {
+      "title": "Ein Segensbringer für uns mittelalte, mittelschwere Männer",
+      "teaser": "Ein Leben ohne Rennrad ist möglich, aber eventuell recht kurz: Warum jeder ein Colnago haben und fahren sollte, nur die grünen Verkehrswender besser nicht.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b3239f0c4219ced89dc785a/ernesto-colnago-ist-tot-ein-segensbringer-fuer-uns-mittelalte-mittelschwere-maenner.html",
+      "image_url": "https://images.welt.de/6b3239f0c4219ced89dc785a/3cbdeb4e1ceb64bd6a73a387ceb998ba/ci23x11-w200/dwosb-don-alphonso-cw-kopie-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Ernesto Colnago ist tot",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "„Solche Fragen sollen an einem Lehrstuhl erforscht werden“",
+      "teaser": "Die AfD will „Sachsen-Anhalt zum Musterland der Kulturpolitik“ machen und zum Modell für den „Wandel in ganz Deutschland“. Was also hat die Partei an Schulen und Universitäten konkret vor? Tatsächlich zerfällt das Programm in zwei Teile.",
+      "url": "https://www.welt.de/kultur/article6b28e5ebb95cbfb855ace4f1/wo-das-bildungsprogramm-der-afd-konservativ-ist-und-wo-es-voelkisch-wird.html",
+      "image_url": "https://images.welt.de/6b28e5ebb95cbfb855ace4f1/6b46cb9a0a1b0910a8d37a282104d13b-master/ci23x11-w200/639460114-jpg",
+      "image_title": "Ulrich Siegmund und Martin Reichardt, Minister für Bildung, Kultur und Wissenschaft (r.)",
+      "topic": "Kulturelle AfD-Pläne",
+      "author": "Alan Posener"
+    },
+    {
+      "title": "„Wie reagiert eine freie Gesellschaft, wenn sie von barbarischen, irrationalen Kräften bedroht ist?“",
+      "teaser": "Regisseur und Intendant Tobias Kratzer veranstaltet an der Hamburgischen Staatsoper ein „Wochenende des politischen Musiktheaters“. Ein Gespräch über Klang als Politik, Kultur als Widerstand und identitätspolitische Fragen.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b324813d4ca574e749cc217/b8ffafc1b881228efb29324d510753f9-master/ci23x11-w200/kratzer-2392-jpg",
+      "image_title": "Tobias Kratzer, Regisseur und Intendant der Hamburgischen Staatsoper",
+      "topic": "Oper",
+      "author": "Stefan Grund"
+    },
+    {
+      "title": "Nach Quotenrekord mit Kaulitz-Brüdern – ZDF erwägt weitere „Wetten, dass..?“-Ausgabe",
+      "teaser": "Fast zehn Millionen Zuschauer verfolgten das Comeback des Showklassikers „Wetten, dass..?“ mit Tom und Bill Kaulitz. ZDF-Intendant Norbert Himmler kann sich eine Fortsetzung vorstellen.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b32305aa11b8fcd3184badc/cdd18733e6eff8deb34ddc0642da4177/ci23x11-w200/gyi-2308458739-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Fernsehshow"
+    },
+    {
+      "title": "„Vergeblich zu lieben, ist wie zum Tod verurteilt sein“",
+      "teaser": "Wer unglücklich verliebt ist, erhält im Freundeskreis oft die gleichen Antworten: alles nur Projektion, Bindungsangst, irgendwas mache man falsch. Doch die Philosophin Miriam Metze glaubt, dass hinter unerwiderter Liebe oft etwas ganz anderes steckt.",
+      "url": "https://www.welt.de/kultur/plus69a6da8c8e29d3d438222211/vergeblich-zu-lieben-ist-wie-zum-tod-verurteilt-sein-und-nicht-zu-sterben.html",
+      "image_url": "https://images.welt.de/69a6da8c8e29d3d438222211/e844747d32166aa4a01a20ab37843006-master/ci23x11-w200/gettyimages-476850653-jpg",
+      "image_title": "Elegant couple in restaurant",
+      "topic": "Unerwiderte Gefühle",
+      "author": "Marie-Luise Goldmann"
+    },
+    {
+      "title": "Ohne Social Media würde sie „an die Wand starren“, sagt sie – Bilanz einer versuchten Prohibition",
+      "teaser": "2026 war das Jahr der Social-Media-Verbote. Doch was hat die digitale Entziehungskur gebracht? Zeit für eine ehrliche Bilanz. Und die Erkenntnis, dass unsere Kinder schon viel größere Probleme haben.",
+      "url": "https://www.welt.de/kultur/plus6b2529c927544939c2f0e2f2/social-media-verbote-bilanz-einer-versuchten-prohibition.html",
+      "image_url": "https://images.welt.de/6b2529c927544939c2f0e2f2/96d3a446f65e0fd9190837acf3a339e5-master/ci23x11-w200/gettyimages-2252722505-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Feldzug gegen das Smartphone",
+      "author": "Adrian Lobe"
+    },
+    {
+      "title": "Männer haben Bizeps, Frauen eine Taille – Liebe ist und bleibt asymmetrisch",
+      "teaser": "Das Fingerherz war gestern, jetzt erobert das männliche Bizepsherz die sozialen Medien und den Alltag. Frauen reagieren darauf auf eine Weise, die ihrer Anatomie eher entspricht.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b1154acd08af517bfabb953/46fcf08ae9c3e7c0acb7afa197dfbb61/ci23x11-w200/bizeps-herz-jpg",
+      "image_title": "Der neue Social-Media-Trend: Bizeps-Herz",
+      "topic": "Herzgesten",
+      "author": "Lena Karger"
+    },
+    {
+      "title": "Der Tag, an dem ich meine Angst vor dem Tod verlor",
+      "teaser": "Zum Totensonntag erschien auf WELT ein persönlicher Text zur Trauer um die Eltern. Nie bekam der Autor so viel Post. Im tröstlichen Austausch mit seinen Lesern stieß er auf eine für alle überraschende Erkenntnis.",
+      "url": "https://www.welt.de/kultur/plus6b1184485761721afdd6e47f/trauerarbeit-der-tag-an-dem-ich-meine-angst-vor-dem-tod-verlor.html",
+      "image_url": "https://images.welt.de/6b1184485761721afdd6e47f/9438e406e4988030e332078909073caf/ci23x11-w200/gettyimages-2289934271-jpg",
+      "image_title": "Cute little white putto sleeping on a grave with autumn leaves in a cemetery",
+      "topic": "Trauerarbeit",
+      "author": "Michael Pilz"
+    },
+    {
+      "title": "Sie waren die Guten",
+      "teaser": "Sie zauselten sich wie ein altes Ehepaar, ohne dass sie was miteinander hatten. Das Wiener „Tatort“-Team verabschiedet sich mit „Dann sind wir Helden“ in den Ruhestand. Warum man Bibi und Moritz vermissen wird.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b16eed085c5a949b450ca8e/b35d662f0fc58ac273c6b128276f5ec5/ci23x11-w200/2-tatort-dann-sind-wir-helden-jpg",
+      "image_title": "Tatort: Dann sind wir Helden - Bibi Fellner (Adele Neuhauser) und ihr Kollege Moritz Eisner (Harald Krassnitzer)",
+      "topic": "So wird der Wiener „Tatort“",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "Ich habe mir einen Föhn für 400 Euro gekauft und das ist die Psychologie dahinter",
+      "teaser": "Für ein Haus reicht’s eh nicht, also alles egal? Als Mitglied der Gen Z habe ich ein komisches Verhältnis zum Geld. Aber wer braucht schon finanzielle Disziplin, wenn er sich auf den kaputten Wohnungsmarkt berufen kann?",
+      "url": "https://www.welt.de/kultur/plus6b2282390a225cf940a845c3/gen-z-400-euro-fuer-einen-foehn-aber-kein-geld-fuers-eigenheim-was-hinter-diesem-widerspruch-steckt.html",
+      "image_url": "https://images.welt.de/6b2282390a225cf940a845c3/93c08cbb151f4719b89b9ce0e99584c7-master/ci23x11-w200/gettyimages-1139990824-jpg",
+      "image_title": "Ein bisschen Me-Time mit dem Little Treat?",
+      "topic": "Die Gen Z und das Geld",
+      "author": "Veronika Tieschky"
+    },
+    {
+      "title": "An einem „Krieg gegen Weihnachten“ fehlt uns das Interesse",
+      "teaser": "New Yorker Juden gehen an Heiligabend traditionell chinesisch essen. Unser Autor besuchte stattdessen einen Hindutempel in Queens. Dort machte er eine für Kulturkämpfer womöglich deprimierende Entdeckung.",
+      "url": "https://www.welt.de/kultur/article6b28f48db95cbfb855ace719/new-york-an-einem-krieg-gegen-weihnachten-fehlt-uns-das-interesse.html",
+      "image_url": "https://images.welt.de/6b28f48db95cbfb855ace719/68c0ef83733fb492b6d9144bad621ab9-master/ci23x11-w200/apdpa-32b8860095515ef1-jpg",
+      "image_title": "Eine typische Restaurantszene in New York. Sie könnte auch an Weihnachten spielen",
+      "topic": "New York",
+      "author": "Hannes Stein"
+    },
+    {
+      "title": "„Wir brauchen die ganz große Freundlichkeit uns selbst gegenüber“",
+      "teaser": "Fühlen wir wirklich, was andere fühlen, oder lesen wir nur ihre Codes? Wir haben die Neurowissenschaftlerin Olga Klimecki nach den Grenzen der Empathie befragt und erfahren, worauf es ankommt, wenn jemand unsere Zuwendung und Hilfe braucht.",
+      "url": "https://www.welt.de/kultur/plus6b25360c8046f03a1d38c4e1/psychologie-mitgefuehl-ist-dafuer-da-dass-wir-nicht-ausbrennen-am-leid-der-anderen.html",
+      "image_url": "https://images.welt.de/6b25360c8046f03a1d38c4e1/d629382887e7bebf6400c9b380833be0/ci23x11-w200/olga-klimecki-foto-maria-noi-web-jpg",
+      "image_title": "Neurowissenschaftlerin Olga Klimecki Bilder via Olga Klimecki Olga.Klimecki-Lenz@uibk.ac.at",
+      "topic": "Neuronen und Nächstenliebe",
+      "author": "Jamin Schneider"
+    },
+    {
+      "title": "Zwei Diven singen die Regie an die Wand",
+      "teaser": "An der Bayerischen Staatsoper überfrachtet Francesco Micheli Donizettis Königinnendrama mit Symbolik. Doch dann ergreifen Marina Rebeka und Anastasia Bartoli die Macht. Und plötzlich zählt nur noch die Stimme.",
+      "url": "https://www.welt.de/kultur/plus6b2ba270756b1eb7ae8ac839/oper-zwei-operndiven-stehlen-der-regie-die-show.html",
+      "image_url": "https://images.welt.de/6b2ba270756b1eb7ae8ac839/8adbb139f3d1ccf31ee6a5d1f5a3e787/ci23x11-w200/maria-stuarda-2026-a-bartoli-m-rebeka-c-geoffroy-schied-8762-jpg",
+      "image_title": "Anastasia Bartoli als Elisabeth I., Marina Rebeka als Maria Stuart",
+      "topic": "„Maria Stuarda“ in München",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "Jubiläum der „Spot“-Paintings – Damien Hirst gestaltet die WELT",
+      "teaser": "Damien Hirst geht es in seinen Werken fast immer um Leben und Tod. Kaum jemand prägte die Populärkultur wie er. Der britische Künstler gestaltete die siebzehnte WELT-Künstlerausgabe, die am 9. Oktober 2026 erscheint.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6ac73eb2e51bfb79beba646b/c4b25eed19066f1fa294ce569e3e7e6f-master/ci2x3l-w200/ddb59da2-4ee2-44b2-8a1d-1e6830516a44-srgb",
+      "image_title": "Damien Hirst am 11. Oktober 2022",
+      "topic": "WELT-Künstlerausgabe",
+      "author": "Cornelius Tittel"
+    },
+    {
+      "title": "„Auf der Schwelle von Tod und Wiedergeburt“ – Die WELT der Tracey Emin",
+      "teaser": "Nach dem Kampf gegen eine schwere Krebserkrankung beeindruckt die britische Starkünstlerin Tracey Emin mit radikaler Malerei. Jetzt hat sie mit ihren neuen Bildern die fünfzehnte WELT-Künstlerausgabe gestaltet.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/66ed2b605836f81a5ab72dc9/d2ef4a83490a5aef343f93905f6db7e3/ci2x3l-w200/titelseite-der-kuenstlerausgabe-21-09-202",
+      "image_title": "Titelseite der Künstlerausgabe 21-09-2024 Tracey Emin",
+      "topic": "WELT-Künstlerausgabe",
+      "author": "Cornelius Tittel"
+    },
+    {
+      "title": "„Malen gibt mir Energie, es ist beinahe orgasmisch“",
+      "teaser": "Die britische Künstlerin Tracey Emin wurde in den 1990er-Jahren als „Young British Artist“ bekannt. Heute ist sie 61, hat eine aggressive Krebserkrankung überlebt und ist künstlerisch so stark wie nie. Jetzt hat sie die WELT-Künstlerausgabe 2024 gestaltet.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/66ed2b5c5836f81a5ab72dc2/532ea6f5d69e7a07fccb57e735b9b3e7/ci2x3l-w200/tracey-emin-i-followed-you-to-the-end-private-view-4",
+      "image_title": "Tracey Emin im September 2024 in London",
+      "topic": "Tracey Emin",
+      "author": "Marcus Woeller"
+    },
+    {
+      "title": "Dann kam die Rechnung. 300 Euro pro Person",
+      "teaser": "Mit der Deutschen Bahn zu fahren, kostet Nerven. Hat man ein Baby dabei, möchte man den zusammengeklappten Kinderwagen manchmal einfach in die Menge werfen. Bericht von einer Horrorfahrt.",
+      "url": "https://www.welt.de/kultur/plus6b2a402bfdf90f269f74ba23/deutsche-bahn-familie-reist-mit-baby-im-ice-ploetzlich-werden-300-euro-pro-person-faellig.html",
+      "image_url": "https://images.welt.de/6b2a402bfdf90f269f74ba23/5180ce90769c9af9fa3c79fe66f44a2d-master/ci23x11-w200/gettyimages-131637741-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Bahnfahren mit Baby",
+      "author": "Lena Karger"
+    },
+    {
+      "title": "Ostschlager auf Weltniveau",
+      "teaser": "Das erfolgreichste deutsche Musical wurde in der DDR erfunden: Jetzt hat sich ein Fernsehkommissar des Klassikers angenommen: André Kaczmarczyk inszeniert „Mein Freund Bunbury“ in Weimar. Es ist wieder erstaunlich aktuell.",
+      "url": "https://www.welt.de/kultur/plus6b2527d434f03482bf1daaf1/mein-freund-bunbury-ostschlager-auf-weltniveau.html",
+      "image_url": "https://images.welt.de/6b2527d434f03482bf1daaf1/4dd6c1c6d559d6da5b085bd84e7c7faf/ci23x11-w200/220040508-jpg",
+      "image_title": "André Kaczmarczyk, Schauspieler und Regisseur",
+      "topic": "Weimar macht Musical",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "Harry Potter hat endlich eine Persönlichkeit",
+      "teaser": "Es gab viele Gründe, warum die Neuverfilmung von „Harry Potter“ eine schlechte Idee ist. Nach den ersten beiden Folgen muss man jedoch glücklich feststellen: Die Welt, in der eine ganze Generation aufgewachsen ist, war noch längst nicht auserzählt.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b2dadfb5a25007e0a36a9ee/f2c8a14840c55de6d1609efc1ce7cfac-master/ci23x11-w200/dpa-com-261221-935-1822260-jpg",
+      "image_title": "Dominic McLaughlin ist in den kommenden zehn Jahren Harry Potter",
+      "topic": "Neue Serie auf HBO",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "Marvel in der Midlife-Krise",
+      "teaser": "Wenn Superhelden eine Brandmauer bilden: „Avengers: Doomsday“ erzählt eine Geschichte des Scheiterns. Die Helden werden alt und depressiv. Wäre da nicht die bemerkenswerte letzte Szene.",
+      "url": "https://www.welt.de/kultur/kino/plus6b206a290a225cf940a81c7d/avengers-doomsday-die-beste-szene-ist-die-aller-allerletzte.html",
+      "image_url": "https://images.welt.de/6b206a290a225cf940a81c7d/0170b32ffea7d2cb0ce04a9848267aae-master/ci23x11-w200/dpa-com-261215-935-1810529-jpg",
+      "image_title": "Weltende mit Kapuze: Robert Downey Jr. als Victor von Doom",
+      "topic": "„Avengers: Doomsday“ im Kino",
+      "author": "Rüdiger Suchsland"
+    },
+    {
+      "title": "Warum Menschen arm bleiben, obwohl sie längst genug verdienen",
+      "teaser": "Wer in Armut aufgewachsen ist, hat oft nicht nur ein schwieriges Verhältnis zum Geld, sondern auch zur Zukunft. Unsere Autorin litt selbst unter dem sogenannten „Poverty Mindset“. Geholfen hat nur simple Mathematik.",
+      "url": "https://www.welt.de/kultur/plus6b001a9239a3e8110f0e399f/geld-warum-ich-trotz-guten-einkommens-immer-wieder-ohne-geld-dastand-und-was-mir-half.html",
+      "image_url": "https://images.welt.de/6b001a9239a3e8110f0e399f/ded53b2c700651bf76236b0a353eb288/ci23x11-w200/gettyimages-2268972700-jpg",
+      "image_title": "Young woman looking out a window, feeling worried and stressed about financial problems, depicting concepts of loneliness, sadness, depression, and debt",
+      "topic": "Poverty Mindset",
+      "author": "Marlen Hobrack"
+    },
+    {
+      "title": "Ist das schon narzisstisch? Leider ja",
+      "teaser": "Narzissmus ist zum Allerweltswort geworden. Wie sie sich verraten, erklärt eine neue, psychiatrisch fundierte Phänomenologie. Warum Narzissten anders schlafen und was passieren kann, wenn sie einen vollen Raum betreten.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus69a9a34563294a8952e3f0d1/narzissmus-habe-ich-das-gefuehl-dass-er-mir-ueberlegen-ist-will-ich-ihn-fertigmachen.html",
+      "image_url": "https://images.welt.de/69a9a34563294a8952e3f0d1/b328629a16c4ea70f16ee71ddd9bc51a/ci23x11-w200/gettyimages-640359629-jpg",
+      "image_title": "Young couple embracing, woman looking away",
+      "topic": "Maligne, vulnerabel, klinisch",
+      "author": "Eckart Goebel"
+    }
+  ]
+}

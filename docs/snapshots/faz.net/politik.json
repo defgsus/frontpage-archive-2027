@@ -1,0 +1,376 @@
+{
+  "timestamp": "2026-12-31T11:58:46+00:00",
+  "url": "https://www.faz.net/aktuell/politik/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Feiertagsgelage: Essen verbindet, Essen trennt",
+      "teaser": "Nicht nur die Gesellschaften, auch Tischgesellschaften sind heute von Empfindlichkeiten geprägt. Ein ideales Terrain, um sich in Langmut zu üben.",
+      "url": "https://www.faz.net/aktuell/politik/inland/das-essen-an-feiertagen-verbindet-wie-es-trennt-201801573.html"
+    },
+    {
+      "title": "Deutschland Liveblog: Siegmund bittet um „faire Chance“",
+      "teaser": "Sachsen-Anhalts Ministerpräsident Siegmund (AfD) hält erste Neujahrsansprache +++ Bischof Wilmer fordert Solidarität mit Migranten +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmund-bittet-in-neujahrsansprache-um-faire-chance-faz-110093143.html",
+      "image_url": "https://media0.faz.net/image/w1200/ac3d3ec1775b/w4536h2552x0y472/202612/79ba1bd4-70b0-4afa-b32c-a0064d35ec4d/der-sachsen-anhaltische.webp",
+      "image_title": "Der sachsen-anhaltische Ministerpräsident Ulrich Siegmund (AfD) Mitte Dezember in Magdeburg"
+    },
+    {
+      "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
+      "teaser": "Beide Seiten haben jeweils 350 weitere Gefangene übergeben +++ Moskau wirft Kiew einzelne Verstöße gegen Waffenruhe vor +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html",
+      "image_url": "https://media0.faz.net/image/w1200/07ae75851ba4/w5000h2813x0y34/202612/cdf5eca8-0d05-4a1a-81cd-eef1e268832e/am-mittwoch-gab-es-den-ersten.webp",
+      "image_title": "Am Mittwoch gab es den ersten Gefangenenaustausch: ukrainische Kriegsgefangene nach ihrer Freilassung am 30. Dezember in der Ukraine"
+    },
+    {
+      "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
+      "teaser": "Beide Seiten haben jeweils 350 weitere Gefangene übergeben +++ Moskau wirft Kiew einzelne Verstöße gegen Waffenruhe vor +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html"
+    },
+    {
+      "title": "USA unter Trump: Kuba: Es gibt keinen formellen Dialog mit Washington",
+      "teaser": "USA: Botschaft riet Amerikanern zur Ausreise aus Kuba +++ Díaz-Canel: US-Angriff wird uns nicht spalten +++ Austritt der USA aus Unesco wird wirksam +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kuba-es-gibt-keinen-formellen-dialog-mit-washington-faz-19444916.html",
+      "image_url": "https://media0.faz.net/image/w1200/cfa8765136e3/w600h337x0y0/202612/89f5fce8-ebff-4680-a7c9-49f4a2150dc6/kuubas-aussenminister-arlos.webp",
+      "image_title": "Kuubas Außenminister arlos Fernandez de Cossio (M) spricht auf einer Pressekonferenz."
+    },
+    {
+      "title": "USA unter Trump: Kuba: Es gibt keinen formellen Dialog mit Washington",
+      "teaser": "USA: Botschaft riet Amerikanern zur Ausreise aus Kuba +++ Díaz-Canel: US-Angriff wird uns nicht spalten +++ Austritt der USA aus Unesco wird wirksam +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kuba-es-gibt-keinen-formellen-dialog-mit-washington-faz-19444916.html"
+    },
+    {
+      "title": "Liveblog Nahost: Iran: Sieben Tanker in Straße von Hormus in Brand",
+      "teaser": "Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ Trump erwägt laut US-Medien neue Angriffe gegen Iran +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html",
+      "image_url": "https://media0.faz.net/image/w1200/f019ed4276c5/w4901h2757x0y510/202612/bce02a5b-3e27-4dd7-a2e6-c6a2eb745300/oeltanker-und-frachtschiffe-im.webp",
+      "image_title": "Öltanker und Frachtschiffe im März in der Straße von Hormus"
+    },
+    {
+      "title": "Liveblog Nahost: Iran: Sieben Tanker in Straße von Hormus in Brand",
+      "teaser": "Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ Trump erwägt laut US-Medien neue Angriffe gegen Iran +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html"
+    },
+    {
+      "title": "Nach Debakel: Schwedens Sozialdemokraten hadern mit sich selbst",
+      "teaser": "Eigentlich schien der Regierungswechsel in Stockholm sicher. Doch es kam anders. Nun streiten die Sozialdemokraten über die Konsequenzen – und über die Zusammenarbeit mit rechtsaußen.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/nach-debakel-schwedens-sozialdemokraten-hadern-mit-sich-selbst-accg-201796470.html",
+      "image_url": "https://media0.faz.net/image/w1200/389acd70120c/w4346h2445x0y0/202610/43601.0.2699306758/beim-miteinander-hakt-s.webp",
+      "image_title": "Beim Miteinander hakt’s: Schwedens sozialdemokratische Parteichefin Magdalena Andersson (links) und die Vorsitzende der Linkspartei, Nooshi Dadgostar, im Reichstag in Stockholm"
+    },
+    {
+      "title": "Wahljahr 2027: Dem Kanzler bleiben vier Monate",
+      "teaser": "Die Wahlen im Osten waren eine Katastrophe für die CDU. Bis zur Entscheidung in Nordrhein-Westfalen muss Merz seine Lage und die der Partei stabilisieren.",
+      "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-und-die-cdu-vier-monate-bis-zur-bewaehrungsprobe-in-nrw-201812371.html",
+      "image_url": "https://media0.faz.net/image/w1200/44f7cccf7ce9/w5508h3098x658y556/202612/89761097-75a6-4996-a4ec-60d3cee7e4b9/sekt-oder-selters-merz.webp",
+      "image_title": "Sekt oder Selters? Merz während der Aufzeichnung seiner Neujahrsansprache"
+    },
+    {
+      "title": "80 Jahre „Fringsen“: Stehlen mit dem Segen des Kardinals?",
+      "teaser": "Darf man in Notlagen stehlen? Die Antwort des Kölner Kardinals Josef Frings machte seine Silvesterpredigt zur bekanntesten in der deutschen Nachkriegsgeschichte.",
+      "url": "https://www.faz.net/aktuell/politik/inland/80-jahre-fringsen-stehlen-mit-dem-segen-des-kardinals-accg-201815699.html",
+      "image_url": "https://media0.faz.net/image/w1200/7b62dd4e23bf/w2451h1379x0y74/201612/431.0.26970190/unwissentlicher-pate-eines.webp",
+      "image_title": "Unwissentlicher Pate eines neuen Worts: Kardinal Josef Frings (1887 bis 1978, Foto 1960)"
+    },
+    {
+      "title": "Honigfalle: Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
+      "teaser": "Eine chinesische Anwältin soll ihren Job bei einer renommierten US-Kanzlei zur Spionage genutzt haben. Das US-Justizministerium ermittelt Medienberichten zufolge.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/spionage-verdacht-anwaeltin-soll-fuer-chinas-geheimdienst-us-diplomaten-ausgespaeht-haben-accg-201817183.html",
+      "image_url": "https://media0.faz.net/image/w1100/8da8d85d1b2c/w6144h3456x0y320/202612/07571eb4-45e0-4b38-bba7-583d07925b03/ein-sicherheitsbeamter-haelt.webp",
+      "image_title": "Ein Sicherheitsbeamter hält vor der Botschaft der Vereinigten Staaten in Peking Wache."
+    },
+    {
+      "title": "Neujahrsansprache: Merz warnt vor dem Einfluss radikaler Kräfte",
+      "teaser": "Der Kanzler ruft die Deutschen zur Jahreswende auf, „ein wenig stolz“ auf ihr Land zu sein. Und er verspricht, sich weiter um Reformen zu bemühen.",
+      "url": "https://www.faz.net/aktuell/politik/inland/merz-ruft-in-neujahrsrede-zu-vertrauen-in-deutschlands-staerke-auf-201815185.html",
+      "image_url": "https://media0.faz.net/image/w1100/1b8e042e1252/w8640h4860x0y416/202612/49219367-65ca-40f1-aa85-6a26b6a7822d/bundeskanzler-friedrich-merz.webp",
+      "image_title": "Bundeskanzler Friedrich Merz (CDU) nach der Aufzeichnung der Neujahrsansprache"
+    },
+    {
+      "title": "Kleidermüll in Chile: Wo die Mode zum Himmel stinkt",
+      "teaser": "Die ausrangierten Kleider Europas sind im Norden Chiles ein gutes Geschäft. Doch ein großer Teil landet auf Müllhalden in der Atacamawüste.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/kleiderberge-in-der-atacamawueste-wo-europas-mode-endet-201759523.html",
+      "image_url": "https://media0.faz.net/image/w1100/ee002a5cb2e0/w4032h2268x0y364/202612/6f99e8a1-1535-45fb-acb2-d868e619083d/bolivianische-frauen-suchen.webp",
+      "image_title": "Bolivianische Frauen suchen zusammen mit Kindern auf einer illegalen Müllhalde bei Alto Hospicio nach brauchbaren Kleidungsstücken."
+    },
+    {
+      "title": "Luftabwehrsystem S-400: Überflüssiges NATO-Theater",
+      "teaser": "Die Türkei hat das russische Luftabwehrsystem S-400 außer Landes geschafft. Das ist gut. Aber sie hätte es gar nicht kaufen dürfen.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/die-tuerkei-und-das-luftabwehrsystem-s-400-ueberfluessiges-nato-theater-201815968.html",
+      "image_url": "https://media0.faz.net/image/w100/66e1069ad8de/w466h466x272y61/201812/1.5934605/thomas-jansen.webp",
+      "image_title": "Thomas Jansen"
+    },
+    {
+      "title": "US-Angriff auf Kuba: Die Heuchler im UN-Sicherheitsrat",
+      "teaser": "Russland und China als Verteidiger des Völkerrechts? Das ist ein schlechter Witz. Trump steht vor den Trümmern seiner Buddy-Diplomatie.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/russland-und-china-im-un-sicherheitsrat-heuchler-als-hueter-des-voelkerrechts-201815518.html",
+      "image_url": "https://media0.faz.net/image/w100/be1bd9113910/w328h328x419y144/201905/1.6185113/nikolas-busse.webp",
+      "image_title": "Nikolas Busse"
+    },
+    {
+      "title": "Gerichtsentscheidung: Bei der Migration braucht die Regierung Spielraum",
+      "teaser": "Grenzkontrollen sind kein Allheilmittel gegen illegale Migration. Aber ein wichtiges Instrument. Gut, wenn die Justiz es nicht abstumpft.",
+      "url": "https://www.faz.net/aktuell/politik/inland/migration-warum-die-regierung-politischen-spielraum-braucht-201815739.html",
+      "image_url": "https://media0.faz.net/image/w100/477d59537053/w491h491x214y101/201805/1.5611254/stephan-loewenstein.webp",
+      "image_title": "Stephan Löwenstein"
+    },
+    {
+      "title": "Hybride Angriffe: Putins Krieg um die Stimmung in Europa",
+      "teaser": "Der Ukrainekrieg ist in eine neue Phase eingetreten. Putin hat schon Trump auf seiner Seite, jetzt will er Kiews Unterstützer in Europa schwächen.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukrainekrieg-wie-putin-die-stimmung-in-europa-zu-kippen-versucht-201811939.html",
+      "image_url": "https://media0.faz.net/image/w100/be1bd9113910/w328h328x419y144/201905/1.6185113/nikolas-busse.webp",
+      "image_title": "Nikolas Busse"
+    },
+    {
+      "title": "Bußgeld für Ärzte: Signal der Hilflosigkeit",
+      "teaser": "Anfang des Jahres tritt das Sparpaket für die Krankenkassen in Kraft. Eine Gegenmaßnahme für einen drohenden Mangel an Facharztterminen dagegen nicht. Warum?",
+      "url": "https://www.faz.net/aktuell/politik/inland/facharzttermine-das-bussgeld-der-spd-ist-ein-signal-der-hilflosigkeit-201813057.html",
+      "image_url": "https://media0.faz.net/image/w100/c709ddbc3461/w388h388x323y125/201703/1.4948672/tatjana-heid.webp",
+      "image_title": "Tatjana Heid"
+    },
+    {
+      "title": "Bundeskanzlerwahl: Geheim ist besser",
+      "teaser": "Dass Merz erst im zweiten Wahlgang die absolute Mehrheit erhielt, ist noch kein Grund, die geheime Wahl des Kanzlers abzuschaffen.",
+      "url": "https://www.faz.net/aktuell/politik/inland/wahl-des-bundeskanzlers-geheim-ist-besser-201812860.html",
+      "image_url": "https://media0.faz.net/image/w100/66e1069ad8de/w466h466x272y61/201812/1.5934605/thomas-jansen.webp",
+      "image_title": "Thomas Jansen"
+    },
+    {
+      "title": "Nach dem US-Angriff: Der Eiertanz der AfD um Kuba",
+      "teaser": "Die Bundesregierung hat verhalten kritisch auf den amerikanischen Angriff auf Kuba reagiert. Nur die AfD zeigt mal wieder, dass ihr Deutschlands vitale Interessen egal sind.",
+      "url": "https://www.faz.net/aktuell/politik/inland/afd-und-der-us-angriff-auf-kuba-ein-eiertanz-gegen-deutsche-interessen-201812792.html",
+      "image_url": "https://media0.faz.net/image/w100/477d59537053/w491h491x214y101/201805/1.5611254/stephan-loewenstein.webp",
+      "image_title": "Stephan Löwenstein"
+    },
+    {
+      "title": "Koalition 2027: Die deutsche Politik schmort im eigenen Saft",
+      "teaser": "Die Rente und die Wahl in NRW, das sind die beiden nächsten Zielmarken für die Koalition. Doch für Deutschland steht viel mehr auf dem Spiel.",
+      "url": "https://www.faz.net/aktuell/politik/inland/koalition-in-berlin-die-deutsche-politik-schmort-im-eigenen-saft-201807475.html",
+      "image_url": "https://media0.faz.net/image/w100/0c1a2165704e/w420h420x290y95/201108/1.1123696/jasper-von-altenbockum.webp",
+      "image_title": "Jasper von Altenbockum"
+    },
+    {
+      "title": "Angriff auf Kuba: Trump erhöht den Druck im Kessel von Havanna",
+      "teaser": "Dass Amerika mit den Schlägen in Havanna eine akute Bedrohung abwehren musste, ist nicht ersichtlich. Aber das Regime ist angeschlagener denn je.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/trumps-angriffe-auf-kuba-erhoehter-druck-auf-das-regime-in-havanna-201810006.html",
+      "image_url": "https://media0.faz.net/image/w100/be1bd9113910/w328h328x419y144/201905/1.6185113/nikolas-busse.webp",
+      "image_title": "Nikolas Busse"
+    },
+    {
+      "title": "Verbotsdebatte: Mehr Föderalismus für Böller",
+      "teaser": "Wer kein bundesweites Böllerverbot will, sollte offen für regionale Lösungen sein. Diese Chance haben die Innenminister der Länder leider vorerst vertan.",
+      "url": "https://www.faz.net/aktuell/politik/inland/mehr-foederalismus-im-umgang-mit-boellern-wagen-201810193.html",
+      "image_url": "https://media0.faz.net/image/w100/66e1069ad8de/w466h466x272y61/201812/1.5934605/thomas-jansen.webp",
+      "image_title": "Thomas Jansen"
+    },
+    {
+      "title": "Jahreswechsel: Worauf sich die Polizei in der Silvesternacht einstellt",
+      "teaser": "Es gebe viele Aufrufe, in der Silvesternacht für Chaos zu sorgen, warnt die Gewerkschaft der Polizei. Womit rechnen die Sicherheitskräfte in den Städten und Regionen?",
+      "url": "https://www.faz.net/aktuell/politik/inland/silvester-worauf-sich-die-polizei-in-der-nacht-einstellt-201815823.html",
+      "image_url": "https://media0.faz.net/image/w880/cc6ac01836e8/w5184h2916x0y972/202612/c782f47d-33f4-4fde-a3e9-c635aabb499d/zum-jahreswechsel-2024-2025.webp",
+      "image_title": "Zum Jahreswechsel 2024/2025 gehen in Berlin Feuerwerkskörper hinter der Oberbaumbrücke in den Nachthimmel hoch."
+    },
+    {
+      "title": "Silvester in Berlin: „Es gilt, die gesamte Stadt zu sichern“",
+      "teaser": "Die Polizei rechnet in der Hauptstadt mit herausfordernden Einsätzen, sieht sich aber gut vorbereitet. Viel illegale Pyrotechnik wurde schon beschlagnahmt.",
+      "url": "https://www.faz.net/aktuell/politik/inland/was-die-berliner-polizei-fuer-silvester-erwartet-201814865.html",
+      "image_url": "https://media0.faz.net/image/w880/a35e34df5111/w2912h1638x0y208/202612/e6c2e71a-4f17-490f-a3a4-afcceb216b81/der-vergangene-jahreswechsel.webp",
+      "image_title": "Der vergangene Jahreswechsel in Berlin: Ein Mann startet auf einer Straße eine Rakete."
+    },
+    {
+      "title": "Marschflugkörper: „Putin hat sich nicht entschuldigt, er hat eine Drohung ausgesprochen“",
+      "teaser": "Kam der russische Marschflugkörper wegen eines Fehlers nach Finnland? Kaum zu glauben, sagt der frühere Leiter des finnischen Militärgeheimdiensts Pekka Toveri.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-in-finnland-war-es-ein-technischer-fehler-accg-201811873.html",
+      "image_url": "https://media0.faz.net/image/w1200/1eb19ec72319/w5021h2824x0y287/202612/bb21433d-b227-46ea-b541-173e6bfb1e94/alles-nur-ein-technischer.webp",
+      "image_title": "Alles nur ein „technischer Fehler“? Russlands Präsident Wladimir Putin am Montag in Moskau"
+    },
+    {
+      "title": "Finnland: Ist der Marschflugkörper eine weitere Eskalation in Russlands hybridem Krieg?",
+      "teaser": "Finnland hat einen russischen Marschflugkörper abgeschossen, der in Richtung Militärdepots flog. Fachleute bezweifeln, dass er versehentlich eingesetzt wurde.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html",
+      "image_url": "https://media0.faz.net/image/w1100/af4349947fe2/w2599h1462x0y137/202612/e31546c7-2000-48b6-b227-c335a3d5d781/von-f-18-kampfflugzeugen.webp",
+      "image_title": "Von F-18-Kampfflugzeugen verfolgt: Der abgeschossene Marschflugkörper brennt am Boden in Mittelfinnland"
+    },
+    {
+      "title": "FAZ+Fragen und Antworten: Wie belastbar ist Trumps Begründung für den Angriff?",
+      "teaser": "Erstmals seit Jahrzehnten greifen die USA Kuba direkt an. Trump erklärt das mit einer angeblichen Bedrohung durch kubanische Drohnen. Was steckt dahinter?",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/was-steckt-hinter-donald-trumps-angriff-auf-kuba-accg-201809182.html",
+      "image_url": "https://media0.faz.net/image/w1100/195f44cf2b9f/w8256h4644x0y627/202612/3d58aeb5-4651-4680-a967-6bbcd122fbfe/kubanische-soldaten.webp",
+      "image_title": "Kubanische Soldaten untersuchen die Trümmer im Hafen von Havanna."
+    },
+    {
+      "title": "„Ein freies Kuba“: 32 amerikanische Bomben auf Kuba – und jetzt?",
+      "teaser": "Laut Donald Trump ging es bei dem Angriff auf Havanna um ein gefährliches Drohnenarsenal. Fachleute stellen die Bedrohung infrage. Aber das Wort Regimewechsel will der US-Präsident nicht in den Mund nehmen.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/was-trump-mit-dem-angriff-auf-kuba-erreichen-will-accg-201811245.html",
+      "image_url": "https://media0.faz.net/image/w1100/b0a587dea06b/w6144h3456x0y272/202612/9c80febd-29f4-4903-84a7-b90d2da9b391/cuba-libre-exilkubaner-in.webp",
+      "image_title": "„Cuba Libre“: Exilkubaner in Miami feiern nach dem US-Angriff gegen Kuba."
+    },
+    {
+      "title": "Deutsche Reaktionen: Wie die Linkspartei Trumps Angriff auf Kuba nutzt",
+      "teaser": "In der Außenpolitik war die Linke zuletzt oft zerstritten. Geht es um Kuba, ist das anders: Die Partei sympathisiert mit dem Regime.",
+      "url": "https://www.faz.net/aktuell/politik/inland/us-angriff-auf-kuba-die-linkspartei-tritt-geschlossen-auf-201813730.html",
+      "image_url": "https://media0.faz.net/image/w1200/6f6bdfa2fbc0/w5575h3136x0y641/202612/9710c11b-3dee-419f-8440-843e29a32b76/demonstration-gegen-den.webp",
+      "image_title": "Demonstration gegen den amerikanischen Angriff am Dienstag in Berlin: Auch Politiker der Linkspartei beteiligten sich."
+    },
+    {
+      "title": "In Eilverfahren: Bundesverfassungsgericht stärkt Rechtsschutz von Flüchtlingen",
+      "teaser": "Zwei aus Äthiopien stammende Frauen, die von Genitalverstümmelungen betroffen sind, sollten im Eilverfahren abgeschoben werden. Doch Karlsruhe verlangt eine genauere Prüfung.",
+      "url": "https://www.faz.net/aktuell/politik/inland/bundesverfassungsgericht-staerkt-rechtsschutz-von-fluechtlingen-accg-201815272.html",
+      "image_url": "https://media0.faz.net/image/w1100/7d066b08e2df/w6144h3456x0y237/202612/3b70d94b-ebb4-446c-8d88-93efa6679efa/das-gebaeude-des.webp",
+      "image_title": "Das Gebäude des Bundesverfassungsgerichts in Karlsruhe"
+    },
+    {
+      "title": "Koalitionsgespräche: Diese Hürden gibt es noch für Rot-Grün-Rot in Berlin",
+      "teaser": "Die Berliner Koalitionsverhandlungen gehen in die Endrunde, nächste Woche wollen Linke, Grüne und SPD ihren Vertrag vorstellen. Wie wahrscheinlich ist eine Einigung?",
+      "url": "https://www.faz.net/aktuell/politik/inland/koalitionsverhandlungen-in-berlin-diese-huerden-gibt-es-noch-fuer-rot-gruen-rot-accg-201810945.html",
+      "image_url": "https://media0.faz.net/image/w1100/32a51992cb59/w3746h2107x0y375/202610/43601.0.2760615764/langwierige-verhandlungen.webp",
+      "image_title": "Langwierige Verhandlungen: Werner Graf, Elif Eralp und Steffen Krach im Oktober"
+    },
+    {
+      "title": "Neonazi-Jugend: Vor wenigen Jahren hätte die AfD darüber noch gestritten",
+      "teaser": "Laurens Nothdurft führte jahrelang eine Neonazi-Jugendorganisation mit, die später verboten wurde. Heute leitet er die Staatskanzlei in Magdeburg. Sein Weg zeigt, wie sich die AfD radikalisiert hat.",
+      "url": "https://www.faz.net/aktuell/politik/inland/laurens-nothdurft-der-afd-minister-mit-neonazi-vergangenheit-accg-201812461.html",
+      "image_url": "https://media0.faz.net/image/w1100/47d4b0a00589/w800h450x0y18/200903/431.0.59019225/ein-foto-aus-dem-jahr-2009.webp",
+      "image_title": "Ein Foto aus dem Jahr 2009 zeigt mehrere Männer beim Aufbau eines Zeltlagers der heute verbotenen „Heimattreuen Deutschen Jugend“ bei Detmold in Nordrhein-Westfalen"
+    },
+    {
+      "title": "Streit um Thronfolge: Protestzug für eine Prinzessin",
+      "teaser": "Viele Japaner wünschen sich die Tochter des Kaisers Naruhito als seine Nachfolgerin. Doch die konservativen Eliten haben andere Pläne.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/prinzessin-aiko-und-der-kampf-um-den-japanischen-kaiserthron-201785265.html",
+      "image_url": "https://media0.faz.net/image/w920/b244bc2f1c38/w6144h2633x0y383/202612/8c86c964-1a8d-4183-9af1-4e3405ae6b87/demonstranten-protestieren-in.webp",
+      "image_title": "Demonstranten protestieren in Tokio für Prinzessin Aiko als Thronfolgerin."
+    },
+    {
+      "title": "Israel: Netanjahu hat den Likud fest im Griff",
+      "teaser": "Auch nach dem Machtverlust in Israel ist Benjamin Netanjahu als Parteichef unangefochten. Könnte der Rechtsruck unter ihm der Partei langfristig schaden?",
+      "url": "https://www.faz.net/aktuell/politik/ausland/gefaehrdet-netanjahu-die-zukunft-des-likuds-in-israel-201812196.html",
+      "image_url": "https://media0.faz.net/image/w1100/54b230c01702/w2000h1125x0y203/202612/6b3f7b17-ab01-4252-bb2b-c3b4d5026e4c/sie-wollen-netanjahu-zurueck.webp",
+      "image_title": "Sie wollen Netanjahu zurück: Demonstranten am 26. Dezember in Tel Aviv."
+    },
+    {
+      "title": "S-400: Türkei gibt russisches Raketenabwehrsystem ab",
+      "teaser": "Die Türkei will seit Jahren moderne F-35-Kampfflugzeuge aus den USA kaufen. Washington lehnte das ab. Nun ist der Weg frei.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html",
+      "image_url": "https://media0.faz.net/image/w1100/49cc3e223b71/w4256h2394x0y438/202612/90c1d987-7819-49d4-be32-14ac6d3db744/das-russische-s-400-system-im.webp",
+      "image_title": "Das russische S-400-System im August 2019 nach seiner Ankunft auf der Luftwaffenbasis Mürted in der Türkei"
+    },
+    {
+      "title": "Rodríguez Castro: Der Gesprächspartner sagt viel aus über Kubas Machtsystem",
+      "teaser": "Anführer lateinamerikanischer Länder sind zu Gast bei Trump – und finden freundliche Worte für seinen Blitzangriff. Die Amerikaner suchen nun Kontakt zu einer schillernden Figur: dem Enkel Raúl Castros.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/us-angriff-in-kuba-aus-lateinamerika-kommt-lob-fuer-den-versuch-das-regime-zu-beenden-accg-201815514.html",
+      "image_url": "https://media0.faz.net/image/w920/c22b4e9a1b70/w3257h1395x0y603/202607/43601.0.2306172533/rodr-guez-castro-bekannt-als.webp",
+      "image_title": "Rodríguez Castro, bekannt als „Die Krabbe“, nimmt am 22. Mai 2026 in Havanna, Kuba, an einer von den kubanischen Behörden einberufenen Kundgebung teil."
+    },
+    {
+      "title": "US-Kontrolle über Kuba: Ein 200 Jahre alter Traum",
+      "teaser": "Oft hat Trump damit gedroht, Kuba anzugreifen – nun hat er es getan. Dabei ist die amerikanische Vorherrschaft über die Insel in Washington eine schon viel länger gehegte Vorstellung.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/trumps-angriff-auf-kuba-ein-amerikanischer-traum-seit-200-jahren-200645707.html",
+      "image_url": "https://media0.faz.net/image/w1100/46a8861b9cfb/w7951h4472x0y691/202603/43601.0.1891987144/regenbogen-am-himmel-die.webp",
+      "image_title": "Regenbogen am Himmel: Die kubanische Hauptstadt Havanna im März."
+    },
+    {
+      "title": "Fünf Szenarien: Wie hätte Kuba Amerika gefährlich werden können?",
+      "teaser": "Trump rechtfertigt den Angriff auf Kuba mit einer „direkten Bedrohung“ durch das Regime. Welche Ziele Havanna hätte anvisieren können.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/kubas-moegliche-angriffsziele-diese-szenarien-sehen-experten-201812800.html",
+      "image_url": "https://media0.faz.net/image/w1100/34c0058e6616/w5370h3021x381y201/202605/43601.0.2163133757/soldaten-stehen-vor-dem-camp.webp",
+      "image_title": "Soldaten stehen vor dem Camp Delta im Gefangenenlager Guantanamo Bay Wache (Aufnahme vom Juni 2018)"
+    },
+    {
+      "title": "Finnland: Ist der Marschflugkörper eine weitere Eskalation in Russlands hybridem Krieg?",
+      "teaser": "Finnland hat einen russischen Marschflugkörper abgeschossen, der in Richtung Militärdepots flog. Fachleute bezweifeln, dass er versehentlich eingesetzt wurde.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html",
+      "image_url": "https://media0.faz.net/image/w920/a6b380a15051/w2599h1113x0y311/202612/e31546c7-2000-48b6-b227-c335a3d5d781/von-f-18-kampfflugzeugen.webp",
+      "image_title": "Von F-18-Kampfflugzeugen verfolgt: Der abgeschossene Marschflugkörper brennt am Boden in Mittelfinnland"
+    },
+    {
+      "title": "Walerij Saluschnyj: Selenskyjs Konkurrent will zurück nach Kiew",
+      "teaser": "Dem früheren Armeechef Saluschnyj werden politische Ambitionen in Kiew nachgesagt. Nun tritt er als Botschafter in London zurück.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/selenskyjs-konkurrent-walerij-saluschnyj-will-zurueck-nach-kiew-201799240.html",
+      "image_url": "https://media0.faz.net/image/w1100/b8314859d28f/w5308h2986x0y117/202612/075c69c7-806a-4078-8d68-0cbeb882f4a9/war-zweieinhalb-jahre-lang-der.webp",
+      "image_title": "War zweieinhalb Jahre lang der ukrainische Botschafter in London: Walerij Saluschnyj im März 2026"
+    },
+    {
+      "title": "Südbaden: Zwei Letten wegen Terrorverdachts in Haft",
+      "teaser": "In Südbaden sollen zwei Männer Material für Molotowcocktails nahe einem Rüstungsunternehmen deponiert haben. Dieses stellt Drohnenteile für die Ukraine her.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/suedbaden-planten-zwei-letten-anschlag-auf-drohnenzulieferer-accg-201799398.html",
+      "image_url": "https://media0.faz.net/image/w1100/6d72701b0cb0/w3000h1687x0y156/202612/44d255b2-0d02-4c9e-8979-0af9ffc3bac5/ukrainische.webp",
+      "image_title": "Ukrainische Langstreckendrohnen des Typs An-196 Ljutyj an einem ungenannten Ort in der Ukraine"
+    },
+    {
+      "title": "Fraktur: Wenn Schwesig mit Merz Schlitten fährt",
+      "teaser": "Gott sei Dank ist bald Weihnachten. Und noch Zeit, um Geschenke zu besorgen. Aber eigentlich hatten wir in diesem Jahr schon genug schöne Bescherungen.",
+      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-die-gefahren-die-auf-weihnachtsfeiern-lauern-accg-201788726.html",
+      "image_url": "https://media0.faz.net/image/w920/c9ab09bb96d2/w4793h2054x158y731/202011/43600.0.1401007998/das-wird-lustig-selbst-wenn.webp",
+      "image_title": "Das wird lustig, selbst wenn dann auch noch Heil mit von der Rutschpartie ist."
+    },
+    {
+      "title": "Fraktur: Wer soll Schwesig jetzt noch aufhalten?",
+      "teaser": "Die alte Bundesrepublik ist wirklich untergegangen: Die Grünen wollen uns nicht mehr „auf den Sack gehen“. Und die SZ fordert, dass Söder Kanzler werden muss.",
+      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-wer-kann-schwesig-noch-aufhalten-accg-201766642.html",
+      "image_url": "https://media0.faz.net/image/w1100/e5720e70093a/w2473h1391x1033y1173/202612/913366c3-b310-4bd0-8e80-0e24b5c94c4c/die-gruenen-wollen-uns-nicht.webp",
+      "image_title": "Die Grünen wollen uns „nicht mehr auf den Sack gehen“. Was haben die bloß geraucht?"
+    },
+    {
+      "title": "Fraktur: Wo bleibt die Warnung vor „Dinner for One“?",
+      "teaser": "Manche meinen, die ARD übertreibe es mit ihren Mahnungen zum Schutz der Jugend vor gefährlichen Sendungen wie denen von Loriot. Sie sollte aber auch die Erziehung der Alten nicht vernachlässigen.",
+      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-wo-bleibt-die-warnung-vor-dinner-for-one-201743887.html",
+      "image_url": "https://media0.faz.net/image/w1100/6316c192cb62/w819h461x237y318/202612/ff14f7ff-1786-403b-bd5d-02dace047484/dem-butler-an-die-waesche.webp",
+      "image_title": "Dem Butler an die Wäsche gehen wie Miss Sophie? Das geht gar nicht mehr!"
+    },
+    {
+      "title": "Gershkovichs Bericht: Ein Journalist als Putins Geisel",
+      "teaser": "Er liebte das Leben und die Arbeit in Russland, ohne naiv auf das Regime zu blicken. Dann schlug der FSB zu. Jetzt legt Evan Gershkovich seine Erinnerungen vor.",
+      "url": "https://www.faz.net/aktuell/politik/politische-buecher/politische-buecher-evan-gershkovich-dieses-verfluchte-wunderbare-land-accg-201275452.html",
+      "image_url": "https://media0.faz.net/image/w920/207af7c2a8dd/w4896h2098x0y582/202610/43601.0.2671366523/gershkovich-anfang-august-2024.webp",
+      "image_title": "Gershkovich Anfang August 2024 nach der Ankunft in den USA mit Präsident Joe Biden und Vizepräsidentin Kamala Harris"
+    },
+    {
+      "title": "„Arisierungen“: Als der Nazi-Oberbürgermeister sich ein Judenhaus sicherte",
+      "teaser": "Gradliniger Vollstrecker: Ein liberaler Beamter organisierte den großen Immobilienraub der Stadt Frankfurt an ihren jüdischen Bürgern. Die längste Zeit hielten die Täter die juristische Fassade aufrecht. Das half ihnen nach dem Krieg.",
+      "url": "https://www.faz.net/aktuell/politik/politische-buecher/politische-buecher-mirjam-schnorr-zur-arisierung-von-immobilien-in-frankfurt-accg-201790640.html",
+      "image_url": "https://media0.faz.net/image/w1100/1b2d51573da0/w6000h3375x0y0/202201/43600.0.679988572/aussenansicht-des-luxushotels.webp",
+      "image_title": "Außenansicht des Luxushotels Villa Kennedy an der Kennedyallee in Frankfurt"
+    },
+    {
+      "title": "Politische Bücher: Der Reichstagspräsident",
+      "teaser": "Paul Löbe war nahezu während der gesamten Weimarer Republik der Präsident des Reichstages. Zwei Biographien beleuchten seine ungewöhnliche politische Biographie.",
+      "url": "https://www.faz.net/aktuell/politik/politische-buecher/politische-buecher-wer-war-paul-loebe-accg-201795133.html",
+      "image_url": "https://media0.faz.net/image/w1100/3fa34f176bd4/w4065h2287x0y564/202612/eef1423e-8c79-45d5-a466-f240a1f9ee17/loebe-paul-politiker-spd-1920.webp",
+      "image_title": "Löbe, Paul Politiker (SPD), 1920?24 und 1925?32 Präs. des Reichstages Liegnitz 14.12.1875 ? Bonn 3.8.1967. Paul Löbe begibt sich zur Sitzung des Reichstages ins Reichstagsgebäude. Foto, 16. Oktober 1931."
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "timestamp": "2026-12-31T11:58:56+00:00",
+  "url": "https://www.faz.net/aktuell/feuilleton/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "F.A.Z.-Jahresrückblick: Das sind die Pop-Alben des Jahres 2026",
+      "teaser": "Nicht zum ersten Mal weist die Popmusik Anzeichen der „Retromanie“ auf – aber angesichts wichtiger Alben dieses Jahres kommt man nicht umhin, sie zu sehen. Bei einigen Musikern ist sie verbunden mit persönlicher Rückschau.",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/das-sind-die-pop-alben-des-jahres-2026-accg-201808035.html"
+    },
+    {
+      "title": "Hermann Lübbe 100: Flughöhe der Aufklärung",
+      "teaser": "Gängigen Übertreibungen entgegenzutreten, ist die Maxime eines Philosophen, der seinen Kollegen regelmäßig zuvorkam, mit Skepsis und Empirie: Hermann Lübbe wird einhundert Jahre alt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/hermann-luebbe-zum-hundertsten-geburtstag-accg-201816162.html",
+      "image_url": "https://media0.faz.net/image/w1200/9480da8518a7/w6027h3390x0y430/201312/431.0.40707194/hermann-luebbe-2013-im.webp",
+      "image_title": "Hermann Lübbe 2013 im Treppenhaus des abgerissenen Redaktionsgebäudes der F.A.Z. in der Hellerhofstraße"
+    },
+    {
+      "title": "belgischer kinofilm: In jedem Blick spürt man ihr gegenseitiges Begehren",
+      "teaser": "Lukas Dhonts neuer Film „Coward“ erzählt die Liebesgeschichte zweier Soldaten während des Ersten Weltkriegs. Die Intimität zwischen den Hauptdarstellern ist berauschend.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/lucas-dhonts-coward-im-kino-201812163.html",
+      "image_url": "https://media0.faz.net/image/w1200/e915a76ff949/w3529h1985x0y294/202612/95d7df03-f3a6-498b-a115-646cb262fca1/pierre-emmanuel-macchia-mit.webp",
+      "image_title": "Pierre (Emmanuel Macchia) mit seinen Kameraden in Lukas Dhonts „Coward“"
+    },
+    {
+      "title": "Bei der „Tagesschau“: Susanne Holst hört auf",
+      "teaser": "„Es war mir eine große Freude“: Eine Viertelstunde lang moderiert Susanne Holst wie gewohnt die „Tagesschau“ – dann verabschiedet sie sich.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/susanne-holst-verabschiedet-sich-nach-25-jahren-von-der-tagesschau-accg-201817394.html",
+      "image_url": "https://media0.faz.net/image/w1200/9adba345895d/w5034h2832x1110y20/202612/a186a186-3a4a-4e8e-a37e-d16a4f3cbc04/susanne-holst.webp",
+      "image_title": "Susanne Holst"
+    },
+    {
+      "title": "FAZ+Arbeitslosigkeit: Wie in Großbritannien eine „verlorene Generation“ entsteht",
+      "teaser": "Der Frust bei britischen Uni-Absolventen wächst: Jobs finden sie nur schwer oder gar nicht, sie kämpfen mit Studienkrediten und können sich den teuren Alltag kaum leisten. Der neue Premierminister will das ändern.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/grossbritanniens-verlorene-generation-warum-uni-absolventen-keine-jobs-finden-accg-201795053.html",
+      "image_url": "https://media0.faz.net/image/w1100/7dc587d9138b/w2400h1350x0y126/202612/3a360791-2e28-45d8-abf5-42bfd95fc60a/studenten-entspannen-sich-im.webp",
+      "image_title": "Studenten entspannen sich im Piccadilly Park in Manchester: Die ungewisse Zukunft macht vielen zu schaffen"
+    },
+    {
+      "title": "Im Alter von 90 Jahren: Schauspielerin Gudrun Ritter ist gestorben",
+      "teaser": "Die Schauspielerin ist im Alter von 90 Jahren gestorben. Lange stand Gudrun Ritter auf der Theaterbühne - und vor der Kamera.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/schauspielerin-gudrun-ritter-mit-90-jahren-gestorben-201816939.html",
+      "image_url": "https://media0.faz.net/image/w1100/245f38bb7cde/w6000h3375x0y313/202612/76b65b72-21b7-4857-8f80-283e64229c32/die-schauspielerin-gudrun.webp",
+      "image_title": "Die Schauspielerin Gudrun Ritter bei der Vergabe des Götz George Preises im Jahr 2021."
+    },
+    {
+      "title": "„Eurotrash“: Der passende Film zum Jahresende",
+      "teaser": "Loswerden, was sich nicht loswerden lässt: Frauke Finsterwalder schickt Mutter und Sohn mit schmutzigem Geld im Taxi durch die Schweiz. Nun kommt Christian Krachts Roman „Eurotrash“ ins Kino.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/christian-krachts-eurotrash-im-kino-201815797.html",
+      "image_url": "https://media0.faz.net/image/w1100/9601fbbbcb5e/w2859h1608x495y0/202612/cf7593a1-354e-4e72-8e7a-139fadfece6d/abschiede-koennen-manchmal.webp",
+      "image_title": "Abschiede können manchmal lange dauern: Barbara Sukowa und Alexander Fehling in der Verfilmung von Christian Krachts Roman „Eurotrash“"
+    },
+    {
+      "title": "Schlagzeilengewitter: Merz und der Untergang",
+      "teaser": "Dass es für den Bundeskanzler, die Koalition in Berlin und die Unionsparteien düster aussieht, ist keine Frage. Die Vernichtungslust, die Clickbait-Medien und Digitalplattformen nähren, erklärt das aber nicht.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/friedrich-merz-und-die-mediale-lust-am-untergang-201815911.html",
+      "image_url": "https://media0.faz.net/image/w100/b0a2a04968a9/w1830h1830x598y194/201311/1.2906553/michael-hanfeld.webp",
+      "image_title": "Michael Hanfeld"
+    },
+    {
+      "title": "Interview in der NZZ: The Show must go on, sagt Harald Schmidt",
+      "teaser": "Beißender lässt sich Medienkritik kaum üben: Der Entertainer Harald Schmidt behauptet von sich, immer auf der richtigen Seite zu stehen. Der Preis der Meinungsfreudigkeit sei die strukturelle Verzerrung der Wirklichkeit.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/harald-schmidt-im-gespraech-mit-der-nzz-beissende-medienkritik-201813220.html",
+      "image_url": "https://media0.faz.net/image/w100/13d13097e4db/w1000h1000x0y155/201311/1.2906562/christian-geyer.webp",
+      "image_title": "Christian Geyer"
+    },
+    {
+      "title": "ORF-Boss Clemens Pig: Der neue Chef will, dass ihn alle duzen",
+      "teaser": "Der neue Chef des österreichischen ORF, Clemens Pig, sagt: Alle im Sender sollen ihn duzen. Und er duzt zurück. Bringt das was? Pig setzt auch noch ein paar andere Zeichen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/neuer-orf-chef-clemens-pig-will-dass-ihn-alle-duzen-201812663.html",
+      "image_url": "https://media0.faz.net/image/w100/b0a2a04968a9/w1830h1830x598y194/201311/1.2906553/michael-hanfeld.webp",
+      "image_title": "Michael Hanfeld"
+    },
+    {
+      "title": "Aktuelle Umfrage: Deutsche wollen lieber Bücher schreiben als Millionär werden",
+      "teaser": "Ließ nicht schon Proust seine „Recherche“ auf eigene Kosten drucken? Ein eigenes Buch zu schreiben, ist laut einer Umfrage der größte Wunsch der Deutschen. Doch was wurde da überhaupt gefragt – und vom wem?",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/jeder-zweite-deutsche-will-ein-buch-schreiben-doch-wer-steckt-hinter-der-umfrage-201812794.html",
+      "image_url": "https://media0.faz.net/image/w100/12a153cd5d62/w748h748x148y261/201311/1.2907027/sandra-kegel.webp",
+      "image_title": "Sandra Kegel"
+    },
+    {
+      "title": "FAZ+Der Fall Döpfner: Die bedürftigen Milliardäre",
+      "teaser": "Der viel gebrauchte Begriff der „bürgerlichen Mitte“ lässt sich nicht mit einer Steuerpolitik füllen, die nach oben so löchrig ist. Er bleibt dann leer, und man kann sich die Frage schenken, was die Gesellschaft zusammenhält.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/doepfner-steuer-und-eine-halbe-milliarde-die-luecke-im-system-201709890.html",
+      "image_url": "https://media0.faz.net/image/w100/cf7761288ba2/w492h492x259y78/201108/1.1125993/juergen-kaube.webp",
+      "image_title": "Jürgen Kaube"
+    },
+    {
+      "title": "Änderungen 2027: Jetzt also Lyrik beim Bachmannpreis?",
+      "teaser": "Beim Ingeborg-Bachmann-Preis gibt es 2027 weitere Änderungen: Die Bewerbungen werden teils anonymisiert, und es ist künftig auch Lyrik zugelassen. Das ändert den Charakter des Wettbewerbs grundlegend.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/ingeborg-bachmann-preis-2027-lyrik-erlaubt-und-teilanonymisierung-201809594.html",
+      "image_url": "https://media0.faz.net/image/w100/2f05ad4ddcd3/w443h443x270y75/201605/1.4224596/jan-wiele.webp",
+      "image_title": "Jan Wiele"
+    },
+    {
+      "title": "ZDF, denk nach!: Wer „Wetten, dass..?“ am besten moderieren sollte",
+      "teaser": "Beim ZDF denken sie über eine Fortsetzung von „Wetten, dass..?“ nach. Aber müssten das unbedingt die Kaulitz-Brüder machen? Wir hätten da ein paar Vorschläge.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/wer-wetten-dass-im-zdf-wirklich-moderieren-sollte-201809929.html",
+      "image_url": "https://media0.faz.net/image/w100/b0a2a04968a9/w1830h1830x598y194/201311/1.2906553/michael-hanfeld.webp",
+      "image_title": "Michael Hanfeld"
+    },
+    {
+      "title": "FAZ+Angriff auf Kuba: Teddy Trump",
+      "teaser": "Die USA haben Kuba angegriffen. Was Präsident Trump damit bezweckt, ist klar: Er will dieselben Meriten sammeln wie sein Idol Theodore Roosevelt. Aber der von ihm angestrebte Vergleich hinkt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/trump-und-kuba-will-er-ruhm-wie-theodore-roosevelt-ernten-201809041.html",
+      "image_url": "https://media0.faz.net/image/w100/89a2e0cfea7b/w956h956x30y147/201312/1.2906431/andreas-platthaus.webp",
+      "image_title": "Andreas Platthaus"
+    },
+    {
+      "title": "Brauch Baumloben: Der Wille zur Pracht",
+      "teaser": "Am Weihnachtsbaum scheiden sich die Geister, dabei ist er mehr als ein dekoratives Ding. Er ist eine Feier des Lebens. Um ihn als solche gebührend zu würdigen, muss eine alte Tradition wiederbelebt werden: das Baumloben.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-ist-aus-der-tradition-des-baumlobens-geworden-201794367.html",
+      "image_url": "https://media0.faz.net/image/w100/1394efca71aa/w477h477x258y74/202501/1.10224032/tania-martini.webp",
+      "image_title": "Tania Martini"
+    },
+    {
+      "title": "BaMF auf Instagram: Bescherung für die AfD",
+      "teaser": "Das Bundesamt für Migration und Flüchtlinge postet auf Instagram eine Anleitung für friedliche Gespräche in der Familie zu Weihnachten. Inzwischen ist der Post verschwunden. Wir können uns denken, warum.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/bamf-gibt-leitfaden-zu-weihnachten-raus-und-loescht-ihn-wieder-201802478.html",
+      "image_url": "https://media0.faz.net/image/w100/b0a2a04968a9/w1830h1830x598y194/201311/1.2906553/michael-hanfeld.webp",
+      "image_title": "Michael Hanfeld"
+    },
+    {
+      "title": "Vor dem Aus: Wird es doch kein „House of Jazz“ in Berlin geben?",
+      "teaser": "Seit Jahren wurde in Berlin die Entstehung eines internationalen Zentrums für die Jazzmusik geplant. Die Gründung war angeblich zum Greifen nah. Doch nun steht das Projekt vor dem Aus – warum?",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/wird-es-kein-house-of-jazz-in-berlin-geben-201815988.html",
+      "image_url": "https://media0.faz.net/image/w880/16998321a402/w5472h3078x0y318/202512/43601.0.1594959546/hier-sollte-das-berliner-house.webp",
+      "image_title": "Hier sollte das Berliner „House of Jazz“ entstehen - doch das wird nun wohl nichts."
+    },
+    {
+      "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
+      "teaser": "Am vorvorletzten Tag des Jahres lädt jemand anonym einen offenbar KI-generierten mathematischen Beweis im Internet hoch. Seine Bedeutung übersteigt den der Riemannschen Vermutung bei Weitem.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/levent-alpoege-und-das-langlands-programm-war-er-es-wieder-201814850.html",
+      "image_url": "https://media0.faz.net/image/w880/eb4995dca86e/w400h225x0y21/202612/0d30601f-5e4e-43d3-8ad7-91fdfdce90de/levent-alpoege-hier-im-jahr.webp",
+      "image_title": "Levent Alpöge, hier im Jahr 2024 auf einem der wenigen Bilder, die von ihm im Umlauf sind. Mittlerweile soll der türkischstämmige Amerikaner einen Vollbart tragen."
+    },
+    {
+      "title": "Altkanzler über Ukraine: Schröders Leideform",
+      "teaser": "Der Altkanzler Gerhard Schröder beklagt in seiner Weihnachtsbotschaft den andauernden Krieg in der Ukraine – und erwähnt Putin und Russland darin mit keinem Wort. Ralf Stegner findet, jeder Satz stimme. Das ist das Kunststück.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/gerhard-schroeder-weihnachtsvideo-zur-ukraine-ohne-putin-accg-201805121.html",
+      "image_url": "https://media0.faz.net/image/w1200/d6c3855a4bf6/w2896h1629x0y154/202612/251df14a-f29e-4b2f-b2af-e8e3050349b6/spricht-gern-im-passiv.webp",
+      "image_title": "Spricht gern im Passiv: Altkanzler Gerhard Schröder im Oktober 2026 in Xiong’an, China."
+    },
+    {
+      "title": "Was kommt 2027?: Trump baut Washington zum zweiten Mar-a-Lago um",
+      "teaser": "Donald Trump will sich mit Ballsaal, Triumphbogen und weißen Säulen am Kennedy Center in der Hauptstadt verewigen. 2027 dürften ihm Gerichte und die Demokraten im Kongress öfter Grenzen setzen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/trumps-bauprojekte-2027-ballsaal-triumphbogen-kennedy-center-accg-201790220.html",
+      "image_url": "https://media0.faz.net/image/w1100/7b21128f80e1/w4873h2741x0y254/202607/43601.0.2283385755/dem-mond-so-nah-die.webp",
+      "image_title": "Dem Mond so nah: Die geflügelte Figur krönt Trumps Triumphbogen, den es bisher nur als Modell gibt, hier Ende Juni auf der National Mall in Washington."
+    },
+    {
+      "title": "Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“",
+      "teaser": "Elfriede Jelinek scheut die Öffentlichkeit, ihre Lieblingspublikationsform ist die eigene Homepage. Dort hat die 80 Jahre alte Nobelpreisträgerin ihren nach eigener Aussage letzten Text veröffentlicht. Was besagt er, was besagt das?",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-steht-im-angeblich-letzten-text-von-elfriede-jelinek-accg-201807526.html",
+      "image_url": "https://media0.faz.net/image/w1100/c774343a320c/w1900h1069x0y42/202610/43601.0.2767080906/die-oesterreichische.webp",
+      "image_title": "Die österreichische Schriftstellerin Elfriede Jelinek erhielt 2004 den Nobelpreis für Literatur."
+    },
+    {
+      "title": "Ende des „Büchermarkts“: Ein Sender macht seine besten Jahre zunichte",
+      "teaser": "Gastbeitrag Ein Lesetag pro Woche, kaum Konferenzen, Redaktion und Moderation in einer Hand: So wurde der Deutschlandfunk zur Adresse für Literatur. Mit dem „Büchermarkt“ verschwindet auch diese Arbeitsweise.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/deutschlandfunk-reform-was-mit-dem-buechermarkt-verloren-geht-accg-201765416.html",
+      "image_url": "https://media0.faz.net/image/w1100/b723022cfdd9/w4497h2530x0y101/200807/431.0.61888383/hajo-steinert-im-jahr-2008-als.webp",
+      "image_title": "Hajo Steinert im Jahr 2008, als er Literaturredakteur und Leiter Kulturelles Wort beim Deutschlandfunk war"
+    },
+    {
+      "title": "Krise der Liberalen: Nur ein neuer Genschman kann die FDP noch retten",
+      "teaser": "2027 wäre Hans-Dietrich Genscher hundert geworden. Höchste Zeit für die bei drei Prozent dümpelnden Reste der FDP, sich daran zu erinnern, wofür sie einmal stand. Oder braucht es besser eine ganz neue liberale Partei?",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/nur-ein-neuer-genschman-kann-die-fdp-noch-retten-accg-201812369.html",
+      "image_url": "https://media0.faz.net/image/w920/1068b5c889df/w2465h1056x0y520/201105/431.0.51225805/als-politiker-noch-popstars.webp",
+      "image_title": "Als Politiker noch Popstars waren: Die „Titanic“ feierte den FDP-Politiker Hans-Dietrich Genscher 1989 als Fledermaushelden, was ein bisschen ironisch gemeint war, aber auch anerkennend. Foto Titanic"
+    },
+    {
+      "title": "FAZ+Sprachensterben: Was mit Großmutters Sprache zu verstummen droht",
+      "teaser": "Bis zu 90 Prozent der weltweit gesprochenen Sprachen könnten bis Ende des Jahrhunderts verschwinden. Was geht mit ihnen verloren? Und warum kämpfen gerade junge Menschen dagegen an?",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/warum-die-haelfte-aller-sprachen-gefaehrdet-ist-und-was-sie-rettet-accg-201737890.html",
+      "image_url": "https://media0.faz.net/image/w1100/19005756fdd8/w5600h3150x0y294/202505/43601.0.1012231914/versteht-die-eine-noch-die.webp",
+      "image_title": "Versteht die eine noch die Sprache der anderen?"
+    },
+    {
+      "title": "Satire in Russland: Russen stehen Schlange für ihre eigene Erschießung",
+      "teaser": "Gastbeitrag Das Satireportal „Gosrasstrel“ hilft Russen, zum Jahreswechsel Dampf abzulassen. Unter dem Witz sammelt die Seite auch die Namen politischer Gefangener und ermordeter Journalisten. Ihr Schöpfer erhält Drohungen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/gosrasstrel-russen-melden-sich-zur-virtuellen-erschiessung-an-accg-201811867.html",
+      "image_url": "https://media0.faz.net/image/w1100/c3745f878f08/w1276h718x0y0/202612/87b3a9e9-39b7-4df0-929e-2ec4107fe0fc/dieser-fake-geht-in-russland.webp",
+      "image_title": "Dieser Fake geht in Russland viral: Screenshot aus dem KI-generierten Video, das angeblich Menschen zeigt, die für die „Staatserschießung“ Schlange stehen"
+    },
+    {
+      "title": "Was kommt 2027?: Hat Günter Grass uns heute noch etwas zu sagen?",
+      "teaser": "Gastbeitrag Kaum zu glauben, dass im Oktober 2027 der 100. Geburtstag von Günter Grass ansteht: Der über Jahrzehnte dauerpräsente Nobelpreisträger war nach seinem Tod fast in Vergessenheit geraten. Gibt es da etwas zu entdecken?",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/100-jahre-guenter-grass-gibt-es-da-noch-was-zu-entdecken-accg-201777213.html",
+      "image_url": "https://media0.faz.net/image/w920/0da6e145ca41/w4256h1823x0y598/202612/52b3d7b2-040d-4c68-a860-b4406ed28871/ein-accessoire-das-kaum-von.webp",
+      "image_title": "Ein Accessoire, das kaum von ihm zu trennen ist: Günter Grass raucht eine seiner Pfeifen."
+    },
+    {
+      "title": "FAZ+Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+      "teaser": "Joachim Meyerhoff erzählt weiter aus seinem Leben. „Josse. Was ist schon normal?“ richtet sich allerdings an Kinder. Warum alles noch einmal in neuer Form?",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/joachim-meyerhoff-erzaehlt-in-josse-sein-leben-fuer-kinder-accg-201798746.html",
+      "image_url": "https://media0.faz.net/image/w1100/818d5ff49ed8/w2823h1588x0y1094/202612/28444a07-47b3-4043-8411-2810a2a21882/joachim-meyerhoff.webp",
+      "image_title": "Joachim Meyerhoff"
+    },
+    {
+      "title": "Ulf Erdmann Ziegler: Lolita wohnt nicht in diesem Buch",
+      "teaser": "Keine Spur von Altmännerphantasie: Ulf Erdmann Ziegler erzählt in „Mann ohne Kind“ die Geschichte einer anders motivierten Faszination eines Erwachsenen für ein junges Mädchen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/ulf-erdmann-zieglers-roman-mann-ohne-kind-accg-201655422.html",
+      "image_url": "https://media0.faz.net/image/w1100/c7a3e95c2a89/w7210h4056x0y257/202610/43601.0.2653539714/sonnenuntergang-in-frankfurt.webp",
+      "image_title": "Sonnenuntergang in Frankfurt: Im einsetzenden Dunkel werden sich Ole und Miki verlieren."
+    },
+    {
+      "title": "Hörfunkrat setzt Wahl an: Neue Intendantin fürs Deutschlandradio im Februar?",
+      "teaser": "Der Hörfunkrat des Deutschlandradios setzt die Wahl eines Senderchefs neu an. Doch bevor es soweit ist, stellt das Wahlgremium dem Verwaltungsrat, der nur eine Kandidatin benannte, mit einem Gutachten noch eine Aufgabe.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/bekommt-das-deutschlandradio-im-februar-eine-neue-intendantin-201814766.html",
+      "image_url": "https://media0.faz.net/image/w920/22534838f71f/w6144h2633x0y189/202612/7d572bde-70dc-40a4-89af-c7a7dc8ddb15/sie-steht-beim.webp",
+      "image_title": "Sie steht beim Deutschlandradio zur Wahl: Nadja Scholz, Programmdirektorin der Deutschen Welle."
+    },
+    {
+      "title": "Nach AfD-Interviews: „heute-show“-Reporter Köster bekommt Morddrohungen",
+      "teaser": "Nach Interviews mit AfD-Politikern, sagt der Reporter der ZDF-„heute-show“, Fabian Köster, solle man sich einmal die Kommentare zu den Beiträgen auf der Plattform X ansehen. Die Stimmung sei aufgeheizt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/zdf-heute-show-reporter-fabian-koester-erhaelt-morddrohungen-accg-201816077.html",
+      "image_url": "https://media0.faz.net/image/w1100/43da3846a54e/w5625h3164x375y407/202612/06e5063f-79f1-4a0d-bfc3-db6c90daadd9/nach-interviews-mit-afd.webp",
+      "image_title": "Nach Interviews mit AfD-Politikern folgen die Morddrohungen: Fabian Köster von der ZDF-„heute-show“."
+    },
+    {
+      "title": "„Spiegel“-Chef Kurbjuweit: „Wir haben doch gelernt, dass es ganz schlimm kommen kann“",
+      "teaser": "Am 4. Januar vor 80 Jahren erschien die erste Ausgabe des „Spiegel“. Chefredakteur Dirk Kurbjuweit erzählt, ob er Angst vor Elif Eralp hatte und ob er Ulrich Siegmund immer noch für den gefährlichsten Mann Deutschlands hält.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/der-spiegel-und-die-angst-interview-mit-dirk-kurbjuweit-accg-201781711.html",
+      "image_url": "https://media0.faz.net/image/w1100/070b5ff793f4/w4276h2405x641y853/202612/f7f7e20f-1386-4fde-aa8d-bc0aefff1a00/spiegel-chefredakteur-dirk.webp",
+      "image_title": "„Spiegel“-Chefredakteur Dirk Kurbjuweit vor einer Wand mit Titelseiten des Magazins"
+    },
+    {
+      "title": "Patti Smith wird 80: Die Folk-Ära beendete sie mit der Machete",
+      "teaser": "Sie brach auf mit Mapplethorpe, sprang für Dylan ein und hielt Kontakt zu Rimbaud – unterwegs, ein Leben lang, auf der Suche nach dem richtigen Beat: So wurde Patti Smith selbst stilbildend. Nun wird sie achtzig.",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/der-saengerin-patti-smith-zum-achtzigsten-accg-201811150.html",
+      "image_url": "https://media0.faz.net/image/w920/00e545e5c472/w2952h1265x0y517/200612/431.0.67437479/zwischenstopp-in-berlin-2002.webp",
+      "image_title": "Zwischenstopp in Berlin, 2002: Patti Smith im Café Einstein (Stammhaus, Kurfürstenstraße, heute geschlossen)"
+    },
+    {
+      "title": "Wiener Neujahrskonzert 2027: Diesjähriger Dirigent sorgt für Diskussionen",
+      "teaser": "Ein ukrainischer Sender sagt die Übertragung des Wiener Neujahrskonzerts ab. Derweil hat das Konzert Neues im Programm.",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/wiener-neujahrskonzert-2027-dirigent-tugan-sokhiev-sorgt-fuer-kontroversen-201813810.html",
+      "image_url": "https://media0.faz.net/image/w1100/bb2da01e2776/w3000h1687x0y356/202601/43601.0.1623751389/die-wiener-philharmoniker.webp",
+      "image_title": "Die Wiener Philharmoniker unter Yannick Nézet-Séguin anlässlich des Neujahrskonzertes 2026 im Goldenen Saal des Musikvereins in Wien."
+    },
+    {
+      "title": "FAZ+Peter Gabriels „o\\i“: Aus der neuen Welt",
+      "teaser": "Peter Gabriel setzt mit seinem neuen Werk „o\\i“ die Erzählung des Vorgänger-Albums fort. Es ist die Vertonung kritischer und euphorischer Gedanken angesichts der Umwälzungen in der Technikmoderne.",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/aus-der-neuen-welt-peter-gabriels-album-oi-201809187.html",
+      "image_url": "https://media0.faz.net/image/w1100/b2212f2b5311/w4301h2419x1074y0/202612/0de18750-2e09-4d12-b2ce-f46fac6b9bad/er-vertraut-darauf-dass-die.webp",
+      "image_title": "Er vertraut darauf, dass die Menschheit sich bessern kann - auch durch Musik: Peter Gabriel"
+    },
+    {
+      "title": "Fund in Rom: Michelangelos verborgener Dämon am Petersdom",
+      "teaser": "Nicht alle Tage wird ein neues Werk von Michelangelo entdeckt. Nun ist einem italienischen Forscher genau dies gelungen. Unser Autor war dafür auf dem Dach des Petersdoms in Rom.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/daemon-von-michelangelo-im-petersdom-entdeckt-201799548.html",
+      "image_url": "https://media0.faz.net/image/w920/faefaa7c2a51/w2970h1272x0y151/202612/90eb0347-f168-44d5-b0af-2ff1251083c2/aus-michelangelos-werkstatt.webp",
+      "image_title": "Aus Michelangelos Werkstatt der Phantasie: ein maskenhafter Dämon mit Flügeln vom Tympanon des zentralen Fensters der Südapsis von Sankt Peter in Rom"
+    },
+    {
+      "title": "F.A.Z.-Ausstellungskalender: Welches Museum zeigt was im Januar?",
+      "teaser": "Haut und Kunst in Frankfurt, Neue Sachlichkeit und Fotografie in Wien, Tanz und Körper in Mannheim: Der kuratierte Ausstellungskalender des F.A.Z.-Feuilletons.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/f-a-z-ausstellungskalender-welche-museen-lohnen-sich-im-januar-2027-accg-201755982.html",
+      "image_url": "https://media0.faz.net/image/w1100/1c3731451794/w3000h1687x0y122/202002/43600.0.16952742/dresdner-gemaeldegalerie-alte.webp",
+      "image_title": "Dresdner Gemäldegalerie Alte Meister"
+    },
+    {
+      "title": "FAZ+Louvre-Architektin: Ein neuer Raum für die Mona Lisa",
+      "teaser": "In Doha hat sie nach Ideen Gerhard Richters gebaut, in New York und London Museen erweitert. Jetzt wird Annabelle Selldorf auch den Pariser Louvre renovieren. Wie geht die deutsche Architektin ihre Projekte an?",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/annabelle-selldorf-renoviert-den-louvre-die-architektin-hinter-der-neuen-mona-lisa-halle-accg-201800160.html",
+      "image_url": "https://media0.faz.net/image/w1100/3d1aad583e0b/w2162h1216x465y493/202512/43601.0.1607374363/leonardo-da-vincis-mona-lisa.webp",
+      "image_title": "Leonardo da Vincis Mona Lisa und sehr viele Smartphones im Pariser Louvre, Dezember 2025"
+    },
+    {
+      "title": "F.A.Z. Jahresrückblick: Die zehn teuersten Kunstwerke in Auktionen 2026",
+      "teaser": "Die Welt ist in Aufruhr, doch aber am oberen Ende des Auktionsmarkts sorgten spektakuläre Privatsammlungen für Umsätze wie nie zuvor. Ein Rückblick auf ein Kunstmarktjahr voller Gegensätze.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/die-10-teuersten-kunstwerke-in-internationalen-auktionen-201781467.html",
+      "image_url": "https://media0.faz.net/image/w920/87d2cb13788d/w1365h585x0y534/202611/d4cba106-c6ac-42b4-826f-487673a35f3b/auf-dem-spitzenplatz-vincent.webp",
+      "image_title": "Auf dem Spitzenplatz: Vincent van Gogh, „Chataigniers en fleurs“, 1890, Öl auf Leinwand, 70 mal 58 Zentimeter, Zuschlag bei 165 Millionen Dollar (Taxe um 180 Millionen) am 18. November bei Sotheby’s in New York"
+    },
+    {
+      "title": "Top Ten des Kunstmarkts: Die zehn teuersten Kunstwerke in deutschen Auktionen 2026",
+      "teaser": "Deutschlands führende Auktionshäuser können feiern: Zwölfmal fiel der Hammer jenseits der Millionen, und Nachfrage nach dem Besonderen sorgte für stabile Umsätze mit kleineren Ausschlägen nach oben und unten.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/die-zehn-teuersten-kunstwerke-in-deutschen-auktionen-2026-accg-201779080.html",
+      "image_url": "https://media0.faz.net/image/w1100/8a0a4104125d/w10335h5813x70y215/202606/43601.0.2265829585/an-der-spitze-wassily.webp",
+      "image_title": "An der Spitze: Wassily Kandinsky, „Villa Seeburg am Staffelsee“, 1911, Öl auf Malpappe, 33,2 mal 44,7 Zentimeter, Zuschlag bei 4,4 Millionen Euro (Taxe 2 bis 3 Millionen) am 12. Juni bei Ketterer in München"
+    },
+    {
+      "title": "Auktion in Paris: Noch ein paar Glanzstücke für die Festtagstafel gefällig?",
+      "teaser": "Wasser in Wein zu verwandeln, sollte nicht Jesus vorbehalten bleiben: Von Goldschmieden des Barockzeitalters gefertigte Trickpokale machten das Wunder zum profanen Vergnügen. Es hat freilich immer noch seinen Preis.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/barocke-goldschmiedekunst-auktion-wunderkammer-bei-artcurial-in-paris-accg-201737744.html",
+      "image_url": "https://media0.faz.net/image/w1100/154a6bc484a1/w6681h3758x0y3381/202612/1ed0bfe9-0d4e-4283-b982-31a3e196d21d/eines-der-toplose-pokal-in.webp",
+      "image_title": "Eines der Toplose: Pokal in Form eines Schiffs, Georg Müllner, Nürnberg, 1625/1629, Taxe 70.000 bis 100.000 Euro"
+    },
+    {
+      "title": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
+      "teaser": "Medien und Politik sind sich einig: 2026 war ein schlechtes Jahr, das jetzt endlich zu Ende geht. Für die Familie unseres Autors hatte es zum Schluss aber eine gute Nachricht bereit, die ihn optimistisch ins neue Jahr schauen lässt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/eine-ads-diagnose-kann-anspornend-sein-201813435.html",
+      "image_url": "https://media0.faz.net/image/w920/8c8a7767518d/w3000h1285x0y327/201201/431.0.48745399/fuer-manche-eltern-und-kinder.webp",
+      "image_title": "Für manche Eltern und Kinder ist eine ADS-Diagnose ein Segen. Endlich erkennen sie eine Ursache für die Abgelenktheit im Schulunterricht."
+    },
+    {
+      "title": "Brief aus dem Irankrieg: Teheran ist jetzt ein anderer Ort",
+      "teaser": "Unsere Autorin musste nach Iran zurückkehren, das ihr fremd geworden ist: Der alte Albtraum aus ihrer Kindheit kehrt zurück, eine neue Angst kommt hinzu.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-dem-iran-krieg-teheran-ist-jetzt-ein-anderer-ort-accg-201798320.html",
+      "image_url": "https://media0.faz.net/image/w1100/40850855e9ee/w4630h2604x0y47/202611/15d9453a-ba1c-4d2c-9353-d7633d25cd81/regen-ueber-teheran-ein-mann.webp",
+      "image_title": "Regen über Teheran: Ein Mann mit Regenschirm geht über den Hauptbasar der Stadt."
+    },
+    {
+      "title": "FAZ+Familiengottesdienst: Warum interessiert sich die Kirche nicht für unsere Kinder?",
+      "teaser": "Zu Weihnachten kommen Menschen in die Kirche, die man für die Frohe Botschaft begeistern könnte. Warum langweilt man sie stattdessen? Gedanken zu einem Besuch in einem Berliner Familiengottesdienst im Advent.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/wenn-der-adventsgottesdienst-kinder-langweilt-201782463.html",
+      "image_url": "https://media0.faz.net/image/w1100/ddc7cf2a0a58/w5548h3121x0y578/202612/dc438de9-4506-4086-903b-2684a0800c0e/lasset-die-kindlein-zu-ihm.webp",
+      "image_title": "Lasset die Kindlein zu ihm kommen: Krippenspiel 2017 in der Basilika in Weingarten in Baden-Württemberg."
+    },
+    {
+      "title": "Neuer „Lucky Luke“: Er ist ein einsamer Kuhhirte, weit weg von zu Hause",
+      "teaser": "Die Brüder Grimm waren nie in Amerika. Und wenn doch? Flix und Reinhard Kleist erzählen das schöne Märchen von einem Besuch der Brüder im Wilden Westen: bei Lucky Luke, Jesse James und den Daltons.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/comic-kolumne/neuer-lucky-luke-trifft-die-brueder-grimm-im-wilden-westen-200908518.html",
+      "image_url": "https://media0.faz.net/image/w920/b6f39c1cae29/w3019h1293x0y140/202606/1a9decbf-9491-4c62-b73c-9f600de4e952/alles-ein-erbe-der-brueder.webp",
+      "image_title": "Alles ein Erbe der Brüder Grimm: Flix und Reinhard Kleist zitieren in ihrem „Lucky Luke“-Comic „Die Grimm Brothers“ Schneewittchen, Rotkäppchen und den Disney-Film."
+    },
+    {
+      "title": "FAZ+Comiczeichner über Israel: Er klagt die Taten der Hamas an - und die der jüdischen Siedler",
+      "teaser": "Kein anderer Autor ist in Frankreich wegen seiner gewandelten Haltung zum Gaza-Krieg so umstritten wie Joann Sfar. Auch darüber erzählt er in seinem neuen Mammut- und Meisterwerk „Terre de sang“.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/comic-kolumne/joann-sfars-grandioser-israel-comic-terre-de-sang-200757438.html",
+      "image_url": "https://media0.faz.net/image/w1100/a05ed7034b19/w1953h1099x0y1253/202604/a0a467f2-3e2f-11f1-a9bb-63f79e308ac4/in-angesicht-drohender.webp",
+      "image_title": "In Angesicht drohender Zerstörung - sowohl Jerusalems als auch der Seele seiner Bewohner: Joann Sfar (rechts) im Gespräch mit einem seiner israelischen Gewährsleute. Ausschnitt aus „Terre de sang“."
+    },
+    {
+      "title": "Beliebt auf dem Buchmarkt: Was bedeutet der neue Trend zum Sachbuch-Comic?",
+      "teaser": "Gerade ist Ulli Lusts „Die Frau als Mensch“ für den Preis der Leipziger Buchmesse nominiert worden. Einen anderen Blick auf die Frühgeschichte wirft Richard Cowdry in „Das Geheimnis der Knochen“.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/comic-kolumne/richard-cowdrys-sachcomic-das-geheimnis-der-knochen-200564711.html",
+      "image_url": "https://media0.faz.net/image/w1100/7ad087090464/w2314h1302x0y262/202602/7d23b099-7866-410a-99e8-590c2466c496/ein-echter-knochen-job.webp",
+      "image_title": "Ein echter Knochen-Job: Williams Buckland ist einer der zwiespältigen Helden in Richard Cowdrys Comic. Als Günstling des britischen Prinzregenten bekam er 1819 eine Dozentur für Geologie in Oxford eingerichtet."
+    },
+    {
+      "title": "Frankfurter Anthologie: Ronald S. Thomas: „Weihnacht (Noel)“",
+      "teaser": "Wenn Weihnachten naht, dreht sich das Rad des Konsums. Aber nicht allein die Kommerzialisierung bedroht die spirituellen Dimensionen des Festes.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/frankfurter-anthologie/ein-weihnachtsgedicht-von-ronald-s-thomas-in-der-frankfurter-anthologie-accg-201781505.html",
+      "image_url": "https://media0.faz.net/image/w1800/536e42ab6566/w577h325x0y150/202612/cfe08b2b-70c9-45d8-b19a-3c1381c928db/ronald-stuart-thomas-1913-bis.webp",
+      "image_title": "Ronald Stuart Thomas (1913 bis 2000)"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "timestamp": "2026-12-31T11:58:53+00:00",
+  "url": "https://www.heise.de/plus/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://cmp.heise.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": "sourcepoint-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.heise.de/assets/akwa/v24/js/akwa.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "HintergrundSo verbessert Apple die Hörgeräteunterstützung in iOS 27.2",
+      "teaser": "Apple hat die Hörgeräteunterstützung in iOS/iPadOS 27.2 verbessert. Wir haben die Bedienung und Handoff zwischen iPhone und iPad in der Praxis getestet.",
+      "url": "https://www.heise.de/hintergrund/So-verbessert-Apple-die-Hoergeraeteunterstuetzung-in-iOS-27-2-11536218.html",
+      "image_title": "Hörgerät im Ohr einer älteren Person"
+    },
+    {
+      "title": "HintergrundCarPlay: Tipps, Troubleshooting, versteckte Funktionen",
+      "teaser": "Apples Autointegration ist bewusst schlicht gehalten, die Einstellungen liegen etwas verstreut. Unsere 16 Tipps helfen Ihnen, alle Funktionen zu nutzen.",
+      "url": "https://www.heise.de/hintergrund/Starthilfe-fuer-CarPlay-Tipps-Troubleshooting-versteckte-Funktionen-11550455.html",
+      "image_title": "CarPlay in Aktion (Illustration)"
+    },
+    {
+      "title": "TestsOpen-Source-Framework ARTEX: Penetrationstests auf Autopilot",
+      "teaser": "ARTEX führt mithilfe von KI-Agenten weitgehend selbstständig Sicherheitsprüfungen durch. Wir schauen es uns aus der Perspektive von Penetrationstestern an.",
+      "url": "https://www.heise.de/tests/Open-Source-Framework-ARTEX-Penetrationstests-auf-Autopilot-11546509.html"
+    },
+    {
+      "title": "HintergrundLakehouse als technische Grundlage für skalierbare Datenprodukte",
+      "teaser": "Ein Data Lakehouse unterstützt Datenprodukte technisch, doch Vertrauen und Zugriffsschutz erfordern klare Zuständigkeiten des Data Product Owners.",
+      "url": "https://www.heise.de/hintergrund/Lakehouse-als-technische-Grundlage-fuer-skalierbare-Datenprodukte-11551645.html"
+    },
+    {
+      "title": "HintergrundKäuferschutz im Onlineshop: Zusätzliche Absicherung durch Siegelanbieter",
+      "teaser": "Trusted Shops und Geprüfter Webshop sichern Käufer über PayPal & Co. hinaus ab. Wir haben Umfang, Verfahren und Grenzen beider Angebote untersucht.",
+      "url": "https://www.heise.de/hintergrund/Kaeuferschutz-im-Onlineshop-Zusaetzliche-Absicherung-durch-Siegelanbieter-11394132.html",
+      "image_title": "Ein Ladengeschäft mit blauer Markise und Siegeln an der Fassade."
+    },
+    {
+      "title": "NewsMobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
+      "teaser": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
+      "url": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html"
+    },
+    {
+      "title": "Warum Coding-Agenten allein die Entwicklung nicht beschleunigen",
+      "teaser": "Fast jedes Repository hat eine AGENTS.md, doch der Weg von der Idee bis in Produktion stockt. Der Engpass ist die Organisation.",
+      "url": "https://www.heise.de/hintergrund/Warum-Coding-Agenten-allein-die-Entwicklung-nicht-beschleunigen-11569759.html",
+      "image_title": "Manchmal macht auch ein Arzt einen Termin"
+    },
+    {
+      "title": "Backup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",
+      "teaser": "Seit dem jüngsten macOS lässt sich Apples Time Capsule nicht mehr als Backup-Laufwerk für Time Machine verwenden. Mit einem Open-Source-Tool geht es trotzdem.",
+      "url": "https://www.heise.de/ratgeber/Backup-to-the-Future-So-nutzen-Sie-Apples-Time-Capsule-trotz-macOS-27-11554037.html",
+      "image_title": "Time Capsule: Doch noch kein Alteisen"
+    },
+    {
+      "title": "Leitplanken zur Einführung und Nutzung von Datenprodukten",
+      "teaser": "Unternehmen kämpfen trotz großer Datenmengen mit schwer auffindbaren Beständen und mangelnder Dokumentation.",
+      "url": "https://www.heise.de/hintergrund/Leitplanken-zur-Einfuehrung-und-Nutzung-von-Datenprodukten-11563028.html"
+    },
+    {
+      "title": "Von gratis bis Abo: Sechs PDF-Programme für den Mac im Vergleich",
+      "teaser": "Ein PDF-Editor ist ein Multi-Tool, das man regelmäßig braucht. Wir haben sechs Mac-Apps getestet und zeigen, was kostenlos geht – und wann sich ein Abo lohnt.",
+      "url": "https://www.heise.de/tests/Von-gratis-bis-Abo-Sechs-PDF-Programme-fuer-den-Mac-im-Vergleich-11554031.html",
+      "image_title": "PDF-Apps brauchen alle (Symbolbild)"
+    },
+    {
+      "title": "Vom Prompt zur Autonomie: Eigene Agentic-AI-Plattformen mit Java konstruieren",
+      "teaser": "Das quelloffene Referenzsystem Photon zeigt, wie Softwarearchitekten eine Agentic-AI-Plattform von Grund auf in modernem Java entwerfen.",
+      "url": "https://www.heise.de/hintergrund/Vom-Prompt-zur-Autonomie-Eigene-Agentic-AI-Plattformen-mit-Java-konstruieren-11567988.html",
+      "image_title": "Eine Person tippt auf einem Laptop, während eine Roboterhand aus dem Bildschirm heraus einer menschlichen Hand entgegenreicht."
+    },
+    {
+      "title": "Lokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "teaser": "Kein Abo, keine Datenpreisgabe: Viel spricht dafür, KI-Modelle selbst zu betreiben statt für ChatGPT & Co. zu blechen. Was bezahlbare Macs dabei leisten.",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "Live-Objekterkennung mit eigener KI ohne tiefgehende Kenntnisse",
+      "teaser": "Fertige Modelle und browserbasierte Oberfläche: Wie SenseCraft zusammen mit dem Grove Vision AI V2 den Einstieg in die Live-Objekterkennung zugänglich macht.",
+      "url": "https://www.heise.de/ratgeber/Live-Objekterkennung-mit-eigener-KI-ohne-tiefgehende-Kenntnisse-11527404.html",
+      "image_title": ","
+    },
+    {
+      "title": "Bit-Rauschen: Intel plant starken Start ins Jahr 2027",
+      "teaser": "Im Januar stellt Intel den Core Ultra 4000 vor, der Apples M5 auf die Pelle rückt. Auch AMD und Apple planen neue Chips und viele Rechenzentren sind im Bau.",
+      "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
+      "image_title": "Aufmacher Kolumne Bit-Rauschen"
+    },
+    {
+      "title": "Workshop kreativ gestalten mit Pages: So klappt ein Jahresrückblick",
+      "teaser": "Apples Textverarbeitung kostet in der Standardversion nichts – und bietet viele Funktionen. Der Workshop erklärt das am Beispiel eines eigenen Jahresrückblicks.",
+      "url": "https://www.heise.de/ratgeber/Workshop-kreativ-gestalten-mit-Pages-So-klappt-ein-Jahresrueckblick-11550644.html",
+      "image_title": "Pages auf einem iPad"
+    },
+    {
+      "title": "Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
+      "teaser": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
+      "url": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html",
+      "image_title": "Mein Onkel"
+    },
+    {
+      "title": "Vorsicht, Kunde: MediaMarkt Tarifwelt liefert Galaxy mit griechischer Kennung",
+      "teaser": "In der MediaMarkt Tarifwelt verkauft nicht MediaMarkt. Ein Kunde reklamierte ein Galaxy S26 Ultra mit griechischem Softwarecode und sollte zum Hersteller.",
+      "url": "https://www.heise.de/ratgeber/Vorsicht-Kunde-MediaMarkt-Tarifwelt-liefert-Galaxy-mit-griechischer-Kennung-11499857.html",
+      "image_title": "Ein Mann hält zwei Schachteln mit einer antiken Säule und einem Smartphone."
+    },
+    {
+      "title": "Klimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
+      "teaser": "Hitzewellen und F-Gase-Verordnung verändern den Markt mobiler Klimaanlagen. Wer Lieferengpässe und hohe Kaufpreise scheut, sollte früh bestellen.",
+      "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
+      "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
+    },
+    {
+      "title": "Speicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
+      "teaser": "Hersteller von Speicherchips machen das Geschäft ihres Lebens. Ein erheblicher Teil der Einnahmen fließt an Investoren und in neue Werke.",
+      "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
+      "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
+    },
+    {
+      "title": "DMAIC für KI-Agenten: Warum statistische Qualitätssicherung an Grenzen stößt",
+      "teaser": "Ein Praxisbericht über den Versuch, KI-Agenten mit dem DMAIC-Ansatz aus dem Qualitätsmanagement systematisch zu verbessern – und warum das an Grenzen stößt.",
+      "url": "https://www.heise.de/hintergrund/DMAIC-fuer-KI-Agenten-Warum-statistische-Qualitaetssicherung-an-Grenzen-stoesst-11567882.html",
+      "image_title": "Abstrakte Darstellung eines neuronalen Netzes, das binäre Eingaben verarbeitet und in Programmcode überführt."
+    },
+    {
+      "title": "UpdateWie der CCC zur größten Hackerparty Europas wurde",
+      "teaser": "Der Chaos Communication Congress begann (CCC) als familiäres Hackertreffen – heute füllt die Hackerparty ganze Messehallen. Wir zeichnen die Entwicklung nach.",
+      "url": "https://www.heise.de/hintergrund/Wie-der-CCC-gress-zur-groessten-Hackerparty-Europas-wurde-11558196.html",
+      "image_title": "Collage aus dem Schriftzug Eidelstedter Bürgerhaus und einem beleuchteten Veranstaltungsgebäude"
+    },
+    {
+      "title": "Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?",
+      "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html",
+      "image_title": "Hyundai Ioniq 3 Prime"
+    },
+    {
+      "title": "E-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H",
+      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html",
+      "image_title": "Elektroauto an der heimischen Wallbox"
+    },
+    {
+      "title": "E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
+      "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html"
+    },
+    {
+      "title": "Passwortmanager auch ohne Cloud: Als Anfänger mit KeePassXC arbeiten",
+      "teaser": "Der lokal arbeitende Passwortmanager KeePassXC ist ein praktisches Tool. Wir zeigen, wie man ihn im Alltag komfortabel nutzt und Probleme löst.",
+      "url": "https://www.heise.de/ratgeber/Passwortmanager-auch-ohne-Cloud-Als-Anfaenger-mit-KeePassXC-arbeiten-11529151.html",
+      "image_title": "Ein Laptop zeigt das Programm KeePassXC, während eine Hand einen Schlüssel einführt"
+    },
+    {
+      "title": "Rezension zu „Von Vibe Coding zu Agentic Engineering“ von Thomas Raffelsieper",
+      "teaser": "Der Hanser Verlag stellt Vibe Coding in einem Lehrbuch sachlich und umfassend vor, um die kontroversen Diskussionen um das Thema zu versachlichen.",
+      "url": "https://www.heise.de/hintergrund/Rezension-zu-Von-Vibe-Coding-zu-Agentic-Engineering-von-Thomas-Raffelsieper-11562015.html",
+      "image_title": "Buchcover \"Von Vibe Coding zu Agentic Engineering\" von Thomas Raffelsieper, dahinter ein blauer Raum"
+    },
+    {
+      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
+      "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
+      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
+      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
+    },
+    {
+      "title": "Retro-Klapphandy: Commodore Callback 8020 mit Sailfish OS im Test",
+      "teaser": "Als Klapptelefon im Retro-Look soll das Commodore Callback 8020 vor allem Nostalgiker ansprechen. Die müssen allerdings ganz schön leidensfähig sein.",
+      "url": "https://www.heise.de/tests/Retro-Klapphandy-Commodore-Callback-8020-mit-Sailfish-OS-im-Test-11547738.html"
+    },
+    {
+      "title": "Schall und Rauch: Mit welchen Geräten man besondere Filmeffekte erzielt",
+      "teaser": "Mit Rauch-, Licht- und Soundeffekten erwachen Requisiten und Kostüme erst richtig zum Leben. Für manche Effekte muss man dabei ein wenig um die Ecke denken.",
+      "url": "https://www.heise.de/ratgeber/Schall-und-Rauch-Mit-welchen-Geraeten-man-besondere-Filmeffekte-erzielt-11536336.html",
+      "image_title": "Din.grondu"
+    },
+    {
+      "title": "Digitale Brieftasche d-you: Wie die deutsche EUDI-Wallet funktioniert",
+      "teaser": "Ab 2. Januar kommt d-you in die App-Stores. Wir haben App und Backend der deutschen EUDI-Wallet analysiert und zeigen detailliert den technischen Ablauf.",
+      "url": "https://www.heise.de/hintergrund/Digitale-Brieftasche-d-you-Wie-die-deutsche-EUDI-Wallet-funktioniert-11569482.html"
+    },
+    {
+      "title": "Was sich 2027 bei Energie, Zahlungsverkehr und digitaler Identifikation ändert",
+      "teaser": "Der digitale Personalausweis startet im neuen Jahr, Wechselakkus werden zur Pflicht. Energiekosten steigen wohl, trotz weniger Stromsteuer und Spritpreisdeckel.",
+      "url": "https://www.heise.de/hintergrund/Was-sich-2027-bei-Energie-Zahlungsverkehr-und-digitaler-Identifikation-aendert-11551741.html",
+      "image_title": "Zerstörte Kopfhörer mit herausgelöstem Akku und abgenommenen Ohrpolstern"
+    },
+    {
+      "title": "Undervolting beim Silent-Allrounder: Gratis mehr Leistung für CPU und GPU",
+      "teaser": "Wir zeigen anhand unseres PC-Bauvorschlags, wie Sie Ihren Prozessor und Ihre Grafikkarte in wenigen Schritten risikoarm effizienter und schneller machen.",
+      "url": "https://www.heise.de/ratgeber/Undervolting-beim-Silent-Allrounder-Gratis-mehr-Leistung-fuer-CPU-und-GPU-11542429.html"
+    },
+    {
+      "title": "Kommentar: Selftracking und die Macht der Zahlen",
+      "teaser": "Schlafscore, Schrittziel, Aktivitätsring: Selftracking-Apps machen den Alltag messbar, doch die Zahlen sind weniger neutral, als sie wirken.",
+      "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "teaser": "Weniger Bildschirmzeit, mehr rausgehen, endlich rauchfrei – Vorsätze umzusetzen ist schwierig. c’t-Redakteure empfehlen Helfer, mit denen es wirklich klappt.",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
+    },
+    {
+      "title": "KI-Personal-Trainer: Wie Claude per MCP Fitness-Apps steuert",
+      "teaser": "Über MCP-Konnektoren liest Claude Trainingsdaten direkt aus Apps wie Hevy, Strava oder Garmin Connect und schreibt teils sogar neue Einheiten zurück.",
+      "url": "https://www.heise.de/ratgeber/KI-Personal-Trainer-Wie-Claude-per-MCP-Fitness-Apps-steuert-11532509.html"
+    },
+    {
+      "title": "Gute Vorsätze und warum es so schwierig ist, sie einzuhalten",
+      "teaser": "Neues Jahr, neue Vorsätze: Doch warum fällt es so schwer, sie durchzuhalten – und was lässt sich dagegen tun? Hilfe verschafft ein Blick in die Wissenschaft.",
+      "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
+      "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
+    },
+    {
+      "title": "SmartDNS: Schnelleres Internet mit schlauer Namensauflösung",
+      "teaser": "Die ideale DNS-Antwort lenkt Clients zur schnellsten Quelle, Adblocking gibts auf Wunsch dazu. SmartDNS läuft unter Linux, Windows WSL und OpenWrt.",
+      "url": "https://www.heise.de/ratgeber/SmartDNS-Schnelleres-Internet-mit-schlauer-Namensaufloesung-11530811.html",
+      "image_title": "Ein Mann steht an einem Empfangstresen und deutet auf einen Server"
+    },
+    {
+      "title": "Home Assistant: So gelingt Ihr Einstieg mit der Smart-Home-Zentrale für 160 Euro",
+      "teaser": "Mit Home Assistant lässt sich ein lokales, herstellerunabhängiges Smart Home aufbauen. Wir zeigen Hardware, Einrichtung und die erste Automation.",
+      "url": "https://www.heise.de/ratgeber/Home-Assistant-So-gelingt-Ihr-Einstieg-mit-der-Smart-Home-Zentrale-fuer-160-Euro-11524200.html"
+    },
+    {
+      "title": "Oura Ring und Whoop: Warum das Körpergefühl wichtiger bleibt als jeder Score",
+      "teaser": "Wearables wie das Whoop-Armband oder der Oura-Ring sollen helfen, das Leben gesünder zu gestalten. Doch wie sehr sollte man sich auf die Werte verlassen?",
+      "url": "https://www.heise.de/hintergrund/Oura-Ring-und-Whoop-Warum-das-Koerpergefuehl-wichtiger-bleibt-als-jeder-Score-11567998.html"
+    },
+    {
+      "title": "Heizung, Strom, FörderungPlanungsleitfaden für 2027",
+      "teaser": "Das Jahr 2027 setzt bekannte Entwicklungen fort, wirft aber auch ein paar neue Fragen auf. Ein kleiner Planungsleitfaden für die wichtigsten Punkte.",
+      "url": "https://www.heise.de/hintergrund/Heizung-Strom-Foerderung-Planungsleitfaden-fuer-2027-11554427.html"
+    },
+    {
+      "title": "Raus aus Öl und Gas?Die Energiewende 2026 im Realitätscheck",
+      "teaser": "Erneuerbare liefern 2026 so viel Strom wie nie. Doch das Rekordjahr zeigte auch alte und neue Schwächen beim Umbau des deutschen Energiesystems auf.",
+      "url": "https://www.heise.de/hintergrund/Raus-aus-Oel-und-Gas-Die-Energiewende-2026-im-Realitaetscheck-11543726.html",
+      "image_title": "Wind, Windkraft, Windenergie, Windrad"
+    },
+    {
+      "title": "HVO-Heizöl: Wird es die Ölheizung retten?",
+      "url": "https://www.heise.de/ratgeber/HVO-Heizoel-Wird-es-die-Oelheizung-retten-11530924.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Was Gaskunden erwartetCO2-Preis, Speicherstände und LNG-Konkurrenz",
+      "url": "https://www.heise.de/hintergrund/Was-Gaskunden-erwartet-CO2-Preis-Speicherstaende-und-LNG-Konkurrenz-11518294.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Grüner Wasserstoff aus AbwärmeWas Hochtemperaturelektrolyse leisten kann",
+      "url": "https://www.heise.de/hintergrund/Gruener-Wasserstoff-aus-Abwaerme-Was-Hochtemperaturelektrolyse-leisten-kann-11348628.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Repeater als Fritzbox-ErsatzFritz-Mesh-Set 2700 im Test",
+      "teaser": "Das Fritz-Mesh-Set 2700 baut ein Heimnetz ohne eigenständige Fritzbox auf. Das spart Geld, kommt aber mit Abzügen.",
+      "url": "https://www.heise.de/tests/Repeater-als-Fritzbox-Ersatz-Fritz-Mesh-Set-2700-getestet-11526089.html",
+      "image_title": "Zwei weiße WLAN-Repeater mit Stecker und Anschlüssen vor hellblauem Hintergrund"
+    },
+    {
+      "title": "openDECTcell:So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
+      "teaser": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
+      "url": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html",
+      "image_title": "Ein FRITZ!Box-Router, Telefone und eine Lupe mit Binärcode."
+    },
+    {
+      "title": "DNS-Filter und AlternativenMaulkörbe für Smart-TVs",
+      "url": "https://www.heise.de/ratgeber/Maulkoerbe-fuer-Smart-TVs-DNS-Filter-und-Alternativen-11425633.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "DNS-Sicherheit: Häufige Angriffstypen und wie man sie abwehrt",
+      "url": "https://www.heise.de/hintergrund/DNS-Sicherheit-Haeufige-Angriffstypen-und-wie-man-sie-abwehrt-11484329.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Fritzbox DSL/Fiber 7-90Neue Fritzbox mit Wi-Fi 7 im Test",
+      "url": "https://www.heise.de/tests/Neue-Fritzbox-mit-Wi-Fi-7-Sparsam-aber-mit-WLAN-Kompromissen-11481243.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Leiser, luftiger, aerodynamischerMotorradhelm Arai RX-7V Evo im Test",
+      "teaser": "Der neue Arai RX-7V Evo musste sich eine Saison lang auf tausenden Kilometern bewähren. Schwächen leistete sich teure Helm nicht.",
+      "url": "https://www.heise.de/tests/Motorradhelm-Arai-RX-7V-Evo-im-Test-Leiser-luftiger-aerodynamischer-11544833.html",
+      "image_title": "Motorradhelm Arai RX-7V Evo"
+    },
+    {
+      "title": "Was taugt der ID. Polo-Konkurrent?Hyundai Ioniq 3 Prime im Test",
+      "teaser": "Der Hyundai Ioniq 3 Prime tritt gegen den VW ID. Polo an: mehr Radstand, mehr Reichweite, viel Komfort. Ein ausführlicher Praxistest.",
+      "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html",
+      "image_title": "Hyundai Ioniq 3 Prime"
+    },
+    {
+      "title": "E-Auto als StromspeicherEin Blick auf Wallboxen für V2G und V2H",
+      "teaser": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt.",
+      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html",
+      "image_title": "Elektroauto an der heimischen Wallbox"
+    },
+    {
+      "title": "Bit-Rauschen: Intel plant starken Start ins Jahr 2027",
+      "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
+      "image_title": "Aufmacher Kolumne Bit-Rauschen"
+    },
+    {
+      "title": "Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
+      "url": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html",
+      "image_title": "Mein Onkel"
+    },
+    {
+      "title": "Vorsicht, Kunde: MediaMarkt Tarifwelt liefert Galaxy mit griechischer Kennung",
+      "url": "https://www.heise.de/ratgeber/Vorsicht-Kunde-MediaMarkt-Tarifwelt-liefert-Galaxy-mit-griechischer-Kennung-11499857.html",
+      "image_title": "Ein Mann hält zwei Schachteln mit einer antiken Säule und einem Smartphone."
+    },
+    {
+      "title": "Backup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",
+      "url": "https://www.heise.de/ratgeber/Backup-to-the-Future-So-nutzen-Sie-Apples-Time-Capsule-trotz-macOS-27-11554037.html",
+      "image_title": "Time Capsule: Doch noch kein Alteisen"
+    },
+    {
+      "title": "Von gratis bis Abo: Sechs PDF-Programme für den Mac im Vergleich",
+      "url": "https://www.heise.de/tests/Von-gratis-bis-Abo-Sechs-PDF-Programme-fuer-den-Mac-im-Vergleich-11554031.html",
+      "image_title": "PDF-Apps brauchen alle (Symbolbild)"
+    },
+    {
+      "title": "Lokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
+      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+    },
+    {
+      "title": "Vom Morsefunk zum Remote-Betrieb: So krempelt Digitaltechnik den Amateurfunk um",
+      "url": "https://www.heise.de/hintergrund/Vom-Morsefunk-zum-Remote-Betrieb-So-krempelt-Digitaltechnik-den-Amateurfunk-um-11507930.html",
+      "image_title": "Konzentrische Kreise aus digitalen Ziffern auf blauem Hintergrund"
+    },
+    {
+      "title": "Gespräche mit lokaler KI führen: So schaffen Sie die Software-Basis",
+      "url": "https://www.heise.de/ratgeber/Gespraeche-mit-lokaler-KI-fuehren-So-schaffen-Sie-die-Software-Basis-11534898.html",
+      "image_title": ","
+    },
+    {
+      "title": "KI-Jahresrückblick 2026KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "Beweisassistent Lean: Ein Beispiel zeigt, wie er funktioniert",
+      "url": "https://www.heise.de/hintergrund/Beweisassistent-Lean-Ein-Beispiel-zeigt-wie-er-funktioniert-11569235.html",
+      "image_title": ","
+    },
+    {
+      "title": "Biocomputing: Lebende Neuronen auf Chips in CL1-Systemen",
+      "url": "https://www.heise.de/hintergrund/Biocomputing-Lebende-Neuronen-auf-Chips-in-CL1-Systemen-11556476.html",
+      "image_title": ","
+    },
+    {
+      "title": "Krise auf Probe: Welche Notfallübung was beweist",
+      "url": "https://www.heise.de/hintergrund/Krise-auf-Probe-Welche-Notfalluebung-was-beweist-11551547.html",
+      "image_title": ","
+    },
+    {
+      "title": "Familienfotos: Tipps für stimmungsvolle Winter- und Weihnachtsbilder",
+      "url": "https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html"
+    },
+    {
+      "title": "Fotobuch-Highlights: Die besten Bildbände des Jahres 2026",
+      "url": "https://www.heise.de/ratgeber/Fotobuch-Highlights-Die-besten-Bildbaende-des-Jahres-2026-11564188.html"
+    },
+    {
+      "title": "Branchen-Profis antworten: Zukunft der Fotografie",
+      "url": "https://www.heise.de/hintergrund/Branchen-Profis-antworten-Zukunft-der-Fotografie-11552456.html",
+      "image_title": ", Beatrix Dedek / KI / heise medien"
+    },
+    {
+      "title": "KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
+      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
+    },
+    {
+      "title": "Angriffe durch KI-Agenten: Wie Sie sich schützen",
+      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Speichern im eigenen Netzwerk: So wählen Sie das richtige NAS",
+      "url": "https://www.heise.de/hintergrund/Speichern-im-eigenen-Netzwerk-So-waehlen-Sie-das-richtige-NAS-11566352.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "Erdwärme oder Luftwärme: Welche Wärmepumpe langfristig günstiger ist",
+      "url": "https://www.heise.de/hintergrund/Erdwaerme-oder-Luftwaerme-Welche-Waermepumpe-langfristig-guenstiger-ist-11547567.html",
+      "image_title": "Bohrfahrzeug für Geothermie"
+    },
+    {
+      "title": "E-Auto Skoda Epiq im Test: Außen kompakt, innen groß",
+      "url": "https://www.heise.de/tests/E-Auto-Skoda-Epiq-im-Test-Aussen-kompakt-innen-gross-11539099.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    },
+    {
+      "title": "BMW 3er und Mercedes C-Klasse im Vergleich: Das E-Auto ist erheblich günstiger",
+      "url": "https://www.heise.de/ratgeber/BMW-3er-und-Mercedes-C-Klasse-im-Vergleich-Das-E-Auto-ist-erheblich-guenstiger-11552654.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
+    }
+  ]
+}

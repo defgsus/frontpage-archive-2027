@@ -1,0 +1,299 @@
+{
+  "timestamp": "2026-12-31T11:58:42+00:00",
+  "url": "https://www.t-online.de/nachrichten/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://consent.t-online.de/unified/wrapperMessagingWithoutDetection.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4044.e9d79e0d7c0a9fea.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/8471-b09479ca75c73e2a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/4656-8b6f979d5e864526.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2298-a8a97830ad17d1fb.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5248-4085bba88886620a.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3198.7ca27f329ad83842.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7286.81371b240bb8238d.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/6747.55c992a5f328ba5b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/webpack-e2259012e83a163e.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/framework-7784ef2580539a14.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/main-947bfd69f6262a97.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/_app-e96ba41340f2040b.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/29804798-9cbdde5cf6ce4775.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7394-83304a28a60bd280.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5771-f737b9ae59d3b245.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3016-71d4e3d4e72394e0.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/2126-70f5970fbf08a176.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1213-f82b10709eaae354.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/3054-0948bacd0adc884f.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7319-6a4c5d6bccf5c7a6.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/1753-ad56bb5a2f5cec90.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/chunks/pages/section-2e96471cc6e54aac.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_buildManifest.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://s.tstat.net/s/paper/_next/static/ZeMrmg2FlN7Xv-FhYgbLV/_ssgManifest.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Europäischem Staat drohen Stromausfälle zum Jahreswechsel",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598420/ukraine-krieg-moldau-drohen-stromausfaelle-wegen-russischer-attacken.html",
+      "image_url": "https://images.t-online.de/2026/12/w2wmqXGqTyws/1978x1111:4458x2508/fit-in/1920x0/stromausfall-in-der-ukrainischen-hauptstadt-kiew-russlands-angriffe-auf-die-energieinfrastruktur-bedrohen-nun-auch-die-nachbarlaender-der-ukraine.jpg",
+      "image_title": "Stromausfall in der ukrainischen Hauptstadt Kiew: Russlands Angriffe auf die Energieinfrastruktur bedrohen nun auch die Nachbarländer der Ukraine."
+    },
+    {
+      "title": "Ukraine soll berüchtigter Miliz vor Massaker geholfen haben",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598348/buergerkrieg-im-sudan-ukraine-unterstuetzte-wohl-rsf-miliz-vor-massaker.html",
+      "image_url": "https://images.t-online.de/2026/06/DKYsNvEbfUkM/0x0:2048x1365/fit-in/1920x0/kaempfer-der-rsf-miliz-im-sudan-voriges-jahr-massakrierten-die-truppe.jpg",
+      "image_title": "Sudan El Obeid"
+    },
+    {
+      "title": "Rekord an Verfahren gegen russische Soldaten",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598256/ukraine-krieg-russland-klagt-viele-soldaten-an-die-nicht-kaempfen-wollen.html",
+      "image_url": "https://images.t-online.de/2026/12/DoUNK-CuiteO/50x921:4578x3052/fit-in/1920x0/russische-soldaten-in-der-ukrainischen-region-sumy-symbolbild-viele-soldaten-in-der-armee-des-kreml-nehmen-lieber-gefaengnisstrafen-in-kauf-als-an-die-front-in-der-ukraine-geschickt-zu-werden.jpg",
+      "image_title": "Russische Soldaten in der ukrainischen Region Sumy (Symbolbild): Viele Soldaten in der Armee des Kreml nehmen lieber Gefängnisstrafen in Kauf, als an die Front in der Ukraine geschickt zu werden."
+    },
+    {
+      "title": "Bundesregierung lässt AfD mit Anfrage abblitzen",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598204/bundesregierung-lehnt-antwort-auf-afd-anfrage-ab.html",
+      "image_url": "https://images.t-online.de/2026/12/JR78SChQGfUX/578x0:2418x1612/fit-in/1920x0/die-afd-bundesvorsitzenden-tino-chrupalla-und-alice-weidel-rechts-die-bundesregierung-hat-eine-kleine-anfrage-der-afd-fraktion-abgewiesen.jpg",
+      "image_title": "Die AfD-Bundesvorsitzenden Tino Chrupalla und Alice Weidel (rechts): Die Bundesregierung hat eine kleine Anfrage der AfD-Fraktion abgewiesen."
+    },
+    {
+      "title": "Trump denkt wohl über neue Angriffe gegen Iran nach",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-trump-plant-wohl-neue-angriffe-auf-iran-gemeinsam-mit-israel.html",
+      "image_url": "https://images.t-online.de/2026/03/ZykYnNB0WpmU/0x0:2048x1365/fit-in/1920x0/eine-rauchwolke-steigt-nach-einer-explosion-in-teheran-auf-archivbild.jpg",
+      "image_title": "Krieg im Iran"
+    },
+    {
+      "title": "Lateinamerikaner erobern wohl drei Dörfer für die Ukraine zurück",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-internationale-freiwillige-erobern-wohl-drei-doerfer.html",
+      "image_url": "https://images.t-online.de/2026/12/k0y9UBdXywN9/278x193:987x658/fit-in/987x0/freiwillige-des-23-sturmregiments-die-kaempfer-aus-lateinamerika-sollen-mehrere-doerfer-in-der-region-charkiw-fuer-die-ukraine-erobert-haben.jpg",
+      "image_title": "Freiwillige des 23. Sturmregiments: Die Kämpfer aus Lateinamerika sollen mehrere Dörfer in der Region Charkiw für die Ukraine erobert haben."
+    },
+    {
+      "title": "SPD-Politiker treten aus – \"Entbehrt nicht einer gewissen Komik\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598150/sachsen-anhalt-vier-spd-politiker-treten-aus-.html",
+      "image_url": "https://images.t-online.de/2026/12/KIdne72XovN4/0x33:800x533/fit-in/800x0/markus-bauer-ehemals-spd-landrat-vom-salzlandkreis-in-einer-landespressekonferenz-archivbild.jpg",
+      "image_title": "Markus Bauer (ehemals SPD), Landrat vom Salzlandkreis, in einer Landespressekonferenz. (Archivbild)"
+    },
+    {
+      "title": "\"Lassen wir nicht zu, dass die Spaltung unser Land prägt\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
+      "image_url": "https://images.t-online.de/2026/12/YZG184Fh4dty/0x0:5564x3709/fit-in/1920x0/neujahrsansprache-2027-von-bundeskanzler-friedrich-merz-zum-jahreswechsel-bundeskanzler-friedrich-merz-im-portrait-bei-der-neujahrsansprache-zum-neuen-jahr-2027-im-tv-set-in-der-skylounge-des-bundeskanzleramtes-in-berlin-berlin-berlin-deutschland-2027-new-year-s-address-by-federal-chancellor-friedrich-merz-at-the-turn-of-the-year-a-portrait-of-federal-chancellor-friedrich-merz-during-his-new-year-s-address-for-2027-on-the-tv-set-in-the-skylounge-of-the-federal-chancellery-in-berlin-berlin-germany.jpg",
+      "image_title": "imago images 0891827323"
+    },
+    {
+      "title": "Aktivisten besetzen Eralps Wahlbüro – Polizei nicht erwünscht",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101597946/berlin-linke-will-besetztes-buero-nicht-von-polizei-raeumen-lassen.html",
+      "image_url": "https://images.t-online.de/2026/12/Aj5U5w0iaGba/207x323:1498x999/fit-in/1498x0/das-wahlkreisbuero-der-linke-fraktionsvorsitzenden-elif-eralp-in-berlin-kreuzberg-ist-nach-wie-vor-besetzt-archivfoto.jpg",
+      "image_title": "Nach Räumung Rigaer Straße 94: Aktivisten geben Pressekonferenz"
+    },
+    {
+      "title": "In diesem Jahr kommt eine Herausforderung hinzu",
+      "url": "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101597210/silvester-2026-2027-das-erwartet-die-polizei-durch-boeller-in-diesem-jahr.html",
+      "image_url": "https://images.t-online.de/2026/12/pDJMQlQVEpND/0x0:2048x1365/fit-in/1920x0/silvester-feuerwerk-archivbild-auch-in-diesem-jahr-rechnen-polizei-und-feuerwehr-mit-der-einsatzreichsten-nacht-des-jahres.jpg",
+      "image_title": "Silvester-Feuerwerk (Archivbild): Auch in diesem Jahr rechnen Polizei und Feuerwehr mit der einsatzreichsten Nacht des Jahres."
+    },
+    {
+      "title": "Anschlagsplan auf Rüstungsfirma – Generalbundesanwalt übernimmt",
+      "url": "https://www.t-online.de/nachrichten/deutschland/id_101597276/geplanter-brandanschlag-bundesanwaltschaft-ermittelt-gegen-zwei-maenner.html",
+      "image_url": "https://images.t-online.de/2026/02/rpZFn1Y0jSCZ/0x1:2048x1365/fit-in/1920x0/sek-ueberwaeltigt-40-jaehrigen-in-bielefeld-foto-illustration.jpg",
+      "image_title": "SEK"
+    },
+    {
+      "title": "Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598166/berichte-anwaeltin-soll-fuer-china-us-diplomaten-umgarnt-haben.html",
+      "image_url": "https://images.t-online.de/2026/12/IdREXLmpCz7x/0x33:800x533/fit-in/800x0/botschaft-der-vereinigten-staaten-in-peking.jpg",
+      "image_title": "Botschaft der Vereinigten Staaten in Peking."
+    },
+    {
+      "title": "34 Männer in Mosambik enthauptet – alle waren Christen",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598136/mosambik-34-maenner-enthauptet-alle-waren-christen.html",
+      "image_url": "https://images.t-online.de/2026/12/GsFAmiip3idv/0x33:800x533/fit-in/800x0/das-dorf-mkularini-am-rande-von-palma-in-der-provinz-cabo-delgado-in-mosambik.jpg",
+      "image_title": "Das Dorf Mkularini am Rande von Palma in der Provinz Cabo Delgado in Mosambik."
+    },
+    {
+      "title": "Ein Kater hält Großbritannien in Atem",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598052/kater-larry-wartet-andy-burnham-auf-seinen-tod-.html",
+      "image_url": "https://images.t-online.de/2026/12/1P0t0fCTwggE/0x33:800x533/fit-in/800x0/britischer-premier-andy-burnham-und-kater-larry.jpg",
+      "image_title": "Britischer Premier Andy Burnham und Kater Larry."
+    },
+    {
+      "title": "Ungarn nennt Zeitrahmen für Einführung von Euro",
+      "url": "https://www.t-online.de/nachrichten/ausland/eu/id_101597242/nach-abwahl-von-viktor-orban-ungarn-will-euro-einfuehren.html",
+      "image_url": "https://images.t-online.de/2026/12/xaRwxdXsqsMu/257x91:4690x3127/fit-in/1920x0/peter-magyar-und-ursula-von-der-leyen-der-ungarische-ministerpraesident-moechte-in-dem-land-den-euro-einfuehren-archivfoto.jpg",
+      "image_title": "imago images 0857861149"
+    },
+    {
+      "title": "\"Für die Interessen der USA war es verheerend\"",
+      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101521236/gefahr-durch-ki-und-donald-trump-verheerend-fuer-die-interessen-der-usa-.html",
+      "image_url": "https://images.t-online.de/2026/12/uSaGKaFDBssW/152x71:2227x1485/fit-in/1920x0/donald-trump-mit-jensen-huang-die-philosophin-dorothea-winter-warnt-vor-der-gefahr-fuer-die-demokratie-durch-die-ki.jpg",
+      "image_title": "Donald Trump mit Jensen Huang: Die Philosophin Dorothea Winter warnt vor der Gefahr für die Demokratie durch die KI."
+    },
+    {
+      "title": "Russland soll mit Angriffen auf Satelliten drohen",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101598044/russland-soll-musk-mit-angriffen-auf-seine-satelliten-gedroht-haben.html",
+      "image_url": "https://images.t-online.de/2026/11/8I218GWevfka/241x217:1419x946/fit-in/1419x0/elon-musk-seine-firma-spacex-betreibt-das-satelliten-netzwerk-starlink-archivbild.jpg",
+      "image_title": "Elon Musk: Seine Firma SpaceX betreibt das Satelliten-Netzwerk Starlink. (Archivbild)"
+    },
+    {
+      "title": "Russland droht zwei Nato-Ländern mit Angriffen",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101596830/russland-droht-zwei-nato-laendern-mit-angriffen-auf-radaranlagen.html",
+      "image_url": "https://images.t-online.de/2026/12/QmPtAUGCau6F/0x0:3251x2167/fit-in/1920x0/russia-moscow-june-15-2026-chairman-of-the-russian-historical-society-and-director-of-the-russian-foreign-intelligence-service-sergei-naryshkin-attends-a-press-conference-concluding-the-2026-edition-of-the-victory-dictation-international-educational-and-patriotic-event-moscow-russia-publicationxinxgerxsuixautxonly-zumat113-20260615-zaa-t113-114-copyright-xsofyaxsandurskayax.jpg",
+      "image_title": "imago images 0859184704"
+    },
+    {
+      "title": "Regierungschef von EU-Land offenbar in Moskau",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101587250/ukraine-krieg-russland-drohne-explodiert-in-moldau-fico-in-moskau.html",
+      "image_url": "https://images.t-online.de/2026/12/256RDS8Uz0dz/509x89:3700x2467/fit-in/1920x0/der-slowakische-premierminister-robert-fico-er-gilt-als-scharfer-kritiker-der-europaeischen-union.jpg",
+      "image_title": "Der slowakische Premierminister Robert Fico: Er gilt als scharfer Kritiker der Europäischen Union."
+    },
+    {
+      "title": "Russische Hacker sollen Tausende Flugdaten manipuliert haben",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101593422/falsche-standorte-russische-hacker-sollen-daten-von-fluegen-manipulieren.html",
+      "image_url": "https://images.t-online.de/2026/12/HlGDqbVqnGK6/0x0:7605x5070/fit-in/1920x0/tausende-britische-fluege-sollen-falsche-gps-koordinaten-erhalten-haben-archivfoto.jpg",
+      "image_title": "imago images 0888178241"
+    },
+    {
+      "title": "Diese Nonnen sammeln Geld für Putins Krieg",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101592818/belarus-nonnen-des-st-elisabeth-klosters-sammeln-geld-fuer-putin.html",
+      "image_url": "https://images.t-online.de/2026/12/igqA9D-qYDNZ/74x458:2430x1620/fit-in/1920x0/minsk-region-belarus-january-7-2016-a-choir-of-nuns-sing-during-a-christmas-liturgy-at-svyato-yelisavetinsky-convent-st-elizabeth-convent-the-russian-orthodox-church-celebrates-christmas-according-to-the-julian-calendar-viktor-drachev-tass-publicationxnotxinxrusxsui-ts015066.jpg",
+      "image_title": "imago 68648111"
+    }
+  ]
+}

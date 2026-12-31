@@ -1,0 +1,342 @@
+{
+  "timestamp": "2026-12-31T11:58:39+00:00",
+  "url": "https://web.de/magazine/gesundheit/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
+      "url": "https://web.de/magazine/gesundheit/2027-sportliche-ziele-erreichen-haeltst-neujahrsvorsaetze-43101956",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/958/43101958,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Depressionen: Wann geht es mir wieder besser?",
+      "url": "https://web.de/magazine/gesundheit/depressionen-43101518",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/520/43101520,pd=1,f=responsive169-w300/zimmer-schaut-fenster.jpg"
+    },
+    {
+      "title": "Was unser Gehirn wirklich braucht, um lange fit zu bleiben",
+      "url": "https://web.de/magazine/gesundheit/kognitive-ergonomie-bleibt-gehirn-langfristig-fit-43096494",
+      "topic": "Kognitive Ergonomie",
+      "image_url": "https://i0.web.de/image/682/43096682,pd=2,f=responsive169-w300/neuronales-netzwerkkonzept-ki-cognitive-computing.jpg"
+    },
+    {
+      "title": "Silvesterläufe: Nationale Athleten im Fokus in Bozen und Trier",
+      "url": "https://web.de/magazine/gesundheit/silvesterlaeufe-nationale-athleten-fokus-bozen-trier-43100958",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/960/43100960,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Fit ins neue Jahr?",
+      "url": "https://web.de/magazine/gesundheit/fit-jahr-anti-kater-mittel-43099296",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/298/43099298,pd=1,f=responsive169-w300/haelt-kapseln-hand.jpg"
+    },
+    {
+      "title": "Alternativsport Tanzen: Was Läufer von Tänzern lernen können",
+      "url": "https://web.de/magazine/gesundheit/alternativsport-tanzen-laeufer-taenzern-lernen-43099064",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/066/43099066,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Intimwaschlotionen: 8 sind \"sehr gut\" – aber auch nötig?",
+      "url": "https://web.de/magazine/gesundheit/intimwaschlotionen-8-gut-noetig-43098486",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/488/43098488,pd=1,f=responsive169-w300/waschlotion.jpg"
+    },
+    {
+      "title": "Trockene Nase im Winter: Tipps gegen gereizte Nasenschleimhäute",
+      "url": "https://web.de/magazine/gesundheit/trockene-nase-winter-tipps-gereizte-nasenschleimhaeute-43042600",
+      "topic": "Galerie Gesundheit",
+      "image_url": "https://i0.web.de/image/538/43042538,pd=1,f=responsive169-w300/erkaeltung.jpg"
+    },
+    {
+      "title": "Gesünder essen: Starten wir mit diesen Mini-Schritten!",
+      "url": "https://web.de/magazine/gesundheit/gesuender-essen-starten-mini-schritten-43098118",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/120/43098120,pd=1,f=responsive169-w300/packen-obst-gemuese.jpg"
+    },
+    {
+      "title": "Epidemiologe über Fälle von Flughafen-Malaria: \"Überraschend und beunruhigend\"",
+      "url": "https://web.de/magazine/gesundheit/epidemiologe-flughafen-malaria-ueberraschend-beunruhigend-43094262",
+      "topic": "Importierte Mücken",
+      "image_url": "https://i0.web.de/image/988/43096988,pd=2,f=responsive169-w300/anopheles-gambiae-muecke.jpg"
+    },
+    {
+      "title": "Sport alleine oder zu zweit – was ist effektiver?",
+      "url": "https://web.de/magazine/gesundheit/videos/sport-alleine-zweit-effektiver-43096568",
+      "topic": "Video Was ein Fitnessexperte rät",
+      "image_url": "https://i0.web.de/image/570/43096570,pd=1,f=responsive169-w300/training-zweit-bringt.jpg"
+    },
+    {
+      "title": "Bietigheimer Silvesterlauf: Offener Titelkampf unter dem Viadukt",
+      "url": "https://web.de/magazine/gesundheit/bietigheimer-silvesterlauf-offener-titelkampf-viadukt-43096582",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/584/43096584,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "\"Können nur noch amputieren\": Ärztin über Folgen von Silvesterböllern",
+      "url": "https://web.de/magazine/gesundheit/amputieren-aerztin-folgen-silvesterboellern-43094682",
+      "topic": "Illegale Kugelbomben",
+      "image_url": "https://i0.web.de/image/466/43096466,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Feuerwerk: So vermeiden Sie schlimme Unfälle",
+      "url": "https://web.de/magazine/gesundheit/feuerwerk-vermeiden-schlimme-unfaelle-43094608",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/610/43094610,pd=1,f=responsive169-w300/silvesterraketen-musterschiessen-comet-feuerwerk.jpg"
+    },
+    {
+      "title": "Wird 2027 das Jahr, in dem ich einen Halbmarathon laufe?",
+      "url": "https://web.de/magazine/gesundheit/2027-jahr-halbmarathon-laufe-43094564",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/566/43094566,pd=1,f=responsive169-w300/laeufer-berliner-halbmarathon.jpg"
+    },
+    {
+      "title": "Haut, Immunsystem und Verdauung: Darum ist Zitronenwasser so gesund",
+      "url": "https://web.de/magazine/gesundheit/haut-immunsystem-verdauung-zitronenwasser-gesund-40903376",
+      "topic": "Galerie Viele gute Gründe",
+      "image_url": "https://i0.web.de/image/390/40903390,pd=1,f=responsive169-w300/zitronen-wasser-trinkt.jpg"
+    },
+    {
+      "title": "Rücken stärken, Schmerzen vermeiden: 3 Übungen für zu Hause",
+      "url": "https://web.de/magazine/gesundheit/ruecken-staerken-schmerzen-vermeiden-3-uebungen-hause-43092584",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/586/43092586,pd=1,f=responsive169-w300/katzenbuckel-sportuebung.jpg"
+    },
+    {
+      "title": "Gesünder ins neue Jahr: Gute Vorsätze, die gut im Alltag funktionieren",
+      "url": "https://web.de/magazine/gesundheit/gesuender-jahr-vorsaetze-gut-alltag-funktionieren-43092010",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/012/43092012,pd=1,f=responsive169-w300/bewegung-gehoert-menschen-vorsaetzen-gesuenderes-j.jpg"
+    },
+    {
+      "title": "\"Das kann jedem passieren\": Was hinter einem Penisbruch steckt",
+      "url": "https://web.de/magazine/gesundheit/passieren-penisbruch-steckt-43091108",
+      "topic": "Urologe klärt auf",
+      "image_url": "https://i0.web.de/image/962/43091962,pd=1,f=responsive169-w300/aerztin-erklaert-modell-maennlichen-geschlechtstei.jpg"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues",
+      "image_url": "https://i0.web.de/image/918/43091918,pd=1,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
+    },
+    {
+      "title": "Mehr als ein Sattmacher: Ballaststoffe",
+      "url": "https://web.de/magazine/gesundheit/sattmacher-ballaststoffe-43091840",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/842/43091842,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Silvester: So halten Frühaufsteher bis Mitternacht durch",
+      "url": "https://web.de/magazine/gesundheit/silvester-halten-fruehaufsteher-mitternacht-43090976",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/978/43090978,pd=1,f=responsive169-w300/silvesterparty.jpg"
+    },
+    {
+      "title": "Detox nach den Feiertagen: Was dem Körper jetzt wirklich hilft",
+      "url": "https://web.de/magazine/gesundheit/videos/detox-feiertagen-koerper-hilft-43079040",
+      "topic": "Video Nach der Schlemmerei",
+      "image_url": "https://i0.web.de/image/042/43079042,pd=2,f=responsive169-w300/vorproduktion-detox-feiertagen-koerper-hilft.jpg"
+    },
+    {
+      "title": "Digital Detox zwischen den Jahren: So gelingt die bewusste Auszeit",
+      "url": "https://web.de/magazine/gesundheit/digital-detox-jahren-gelingt-bewusste-auszeit-43090284",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/286/43090286,pd=1,f=responsive169-w300/handy-beiseitelegen-zeit-jahren-gelegenheit.jpg"
+    },
+    {
+      "title": "So bleibt man beim Skifahren warm: Felix Neureuther verrät seine Tipps",
+      "url": "https://web.de/magazine/gesundheit/bleibt-skifahren-warm-felix-neureuther-verraet-tipps-43090026",
+      "topic": "Rat vom Profi",
+      "image_url": "https://i0.web.de/image/162/43090162,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Darum sollte man warmes Leitungswasser aus dem Hahn besser nicht trinken",
+      "url": "https://web.de/magazine/gesundheit/warmes-leitungswasser-kochen-ungesund-43027730",
+      "topic": "Haushaltstipps",
+      "image_url": "https://i0.web.de/image/734/43027734,pd=1,f=responsive169-w300/leitungswasser.jpg"
+    },
+    {
+      "title": "Frag Debbie: Profi-Tipps für Freizeitläufer: Gibt es die perfekte Schrittlänge?",
+      "url": "https://web.de/magazine/gesundheit/frag-debbie-profi-tipps-freizeitlaeufer-perfekte-schrittlaenge-43089476",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/478/43089478,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Wärmepumpe im Altbau: Jetzt noch schnell den Umstieg wagen?",
+      "url": "https://web.de/magazine/gesundheit/waermepumpe-altbau-umstieg-wagen-43087592",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/594/43087594,pd=1,f=responsive169-w300/handwerker-waermepumpe.jpg"
+    },
+    {
+      "title": "Eine beliebte Schlafgewohnheit könnte das Gehirn schneller altern lassen",
+      "url": "https://web.de/magazine/gesundheit/alltaegliche-schlafgewohnheiten-gehirn-schneller-altern-43078596",
+      "topic": "Langzeitstudie",
+      "image_url": "https://i0.web.de/image/778/43078778,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Hausärzte beklagen Telefondruck auf Krankengeldbezieher",
+      "url": "https://web.de/magazine/gesundheit/videos/hausaerzte-beklagen-telefondruck-krankengeldbezieher-43086526",
+      "topic": "Video Anrufe von der Krankenkasse",
+      "image_url": "https://i0.web.de/image/528/43086528,pd=2,f=responsive169-w300/hausaerzte-beklagen-telefondruck-krankengeldbezieh.jpg"
+    },
+    {
+      "title": "Draußen dunkel, drinnen müde: Schlafen wir im Winter länger?",
+      "url": "https://web.de/magazine/gesundheit/draussen-dunkel-drinnen-muede-schlafen-winter-laenger-43085750",
+      "topic": "Einfluss des Lichts",
+      "image_url": "https://i0.web.de/image/576/43086576,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "So schadet der Winter Ihrem Hörgerät nicht",
+      "url": "https://web.de/magazine/gesundheit/schadet-winter-hoergeraet-43084872",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/874/43084874,pd=1,f=responsive169-w300/senior-traegt-hoergeraet.jpg"
+    },
+    {
+      "title": "Zahl der Corona-Fälle deutlich gestiegen - diese Varianten sind im Umlauf",
+      "url": "https://web.de/magazine/gesundheit/zahl-corona-faelle-deutlich-gestiegen-varianten-umlauf-43082244",
+      "topic": "Neue RKI-Auswertung",
+      "image_url": "https://i0.web.de/image/728/43083728,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Drei Ernährungsfehler belasten die Gesundheit besonders",
+      "url": "https://web.de/magazine/gesundheit/videos/ernaehrungsfehler-belasten-gesundheit-43082292",
+      "topic": "Video Internationale Studie",
+      "image_url": "https://i0.web.de/image/294/43082294,pd=2,f=responsive169-w300/ungesunde-ernaehrung-kostet-millionen-menschen-leb.jpg"
+    },
+    {
+      "title": "Vor oder nach dem Zähneputzen? Wann Zahnseide zum Einsatz kommen sollte",
+      "url": "https://web.de/magazine/gesundheit/videos/zaehneputzen-zahnseide-einsatz-43082600",
+      "topic": "Video Zahnarzt gibt Tipp",
+      "image_url": "https://i0.web.de/image/602/43082602,pd=2,f=responsive169-w300/zahnseide-zaehneputzen-einsatz.jpg"
+    },
+    {
+      "title": "Sodbrennen und saures Aufstoßen: Wann sollte ich zum Arzt?",
+      "url": "https://web.de/magazine/gesundheit/sodbrennen-saures-aufstossen-arzt-43081670",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/672/43081672,pd=1,f=responsive169-w300/leidet-reflux.jpg"
+    },
+    {
+      "title": "Eilantrag auf Umgang abgelehnt: Gericht muss erneut prüfen",
+      "url": "https://web.de/magazine/gesundheit/eilantrag-umgang-abgelehnt-gericht-pruefen-43081544",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/546/43081546,pd=1,f=responsive169-w300/haelt-kind-hand.jpg"
+    },
+    {
+      "title": "Silvestertipp: Schreiben Sie einen Brief an sich selbst!",
+      "url": "https://web.de/magazine/gesundheit/silvestertipp-brief-43081028",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/030/43081030,pd=1,f=responsive169-w300/leidenschaft-handgeschriebene-zeilen.jpg"
+    },
+    {
+      "title": "Wie wird 2027?",
+      "url": "https://web.de/magazine/gesundheit/2027-horoskope-co-faszinieren-43081020",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/022/43081022,pd=1,f=responsive169-w300/musterschiessen-comet-feuerwerk.jpg"
+    },
+    {
+      "title": "Zuzahlung für Medikamente steigt 2027: So können Patienten sparen",
+      "url": "https://web.de/magazine/gesundheit/zuzahlung-medikamente-2027-patienten-sparen-43080010",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/012/43080012,pd=1,f=responsive169-w300/2027-zuzahlung-medikamente-moeglichkeiten-sparen.jpg"
+    },
+    {
+      "title": "Ständig kalte Hände und Füße? Wann du zum Arzt gehen solltest",
+      "url": "https://web.de/magazine/gesundheit/staendig-kalte-haende-fuesse-arzt-43077388",
+      "topic": "Rat von Experten",
+      "image_url": "https://i0.web.de/image/390/43077390,pd=1,f=responsive169-w300/warme-socken.jpg"
+    },
+    {
+      "title": "Wie dein Ergebnis zustande kommt: Zeitmessung bei Laufveranstaltungen: Wie geht das?",
+      "url": "https://web.de/magazine/gesundheit/ergebnis-zustande-zeitmessung-laufveranstaltungen-43078046",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/048/43078048,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Zahnseide und Co. - vor dem Zähneputzen oder danach?",
+      "url": "https://web.de/magazine/gesundheit/zahnseide-co-zaehneputzen-43077832",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/834/43077834,pd=1,f=responsive169-w300/haelt-interdentalbuerste-hand.jpg"
+    },
+    {
+      "title": "Alleinsein oder Einsamkeit?",
+      "url": "https://web.de/magazine/gesundheit/alleinsein-einsamkeit-rueckzug-warnsignal-43077732",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/734/43077734,pd=1,f=responsive169-w300/sitzt-bett-schaut-fenster.jpg"
+    },
+    {
+      "title": "Experte warnt: \"Ausmaß und Todesrate sind beispiellos\"",
+      "url": "https://web.de/magazine/gesundheit/ebola-kongo-experte-nennt-ausmass-todesrate-beispiellos-43074386",
+      "topic": "Ebola-Tote im Kongo",
+      "image_url": "https://i0.web.de/image/388/43074388,pd=2,f=responsive169-w300/ebola-dr-kongo.jpg"
+    },
+    {
+      "title": "Der neue Nimbus – zwei Bestnoten, ein Minuspunkt: Asics GEL-Nimbus 29 im Test",
+      "url": "https://web.de/magazine/gesundheit/nimbus-bestnoten-minuspunkt-asics-gel-nimbus-29-test-43077122",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/124/43077124,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Wie gefährlich ist das MERS-Coronavirus?",
+      "url": "https://web.de/magazine/gesundheit/gefaehrlich-mers-coronavirus-43074988",
+      "topic": "Wichtige Fragen und Antworten",
+      "image_url": "https://i0.web.de/image/076/43075076,pd=1,f=responsive169-w300/virale-atemwegsinfektion-vri-3d-illustration.jpg"
+    },
+    {
+      "title": "Kostenloser Download: Lauftagebuch 2027",
+      "url": "https://web.de/magazine/gesundheit/kostenloser-download-lauftagebuch-2027-43076382",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/198/39980198,pd=2,f=partner-w40/runners-world-logo.png",
+      "image_title": "Runner’s World"
+    },
+    {
+      "title": "Renato Canova: Der Mann, der Amanal Petros in die Weltklasse führte",
+      "url": "https://web.de/magazine/gesundheit/renato-canova-amanal-petros-weltklasse-fuehrte-43075876",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/096/43094096,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Mehr Herzinfarkte rund um Weihnachten? Was dahintersteckt",
+      "url": "https://web.de/magazine/gesundheit/herzinfarkte-weihnachten-dahintersteckt-43075154",
+      "topic": "\"Christmas Holiday Effect\"",
+      "image_url": "https://i0.web.de/image/264/43075264,pd=1,f=responsive169-w300/haelt-haende-brustkorb-hintergrund-weihnachtsbaum.jpg"
+    }
+  ]
+}

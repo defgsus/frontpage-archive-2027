@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-31T11:59:09+00:00",
+  "url": "https://www.bild.de/kaufberater/auto/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://www.bild.de/kaufberater/wp-content/plugins/kaufberater-blocks/build/big-picture/view.js?ver=31d6cfe0d16ae931b73c",
+      "id": "unitb-big-picture-view-script-js",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.bild.de/kaufberater/wp-content/plugins/kaufberater-blocks//build/js/global-view.js?ver=b01b78426ac1f86ac789",
+      "id": "global-view-js-js",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://widgets.outbrain.com/outbrain.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.bild.de/kaufberater/wp-content/themes/unitb-child/static/js/kaufberater-modules.min.js?v=1782207017009",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": []
+}

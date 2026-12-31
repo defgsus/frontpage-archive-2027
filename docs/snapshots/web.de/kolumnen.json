@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-12-31T11:58:45+00:00",
+  "url": "https://web.de/magazine/kolumnen/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://s.uicdn.com/t/prod/iq/mam/mango/daq.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://dl.web.de/account-avatar/account-avatar.esm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-multisearch/multisearch.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/modules/mod-navigation/navigation.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://s.uicdn.com/uimag/9.14330.0/assets/_sn_/js/entry.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Politiker, Eintracht-Fan und Kolumnist mit Leidenschaft für den Fußball",
+      "url": "https://web.de/magazine/autor/omid-nouripour-42370658",
+      "author": "Omid Nouripour",
+      "image_url": "https://i0.web.de/image/660/42370660,pd=4,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Schaut gerne Trash-TV, modelt und schreibt darüber in ihrem Wochenrückblick",
+      "url": "https://web.de/magazine/autor/marie-benken-35429268",
+      "author": "Marie von den Benken",
+      "image_url": "https://i0.web.de/image/584/38341584,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Über die schönste Nebensache der Welt, ganz klar Fußball!",
+      "url": "https://web.de/magazine/autor/pit-gottschalk-33614796",
+      "author": "Pit Gottschalk",
+      "image_url": "https://i0.web.de/image/576/34329576,pd=5,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Sie erklärt Finanzen und Verbraucherrechte verständlich und unterhaltsam",
+      "url": "https://web.de/magazine/autor/ulrike-sosalla-37243008",
+      "author": "Ulrike Sosalla",
+      "image_url": "https://i0.web.de/image/320/37243320,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Der Netzlehrer und Bildungsexperte schreibt über Phänomene im Netz.",
+      "url": "https://web.de/magazine/autor/bob-blume-41311316",
+      "author": "Bob Blume",
+      "image_url": "https://i0.web.de/image/508/41311508,pd=6,f=responsive169-w300/bob-blume.jpg"
+    },
+    {
+      "title": "CORRECTIV überprüft irreführende Behauptungen und Gerüchte in sozialen Medien",
+      "url": "https://web.de/magazine/autor/correctiv-34398414",
+      "author": "CORRECTIV.Faktencheck",
+      "image_url": "https://i0.web.de/image/050/34399050,pd=4,f=responsive169-w300/correctiv-faktencheck-logo.png"
+    },
+    {
+      "title": "Macht sich Gedanken über Menschen, das Leben und alles andere sowieso",
+      "url": "https://web.de/magazine/autor/anja-delastik-33654364",
+      "author": "Anja Delastik",
+      "image_url": "https://i0.web.de/image/570/34329570,pd=3,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "\"Rützel rantet\" - unsere Kolumnistin glaubt an den Erkenntnisgewinn des Grolls",
+      "url": "https://web.de/magazine/autor/anja-ruetzel-41210046",
+      "author": "Anja Rützel",
+      "image_url": "https://i0.web.de/image/064/41210064,pd=7,f=responsive169-w300/anja-ruetzel.jpg"
+    },
+    {
+      "title": "Glaubt an einen besseren Fußball, trotz alledem",
+      "url": "https://web.de/magazine/autor/mara-pfeiffer-35462436",
+      "author": "Mara Pfeiffer",
+      "image_url": "https://i0.web.de/image/482/38627482,pd=2,f=responsive169-w300.jpg"
+    }
+  ]
+}

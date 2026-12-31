@@ -1,0 +1,422 @@
+{
+  "timestamp": "2026-12-31T11:58:59+00:00",
+  "url": "https://www.faz.net/aktuell/sport/",
+  "response": {
+    "status": 200
+  },
+  "scripts": [
+    {
+      "type": null,
+      "src": "https://assets.adobedtm.com/101b76c36d9a/299bb2761e13/launch-b62c4c37ed74.min.js",
+      "id": "adobe-launch-head",
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://snacks.faz.net/faz-snackswidget.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://static.cleverpush.com/channel/loader/v3LddGcmHMyc4wNxg.js",
+      "id": "clever-push",
+      "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://cdn.storifyme.xyz/static/web-components/storifyme-elements.min.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
+      "id": null,
+      "text": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "FAZ+KI Im Schach: Die Maschine bewegt den Menschen",
+      "teaser": "Was, wenn KI irgendwann alles kann? Dann müssen alle, die um den Sinn des Lebens fürchten, schon heute Hoffnung suchen. Und können sie im Schach finden.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/ki-im-schach-und-sinn-des-lebens-die-maschine-bewegt-den-menschen-accg-201782971.html"
+    },
+    {
+      "title": "Transferticker: Nationalspielerin Lea Schüller kehrt in Bundesliga zurück",
+      "teaser": "Stürmerin von Manchester nach Frankfurt +++ Früherer Nagelsmann-Assistent übernimmt Brügge +++ Union löst Vertrag auf +++ Cottbus stellt Spieler vom Training frei +++ alle Infos im Transferticker.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-lea-schueller-zu-eintracht-frankfurt-faz-18134600.html",
+      "image_url": "https://media0.faz.net/image/w1200/8b24ff50cba1/w5802h3264x0y590/202611/ac9b749a-68df-428b-a2b4-1f1e8c661272/von-manchester-united-zu.webp",
+      "image_title": "Von Manchester United zu Eintracht Frankfurt: Nationalstürmerin Lea Schüller"
+    },
+    {
+      "title": "Lars Bünning: „Ich hasse es, dass es passierte“: Dresden-Profi nach Hirnblutung",
+      "teaser": "Fußballspieler Lars Bünning erleidet eine Hirnblutung. Kurz vor dem Ende des Jahres gibt er mit eindrücklichen Worten Einblick in den Weg zur Genesung. Auf die „typischen Floskeln“ verzichtet er.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/lars-buenning-von-sg-dynamo-dresden-mit-instagram-post-nach-hirnblutung-accg-201817602.html",
+      "image_url": "https://media0.faz.net/image/w1200/666f77eee7c0/w1651h929x1831y265/202612/b0f06d72-fb75-47c8-8e83-eb0f704ab961/heute-habe-ich-einen-neuen.webp",
+      "image_title": "„Heute habe ich einen neuen Traum: wieder auf dem Platz zu stehen. Und dafür werde ich weiter alles geben“: Lars Bünning"
+    },
+    {
+      "title": "Basketball-WM 2027: Der Längste sorgt sich um seine Gegner",
+      "teaser": "Vor der Basketball-WM richten sich alle Augen auf das Duell Victor Wembanyama gegen Team USA. Und was ist mit dem Weltmeister? Die Deutschen könnten eine bessere Mannschaft haben als vor vier Jahren.",
+      "url": "https://www.faz.net/aktuell/sport/basketball-wm/basketball-wm-2027-mit-deutschland-ist-isaiah-hartenstein-dabei-accg-201801584.html",
+      "image_url": "https://media0.faz.net/image/w1200/2f99dd718ff1/w4021h2262x88y548/202407/43601.0.446043681/er-ist-2-24-meter-gross-und.webp",
+      "image_title": "Er ist 2,24 Meter groß – und hat noch Größeres vor: Victor Wembanyama will mit der französischen Basketball-Nationalmannschaft Gold gewinnen."
+    },
+    {
+      "title": "Buch über Showmaster: Hans Rosenthal und sein Leben mit dem Fußball",
+      "teaser": "Hans Rosenthal war einer der beliebtesten TV-Moderatoren. Weniger bekannt ist sein Engagement im Fußball, etwa als Präsident von Tennis Borussia Berlin. Ein Buch widmet sich nun dieser Leidenschaft.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/hans-rosenthal-und-der-fussball-buch-ueber-eine-deutsch-juedische-geschichte-accg-201677540.html",
+      "image_url": "https://media0.faz.net/image/w1100/57de779c7181/w2131h1199x131y505/202512/43601.0.1548290229/hans-rosenthal-im-jahr-1978-in.webp",
+      "image_title": "Hans Rosenthal im Jahr 1978 in der populären Sendung „Dalli Dalli“. Weniger bekannt war sein lebenslanges Engagement im Fußball."
+    },
+    {
+      "title": "Ärger bei Darts-WM: „Stellt euch vor, Littler macht das“: Seitenhieb gegen Schindler",
+      "teaser": "Martin Schindler scheitert als letzter Deutscher bei der Darts-WM. Luke Littler schickt ihm ein paar Grüße hinterher. Nun geht das Turnier in die heiße Phase. Wer kann den Weltmeister noch stoppen?",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-2027-weltmeister-luke-littler-kritisiert-martin-schindler-accg-201817470.html",
+      "image_url": "https://media0.faz.net/image/w1100/069e3f8b4583/w3253h1830x879y275/202612/295f6b3c-601b-4c93-ba91-d33edc5fcf51/luke-littler-strebt-seinen.webp",
+      "image_title": "Luke Littler strebt seinen nächsten Sieg bei der Weltmeisterschaft im Darts an."
+    },
+    {
+      "title": "Tennis in Melbourne: „Es bricht mir das Herz“: Eva Lys verpasst Australian Open",
+      "teaser": "Vor zwei Jahren geht der Stern von Eva Lys bei den Australian Open auf. Dort möchte die deutsche Tennisspielerin in der neuen Saison zurück in die Erfolgsspur finden. Doch daraus wird nichts.",
+      "url": "https://www.faz.net/aktuell/sport/australian-open/eva-lys-kann-nicht-bei-australian-open-2027-im-tennis-in-melbourne-spielen-accg-201817431.html",
+      "image_url": "https://media0.faz.net/image/w1100/51200c3410e8/w4575h2573x855y407/202610/43601.0.2759554723/eva-lys-wird-im-januar-2027.webp",
+      "image_title": "Eva Lys wird im Januar 2027 nicht bei den Australian Open mitspielen."
+    },
+    {
+      "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
+      "teaser": "Wie praktisch wäre es, eine eigene Motivationsrede vom neuen Bundestrainer zu bekommen. Doch niemand muss darauf warten, dass andere eine Lösung präsentieren. Sie liegt so nahe wie das neue Jahr.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/vorsatz-fuer-2027-seien-wir-selbst-oefter-unser-eigener-juergen-klopp-201808101.html",
+      "image_url": "https://media0.faz.net/image/w100/d9c7a02e2a1f/w380h380x309y92/202207/1.8205285/julia-basic.webp",
+      "image_title": "Julia Basic"
+    },
+    {
+      "title": "Sprunggewaltig: Frauen fliegen von selbst",
+      "teaser": "Die großen Sätze der Skispringerinnen entlarven die jahrzehntelange Unterdrückung mit faulen Ausreden. Dafür müssen die Männer zahlen.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/skispringen-bei-vierschanzentournee-frauen-fliegen-von-selbst-201812685.html",
+      "image_url": "https://media0.faz.net/image/w100/d9c7a02e2a1f/w380h380x309y92/202207/1.8205285/julia-basic.webp",
+      "image_title": "Julia Basic"
+    },
+    {
+      "title": "Fußball-Winterpause: Stille Zeit, heilige Zeit!",
+      "teaser": "Fußball an Festtagen als wahre Bescherung? Der Boxing Day in England hat Tradition. In der Bundesliga ruht der Ball rund um den Jahreswechsel – zumindest 18 Tage lang. Das ist gut so.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/boxing-day-in-premier-league-keine-fussball-bundesliga-an-weihnachten-201807229.html",
+      "image_url": "https://media0.faz.net/image/w100/7671a336243a/w427h427x263y61/201911/1.6483667/tobias-rabe.webp",
+      "image_title": "Tobias Rabe"
+    },
+    {
+      "title": "Sportskandale 2026: Infantino und die Kamele",
+      "teaser": "Der Sport feiert gern seine Werte, im Jahr 2026 aber wirkte er eher wie ein Patient mit Bewährungsauflage – und die Europäer wieder einmal wie Spätzünder.",
+      "url": "https://www.faz.net/aktuell/sport/sportpolitik/gianni-infantino-und-die-dauerskandale-im-sport-2026-kommentar-201795211.html",
+      "image_url": "https://media0.faz.net/image/w100/d41e71bcc823/w412h412x292y76/201907/1.6279904/anno-hecker.webp",
+      "image_title": "Anno Hecker"
+    },
+    {
+      "title": "Sport an Weihnachten: Beschleunigung zur Entschleunigung",
+      "teaser": "Sport ohne Ende an den Feiertagen, zumindest im Fernsehen. Aber warum nicht mal selbst aktiv werden? Für Männer in der Midlife-Crisis bietet die Weihnachtszeit besondere Chancen für einen großen Wurf.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/tannenbaumwerfen-sport-alternative-fuer-die-weihnachtszeit-glosse-201801624.html",
+      "image_url": "https://media0.faz.net/image/w100/3b3b2da87582/w451h451x245y100/202104/1.7301150/david-lindenfeld.webp",
+      "image_title": "David Lindenfeld"
+    },
+    {
+      "title": "Fußball-Talent-Serie: Ein Sprungbrett für den Nachwuchs",
+      "teaser": "Still und heimlich hat der deutsche Fußball ein Projekt geschaffen, das Talenten den schweren Weg nach oben erleichtern könnte. Es ist ein guter Anfang. Jetzt sind die Klubs gefordert.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/dfl-launcht-bundesliga-talent-series-ein-sprungbrett-fuer-den-nachwuchs-201799003.html",
+      "image_url": "https://media0.faz.net/image/w100/d41e71bcc823/w412h412x292y76/201907/1.6279904/anno-hecker.webp",
+      "image_title": "Anno Hecker"
+    },
+    {
+      "title": "Handball der Frauen: Böses Ende, gute Aussichten",
+      "teaser": "Das Finale der Europameisterschaft zeigt, was den deutschen Handballerinnen noch fehlt. Wer jetzt aber nur den Mangel sieht, ist ein Miesepeter. Die Saat für weitere Erfolge ist gelegt.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/handball-em-der-frauen-boeses-ende-gute-aussichten-fuer-die-deutschen-201795993.html"
+    },
+    {
+      "title": "Rot statt Gelb: Halsschlagader im Trefferbild",
+      "teaser": "Barcelonas Martín trifft erst den Ball und dann das Oberstübchen des Gegners. Ein Kunststück – und ein Platzverweis. Ein Segen, dass es den VAR gibt.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/rote-karte-statt-gelb-warum-martins-kung-fu-einlage-den-var-brauchte-201793376.html",
+      "image_url": "https://media0.faz.net/image/w100/d41e71bcc823/w412h412x292y76/201907/1.6279904/anno-hecker.webp",
+      "image_title": "Anno Hecker"
+    },
+    {
+      "title": "Signal aus Magdeburg: Fans sagen der AfD den Kampf an",
+      "teaser": "Die Anhänger des 1. FC Magdeburg kündigen Widerstand an gegen die Politik der neuen Machthaber in Sachsen-Anhalt. Ihr Klub hält still.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/signal-aus-magdeburg-fans-sagen-afd-den-kampf-an-201793341.html",
+      "image_url": "https://media0.faz.net/image/w100/e01ba9665b66/w471h471x251y73/202411/1.10139998/tammo-blomberg.webp",
+      "image_title": "Tammo Blomberg"
+    },
+    {
+      "title": "Pleite in Leverkusen: Die Eintracht ist nicht geschickt genug",
+      "teaser": "Der tschechische Top-Stürmer Patrik Schick legt die Schwächen der Frankfurter offen: Sie sind nicht raffiniert genug. Will die Eintracht zurück nach Europa, muss sie im Winter clever einkaufen.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-die-abwehr-ist-nicht-gut-genug-fuer-europa-accg-201792124.html",
+      "image_url": "https://media0.faz.net/image/w100/4375272ca6ae/w440h440x269y103/202409/1.10012709/konrad-ringleb.webp",
+      "image_title": "Konrad Ringleb"
+    },
+    {
+      "title": "Segelklassiker: „Völlig verrückt“: BCI Origami ist Sydney–Hobart-Gesamtsieger",
+      "teaser": "Favorit Tribeca Loyal fährt beim Segelklassiker von Sydney nach Hobart zuerst über die Ziellinie. Doch es geht auch um die Tattersall-Trophäe. Die sichert sich erstmals ein Boot aus Neukaledonien.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sydney-hobart-regatta-bci-origami-holt-tattersall-trophaee-im-segeln-accg-201817396.html",
+      "image_url": "https://media0.faz.net/image/w880/076517a4397d/w2854h1605x1622y2395/202612/8e4c5a3a-d731-4982-a21d-08859be8d2b6/die-bci-origami-sichert-sich.webp",
+      "image_title": "Die „BCI Origami“ sichert sich den Gesamtsieg bei der 81. Ausgabe von Sydney–Hobart."
+    },
+    {
+      "title": "Six Kings Slam: „Leute, bitte beendet diese Debatte“: Djokovic stärkt Zverev",
+      "teaser": "Der Six Kings Slam ist nur ein Showturnier, allerdings mit einer erstklassigen Besetzung. Alexander Zverev kassiert gleich zwei Niederlagen gegen Topspieler – und das ist für ihn ein Problem.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-bei-six-kings-slam-debatte-um-tennis-nummer-eins-accg-201817256.html",
+      "image_url": "https://media0.faz.net/image/w880/9afe1278d0ca/w4144h2331x0y263/202612/1a3b5bc5-0041-41db-a468-424b7c5f4e10/alexander-zverev-verlor-in.webp",
+      "image_title": "Alexander Zverev verlor in Saudi-Arabien das Spiel um Platz drei."
+    },
+    {
+      "title": "FAZ+Boklöv im Interview: „Ich bin der wahrscheinlich teuerste Athlet der Geschichte“",
+      "teaser": "Skispringer Jan Boklöv erfand vor 40 Jahren den V-Stil. Heute lebt er zurückgezogen und unerkannt in Schweden. Ein Gespräch über den Moment, der eine ganze Sportart auf den Kopf gestellt hat.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/jan-bokloev-v-stil-erfinder-im-skispringen-vor-vierschanzentournee-im-interview-accg-201760282.html",
+      "image_url": "https://media0.faz.net/image/w1200/9c1b5ab3f4e2/w4993h2809x0y199/202612/2fa5bf58-9509-4067-91b2-03d3a5a1d754/es-dauerte-ein-jahr-bis-wir.webp",
+      "image_title": "„Es dauerte ein Jahr, bis wir verstanden hatten, was in der Luft mit mir passiert“: Jan Boklöv im V-Stil im Jahr 1989"
+    },
+    {
+      "title": "FAZ+Victor Wembanyama: Der Mann, der anders denkt",
+      "teaser": "Die San Antonio Spurs träumen vom Titel, weil Victor Wembanyama Dinge kann, die kaum einer beherrscht. Dabei wird der größte Unterschied zu anderen Basketball-Stars gar nicht unter dem Korb sichtbar.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/victor-wembanyama-warum-der-nba-star-im-shaolin-kloster-trainierte-accg-201756335.html",
+      "image_url": "https://media0.faz.net/image/w1100/59b2d03fab6f/w5174h2910x1743y986/angebote/002d3504-41e7-49ac-9510-10c559d0b11d-imago_sp_1217_06430001_1087266248.jpg/eine-beeindruckende.webp",
+      "image_title": "Eine beeindruckende Erscheinung: Victor Wembanyama, die Nummer 1 der San Antonio Spurs"
+    },
+    {
+      "title": "FAZ+Weg zum Triathlon: „Ein Stück Kuchen ist völlig in Ordnung“",
+      "teaser": "Helfen Gels beim Laufen? Wie viel Proteine muss ich essen? Eine Ernährungswissenschaftlerin klärt über die perfekte Ernährung vor dem Training auf. Und sie empfiehlt ein spezielles Küchengerät.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/triathlon-training-das-ist-die-beste-ernaehrung-vor-dem-wettkampf-201775457.html",
+      "image_url": "https://media0.faz.net/image/w1100/bcab7dcb74c6/w1486h836x247y204/202612/2da3ab38-ee21-46b1-a332-093e94de0edf/ein-stueck-kuchen-auf-dem-weg.webp",
+      "image_title": "Ein Stück Kuchen auf dem Weg zum Triathlon? Auch das ist nicht verboten!"
+    },
+    {
+      "title": "FAZ+8:7 nach 1:7: Das verrückteste Fußballspiel des Jahres",
+      "teaser": "Ein frostiger Sonntag in der Kreisliga C Frankfurt: Beim BSC Schwarz-Weiß 1919 muss der Coach ins Tor – und bis zur Pause sieben Gegentreffer hinnehmen. Dann beginnt der „Tsubasa-Fußball“.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/kreisliga-frankfurt-vom-1-7-zum-8-7-das-verrueckteste-fussballspiel-2026-accg-201723132.html",
+      "image_url": "https://media0.faz.net/image/w1100/edfc029e143c/w1785h1004x69y54/202612/7b63b7db-4572-4859-bdfd-2a9f1c7baec5/in-frankfurt-gab-es-ein.webp",
+      "image_title": "In Frankfurt gab es ein Kreisligaspiel wie bei „Captain Tsubasa“."
+    },
+    {
+      "title": "2:1 gegen Fulham: Tabellenführer Arsenal bleibt in der Premier League souverän",
+      "teaser": "Der FC Arsenal dreht gegen Fulham einen frühen Rückstand. Der frühere deutsche Nationaltorhüter Bernd Leno zieht mit seinem 269. Einsatz in der Premier-League an Dietmar Hamann vorbei.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/tabellenfuehrer-arsenal-bleibt-in-der-premier-league-souveraen-201816922.html",
+      "image_url": "https://media0.faz.net/image/w1200/d1797c461f0a/w3607h2029x0y97/202612/2f0801f6-5c3d-48b2-b1b7-d89987cb87e9/kai-havertz-mit-der-vorlage.webp",
+      "image_title": "Kai Havertz mit der Vorlage zum Siegtreffer vorbei an Bernd Leno"
+    },
+    {
+      "title": "FIFA-Wahl: Gianni und das liebe Geld",
+      "teaser": "FIFA-Präsident Gianni Infantino bekommt es im März mit einem Gegenkandidaten zu tun. Dass er wohl trotz einiger Machenschaften gewinnen wird, liegt an schönen Versprechungen.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/praesident-gianni-infantino-lockt-fifa-wahlvolk-vor-abstimmung-mit-geld-201799237.html",
+      "image_url": "https://media0.faz.net/image/w1100/63505daa721d/w2674h1504x0y70/202611/1b2a1dc8-825f-4938-a37c-f77ff527ab97/wer-wirkt-vielversprechender.webp",
+      "image_title": "Wer wirkt vielversprechender? Gianni Infantino (links) und der UEFA-Favorit Philippe Diallo"
+    },
+    {
+      "title": "Unglück in Brasilien: Trauer um Neymar-Mitspieler: Torwart nach Unfall gestorben",
+      "teaser": "Es soll ein Ausflug mit Freunden und Familie werden, es endet in einer großen Tragödie. Vier Menschen sterben, darunter ein brasilianischer Fußballtorwart und Teamkollege von Neymar.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/diogenes-vinicius-da-silva-torwart-stirbt-bei-bootsunglueck-in-brasilien-accg-201815986.html",
+      "image_url": "https://media0.faz.net/image/w1100/1fe48161161b/w1842h1036x290y189/202612/b7a26843-1d78-4954-9429-67ec43e7b7d6/di-genes-vinicius-da-silva.webp",
+      "image_title": "Diógenes Vinicius da Silva"
+    },
+    {
+      "title": "DFB-Spieler bei Juve: „Wow, du bist ja riesig“: Hut und Brille helfen Woltemade nicht",
+      "teaser": "Nach seinem Wechsel aus Stuttgart nach Newcastle läuft es nicht rund für Nick Woltemade. Das ist in Turin ganz anders. Nun kontert er seine Kritiker und berichtet über kuriose Begegnungen mit Fans.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/nick-woltemade-will-bei-juventus-turin-in-serie-a-in-italien-bleiben-accg-201815388.html",
+      "image_url": "https://media0.faz.net/image/w1100/f72dba8ecd73/w2901h1632x88y120/202612/aa535e24-fa36-491a-831c-a1678a018adb/ich-bin-gluecklich-in-turin.webp",
+      "image_title": "„Ich bin glücklich in Turin, sehr glücklich. Und ich möchte gerne bleiben“: Nick Woltemade"
+    },
+    {
+      "title": "Six Kings Slam: Zverev beendet Tennis-Jahr mit weiterer Niederlage",
+      "teaser": "Auch beim Showturnier Six Kings Slam scheitert Alexander Zverev an Carlos Alcaraz. Es war die letzte Chance des Deutschen im Jahr 2026 auf den ersten Sieg gegen einen der drei größten Gegner.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-beendet-tennis-jahr-mit-weiterer-niederlage-201816776.html",
+      "image_url": "https://media0.faz.net/image/w1200/f333503c5614/w2278h1281x0y212/202612/a933c502-319f-40d3-8534-fb8c870aec42/kein-schoener-jahresausklang.webp",
+      "image_title": "Kein schöner Jahresausklang: Alexander Zverev reist nach Silvester weiter nach Australien."
+    },
+    {
+      "title": "Turnier in London: Schindler scheitert als letzter Deutscher bei Darts-WM",
+      "teaser": "Nach seinem spektakulären Neundarter hofft Martin Schindler auf den Einzug ins Viertelfinale bei der Darts-WM. Daraus allerdings wird nichts. Im Duell mit seinem Angstgegner verliert Schindler knapp.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/martin-schindler-scheitert-bei-darts-wm-2027-als-letzter-deutscher-201816563.html",
+      "image_url": "https://media0.faz.net/image/w1100/f4c30c7a72c2/w4550h2559x1044y1219/202612/14f0760a-a957-406b-8afb-f7a92d0dc88d/fuer-martin-schindler-ist-die.webp",
+      "image_title": "Für Martin Schindler ist die Darts-WM im Achtelfinale zu Ende."
+    },
+    {
+      "title": "Aus bei Darts-WM: „Seismischer Schock“: Van Gerwen stürzt im Ranking ab",
+      "teaser": "Dreimal gewinnt er die Darts-WM und ist eines der bekannten Gesichter der Sportart. Nun scheitert Michael van Gerwen früh in London. Nicht nur die heimischen Medien sind erstaunt über seine Form.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/michael-van-gerwen-erstaunen-nach-aus-bei-darts-wm-in-london-accg-201815389.html",
+      "image_url": "https://media0.faz.net/image/w1100/1cac61f33fe9/w4060h2284x384y607/202612/da0b1a23-38b4-49ce-bbfd-fd7d6112e13b/nichts-ist-mehr-wie-bisher.webp",
+      "image_title": "Nichts ist mehr wie bisher: Michael van Gerwen scheitert früh bei der Darts-WM."
+    },
+    {
+      "title": "FAZ+Fotograf Neil Leifer: „Bei einem Pferd hast du nur einen Versuch“",
+      "teaser": "Neil Leifer hat zahlreiche Sportstars fotografiert – und Pferde. Hier erzählt er, worauf er bei seinen Motiven achtet, was sich mit Digitalkameras verändert hat – und welche Rolle das Glück spielt.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/neil-leifer-starfotograf-ueber-pferde-muhammad-ali-und-den-einen-moment-accg-201733878.html",
+      "image_url": "https://media0.faz.net/image/w1100/e144181436cc/w4777h2687x0y555/202612/d026c610-7342-47e1-8fc5-a9d8045f5bfc/durchs-wasser-neil-leifer-hat.webp",
+      "image_title": "Durchs Wasser: Neil Leifer hat viele Pferderennen fotografiert."
+    },
+    {
+      "title": "WM im eigenen Land: Der deutsche Handball hat Lust auf mehr",
+      "teaser": "Vor zwanzig Jahren wurden die deutschen Handballer Weltmeister und lösten einen Boom aus. Diesmal sind die Ansprüche höher, die Anliegen aber ähnlich wie 2007. Wird es wieder so schön?",
+      "url": "https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-in-deutschland-wird-es-so-schoen-wie-2007-accg-201745795.html",
+      "image_url": "https://media0.faz.net/image/w1200/93e8481b16ec/w4288h2412x0y106/202601/43601.0.1714671919/vorfreude-ist-die-schoenste.webp",
+      "image_title": "Vorfreude ist die schönste Freude: Juri Knorr, Julian Köster und Lukas Zerbe (von links) möchten auch bei der Heim-WM gut lachen haben."
+    },
+    {
+      "title": "Handball-Heimturnier: Verletzung sorgt für WM-Aus von Nationalspieler Häseler",
+      "teaser": "Die deutsche Handball-Nationalmannschaft muss an Heiligabend vor der WM im eigenen Land eine schlechte Nachricht verkraften: Der verletzte Nationalspieler Mathis Häseler wird das Turnier verpassen.",
+      "url": "https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-mathis-haeseler-fehlt-deutschland-nach-verletzung-accg-201804366.html",
+      "image_url": "https://media0.faz.net/image/w1100/0d568fa529d3/w3246h1826x159y1312/202612/5d7c0b83-7b2b-48b7-9dff-9a6d8bce1e8f/mathis-haeseler-fehlt-der.webp",
+      "image_title": "Mathis Häseler fehlt der deutschen Handball-Nationalmannschaft bei der WM im eigenen Land."
+    },
+    {
+      "title": "Neue Biographie: Ringer, Freigeist – Hochstapler? Oder: Wer ist dieser Juri Knorr?",
+      "teaser": "Die Biographie „Juri Knorr. Der Spielmacher“ zeichnet den Handball-Nationalspieler als Suchenden zwischen Genie und Wahnsinn. Dass er nicht beim Fußball landete, erscheint nur zum Teil natürlich.",
+      "url": "https://www.faz.net/aktuell/sport/handball-wm/freigeist-oder-hochstapler-biographie-von-handball-spielmacher-juri-knorr-accg-201779866.html",
+      "image_url": "https://media0.faz.net/image/w1100/12568b701c56/w3106h1747x128y389/202609/43601.0.2593851039/wird-er-noch-vom-freigeist-zum.webp",
+      "image_title": "Wird er noch vom Freigeist zum Anführer? Eine der Fragen, die Juri Knorrs Werdegang begleiten"
+    },
+    {
+      "title": "Kader für Heim-WM: Eine Gruppe alter Bekannter, die Weltmeister werden will",
+      "teaser": "Alfred Gíslason hat die 20 Handballer nominiert, die im Januar die WM im eigenen Land spielen werden. Ein Trumpf des Teams: gemeinsame Erfahrung. Und das Ziel? Der Halbfinaleinzug – mindestens.",
+      "url": "https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-alfred-gislason-nominiert-deutschland-kader-accg-201774525.html",
+      "image_url": "https://media0.faz.net/image/w1100/b464a4e2f1dc/w6144h3456x0y606/202612/e6aa8b27-3af3-4e52-b4c8-55d9909cda1f/der-kader-fuer-die-heim-wm.webp",
+      "image_title": "Der Kader für die Heim-WM: Bundestrainer Alfred Gíslason (links) und Ingo Meckes, Vorstand Sport."
+    },
+    {
+      "title": "Sieg bei Australian Open: Jetzt macht Carlos Alcaraz ernst",
+      "teaser": "Carlos Alcaraz besiegt Novak Djokovic und wird damit zum jüngsten Sieger aller Grand-Slam-Turniere. Weil er zeigt, dass er auch anders gewinnen kann – und sein Lächeln klug dosiert.",
+      "url": "https://www.faz.net/aktuell/sport/australian-open/carlos-alcaraz-besiegt-novak-djokovic-australian-open-titel-2026-accg-200495924.html",
+      "image_url": "https://media0.faz.net/image/w1200/10c2baba3d8f/w5000h2812x0y43/202602/43601.0.1724301098/kuesschen-fuer-die-trophaee.webp",
+      "image_title": "Küsschen für die Trophäe: Carlos Alcaraz komplettiert seine Titelsammlung"
+    },
+    {
+      "title": "Tennistitel für Rybakina: Eis und Feuer in Melbourne",
+      "teaser": "Elena Rybakina schert sich wenig darum, dass sie für viele ein Rätsel ist. Das gilt auch für ihre Zusammenarbeit mit Trainer Stefano Vukov, dessen Methoden vielen in der Tennisbranche Sorgen bereiten.",
+      "url": "https://www.faz.net/aktuell/sport/australian-open/elena-rybakina-gewinnt-ueberraschend-die-australian-open-accg-200494188.html",
+      "image_url": "https://media0.faz.net/image/w1100/537fc7906433/w5500h3094x0y327/202602/43601.0.1723933792/australian-open-siegerin-elena.webp",
+      "image_title": "Australian-Open-Siegerin Elena Rybakina hält die Trophäe und den Moment fest."
+    },
+    {
+      "title": "Tennis-Krimi um Zverev: „So etwas habe ich wirklich noch nie erlebt“",
+      "teaser": "Erst nach fünfeinhalb Stunden steht der Sieger fest: Zverev und Alcaraz liefern sich eines der denkwürdigsten Matches in der Geschichte der Australian Open. Am Ende nimmt das Spiel eine kaum mehr für möglich gehaltene Wendung.",
+      "url": "https://www.faz.net/aktuell/sport/australian-open/australian-open-alexander-zverev-scheitert-im-halbfinale-an-carlos-alcaraz-accg-200490363.html",
+      "image_url": "https://media0.faz.net/image/w1100/3bb8590bc905/w3000h1687x0y69/202601/43601.0.1717904038/sichtlich-gezeichnet-von-einem.webp",
+      "image_title": "Sichtlich gezeichnet von einem außergewöhnlichen Spiel: die Tennisprofis Alexander Zverev (links) und Carlos Alcaraz"
+    },
+    {
+      "title": "Im Finale gegen Alcaraz: Djokovic entthront Sinner",
+      "teaser": "Dem serbischen Grand-Slam-Rekordsieger gelingt ein spektakulärer Sieg gegen den Titelverteidiger. Djokovic folgt Alcaraz ins Endspiel der Australian Open.",
+      "url": "https://www.faz.net/aktuell/sport/australian-open/novak-djokovic-schlaegt-jannik-sinner-im-halbfinale-der-australian-open-200492587.html",
+      "image_url": "https://media0.faz.net/image/w1100/c860e522e930/w2670h1502x0y0/202601/43601.0.1718977395/gluecklicher-sieger-novak.webp",
+      "image_title": "Glücklicher Sieger: Novak Djokovic"
+    },
+    {
+      "title": "Ferraris Baustellen: „Ich habe Disziplin, Strenge und Harmonie vermisst“",
+      "teaser": "Nach dem Rückzug von Ferraris Teamchef sucht der Formel-1-Rennstall eine Führungsfigur, die „zusammenschweißt“ und mit „Egos“ umgehen kann – wie Lewis Hamilton und Charles Leclerc.",
+      "url": "https://www.faz.net/aktuell/sport/formel-1/ferrari-chef-vermisst-disziplin-und-harmonie-bei-formel-1-rennstall-201784249.html",
+      "image_url": "https://media0.faz.net/image/w1200/297f545430c7/w5478h3081x0y0/202612/e15bc125-bef8-4fb9-ac85-905f372fba73/halbherzige-rueckendeckung.webp",
+      "image_title": "Halbherzige Rückendeckung: Bevor Frédéric Vasseur (rechts) das Handtuch als Rennleiter von Ferrari warf, geriet er immer wieder unter Druck, während Vorstandschef John Elkann Distanz hielt."
+    },
+    {
+      "title": "RTL-Reporter Waßer: „Lieber 100 Millionen für Formel 1 statt für Raab oder Käfigkämpfe“",
+      "teaser": "In der Saison 2027 ist die Formel 1 letztmals bei RTL zu sehen. Doch einige bekannte Gesichter werden dann schon nicht mehr dabei sein. Vor allem bei einem Kommentator ist die Enttäuschung immens.",
+      "url": "https://www.faz.net/aktuell/sport/formel-1/formel-1-bei-rtl-2027-ohne-kai-ebel-heiko-wasser-und-christian-danner-201785895.html",
+      "image_url": "https://media0.faz.net/image/w1100/85bc78be4cd3/w4424h2489x0y51/202612/4295ebe5-40a2-42e8-a1c0-e8e96769c344/reporter-kai-ebel-links-und.webp",
+      "image_title": "Reporter Kai Ebel (links) und Kommentator Heiko Waßer werden über die Formel 1 für RTL nicht mehr berichten."
+    },
+    {
+      "title": "Vasseur Geht: Bei Ferrari sitzt der Chef im Cockpit",
+      "teaser": "Die Egotouren seiner Fahrer zeigten der ganzen Welt: Teamchef Frédéric Vasseur hat bei Ferrari das Steuer verloren. Sein Rückzug ist konsequent. Die Probleme des Rennstalls aber bleiben.",
+      "url": "https://www.faz.net/aktuell/sport/formel-1/formel-1-rivalitaet-der-ferrari-piloten-sorgt-fuer-fred-vasseurs-aus-201774617.html",
+      "image_url": "https://media0.faz.net/image/w1100/456eb126f775/w4258h2395x1134y1299/202612/08d38f2f-e416-43bf-8d94-c598da41b915/abschied-von-ferrari-fr-d-ric.webp",
+      "image_title": "Abschied von Ferrari: Frédéric Vasseur hat die Faxen dicke."
+    },
+    {
+      "title": "Nach Saison mit Zoff: Ferrari trennt sich von Teamchef Vasseur",
+      "teaser": "Auch unter Fred Vasseur fuhr Ferrari dem WM-Titel hinterher. Nach einer enttäuschenden Saison mit streitenden Fahrern und unnötigen Zweikämpfen gehen der Teamchef und die Scuderia nun getrennte Wege.",
+      "url": "https://www.faz.net/aktuell/sport/formel-1/formel-1-team-ferrari-trennt-sich-von-teamchef-vasseur-accg-201773815.html",
+      "image_url": "https://media0.faz.net/image/w1100/c9a39961ba17/w5241h2948x0y273/202612/3e03af89-db7b-44b7-9ebc-b46d08c0024e/konnte-die-sehnsucht-der.webp",
+      "image_title": "Konnte die Sehnsucht der Ferrari-Fans nach dem lang ersehnten WM-Titel nicht befriedigen: Teamchef Fred Vasseur."
+    },
+    {
+      "title": "Isabell Werth: „Wir haben besondere Events für die Jugend verpasst“",
+      "teaser": "Selbstkritisch wirbt die erfolgreichste Dressurreiterin um den Wert des Reitens bei Olympia. Für die Sommerspiele in Brisbane muss ihr Sport um seine Teilnahme kämpfen. Es bleibt nicht viel Zeit.",
+      "url": "https://www.faz.net/aktuell/sport/sportpolitik/isabell-werth-wirbt-selbstkritisch-fuer-reiten-bei-olympia-201792449.html",
+      "image_url": "https://media0.faz.net/image/w1200/09cc96d587f5/w4272h2403x0y0/202612/45163041-e3c5-4798-bd14-24c53c7632ab/mit-der-stute-wendy-wird.webp",
+      "image_title": "Mit der Stute Wendy wird Isabell Werth in Paris Team-Olympiasiegerin und gewinnt im Einzel Silber."
+    },
+    {
+      "title": "Nackte Wut: Barbusige Frauen stürmen „Doppelpass“-Bühne",
+      "teaser": "„Gewalt ist kein Sport“: Während der Fußball-Talksendung „Doppelpass“ stürmen zwei halb nackte Frauen die Bühne.",
+      "url": "https://www.faz.net/aktuell/sport/sportpolitik/barbusige-frauen-stuermen-doppelpass-buehne-bei-sport-1-accg-201793244.html",
+      "image_url": "https://media0.faz.net/image/w1100/3368ae77338f/w5616h3159x0y293/202612/cf6c9170-b1cf-4407-a6d9-a237fec62fd1/die-fussball-talksendung.webp",
+      "image_title": "Die Fußball-Talksendung „Doppelpass“ erhält unerwarteten Besuch"
+    },
+    {
+      "title": "Russland-Sanktionen: DOSB fürchtet „Nachteile für den Sport“",
+      "teaser": "Die EU schließt russische Teams von Wettkämpfen in der Union aus. Während die Bundesregierung hinter dem Sanktionspaket steht, zeigen sich woanders die Sorgen um die deutsche Olympiabewerbung.",
+      "url": "https://www.faz.net/aktuell/sport/sportpolitik/dosb-warnt-vor-eu-sanktionen-gegen-russland-eingriff-in-sportautonomie-201790142.html",
+      "image_url": "https://media0.faz.net/image/w1100/70a2da8a9e26/w2024h1138x0y106/202610/43601.0.2621396728/startverbot-fuer-russische.webp",
+      "image_title": "Startverbot für russische Teams innerhalb der EU: Der DOSB äußert Bedenken angesichts des 22. Sanktionspakets."
+    },
+    {
+      "title": "Kirsty Coventry: So gut sie kann",
+      "teaser": "Ein Brief an Ursula von der Leyen, aber kein Appell an Moskau. Kirsty Coventrys erstes volles Jahr an der IOC-Spitze zeigt deutlich, wie sie olympische Neutralität versteht.",
+      "url": "https://www.faz.net/aktuell/sport/sportpolitik/kirsty-coventry-und-das-ioc-kein-wort-zu-den-toten-ukrainischen-sportlern-201780446.html",
+      "image_url": "https://media0.faz.net/image/w1100/ee6731d08074/w2793h1571x50y259/202612/46d12a08-29b9-4831-910c-e3b762f4a22f/frage-an-ioc-praesidentin.webp",
+      "image_title": "Frage an IOC-Präsidentin Kirsty Coventry: „Warum ist Ihnen das Leben der ukrainischen Athleten weniger wichtig als die Chance russischer Sportler?“"
+    },
+    {
+      "title": "Deutsche Skispringer: Die Definition des Wortes Krise",
+      "teaser": "Haben die deutschen Skispringer schon im Sommer den Anschluss an die Weltspitze verpasst? Der Auftakt der Vierschanzentournee spricht dafür. Eine Trainerdiskussion will das Team im Keim ersticken.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/deutsches-team-bei-vierschanzentournee-2026-27-definition-von-krise-accg-201815664.html",
+      "image_url": "https://media0.faz.net/image/w1200/48f8966db046/w5062h2847x0y486/202612/eff9e320-f670-4ef8-9f7a-8515aab04620/kein-licht-aufgegangen-karl.webp",
+      "image_title": "Kein Licht aufgegangen: Karl Geiger und seine Teamkollegen suchen nach den Ursachen für ihre schwachen Ergebnisse."
+    },
+    {
+      "title": "Stürze und Comebacks: Der Skisport frisst seine Stars – und spuckt sie wieder aus",
+      "teaser": "Federica Brignone erreicht, was Lindsey Vonn will: Olympia-Gold in Cortina. Mit ihrer Gesundheit zahlen beide. Sie sind nicht die Einzigen im alpinen Ski-Zirkus. Den Absprung schaffen die wenigsten.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/brignone-vonn-hirscher-wenn-der-skisport-seine-stars-nicht-loslaesst-accg-201755500.html",
+      "image_url": "https://media0.faz.net/image/w1100/9b049eb2f54b/w1959h1102x238y219/202602/43601.0.1750006365/schreckensbild-der-olympischen.webp",
+      "image_title": "Schreckensbild der Olympischen Spiele: Lindsey Vonns schwerer Sturz"
+    },
+    {
+      "title": "Eishockey-Legende: Er machte die DEG zur Marke: Otto Schneitberger gestorben",
+      "teaser": "Das deutsche Eishockey und die Düsseldorfer EG trauern um ein Idol. Kein Spieler oder Trainer bei dem Traditionsklub war beliebter als der „eiserne Otto“ Schneitberger. Nun stirbt er mit 87 Jahren.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/otto-schneitberger-eishockey-legende-von-duesseldorfer-eg-ist-tot-accg-201815250.html",
+      "image_url": "https://media0.faz.net/image/w1100/556b1c851c89/w5802h3264x0y375/202612/513b360c-a417-438d-8778-db9d57e9c19c/eine-legende-der-duesseldorfer.webp",
+      "image_title": "Eine Legende der Düsseldorfer EG: Trainer Otto Schneitberger in der Saison 1986/1987"
+    },
+    {
+      "title": "Vierschanzentournee: Der deutsche Skisprung-Absturz zum Start und die Folgen",
+      "teaser": "Der Auftakt der Vierschanzentournee endet für die deutschen Skispringer so schlecht wie nie zuvor. Nun geht es sogar um die Frage, ob wie im Fußball ein Trainerwechsel helfen könnte.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-deutscher-absturz-mit-debatte-um-bundestrainer-accg-201814919.html",
+      "image_url": "https://media0.faz.net/image/w1100/6008ebd02107/w5481h3083x228y536/202612/d618cff1-9eab-434c-83f4-3e0bf74f2d8d/wir-sind-hier-nicht-im.webp",
+      "image_title": "„Wir sind hier nicht im Fußball. Der Andi macht seinen Job gut“, sagt Olympiasieger Philipp Raimund."
+    },
+    {
+      "title": "Darmstadt 98: Ist ein Halbjahr auf Platz zwölf „sensationell“?",
+      "teaser": "Mit einem taktischen Kniff und dem Wissen von früher führte Florian Kohfeldt sein Team weg vom letzten Platz. Der Trainer gewährt seltene Einblicke in das Innenleben eines Profiteams.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/darmstadt-98/darmstadt-98-darum-lief-das-halbjahr-fuer-florian-kohfeldt-sensationell-201812349.html",
+      "image_url": "https://media0.faz.net/image/w1200/822189d0d419/w6144h3456x0y320/202612/e85fa69d-3ffb-4bc0-b84a-0b8f4e43beff/befreiender-sieg-die-lilien.webp",
+      "image_title": "Befreiender Sieg: Die „Lilien“ schlagen Fürth kurz vor Weihnachten."
+    },
+    {
+      "title": "Drittligaklub: SV Wehen sucht neuen Manager",
+      "teaser": "Nach drei Jahren gehen der Drittligaklub aus Wiesbaden und Geschäftsführer Uwe Stöver im Sommer getrennte Wege. Das liegt vor allem an einem verfehlten Ziel.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/sv-wehen-wiesbaden-manager-stoever-und-klub-trennen-sich-201813070.html",
+      "image_url": "https://media0.faz.net/image/w1100/bdd39f2c549f/w3970h2233x840y182/202612/78fc8666-adf4-4de9-bb2e-908878631dcd/abschied-nach-drei-jahren-uwe.webp",
+      "image_title": "Abschied nach drei Jahren: Uwe Stöver verlässt die Wiesbadener."
+    },
+    {
+      "title": "Darts-WM: „Ich kriege das Lachen nicht mehr aus dem Gesicht“",
+      "teaser": "Bei der Weltmeisterschaft in London wirft Martin Schindler als erster Deutscher einen Neundarter. Jetzt träumt er vom großen Wurf.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/darts-wm-martin-schindlers-neundarter-und-der-traum-vom-titel-201809607.html",
+      "image_url": "https://media0.faz.net/image/w1100/2c1cce091c2e/w3679h2069x0y53/202612/178fe731-a44e-4e4a-b8de-b18e07af74b1/martin-schindler-bejubelt-nach.webp",
+      "image_title": "Martin Schindler bejubelt nach seinem historischen Erfolg den Einzug in das WM-Achtelfinale."
+    },
+    {
+      "title": "DEL-Tabellenletzter: Neuanfang bei den Löwen Frankfurt",
+      "teaser": "Nach einem neuen Trainer verpflichtet der Tabellenletzte der Deutschen Eishockey Liga mit Niki Mondt auch einen neuen Sportdirektor. Der hat keine leichte Aufgabe vor der Brust.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/loewen-frankfurt/loewen-frankfurt-schwere-aufgabe-fuer-neuen-sportdirektor-niki-mondt-201809847.html",
+      "image_url": "https://media0.faz.net/image/w1100/d323e818ae20/w5140h2891x0y493/202612/190d01c7-54c3-4014-a62b-499868cb7bb2/neuer-mann-fuer-die-loewen.webp",
+      "image_title": "Neuer Mann für die Löwen: Niki Mondt übernimmt das Amt des Sportdirektors."
+    }
+  ]
+}
