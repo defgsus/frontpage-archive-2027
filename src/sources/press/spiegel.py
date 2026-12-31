@@ -31,7 +31,7 @@ class Spiegel(Scraper):
         ("video", URL + "video/"),
     ]
 
-    _RE_TITLE_TIME = re.compile("Vor \d+ Min$")
+    _RE_TITLE_TIME = re.compile(r"Vor \d+ Min$")
 
     def patch_article(self, article: dict, tag: bs4.BeautifulSoup):
         if article["title"]:
