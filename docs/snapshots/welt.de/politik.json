@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:20+00:00",
+  "timestamp": "2027-01-01T01:00:05+00:00",
   "url": "https://www.welt.de/politik/",
   "response": {
     "status": 200
@@ -25,6 +25,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
+      "teaser": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b36f3e35a25007e0a3732cf/e5e72340f7b57b78b3445114e93136a4-master/ci23x11-w200/1798471568645-2312014534-jpg",
+      "image_title": "US-Präsident Donald Trump",
+      "topic": "Donald Trump"
+    },
+    {
+      "title": "Israel setzt Trumps Friedensrat Frist, um Hamas zu entwaffnen – und beansprucht danach „freie Hand“",
+      "teaser": "Israels neuer Verteidigungsminister Avigdor Liberman fordert das Gremium von US-Präsident Donald Trump auf, die Hamas im Gaza-Streifen zu entwaffnen. Ab Mitte April habe Israel „das Recht, auf jede Art zu handeln, die es für notwendig hält“.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b36c5cf5a25007e0a373114/25bd503b056ea0e3b3a8303f0fbab63b-master/ci23x11-w200/dpa-com-20090101-251203-935-997143-jpg",
+      "image_title": "Israelische Soldaten in der Stadt Rafah im Süden des Gazastreifens",
+      "topic": "Gaza-Streifen"
+    },
+    {
+      "title": "Hunderte mutmaßliche Straftäter, keine Abschiebung – kriminelle Großfamilien beschäftigen Köln",
+      "teaser": "Mehr als 200 mutmaßliche Straftäter aus Großfamilien hat die Polizei in Köln im Visier. Gegen einzelne Verdächtige laufen Dutzende Ermittlungsverfahren. Viele sind ausreisepflichtig, dürfen aber weiterhin in Deutschland bleiben.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b36a7d55a25007e0a372fc4/2b4541b7aa1d3b652857c44234e56c33-master/ci23x11-w200/dpa-com-261219-935-1818785-jpg",
+      "image_title": "Allein eine Großfamilie kommt in Köln auf mehr als 150 polizeiliche Einträge",
+      "topic": "Raub, Drogenhandel, Gewalt"
+    },
     {
       "title": "Großspenden an Parteien brechen um 75 Prozent ein – Sieger liegt weit vor allen anderen",
       "teaser": "Kamen CDU, CSU, SPD, Grüne, Linke, FDP, AfD und das BSW im Bundestagswahljahr 2025 zusammen noch auf Einnahmen von rund 22 Millionen Euro, waren es nun nur noch rund 5,5 Millionen Euro. Die mit Abstand größte Einzelspende ging erneut an das BSW.",
@@ -58,29 +82,12 @@
       "topic": "Tankrabatt endet"
     },
     {
-      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
-      "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
-      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
-      "image_url": "https://images.welt.de/6b365d78a11b8fcd31850537/065403000a6bb53bee39b4f8b2302073-master/ci23x11-w200/1798706155177-afp-e3pk6qe-jpg",
-      "image_title": "Iran's Foreign Minsiter Abbas Araghchi speaks during a visit to the destroyed Shajareh Taybeh primary school in Minab, in Iran's Hormozgan province on Decemer 31, 2026. In the early hours of the US and Israel's war with Iran in late February, the school in southern Iran was hit, killing at least 73 boys and 47 girls among more than 150 fatalities, Iranian officials had said. (Photo by ATTA KENARE / AFP)",
-      "topic": "Gegenseitige Drohungen",
-      "author": "Daniel-Dylan Böhmer"
-    },
-    {
       "title": "„Hier ist eure Heimat“ – Bovenschulte sichert Zuwanderern Solidarität zu",
       "teaser": "In seiner Neujahrsansprache stellt sich Bremens Bürgermeister demonstrativ an die Seite von Menschen mit Zuwanderungsgeschichte. Angesichts wachsender rechter Kräfte verspricht er ihnen uneingeschränkte Solidarität.",
       "url": "https://www.welt.de/politik/deutschland/",
       "image_url": "https://images.welt.de/6b365ac24c0bb151399da25f/219fd313131b72f175bbb197acc396d9-master/ci23x11-w200/bovenschulte-2826-jpg",
       "image_title": "Andreas Bovenschulte (SPD), Bremer Bürgermeister im Rathaus (Archivbild)",
       "topic": "Bremens Bürgermeister"
-    },
-    {
-      "title": "Trump erwägt neue Angriffe auf Iran – Teheran warnt: „Wir sind bereit für Krieg“",
-      "teaser": "Nach einem Krisentreffen mit seinen Sicherheitsberatern prüft US-Präsident Donald Trump offenbar neue Militärschläge gegen den Iran. Außenminister Abbas Araghtschi reagiert mit einer deutlichen Drohung. Eine Entscheidung in Washington steht noch aus.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b3655bd4c0bb151399da1fa/768cacbd0270e99cfb0b6f1cde4de47e-master/ci23x11-w200/2026-12-31t052537z-1166417493-rc22hpae7n24-rtrmadp-3-cuba-crisis-usa-missiles-jpg",
-      "image_title": "Donald Trump und sein Kriegsminister Hegseth",
-      "topic": "Krisentreffen"
     },
     {
       "title": "„Diese Ungleichbehandlung ist ungerecht“ – SPD drängt auf Reform der Erbschaftssteuer",
@@ -125,13 +132,21 @@
       "topic": "Haushalt"
     },
     {
-      "title": "„Maximal ungerecht und nicht zu erklären“, sagen die Grünen",
-      "teaser": "„Wirtschaftsweiser“ Truger erklärt eine Erhöhung der Mehrwertsteuer für kaum vermeidbar. Damit löst er Entrüstung in der Opposition im Bundestag aus. Die SPD erklärt, wofür sie jetzt bei der Union werben will.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-maximal-ungerecht-und-nicht-zu-erklaeren-sagen-die-gruenen.html",
-      "image_url": "https://images.welt.de/6b34ddc4c30273e51803e288/e98beaa1d24abea1ea527882af304465-master/ci23x11-w200/592776302-jpg",
-      "image_title": "Finanzminister Lars Klingbeil (SPD, l.) und Bundeskanzler Friedrich Merz (CDU)",
-      "topic": "Erhöhung der Mehrwertsteuer?",
-      "author": "Janne Thomsen"
+      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
+      "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
+      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
+      "image_url": "https://images.welt.de/6b365d78a11b8fcd31850537/065403000a6bb53bee39b4f8b2302073-master/ci23x11-w200/1798706155177-afp-e3pk6qe-jpg",
+      "image_title": "Iran's Foreign Minsiter Abbas Araghchi speaks during a visit to the destroyed Shajareh Taybeh primary school in Minab, in Iran's Hormozgan province on Decemer 31, 2026. In the early hours of the US and Israel's war with Iran in late February, the school in southern Iran was hit, killing at least 73 boys and 47 girls among more than 150 fatalities, Iranian officials had said. (Photo by ATTA KENARE / AFP)",
+      "topic": "Gegenseitige Drohungen",
+      "author": "Daniel-Dylan Böhmer"
+    },
+    {
+      "title": "Trump erwägt neue Angriffe auf Iran – Teheran warnt: „Wir sind bereit für Krieg“",
+      "teaser": "Nach einem Krisentreffen mit seinen Sicherheitsberatern prüft US-Präsident Donald Trump offenbar neue Militärschläge gegen den Iran. Außenminister Abbas Araghtschi reagiert mit einer deutlichen Drohung. Eine Entscheidung in Washington steht noch aus.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3655bd4c0bb151399da1fa/768cacbd0270e99cfb0b6f1cde4de47e-master/ci23x11-w200/2026-12-31t052537z-1166417493-rc22hpae7n24-rtrmadp-3-cuba-crisis-usa-missiles-jpg",
+      "image_title": "Donald Trump und sein Kriegsminister Hegseth",
+      "topic": "Krisentreffen"
     },
     {
       "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
@@ -166,23 +181,6 @@
       "image_title": "Verwundeter Soldat Mykola Shot",
       "topic": "Ortsbesuch in Lwiw",
       "author": "Florian Sädler"
-    },
-    {
-      "title": "„Das ist knallharter Haifisch-Imperialismus“",
-      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
-      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
-      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
-      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
-      "topic": "US-Außenpolitik",
-      "author": "Lara Jäkel"
-    },
-    {
-      "title": "23 Tote bei Busunglück im Osten der Türkei",
-      "teaser": "Bei einem schweren Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Menschen wurden verletzt. Die Straßen- und Wetterverhältnisse könnten zu dem Unfall geführt haben.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35f2c25a25007e0a3723f0/5ef61430d2026b2f83969e189445c8f9/ci23x11-w200/641764813-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Provinz Erzurum"
     },
     {
       "title": "„Das ist nicht mehr der Kanzler des Aufbruchs, das ist jetzt der Kanzler der kleinen Schritte“",
@@ -223,6 +221,23 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Silvester",
       "author": "3 Min"
+    },
+    {
+      "title": "„Das ist knallharter Haifisch-Imperialismus“",
+      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
+      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
+      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
+      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
+      "topic": "US-Außenpolitik",
+      "author": "Lara Jäkel"
+    },
+    {
+      "title": "23 Tote bei Busunglück im Osten der Türkei",
+      "teaser": "Bei einem schweren Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Menschen wurden verletzt. Die Straßen- und Wetterverhältnisse könnten zu dem Unfall geführt haben.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b35f2c25a25007e0a3723f0/5ef61430d2026b2f83969e189445c8f9/ci23x11-w200/641764813-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Provinz Erzurum"
     },
     {
       "title": "Mindestens eine Affäre – Anwältin soll für China US-Diplomaten umgarnt haben",
@@ -271,6 +286,15 @@
       "image_url": "https://images.welt.de/6b3558b3a11b8fcd3184f90a/409f7a24c9ddbaa26e1dab26fdb36c6e-master/ci23x11-w200/apdpa-c16636e1921241e895fba15ac80ded8b-jpg",
       "image_title": "Der russische Machthaber Wladimir Putin",
       "topic": "Liste veröffentlicht"
+    },
+    {
+      "title": "„Maximal ungerecht und nicht zu erklären“, sagen die Grünen",
+      "teaser": "„Wirtschaftsweiser“ Truger erklärt eine Erhöhung der Mehrwertsteuer für kaum vermeidbar. Damit löst er Entrüstung in der Opposition im Bundestag aus. Die SPD erklärt, wofür sie jetzt bei der Union werben will.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-maximal-ungerecht-und-nicht-zu-erklaeren-sagen-die-gruenen.html",
+      "image_url": "https://images.welt.de/6b34ddc4c30273e51803e288/e98beaa1d24abea1ea527882af304465-master/ci23x11-w200/592776302-jpg",
+      "image_title": "Finanzminister Lars Klingbeil (SPD, l.) und Bundeskanzler Friedrich Merz (CDU)",
+      "topic": "Erhöhung der Mehrwertsteuer?",
+      "author": "Janne Thomsen"
     },
     {
       "title": "„Hört doch mit dem Geheule auf!“ – Manuel Hagel tadelt Parteikollegen für Umgang mit der AfD",
@@ -397,31 +421,6 @@
       "image_url": "https://images.welt.de/6b347514a11b8fcd3184e4d4/a8d7323166d13b0ece788529b0a6fce0/ci23x11-w200/2026-12-02t161758z-856702976-rc2szoakrvet-rtrmadp-3-nato-diplomacy-jpg",
       "image_title": "NATO Secretary General Mark Rutte gestures as he speaks during a press conference on the day of a NATO foreign ministers' meeting at the Alliance headquarters in Brussels, Belgium December 2, 2026. REUTERS/Yves Herman",
       "topic": "Mark Rutte"
-    },
-    {
-      "title": "Kuba könnte Waffentechnik aus Iran haben, so Trump – Rubio betont, „keine Vorherrschaft“ anzustreben",
-      "teaser": "US-Außenminister Rubio führe „äußerst gute Gespräche“ mit der kubanischen Führung, so Trump. Er warnt: Die Geduld mit der „kubanischen Diktatur“ sei begrenzt. Der Inselstaat könnte Waffentechnik aus dem Iran bezogen haben.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b3459ce5a25007e0a370ad9/d5c8ab7e0fa372b44e33f0933ff5501c/ci23x11-w200/2026-12-30t021206z-208604445-rc21ipaosief-rtrmadp-3-cuba-crisis-trump-security-jpg",
-      "image_title": "Donald Trump, Marco Rubio und Pete Hegseth (v. l.)",
-      "topic": "Nach US-Militärschlag"
-    },
-    {
-      "title": "„Gefährden Einsatzkräfte, Kinder, Unbeteiligte“ – Vizekanzler Klingbeil warnt vor illegalen Böllern",
-      "teaser": "Verbotenes Feuerwerk berge große Gefahren, sagt Finanzminister Klingbeil. Das betreffe nicht nur diejenigen, die es verwenden, sondern auch Kinder und Rettungskräfte. Der Zoll ziehe hochgefährliches Feuerwerk aus dem Verkehr.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b344a865a25007e0a370aa1/cad87a63e44730f8cb27ee48cbf3e83e/ci23x11-w200/dpa-com-261218-935-1817296-jpg",
-      "image_title": "Lars Klingbeil (SPD)",
-      "topic": "Silvester-Feuerwerk"
-    },
-    {
-      "title": "China kritisiert USA in UN-Sicherheitsrat – Russland warnt vor „Migrationskrise“",
-      "teaser": "In einer Dringlichkeitssitzung des UN-Sicherheitsrats gehen China und Russland die USA hart an. „Politico“-Korrespondentin Dasha Burns gibt Einblicke in ihr Telefonat mit dem US-Präsidenten.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b3218065a25007e0a36deae/37cf9ebe79d701297ed61e860fa60a0f/ci23x11-w200/dpa-com-261229-99-692298-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Nach US-Angriff",
-      "author": "Leonhard Landes"
     },
     {
       "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",

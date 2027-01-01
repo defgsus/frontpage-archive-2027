@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:21+00:00",
+  "timestamp": "2027-01-01T01:00:04+00:00",
   "url": "https://www.spiegel.de/plus/",
   "response": {
     "status": 200
@@ -38,10 +38,22 @@
   ],
   "articles": [
     {
+      "title": "Kriege, Krisen, Wahlen Sieben Fragen, die 2027 über unsere Welt entscheiden",
+      "teaser": "Die EU bangt vor der Wahl in Frankreich, dem Kreml fällt der Krieg immer schwerer, und die Republikaner suchen einen Weg aus Trumps Schatten: Wo sich 2027 die Weltlage entscheidet – und was sich schon jetzt abzeichnet.",
+      "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/7e3172ec-5f1b-4223-b786-3300d4f1a40a_w488_r1.5_fpx59_fpy44.jpg",
+      "image_title": "Sieben Fragen, die 2027 über unsere Welt entscheiden - Antonin UTZ / SIPA / picture alliance"
+    },
+    {
+      "title": "Berufseinstieg als Drohnenshowpilot »Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen«",
+      "teaser": "Jonas Kern programmiert Lichtshows mit Drohnen und bringt Menschen zum Staunen. Hier erzählt er, wie aus einer spontanen Silvesteridee sein eigenes Unternehmen wurde. Aufgezeichnet von Andrea Paarsch",
+      "url": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359",
+      "image_title": "»Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen« - DER SPIEGEL; Fotos: Privat"
+    },
+    {
       "title": "Vierschanzentournee der Frauen Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann",
       "teaser": "Während die deutschen Skisprung-Männer wie Steine vom Himmel fallen, begeistert bei den Frauen Newcomerin Anna-Fay Scharfenberg mit Rang drei an Silvester. Ihr Geheimnis? Ganz viel Spaß und gedrehte Hände. Aus Garmisch-Partenkirchen berichtet Jonas Kraus",
       "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/a19f31d0-ea9a-4776-82d7-32a3184aa031_w488_r1.5_fpx51.34_fpy45.jpg",
       "image_title": "Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann - Anna Szilagyi / EPA"
     },
     {
@@ -154,18 +166,6 @@
       "url": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6",
       "image_title": "Marco Rubio soll schon als Kind geprahlt haben, das Castro-Regime eines Tages zu stürzen. Jetzt wird es ernst - Oliver Contreras / AFP",
       "author": "Britta Kollenbroich, Washington"
-    },
-    {
-      "title": "Lebenseinstellung »Optimistischere Menschen leben länger«",
-      "teaser": "Sogar das Immunsystem von hoffnungsfrohen Menschen ist aktiver. Die Optimismusexpertin der Harvard-Universität verrät Strategien, wie wir glücklicher – und gesünder werden. Ein Interview von Tom Kern",
-      "url": "https://www.spiegel.de/gesundheit/optimismus-strategien-wie-wir-gluecklicher-und-gesuender-werden-a-14ebb624-76e9-4560-9df1-0e39b944fc86",
-      "image_title": "»Optimistischere Menschen leben länger« - Edward Feather"
-    },
-    {
-      "title": "Ein Jahr nach der Katastrophe von Crans-Montana Arthur schrieb »Ich habe dich lieb«. Dann ging er nicht mehr ans Telefon",
-      "teaser": "Arthur war 16, als er beim Barbrand von Crans-Montana starb. Fast ein Jahr später hat seine Mutter ihm ein Zimmer eingerichtet. Sie wirft den Behörden Versagen vor und ringt um die Kraft, für ihr zweites Kind da zu sein. Aus Lausanne berichtet Zoé Kammermann",
-      "url": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486",
-      "image_title": "Arthur schrieb »Ich habe dich lieb«. Dann ging er nicht mehr ans Telefon - Anoush Abrar / DER SPIEGEL"
     }
   ]
 }

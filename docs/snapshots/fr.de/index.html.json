@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:13+00:00",
+  "timestamp": "2027-01-01T00:59:56+00:00",
   "url": "https://www.fr.de/",
   "response": {
     "status": 200
@@ -116,8 +116,8 @@
       "image_title": "Künstliche Intelligenz auf dem Vormarsch: Forscher warnen vor den Risiken einer sich selbst beschleunigenden Softwareentwicklung."
     },
     {
-      "title": "Unfall auf A661 in Frankfurt und A66-Sperrung: Aktuelle Verkehrslage auf Autobahnen in Hessen",
-      "url": "https://www.fr.de/hessen/verkehr-hessen-unfall-auf-a661-und-sperrung-auf-a66-94648662.html"
+      "title": "Unfall auf A5 bei Frankfurt und A66-Sperrung: Aktuelle Verkehrswarnungen für Hessen",
+      "url": "https://www.fr.de/hessen/verkehr-hessen-aktuell-a5-unfall-und-sperrung-auf-a66-94648662.html"
     },
     {
       "title": "Was ändert sich 2027 in Hessen? Neue Regeln für ÖPNV, Schule und Steuern im Überblick",
@@ -128,16 +128,16 @@
       "url": "https://www.fr.de/wirtschaft/ki-ausser-kontrolle-wer-haftet-bei-schaeden-durch-ki-agenten-zr-94660650.html"
     },
     {
-      "title": "Finale der Darts-WM 2027: Termin, TV-Übertragung, Stars",
-      "url": "https://www.fr.de/sport/sport-mix/darts-wm-finale-2027-uebertragung-termin-stars-94660368.html"
-    },
-    {
       "title": "Ei übersteht freien Fall aus 13 Metern dank neuartigem Hydrogel",
       "url": "https://www.fr.de/wissen/ei-uebersteht-freien-fall-aus-13-metern-dank-neuartigem-hydrogel-zr-94660496.html"
     },
     {
       "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
       "url": "https://www.fr.de/frankfurt/die-meistgelesenen-nachrichten-des-tages-aus-frankfurt-94660599.html"
+    },
+    {
+      "title": "Sturm und kräftiger Regen ab Freitag in Hessen – Schnee und Frost am Wochenende",
+      "url": "https://www.fr.de/hessen/wetter-in-hessen-sturm-regen-und-schnee-im-bergland-zr-94660597.html"
     },
     {
       "title": "Die Politik muss 2027 wieder träumen lernen",
@@ -210,11 +210,11 @@
       "image_title": "Max Verstappen fliegt am liebsten privat."
     },
     {
-      "title": "Luke Littler im Viertelfinale der Darts-WM: Hier sehen Sie das Match live im TV und Stream",
-      "teaser": "Luke Littler greift bei der Darts-WM nach dem Halbfinale und trifft im Viertelfinale auf Rob Cross. Hier sehen Sie das Match live im Free-TV und Stream.",
-      "url": "https://www.fr.de/sport/sport-mix/darts-wm-luke-littler-gegen-rob-cross-live-im-tv-stream-94660353.html",
-      "image_url": "https://www.fr.de/asset/luke-littler-jubelt-bei-der-darts-wm-2027-yo667ciu3uegiy6nf3v7dbj.webp",
-      "image_title": "Luke Littler jubelt bei der Darts-WM 2027."
+      "title": "Woltemade haderte lange mit WM-Fehlschuss",
+      "teaser": "Nick Woltemade verschoss beim WM-Aus gegen Paraguay. Jetzt spricht der DFB-Stürmer über seine Entscheidung und erklärt, ob er es genauso wieder machen würde.",
+      "url": "https://www.fr.de/sport/fussball/nick-woltemade-ueber-wm-fehlschuss-wuerde-wieder-zum-elfmeter-antreten-94660224.html",
+      "image_url": "https://www.fr.de/asset/nick-woltemade-im-fokus-bei-juventus-turin-iaortokv337oczrx5rbdbcb.webp",
+      "image_title": "Nick Woltemade im Fokus bei Juventus Turin"
     },
     {
       "title": "„Trump lügt uns wieder einmal dreist ins Gesicht“: Das ist der wahre Grund hinter dem Kuba-Angriff",
@@ -448,16 +448,16 @@
       "image_title": "Kai Havertz (links) und Nick Woltemade (rechts) sind zwei der besten deutschen Stürmer"
     },
     {
-      "title": "Woltemade haderte lange mit WM-Fehlschuss",
-      "url": "https://www.fr.de/sport/fussball/nick-woltemade-ueber-wm-fehlschuss-wuerde-wieder-zum-elfmeter-antreten-94660224.html",
-      "image_url": "https://www.fr.de/asset/nick-woltemade-im-fokus-bei-juventus-turin-o18phczjuuh33rkam51zibi.webp",
-      "image_title": "Nick Woltemade im Fokus bei Juventus Turin"
-    },
-    {
       "title": "Ex-Eintracht-Juwel mit überzeugenden Leistungen bei neuem Klub",
       "url": "https://www.fr.de/eintracht-frankfurt/ex-eintracht-juwel-mit-ueberzeugenden-leistungen-bei-neuem-klub-94660133.html",
       "image_url": "https://www.fr.de/asset/diant-ramaj-spielt-in-kopenhagen-8p0zeryrtsx5r4os1fidlrb.webp",
       "image_title": "Diant Ramaj spielt in Kopenhagen."
+    },
+    {
+      "title": "Ex-Eintracht-Star kämpft bei Bundesliga-Konkurrenten um Stammplatz",
+      "url": "https://www.fr.de/eintracht-frankfurt/ex-eintracht-star-kaempft-bei-bundesliga-konkurrenten-um-stammplatz-94660132.html",
+      "image_url": "https://www.fr.de/asset/junior-dina-ebimbe-steht-beim-fc-schalke-04-unter-vertrag-dwn4q60pfz1t2bmvfve09ac.webp",
+      "image_title": "Junior Dina Ebimbe steht beim FC Schalke 04 unter Vertrag."
     },
     {
       "title": "Trumps „tödliche Bedrohung“ im Daten-Check: 49.000 Soldaten gegen 1,3 Millionen",
@@ -474,11 +474,11 @@
       "image_title": "Teaserbild Bauchpresse"
     },
     {
-      "title": "Voller Trog, aber kaum Eier: Warum Hühner im Winter oft das falsche Futter bekommen",
-      "teaser": "Kälte fordert Hühnern viel Energie ab. Mit unserem einfachen Fahrplan stimmen Sie Alleinfutter, Körner und Grünfutter jetzt optimal aufeinander ab.",
-      "url": "https://www.fr.de/ratgeber/tiere/huehner-vor-kaelte-schuetzen-so-viel-mehr-energie-braucht-ihre-schar-bei-minusgraden-zr-94649110.html",
-      "image_url": "https://www.fr.de/asset/person-fuettert-huehnern-gruenzeug-zst0ydqrvpuwris8z9oeyg1.webp",
-      "image_title": "Person füttert Hühnern Grünzeug"
+      "title": "Nachrufe 2026: Diese bekannten Hollywood- und Serienstars sind verstorben",
+      "teaser": "Am Ende des Jahres blicken wir auf die verstorbenen Film- und Serienstars 2026 zurück. Ein Nachruf auf unvergessene Legenden und schmerzhafte Verluste.",
+      "url": "https://www.fr.de/ratgeber/serien/in-memoriam-2026-diese-film-und-serienstars-sind-verstorben-zr-94651673.html",
+      "image_url": "https://www.fr.de/asset/darsteller-die-2026-verstarben-anthony-head-hayden-panettiere-tim-curry-anne-schedeen-rj-mitte-o18phczjtdc33r0ag61u5bi.webp",
+      "image_title": "5 Darsteller, die 2026 verstarben Anthony Head, Hayden Panettiere Tim Curry Anne Schedeen RJ Mitte"
     },
     {
       "title": "Das Politik-Jahr 2026 in 22 Bildern: Die chronologische Jahresbilanz",
@@ -589,10 +589,6 @@
       "image_title": "Zwei Männer sitzen im Auto. Einer zeigt sein Handy, worauf LOTTO24 zu sehen ist."
     },
     {
-      "title": "Sturm und kräftiger Regen ab Freitag in Hessen – Schnee und Frost am Wochenende",
-      "url": "https://www.fr.de/hessen/wetter-in-hessen-sturm-regen-und-schnee-im-bergland-zr-94660597.html"
-    },
-    {
       "title": "Aus für TV-Spartensender: Was die ARD-Reform für Zuschauer und Hörer in Hessen bedeutet",
       "url": "https://www.fr.de/hessen/wellen-im-fokus-ard-reform-in-hessen-spartensender-und-94656346.html"
     },
@@ -611,10 +607,6 @@
     {
       "title": "VfB Stuttgart gegen Austria Lustenau: Hier sehen Sie das Testspiel live im TV und Stream",
       "url": "https://www.fr.de/sport/fussball/testspiel-vfb-stuttgart-gegen-austria-lustenau-live-im-tv-und-stream-94655603.html"
-    },
-    {
-      "title": "Borussia Mönchengladbach gegen SC Paderborn: Hier sehen Sie das Testspiel live im TV und Stream",
-      "url": "https://www.fr.de/sport/fussball/gladbach-gegen-paderborn-buli-testspiel-live-im-tv-und-stream-94658557.html"
     },
     {
       "title": "Putin schickt Neujahrsgrüße: Trump, Xi, Schröder und nur ein aktiver EU-Politiker auf der Liste",
@@ -647,26 +639,6 @@
     {
       "title": "Bahn-Sperrungen 2027: Was Reisende in Hessen wissen müssen",
       "url": "https://www.fr.de/hessen/bahn-baustellen-2027-in-hessen-vollsperrungen-und-ersatzbusse-94658685.html"
-    },
-    {
-      "title": "Ex-Eintracht-Star kämpft bei Bundesliga-Konkurrenten um Stammplatz",
-      "url": "https://www.fr.de/eintracht-frankfurt/ex-eintracht-star-kaempft-bei-bundesliga-konkurrenten-um-stammplatz-94660132.html"
-    },
-    {
-      "title": "Nach WM-Aus mit dem DFB: Nagelsmann-Assistent hat neuen Cheftrainer-Job",
-      "url": "https://www.fr.de/sport/fussball/nach-wm-aus-mit-dem-dfb-team-nagelsmann-assistent-hat-neuen-job-94660112.html"
-    },
-    {
-      "title": "Eine „verrückte Sache“: Schaffen die US-Demokraten mit der neuen Mehrheit die Filibuster-Blockade ab?",
-      "url": "https://www.fr.de/politik/obama-will-den-filibuster-abschaffen-bremst-aber-selbst-94659608.html"
-    },
-    {
-      "title": "„Hört auf das, was Paul sagt“: Silvester-Video von Polizei Hessen wird zum Netz-Hit",
-      "url": "https://www.fr.de/hessen/polizei-hessen-silvester-video-mit-polizist-paul-wird-zum-hit-94659025.html"
-    },
-    {
-      "title": "Vor Rot-Grün-Rot-Abschluss: Aktivisten besetzen Wahlkreisbüro von Linke-Politikerin Eralp",
-      "url": "https://www.fr.de/politik/rigaer-94-protest-im-wahlkreisbuero-von-elif-eralp-zr-94660098.html"
     }
   ]
 }

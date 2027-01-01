@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:27+00:00",
+  "timestamp": "2027-01-01T01:00:10+00:00",
   "url": "https://www.welt.de/vermischtes/",
   "response": {
     "status": 200
@@ -26,13 +26,29 @@
   ],
   "articles": [
     {
-      "title": "48 Aufenthaltsverbote für Silvester in Hessen verhängt – Innenminister fordert Haftstrafen",
-      "teaser": "Nach den Halloween-Krawallen in Frankfurt greift Hessen vor Silvester durch. Innenminister Roman Poseck kündigt scharfe Kontrollen an. Zwei Tatverdächtige wurden bereits abgeschoben. Mehr zu Silvester im Live-Ticker.",
-      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-48-aufenthaltsverbote-fuer-silvester-in-hessen-verhaengt-innenminister-fordert-haftstrafen.html",
-      "image_url": "https://images.welt.de/6b351b735a25007e0a371a4c/924654c76a4669356072675c1790a1eb/ci23x11-w200/dpa-com-261231-935-1840241-jpg",
+      "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
+      "teaser": "Brände und Angriffe auf Polizisten. In den Niederlanden ist es in der Silvesternacht zu Krawallen gekommen. Ein 40-Jähriger verlor sein Leben. Dabei waren erstmals nur noch Knallerbsen und Wunderkerzen erlaubt.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b36de965a25007e0a3731e8/babb883c0c2946a3c938c29b1220904a-master/ci23x11-w200/dpa-com-261231-99-706781-jpg",
+      "image_title": "Oldenzaal in der Silvesternacht: Ein Mann kam durch Feuerwerkskörper ums Leben",
+      "topic": "Silvesternacht"
+    },
+    {
+      "title": "Gewalt und Krawalle in mehreren Städten – erster Lotto-Millionär in Niedersachsen",
+      "teaser": "Das neue Jahr beginnt für einen Unbekannten mit einem Millionen-Gewinn. In Berlin werden acht Männer nach Böller-Angriffen in Neukölln festgenommen. Mehr zu Silvester im Live-Ticker.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
+      "image_url": "https://images.welt.de/6b351b735a25007e0a371a4c/5e16019f32c0d067dc236e0275e1f610/ci23x11-w200/dpa-com-261231-936-184805-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Silvester",
       "author": "Anna Kröning"
+    },
+    {
+      "title": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
+      "teaser": "Das Brüderpaar steht unter Verdacht, den Mann in einem Bahnhof in der Schweiz mit Fäusten und Tritten schwer verletzt und anschließend auf die Schienen geworfen zu haben. Zeugen halfen dem Opfer rechtzeitig, kurz bevor ein Zug einfuhr.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b36ccee5a25007e0a373161/316fc92e4548ad2a554bf7d4bb04f585-master/ci23x11-w200/dpa-com-261231-935-1840611-jpg",
+      "image_title": "Ein Fahrzeug der Polizei in der Schweiz (Symbolfoto)",
+      "topic": "Schweiz"
     },
     {
       "title": "„Ich flehte ihn an“ – Diógenes-Witwe erhebt nach tödlichem Bootsunfall Vorwürfe gegen Kapitän",
@@ -65,22 +81,6 @@
       "image_url": "https://images.welt.de/6b3675eada48cc54ae65bbea/772af7e40c84d279c41e2ee017631039-master/ci23x11-w200/dpa-com-261230-936-184201-jpg",
       "image_title": "Auf der Sonnenallee in Berlin-Neukölln kam es zu einer wilden Schlägerei",
       "topic": "Berlin-Neukölln"
-    },
-    {
-      "title": "22-Jähriger in Dresden niedergeschossen – Polizei prüft Zusammenhang mit Totem vor Döner-Imbiss",
-      "teaser": "Nach der tödlichen Auseinandersetzung an Weihnachten wurde erneut in Sachsen ein Mann von Schüssen getroffen. Der 22-Jährige saß laut Polizei in einem Auto, als das Feuer auf ihn eröffnet wurde.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b3644ec5a25007e0a3729c8/7d9d749866b2b7294aca038650d8bc00-master/ci23x11-w200/dpa-com-261230-936-184205-jpg",
-      "image_title": "In Dresden kam es zu Gewalt am Käthe-Kollwitz-Ufer",
-      "topic": "Sachsen"
-    },
-    {
-      "title": "Weltbevölkerung steigt auf 8,34 Milliarden – starkes Wachstum in Afrika bis 2050",
-      "teaser": "Während die Bevölkerung in Europa weiter schrumpft, wächst sie vor allem südlich der Sahara. Zugleich ist fast ein Viertel der Weltbevölkerung jünger als 15 Jahre.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b363f92e383b776c4d3b9ff/b309f3ddb71521f535cde807c30de09a-master/ci23x11-w200/dpa-com-260705-935-1458465-jpg",
-      "image_title": "In keinem anderen Land der Welt leben mehr Menschen als in Indien",
-      "topic": "Jährlich 0,9 Prozent mehr"
     },
     {
       "title": "Reisebus stürzt 50 Meter in die Tiefe – 23 Menschen sterben",
@@ -119,6 +119,22 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Hauseinsturz in Leverkusen",
       "author": "5 Min"
+    },
+    {
+      "title": "22-Jähriger in Dresden niedergeschossen – Polizei prüft Zusammenhang mit Totem vor Döner-Imbiss",
+      "teaser": "Nach der tödlichen Auseinandersetzung an Weihnachten wurde erneut in Sachsen ein Mann von Schüssen getroffen. Der 22-Jährige saß laut Polizei in einem Auto, als das Feuer auf ihn eröffnet wurde.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b3644ec5a25007e0a3729c8/7d9d749866b2b7294aca038650d8bc00-master/ci23x11-w200/dpa-com-261230-936-184205-jpg",
+      "image_title": "In Dresden kam es zu Gewalt am Käthe-Kollwitz-Ufer",
+      "topic": "Sachsen"
+    },
+    {
+      "title": "Weltbevölkerung steigt auf 8,34 Milliarden – starkes Wachstum in Afrika bis 2050",
+      "teaser": "Während die Bevölkerung in Europa weiter schrumpft, wächst sie vor allem südlich der Sahara. Zugleich ist fast ein Viertel der Weltbevölkerung jünger als 15 Jahre.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b363f92e383b776c4d3b9ff/b309f3ddb71521f535cde807c30de09a-master/ci23x11-w200/dpa-com-260705-935-1458465-jpg",
+      "image_title": "In keinem anderen Land der Welt leben mehr Menschen als in Indien",
+      "topic": "Jährlich 0,9 Prozent mehr"
     },
     {
       "title": "65 Tote, mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
@@ -297,22 +313,6 @@
       "topic": "HBO-Fernsehserie"
     },
     {
-      "title": "„Grausamkeit, Lügen und Ungerechtigkeit“ – Inhaftierter Deutscher und Mitgefangene bitten um Hilfe",
-      "teaser": "Der deutsche Dokumentarfilmer Bastian Brüsecke und der Stuttgarter Helfer Serkan Eren sitzen im Iran in Haft. Gemeinsam mit einem britischen Ehepaar bitten sie aus dem Evin-Gefängnis um Hilfe.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b32b11f2fe7910fa798183a/2f4ffa8478c3c277067fd26b02fb6a1d-master/ci23x11-w200/429559156-jpg",
-      "image_title": "Bundespräsident Frank-Walter Steinmeier verleiht Serkan Eren 2023 den Verdienstorden zum Tag der Deutschen Einheit",
-      "topic": "Brief aus dem iranischen Gefängnis"
-    },
-    {
-      "title": "Gericht verurteilt Polizisten nach Faustschlägen gegen propalästinensische Demonstrantin",
-      "teaser": "Ein Polizist schlug einer propalästinensischen Demonstrantin zweimal ins Gesicht und verletzte sie schwer. Das Amtsgericht Tiergarten verhängte sechs Monate Haft auf Bewährung.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b32a2795a25007e0a36ee14/7162b2c3c94dad5aabca1e5a5c4fa8f1-master/ci23x11-w200/dpa-com-261228-935-1834555-jpg",
-      "image_title": "„Amtsgericht Tiergarten“ steht auf dem Schild am Eingang zum Gerichtsgebäude in der Berliner Turmstraße",
-      "topic": "„Sicherung durchgebrannt“"
-    },
-    {
       "title": "„Kontaktabbrüche durch erwachsene Kinder haben meistens zwei Gründe“",
       "teaser": "Wenn sich erwachsene Kinder distanzieren, versetzt das Eltern einen Schock. Dann folgen oft Wut und Verzweiflung. „Warum?“, fragen sich verlassene Eltern. Die Therapeutin Claudia Haarmann hilft Betroffenen – und erklärt, was geschehen muss für eine Annäherung.",
       "url": "https://www.welt.de/vermischtes/plus253967382/Eltern-Kontaktabbrueche-durch-erwachsene-Kinder-haben-meistens-zwei-Gruende.html",
@@ -481,6 +481,16 @@
       "topic": "Hingehalten"
     },
     {
+      "title": "„Grausamkeit, Lügen und Ungerechtigkeit“ – Inhaftierter Deutscher und Mitgefangene bitten um Hilfe",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b32b11f2fe7910fa798183a/brief-aus-dem-iranischen-gefaengnis-grausamkeit-luegen-und-ungerechtigkeit-inhaftierter-deutscher-und-mitgefangene-bitten-um-hilfe.html",
+      "topic": "Brief aus dem iranischen Gefängnis"
+    },
+    {
+      "title": "Gericht verurteilt Polizisten nach Faustschlägen gegen propalästinensische Demonstrantin",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b32a2795a25007e0a36ee14/sicherung-durchgebrannt-gericht-verurteilt-polizisten-nach-faustschlaegen-gegen-propalaestinensische-demonstrantin.html",
+      "topic": "„Sicherung durchgebrannt“"
+    },
+    {
       "title": "Weihnachtsfeier läuft „deutlich aus dem Ruder“ – Bürgermeister will komplette Feuerwehr auflösen",
       "url": "https://www.welt.de/vermischtes/article6b3266895a25007e0a36e88e/bad-teinach-weihnachtsfeier-laeuft-deutlich-aus-dem-ruder-buergermeister-will-komplette-feuerwehr-aufloesen.html",
       "topic": "Bad Teinach"
@@ -559,16 +569,6 @@
       "title": "„Für amerikanische Tech-Unternehmen gehört die EU zu den feindseligsten Orten“, sagt Michael Moritz",
       "url": "https://www.welt.de/vermischtes/article6b30e76ca11b8fcd3184a644/podcast-md-meets-fuer-amerikanische-tech-unternehmen-gehoert-die-eu-zu-den-feindseligsten-orten-sagt-michael-moritz.html",
       "topic": "Podcast „MD MEETS“"
-    },
-    {
-      "title": "Hausexplosion vermutlich durch Sprengstoff ausgelöst – Nur noch wenig Hoffnung für 18-Jährigen",
-      "url": "https://www.welt.de/vermischtes/article6b30f1ea74e1f287882e8fd5/juelich-nrw-hausexplosion-vermutlich-durch-sprengstoff-ausgeloest-wenig-hoffnung-fuer-18-jaehrigen.html",
-      "topic": "Jülich (NRW)"
-    },
-    {
-      "title": "„Wir sind beide Workaholics – gerade an Wochenenden“",
-      "url": "https://www.welt.de/iconist/gesellschaft/article6b2baafd5a25007e0a368f53/ehrlich-brothers-wir-sind-beide-workaholics.html",
-      "topic": "Ehrlich Brothers"
     },
     {
       "title": "Diese Hype-Serien gehen 2027 weiter",
@@ -738,6 +738,14 @@
       "topic": "Nach Wochen im Transit"
     },
     {
+      "title": "Hausexplosion vermutlich durch Sprengstoff ausgelöst – Nur noch wenig Hoffnung für 18-Jährigen",
+      "teaser": "Nach der Explosion eines Hauses in Jülich haben die Ermittler Hinweise darauf, dass der 18-jährige Sohn im Keller mit Chemikalien und Sprengmaterialien hantiert haben könnte. Von ihm fehlt weiter jede Spur.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b30f1ea74e1f287882e8fd5/6e1650ea2223857fb37ec734888fdab5-master/ci23x11-w200/dpa-com-261225-936-182288-jpg",
+      "image_title": "Das Einfamilienhaus in Jülich ist akut einsturzgefährdet",
+      "topic": "Jülich (NRW)"
+    },
+    {
       "title": "Der große Irrtum über ein unabhängiges Leben",
       "teaser": "Der Mensch überlebt nicht allein, doch der moderne Individualismus feiert die Unabhängigkeit. Journalistin Alev Doğan erklärt, wie man der Einsamkeit entkommt und warum gerade familiäre Verpflichtungen etwas Befreiendes haben können.",
       "url": "https://www.welt.de/vermischtes/plus6b2675e18046f03a1d38d6a7/einsamkeit-der-kapitalismus-profitiert-von-der-einsamkeit-des-einzelnen-extrem.html",
@@ -761,14 +769,6 @@
       "image_url": "https://images.welt.de/6b2a99e985328b2dcf4eb10d/ebff58bbd7991fe849a2c81442bff561-master/ci23x11-w200/546088802-jpg",
       "image_title": "Ein Lautsprecherwagen der Polizei kurz nach dem Brandanschlag im vergangenen Jahr",
       "topic": "Berlin"
-    },
-    {
-      "title": "Amoktat an Thüringer Schule – 17-Jähriger filmte offenbar Vorbereitungen auf der Toilette",
-      "teaser": "Der 17-jährige Tatverdächtige der Gewalttat von Mühlhausen sitzt in U-Haft. Nach bisherigen Erkenntnissen soll er die „Amoktat“ auf der Schultoilette vorbereitet und gefilmt haben. Auch von Mobbing im Vorfeld ist die Rede.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b2ac8746ebbbb00ce2a32f5/927de8e062a8bc3a782d2475d5d03c6b/ci23x11-w200/dpa-com-261221-935-1823737-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Mühlhausen"
     }
   ]
 }

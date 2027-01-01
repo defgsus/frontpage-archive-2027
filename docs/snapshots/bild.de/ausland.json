@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:30+00:00",
+  "timestamp": "2027-01-01T01:00:14+00:00",
   "url": "https://www.bild.de/news/ausland/news-ausland/home-15681774.bild.html",
   "response": {
     "status": 200
@@ -50,10 +50,22 @@
   ],
   "articles": [
     {
-      "title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen",
-      "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-teenie-prahlt-mit-mega-boellern-dann-kommt-die-polizei-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/98ac6f97b3fdf214673b45b6d69a4276,c1b2647e?w=656",
-      "image_title": "Silvester 2026 im Live-Ticker: Teenie prahlt mit Mega-Böllern, dann kommt die Polizei"
+      "title": "Live-Ticker: Gewalt und Randale in der Silvesternacht",
+      "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/93b5305c74ad4dd08e3217199ceb5a41,fff48849?w=656",
+      "image_title": "Live-Ticker: Gewalt und Randale in der Silvesternacht"
+    },
+    {
+      "title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/grosses-fell-feuerwerk-zum-neuen-jahr-bezosfrau-lauren-kuschelt-mit-pelz-clique-durch-aspen-6b3654715a25007e0a372ac9",
+      "image_url": "https://images.bild.de/6b3654715a25007e0a372ac9/0ae826a02c11a6fbf2cba448d76a8d79,c636090e?w=320",
+      "image_title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen"
+    },
+    {
+      "title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer",
+      "url": "https://www.bild.de/news/ausland/unter-1-million-euro-keiner-will-dieses-riesige-schloss-am-meer-6b338c23a4f50cb842f6bd60",
+      "image_url": "https://images.bild.de/6b338c23a4f50cb842f6bd61/843b16f4ac952f71b78566a15bfcff0a,b6f59055?w=320",
+      "image_title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer"
     },
     {
       "title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?",
@@ -70,19 +82,21 @@
     {
       "title": "Gebührenschock ab 1. Januar 2027: Urlaubsinsel Malta erhöht Touristensteuer um 567 Prozent",
       "url": "https://www.bild.de/leben-wissen/reisen/beliebte-urlaubsinsel-erhoeht-touristensteuer-um-567-prozent-6b34d7bfc30273e51803e169",
-      "image_url": "https://images.bild.de/6b34d7bfc30273e51803e16a/a1ed546f9d68a4f2d1230ddd4984f583,8fd86c12?w=320",
+      "image_url": "https://images.bild.de/6b34d7bfc30273e51803e16a/a1ed546f9d68a4f2d1230ddd4984f583,8fd86c12?w=656",
       "image_title": "Beliebte Urlaubsinsel erhöht Touristensteuer um 567 Prozent"
     },
     {
       "title": "In der Schweiz: Katze wartet täglich 9 Stunden auf Frauchen",
+      "teaser": "Jeden Tag wartet eine Katze an einer Schweizer Bushaltestelle auf ihre Besitzerin.",
       "url": "https://www.bild.de/news/ausland/katze-cleo-wartet-taeglich-an-der-bushaltestelle-auf-ihr-frauchen-6b3611b25a25007e0a3725de",
-      "image_url": "https://images.bild.de/6b3611b25a25007e0a3725df/6149ec6a4a09cb004966ff9bb098913b,fd95aaf8?w=320",
+      "image_url": "https://images.bild.de/6b3611b25a25007e0a3725de/4352cb8e96b62906eb1e9a724dad390b,22f76944?w=320",
       "image_title": "Katze Cleo wartet täglich an der Bushaltestelle auf ihr Frauchen"
     },
     {
       "title": "Armee im Einsatz: Mehr als 60 Tote bei Lawinen-Unglück in Indien",
+      "teaser": "Mindestens 28 Menschen starben, nachdem Schneemassen das Dorf Gurez verschüttet hatten.",
       "url": "https://www.bild.de/news/ausland/lawine-in-indien-bis-zu-63-tote-befuerchtet-6b36146b5a25007e0a37261c",
-      "image_url": "https://images.bild.de/6b36146b5a25007e0a37261d/2f68140cb0ab696f7948d6e93fb98a12,f7f4849?w=656",
+      "image_url": "https://images.bild.de/6b36146b5a25007e0a37261c/91295100f4286499a44fafe5411b1988-landscape,d50df647?w=320",
       "image_title": "Lawine in Indien: Mehr als 60 Tote bestätigt"
     },
     {
@@ -203,20 +217,6 @@
       "url": "https://www.bild.de/news/ausland/nach-unglueck-in-den-bergen-toter-vater-rettet-sohn-das-leben-6b311a49a11b8fcd3184aa92",
       "image_url": "https://images.bild.de/6b311a49a11b8fcd3184aa92/b0f4353a9c96897f6521281480c52c64-landscape,63bbdfc1?w=320",
       "image_title": "Nach Unglück in den Bergen: Toter Vater rettet Sohn das Leben"
-    },
-    {
-      "title": "Nach Messer-Massaker in Japan: 19 Menschen getötet! Massenmörder hingerichtet",
-      "teaser": "Nach einem der schwersten Massenmorde in Japan ist der Täter hingerichtet worden.",
-      "url": "https://www.bild.de/news/ausland/messer-massaker-19-menschen-getoetet-massenmoerder-in-japan-hingerichtet-6b32965da11b8fcd3184c6bf",
-      "image_url": "https://images.bild.de/6b32965da11b8fcd3184c6bf/fcf20f66fa492a31ba8b14244f3d5041-landscape,babf12af?w=320",
-      "image_title": "Messer-Massaker: 19 Menschen getötet! Massenmörder in Japan hingerichtet"
-    },
-    {
-      "title": "Nach Partynacht in Wien: Mann steckt zwölf Stunden in Kanalisation fest",
-      "teaser": "Er wollte ins nächste Lokal, doch er landete im Kanal!",
-      "url": "https://www.bild.de/news/ausland/nach-partynacht-mann-steckt-zwoelf-stunden-in-kanalisation-fest-6b32803dc4219ced89dc80f2",
-      "image_url": "https://images.bild.de/6b32803dc4219ced89dc80f2/56852c9d96f90af383527ac29b9f4cd9/Kennung_Symbolfoto,d859987a?w=320",
-      "image_title": "Nach Partynacht: Mann steckt zwölf Stunden in Kanalisation fest"
     },
     {
       "title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus",

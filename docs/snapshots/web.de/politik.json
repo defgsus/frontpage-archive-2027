@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:23+00:00",
+  "timestamp": "2027-01-01T01:00:04+00:00",
   "url": "https://web.de/magazine/politik/",
   "response": {
     "status": 200
@@ -128,6 +128,12 @@
       "image_url": "https://i0.web.de/image/862/43099862,pd=1,f=responsive169-w450/kurz-feuerpause-russische-angriffswelle-trifft-ukr.jpg"
     },
     {
+      "title": "Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
+      "url": "https://web.de/magazine/politik/us-politik/trump-lee-zeldin-amtierenden-un-botschafter-43103532",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/534/43103534,pd=1,f=responsive169-w450/lee-zeldin.jpg"
+    },
+    {
       "title": "Trump verbietet Import chinesischer Autos – bis 2042",
       "url": "https://web.de/magazine/politik/us-politik/trump-verbietet-import-chinesischer-autos-2042-43102638",
       "topic": "Neues Gesetz",
@@ -158,16 +164,16 @@
       "image_url": "https://i0.web.de/image/970/43097970,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Trump bestätigt Gespräche mit Kuba",
-      "url": "https://web.de/magazine/politik/videos/us-politik/trump-bestaetigt-gespraeche-kuba-43097962",
-      "topic": "Video Nach Militärschlag",
-      "image_url": "https://i0.web.de/image/964/43097964,pd=2,f=responsive169-w450.jpg"
-    },
-    {
       "title": "Kim Jong Un sichert Putin \"jede mögliche Unterstützung\" zu",
       "url": "https://web.de/magazine/politik/videos/kim-jong-un-sichert-putin-moegliche-unterstuetzung-43101544",
       "topic": "Video Zum neuen Jahr",
       "image_url": "https://i0.web.de/image/546/43101546,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Trump bestätigt Gespräche mit Kuba",
+      "url": "https://web.de/magazine/politik/videos/us-politik/trump-bestaetigt-gespraeche-kuba-43097962",
+      "topic": "Video Nach Militärschlag",
+      "image_url": "https://i0.web.de/image/964/43097964,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Verbraucherschützer kritisieren höhere Zuzahlungen für Medikamente",

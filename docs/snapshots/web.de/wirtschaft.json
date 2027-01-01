@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:28+00:00",
+  "timestamp": "2027-01-01T01:00:09+00:00",
   "url": "https://web.de/magazine/wirtschaft/",
   "response": {
     "status": 200
@@ -38,22 +38,28 @@
   ],
   "articles": [
     {
+      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "url": "https://web.de/magazine/wirtschaft/usa-kuendigen-35-prozent-zoll-autos-kanada-43103040",
+      "topic": "Wirtschaft",
+      "image_url": "https://i0.web.de/image/042/43103042,pd=1,f=responsive169-w950/usa-kanada.jpg"
+    },
+    {
+      "title": "Spritpreise springen um Mitternacht",
+      "url": "https://web.de/magazine/wirtschaft/tankrabatt-preissprung-zapfsaeulen-erwartet-43103018",
+      "topic": "Wirtschaft",
+      "image_url": "https://i0.web.de/image/586/43103586,pd=1,f=responsive169-w450/tankrabatt-12-uhr-regel-tanken-enden.jpg"
+    },
+    {
       "title": "Es drohen teilweise Leerstände: Chaos an Tankstellen",
       "url": "https://web.de/magazine/wirtschaft/tankrabatts-chaos-tankstellen-drohen-leerstaende-43102494",
       "topic": "Tankrabatt endet",
-      "image_url": "https://i0.web.de/image/590/43102590,pd=4,f=responsive169-w950/aktuelle-entwicklung-spritpreise-leverkusen.jpg"
+      "image_url": "https://i0.web.de/image/590/43102590,pd=4,f=responsive169-w450/aktuelle-entwicklung-spritpreise-leverkusen.jpg"
     },
     {
       "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",
       "url": "https://web.de/magazine/wirtschaft/videos/andrang-preissprung-tankrabatt-endet-neujahr-43102468",
       "topic": "Video Lange Schlangen an Tankstellen",
       "image_url": "https://i0.web.de/image/466/43102466,pd=1,f=responsive169-w450/andrang-preissprung-tankrabatt-endet-neujahr.jpg"
-    },
-    {
-      "title": "China protestiert gegen neues US-Autogesetz",
-      "url": "https://web.de/magazine/wirtschaft/china-protestiert-us-autogesetz-43101874",
-      "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/876/43101876,pd=1,f=responsive169-w450/auto-china-2026.jpg"
     },
     {
       "title": "Mehr Zuversicht in der Wirtschaft",
@@ -84,12 +90,6 @@
       "url": "https://web.de/magazine/wirtschaft/videos/techniker-krankenkasse-krankenkasse-fusionieren-43069160",
       "topic": "Video Geplanter Zusammenschluss",
       "image_url": "https://i0.web.de/image/162/43069162,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Neuer EZB-Chef: Hernández de Cos folgt auf Lagarde",
-      "url": "https://web.de/magazine/wirtschaft/videos/ezb-chef-hernandez-de-cos-folgt-lagarde-43060492",
-      "topic": "Video Wechsel im Februar",
-      "image_url": "https://i0.web.de/image/494/43060494,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

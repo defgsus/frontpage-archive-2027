@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:15+00:00",
+  "timestamp": "2027-01-01T01:00:00+00:00",
   "url": "https://www.welt.de/weltplus/",
   "response": {
     "status": 200
@@ -26,6 +26,14 @@
   ],
   "articles": [
     {
+      "title": "Gewinnen Sie Ihren TUI-Reisegutschein",
+      "teaser": "Packen Sie die Koffer, denn mit dem monatlichen exklusiven Reisegewinnspiel und etwas Glück könnte es für Sie als WELT-Abonnent bald in den nächsten Urlaub gehen!",
+      "url": "https://www.welt.de/weltplus/gewinnspiele/plus6a83fb64a87e8142c31d37ba/reise-gewinnspiel-im-september-einen-1000-reisegutschein-sichern.html",
+      "image_url": "https://images.welt.de/6a83fb64a87e8142c31d37ba/46f0089954360fbc6ad39245d7471029/ci23x11-w200/dwosb-gewinnspiele-reise-schnittbogen-neu-jpg",
+      "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
+      "topic": "Reiseträume für WELT-ABONNENTEN"
+    },
+    {
       "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
       "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
       "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
@@ -42,15 +50,6 @@
       "image_title": "WELT-Autor Ulf Poschardt",
       "topic": "Neujahrsansprache",
       "author": "Ulf Poschardt"
-    },
-    {
-      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
-      "teaser": "Der Lateinamerika-Experte Elliott Abrams sieht gute Gründe für den US-Angriff auf Kuba. Sogar für ein weiteres Land hielte er diese Politik für sinnvoll. Aber die Herausforderungen und Risiken für Trump sind enorm.",
-      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
-      "image_url": "https://images.welt.de/6b360a0fa11b8fcd3184ff58/c00cbd9ecd7186f7640f69bf92d0d1a1-master/ci23x11-w200/456253033-jpg",
-      "image_title": "Arbeitete schon unter Ronald Reagan: Elliott Abrams",
-      "topic": "Ex-Präsidentenberater",
-      "author": "Annett Meiritz"
     },
     {
       "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
@@ -96,12 +95,12 @@
       "topic": "Gewinnspiele exklusiv für Abonnenten"
     },
     {
-      "title": "Familienzeit zu gewinnen",
-      "teaser": "WELT-Abonnenten aufgepasst, denn in dem Dezember-Reisegewinnspiel wartet eine Auszeit mit der Familie auf Sie.",
-      "url": "https://www.welt.de/weltplus/gewinnspiele/plus6b0021e05842ff528b9e16a0/reise-gewinnspiel-gewinnen-sie-einen-familien-urlaub.html",
-      "image_url": "https://images.welt.de/6b0021e05842ff528b9e16a0/9388a6a3fdcd940987eb2fc12962020d/ci23x11-w200/dwosb-beech-ressort-schnittbogen-jpg",
+      "title": "So entstehen Ihre Gewinnspiel-Aktionen",
+      "teaser": "Wer hinter den Gewinnspielen von WELT steht – und wie sie funktionieren, das erfahren Sie hier!",
+      "url": "https://www.welt.de/weltplus/gewinnspiele/",
+      "image_url": "https://images.welt.de/698484c482b7e6e05f51b404/d25734faaa5eeac5bd5de678e8059dd1/ci23x11-w200/dwosb-erklaertext-gewinnspiel-schnittbogen-jpg",
       "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
-      "topic": "Reise-Gewinnspiel für WELT-ABONNENTEN"
+      "topic": "Gewinnspiele: Ein Blick hinter die Kulissen"
     },
     {
       "title": "Alltag smarter, gesünder und effizienter gestalten – das erwartet Sie beim KI-Pass",
@@ -732,15 +731,6 @@
       "author": "Janne Thomsen"
     },
     {
-      "title": "Die Wärmepumpen-Rechnung geht für viele nicht auf – selbst die Befürworter wissen das",
-      "teaser": "Wie rechnet sich eine Wärmepumpe im Vergleich zu einer neuen Gastherme? Eine aktuelle Studie liefert ernüchternde Beispiele. Besonders in Mehrfamilienhäusern droht die Rechnung nicht aufzugehen. Und neue Förderregeln könnten das Problem verschärfen.",
-      "url": "https://www.welt.de/finanzen/plus6b2a727d5d22e006c25def18/strom-die-waermepumpen-rechnung-geht-fuer-viele-nicht-auf-selbst-die-befuerworter-wissen-das.html",
-      "image_url": "https://images.welt.de/6b2a727d5d22e006c25def18/3400c047e9c0527bf940900028e00900/ci23x11-w200/1557d8a6-9e39-4995-9915-e6338d74e579-srgb-kopie-jpg",
-      "image_title": "Wärmepumpe an einem alten Mehrfamilienhaus in Bayern: Die Rechnung geht oft nicht auf",
-      "topic": "Hohe Stromkosten",
-      "author": "Michael Fabricius"
-    },
-    {
       "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
       "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
       "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
@@ -748,6 +738,15 @@
       "image_title": "Die Psychotherapeutin Claudia Haarmann",
       "topic": "Zerstrittene Familie",
       "author": "Lynn Pinders"
+    },
+    {
+      "title": "Durchsuchen Sie hier die NSDAP-Kartei",
+      "teaser": "Wer war Mitglied in der NSDAP? Als WELT-Abonnent können Sie jetzt 12,7 Millionen Dokumente der Hitler-Partei schnell und einfach durchsuchen.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b114cb05dd56e60f2c8b523/nsdap-mitgliederkartei-so-durchsuchen-sie-12-7-millionen-karteikarten-der-nazi-partei.html",
+      "image_url": "https://images.welt.de/6b114cb05dd56e60f2c8b523/208acba30da3ff6a4f237f69ac170233/ci23x11-w200/dwosb-nsdap-akten-02-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mitglieder-Suche",
+      "author": "Sven-Felix Kellerhoff"
     },
     {
       "title": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",
@@ -766,15 +765,6 @@
       "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
       "topic": "Stoffwechsel-Experte",
       "author": "Roy Taylor"
-    },
-    {
-      "title": "Die Pflege als Verbrechen an alten, sparsamen Menschen",
-      "teaser": "Die Pflegeversicherung wurde 1995 für ein Land eingeführt, das es heute nicht mehr gibt. Mit erzwungenen Hausverkäufen ruiniert sie die bürgerlichen Tugenden.",
-      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b2ecf72a11b8fcd3184907d/pflegeversicherung-warum-jahrzehntelanges-sparen-im-pflegefall-zum-problem-werden-kann.html",
-      "image_url": "https://images.welt.de/6b2ecf72a11b8fcd3184907d/fec5b671f7e3fd6648a3277a70153539/ci23x11-w200/dwosb-don-alphonso-hauteas-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Deutsch-russisches Roulette",
-      "author": "Don Alphonso"
     }
   ]
 }

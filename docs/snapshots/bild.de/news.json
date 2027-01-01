@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:15+00:00",
+  "timestamp": "2027-01-01T00:59:57+00:00",
   "url": "https://www.bild.de/news/startseite/news/news-16804530.bild.html",
   "response": {
     "status": 200
@@ -50,69 +50,76 @@
   ],
   "articles": [
     {
-      "title": "Versorgungsengpass an Berliner Tankstellen: Feuerwehr geht der Sprit aus",
-      "url": "https://www.bild.de/news/versorgungsengpass-an-berliner-tankstellen-feuerwehr-geht-der-sprit-aus-6b36a2265a25007e0a372f7d",
-      "image_url": "https://images.bild.de/6b36a2265a25007e0a372f7d/7b9f9902137e4995e6361e1090cb7366,178759a1?w=656",
-      "image_title": "Versorgungsengpass an Berliner Tankstellen: Feuerwehr geht der Sprit aus"
-    },
-    {
-      "title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer",
-      "url": "https://www.bild.de/news/ausland/unter-1-million-euro-keiner-will-dieses-riesige-schloss-am-meer-6b338c23a4f50cb842f6bd60",
-      "image_url": "https://images.bild.de/6b338c23a4f50cb842f6bd61/843b16f4ac952f71b78566a15bfcff0a,b6f59055?w=320",
-      "image_title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer"
-    },
-    {
-      "title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen",
+      "title": "Live-Ticker: Gewalt und Randale in der Silvesternacht",
       "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/98ac6f97b3fdf214673b45b6d69a4276,c1b2647e?w=320",
-      "image_title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen"
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/14160ada5dd0b9785168b6f13a0a3629,dee33611?w=656",
+      "image_title": "Live-Ticker: Gewalt und Randale in der Silvesternacht"
     },
     {
-      "title": "4000 Polizisten in Berliner Silvestereinsatz: Regierender Bürgermeister will Retter schützen",
-      "url": "https://www.bild.de/news/inland/4000-polizisten-in-berliner-silvestereinsatz-regierender-buergermeister-will-retter-schuetzen-6b36a1e77dd7d28513a589f9"
+      "title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/grosses-fell-feuerwerk-zum-neuen-jahr-bezosfrau-lauren-kuschelt-mit-pelz-clique-durch-aspen-6b3654715a25007e0a372ac9",
+      "image_url": "https://images.bild.de/6b3654715a25007e0a372ac9/0ae826a02c11a6fbf2cba448d76a8d79,c636090e?w=320",
+      "image_title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen"
     },
     {
-      "title": "GenZ regelt: Pali-Fahnen und AntiFa-Parolen: Linksextremer Pyro-Mob zieht durch Hamburg",
-      "url": "https://www.bild.de/news/genz-regelt-pali-fahnen-und-antifa-parolen-linksextremer-pyro-mob-zieht-durch-hamburg-6b369c495a25007e0a372f0c"
+      "title": "Mehrere Unfälle in Niedersachsen: 1 Toter! Hagel-Chaos auf der Autobahn",
+      "url": "https://www.bild.de/news/mehrere-unfaelle-in-niedersachsen-1-toter-hagel-chaos-auf-der-autobahn-6b368277a11b8fcd31850750",
+      "image_url": "https://images.bild.de/6b368277a11b8fcd31850751/89511c945d13ee4d51c8a55ad16e6a04,7daffbb6?w=320",
+      "image_title": "A31 im Emsland (Niedersachsen): Hagel löst schwere Unfälle mit Todesopfer aus"
+    },
+    {
+      "title": "Explosion in Berlin-Neukölln: „Diese ganze Wohnung ist komplett zerstört“",
+      "url": "https://www.bild.de/news/explosion-in-berlin-neukoelln-diese-ganze-wohnung-ist-komplett-zerstoert-6b36f2175a25007e0a3732ab"
+    },
+    {
+      "title": "Brennende Barrikaden in Leipzig: „Polizei hat Randalierern das Feld überlassen“",
+      "url": "https://www.bild.de/news/brennende-barrikaden-in-leipzig-polizei-hat-randalierern-das-feld-ueberlassen-6b36e9405a25007e0a373253"
+    },
+    {
+      "title": "Silvester in Berlin: Frau feuert Schreckschusspistole ab",
+      "url": "https://www.bild.de/news/silvester-in-berlin-frau-feuert-schreckschusspistole-ab-6b36e5dda11b8fcd31850b99"
+    },
+    {
+      "title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“",
+      "url": "https://www.bild.de/news/inland/pyro-chaos-in-hamburg-feuerwerkskoerper-werden-in-menschenmengen-geschossen-6b36dc515a25007e0a3731d2",
+      "image_url": "https://images.bild.de/6b36dc515a25007e0a3731d2/4d108a6811b5958b378b048c7e6538c1-landscape,ad956f16?w=992",
+      "image_title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“"
+    },
+    {
+      "title": "Großaufgebot auf Berliner Sonnenallee: „Die Rädelsführer muss man sofort festnehmen“",
+      "url": "https://www.bild.de/news/grossaufgebot-auf-berliner-sonnenallee-die-redelsfuehrer-muss-man-sofort-festnehmen-6b36ca045a25007e0a37313b",
+      "image_url": "https://images.bild.de/6b36ca045a25007e0a37313b/52bd9b15878ed111eb0098ed1c2b5d50-landscape,8bf9221e?w=304",
+      "image_title": "Großaufgebot auf Berliner Sonnenallee: „Die Rädelsführer muss man sofort festnehmen“"
+    },
+    {
+      "title": "Pyro-Krawall und Rangelei: Polizei geht gegen linksextreme Demonstranten vor",
+      "url": "https://www.bild.de/news/pyro-krawall-und-rangelei-polizei-geht-gegen-linksextreme-demonstranten-vor-6b36d4d3a11b8fcd31850b0d",
+      "image_url": "https://images.bild.de/6b36d4d3a11b8fcd31850b0d/5718d990d4401a60e1912918aa0577f0-landscape,2ab55792?w=304",
+      "image_title": "Pyro-Krawall und Rangelei: Polizei geht gegen linksextreme Demonstranten vor"
+    },
+    {
+      "title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt",
+      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
+      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4a/403bd70486327a8e10a0db097225ccf9-landscape,f1e452ff?w=304",
+      "image_title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt"
+    },
+    {
+      "title": "Täter überraschten junge Frau und flüchten: BILD-Reporter auf Einbrecher-Jagd mit Polizei in Hamburg",
+      "url": "https://www.bild.de/news/taeter-ueberraschten-junge-frau-und-fluechten-bild-reporter-auf-einbrecher-jagd-mit-polizei-in-hamburg-6b36be7a5a25007e0a3730da",
+      "image_url": "https://images.bild.de/6b36be7a5a25007e0a3730da/845cacf68577eab81b5f7a12e8da9cf0-landscape,87973f31?w=304",
+      "image_title": "Täter überraschten junge Frau und flüchten: BILD-Reporter auf Einbrecher-Jagd mit Polizei in Hamburg"
     },
     {
       "title": "Seit Weihnachten in Polizei-Gewahrsam: Hamburger Terror-Verdächtiger (23) wohnt noch bei Mutti",
-      "url": "https://www.bild.de/regional/hamburg/hamburg-terror-verdaechtiger-23-wohnt-noch-bei-mutti-6b326e4ca11b8fcd3184c2c7"
+      "url": "https://www.bild.de/regional/hamburg/hamburg-terror-verdaechtiger-23-wohnt-noch-bei-mutti-6b326e4ca11b8fcd3184c2c7",
+      "image_url": "https://images.bild.de/6b326e4ca11b8fcd3184c2c8/f2eb655c9c3bfa35d71d04475d47e6d3,e943558c?w=656",
+      "image_title": "Hamburg: Terror-Verdächtiger (23) wohnt noch bei Mutti"
     },
     {
-      "title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus",
-      "url": "https://www.bild.de/news/ausland/panik-im-strassburger-muenster-mann-loest-mit-allahu-akbar-rufen-grosseinsatz-aus-6b3697d01d7a486efc5e7326",
-      "image_url": "https://images.bild.de/6b3697d01d7a486efc5e7326/2cf40460b7f39b06cf2ced76f16f709d-landscape,e62d80f8?w=992",
-      "image_title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus"
-    },
-    {
-      "title": "Silvester in Berlin: BILD-Reporter in der Hauptstadt unterwegs",
-      "url": "https://www.bild.de/news/silvester-in-berlin-bild-reporter-in-der-hauptstadt-unterwegs-6b369d605a25007e0a372f29",
-      "image_url": "https://images.bild.de/6b369d605a25007e0a372f29/825ae24f9b456dc18cd5dbebc2ac4c9c-landscape,41dc9399?w=304",
-      "image_title": "Silvester in Berlin: BILD-Reporter in der Hauptstadt unterwegs"
-    },
-    {
-      "title": "Reporter zittert sich zur Zapfsäule: „Die Nerven liegen blank!“ BILD im Tank-Wahnsinn",
-      "url": "https://www.bild.de/news/reporter-zittert-sich-zur-zapfsaeule-die-nerven-liegen-blank-bild-im-tank-wahnsinn-6b364fb1ef53c0d3c695f407",
-      "image_url": "https://images.bild.de/6b364fb1ef53c0d3c695f407/de6072906191614a27fdf6ac53a9f586-landscape,ae108a55?w=304",
-      "image_title": "Reporter zittert sich zur Zapfsäule: „Die Nerven liegen blank!“ BILD im Tank-Wahnsinn"
-    },
-    {
-      "title": "BILD begleitet Münchner Spezialkräfte: Mit der Polizei durch die Silvesternacht!",
-      "url": "https://www.bild.de/news/bild-begleitet-muenchner-spezialkraefte-mit-der-polizei-durch-die-silvesternacht-6b3694d05a25007e0a372ebd",
-      "image_url": "https://images.bild.de/6b3694d05a25007e0a372ebd/0ff64ce5b3622fe262655ed2170b2cce-landscape,f027b5fe?w=304",
-      "image_title": "BILD begleitet Münchner Spezialkräfte: Mit der Polizei durch die Silvesternacht!"
-    },
-    {
-      "title": "Wasserwerfer und Hunderte Polizisten: Johannes Proft berichtet aus Leipzig",
-      "url": "https://www.bild.de/news/inland/wasserwerfer-und-hunderte-polizisten-johannes-proft-berichtet-aus-leipzig-6b36835fa11b8fcd31850759",
-      "image_url": "https://images.bild.de/6b36835fa11b8fcd31850759/3283ab9c02dcb1f974b4c839a5e42023-landscape,aa37c270?w=304",
-      "image_title": "Wasserwerfer und Hunderte Polizisten: Johannes Proft berichtet aus Leipzig"
-    },
-    {
-      "title": "Erpresser verwüstet Restaurant mit Beil: Schutzgeld-Schlägerei mitten in Berlin",
+      "title": "Erpresser verwüstet Restaurant mit Beil: Schutzgeld-Schlägerei auf Berliner Sonnenallee",
+      "teaser": "Die Polizei nahm den mutmaßlichen Erpresser fest und fand ein Schnellfeuergewehr.",
       "url": "https://www.bild.de/regional/berlin/schutzgeld-schlaegerei-in-berlin-erpresser-verwuestete-imbiss-mit-beil-6b368671a11b8fcd31850799",
-      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/5d505688e3c7629d0c8a5035b08f8dbc,af9363aa?w=656",
+      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/ed3f90a18728a9eeb8eefdf34c247d67-landscape,80b92826?w=320",
       "image_title": "Schutzgeld-Schlägerei in Berlin: Erpresser verwüstete Imbiss mit Beil"
     },
     {
@@ -144,16 +151,16 @@
       "image_title": "15 Deutsche verraten: Was aus unseren guten Vorsätzen für 2026 wurde"
     },
     {
-      "title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an",
-      "teaser": "Ein international tätiges Logistik-Unternehmen steckt in finanziellen Schwierigkeiten.",
-      "url": "https://www.bild.de/regional/bremen/230-mitarbeiter-betroffen-logistikfirma-meldet-insolvenz-an-6b362db9a11b8fcd318501f7",
-      "image_url": "https://images.bild.de/6b362db9a11b8fcd318501f7/2d9c2ad54d478e6e4ef670cc610a8627,174bb3f7?w=320",
-      "image_title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an"
+      "title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer",
+      "url": "https://www.bild.de/news/ausland/unter-1-million-euro-keiner-will-dieses-riesige-schloss-am-meer-6b338c23a4f50cb842f6bd60",
+      "image_url": "https://images.bild.de/6b338c23a4f50cb842f6bd61/843b16f4ac952f71b78566a15bfcff0a,b6f59055?w=656",
+      "image_title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer"
     },
     {
       "title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?",
+      "teaser": "Was bekommen Urlauber für den hohen Preis? Die Luxusunterkunft steht sogar zum Verkauf.",
       "url": "https://www.bild.de/leben-wissen/reisen/luxus-chalet-in-den-dolomiten-wuerden-sie-hierfuer-16-000-euro-pro-nacht-zahlen-6b2f97fa68d0740077b89940",
-      "image_url": "https://images.bild.de/6b2f97fa68d0740077b89940/e6368409502e496758bef3bb983f419a,8c67f910?w=656",
+      "image_url": "https://images.bild.de/6b2f97fa68d0740077b89940/6ba7f15b267192e10a6de07efe6dc99b,981e87f1?w=320",
       "image_title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?"
     },
     {
@@ -176,13 +183,6 @@
       "url": "https://www.bild.de/news/ausland/katze-cleo-wartet-taeglich-an-der-bushaltestelle-auf-ihr-frauchen-6b3611b25a25007e0a3725de",
       "image_url": "https://images.bild.de/6b3611b25a25007e0a3725de/4352cb8e96b62906eb1e9a724dad390b,22f76944?w=320",
       "image_title": "Katze Cleo wartet täglich an der Bushaltestelle auf ihr Frauchen"
-    },
-    {
-      "title": "Armee im Einsatz: Mehr als 60 Tote bei Lawinen-Unglück in Indien",
-      "teaser": "Mindestens 28 Menschen starben, nachdem Schneemassen das Dorf Gurez verschüttet hatten.",
-      "url": "https://www.bild.de/news/ausland/lawine-in-indien-bis-zu-63-tote-befuerchtet-6b36146b5a25007e0a37261c",
-      "image_url": "https://images.bild.de/6b36146b5a25007e0a37261c/91295100f4286499a44fafe5411b1988-landscape,d50df647?w=320",
-      "image_title": "Lawine in Indien: Mehr als 60 Tote bestätigt"
     },
     {
       "title": "Ein Jahr nach dem Silvester-Inferno: Unsere Liebe hat das Feuer von Crans-Montana überlebt",

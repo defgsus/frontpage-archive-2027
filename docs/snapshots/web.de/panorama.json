@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:21+00:00",
+  "timestamp": "2027-01-01T01:00:02+00:00",
   "url": "https://web.de/magazine/panorama/",
   "response": {
     "status": 200
@@ -38,10 +38,22 @@
   ],
   "articles": [
     {
-      "title": "Straßburger Münster nach \"Allahu Akbar\"-Ruf evakuiert",
-      "url": "https://web.de/magazine/panorama/strassburger-muenster-allahu-akbar-ruf-evakuiert-43102786",
-      "topic": "Panorama",
-      "image_url": "https://i0.web.de/image/788/43102788,pd=1,f=responsive169-w950/silvester-strassburg-muenster-evakuiert.jpg"
+      "title": "Heftige Unwetter in Kalifornien - Neujahrsparade abgesagt",
+      "url": "https://web.de/magazine/panorama/naturkatastrophen/heftige-unwetter-kalifornien-neujahrsparade-abgesagt-43103526",
+      "topic": "Naturkatastrophen",
+      "image_url": "https://i0.web.de/image/528/43103528,pd=1,f=responsive169-w950/wetter-kalifornien.jpg"
+    },
+    {
+      "title": "Mann in der Schweiz auf Gleis geworfen – zwei deutsche Verdächtige",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/schweiz-gleis-geworfen-deutsche-verdaechtige-43102974",
+      "topic": "In letzter Minute gerettet",
+      "image_url": "https://i0.web.de/image/976/43102976,pd=2,f=responsive169-w450/deutsche-angriff-bahnhof-schweiz-festgenommen.jpg"
+    },
+    {
+      "title": "Spritprobleme bei Feuerwehr – Engpässe an Tankstellen",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/spritprobleme-feuerwehr-engpaesse-tankstellen-43102962",
+      "topic": "Probleme zu Silvester",
+      "image_url": "https://i0.web.de/image/914/43102914,pd=2,f=responsive169-w450/silvester-berlin-neukoelln.jpg"
     },
     {
       "title": "Polizei stoppt \"Polisei\" – die skurrilsten Einsätze des Jahres",
@@ -78,18 +90,6 @@
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/passagiermaschine-new-york-landung-evakuiert-43101926",
       "topic": "Video Bombendrohung beim Anflug",
       "image_url": "https://i0.web.de/image/928/43101928,pd=4,f=responsive169-w450/bombendrohung-waehrend-anflug-passagiermaschine-ne.jpg"
-    },
-    {
-      "title": "Pilot überlebt Absturz eines Kleinflugzeugs in Michigan",
-      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/pilot-ueberlebt-absturz-kleinflugzeugs-michigan-43101942",
-      "topic": "Video Bruchlandung auf Kreuzung",
-      "image_url": "https://i0.web.de/image/938/43101938,pd=3,f=responsive169-w450/bruchlandung-kreuzung-pilot-ueberlebt-absturz-klei.jpg"
-    },
-    {
-      "title": "Hunderte Enten legen Straße in China lahm",
-      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/hunderte-enten-strasse-china-lahm-43101884",
-      "topic": "Video Vorfahrt für Tiere",
-      "image_url": "https://i0.web.de/image/880/43101880,pd=2,f=responsive169-w450/vorfahrt-enten-hunderte-tiere-strasse-china-lahm.jpg"
     },
     {
       "title": "Der Tag, an dem die Kinderschönheitskönigin starb",

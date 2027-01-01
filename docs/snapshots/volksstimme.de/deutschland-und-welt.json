@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:15+00:00",
+  "timestamp": "2027-01-01T00:59:57+00:00",
   "url": "https://www.volksstimme.de/deutschland-und-welt",
   "response": {
     "status": 200
@@ -44,6 +44,41 @@
   ],
   "articles": [
     {
+      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/usa-kundigen-35-prozent-zoll-auf-autos-aus-kanada-an-4382306",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/75424f37-ecbd-44d9-8bd8-7b3e376f3c85.jpeg?rect=0%2C83%2C2048%2C1152&width=100",
+      "image_title": "Der Handelsstreit zwischen den USA und Kanada ist eskaliert.",
+      "topic": "Zollstreit eskaliert"
+    },
+    {
+      "title": "Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/trump-macht-lee-zeldin-zum-amtierenden-un-botschafter-4382313",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/54f2cde0-9d1f-488d-8db1-f7b7bd779554.jpeg?rect=0%2C109%2C2048%2C1152&width=100",
+      "image_title": "Zeldin soll USA bei UN vertreten. (Archivbild)",
+      "topic": "Weißes Haus"
+    },
+    {
+      "title": "Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/russlands-nachbar-litauen-hat-eu-ratsvorsitz-ubernommen-4382304",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/09ab4f56-0bd9-4231-b71f-72205f1b7eaa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Litauens Ministerpräsident Sinkevicius will in der EU-Ratspräsidentschaft seines Landes für eine gemeinsame Stärkung der Ostflanke werben. (Archivbild)",
+      "topic": "Stabwechsel in Brüssel"
+    },
+    {
+      "title": "CSU fordert automatischen Ausgleich der kalten Progression",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/csu-fordert-automatischen-ausgleich-der-kalten-progression-4382303",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/25785d60-b909-494b-978e-0885103d9f4d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Am 6. Januar startet die Klausur der CSU-Bundestagsabgeordneten um Landesgruppenchef Alexander Hoffmann in Kloster Seeon. (Archivbild)",
+      "topic": "Winterklausur in Kloster Seeon"
+    },
+    {
+      "title": "Tankrabatt vorbei - Preissprung an den Zapfsäulen erwartet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/tankrabatt-vorbei-preissprung-an-den-zapfsaulen-erwartet-4382301",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/ec949c1a-a3ef-4214-8d2c-3d0076e7f6e3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Tankrabatt ist nun Geschichte.",
+      "topic": "Neues Jahr, neuer Spritpreis"
+    },
+    {
       "title": "Großspenden an Parteien gehen stark zurück",
       "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grossspenden-an-parteien-gehen-stark-zuruck-4382219",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b303ab14-76cb-4d9e-88c8-a2167ad1fc88.jpeg?rect=0%2C10%2C2048%2C1152&width=100",
@@ -79,44 +114,14 @@
       "topic": "Ukraine-Krieg"
     },
     {
-      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-erhohte-bereitschaft-in-israel-wegen-iran-spannungen-4382172",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/3d9b8129-a27a-480d-bd75-3f09dc44e261.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Der israelische Ministerpräsident Gadi Eisenkot versammelt das Sicherheitskabinett. (Archivbild)",
-      "topic": "Sicherheitskabinett einberufen"
-    },
-    {
-      "title": "China protestiert gegen neues US-Autogesetz",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/china-protestiert-gegen-neues-us-autogesetz-4382124",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/dad66c16-9e7e-4876-8920-4ea8ebb05bb3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
-      "image_title": "Ein neues US-Gesetz soll chinesische Autobauer für Jahre weitgehend vom amerikanischen Markt ausschließen. (Archivbild)",
-      "topic": "Handelsstreit"
-    },
-    {
-      "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/886b46f9-e860-407a-a25a-f209ca9fb31f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Britische Medien spekulieren darüber, ob Premier Andy Burnham das Ableben von Larry herbeisehnt. (Archivfoto)",
-      "topic": "Tiere im Regierungssitz"
-    },
-    {
-      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-4382058",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7c9e1034-f2ad-450b-b28c-6eab833ee187.jpeg?rect=0%2C126%2C2048%2C1152&width=100",
-      "image_title": "Das Deutschlandticket kostet vom 1. Januar an rund 6 Prozent mehr. (Archivbild)",
-      "topic": "Nahverkehr"
-    },
-    {
-      "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-andert-4382055",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7fb0c5f7-c852-40e3-91e8-38d38ef68a8a.jpeg?rect=0%2C93%2C2048%2C1152&width=100",
-      "image_title": "Es gibt 2027 Entlastungen, an anderen Stellen wird es aber auch teurer. (Symbolbild)",
-      "topic": "Jahreswechsel"
-    },
-    {
       "title": "Angriff auf Bus im Libanon - Israel: Waffenlieferung",
       "url": "https://www.volksstimme.de/deutschland-und-welt/politik/angriff-auf-bus-im-libanon-israel-waffenlieferung-4381823",
       "topic": "Drohnenangriff nahe Tripoli"
+    },
+    {
+      "title": "TV-Klassiker: \"ZDF-Hitparade\" startete vor 50 Jahren",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/tv-klassiker-zdf-hitparade-startete-vor-50-jahren-950296",
+      "topic": "Jubiläum"
     },
     {
       "title": "Erste Hürden: Wie Siegmunds AfD-Regierung loslegt",
@@ -124,14 +129,16 @@
       "topic": "Sachsen-Anhalt"
     },
     {
-      "title": "Umfrage: Große Mehrheit erwartet 2027 keine AfD-Trendwende",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/umfrage-grosse-mehrheit-erwartet-2027-keine-afd-trendwende-4381447",
-      "topic": "Vor Wahljahr 2027"
-    },
-    {
       "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
       "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
       "topic": "Tiere im Regierungssitz"
+    },
+    {
+      "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-andert-4382055",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7fb0c5f7-c852-40e3-91e8-38d38ef68a8a.jpeg?rect=0%2C93%2C2048%2C1152&width=100",
+      "image_title": "Es gibt 2027 Entlastungen, an anderen Stellen wird es aber auch teurer. (Symbolbild)",
+      "topic": "Jahreswechsel"
     },
     {
       "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird",
@@ -197,11 +204,18 @@
       "topic": "Versorgung"
     },
     {
-      "title": "„Wirtschaftsweiser“ hält höhere Steuern für kaum vermeidbar",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/wirtschaftsweiser-halt-hohere-steuern-fur-kaum-vermeidbar-4381353",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/748f5cc4-2022-4e08-9bef-5af50ac1a0aa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Hält Steuererhöhungen für quasi unausweichlich: der Wirtschaftswissenschaftler Achim Truger. (Archivbild)",
-      "topic": "Deutschlands Finanzlage"
+      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-erhohte-bereitschaft-in-israel-wegen-iran-spannungen-4382172",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/3d9b8129-a27a-480d-bd75-3f09dc44e261.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der israelische Ministerpräsident Gadi Eisenkot versammelt das Sicherheitskabinett. (Archivbild)",
+      "topic": "Sicherheitskabinett einberufen"
+    },
+    {
+      "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/886b46f9-e860-407a-a25a-f209ca9fb31f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Britische Medien spekulieren darüber, ob Premier Andy Burnham das Ableben von Larry herbeisehnt. (Archivfoto)",
+      "topic": "Tiere im Regierungssitz"
     },
     {
       "title": "Kuba: Es gibt keinen formellen Dialog mit Washington",
@@ -260,18 +274,18 @@
       "topic": "Staatsresidenz"
     },
     {
-      "title": "Kuba: Internationaler Rückhalt und Zweifel an US-Begründung",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-internationaler-ruckhalt-und-zweifel-an-us-begrundung-4380889",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/2b10502a-e0e1-4381-ab1c-83c72adb4999.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "In New York hat der UN-Sicherheitsrat über den US-Angriff auf Kuba beraten. (Archivbild)",
-      "topic": "Nach US-Angriff"
+      "title": "China protestiert gegen neues US-Autogesetz",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/china-protestiert-gegen-neues-us-autogesetz-4382124",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/dad66c16-9e7e-4876-8920-4ea8ebb05bb3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Ein neues US-Gesetz soll chinesische Autobauer für Jahre weitgehend vom amerikanischen Markt ausschließen. (Archivbild)",
+      "topic": "Handelsstreit"
     },
     {
-      "title": "Nach US-Angriff auf Kuba: UN-Sicherheitsrat tagt",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-us-angriff-auf-kuba-un-sicherheitsrat-tagt-4381047",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/5f3f275e-1885-4415-8a35-52636a7b9774.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Der UN-Sicherheitsrat hat zum US-Angriff auf kubanische Militäranlagen getagt. (Archivbild)",
-      "topic": "Kuba-Krise"
+      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-4382058",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7c9e1034-f2ad-450b-b28c-6eab833ee187.jpeg?rect=0%2C126%2C2048%2C1152&width=100",
+      "image_title": "Das Deutschlandticket kostet vom 1. Januar an rund 6 Prozent mehr. (Archivbild)",
+      "topic": "Nahverkehr"
     },
     {
       "title": "Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
@@ -328,20 +342,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c7f71134-edac-42a4-87dc-1f9f19f9a5c9.jpeg?rect=0%2C88%2C2048%2C1152&width=100",
       "image_title": "Pop fordert ein öffentliches Standardprodukt für die Vorsorge. (Archivbild)",
       "topic": "Kapitalmarkt"
-    },
-    {
-      "title": "Chef der Finanzaufsicht warnt vor wachsender Cyberbedrohung",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/chef-der-finanzaufsicht-warnt-vor-wachsender-cyberbedrohung-4381671",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/b475d8d7-f0bc-49fb-b7ce-4369b525da0a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Mark Branson, Präsident der Finanzaufsicht Bafin, warnt vor wachsenden Cyberangriffen auf Banken. (Archivbild)",
-      "topic": "Kriminalität"
-    },
-    {
-      "title": "Altersvorsorge über die Börse: Mehr Chance als Risiko?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/altersvorsorge-uber-die-borse-mehr-chance-als-risiko-4381466",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c759e8a0-4bdf-4c46-bd10-7279a7598311.jpeg?rect=0%2C122%2C2048%2C1152&width=100",
-      "image_title": "Mit staatlicher Förderung an die Börse: Das Altersvorsorgedepot eröffnet neue Möglichkeiten. (Archivbild)",
-      "topic": "Staatliche Förderung ab 2027"
     }
   ]
 }

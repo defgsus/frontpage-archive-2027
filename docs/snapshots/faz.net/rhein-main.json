@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:29+00:00",
+  "timestamp": "2027-01-01T01:00:14+00:00",
   "url": "https://www.faz.net/aktuell/rhein-main/",
   "response": {
     "status": 200
@@ -44,51 +44,51 @@
   ],
   "articles": [
     {
+      "title": "Westerwald: Hessin stirbt an Silvester bei Autounfall",
+      "teaser": "Auf einer Bundesstraße stoßen zwei Autos zusammen. Ein Wagen überschlägt sich, eine 37 Jahre alte Frau kommt ums Leben. In ihrem Fahrzeug sitzen auch zwei Kinder.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html"
+    },
+    {
+      "title": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
+      "teaser": "Aus Sorge vor möglichen Ausschreitungen warnte die Bundesinitiative von „Gen Z regelt“ vor den Silvesterprotesten in Frankfurt. Doch die Demonstration bleibt friedlich – mit weit weniger Teilnehmern als erwartet.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-100-teilnehmer-bei-silvester-protest-in-frankfurt-201813512.html",
+      "image_url": "https://media0.faz.net/image/w1200/6c58b5cd508d/w7818h4398x0y407/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
+      "image_title": "Der Demonstrationszug begann am Willy-Brandt-Platz. Gegen 16 Uhr versammelten sich die Demonstranten zu einer Kundgebung."
+    },
+    {
+      "title": "Euro-Einführung: Um Mitternacht eine neue Währung",
+      "teaser": "Vor einem Vierteljahrhundert wurde der Euro als Bargeld eingeführt und löste die Deutsche Mark ab. In Frankfurt wurde das groß gefeiert.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/25-jahre-euro-bargeld-als-millionaere-ploetzlich-keine-mehr-waren-201812830.html",
+      "image_url": "https://media0.faz.net/image/w1200/2e25a3f93432/w3000h1687x0y0/202112/1.7709780/kopf-und-zahl-silvesterparty.webp",
+      "image_title": "Kopf und Zahl: Silvesterparty auf der Baustelle des Gallileo-Turms"
+    },
+    {
+      "title": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
+      "teaser": "Gen-Z-Proteste in Frankfurt bleiben friedlich +++ Ermittlungen nach Dachstuhlbrand in Lampertheim +++ Raubüberfall mit Messer in Frankfurter U-Bahn +++ Liveblog zu Rhein-Main und Hessen",
+      "url": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "image_url": "https://media0.faz.net/image/w1200/9b5998c5ceb5/w8101h4557x0y422/69758620-c21c-44d6-b4be-df0e8594f294-_1VL8326.jpg/polizeibeamte-sichern-eine.webp",
+      "image_title": "Polizeibeamte sichern eine Demonstration von „Gen Z regelt“ in der Frankfurter Innenstadt ab."
+    },
+    {
       "title": "Wiesbaden: Fahrer streamt mutmaßliches illegales Autorennen",
       "teaser": "Mitten in der Nacht rast ein grauer Audi durch Wiesbaden. Der Fahrer filmt die Fahrt live und verbreitet sie in den sozialen Netzwerken.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiesbaden-fahrer-streamt-mutmassliches-illegales-autorennen-201818063.html"
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiesbaden-fahrer-streamt-mutmassliches-illegales-autorennen-201818063.html",
+      "image_url": "https://media0.faz.net/image/w1100/fbf3fdc79c7b/w6000h3375x0y366/202612/a39356cb-7d13-4b40-846a-fa02ce5ef431/die-polizei-beschlagnahmte-den.webp",
+      "image_title": "Die Polizei beschlagnahmte den Führerschein, das Auto und das Mobiltelefon des Fahrers."
     },
     {
       "title": "Hitze und Trockenheit: Für die Winzer war es ein denkwürdiges Jahr",
       "teaser": "Hinter den Rheingauer Winzern liegen zwölf Monate der Extreme und Rekorde. Die Reben haben den Stress aber erstaunlich gut verkraftet. Der Jahrgang ist verheißungsvoll.",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/rheingauer-riesling-2026-jahrgang-der-extreme-mit-vielversprechender-qualitaet-accg-201767047.html",
-      "image_url": "https://media0.faz.net/image/w1200/05abf48a0d0c/w8256h4644x0y430/202606/43601.0.2261959081/der-sonne-zugewandt-rebstoecke.webp",
+      "image_url": "https://media0.faz.net/image/w1100/05abf48a0d0c/w8256h4644x0y430/202606/43601.0.2261959081/der-sonne-zugewandt-rebstoecke.webp",
       "image_title": "Der Sonne zugewandt: Rebstöcke am Schloss Johannisberg"
     },
     {
       "title": "Neujahrsvorsätze: Yoga für den Kopf",
       "teaser": "Noch nie wollen so viele Menschen zum Jahreswechsel Stress abbauen wie dieses Mal. Das klappt, wenn die Unruhe im Geist neuer Frische weicht. Zum Beispiel mit gemieteten Hühnern oder einem Ehrenamt.",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/neujahrsvorsatz-wie-sich-stress-reduzieren-laesst-201814637.html",
-      "image_url": "https://media0.faz.net/image/w1200/faa305de60a2/w2129h1198x0y162/202610/d710554d-9755-4642-8846-41687ff2c13e/frische-fuers-gehirn-einfach.webp",
+      "image_url": "https://media0.faz.net/image/w1100/faa305de60a2/w2129h1198x0y162/202610/d710554d-9755-4642-8846-41687ff2c13e/frische-fuers-gehirn-einfach.webp",
       "image_title": "Frische fürs Gehirn: einfach mal was Ungewohntes probieren"
-    },
-    {
-      "title": "Rhein-Main-Liveblog: Dachstuhlbrand in Lampertheim: Polizei ermittelt zu Ursache",
-      "teaser": "Gießen: Autofahrer flüchtet mit 1,5 Kilogramm Haschisch vor der Polizei +++ Falscher Polizeibeamter in Hofheim festgenommen +++ Wiesbaden: Unfall mit E-Scooter endet im Krankenhaus +++ Liveblog zu Rhein-Main und Hessen",
-      "url": "https://www.faz.net/aktuell/rhein-main/dachstuhlbrand-in-lampertheim-polizei-ermittelt-zu-ursache-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "image_url": "https://media0.faz.net/image/w1200/12777d0d7b14/w6144h3456x0y320/202612/9c8d312f-7f89-4058-86b5-37c58aa631a3/das-feuer-brach-in-einem.webp",
-      "image_title": "Das Feuer brach in einem Wohnhaus aus, das zu Büros umgebaut wurde."
-    },
-    {
-      "title": "Wünsche für 2027: Die AfD einstellig und nirgendwo neue Schulden",
-      "teaser": "Was sollte 2027 so bleiben, wie es ist, was muss sich ändern? Hoffnungen, Erwartungen und Sorgen – eine ganz persönliche Wunschliste für die nächsten zwölf Monate.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wuensche-fuer-2027-schoene-ideen-fuer-frankfurt-und-hessen-201777890.html",
-      "image_url": "https://media0.faz.net/image/w1100/2ae148a39092/w6133h3450x0y320/202612/9c713d3b-3b77-4a67-a5c1-f5c237b76a89/hoffnungszeichen-in-hannover.webp",
-      "image_title": "Hoffnungszeichen: In Hannover haben Passanten Zettel mit ihren Wünschen für das neue Jahr an das Fenster eines Cafés des katholischen Bistums Hildesheim geklebt."
-    },
-    {
-      "title": "Orgel-Transkriptionen: Walkürenritt auf Pfeifen",
-      "teaser": "Seit Jahrhunderten werden Orchesterstücke für Orgel bearbeitet. Gerade in Silvesterkonzerten sind solche Transkriptionen oft zu hören. Auf manche davon könnte man gut verzichten.",
-      "url": "https://www.faz.net/aktuell/rhein-main/kultur/walkuerenritt-auf-der-orgel-wenn-transkriptionen-mehr-schaden-als-nuetzen-201804053.html",
-      "image_url": "https://media0.faz.net/image/w1100/cf8bc664824a/w7372h4147x0y380/202605/43601.0.2157253929/vielseitig-einsetzbar-auch.webp",
-      "image_title": "Vielseitig einsetzbar, auch für Transkriptionen: die Orgel der Frankfurter Katharinenkirche"
-    },
-    {
-      "title": "Rückblick auf 2026: Gute Nachrichten gab es auch",
-      "teaser": "Das Jahr 2026 wird vielen als herausfordernd in Erinnerung bleiben. Und das auf vielen Ebenen. Aber es gab auch Positives. Acht Nachrichten aus der Rhein-Main-Region zeigen, dass sich Geduld, Engagement und gute Ideen auszahlen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-war-nicht-alles-schlecht-gute-nachrichten-aus-hessen-und-frankfurt-accg-201781567.html",
-      "image_url": "https://media0.faz.net/image/w1100/aa0ba15cd6d6/w3780h2126x0y0/202612/2dfd4bd9-dbdc-42d0-b298-d97d73a4b951/neue-wohnungen-gute-bildung.webp",
-      "image_title": "Neue Wohnungen, gute Bildung, zufriedene Lehrlinge: 2026 hatte durchaus gute Seiten."
     },
     {
       "title": "Spitzensportler: Wenn der Applaus verhallt",
@@ -120,6 +120,20 @@
       "title": "Köpfe des Jahres: Sie haben die hessische Wirtschaft 2026 geprägt",
       "teaser": "Das letzte Jahr mit EZB-Präsidentin Christine Lagarde, die neuen Energiewelten von Thomas Forner und der Umzug von Andreas Widl: Diese Köpfe der Wirtschaft der Rhein-Main-Region sind uns besonders aufgefallen.",
       "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/hessische-wirtschaft-2026-diese-koepfe-haben-das-jahr-gepraegt-accg-201795796.html"
+    },
+    {
+      "title": "Wünsche für 2027: Die AfD einstellig und nirgendwo neue Schulden",
+      "teaser": "Was sollte 2027 so bleiben, wie es ist, was muss sich ändern? Hoffnungen, Erwartungen und Sorgen – eine ganz persönliche Wunschliste für die nächsten zwölf Monate.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wuensche-fuer-2027-schoene-ideen-fuer-frankfurt-und-hessen-201777890.html",
+      "image_url": "https://media0.faz.net/image/w100/6a6b90262fc6/w1000h1000x0y138/201505/1.3604352/katharina-iskandar.webp",
+      "image_title": "Katharina Iskandar, Ralf Euler"
+    },
+    {
+      "title": "Orgel-Transkriptionen: Walkürenritt auf Pfeifen",
+      "teaser": "Seit Jahrhunderten werden Orchesterstücke für Orgel bearbeitet. Gerade in Silvesterkonzerten sind solche Transkriptionen oft zu hören. Auf manche davon könnte man gut verzichten.",
+      "url": "https://www.faz.net/aktuell/rhein-main/kultur/walkuerenritt-auf-der-orgel-wenn-transkriptionen-mehr-schaden-als-nuetzen-201804053.html",
+      "image_url": "https://media0.faz.net/image/w100/f67a2f1359f3/w457h457x310y61/201511/1.3905924/sascha-zoske.webp",
+      "image_title": "Sascha Zoske"
     },
     {
       "title": "Endzeit als Erlösung: Die Zeit geht einfach weiter",
@@ -178,31 +192,17 @@
       "image_title": "Alexander Jürgs"
     },
     {
-      "title": "Seltsame Tage: Zwischen den Jahren",
-      "teaser": "Die Tage zwischen den Jahren sind die Zeit der Stallwachen. Und die Zeit unheimlicher Gedanken.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zwischen-den-jahren-die-zeit-unheimlicher-gedanken-201807275.html",
-      "image_url": "https://media0.faz.net/image/w100/d30400a6698d/w451h451x238y90/201810/1.5852312/manfred-koehler.webp",
-      "image_title": "Manfred Köhler"
-    },
-    {
-      "title": "Heimwerker und Hobbykoch: Männer, die gelobt werden wollen",
-      "teaser": "Der Heimwerker und der Hobbykoch haben mehr Gemeinsamkeiten, als man auf den ersten Blick meint. Mit Liebe und Hingabe betätigen sie sich an Tapete und Topf.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heimwerker-und-hobbykoch-was-diese-maenner-wirklich-antreibt-accg-201757604.html",
-      "image_url": "https://media0.faz.net/image/w100/4f31cc7e8748/w511h511x232y80/201108/1.1126549/jan-schiefenhoevel.webp",
-      "image_title": "Jan Schiefenhövel"
+      "title": "Rückblick auf 2026: Gute Nachrichten gab es auch",
+      "teaser": "Das Jahr 2026 wird vielen als herausfordernd in Erinnerung bleiben. Und das auf vielen Ebenen. Aber es gab auch Positives. Acht Nachrichten aus der Rhein-Main-Region zeigen, dass sich Geduld, Engagement und gute Ideen auszahlen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-war-nicht-alles-schlecht-gute-nachrichten-aus-hessen-und-frankfurt-accg-201781567.html",
+      "image_url": "https://media0.faz.net/image/w880/aa0ba15cd6d6/w3780h2126x0y0/202612/2dfd4bd9-dbdc-42d0-b298-d97d73a4b951/neue-wohnungen-gute-bildung.webp",
+      "image_title": "Neue Wohnungen, gute Bildung, zufriedene Lehrlinge: 2026 hatte durchaus gute Seiten."
     },
     {
       "title": "FAZ+Jahresrückblick: Das war 2026 in Rhein-Main in Bildern",
       "teaser": "Öffnen",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-in-frankfurt-und-rhein-main-ein-rueckblick-in-bildern-201790232.html",
       "image_url": "https://media0.faz.net/image/w880/e4bd4dde05d6/w3301h1857x0y168/bf00dc67-0a71-4747-b39e-9539ee1eb573-01_20260106_600.0.572484419_Schnee_LUBA.jpg/ake9fitwvgqz.webp"
-    },
-    {
-      "title": "FAZ+Restaurantbewertungen: „Wir kritisieren nicht mehr so viel, weil Gastronomen darunter leiden können“",
-      "teaser": "Food-Content wird in den sozialen Medien besonders oft angeklickt: Influencer haben in der virtuellen Welt die Reichweite, um im echten Leben Tische zu füllen. Ein Erfolgsrezept für alle Restaurants?",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/wie-food-influencer-hype-kreieren-ein-erfolgsrezept-fuer-alle-restaurants-accg-201797283.html",
-      "image_url": "https://media0.faz.net/image/w880/09ce2dad28b8/w4386h2467x614y137/519ff87d-7762-4743-a31d-0452adc7e530-AV_lebenwiekevin_021227.jpg/mit-essensvideos-erfolgreich.webp",
-      "image_title": "Mit Essensvideos erfolgreich: der Frankfurter Foodinfluencer Kevin Ushky („Lebenwiekevin“, Mitte), sein Cousin und Manager Philip Knuth (rechts) und Freund und Kollege Emmanuel Deku „Tacokaiser“ (links)"
     },
     {
       "title": "FAZ+Das Elternhaus räumen: „Kauft nichts für später. Keine Münzen. Keine Sammelteller“",
@@ -233,10 +233,17 @@
       "image_title": "Anhaltspunkt: Der Bauchumfang an sich sagt über Adipositas wenig aus."
     },
     {
+      "title": "FAZ+Restaurantbewertungen: „Wir kritisieren nicht mehr so viel, weil Gastronomen darunter leiden können“",
+      "teaser": "Food-Content wird in den sozialen Medien besonders oft angeklickt: Influencer haben in der virtuellen Welt die Reichweite, um im echten Leben Tische zu füllen. Ein Erfolgsrezept für alle Restaurants?",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/wie-food-influencer-hype-kreieren-ein-erfolgsrezept-fuer-alle-restaurants-accg-201797283.html",
+      "image_url": "https://media0.faz.net/image/w920/26244cd59cc5/w5000h2142x0y270/519ff87d-7762-4743-a31d-0452adc7e530-AV_lebenwiekevin_021227.jpg/mit-essensvideos-erfolgreich.webp",
+      "image_title": "Mit Essensvideos erfolgreich: der Frankfurter Foodinfluencer Kevin Ushky („Lebenwiekevin“, Mitte), sein Cousin und Manager Philip Knuth (rechts) und Freund und Kollege Emmanuel Deku „Tacokaiser“ (links)"
+    },
+    {
       "title": "Jahresbericht: Weniger Spendenbereitschaft im Zoo",
       "teaser": "2025 haben weniger Menschen den Frankfurter Zoo besucht als im Jahr zuvor: Auch die Bereitschaft zu freiwilliger Unterstützung ist im zweitältesten Tierparks Deutschlands zurückgegangen.",
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zoo-frankfurt-nur-gut-jeder-zweite-besucher-gibt-eine-spende-accg-201814853.html",
-      "image_url": "https://media0.faz.net/image/w920/a933f146666a/w4347h1862x0y866/202602/43601.0.1758771379/gewichtige-attraktion-des.webp",
+      "image_url": "https://media0.faz.net/image/w1100/6083622b5ee8/w4347h2445x0y443/202602/43601.0.1758771379/gewichtige-attraktion-des.webp",
       "image_title": "Gewichtige Attraktion des Frankfurter Zoos: Spitzmaulnashorn Taco"
     },
     {
@@ -245,13 +252,6 @@
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/die-besten-neuen-cocktail-bars-in-frankfurt-201785328.html",
       "image_url": "https://media0.faz.net/image/w1100/43e2062ec2b8/w8256h4644x0y430/006b3e35-6da2-48b2-ba3b-b155f437a50c-IK_03122026_Junto-s_114.jpg/stadt-der-guten-drinks.webp",
       "image_title": "Stadt der guten Drinks: Frankfurt ist noch immer die heimliche Bar-Hauptstadt der Republik"
-    },
-    {
-      "title": "Silvester in Frankfurt: Polizei setzt auf Videokameras und Präsenz",
-      "teaser": "Bevor am Silvesterabend wieder Tausende Menschen in die Frankfurter Innenstadt strömen, ruft eine lokale Gruppe des Gen-Z-Bündnisses zum Protest auf. Die Frankfurter Polizei richtet sich auf eine lange Nacht ein.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/silvester-in-frankfurt-feuerwerk-am-main-ist-verboten-201815037.html",
-      "image_url": "https://media0.faz.net/image/w1100/1b81a5fc2c51/w6144h3456x0y0/202612/957d4f6c-5347-4215-8051-fdad5b0fe6fc/hinweisschilder-in-der.webp",
-      "image_title": "Hinweisschilder in der Frankfurter Innenstadt weisen darauf hin, dass auf der Zeil und am Mainufer kein Feuerwerk gezündet werden darf."
     },
     {
       "title": "Der Wandertipp: Gute Aussichten in den Spessart",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:30+00:00",
+  "timestamp": "2027-01-01T01:00:13+00:00",
   "url": "https://www.bild.de/news/inland/news-inland/home-15665814.bild.html",
   "response": {
     "status": 200
@@ -50,10 +50,16 @@
   ],
   "articles": [
     {
-      "title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen",
+      "title": "Live-Ticker: Gewalt und Randale in der Silvesternacht",
       "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/98ac6f97b3fdf214673b45b6d69a4276,c1b2647e?w=656",
-      "image_title": "Silvester 2026 im Live-Ticker: Bis zu 100 km/h! Wetterdienst warnt vor Sturmböen"
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/93b5305c74ad4dd08e3217199ceb5a41,b1782ae1?w=656",
+      "image_title": "Live-Ticker: Gewalt und Randale in der Silvesternacht"
+    },
+    {
+      "title": "Seit Weihnachten in Polizei-Gewahrsam: Hamburger Terror-Verdächtiger (23) wohnt noch bei Mutti",
+      "url": "https://www.bild.de/regional/hamburg/hamburg-terror-verdaechtiger-23-wohnt-noch-bei-mutti-6b326e4ca11b8fcd3184c2c7",
+      "image_url": "https://images.bild.de/6b326e4ca11b8fcd3184c2c8/f2eb655c9c3bfa35d71d04475d47e6d3,e943558c?w=320",
+      "image_title": "Hamburg: Terror-Verdächtiger (23) wohnt noch bei Mutti"
     },
     {
       "title": "Imbiss mit Beil verwüstet: Schutzgeld-Schlägerei auf Berliner Sonnenallee",
@@ -74,15 +80,16 @@
       "image_title": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte"
     },
     {
-      "title": "So viele Jobs fallen weg: Bäckerei-Ladenbauer nach Pleite verkauft",
+      "title": "So viele Jobs fallen weg: Ladenbauer für Bäckereien nach Pleite verkauft",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/deutscher-ladenbauer-fuer-baeckereien-verkauft-so-viele-jobs-fallen-weg-6b34e0bb05caf6f0d9125a3f",
-      "image_url": "https://images.bild.de/6b34e0bb05caf6f0d9125a3f/29d16cc0c4a114ba7da2d14a109b9b88,b6a262ca?w=320",
+      "image_url": "https://images.bild.de/6b34e0bb05caf6f0d9125a3f/7b224c3c14a554b5c812596e0957f2cd,c258f1ab?w=656",
       "image_title": "Deutscher Ladenbauer für Bäckereien verkauft: So viele Jobs fallen weg"
     },
     {
-      "title": "15 Deutsche verraten: Unsere guten Vorsätze für 2026 – raten Sie mal, was daraus wurde ...",
+      "title": "15 Deutsche verraten: Guten Vorsätze für 2026 – und was daraus wurde",
+      "teaser": "15 Menschen berichten von Erfolgen, Rückschlägen sowie ihren Plänen für 2027.",
       "url": "https://www.bild.de/news/inland/15-deutsche-verraten-was-aus-unseren-guten-vorsaetzen-fuer-2026-wurde-6b300315a11b8fcd31849d59",
-      "image_url": "https://images.bild.de/6b300315a11b8fcd31849d5a/31ad5b0b625d01365c2d9513c0aad094,9628994?w=656",
+      "image_url": "https://images.bild.de/6b300315a11b8fcd31849d59/61bfb3634b1bb8d7f582a74c0d83beaa,f514b8ce?w=320",
       "image_title": "15 Deutsche verraten: Was aus unseren guten Vorsätzen für 2026 wurde"
     },
     {
@@ -212,29 +219,22 @@
       "image_title": "Tank-Rabatt läuft aus: Autofahrer stürmen die Zapfsäulen vor Silvester"
     },
     {
-      "title": "Streit eskalierte: 70 Messerstiche! Ehepaar soll Öko-Guru ermordet haben",
-      "teaser": "In Aschersleben stehen zwei Angeklagte wegen gemeinschaftlichen Mordes vor Gericht.",
-      "url": "https://www.bild.de/regional/sachsen-anhalt/streit-eskalierte-70-messerstiche-ehepaar-soll-oeko-guru-ermordet-haben-6b2ebe685a25007e0a36b635",
-      "image_url": "https://images.bild.de/6b2ebe685a25007e0a36b635/73dc5d747d15d5cacacf97335a72ff06,773a5db8?w=320",
-      "image_title": "Streit eskalierte: 70 Messerstiche! Ehepaar soll Öko-Guru ermordet haben"
+      "title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“",
+      "url": "https://www.bild.de/news/inland/pyro-chaos-in-hamburg-feuerwerkskoerper-werden-in-menschenmengen-geschossen-6b36dc515a25007e0a3731d2",
+      "image_url": "https://images.bild.de/6b36dc515a25007e0a3731d2/4d108a6811b5958b378b048c7e6538c1-miniSquare,ad956f16?w=320",
+      "image_title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“"
     },
     {
-      "title": "Wasserwerfer und Hunderte Polizisten: Johannes Proft berichtet aus Leipzig",
-      "url": "https://www.bild.de/news/inland/wasserwerfer-und-hunderte-polizisten-johannes-proft-berichtet-aus-leipzig-6b36835fa11b8fcd31850759",
-      "image_url": "https://images.bild.de/6b36835fa11b8fcd31850759/9bd000c4d9a78acc78b9529fd33171ab,aa37c270?w=320",
-      "image_title": "Wasserwerfer und Hunderte Polizisten: Johannes Proft berichtet aus Leipzig"
+      "title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt",
+      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
+      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4a/403bd70486327a8e10a0db097225ccf9-miniSquare,f1e452ff?w=320",
+      "image_title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt"
     },
     {
-      "title": "Schwerverletzt im Wrack: Pkw kracht in Straßenbahn – Fahrerin eingeklemmt",
-      "url": "https://www.bild.de/news/inland/schwerverletzt-im-wrack-pkw-kracht-in-strassenbahn-fahrerin-eingeklemmt-6b366b02a11b8fcd318505e3",
-      "image_url": "https://images.bild.de/6b366b02a11b8fcd318505e3/4239f09368363bdd99f778334b34ef75-miniSquare,298da915?w=320",
-      "image_title": "Schwerverletzt im Wrack: Pkw kracht in Straßenbahn – Fahrerin eingeklemmt"
-    },
-    {
-      "title": "Crime-Podcast „IM EINSATZ“: Fall Rebecca: Die bisher unbekannte Zeugin",
-      "url": "https://www.bild.de/news/inland/podcast-im-einsatz-die-unbekannte-zeugin-im-fall-rebecca-6b23b086551c32674851ec05",
-      "image_url": "https://images.bild.de/6b23b086551c32674851ec05/5db034ec60e2e071317638afba3c1724,e76dbb42?w=320",
-      "image_title": "Podcast „IM EINSATZ“: Die unbekannte Zeugin im Fall Rebecca"
+      "title": "Berlins Feuerwehr kämpft mit Sprit-Engpass: „Wir haben Notmaßnahmen ergriffen“",
+      "url": "https://www.bild.de/news/inland/berlins-feuerwehr-kaempft-mit-sprit-engpass-wir-haben-notmassnahmen-ergriffen-6b36ab5b5a25007e0a372ffd",
+      "image_url": "https://images.bild.de/6b36ab5b5a25007e0a372ffd/e47c38ba97bf558e70bc0a4d6a2153af,7d0ce564?w=320",
+      "image_title": "Berlins Feuerwehr kämpft mit Sprit-Engpass: „Wir haben Notmaßnahmen ergriffen“"
     }
   ]
 }

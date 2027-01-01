@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:27+00:00",
+  "timestamp": "2027-01-01T01:00:12+00:00",
   "url": "https://www.faz.net/aktuell/gesellschaft/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
-      "title": "Vorfall an Silvester: Straßburger Münster nach „Allahu Akbar“-Ruf evakuiert",
-      "teaser": "Zahlreiche Menschen haben das Straßburger Münster am frühen Nachmittag hastig verlassen, nachdem ein Mann „Allahu Akbar“ rief. Die Polizei nimmt ihn fest.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/allahu-akbar-rufe-in-strassburger-muenster-sorgen-kurzzeitig-fuer-aufruhr-201818135.html"
+      "title": "NEujahr: Die Welt begrüßt das Jahr 2027",
+      "teaser": "Mit Feuerwerk und Hoffnung auf Frieden haben die Länder in Asien als erste das Jahr 2027 begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen dem neuen Jahr mit Sorge entgegen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html"
+    },
+    {
+      "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
+      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Auf der Sonnenallee in Berlin-Neukölln kommt es noch vor Mitternacht zu Festnahmen. Zu einem ungewöhnlichen Vorfall kommt es in Gelsenkirchen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
+      "image_url": "https://media0.faz.net/image/w1200/a2074ca97ac1/w4453h2505x0y0/202612/d94ef049-611a-47cf-a00f-92cea71b4c94/feuerwerk-wird-in-der.webp",
+      "image_title": "Feuerwerk wird in der Sonnenallee in Berlin-Neukölln gezündet. Polizisten beobachten das Geschehen."
     },
     {
       "title": "Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter",
@@ -60,7 +67,7 @@
       "title": "Niedersachsen: Mehrere Kubikmeter Pyrotechnik bei 24-Jährigem beschlagnahmt",
       "teaser": "In einer Gartenhütte in Stade lagerte der junge Mann mehr als ein Dutzend Kugelbomben, hochexplosive Dum-Dum-Böller und weitere Pyrotechnik. Die Beamten schätzen die Nettoexplosivmasse auf 50 Kilogramm.",
       "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegale-pyrotechnik-in-stade-polizei-beschlagnahmt-50-kilogramm-sprengstoff-accg-201817869.html",
-      "image_url": "https://media0.faz.net/image/w1200/13d33b66e1d8/w5033h2831x0y37/202612/cf243af2-4f84-4b7c-8032-329d9d308b6c/ein-ermittler-zeigt.webp",
+      "image_url": "https://media0.faz.net/image/w1100/13d33b66e1d8/w5033h2831x0y37/202612/cf243af2-4f84-4b7c-8032-329d9d308b6c/ein-ermittler-zeigt.webp",
       "image_title": "Ein Ermittler zeigt Pressevertreter eine Kugelbombe (Symbolbild)."
     },
     {
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/tiere/84-hunde-in-verdrecktem-haus-ehepaar-aus-doncaster-zu-bewaehrungsstrafen-verurteilt-accg-201817510.html",
       "image_url": "https://media0.faz.net/image/w1100/2512e27ef6c4/w3072h1728x0y1251/202604/43601.0.1966754053/ein-foto-der.webp",
       "image_title": "Ein Foto der Tierschutzorganisation RSPCA zeigt eine Szene aus dem verdreckten Inneren des Hauses in Doncaster mit den völlig verwahrlosten Hunden."
-    },
-    {
-      "title": "Nach Brandkatastrophe: „Das war ein Vergehen an der Jugend – und ihrer Zukunft“",
-      "teaser": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
-      "image_url": "https://media0.faz.net/image/w1100/15bae94dbd69/w1920h1080x0y456/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp",
-      "image_title": "Antonis Kallergis mit seiner verstorbenen Tochter Alice im Jahr 2025"
     },
     {
       "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
@@ -109,18 +109,18 @@
       "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html"
     },
     {
+      "title": "Nach Brandkatastrophe: „Das war ein Vergehen an der Jugend – und ihrer Zukunft“",
+      "teaser": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
+      "image_url": "https://media0.faz.net/image/w880/15bae94dbd69/w1920h1080x0y456/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp",
+      "image_title": "Antonis Kallergis mit seiner verstorbenen Tochter Alice im Jahr 2025"
+    },
+    {
       "title": "Bis zu 55 Grad: 37 Tote durch Hitzewelle in Argentinien",
       "teaser": "Im Nordwesten des Landes herrschten rund um Weihnachten bis zu 55 Grad. Der stärkste El Niño seit Beginn der Aufzeichnungen verstärkt die Folgen des Klimawandels.",
       "url": "https://www.faz.net/aktuell/gesellschaft/hitzewelle-in-argentinien-37-tote-durch-extreme-temperaturen-accg-201817511.html",
       "image_url": "https://media0.faz.net/image/w880/4a75535dab52/w5500h3094x0y83/202605/43601.0.2161903887/erinnert-streckenweise-an-eine.webp",
       "image_title": "Erinnert streckenweise an eine Wüste: die argentinische Provinz Jujuy"
-    },
-    {
-      "title": "Südsee-Atoll Kiritimati: Das Jahr 2027 hat begonnen",
-      "teaser": "Ein Atoll im Südpazifik hat schon ins neue Jahr gefeiert – 13 Stunden vor Deutschland. Bald folgen Neuseeland und Australien. An Sydneys Harbour Bridge wird das Mega-Feuerwerk so groß wie noch nie.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2027-kiritimati-feiert-zuerst-sydney-plant-rekordfeuerwerk-accg-201817545.html",
-      "image_url": "https://media0.faz.net/image/w880/32ed69afb240/w5500h3094x0y302/202612/81f2ee18-81b6-4453-87bc-79fa9af06d5d/bei-einer-probe-des.webp",
-      "image_title": "Bei einer Probe des Riesenfeuerwerks kurz vor dem Jahreswechsel in Sydney"
     },
     {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",

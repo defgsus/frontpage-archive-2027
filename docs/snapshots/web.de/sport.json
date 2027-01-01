@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:26+00:00",
+  "timestamp": "2027-01-01T01:00:07+00:00",
   "url": "https://web.de/magazine/sport/",
   "response": {
     "status": 200
@@ -176,6 +176,12 @@
       "image_url": "https://i0.web.de/image/300/43082300,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/biathlet-philipp-horn-eroeffnet-hotel-weltcup-ausgebucht-43101680",
+      "topic": "Abseits der Loipe",
+      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Sven Hannawald findet klare Worte zu historisch schlechtem Tournee-Auftakt",
       "url": "https://web.de/magazine/sport/wintersport/skispringen/debakel-vierschanzentournee-hannawalds-worte-historisch-schlechtem-auftakt-43102398",
       "topic": "Saison der DSV-Adler",
@@ -186,12 +192,6 @@
       "url": "https://web.de/magazine/sport/wintersport/hettich-walz-verzichtet-weltcup-start-pokljuka-43102356",
       "topic": "Wintersport",
       "image_url": "https://i0.web.de/image/358/43102358,pd=1,f=responsive169-w450/janina-hettich-walz.jpg"
-    },
-    {
-      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
-      "url": "https://web.de/magazine/sport/wintersport/biathlon/deutscher-biathlet-eroeffnet-hotel-heim-weltcup-ausgebucht-43101680",
-      "topic": "Abseits der Loipe",
-      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
@@ -272,16 +272,16 @@
       "image_url": "https://i0.web.de/image/588/43085588,pd=1,f=responsive169-w450/schumachers-frueherer-bugatti-sportwagen-versteige.jpg"
     },
     {
-      "title": "Todesfall in Japan: Darf so ein Sport olympisch werden?",
-      "url": "https://web.de/magazine/sport/mehr-sport/todesfall-sport-olympisch-43093458",
-      "topic": "Analyse MMA unter dem Brennglas",
-      "image_url": "https://i0.web.de/image/488/43093488,pd=1,f=responsive169-w450.jpg"
-    },
-    {
       "title": "\"Meine Behinderung ist auch ein Geschenk\"",
       "url": "https://web.de/magazine/sport/mehr-sport/behinderung-geschenk-43076408",
       "topic": "Para-Star Josia Topf",
       "image_url": "https://i0.web.de/image/108/43099108,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Todesfall in Japan: Darf so ein Sport olympisch werden?",
+      "url": "https://web.de/magazine/sport/mehr-sport/todesfall-sport-olympisch-43093458",
+      "topic": "Analyse MMA unter dem Brennglas",
+      "image_url": "https://i0.web.de/image/488/43093488,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Das ist neu im Sportjahr 2027",

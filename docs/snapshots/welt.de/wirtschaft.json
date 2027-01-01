@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:22+00:00",
+  "timestamp": "2027-01-01T01:00:06+00:00",
   "url": "https://www.welt.de/wirtschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "12 Cent in einer Stunde – Spritpreise an Tankstellen steigen zum Jahreswechsel",
+      "teaser": "Kurz nach Mitternacht sind die Preise für Diesel und Benzin an deutschen Tankstellen gestiegen. Der Tankrabatt ist zum Jahreswechsel ausgelaufen. Die nächsten Tage könnten entscheidend für den weiteren Verlauf sein.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b36f7495a25007e0a3732eb/6ebd08a6f2d58631c930b2a95c3b8d4b-master/ci23x11-w200/dpa-com-261231-936-184893-jpg",
+      "image_title": "Eine Tankstelle in Dortmund am 1. Januar 2027",
+      "topic": "Diesel und Benzin"
+    },
     {
       "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
       "teaser": "Noch vor wenigen Jahren konnten sich junge Akademiker ihre Arbeitgeber aussuchen. Inzwischen fürchten selbst Studenten einer deutschen Spitzenuniversität um ihren Berufseinstieg. Eine exklusive Umfrage zeigt, wie grundlegend sich ihre Prioritäten verschoben haben.",
@@ -75,14 +83,6 @@
       "image_url": "https://images.welt.de/6b3614835a25007e0a372624/4e52cff0780ca2c635a94a35fdd45934/ci23x11-w200",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Selbstfindung"
-    },
-    {
-      "title": "Wohnen bei Mama und Papa trotz Job – immer mehr junge Menschen ziehen nicht aus",
-      "teaser": "Mit Mitte 20 oder Anfang 30 noch bei den Eltern wohnen? Für Millionen junge Erwachsene ist das längst Realität. Für manche bietet das Zusammenleben überraschende Vorteile.",
-      "url": "https://www.welt.de/wirtschaft/businessinsider/",
-      "image_url": "https://images.welt.de/6b360fb620b5bc5974c4accd/521e611fb4a26092fd8a89f226ea918f/ci23x11-w200",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Immobilienpreise"
     },
     {
       "title": "Ohne Sicherheit keine KI",
@@ -436,6 +436,16 @@
       "topic": "Öffentlicher Dienst"
     },
     {
+      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36e03ea11b8fcd31850b6e/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Spritpreise springen um Mitternacht",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36df4f5a25007e0a3731fa/spritpreise-springen-um-mitternacht.html",
+      "topic": "Newsticker"
+    },
+    {
       "title": "Tankrabatt endet - «Chaos» an Tankstellen",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b365452ef53c0d3c695f44e/tankrabatt-endet-chaos-an-tankstellen.html",
       "topic": "Newsticker"
@@ -573,16 +583,6 @@
     {
       "title": "Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3332ffa11b8fcd3184cd78/trotz-hoher-zinsen-wohnungskauf-vielerorts-guenstiger.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3332c25a25007e0a36f2b9/ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Bei diesen Lebensmitteln schwanken die Preise am stärksten",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3329daa11b8fcd3184ccc5/bei-diesen-lebensmitteln-schwanken-die-preise-am-staerksten.html",
       "topic": "Newsticker"
     },
     {

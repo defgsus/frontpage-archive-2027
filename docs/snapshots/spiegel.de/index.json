@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:10:13+00:00",
+  "timestamp": "2027-01-01T00:59:56+00:00",
   "url": "https://www.spiegel.de/",
   "response": {
     "status": 200
@@ -44,51 +44,48 @@
   ],
   "articles": [
     {
-      "title": "Berufseinstieg als Drohnenshowpilot: »Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen«",
-      "url": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359"
+      "title": "Festnahmen nach Angriff: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben Vor 2 Stunden",
+      "url": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43"
     },
     {
-      "title": "Neunter Generalsekretär: Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
-      "url": "https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47"
+      "title": "Ähnlichkeit mit Game-Figur: Wer stand Pate für »Boobie Ike«? Schauspieler verklagt Produktionsfirma von »GTA 6« Vor 2 Stunden",
+      "url": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a"
     },
     {
-      "title": "Mindestens ein Toter: Glätte und Hagelschauer verursachen schwere Unfallserie auf A31",
-      "url": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78"
+      "title": "Unsichere Lage im Nahen Osten: Ölpreise legen kräftig zu – Sorge um erneute Iran-Eskalation Vor 3 Stunden",
+      "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2"
     },
     {
-      "title": "Vierschanzentournee der Frauen: Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann Vor 1 Stunde",
-      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5"
+      "title": "Grenze zu Afghanistan: Pakistan meldet verheerendsten Angriff auf Militär seit Jahren Vor 4 Stunden",
+      "url": "https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7"
     },
     {
-      "title": "Festnahme in Frankreich: Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert Vor 2 Stunden",
-      "url": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a"
+      "title": "Drei Tote: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor Vor 5 Stunden",
+      "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03"
+    },
+    {
+      "title": "Kriege, Krisen, Wahlen Sieben Fragen, die 2027 über unsere Welt entscheiden",
+      "teaser": "Die EU bangt vor der Wahl in Frankreich, dem Kreml fällt der Krieg immer schwerer, und die Republikaner suchen einen Weg aus Trumps Schatten: Wo sich 2027 die Weltlage entscheidet – und was sich schon jetzt abzeichnet.",
+      "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/7e3172ec-5f1b-4223-b786-3300d4f1a40a_w872_r1.5_fpx59_fpy44.jpg",
+      "image_title": "Sieben Fragen, die 2027 über unsere Welt entscheiden - Antonin UTZ / SIPA / picture alliance"
+    },
+    {
+      "title": "Willkommen, 2027!",
+      "teaser": "Prost Neujahr! Menschen weltweit begrüßen 2027. Die Fotos.",
+      "url": "https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7",
+      "image_title": "Willkommen, 2027! - Annette Riedl / dpa"
+    },
+    {
+      "title": "Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt",
+      "url": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996"
     },
     {
       "title": "Über diese zehn Themen haben Sie 2026 am meisten diskutiert",
       "teaser": "Mehr als 1300 Fragen zu aktuellen Nachrichten haben unsere Leserinnen und Leser dieses Jahr beschäftigt. Hier sind die zehn Debatten, die Sie am meisten interessiert haben. Sind Sie einer Meinung mit der Mehrheit? Testen Sie es! Von Tom Franke, Patrick Stotz und Rina Wilkin",
       "url": "https://www.spiegel.de/politik/spiegel-debatte-diese-zehn-themen-haben-sie-2026-am-meisten-beschaeftigt-a-696beaaf-6655-4d51-9904-1fa060477ea4",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/bed8db6d-0c78-4b85-980a-7c163a11d1fa_w960_r1.5_fpx55_fpy52.png",
       "image_title": "Über diese zehn Themen haben Sie 2026 am meisten diskutiert - [M] Mara Teichmann / DER SPIEGEL",
       "author": "Tom Franke, Patrick Stotz und Rina Wilkin"
-    },
-    {
-      "title": "Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre",
-      "teaser": "Die Popkritik ist tot! Es lebe die Popkritik! Ein Vierteljahrhundert lang haben wir in unserer »Abgehört«-Kolumne den neuesten Pop rezensiert. Jetzt stellen wir das Format ein – und nehmen Abschied mit den besten Platten seit 2001. Von Andreas Borcholte",
-      "url": "https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8",
-      "image_title": "Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre - DER SPIEGEL / Roc-A-Fella Records; Island Def Jam Music Group; Geffen Records; AP",
-      "author": "Andreas Borcholte"
-    },
-    {
-      "title": "Für diese zehn Internetstars war es ein besonderes Jahr",
-      "teaser": "Es geht um Themen wie die AfD, digitale Gewalt und den Kampf gegen den inneren Schweinehund: Content-Creator haben 2026 viele Debatten geprägt. Fünf Frauen und fünf Männer, die Sie kennen sollten. Von Markus Böhm und Pascal Mühle",
-      "url": "https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb",
-      "author": "Markus Böhm und Pascal Mühle"
-    },
-    {
-      "title": "Willkommen, 2027!",
-      "teaser": "Das neue Jahr hat schon begonnen, auf der anderen Seite der Erde: Menschen weltweit verabschieden 2026 und begrüßen 2027.",
-      "url": "https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7",
-      "image_title": "Willkommen, 2027! - Bianca de Marchi / EPA"
     },
     {
       "title": "Sind Sie glücklicher als andere Deutsche?",
@@ -125,6 +122,24 @@
       "url": "https://www.spiegel.de/geschichte/nsdap-mitgliederkartei-finden-sie-heraus-was-ihre-familie-unter-hitler-getan-hat-a-4b37a614-a790-4798-92e2-be6a921da384"
     },
     {
+      "title": "Unsichere Lage im Nahen Osten Ölpreise legen kräftig zu – Sorge um erneute Iran-Eskalation",
+      "teaser": "Werden die USA neue Militärschläge gegen Iran ausführen? Medienberichte über entsprechende Beratungen des US-Präsidenten mit Regierungsmitgliedern treiben den Ölpreis. Irans Außenminister verkündet derweil, die Armee seines Landes stehe »Gewehr bei Fuß«.",
+      "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2",
+      "image_title": "Ölpreise legen kräftig zu – Sorge um erneute Iran-Eskalation - Eric Lee / REUTERS"
+    },
+    {
+      "title": "Neunter Generalsekretär Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
+      "teaser": "António Guterres scheidet in schwierigen Zeiten aus dem Amt des Uno-Generalsekretärs und richtet einen Appell an die Welt. Zum ersten Mal in Jahrzehnten gibt es an der Spitze der Organisation keine klare Nachfolge.",
+      "url": "https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47",
+      "image_title": "Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt« - Sarah Yenesel / EPA"
+    },
+    {
+      "title": "Drei Tote Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+      "teaser": "Zwischen Russland und der Ukraine sollte über den Jahreswechsel Feuerpause herrschen. Kyjiw spricht allerdings von schweren Angriffen, vor allem mit Drohnen. Dabei sollen drei Menschen ums Leben gekommen sein.",
+      "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03",
+      "image_title": "Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor - Andriy Andriyenko / Ukrainian 65 Mechanized brigade / AP / dpa"
+    },
+    {
       "title": "Wann aus freier Mitarbeit eine Anstellung werden kann",
       "teaser": "Wer jahrelang frei für denselben Auftraggeber arbeitet, kann Arbeitnehmer sein. Und bei Dienstreisen zählt auch die Fahrt als Arbeitszeit. Diese Neuerungen im Arbeitsrecht sollten Sie kennen. Von Florian Gontek",
       "url": "https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19",
@@ -137,50 +152,6 @@
       "url": "https://www.spiegel.de/wirtschaft/service/steuerreform-verschleppt-die-bundesregierung-beschert-uns-den-januar-blues-a-6bebc6f4-28a9-4c8c-8793-20a2162cc643",
       "image_title": "Die Bundesregierung beschert uns den Januar-Blues - Mariyariya / Moment / Getty Images",
       "author": "Florian Diekmann"
-    },
-    {
-      "title": "Tankstellen-Verband spricht wegen großen Ansturms auf Zapfsäulen von »Chaos«",
-      "teaser": "Neujahr dürften die Spritpreise merklich steigen. Den Silvestertag haben viele Autofahrer genutzt, um noch einmal vollzutanken. Mancherorts musste die Polizei den Verkehr regeln.",
-      "url": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a",
-      "image_title": "Tankstellen-Verband spricht wegen großen Ansturms auf Zapfsäulen von »Chaos« - Bodo Marks / dpa"
-    },
-    {
-      "title": "Neunter Generalsekretär Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
-      "teaser": "António Guterres scheidet in schwierigen Zeiten aus dem Amt des Uno-Generalsekretärs und richtet einen Appell an die Welt. Zum ersten Mal in Jahrzehnten gibt es an der Spitze der Organisation keine klare Nachfolge.",
-      "url": "https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47",
-      "image_title": "Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt« - Sarah Yenesel / EPA"
-    },
-    {
-      "title": "Trump unterzeichnet Gesetz für Importverbot chinesischer Autos",
-      "teaser": "Die Vereinigten Staaten wollen Fahrzeuge aus China vom US-Markt verbannen. US-Präsident Trump hat ein Gesetz abgesegnet, das Importe der Fahrzeuge verbietet. Peking reagiert empört und zitiert amerikanische Hersteller zum Gespräch.",
-      "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db",
-      "image_title": "Trump unterzeichnet Gesetz für Importverbot chinesischer Autos - Mike Blake / REUTERS"
-    },
-    {
-      "title": "Donald Trump treibt die Kupferpreise nach oben",
-      "url": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec"
-    },
-    {
-      "title": "Charkiw Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
-      "teaser": "Die Waffenruhe zum Jahreswechsel zwischen Angreifer Russland und der Ukraine hat weitgehend gehalten. Doch ein mutmaßlicher Verstoß endete besonders tragisch.",
-      "url": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c",
-      "image_title": "Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet - Dmytro Smolienko / Ukrinform / IMAGO"
-    },
-    {
-      "title": "Kubanischer Regierungskritiker Cuesta Morúa wieder freigelassen",
-      "teaser": "Kubas Sicherheitsapparat nahm Manuel Cuesta Morúa nach dem US-Luftschlag fest – lange war unklar, wie es um ihn steht. Nun darf er die Arrestzelle unter strengen Auflagen verlassen.",
-      "url": "https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd",
-      "image_title": "Kubanischer Regierungskritiker Cuesta Morúa wieder freigelassen - Ramon Espinosa / AP"
-    },
-    {
-      "title": "Marco Rubio soll schon als Kind geprahlt haben, das Castro-Regime eines Tages zu stürzen. Jetzt wird es ernst Von Britta Kollenbroich, Washington",
-      "url": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6"
-    },
-    {
-      "title": "Merkliche Einschränkungen für Kunden Hackerangriff macht Hanseatic Bank Probleme – offenbar bereits seit zehn Tagen",
-      "teaser": "Für Kunden der Hanseatic Bank endet das Jahr unschön: Wegen eines IT-Sicherheitsvorfalls, bei dem personenbezogene Daten erbeutet wurden, schränkt das Unternehmen seit Tagen seine Digitalservices ein.",
-      "url": "https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b",
-      "image_title": "Hackerangriff macht Hanseatic Bank Probleme – offenbar bereits seit zehn Tagen - xim.gs / picture alliance"
     },
     {
       "title": "So kommen Sie besser durch seelische Krisen",
@@ -219,28 +190,22 @@
       "image_title": "Aus Freundschaft wird Liebe – »Fuck, ich kann nicht anders. Ich muss es ihr sagen!« - Dima Sikorski / Stocksy"
     },
     {
-      "title": "Mindestens ein Toter Glätte und Hagelschauer verursachen schwere Unfallserie auf A31",
+      "title": "Mindestens ein Toter Glätte und Hagelschauer verursachen Serie schwerer Unfälle auf A31",
       "teaser": "Auf der Autobahn 31 im Westen von Niedersachsen ist es wegen der Wetterbedingungen zu mindestens sieben schweren Unfällen gekommen. Eine Person starb. Die Polizei bezeichnet die Lage als chaotisch.",
       "url": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78",
-      "image_title": "Glätte und Hagelschauer verursachen schwere Unfallserie auf A31 - tv7news / dpa"
+      "image_title": "Glätte und Hagelschauer verursachen Serie schwerer Unfälle auf A31 - tv7news / dpa"
     },
     {
-      "title": "Trotz Hausarrest und Fußfessel Drogenhändler taucht unter – französischer Justizminister leitet Untersuchung ein",
-      "teaser": "Offenbar wegen eines Verfahrensfehlers wurde in Frankreich ein Drogenhändler aus dem Gefängnis entlassen, unter Auflagen. Jetzt ist der Mann auf der Flucht – und die Aufregung in Paris groß.",
-      "url": "https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25",
-      "image_title": "Drogenhändler taucht unter – französischer Justizminister leitet Untersuchung ein - STEPHANE DE SAKUTIN / AFP"
-    },
-    {
-      "title": "Gewalttat in Zalaszentbalazs Mann tötet neunjähriges Roma-Mädchen in Ungarn",
-      "teaser": "In einem kleinen Dorf im Westen des Landes soll ein Mann eine Neunjährige nach rassistischen Drohungen mit einer Schrotflinte erschossen haben. Premierminister Magyar brach seinen Urlaub ab.",
-      "url": "https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010",
-      "image_title": "Mann tötet neunjähriges Roma-Mädchen in Ungarn - Tibor Katona / EPA"
+      "title": "Grenze zu Afghanistan Pakistan meldet verheerendsten Angriff auf Militär seit Jahren",
+      "url": "https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7"
     },
     {
       "title": "Festnahme in Frankreich Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert",
-      "teaser": "Ein Mann hat in der Kathedrale Straßburger Münster mit einem »Allahu Akbar«-Ruf für Panik gesorgt. Das Gebäude wurde evakuiert. Erst kurz vorher hatte es einen ähnlichen Vorfall gegeben.",
-      "url": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a",
-      "image_title": "Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert - Romeo Boetzle / AFP / dpa"
+      "url": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a"
+    },
+    {
+      "title": "Festnahmen nach Angriff Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
+      "url": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43"
     },
     {
       "title": "Vierschanzentournee der Frauen Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann",
@@ -255,21 +220,32 @@
       "image_title": "So wird man zum wahren Gewinner - CJ Gunther / REUTERS"
     },
     {
-      "title": "Hallenfußball Toni Kroos zieht sich offenbar aus Icon League zurück",
-      "teaser": "»Unterhaltsamer Fußball mit Entertainment«: Mit diesem Versprechen starteten Ex-Fußballer Toni Kroos und Streamer Elias Nerlich 2024 die Icon League. Nun steigt Kroos wohl aus, die Liga aber soll in neuem Format weiterexistieren.",
-      "url": "https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013",
-      "image_title": "Toni Kroos zieht sich offenbar aus Icon League zurück - Fabian Strauch / dpa / picture alliance"
+      "title": "Berufseinstieg als Drohnenshowpilot »Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen«",
+      "teaser": "Jonas Kern programmiert Lichtshows mit Drohnen und bringt Menschen zum Staunen. Hier erzählt er, wie aus einer spontanen Silvesteridee sein eigenes Unternehmen wurde. Aufgezeichnet von Andrea Paarsch",
+      "url": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359",
+      "image_title": "»Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen« - DER SPIEGEL; Fotos: Privat"
     },
     {
-      "title": "Ärger über Elektroauto Aiways U5 Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
-      "teaser": "Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club. Von Torsten Kleinz",
-      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
-      "image_title": "Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker - Michelle Jekel / DER SPIEGEL",
-      "author": "Torsten Kleinz"
+      "title": "Neujahrsbaden auf Borkum »Neoprenanzug trägt niemand, das ist was für Warmduscher«",
+      "teaser": "Rudolf Erdwiens ist Vorsitzender der DLRG auf Borkum und organisiert das jährliche Neujahrsbaden. Hier spricht er über die unterschiedlichen Badegäste – und sagt, warum der Sprung in die Fluten so glücklich macht. Aufgezeichnet von Fiona Ehlers",
+      "url": "https://www.spiegel.de/panorama/neujahrsbaden-auf-borkum-neoprenanzug-traegt-niemand-das-ist-was-fuer-warmduscher-a-e0475055-6b1f-42ca-b9a4-23a54bf7436d",
+      "image_title": "»Neoprenanzug trägt niemand, das ist was für Warmduscher« - Leonie Meyer"
+    },
+    {
+      "title": "Ende von Popkolumne »Abgehört« Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre",
+      "teaser": "Die Popkritik ist tot! Es lebe die Popkritik! Ein Vierteljahrhundert lang haben wir in unserer »Abgehört«-Kolumne den neuesten Pop rezensiert. Jetzt stellen wir das Format ein – und nehmen Abschied mit den besten Platten seit 2001. Von Andreas Borcholte",
+      "url": "https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8",
+      "image_title": "Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre - DER SPIEGEL / Roc-A-Fella Records; Island Def Jam Music Group; Geffen Records; AP",
+      "author": "Andreas Borcholte"
+    },
+    {
+      "title": "Wer stand Pate für »Boobie Ike«? Schauspieler verklagt Produktionsfirma von »GTA 6«",
+      "teaser": "Die Macher von »GTA 6« sollen entgegen allen Absprachen Gesüchtszüge des US-Schauspielers George Anthony Richardson für die Figur »Boobie Ike« verwendet haben – ohne seine Zustimmung, behauptet er. Und will das nicht hinnehmen.",
+      "url": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a",
+      "image_title": "Wer stand Pate für »Boobie Ike«? Schauspieler verklagt Produktionsfirma von »GTA 6« - William West / AFP"
     },
     {
       "title": "Susanne Holst verabschiedet sich nach 25 Jahren von der »Tagesschau«",
-      "teaser": "Seit 2001 moderiert Susanne Holst die wichtigste TV-Nachrichtensendung Deutschlands am Nachmittag. Nun hat sie den Zuschauerinnen und Zuschauern der »Tagesschau« auf Wiedersehen gesagt.",
       "url": "https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77",
       "image_title": "Susanne Holst verabschiedet sich nach 25 Jahren von der »Tagesschau« - Christian Charisius / dpa / picture alliance"
     },
@@ -292,11 +268,6 @@
       "title": "Downing Street dementiert, dass Premier Burnham auf den Tod von Larry dem Kater wartet",
       "url": "https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca",
       "image_title": "Downing Street dementiert, dass Premier Burnham auf den Tod von Larry dem Kater wartet - Alastair Grant / AP"
-    },
-    {
-      "title": "Hans Sigl hat keine Probleme mit dem Altern, die Branche vielleicht schon",
-      "url": "https://www.spiegel.de/panorama/leute/hans-sigl-hat-keine-probleme-mit-dem-altern-die-branche-vielleicht-schon-a-35315866-0402-49c8-abd3-3c09276925c5",
-      "image_title": "Hans Sigl hat keine Probleme mit dem Altern, die Branche vielleicht schon - Tristar Media / Getty Images"
     },
     {
       "title": "Trump ist geschwächt – und gerade deshalb gefährlich. Zehn weltpolitische Lehren aus 2026",
@@ -589,17 +560,17 @@
       "url": "https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625"
     },
     {
-      "title": "Ein Jahr nach dem Brand in Crans-Montana Eine Katastrophe, die leicht hätte vermieden werden können Von Serafin Reiber",
-      "url": "https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte-a-0889ed6c-173a-4443-b8be-c3095fe1dfd1",
-      "image_title": "Eine Katastrophe, die leicht hätte vermieden werden können - Cyril Zingaro / EPA"
+      "title": "Frankreich Justiz-Panne – Drogenhändler taucht unter, trotz Hausarrest und Fußfessel",
+      "url": "https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25",
+      "image_title": "Justiz-Panne – Drogenhändler taucht unter, trotz Hausarrest und Fußfessel - STEPHANE DE SAKUTIN / AFP"
     },
     {
-      "title": "Nahostkonflikt Trump erwägt Berichten zufolge neue Angriffe gegen Iran",
-      "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190"
+      "title": "Kuba nach US-Angriff Kubanischer Regierungskritiker Cuesta Morúa wieder freigelassen",
+      "url": "https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd"
     },
     {
-      "title": "Konflikt in der Karibik Laut Kubas Regierung gibt es keinen formellen Dialog mit Washington",
-      "url": "https://www.spiegel.de/ausland/laut-kubas-regierung-gibt-es-keinen-formellen-dialog-mit-washington-a-edacd388-a515-4bc7-adaf-220931fa8d22"
+      "title": "Gewalttat in Zalaszentbalazs Mann tötet neunjähriges Roma-Mädchen in Ungarn",
+      "url": "https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010"
     },
     {
       "title": "Kindesmissbrauch in katholischer Bruderschaft in Irland Anwaltskanzlei stellt Schadensersatzforderungen gegen Hunderte Laienbrüder Von Frank Patalong",
@@ -628,17 +599,17 @@
       "url": "https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09"
     },
     {
-      "title": "Rüstungs-Start-up Uforce »Wir wollen die militärische Erfahrung der Ukraine mit der industriellen Stärke Deutschlands verbinden« Ein Interview von Martin Hesse",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a",
-      "image_title": "»Wir wollen die militärische Erfahrung der Ukraine mit der industriellen Stärke Deutschlands verbinden« - Efrem Lukatsky / AP"
+      "title": "Charkiw Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+      "url": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c",
+      "image_title": "Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet - Dmytro Smolienko / Ukrinform / IMAGO"
     },
     {
-      "title": "Urteil in Karlsruhe Tesla-Fahrer bekommt nach Totalschaden kein teureres Modell als Ersatz",
-      "url": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b"
+      "title": "Zollverordnung Donald Trump treibt die Kupferpreise nach oben",
+      "url": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec"
     },
     {
-      "title": "Solarförderung ab 2027 EU-Genehmigung kommt nicht rechtzeitig zum Jahreswechsel",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7"
+      "title": "Konflikt mit Peking Trump unterzeichnet Gesetz für Importverbot chinesischer Autos",
+      "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db"
     },
     {
       "title": "Erste Töchter insolvent Rettungsfinanzierung bei Immobilien-Start-up Gropyus gescheitert Von Caspar Schlenk und Hannah Steinharter",
@@ -654,17 +625,17 @@
       "url": "https://www.manager-magazin.de/lifestyle/leute/ranking-2026-die-500-reichsten-deutschen-haben-einen-neuen-spitzenreiter-a-67d8dc0f-7723-4c1e-b3ac-77e446dcb124"
     },
     {
+      "title": "Hallenfußball Toni Kroos zieht sich offenbar aus Icon League zurück",
+      "url": "https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013",
+      "image_title": "Toni Kroos zieht sich offenbar aus Icon League zurück - Fabian Strauch / dpa / picture alliance"
+    },
+    {
       "title": "Dynamo-Verteidiger »Ich hasse es, dass es passiert ist« – Fußballprofi Bünning spricht über Hirnblutung",
-      "url": "https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a",
-      "image_title": "»Ich hasse es, dass es passiert ist« – Fußballprofi Bünning spricht über Hirnblutung - Daniel Karmann / dpa"
+      "url": "https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a"
     },
     {
       "title": "Premier League Ein Tor, zwei Vorlagen – Wirtz glänzt bei Liverpools Comeback-Sieg",
       "url": "https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca"
-    },
-    {
-      "title": "Nachruf auf Eishockeystar Schneitberger »Marmor, Stein und Eisen bricht, aber unser Otto nicht« Von Peter Ahrens",
-      "url": "https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235"
     },
     {
       "title": "Best of 2026: Chris Kramer wird abgeschrummt Merry Chris-Mats!",
@@ -680,17 +651,16 @@
       "url": "https://www.11freunde.de/amateure/amateurfussballer-mit-spaeter-bewerbung-zum-elfmeter-des-jahres-rutscht-gut-rein-a-9969db3c-6af0-4504-8690-76cd6ca231da"
     },
     {
-      "title": "Reformen bei Social-Media-App Für US-Teenager gilt auf Snapchat bald ein 90-Minuten-Tageslimit",
-      "url": "https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit-a-8d458811-9499-465c-9a6a-5a4b879dc9ec",
-      "image_title": "Für US-Teenager gilt auf Snapchat bald ein 90-Minuten-Tageslimit - Ander Gillenea / AFP"
+      "title": "Marcant, Parshad, Ben Berndt Für diese zehn Internetstars war es ein besonderes Jahr Von Markus Böhm und Pascal Mühle",
+      "url": "https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb"
     },
     {
-      "title": "Sorge um Internetsicherheit NSA teilt mit, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
-      "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0"
+      "title": "Merkliche Einschränkungen für Kunden Hackerangriff macht Hanseatic Bank Probleme – offenbar bereits seit zehn Tagen",
+      "url": "https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b"
     },
     {
-      "title": "KI-Boom Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
-      "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db"
+      "title": "Ärger über Elektroauto Aiways U5 Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker Von Torsten Kleinz",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b"
     },
     {
       "title": "TV-Klassiker an Silvester Hier läuft heute »Dinner for One«",
@@ -706,17 +676,17 @@
       "url": "https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6"
     },
     {
-      "title": "Berufseinstieg als Drohnenshowpilot »Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen« Aufgezeichnet von Andrea Paarsch",
-      "url": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359",
-      "image_title": "»Andere kaufen sich nach dem Studium ein Auto. Ich kaufte mir Bauteile für 50 Drohnen« - DER SPIEGEL; Fotos: Privat"
-    },
-    {
       "title": "Mehr Selbstbestimmung im Job Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft Ein Essay von Stefan Boes",
-      "url": "https://www.spiegel.de/karriere/arbeitszeit-debatte-warum-uns-die-zeit-im-alltag-nie-zu-reichen-scheint-a-2c111259-fa66-46fc-9dde-369750b41657"
+      "url": "https://www.spiegel.de/karriere/arbeitszeit-debatte-warum-uns-die-zeit-im-alltag-nie-zu-reichen-scheint-a-2c111259-fa66-46fc-9dde-369750b41657",
+      "image_title": "Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft - Juan Moyano / Westend61 / IMAGO"
     },
     {
       "title": "Tipps vom Karrierecoach Mit diesen vier Fragen werden Sie gelassener im Job Von Lena Wittneben",
       "url": "https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e"
+    },
+    {
+      "title": "Übergriffe am Arbeitsplatz Mehr als ein Drittel der Beschäftigten mit Kundenkontakt erleben psychische Gewalt",
+      "url": "https://www.spiegel.de/karriere/uebergriffe-am-arbeitsplatz-mehr-als-ein-drittel-erlebt-psychische-gewalt-a-a16b8f42-8ef4-4a89-9170-ff18a20328f3"
     },
     {
       "title": "Startklar-Newsletter Warum nehmen wir uns eigentlich vor, im neuen Jahr produktiver zu werden? Von Lukas Hildebrand",
@@ -754,17 +724,17 @@
       "url": "https://www.spiegel.de/tests/schwimmbrillen-im-test-brillen-von-arena-speedo-und-zoggs-a-8c95a7e5-56a7-4150-8f26-a13511aae1d0"
     },
     {
+      "title": "Ende des Tankrabatts Tankstellen-Verband spricht wegen großen Ansturms auf Zapfsäulen von »Chaos«",
+      "url": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a",
+      "image_title": "Tankstellen-Verband spricht wegen großen Ansturms auf Zapfsäulen von »Chaos« - Bodo Marks / dpa"
+    },
+    {
       "title": "Neuer Rekord Mehr als 800.000 neue Elektroautos 2026 zugelassen",
-      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59",
-      "image_title": "Mehr als 800.000 neue Elektroautos 2026 zugelassen - Julian Stratenschulte / dpa"
+      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59"
     },
     {
       "title": "Umweltfreundlich unterwegs Das ändert sich 2027 für Bahnreisende und Radfahrer Von Jürgen Pander",
       "url": "https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f"
-    },
-    {
-      "title": "Spritpreisdeckel, digitaler Führerschein, Abgasnorm Euro 7 Kommt zu Neujahr der nächste Tankschock? Das ändert sich 2027 für Autofahrer Von Jürgen Pander",
-      "url": "https://www.spiegel.de/mobilitaet/auto/spritpreise-fuehrerschein-euro-7-das-aendert-sich-2027-fuer-autofahrer-a-a136a6c1-1788-4f47-b055-b83f179bb707"
     },
     {
       "title": "Anschlag in Wien Polizei ermittelt wegen mutmaßlicher Brandstiftung in SPÖ-Zentrale",
