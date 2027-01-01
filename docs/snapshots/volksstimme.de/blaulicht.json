@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:02+00:00",
+  "timestamp": "2027-01-01T22:29:24+00:00",
   "url": "https://www.volksstimme.de/blaulicht",
   "response": {
     "status": 200
@@ -43,6 +43,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Zwei Männer in Burg von Unbekannten zusammengeschlagen",
+      "url": "https://www.volksstimme.de/blaulicht/burg/zwei-manner-in-burg-von-unbekannten-zusammengeschlagen-4382628",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/c8c4267b-94f4-4cfa-8bf2-cea759595421.jpeg?rect=88%2C67%2C3836%2C2558&width=100",
+      "image_title": "Die Polizei in Burg musste in der Silvesternacht eine Schlägerei in der Innenstadt beenden.",
+      "topic": "Polizeieinsatz in der Silvesternacht"
+    },
     {
       "title": "Brennendes Auto, Dachstuhlbrand und Feuer auf Balkon: So erlebte Stendals Feuerwehr Silvester",
       "url": "https://www.volksstimme.de/blaulicht/stendal/brennendes-auto-dachstuhlbrand-und-feuer-auf-balkon-so-erlebte-stendals-feuerwehr-silvester-4382494",
@@ -105,13 +112,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/578defa8-02fb-43a7-8ebd-384eb007d7e1.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
       "image_title": "In Burg wurde ein Transport aufgebrochen und mehrere Werkzeuge entwendet. Nun sucht die Polizei nach Zeugen der Tat.",
       "topic": "Polizeibericht"
-    },
-    {
-      "title": "Bei Einsatz: Unbekannte zerstechen in Magdeburg Reifen von Polizeiauto",
-      "url": "https://www.volksstimme.de/blaulicht/magdeburg/bei-einsatz-unbekannte-zerstechen-in-magdeburg-reifen-von-polizeiauto-4381162",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/9e4d8c6e-524e-4563-acad-fb7edaf9b0e7.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Unbekannte haben in Magdeburg den Reifen eines Polizeiautos zerstochen.",
-      "topic": "Ermittlungen laufen"
     },
     {
       "title": "Mehrere Keller in Burg aufgebrochen: Diebe machen Beute in Mehrfamilienhaus",
@@ -289,6 +289,13 @@
       "topic": "Polizeieinsatz in Einkaufszentrum"
     },
     {
+      "title": "Bei Einsatz: Unbekannte zerstechen in Magdeburg Reifen von Polizeiauto",
+      "url": "https://www.volksstimme.de/blaulicht/magdeburg/bei-einsatz-unbekannte-zerstechen-in-magdeburg-reifen-von-polizeiauto-4381162",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/9e4d8c6e-524e-4563-acad-fb7edaf9b0e7.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Unbekannte haben in Magdeburg den Reifen eines Polizeiautos zerstochen.",
+      "topic": "Ermittlungen laufen"
+    },
+    {
       "title": "Dreister Coup in Magdeburg: Diebe erbeuten Traktor im Wert von mehreren Zehntausend Euro",
       "url": "https://www.volksstimme.de/blaulicht/magdeburg/dreister-coup-in-magdeburg-diebe-erbeuten-traktor-im-wert-von-mehreren-zehntausend-euro-4380795",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/2335b245-8fea-4894-832b-d8aa68d7775e.jpeg?rect=0%2C183%2C3514%2C1977&width=100",
@@ -314,13 +321,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/27/db758627-655f-4d29-8f6a-fd37b08585ee.jpeg?rect=0%2C0%2C1280%2C720&width=100",
       "image_title": "In Magdeburg sitzt eine Inspektion der Bundespolizei.",
       "topic": "Einsatz der Bundespolizei"
-    },
-    {
-      "title": "Hyundai in Magdeburg gestohlen: Polizei sucht nach Zeugen",
-      "url": "https://www.volksstimme.de/blaulicht/magdeburg/hyundai-in-magdeburg-gestohlen-polizei-sucht-nach-zeugen-4379659",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/7a2beafb-0093-4967-a1cb-b1725ce73b2c.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
-      "image_title": "Die Magdeburger Polizei sucht nach Zeugen.",
-      "topic": "Autodiebstahl in Magdeburg"
     },
     {
       "title": "Eigentliche Verkehrskontrolle in Hötensleben eskaliert: Eltern gehen auf Polizisten los",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:00+00:00",
+  "timestamp": "2027-01-01T22:29:24+00:00",
   "url": "https://web.de/magazine/panorama/",
   "response": {
     "status": 200
@@ -38,16 +38,22 @@
   ],
   "articles": [
     {
-      "title": "Stürmisch, teils weiß und glatt – so startet das Wetterjahr",
-      "url": "https://web.de/magazine/panorama/videos/wetter/stuermisch-teils-weiss-glatt-wetterjahr-43105320",
-      "topic": "Video Ausblick aufs Wochenende",
-      "image_url": "https://i0.web.de/image/318/43105318,pd=1,f=responsive169-w950/stuermisch-teils-weiss-glatt-wetterjahr.jpg"
+      "title": "Sturm fegt durch Frankreich - Auswirkungen auch in Deutschland zu spüren",
+      "url": "https://web.de/magazine/panorama/wetter/sturm-fegt-frankreich-auswirkungen-deutschland-spueren-43105582",
+      "topic": "550.000 Haushalte ohne Strom",
+      "image_url": "https://i0.web.de/image/584/43105584,pd=2,f=responsive169-w950/wetter-frankreich.jpg"
     },
     {
-      "title": "Häftling soll Brand in JVA Lübeck gelegt haben",
-      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/haeftling-brand-jva-luebeck-gelegt-43103686",
-      "topic": "Kriminalpolizei ermittelt",
-      "image_url": "https://i0.web.de/image/224/43105224,pd=1,f=responsive169-w450/feuerwehreinsatz.jpg"
+      "title": "Eurojackpot am Freitag: Die aktuellen Gewinnzahlen vom 01. Januar 2027",
+      "url": "https://web.de/magazine/panorama/lotto/eurojackpot-freitag-aktuelle-gewinnzahlen-01-januar-2027-43098686",
+      "topic": "Lotto",
+      "image_url": "https://i0.web.de/image/220/36460220,pd=3,f=responsive169-w450/lottoschein-eurojackpot-ausgefuellt.jpg"
+    },
+    {
+      "title": "Überlebender: \"Ich denke jeden Tag an sie\"",
+      "url": "https://web.de/magazine/panorama/videos/ueberlebender-crans-montana-denke-tag-43105444",
+      "topic": "Video Ein Jahr nach Crans-Montana",
+      "image_url": "https://i0.web.de/image/446/43105446,pd=1,f=responsive169-w450/ueberlebender-crans-montana-denke-tag.jpg"
     },
     {
       "title": "Stadtreinigung ist nach Silvesternacht in Berlin unterwegs",
@@ -86,12 +92,6 @@
       "image_url": "https://i0.web.de/image/266/43104266,pd=3,f=responsive169-w450/tierischer-toilettenbesuch-tourist-fluechtet-thail.jpg"
     },
     {
-      "title": "Seltene Titanenwurz lockt Besucher in Indonesien an",
-      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/seltene-titanenwurz-lockt-besucher-indonesien-43104252",
-      "topic": "Video Über zwei Meter hoch",
-      "image_url": "https://i0.web.de/image/254/43104254,pd=3,f=responsive169-w450/meter-seltene-titanenwurz-lockt-besucher-indonesie.jpg"
-    },
-    {
       "title": "Der Tag, an dem die Kinderschönheitskönigin starb",
       "url": "https://web.de/magazine/panorama/true-crime/jonbenet-ramsey-kinderschoenheitskoenigin-starb-weihnachten-42858432",
       "topic": "True Crime",
@@ -128,6 +128,12 @@
       "image_url": "https://i0.web.de/image/098/43073098,pd=2,f=responsive169-w450/mutmassliche-leichenteile-hamburg.jpg"
     },
     {
+      "title": "Häftling soll Brand in JVA Lübeck gelegt haben",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/haeftling-brand-jva-luebeck-gelegt-43103686",
+      "topic": "Kriminalpolizei ermittelt",
+      "image_url": "https://i0.web.de/image/224/43105224,pd=1,f=responsive169-w450/feuerwehreinsatz.jpg"
+    },
+    {
       "title": "Schüsse in US-Einkaufszentrum - mindestens ein Toter",
       "url": "https://web.de/magazine/panorama/verbrechen-vermisste/schuesse-us-einkaufszentrum-toter-43104796",
       "topic": "Verbrechen und Prozesse",
@@ -156,12 +162,6 @@
       "url": "https://web.de/magazine/panorama/verbrechen-vermisste/bilanz-2026-fahrgaeste-diebstahl-betroffen-43101706",
       "topic": "Verbrechen und Prozesse",
       "image_url": "https://i0.web.de/image/708/43101708,pd=1,f=responsive169-w450/sicherheit-bahnverkehr.jpg"
-    },
-    {
-      "title": "Haftbefehl gegen Beschuldigten nach Hauseinsturz",
-      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/haftbefehl-beschuldigten-hauseinsturz-43100726",
-      "topic": "Acht Tote in Leverkusen",
-      "image_url": "https://i0.web.de/image/756/43100756,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Ministerpräsident Wüst nimmt an Gedenkfeier in Leverkusen teil",
@@ -236,6 +236,12 @@
       "image_url": "https://i0.web.de/image/292/43104292,pd=1,f=responsive169-w450.jpg"
     },
     {
+      "title": "Stürmisch, teils weiß und glatt – so startet das Wetterjahr",
+      "url": "https://web.de/magazine/panorama/videos/wetter/stuermisch-teils-weiss-glatt-wetterjahr-43105320",
+      "topic": "Video Ausblick aufs Wochenende",
+      "image_url": "https://i0.web.de/image/318/43105318,pd=1,f=responsive169-w450/stuermisch-teils-weiss-glatt-wetterjahr.jpg"
+    },
+    {
       "title": "Stürmisch, teils weiß und glatt - so startet das Wetterjahr",
       "url": "https://web.de/magazine/panorama/wetter/stuermisch-teils-weiss-glatt-wetterjahr-43104226",
       "topic": "Panorama",
@@ -264,12 +270,6 @@
       "url": "https://web.de/magazine/panorama/wetter/wetter-silvester-jahr-beginnt-sturm-schnee-43099428",
       "topic": "Wetter zu Silvester",
       "image_url": "https://i0.web.de/image/430/43099430,pd=1,f=responsive169-w450/spaziergang-regen.jpg"
-    },
-    {
-      "title": "Hitze und Rekorde - So war das Wetter 2026",
-      "url": "https://web.de/magazine/panorama/wetter/dwd-2026-top-10-waermsten-jahren-1881-43098024",
-      "topic": "Panorama",
-      "image_url": "https://i0.web.de/image/894/43099894,pd=1,f=responsive169-w450/hitze-deutschland-baden-wuerttemberg.jpg"
     },
     {
       "title": "Erdrutsch sperrt den Pacific Coast Highway",

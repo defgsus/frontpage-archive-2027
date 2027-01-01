@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:11+00:00",
+  "timestamp": "2027-01-01T22:29:35+00:00",
   "url": "https://www.bild.de/news/inland/news-inland/home-15665814.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,74 @@
   ],
   "articles": [
     {
-      "title": "Polizei hatte ihn erwischt: Islamist vom Weihnachtsmarkt muss jetzt Fußfessel tragen",
+      "title": "Wo es in Deutschland jetzt weiß wird: 20 cm Neuschnee! Tief Lotta bringt uns die Winter-Wucht",
+      "url": "https://www.bild.de/news/wetter/orkanboeen-bis-130-km-h-neujahrs-sturm-fegt-ueber-deutschland-6b364ec0ef53c0d3c695f3fa",
+      "image_url": "https://images.bild.de/6b364ec0ef53c0d3c695f3fb/9651cfe3f2f1426d8d94dadd7a450a6b,f5775dbd?w=656",
+      "image_title": "20 cm Neuschnee! Tief Lotta bringt uns die Winter-Wucht"
+    },
+    {
+      "title": "An Silvester in München: Prostituierte (49) stirbt bei Brand im Bordell",
+      "url": "https://www.bild.de/regional/muenchen/muenchner-40-leute-retten-sich-eine-frau-ueberlebt-bordell-feuer-nicht-6b37af53a11b8fcd318517da",
+      "image_url": "https://images.bild.de/6b37af53a11b8fcd318517db/66b199081f899471100de579afe5265d,372b698c?w=320",
+      "image_title": "An Silvester in München: Prostituierte (49) stirbt bei Brand in Bordell"
+    },
+    {
+      "title": "Bei Eurojackpot-Ziehung: Eine Zahl fehlt! Bayer kassiert trotzdem 3 Millionen",
+      "url": "https://www.bild.de/regional/bayern/bei-eurojackpot-ziehung-eine-zahl-fehlt-bayer-kassiert-trotzdem-drei-millionen-6b37fd35a006df248423fa05",
+      "image_url": "https://images.bild.de/6b37fd35a006df248423fa05/109db44eb6faa297d44e36abd739932b,c15b966a?w=320",
+      "image_title": "Bei Eurojackpot-Ziehung: Eine Zahl fehlt! Bayer kassiert trotzdem drei Millionen"
+    },
+    {
+      "title": "Teenie-Täter auf der Flucht: Mann in der Silvesternacht totgeprügelt",
+      "url": "https://www.bild.de/regional/nuernberg/in-der-nuernberger-altstadt-mann-in-silvesternacht-togepruegelt-6b37c3e3276c1fdc4cfb00a6",
+      "image_url": "https://images.bild.de/6b37c3e3276c1fdc4cfb00a7/120eef2401a13d3b03640877c164e977,57e4749c?w=320",
+      "image_title": "In der Nürnberger Altstadt: Mann in Silvesternacht togeprügelt"
+    },
+    {
+      "title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn",
+      "url": "https://www.bild.de/regional/berlin/polizei-ermittelt-maenner-protzen-mit-waffen-in-berliner-u-bahn-6b37bf69a11b8fcd3185196c",
+      "image_url": "https://images.bild.de/6b37bf69a11b8fcd3185196d/588616f63dfa6c8b9694b206b20cf1d7,91c34544?w=320",
+      "image_title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn"
+    },
+    {
+      "title": "93 Millionen im Jackpot am 1. Januar 2027: Haben Sie den Eurojackpot geknackt?",
+      "url": "https://www.bild.de/news/inland/eurojackpot-am-freitag-die-gewinnzahlen-vom-1-1-2027-6b349df95a25007e0a370ca9",
+      "image_url": "https://images.bild.de/6b349df95a25007e0a370ca9/d250d0e943d6183a14c749e0c4e9cc40-square,93545285?w=656",
+      "image_title": "Eurojackpot am Freitag: Die Gewinnzahlen vom 1.1.2027"
+    },
+    {
+      "title": "Polizei hatte ihn erwischt: Islamist vom Weihnachtsmarkt trägt jetzt Fußfessel",
+      "teaser": "Nach Verstößen gegen Auflagen ordnet ein Gericht elektronische Überwachung an.",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/iserlohner-islamist-fussfessel-ohne-befristung-angeordnet-6b33a1605a25007e0a36fd6b",
-      "image_url": "https://images.bild.de/6b33a1605a25007e0a36fd6c/93709082ef78c2d38004fd2435876a83,aff9ea6c?w=656",
+      "image_url": "https://images.bild.de/6b33a1605a25007e0a36fd6b/056d9ba24b2675e7c9fc8e880b8ce9d0-landscape,9b45c06b?w=320",
       "image_title": "Iserlohner Islamist: Fußfessel ohne Befristung angeordnet"
     },
     {
       "title": "In Wiehl (NRW): Mann (47) böllert sich beide Hände ab",
+      "teaser": "Die Polizei prüft, ob illegales Feuerwerk gezündet wurde.",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/wiehl-mann-sprengt-sich-bei-boeller-unfall-an-silvester-beide-haende-ab-6b37b0890547fc4e3fd4c1b9",
-      "image_url": "https://images.bild.de/6b37b0890547fc4e3fd4c1ba/2576abcae94e108f1635442df869e75c,9f81d429?w=320",
+      "image_url": "https://images.bild.de/6b37b0890547fc4e3fd4c1b9/6220343423e5dee31fac1877ff2fb5cd-landscape/Kennung_Archivfoto,6a81de44?w=320",
       "image_title": "Wiehl: Mann sprengt sich bei Böller-Unfall an Silvester beide Hände ab"
     },
     {
       "title": "Produktion geht nach China: Textil-Riese streicht 100 Jobs in deutschem Werk",
+      "teaser": "Teile der Produktion wandern nach China ab. Fast jeder zweite Arbeitsplatz steht vor dem Aus.",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/textil-riese-streicht-jobs-in-deutschem-werk-so-viele-mitarbeiter-betroffen-6b323efaa11b8fcd3184bd2e",
-      "image_url": "https://images.bild.de/6b323efaa11b8fcd3184bd2f/e26220a64759c5b92fe3b6da4d27e3f4,e4b151c1?w=320",
+      "image_url": "https://images.bild.de/6b323efaa11b8fcd3184bd2e/04a6f3d546b860bdc27ef0611f87b263,ed0ae3c3?w=320",
       "image_title": "Textil-Riese streicht Jobs in deutschem Werk: So viele Mitarbeiter betroffen"
     },
     {
-      "title": "Orkanböen bis 130 km/h: Tief „Lotta“ kommt! Jetzt wird’s ungemütlich",
-      "url": "https://www.bild.de/news/wetter/orkanboeen-bis-130-km-h-neujahrs-sturm-fegt-ueber-deutschland-6b364ec0ef53c0d3c695f3fa",
-      "image_url": "https://images.bild.de/6b364ec0ef53c0d3c695f3fa/4a583f0133b45ffaf67998354ad3caa0,358ddcbe?w=320",
-      "image_title": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!"
-    },
-    {
-      "title": "Polizist über Silvesternacht: „Bin froh, unverletzt wieder bei Familie zu sein“",
+      "title": "Polizist über Silvester: „Bin froh, unverletzt wieder bei Familie zu sein“",
+      "teaser": "Nach Silvester-Angriffen auf Einsatzkräfte in Berlin fordert die GdP ein Böllerverbot.",
       "url": "https://www.bild.de/regional/berlin/berliner-polizist-schildert-seinen-silvesterdienst-6b37a5e0276c1fdc4cfafe1e",
-      "image_url": "https://images.bild.de/6b37a5e0276c1fdc4cfafe1e/53195b494d35fbe4d1c770315b55138f,47e9dda4?w=320",
+      "image_url": "https://images.bild.de/6b37a5e0276c1fdc4cfafe1e/5e1b91842b5d39c245013fadd7edecdf-landscape,307cbfe2?w=320",
       "image_title": "Berliner Polizist schildert seinen Silvesterdienst"
     },
     {
-      "title": "Lottospielen wird teurer: Neue Obergrenze beim Eurojackpot",
+      "title": "Lottospielen wird teurer: Neue Rekordgewinne beim Eurojackpot möglich",
+      "teaser": "Ab Juni 2027 wird der Eurojackpot teurer. Gleichzeitig steigt die maximale Gewinnsumme.",
       "url": "https://www.bild.de/news/inland/lottospielen-wird-teurer-neue-rekordgewinne-beim-eurojackpot-moeglich-6b3786520547fc4e3fd4be3a",
-      "image_url": "https://images.bild.de/6b3786520547fc4e3fd4be3a/bee97ddf17ccd5d6a0757fee5520d724,601ffa63?w=656",
+      "image_url": "https://images.bild.de/6b3786520547fc4e3fd4be3a/41a8b0125dd68b1223bf9ef1516fc593,4e75a096?w=320",
       "image_title": "Lottospielen wird teurer: Neue Rekordgewinne beim Eurojackpot möglich"
     },
     {
@@ -184,39 +219,10 @@
       "image_title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an"
     },
     {
-      "title": "Pünktlich vor Ende der Steuersenkung: 1000-l-Kanister! Hier tankt jemand auf Vorrat",
-      "teaser": "Benzin und Diesel steigen zum Jahreswechsel; Preisgrenzen greifen ab 6. Januar.",
-      "url": "https://www.bild.de/news/inland/vor-ende-der-preisbremse-mit-1000-liter-kanister-hier-tankt-einer-auf-vorrat-6b35fd8ca11b8fcd3184fea1",
-      "image_url": "https://images.bild.de/6b35fd8ca11b8fcd3184fea1/21fd5b5db46d2dc394be8539cffe7a90,f4aba8d9?w=320",
-      "image_title": "Vor Ende der Preisbremse: Mit 1000-Liter-Kanister! Hier tankt einer auf Vorrat"
-    },
-    {
-      "title": "True-Crime-Podcast „IM EINSATZ“: Fall Rebecca: Neue Zeugin, neue Hoffnung?",
-      "teaser": "Eine Frau will den Verdächtigen an einer Tankstelle mit einem Mann gesehen haben.",
-      "url": "https://www.bild.de/news/inland/rebecca-reusch-zeugin-will-verdaechtigen-mit-begleiter-gesehen-haben-6b23eb3d2864999b0c26a9f9",
-      "image_url": "https://images.bild.de/6b23eb3d2864999b0c26a9f9/151eabe9ee987920c107ff7cb1e3bf06,e76dbb42?w=320",
-      "image_title": "Rebecca Reusch: Zeugin will Verdächtigen mit Begleiter gesehen haben"
-    },
-    {
-      "title": "Ziehung am Mittwoch, 30. Dezember 2026: Haben Sie den Lotto-Jackpot geknackt?",
-      "teaser": "Die Lottozahlen und Quoten der Ziehung am Mittwoch, dem 30.12.2026, finden Sie hier.",
-      "url": "https://www.bild.de/news/inland/lottozahlen-am-mittwoch-die-gewinnzahlen-und-quoten-vom-30-12-2026-6b349deaa11b8fcd3184e6b1",
-      "image_url": "https://images.bild.de/6b349deaa11b8fcd3184e6b1/a5614ec2be62ea609e8514262a90f12b-landscape,1978c8b?w=320",
-      "image_title": "Lottozahlen am Mittwoch: Die Gewinnzahlen und Quoten vom 30.12.2026"
-    },
-    {
-      "title": "Hauseinsturz in Leverkusen: Wie Hund Finn in den Trümmern nach Menschen suchte",
-      "teaser": "Rettungshunde suchten in den Trümmern nach Menschen und Haustieren.",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/hauseinsturz-in-leverkusen-wie-hund-finn-in-den-truemmern-nach-menschen-suchte-6b355c38a11b8fcd3184f957",
-      "image_url": "https://images.bild.de/6b355c38a11b8fcd3184f957/6a3dfe6a324837a6ac2717ec84c3efaa-landscape,51d1755f?w=320",
-      "image_title": "Hauseinsturz in Leverkusen: Wie Hund Finn in den Trümmern nach Menschen suchte"
-    },
-    {
-      "title": "Mafia-Banden drohen via WhatsApp: „Wer nicht zahlt, fliegt in die Luft“",
-      "teaser": "Sieben türkischstämmige Geschäftsleute in Berlin wurden Opfer von Schutzgeld-Erpressung.",
-      "url": "https://www.bild.de/regional/berlin/schutzgeld-erpressung-in-berlin-neue-mafia-drohungen-gegen-geschaeftsleute-6b25328627544939c2f0e42a",
-      "image_url": "https://images.bild.de/6b25328627544939c2f0e42a/19581fdcea3bf2afcd058a7975bfaa13-landscape,6b921fc1?w=320",
-      "image_title": "Schutzgeld-Erpressung in Berlin: Neue Mafia-Drohungen gegen Geschäftsleute"
+      "title": "Erste Autos stecken fest: Tief Lotta bringt den Neujahrs-Schnee",
+      "url": "https://www.bild.de/news/inland/erste-autos-stecken-fest-tief-lotta-bringt-den-neujahrs-schnee-6b380d45470bd33163526856",
+      "image_url": "https://images.bild.de/6b380d45470bd33163526856/62144b1e7e6bcaa4cfda2e1c049fb295,cb5da978?w=320",
+      "image_title": "Erste Autos stecken fest: Tief Lotta bringt den Neujahrs-Schnee"
     },
     {
       "title": "Feuerwerk explodiert - Dach stürzt ein: Millionenschaden nach Brand in Discounter",
@@ -229,12 +235,6 @@
       "url": "https://www.bild.de/news/inland/hier-wird-die-radar-falle-weggeboellert-blitzer-gesprengt-und-die-menge-johlt-6b3779d70547fc4e3fd4bd50",
       "image_url": "https://images.bild.de/6b3779d70547fc4e3fd4bd50/1f426ef1af17dea730c2cc0a962bd5b2-miniSquare,fe11d7f8?w=320",
       "image_title": "Hier wird die Radar-Falle weggeböllert: Blitzer gesprengt! Und die Menge johlt"
-    },
-    {
-      "title": "Brennpunkt Neukölln: „Jugendliche beschießen sich gegenseitig mit Böllern“",
-      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
-      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4a/f44d4c7e3b0af38b5072e5a3185d5368-miniSquare,7b4ad60a?w=320",
-      "image_title": "Brennpunkt Neukölln: „Jugendliche beschießen sich gegenseitig mit Böllern“"
     }
   ]
 }

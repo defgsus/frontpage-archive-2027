@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:07+00:00",
+  "timestamp": "2027-01-01T22:29:31+00:00",
   "url": "https://www.spiegel.de/sport/",
   "response": {
     "status": 200
@@ -38,10 +38,27 @@
   ],
   "articles": [
     {
+      "title": "Neujahrsspringen in Garmisch-Partenkirchen Lebenszeichen im Windchaos",
+      "teaser": "Der Wind wirbelt die Vierschanzentournee durcheinander: Favorit Domen Prevc stürzt völlig ab, Andreas Wellinger macht Hoffnung. Und ein umstrittener Norweger führt nun die Gesamtwertung an. Aus Garmisch-Partenkirchen berichtet Jonas Kraus",
+      "url": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/b3c80a86-5a7f-40a5-8e6c-8376289bc670_w872_r1.5_fpx43_fpy46.jpg",
+      "image_title": "Lebenszeichen im Windchaos - Frank Hoermann / Sven Simon / IMAGO"
+    },
+    {
+      "title": "Neujahrsspringen abgebrochen Deschwanden gewinnt mit nur einem Sprung, Wellinger überrascht als Siebter",
+      "teaser": "Abbruch nach dem ersten Durchgang, Favoriten weit abgeschlagen, mehrere deutsche Lichtblicke: Beim Neujahrsskispringen in Garmisch-Partenkirchen sorgte der Wind für Überraschungen – und einen Schweizer Tagessieg.",
+      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-abbruch-nach-einem-durchgang-a-54c259dc-5ab9-4dc5-b9a0-77bc8e4ca83e"
+    },
+    {
+      "title": "Vierschanzentournee der Frauen Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann",
+      "teaser": "Während die deutschen Skisprung-Männer wie Steine vom Himmel fallen, begeistert bei den Frauen Newcomerin Anna-Fay Scharfenberg mit Rang drei an Silvester. Ihr Geheimnis? Ganz viel Spaß und gedrehte Hände. Aus Garmisch-Partenkirchen berichtet Jonas Kraus",
+      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5",
+      "image_title": "Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann - Anna Szilagyi / EPA"
+    },
+    {
       "title": "Premier League »Weiß nicht, wo er ist« – Hull-City-Trainer vermisst Stürmer Vaz",
       "teaser": "Fußballtalent Robinio Vaz sollte Aufsteiger Hull City in der Premier League helfen. Doch der Franzose setzte sich sportlich nicht durch – und erschien zuletzt nicht einmal mehr zum Training. Sein Trainer wundert sich.",
       "url": "https://www.spiegel.de/sport/fussball/premier-league-hull-city-trainer-sergej-jakirovic-vermisst-stuermer-robinio-vaz-a-8b7c9e23-9788-4e0a-a1ea-f46cf8d1bb77",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/46fb3b20-c4ca-41db-8adb-973bcf353392_w872_r1.5_fpx63.8_fpy50.jpg",
       "image_title": "»Weiß nicht, wo er ist« – Hull-City-Trainer vermisst Stürmer Vaz - Annabel Lee-Ellis / PA / AP"
     },
     {
@@ -74,6 +91,12 @@
       "image_title": "Was Ihre Griffkraft über ein langes Leben verrät - Jenny Bewer / DER SPIEGEL"
     },
     {
+      "title": "Schwere Kopfverletzung Fußballer Sales nach Trainingsunfall gestorben",
+      "teaser": "Der südafrikanische Topclub Mamelodi Sundowns trauert um Fußballprofi Arthur Sales: Der Brasilianer hatte sich im Training schwer am Kopf verletzt. Er wurde 24 Jahre alt.",
+      "url": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa",
+      "image_title": "Fußballer Sales nach Trainingsunfall gestorben - Ibraheem Al Omari / REUTERS"
+    },
+    {
       "title": "Nach tödlichem Unglück Ehefrau von verstorbenem Torwart erhebt Vorwürfe gegen Bootsführer",
       "teaser": "Der brasilianische Keeper Diógenes Vinícius da Silva, sein Sohn und weitere Menschen kamen bei einem Bootsunglück zu Tode, seine Frau Maria Clara Coutinho überlebte. Nun hat sie sich zu dem Vorfall geäußert.",
       "url": "https://www.spiegel.de/sport/fussball/fc-santos-torwart-diogenes-vinicius-da-silva-stirbt-bei-bootsunglueck-ehefrau-erhebt-vorwuerfe-a-7b7fac56-e5e5-401b-9836-b3bf4caee6a1",
@@ -84,12 +107,6 @@
       "teaser": "Die Bayernbosse Uli Hoeneß und Karl-Heinz Rummenigge mussten für ihre Aussagen über den erkrankten Jamal Musiala viel Kritik einstecken. Nun spricht Hoeneß erneut über das »Dilemma« für den Verein.",
       "url": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9",
       "image_title": "Uli Hoeneß verteidigt Äußerungen über Jamal Musiala - Peter Kneffel / dpa"
-    },
-    {
-      "title": "Vierschanzentournee der Frauen Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann",
-      "teaser": "Während die deutschen Skisprung-Männer wie Steine vom Himmel fallen, begeistert bei den Frauen Newcomerin Anna-Fay Scharfenberg mit Rang drei an Silvester. Ihr Geheimnis? Ganz viel Spaß und gedrehte Hände. Aus Garmisch-Partenkirchen berichtet Jonas Kraus",
-      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5",
-      "image_title": "Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann - Anna Szilagyi / EPA"
     },
     {
       "title": "Hallenfußball Toni Kroos zieht sich offenbar aus Icon League zurück",

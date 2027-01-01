@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:04+00:00",
+  "timestamp": "2027-01-01T22:29:28+00:00",
   "url": "https://www.welt.de/sport/",
   "response": {
     "status": 200
@@ -26,46 +26,47 @@
   ],
   "articles": [
     {
-      "title": "Darts-Stars bald bei zwei Weltmeisterschaften am Start?",
-      "teaser": "Geht es nach dem Darts-Weltverband, können Luke Littler und Co. bald bei einer zweiten WM antreten. Die WDF machte den Weg für die Änderung frei. Nun muss die PDC darüber entscheiden.",
+      "title": "Deutschlands Darts-Star durchbricht die nächste Schallmauer",
+      "teaser": "Die WM ist noch nicht vorbei, aber schon jetzt steht fest, dass Martin Schindler erneut deutsche Darts-Geschichte schreibt. Er klettert in der Weltrangliste unter die besten zehn.",
       "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b37a8a6a11b8fcd31851758/056f13550ef3172612281c8b4caa0419-master/ci23x11-w200/dpa-com-261229-911-021847-jpg",
-      "image_title": "Würde er auch wieder bei der WDF antreten?: Luke Littler war das zuletzt verboten",
-      "topic": "PDC und WDF",
+      "image_url": "https://images.welt.de/6b38154ea11b8fcd31851e37/548e632e2ee1c0b5b7db564328379e31/ci23x11-w200/dpa-com-261230-99-698738-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Martin Schindler",
       "author": "René Walther"
     },
     {
-      "title": "Neujahrsspringen beginnt früher als geplant",
-      "teaser": "Jetzt wird doch im Tageslicht begonnen: Der Start des ursprünglich auf 16.30 Uhr angesetzten Neujahrsspringens in Garmisch-Partenkirchen wird vorverlegt. Grund ist die Wettervorhersage.",
+      "title": "Davie Selke kehrt in die Bundesliga zurück",
+      "teaser": "Nur Schalke 04 war in der Bundesliga bislang harmloser als Union Berlin. Nun soll Davie Selke der Offensive neues Leben einhauchen. Der Stürmer spielte einst für den Stadtrivalen.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b37fcfba006df248423f9fc/1a747160179484c81eac6d0a48f36be6-master/ci23x11-w200/gyi-2248243249-jpg",
+      "image_title": "Davie Selke tauscht Istanbul gegen Berlin-Köpenick ein",
+      "topic": "Stürmer"
+    },
+    {
+      "title": "Nach Zusammenprall im Training – Fußballprofi stirbt im Alter von 24 Jahren",
+      "teaser": "Arthur Sales zog sich vor knapp zwei Wochen im Training eine schwere Kopfverletzung zu. Nun hat sein Klub Mamelodi Sundowns den Tod des Stürmers bekannt gegeben.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b37d83ea11b8fcd31851b44/306d5c94c31c054d817275392377fb39-master/ci23x11-w200/gettyimages-2309864447-jpg",
+      "image_title": "Arthur Sales",
+      "topic": "Arthur Sales"
+    },
+    {
+      "title": "Hoeneß wollte Deisler treffen – „Als ich auf ihn wartete, tauchte ein Vertrauter von ihm auf“",
+      "teaser": "Sebastian Deisler hatte seine Karriere im Januar 2007 wegen Depressionen beendet. Jetzt erzählt Uli Hoeneß, dass er über 15 Jahre später mit dem Ex-Profi des FC Bayern essen gehen wollte. Doch das Treffen kam nicht zustande.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b37c7a90547fc4e3fd4c3a6/e7378f8180f8f2cc2076280dbfdeaa6f-master/ci23x11-w200/gettyimages-73010172-jpg",
+      "image_title": "Uli Hoeneß (l.) im Jahr 2007 auf der Pressekonferenz, auf der Sebastian Deisler (r.) sein Karriereende bekanntgab",
+      "topic": "Bayern-Patron",
+      "author": "David Verhoff"
+    },
+    {
+      "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
+      "teaser": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
       "url": "https://www.welt.de/sport/wintersport/",
-      "image_url": "https://images.welt.de/6b37a351a11b8fcd318516e2/58b03c97a22f929f2d30c1179c97e931-master/ci23x11-w200/566667989-jpg",
-      "image_title": "Andreas Wellinger, hier bei der Tournee vor zwei Jahren in Garmisch-Partenkirchen",
-      "topic": "Vierschanzentournee"
-    },
-    {
-      "title": "Ehefrau schildert den Bootsunfall – „Ich konnte meinen Sohn nicht retten, ich habe versagt“",
-      "teaser": "Nach dem Bootsunfall in Brasilien, bei dem der Torwart des FC Santos ums Leben kam, wird nun das ganze Ausmaß der Tragödie bekannt. Die Ehefrau von Diógenes Vinícius da Silva schildert die Momente auf dem Wasser.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b379215a11b8fcd3185155c/02e30763d2152ff346ac7f4f6b559d5b-master/ci23x11-w200/2026-12-30t162743z-1809449557-rc2gipapqzm7-rtrmadp-3-soccer-brazil-san-goalkeeper-jpg",
-      "image_title": "„Die meisten waren Nichtschwimmer“: Feuerwehrleute fanden den Leichnam von Diógenes Vinícius da Silva",
-      "topic": "Verunglückter Torwart"
-    },
-    {
-      "title": "Zehn Länderspiele und zwei Ziele – wie Jürgen Klopp das Jahr 2027 angeht",
-      "teaser": "Jürgen Klopp hat es geschafft, die Stimmung um die Fußball-Nationalmannschaft zu drehen. 2027 will er den Weg erfolgreich fortsetzen. Es warten emotionale Spiele in Dortmund und Liverpool.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b3776f25a25007e0a373952/473c5aa243fac17d350e7932999a0059-master/ci23x11-w200/dpa-com-270101-935-1841655-jpg",
-      "image_title": "ARCHIV - 16.11.2026, Berlin: Fußball, Männer, Nations League A, Deutschland - Niederlande, Gruppenphase, Gruppe 2, Spieltag 6, Olympiastadion Berlin, Bundestrainer Jürgen Klopp (Deutschland) verfolgt das Spielgeschehen. (zu dpa: ««Bock» auf mehr: Darum geht's im ersten ganzen Klopp-Jahr») Foto: Jan Woitas/dpa +++ dpa-Bildfunk +++",
-      "topic": "Nationalmannschaft"
-    },
-    {
-      "title": "WM-Viertelfinalist wehrt sich gegen Betrugsvorwürfe",
-      "teaser": "Alan Soutar hatte nach seinem Drittrundensieg bei der Darts-WM offen über Psychotricks auf der Bühne gesprochen. Anschließend wurde er wegen seines Verhaltens angegriffen. Vor seinem Viertelfinale erklärt er sich.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b3778805a25007e0a373987/841ae45f2390d1e2862de6fb14331589-master/ci23x11-w200/dpa-com-261230-911-011755-jpg",
-      "image_title": "In der Kritik: Alan Soutar verteidigt sich",
-      "topic": "Darts",
-      "author": "René Walther"
+      "image_url": "https://images.welt.de/6b37a351a11b8fcd318516e2/e287cf05f660be55be663bae3d802aef-master/ci23x11-w200/2027-01-01t143908z-1312748087-up1en1114p6zf-rtrmadp-3-ski-jumping-4hill-jpg",
+      "image_title": "Andreas Wellinger fliegt an den Punktrichtern vorbei",
+      "topic": "Vierschanzentournee",
+      "author": "Melanie Haack"
     },
     {
       "title": "Klarer Sieg für Draisaitl und die Oilers gegen Sturms Boston Bruins",
@@ -290,6 +291,49 @@
       "author": "Matthias Marburg"
     },
     {
+      "title": "Anderson trinkt aus der Flasche seines Gegners, wenig später fliegt er aus der WM",
+      "teaser": "Gary Anderson rauschte bislang durch die Darts-WM. Im Viertelfinale gegen Ross Smith ist aber Endstation. Dem Schotten passiert im Spiel eine kuriose Verwechslung.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b37832da11b8fcd3185141e/4843574ddac89850139e487dfaddd3de-master/ci23x11-w200/gyi-2312502616-jpg",
+      "image_title": "LONDON, ENGLAND - JANUARY 01: Ross Smith interacts with Gary Anderson after his victory in the Quarter-Finals during day eighteen of the Paddy Power World Darts Championship at Alexandra Palace on January 01, 2027 in London, England. (Photo by Warren Little/Getty Images)",
+      "topic": "Viertelfinale",
+      "author": "René Walther"
+    },
+    {
+      "title": "Darts-Stars bald bei zwei Weltmeisterschaften am Start?",
+      "teaser": "Geht es nach dem Darts-Weltverband, können Luke Littler und Co. bald bei einer zweiten WM antreten. Die WDF machte den Weg für die Änderung frei. Nun muss die PDC darüber entscheiden.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b37a8a6a11b8fcd31851758/056f13550ef3172612281c8b4caa0419-master/ci23x11-w200/dpa-com-261229-911-021847-jpg",
+      "image_title": "Würde er auch wieder bei der WDF antreten?: Luke Littler war das zuletzt verboten",
+      "topic": "PDC und WDF",
+      "author": "René Walther"
+    },
+    {
+      "title": "Ehefrau schildert den Bootsunfall – „Ich konnte meinen Sohn nicht retten, ich habe versagt“",
+      "teaser": "Nach dem Bootsunfall in Brasilien, bei dem der Torwart des FC Santos ums Leben kam, wird nun das ganze Ausmaß der Tragödie bekannt. Die Ehefrau von Diógenes Vinícius da Silva schildert die Momente auf dem Wasser.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b379215a11b8fcd3185155c/02e30763d2152ff346ac7f4f6b559d5b-master/ci23x11-w200/2026-12-30t162743z-1809449557-rc2gipapqzm7-rtrmadp-3-soccer-brazil-san-goalkeeper-jpg",
+      "image_title": "„Die meisten waren Nichtschwimmer“: Feuerwehrleute fanden den Leichnam von Diógenes Vinícius da Silva",
+      "topic": "Verunglückter Torwart"
+    },
+    {
+      "title": "Zehn Länderspiele und zwei Ziele – wie Jürgen Klopp das Jahr 2027 angeht",
+      "teaser": "Jürgen Klopp hat es geschafft, die Stimmung um die Fußball-Nationalmannschaft zu drehen. 2027 will er den Weg erfolgreich fortsetzen. Es warten emotionale Spiele in Dortmund und Liverpool.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b3776f25a25007e0a373952/473c5aa243fac17d350e7932999a0059-master/ci23x11-w200/dpa-com-270101-935-1841655-jpg",
+      "image_title": "ARCHIV - 16.11.2026, Berlin: Fußball, Männer, Nations League A, Deutschland - Niederlande, Gruppenphase, Gruppe 2, Spieltag 6, Olympiastadion Berlin, Bundestrainer Jürgen Klopp (Deutschland) verfolgt das Spielgeschehen. (zu dpa: ««Bock» auf mehr: Darum geht's im ersten ganzen Klopp-Jahr») Foto: Jan Woitas/dpa +++ dpa-Bildfunk +++",
+      "topic": "Nationalmannschaft"
+    },
+    {
+      "title": "WM-Viertelfinalist wehrt sich gegen Betrugsvorwürfe",
+      "teaser": "Alan Soutar hatte nach seinem Drittrundensieg bei der Darts-WM offen über Psychotricks auf der Bühne gesprochen. Anschließend wurde er wegen seines Verhaltens angegriffen. Vor seinem Viertelfinale erklärt er sich.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b3778805a25007e0a373987/841ae45f2390d1e2862de6fb14331589-master/ci23x11-w200/dpa-com-261230-911-011755-jpg",
+      "image_title": "In der Kritik: Alan Soutar verteidigt sich",
+      "topic": "Darts",
+      "author": "René Walther"
+    },
+    {
       "title": "Drama in ungewohnten Farben – Bengals sichern sich Playoff-Platz",
       "teaser": "Im NFL-Silvesterspiel verbannen die Cincinnati Bengals überraschend ihr traditionelles Orange aus dem Stadion. Nach dem Sieg in der Verlängerung wird in Schwarz-Weiß die Playoff-Teilnahme gefeiert.",
       "url": "https://www.welt.de/sport/",
@@ -452,50 +496,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Max Hopp & Niko Springer",
       "author": "Luca Wiecek"
-    },
-    {
-      "title": "Das Märchen der besten Frau endet – erst im vierten Satz kommt Greaves auf die Anzeigetafel",
-      "teaser": "Der beste Lauf einer Frau bei der Darts-WM endet im Achtelfinale. Beau Greaves läuft in einen Rob Cross, der lange eine Leistung wie von einer anderen Welt zeigt. Gleich zweimal gelingt ihm das höchste Finish im Darts.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b342022a11b8fcd3184e2ec/6082806db50084a3dfff41acda574c0b/ci23x11-w200/apdpa-fc60b55d8c444350b223822a32434d02-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Überragender Rob Cross",
-      "author": "René Walther"
-    },
-    {
-      "title": "„Besorgniserregend“ – Diese Niederlage besiegelt van Gerwens dramatischen Absturz",
-      "teaser": "Die Darts-WM erlebt die nächste Sensation. Michael van Gerwen scheitert an Außenseiter Ryan Joyce. Es ist der nächste Tiefschlag für den Superstar nach zwei turbulenten Jahren. In der Weltrangliste hat das Aus heftige Folgen.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b340cee5a25007e0a37081a/53b17073b6298327d74dad65f70ca723/ci23x11-w200/apdpa-3e5d55295f1e464c8c7bf70fa6b7682c-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Superstar raus",
-      "author": "Luca Wiecek"
-    },
-    {
-      "title": "Im Interview laufen dem enttäuschten Deutschen die Tränen herunter",
-      "teaser": "Max Hopp kann nicht ansatzweise an seine guten Leistungen bei der Darts-WM anknüpfen. In einem Krampfspiel scheitert er an Dave Chisnall – und zeigt sich danach sowohl emotional als auch entnervt von seinem Gegner.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b33d2e2a11b8fcd3184dd87/56f980e8ecf928dc0df6d6d6eb4698fa/ci23x11-w200/dpa-com-261229-99-691716-jpg",
-      "image_title": "Max Hopp (l.) tat sich schwer mit den Methoden von Dave Chisnall (r.)",
-      "topic": "WM-Aus für Max Hopp",
-      "author": "Luca Wiecek"
-    },
-    {
-      "title": "„Enttäuschend“ – So schwach waren die Deutschen zum Tournee-Start noch nie",
-      "teaser": "Bei der ersten Station der Vierschanzentournee in Oberstdorf siegt ein Topfavorit vor einem Wiedererstarkten. Den krisengebeutelten Deutschen gelingt der erhoffte Aufschwung nicht. Nur einer schafft es in die Top 20.",
-      "url": "https://www.welt.de/sport/wintersport/",
-      "image_url": "https://images.welt.de/6b33955b5a25007e0a36fc0a/2d242234c24621bf56b74f7cab6b30b0-master/ci23x11-w200/apdpa-a99557e16bec4510b682475f3df3c2d4-jpg",
-      "image_title": "Idyllisches Foto, zäher Kampf: Philipp Raimund beim Auftakt der Vierschanzentournee",
-      "topic": "Oberstdorf",
-      "author": "Melanie Haack"
-    },
-    {
-      "title": "Darts-Star Humphries zeigt Fans im Ally Pally den Mittelfinger",
-      "teaser": "Während Luke Humphries TV-Interviews gibt, wird er bei der Darts-WM von Zuschauern provoziert. Die belegen seinen Lieblingsfußballklub mit Schmähgesängen. Als die Kameras aus sind, zeigt Humphries eine Reaktion.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b33c94d5a25007e0a37026a/09e75b318852d519bb1617f4dcec05b8/ci23x11-w200/gyi-2312051644-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Nach Interview"
     },
     {
       "title": "Fitness-Killer Feiertage – Um in Form zu bleiben, braucht es nicht viel",
@@ -668,6 +668,31 @@
       "author": "46 Sek"
     },
     {
+      "title": "Das Märchen der besten Frau endet – erst im vierten Satz kommt Greaves auf die Anzeigetafel",
+      "url": "https://www.welt.de/sport/darts/article6b342022a11b8fcd3184e2ec/darts-wm-das-maerchen-der-besten-frau-endet-beau-greaves-verliert-zehn-legs-in-folge.html",
+      "topic": "Überragender Rob Cross"
+    },
+    {
+      "title": "„Besorgniserregend“ – Diese Niederlage besiegelt van Gerwens dramatischen Absturz",
+      "url": "https://www.welt.de/sport/darts/article6b340cee5a25007e0a37081a/darts-wm-diese-bittere-niederlage-besiegelt-michael-van-gerwens-dramatischen-absturz.html",
+      "topic": "Superstar raus"
+    },
+    {
+      "title": "Im Interview laufen dem enttäuschten Deutschen die Tränen herunter",
+      "url": "https://www.welt.de/sport/darts/article6b33d2e2a11b8fcd3184dd87/darts-wm-im-interview-laufen-dem-enttaeuschten-max-hopp-die-traenen-herunter.html",
+      "topic": "WM-Aus für Max Hopp"
+    },
+    {
+      "title": "„Enttäuschend“ – So schwach waren die Deutschen zum Tournee-Start noch nie",
+      "url": "https://www.welt.de/sport/wintersport/article6b33955b5a25007e0a36fc0a/vierschanzentournee-enttaeuschend-so-schwach-waren-die-deutschen-noch-nie.html",
+      "topic": "Oberstdorf"
+    },
+    {
+      "title": "Darts-Star Humphries zeigt Fans im Ally Pally den Mittelfinger",
+      "url": "https://www.welt.de/sport/darts/article6b33c94d5a25007e0a37026a/darts-luke-humphries-zeigt-fans-im-ally-pally-den-mittelfinger.html",
+      "topic": "Nach Interview"
+    },
+    {
       "title": "Mexikos WM-Held trauert um seine Ehefrau",
       "url": "https://www.welt.de/sport/fussball/article6b33b3d5a11b8fcd3184da67/fussball-mexikos-wm-held-quinones-trauert-um-ehefrau-ana-gabriela.html",
       "topic": "Julián Quiñones"
@@ -793,29 +818,9 @@
       "topic": "Beste Frau"
     },
     {
-      "title": "Neundarter-Wahnsinn – Schindler schreibt Darts-Geschichte",
-      "url": "https://www.welt.de/sport/darts/article6b3179d55a25007e0a36d895/darts-wm-neundarter-wahnsinn-martin-schindler-schreibt-geschichte-im-ally-pally.html",
-      "topic": "Sieg gegen Ratajski"
-    },
-    {
-      "title": "Radprofi von deutschem Team mit 2,8 Promille am Steuer erwischt",
-      "url": "https://www.welt.de/sport/article6b313d7f5a25007e0a36d3bd/radsport-profi-von-deutschem-red-bull-team-mit-2-8-promille-am-steuer-erwischt.html",
-      "topic": "Red Bull-Bora-hansgrohe"
-    },
-    {
-      "title": "Norwegische Sensation – Lagerarbeiter nimmt den Aufsteiger der Saison aus dem Turnier",
-      "url": "https://www.welt.de/sport/darts/article6b312cbb4747caf5619c2549/darts-wm-norwegische-sensation-lagerarbeiter-nimmt-kevin-doets-aus-dem-turnier.html",
-      "topic": "Cor Dekker"
-    },
-    {
-      "title": "„Würde es exakt wieder so tun“ – Rad-Star verteidigt seine Doping-Vergangenheit",
-      "url": "https://www.welt.de/sport/article6b30ca83dac3044da8987889/radsport-wuerde-es-exakt-wieder-so-tun-michael-boogerd-verteidigt-doping-vergangenheit.html",
-      "topic": "Michael Boogerd"
-    },
-    {
-      "title": "Trauer um russische Trainerlegende",
-      "url": "https://www.welt.de/sport/wintersport/article6b31184c5a25007e0a36d12f/eiskunstlauf-trauer-um-russische-trainerlegende-tatjana-tarassowa.html",
-      "topic": "Tatjana Tarassowa (†)"
+      "title": "«Tut gut»: Wellingers kleiner Jubel im großen Wind-Chaos",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b37d0f2276c1fdc4cfb01d0/tut-gut-wellingers-kleiner-jubel-im-grossen-wind-chaos.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Starke Winde angekündigt: Neujahrsspringen beginnt früher",
@@ -963,11 +968,6 @@
       "topic": "Newsticker"
     },
     {
-      "title": "Alle Deutschen qualifiziert - Lindvik gewinnt Tournee-Quali",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b32a262c4219ced89dc84ea/alle-deutschen-qualifiziert-lindvik-gewinnt-tournee-quali.html",
-      "topic": "Newsticker"
-    },
-    {
       "title": "Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister",
       "teaser": "Ex-Weltmeister Thomas Häßler rettet nach dem Tod des Vorbesitzers seine Stammkneipe in Berlin. Die Eröffnung war emotional. Der 60-Jährige will gelegentlich selbst am Zapfhahn stehen.",
       "url": "https://www.welt.de/sport/fussball/",
@@ -993,6 +993,15 @@
       "topic": "Fraktionschef Pellmann"
     },
     {
+      "title": "Norwegische Sensation – Lagerarbeiter nimmt den Aufsteiger der Saison aus dem Turnier",
+      "teaser": "Die Darts-WM kommt mit einem Knall aus der Weihnachtspause. Geheimfavorit Kevin Doets scheitert am norwegischen Außenseiter Cor Dekker. Der liefert schon vor dem Spiel die entscheidende Prophezeiung.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b312cbb4747caf5619c2549/d526822a78e528147af5d7e115d06acb/ci23x11-w200/apdpa-72431323c71d47faaa1a2f8dca051cce-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Cor Dekker",
+      "author": "Luca Wiecek"
+    },
+    {
       "title": "Ronaldos trauriges Karriereende in der Wüste",
       "teaser": "Nach dem unwürdigen Aus in Portugals Nationalelf bleibt Cristiano Ronaldo nur noch die 1000-Tore-Marke. Doch der Hype um ihn und den saudischen Fußball ist vorbei. Es droht ein trauriges Karriereende.",
       "url": "https://www.welt.de/sport/fussball/",
@@ -1002,21 +1011,13 @@
       "author": "Lukas Dombrowski"
     },
     {
-      "title": "Kampf gegen Blutkrebs – Gute Nachrichten für Werder-Profi Dinkci und seine erkrankte Freundin",
-      "teaser": "Im Frühjahr macht Werder-Profi Eren Dinkci die Leukämie-Erkrankung seiner Freundin öffentlich. In der Folge gibt es Registrierungsaktionen für eine Stammzellenspende in Bremen, Freiburg und Heidenheim – mit Erfolg.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b30dde074e1f287882e8e17/461826f04d7ad3c3618418c1f0f51a82-master/ci23x11-w200/dpa-com-62006272-1-jpg",
-      "image_title": "Eren Dinkci (r.) mit Amelie Kaiser. Sie machte bei der Registrierungsaktion in Heidenheim mit – und hat nun Stammzellen gespendet",
-      "topic": "Spender gefunden"
-    },
-    {
-      "title": "Das neue Leben von Edin Terzic",
-      "teaser": "Seit Juli ist Edin Terzic Trainer bei Athletic Bilbao. Der frühere BVB-Coach preist ein ungewöhnlich starkes Wir-Gefühl – und berichtet von prägenden Begegnungen mit Hansi Flick, Jupp Heynckes und Jürgen Klopp. Ein Ortstermin.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b28f411d2f7b28c0d09f345/ec050d25f34ddd16dd7000ffaf182158-master/ci23x11-w200/witters-terzic-111126-08-1-jpg",
-      "image_title": "Trainer Edin Terzic am Trainingsplatz Lezama von Athletic Bilbao",
-      "topic": "Athletic Bilbao",
-      "author": "Maximilian Wessing"
+      "title": "Neundarter-Wahnsinn – Schindler schreibt Darts-Geschichte",
+      "teaser": "Martin Schindler bringt den Ally Pally zum Beben. Als erstem Deutschen gelingt ihm bei der Darts-WM das perfekte Leg. Er wählt für den historischen Moment einen unfassbar wichtigen Zeitpunkt.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b3179d55a25007e0a36d895/b9e06c23ddada6351d233c0fcbcec5f4/ci23x11-w200/gyi-2311923974-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Sieg gegen Ratajski",
+      "author": "Luca Wiecek"
     }
   ]
 }

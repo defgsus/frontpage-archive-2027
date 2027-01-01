@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:53+00:00",
+  "timestamp": "2027-01-01T22:29:18+00:00",
   "url": "https://www.fr.de/wissen/",
   "response": {
     "status": 200
@@ -92,9 +92,15 @@
   ],
   "articles": [
     {
+      "title": "Im Mutterleib ist es nicht völlig dunkel – Sonnenlicht kann ihn so hell machen wie eine Mondnacht",
+      "url": "https://www.fr.de/wissen/im-mutterleib-ist-es-nicht-voellig-dunkel-sonnenlicht-kann-ihn-so-hell-machen-wie-eine-mondnacht-zr-94659310.html",
+      "image_url": "https://www.fr.de/asset/schwangerer-bauch-im-sonnenlicht-r9gua41j56593jgdnqv9m67.webp",
+      "image_title": "Schwangerer Bauch im Sonnenlicht"
+    },
+    {
       "title": "Einsame Menschen erleben die Welt womöglich anders – beim Filmschauen finden Forscher Hinweise",
       "url": "https://www.fr.de/wissen/einsame-menschen-erleben-die-welt-womoeglich-anders-beim-filmschauen-finden-forscher-hinweise-zr-94660363.html",
-      "image_url": "https://www.fr.de/asset/junnge-frau-sitzt-am-fenster-neie8mb2x40jy3flnwhf7qu.webp",
+      "image_url": "https://www.fr.de/asset/junnge-frau-sitzt-am-fenster-2tll38d7hvyw8vs64h7hqjk.webp",
       "image_title": "Junnge Frau sitzt am Fenster"
     },
     {
@@ -111,8 +117,9 @@
     },
     {
       "title": "Radfahren verlernt man nie? Münchner Forscher bringen das Gehirn in wenigen Minuten aus dem Takt",
+      "teaser": "Zwei Zahnräder genügen, um eine seit Jahren eingeübte Fähigkeit zu stören. Das Experiment liefert Erkenntnisse darüber, wie das Gehirn alte und neue Bewegungsmuster verarbeitet.",
       "url": "https://www.fr.de/wissen/radfahren-verlernt-man-nie-muenchner-forscher-bringen-das-gehirn-in-wenigen-minuten-aus-dem-takt-zr-94661060.html",
-      "image_url": "https://www.fr.de/asset/das-fahrrad-mit-umgekehrter-lenkung-14pso4rn74bvywdi18bwa20.webp",
+      "image_url": "https://www.fr.de/asset/das-fahrrad-mit-umgekehrter-lenkung-ag1gvbeiyrtpjnui7tww8bt.webp",
       "image_title": "Das Fahrrad mit umgekehrter Lenkung"
     },
     {
@@ -193,15 +200,14 @@
       "image_title": "Den Blick zu den Sternen gerichtet: Das Jahr 2027 hält spektakuläre Himmelsereignisse bereit."
     },
     {
+      "title": "Längeres Leben dank Semaglutid? Diese neue Mäusestudie sorgt für Aufsehen unter Forschern weltweit",
+      "url": "https://www.fr.de/wissen/glp-medikamente-und-altern-bremsen-ozempic-co-die-uhr-zr-94657818.html"
+    },
+    {
       "title": "Wie Tauben einander vor Gefahr warnen",
-      "teaser": "Tauben warnen sich mit bloßen Blicken, direkt vor unseren Augen. Wie gelang den Forschern der Nachweis? Ein Experiment mit 32 Kameras gibt Antworten.",
       "url": "https://www.fr.de/wissen/tauben-bemerken-wenn-artgenossen-eine-gefahr-entdecken-zr-94660126.html",
       "image_url": "https://www.fr.de/asset/aufmerksame-taube-p5btwsprvyi1yx8v6xz0dmm.webp",
       "image_title": "Aufmerksame Taube"
-    },
-    {
-      "title": "Längeres Leben dank Semaglutid? Diese neue Mäusestudie sorgt für Aufsehen unter Forschern weltweit",
-      "url": "https://www.fr.de/wissen/glp-medikamente-und-altern-bremsen-ozempic-co-die-uhr-zr-94657818.html"
     },
     {
       "title": "Menschen sind „Schwachköpfe“: Wirbel um Aussagen von Meta-KI-Chef",
@@ -244,12 +250,6 @@
       "url": "https://www.fr.de/wissen/jahre-vor-dem-herzinfarkt-neue-ki-deckt-verborgene-entzuendungen-im-routine-ct-auf-94658948.html",
       "image_url": "https://www.fr.de/asset/medizintechniker-mit-einem-patienten-am-ct-scanner-lfchk75dn3o4futxcxgx8cu.webp",
       "image_title": "Medizintechniker mit einem Patienten am CT-Scanner."
-    },
-    {
-      "title": "Eine fast blinde 80-Jährige bekommt einen Solar-Chip ins Auge – erstmals nach europäischer Zulassung",
-      "url": "https://www.fr.de/wissen/eine-fast-blinde-80-jaehrige-bekommt-einen-solar-chip-ins-auge-erstmals-nach-europaeischer-zulassung-zr-94658044.html",
-      "image_url": "https://www.fr.de/asset/am-oktober-2026-testete-gisela-sudhop-80-erstmals-die-spezialbrille-die-bildinformationen-an-ihren-solar-chip-im-auge-uebertraegt-2tll38d7ubfw8vs6zs7xgjk.webp",
-      "image_title": "Am 8. Oktober 2026 testete Gisela Sudhop (80) erstmals die Spezialbrille, die Bildinformationen an ihren Solar-Chip im Auge überträgt"
     }
   ]
 }

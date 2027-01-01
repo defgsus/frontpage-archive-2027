@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:06+00:00",
+  "timestamp": "2027-01-01T22:29:29+00:00",
   "url": "https://web.de/magazine/sport/",
   "response": {
     "status": 200
@@ -38,22 +38,22 @@
   ],
   "articles": [
     {
-      "title": "Tennisstar Sabalenka heuert Federers Ex-Trainer an",
-      "url": "https://web.de/magazine/sport/tennis/french-open/tennisstar-sabalenka-heuert-federers-ex-trainer-43105238",
-      "topic": "Tennis",
-      "image_url": "https://i0.web.de/image/240/43105240,pd=1,f=responsive169-w950/aryna-sabalenka.jpg"
-    },
-    {
-      "title": "Starke Winde angekündigt: Neujahrsspringen beginnt früher",
-      "url": "https://web.de/magazine/sport/wintersport/starke-winde-angekuendigt-neujahrsspringen-beginnt-frueher-43105066",
+      "title": "Nachwuchs statt Routinier: Paschke muss Tournee verlassen",
+      "url": "https://web.de/magazine/sport/wintersport/nachwuchs-routinier-paschke-tournee-verlassen-43105728",
       "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/068/43105068,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
+      "image_url": "https://i0.web.de/image/730/43105730,pd=1,f=responsive169-w950/vierschanzentournee-oberstdorf.jpg"
     },
     {
-      "title": "Uns steht ein grandioses Sportjahr 2027 bevor",
-      "url": "https://web.de/magazine/sport/heim-turniere-samba-sommer-bringt-sportjahr-2027-43098902",
-      "topic": "Galerie Heim-Turniere und Samba-Sommer",
-      "image_url": "https://i0.web.de/image/978/43098978,pd=4,f=responsive169-w450/frauen-nationalteam.jpg"
+      "title": "Ex-Herthaner Davie Selke soll Unions Offensive ankurbeln",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/ex-herthaner-davie-selke-unions-offensive-ankurbeln-43105710",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/712/43105712,pd=1,f=responsive169-w450/stuermer-davie-selke-trikot-hertha-bsc.jpg"
+    },
+    {
+      "title": "Nach schwerem Trainingsunfall: Fußballprofi Arthur Sales tot",
+      "url": "https://web.de/magazine/sport/fussball/international/schwerem-trainingsunfall-fussballprofi-arthur-sales-tot-43105644",
+      "topic": "Mit 24 Jahren gestorben",
+      "image_url": "https://i0.web.de/image/660/43105660,pd=3,f=responsive169-w450.jpg"
     },
     {
       "title": "Santos-Torwart gestorben: Ehefrau schildert den Bootsunfall",
@@ -176,6 +176,18 @@
       "image_url": "https://i0.web.de/image/300/43082300,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "Chaotisches Neujahrsspringen abgebrochen",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/dsv-lichtblick-garmisch-chaotisches-neujahrsspringen-abgebrochen-43105528",
+      "topic": "DSV-Lichtblick in Garmisch",
+      "image_url": "https://i0.web.de/image/540/43105540,pd=5,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
+    },
+    {
+      "title": "Starke Winde angekündigt: Neujahrsspringen beginnt früher",
+      "url": "https://web.de/magazine/sport/wintersport/starke-winde-angekuendigt-neujahrsspringen-beginnt-frueher-43105066",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/068/43105068,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
+    },
+    {
       "title": "Fotofinish: Gimmler verpasst Podest zum Tour-Auftakt knapp",
       "url": "https://web.de/magazine/sport/wintersport/fotofinish-gimmler-verpasst-podest-tour-auftakt-knapp-43104942",
       "topic": "Wintersport",
@@ -194,16 +206,10 @@
       "image_url": "https://i0.web.de/image/450/43028450,pd=2,f=responsive169-w450/vierschanzentournee.jpg"
     },
     {
-      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
-      "url": "https://web.de/magazine/sport/wintersport/biathlon/biathlet-philipp-horn-eroeffnet-hotel-weltcup-ausgebucht-43101680",
-      "topic": "Abseits der Loipe",
-      "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-skispringer-garmisch-quali-deutlich-abgehaengt-43102810",
-      "topic": "Vierschanzentournee",
-      "image_url": "https://i0.web.de/image/814/43102814,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
+      "title": "Tennisstar Sabalenka heuert Federers Ex-Trainer an",
+      "url": "https://web.de/magazine/sport/tennis/french-open/tennisstar-sabalenka-heuert-federers-ex-trainer-43105238",
+      "topic": "Tennis",
+      "image_url": "https://i0.web.de/image/240/43105240,pd=1,f=responsive169-w450/aryna-sabalenka.jpg"
     },
     {
       "title": "Erfolgsjahr endet enttäuschend: Zverevs heikle 0:10-Bilanz",
@@ -234,12 +240,6 @@
       "url": "https://web.de/magazine/sport/tennis/djokovic-verteidigt-zverevs-platz-weltranglistenspitze-43095700",
       "topic": "Tennis",
       "image_url": "https://i0.web.de/image/702/43095702,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Zverev erspielt sich Halbfinal-Duell mit Djokovic",
-      "url": "https://web.de/magazine/sport/tennis/french-open/zverev-erspielt-halbfinal-duell-djokovic-43090678",
-      "topic": "Showevent in Riad",
-      "image_url": "https://i0.web.de/image/680/43090680,pd=3,f=responsive169-w450/tennis-atp-tour.jpg"
     },
     {
       "title": "Namensroulette um Ferrari-Teamchefposten - Deutscher dabei",

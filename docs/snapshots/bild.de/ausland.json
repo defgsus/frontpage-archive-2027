@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:12+00:00",
+  "timestamp": "2027-01-01T22:29:36+00:00",
   "url": "https://www.bild.de/news/ausland/news-ausland/home-15681774.bild.html",
   "response": {
     "status": 200
@@ -50,9 +50,21 @@
   ],
   "articles": [
     {
+      "title": "Mehrere Verletzte: Heftige Explosion in New York",
+      "url": "https://www.bild.de/news/ausland/auto-explodiert-acht-verletzte-in-new-york-6b3804c759102246564739e7",
+      "image_url": "https://images.bild.de/6b3804c759102246564739e7/520049c2f2fd3f30c6a4b8a803e97250,c1726170?w=656",
+      "image_title": "Heftige Explosion in New York! Mehrere Verletzte"
+    },
+    {
+      "title": "Ein Jahr nach dem Inferno von Crans-Montana: Ich schreibe meiner toten Tochter noch immer Nachrichten",
+      "url": "https://www.bild.de/news/ausland/crans-montana-nadia-schreibt-ihrer-tochter-immer-noch-nachrichten-6b2b98cc5a25007e0a368bf7",
+      "image_url": "https://images.bild.de/6b2b98cc5a25007e0a368bf8/a622883b81d40c43512f4f060a5bdb29,419b53cb?w=320",
+      "image_title": "Crans-Montana: Nadia schreibt ihrer Tochter immer noch Nachrichten"
+    },
+    {
       "title": "Gedenkfeier: Die unheilbaren Narben von Crans-Montana",
       "url": "https://www.bild.de/news/ausland/crans-montana-bewegende-gedenkfeier-ein-jahr-nach-der-feuer-katastrophe-mit-41-toten-6b37a034a11b8fcd31851691",
-      "image_url": "https://images.bild.de/6b37a034a11b8fcd31851692/303cf3a693f53cc9e1f476bd4b4811f9,47d02844?w=656",
+      "image_url": "https://images.bild.de/6b37a034a11b8fcd31851692/303cf3a693f53cc9e1f476bd4b4811f9,47d02844?w=320",
       "image_title": "Crans-Montana: Bewegende Gedenkfeier ein Jahr nach der Feuer-Katastrophe mit 41 Toten"
     },
     {
@@ -68,21 +80,23 @@
       "image_title": "Live-Ticker: „Silvester-Heckenschützen“ wollten Kampfzone"
     },
     {
-      "title": "Drei Anklagepunkte: Körperverletzung! Kiefer Sutherland droht Gefängnis",
+      "title": "Drei Anklagepunkte nach Streit mit Uber-Fahrer: Körperverletzung! Kiefer Sutherland droht Gefängnis",
       "url": "https://www.bild.de/unterhaltung/film-kino/drei-anklagepunkte-nach-streit-mit-uber-fahrer-kiefer-sutherland-droht-gefaengnis-6b3787e7276c1fdc4cfafb8b",
-      "image_url": "https://images.bild.de/6b3787e7276c1fdc4cfafb8b/0fc8b4b50e922aa56a7f20d4c127a25a,704ec73c?w=320",
-      "image_title": "Drei Anklagepunkte: Körperverletzung! Kiefer Sutherland droht Gefängnis"
+      "image_url": "https://images.bild.de/6b3787e7276c1fdc4cfafb8b/3cf2429f3fcdcbc3249f4b9a92ac7ccf,6498385b?w=656",
+      "image_title": "Drei Anklagepunkte nach Streit mit Uber-Fahrer: Körperverletzung! Kiefer Sutherland droht Gefängnis"
     },
     {
-      "title": "Böller, Bellen und Bibbern: Extra 1200 km Fahrt und doch war Hund Karlis Silvester der Horror",
+      "title": "Böller, Bellen und Bibbern: Hunde-Horror an Silvester trotz 1200 km Fahrt",
+      "teaser": "Ein Berliner Terrier fand trotz Feuerwerksverbot in den Niederlanden keine Ruhe.",
       "url": "https://www.bild.de/news/ausland/hund-karli-in-den-niederlanden-flucht-vor-boellern-scheitert-6b376bd05a25007e0a3738a1",
-      "image_url": "https://images.bild.de/6b376bd05a25007e0a3738a2/956546052fb68740fef3221aafd18af9,14dd44d9?w=320",
+      "image_url": "https://images.bild.de/6b376bd05a25007e0a3738a1/394074c2ae2c27acda66f0b79b7bf3f0-landscape,474acdb8?w=320",
       "image_title": "Hund Karli in den Niederlanden: Flucht vor Böllern scheitert"
     },
     {
       "title": "Brutale Attacke in der Schweiz: Brüder sollen Mann ins Gleis gestoßen haben",
+      "teaser": "Zeugen retteten einen Schwerverletzten am Bahnhof Oberglatt vor einem einfahrenden Zug.",
       "url": "https://www.bild.de/news/ausland/bahnhof-oberglatt-zeugen-retten-verletzten-vor-einfahrendem-zug-6b3747e45a25007e0a373614",
-      "image_url": "https://images.bild.de/6b3747e45a25007e0a373614/8c77391dd8fe1ee2286fce0489e8c09c,324b8c7d?w=656",
+      "image_url": "https://images.bild.de/6b3747e45a25007e0a373614/1ab46c01c560bd98f95a502297e1f6e1-landscape,ec043337?w=320",
       "image_title": "Bahnhof Oberglatt: Zeugen retten Verletzten vor einfahrendem Zug"
     },
     {
@@ -203,20 +217,6 @@
       "url": "https://www.bild.de/news/ausland/lotto-rekordgewinn-glueckspilz-meldet-sich-seit-monaten-nicht-6b323f16d4ca574e749cc0e0",
       "image_url": "https://images.bild.de/6b323f16d4ca574e749cc0e0/ca8b8e1086102ca67eb58217ec66939e,e1ba6575?w=320",
       "image_title": "Lotto-Rekordgewinn: Glückspilz meldet sich seit Monaten nicht"
-    },
-    {
-      "title": "Rätselhafte Flecken: Schwitzen Touristen die Sixtinische Kapelle kaputt?",
-      "teaser": "Ein Tourguide entdeckte alarmierende weiße Flecken auf jahrhundertealten Fresken.",
-      "url": "https://www.bild.de/news/ausland/raetselhafte-flecken-schwitzen-touristen-die-sixtinische-kapelle-kaputt-6b327e3ba11b8fcd3184c454",
-      "image_url": "https://images.bild.de/6b327e3ba11b8fcd3184c454/5b1ec4c480956982d4783849d9b48dd8,acb81d4f?w=320",
-      "image_title": "Rätselhafte Flecken: Schwitzen Touristen die Sixtinische Kapelle kaputt?"
-    },
-    {
-      "title": "Sie laufen direkt am Verbotsschild vorbei: Dutzende Touristen ignorieren Lawinengefahr",
-      "teaser": "Lebensgefahr? Offenbar egal! Die Urlauber wandern einfach an dem riesigen Warnschild vorbei.",
-      "url": "https://www.bild.de/news/ausland/alpen-irrsinn-touristen-ignorieren-lawinengefahr-und-verbotsschild-6b3241bcc4219ced89dc7948",
-      "image_url": "https://images.bild.de/6b3241bcc4219ced89dc7948/c6e807e2f02251f4968a3791eb3ce5e4,30ea10b6?w=320",
-      "image_title": "Alpen-Irrsinn: Touristen ignorieren Lawinengefahr und Verbotsschild"
     },
     {
       "title": "Helfer auf Autobahn überfahren: Tödlicher Unfall am Silvesterabend",

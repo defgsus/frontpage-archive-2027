@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:07+00:00",
+  "timestamp": "2027-01-01T22:29:33+00:00",
   "url": "https://www.t-online.de/mobilitaet/",
   "response": {
     "status": 200
@@ -218,6 +218,12 @@
       "image_title": "Tanken"
     },
     {
+      "title": "Wann zahlt die Versicherung für Böllerschäden am Auto?",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_82971630/nach-silvester-boellerschaeden-am-auto-wann-zahlt-die-versicherung-.html",
+      "image_url": "https://images.t-online.de/2021/05/82971674v3/150x99:1620x1080/fit-in/1620x0/boeller-im-auspuff-uebermuetige-silvesterfans-koennen-autofahrern-den-jahreswechsel-gehoerig-vermiesen.jpg",
+      "image_title": "Böller im Auspuff: Übermütige Silvesterfans können Autofahrern den Jahreswechsel gehörig vermiesen."
+    },
+    {
       "title": "Wer haftet, wenn das Auto brennt?",
       "url": "https://www.t-online.de/mobilitaet/autos/id_84997430/silvester-feuerwerk-zahlt-die-versicherung-wenn-das-auto-brennt-.html",
       "image_url": "https://images.t-online.de/2021/05/84997432v2/50x0:540x360/fit-in/540x0/silvester-in-der-innenstadt-funkenflug-und-boellerreste-koennen-spuren-hinterlassen-am-sichersten-steht-das-fahrzeug-in-der-silvesternacht-deshalb-in-einer-garage-oder-unter-baeumen.jpg",
@@ -228,12 +234,6 @@
       "url": "https://www.t-online.de/mobilitaet/autos/id_100179542/allrad-front-oder-heck-welcher-antrieb-passt-zu-wem-.html",
       "image_url": "https://images.t-online.de/2021/09/79764404v4/178x198:1620x1080/fit-in/1620x0/nissan-x-trail-neuer-motor-kommt-mit-allrad-und-automatik.jpg",
       "image_title": "Nissan X-Trail: Neuer Motor kommt mit Allrad und Automatik."
-    },
-    {
-      "title": "Garage: Was Sie im Winter unbedingt tun sollten",
-      "url": "https://www.t-online.de/mobilitaet/autos/id_100084082/garage-was-sie-nach-schneefall-dringend-tun-sollten-teure-schaeden-drohen.html",
-      "image_url": "https://images.t-online.de/2021/11/91088862v2/568x529:672x448/fit-in/672x0/hier-steht-das-auto-sicher-wenn-es-aber-dennoch-zu-einem-schadenfall-kommt-sollten-ihre-angaben-der-versicherung-gegenueber-stimmen.jpg",
-      "image_title": "Hier steht das Auto sicher: Wenn es aber dennoch zu einem Schadenfall kommt, sollten Ihre Angaben der Versicherung gegenüber stimmen."
     },
     {
       "title": "E10-Mythen aufgedeckt: Verträgt mein Auto den Biosprit?",
@@ -308,12 +308,6 @@
       "image_title": "imago images 160767102"
     },
     {
-      "title": "Warum Sie noch heute Ihre TÜV-Plakette prüfen sollten",
-      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84927326/tuev-hat-ihre-plakette-diese-farbe-drohen-punkte-und-bussgelder.html",
-      "image_url": "https://images.t-online.de/2025/04/yoRRQAoIYKIX/0x0:4000x2667/fit-in/1920x0/image.jpg",
-      "image_title": "imago images 0814053012"
-    },
-    {
       "title": "Nach Fristende: Wer die Kfz-Versicherung noch kündigen darf",
       "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_82802852/kfz-versicherung-sonderkuendigungsrecht-wer-im-dezember-kuendigen-darf.html",
       "image_url": "https://images.t-online.de/2021/11/82803292v3/150x121:1620x1080/fit-in/1620x0/wechseln-und-geld-sparen-auch-nach-dem-stichtag-30-november-koennen-sie-haeufig-einen-neuen-versicherer-waehlen.jpg",
@@ -324,6 +318,12 @@
       "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84218846/vorsicht-diese-saftige-strafe-droht-mittelspur-nervern.html",
       "image_url": "https://images.t-online.de/2024/06/GYDnmXIJyvOE/0x242:2112x1408/fit-in/1920x0/verkehr-auf-der-autobahn-eine-panne-auf-dem-linken-fahrstreifen-ist-fuer-alle-verkehrsteilnehmer-besonders-gefaehrlich.jpg",
       "image_title": "Verkehr auf der Autobahn: Eine Panne auf dem linken Fahrstreifen ist für alle Verkehrsteilnehmer besonders gefährlich."
+    },
+    {
+      "title": "Diese Verkehrsregel haben Sie vielleicht falsch gelernt",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84811818/stvo-diese-verkehrsregel-haben-sie-sicher-falsch-gelernt.html",
+      "image_url": "https://images.t-online.de/2025/01/CVrFA4Zf4YyT/0x0:4000x2667/fit-in/1920x0/links-abbiegen-vor-oder-hinter-dem-entgegenkommenden-linksabbieger.jpg",
+      "image_title": "Links abbiegen: vor oder hinter dem entgegenkommenden Linksabbieger?"
     },
     {
       "title": "Nebellicht kann Bußgelder nach sich ziehen",

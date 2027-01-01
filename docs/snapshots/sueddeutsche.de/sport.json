@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:03+00:00",
+  "timestamp": "2027-01-01T22:29:29+00:00",
   "url": "https://www.sueddeutsche.de/sport",
   "response": {
     "status": 200
@@ -38,16 +38,22 @@
   ],
   "articles": [
     {
-      "title": "LiveVierschanzentournee live:Wer gewinnt das Neujahrsspringen? Das Wetter verzögert das Finale",
-      "teaser": "Es ist windig in Garmisch, daher wird es beim zweiten Springen der Tournee schwierig mit einem geordneten Wettkampf. Kann der zweite Durchgang überhaupt stattfinden?",
-      "url": "https://www.sueddeutsche.de/sport-liveticker/wintersport/skispringen/co841/vierschanzentournee/ma12106987/liveticker/",
-      "image_url": "https://www.sueddeutsche.de/2027/01/01/2f7c3bd2-9c5d-438c-8e9d-bd5ec64438bd.jpg?rect=0,42,4000,2250&width=1000&fm=jpeg&q=60"
+      "title": "Vierschanzentournee in Garmisch:Deschwanden gewinnt stürmisches Neujahrsspringen",
+      "teaser": "Wegen orkanartiger Böen fällt der finale Durchgang beim zweiten Tournee-Springen aus. Marius Lindvik ist beim Tagessieg eines Schweizers der eigentliche Gewinner – aus deutscher Sicht gibt es positive Zeichen.",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-garmisch-wind-wellinger-deschwanden-li.3603765",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/fa74f549-2889-4314-9cec-4b7d3afdeb52.jpg?rect=0,214,3840,2160&width=1000&fm=jpeg&q=60"
     },
     {
       "title": "Anna-Fay Scharfenberg:Sie schenkt den deutschen Skispringern neue Hoffnung",
       "teaser": "In der Krise der DSV-Athleten gelingt Anna-Fay Scharfenberg bei der Vierschanzentournee ein verblüffend weiter Sprung auf den dritten Platz. Über eine 20-Jährige, die längst auch die Schattenseiten des Lebens kennengelernt hat.",
       "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
       "image_url": "https://www.sueddeutsche.de/2026/12/31/12b8431a-e7c8-407b-99fd-d0beb99a2978.jpg?rect=0,0,2911,1637&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "Trauer in Südafrika:Fußballprofi stirbt nach Trainingsunfall",
+      "teaser": "Der brasilianische Stürmer Arthur Sales war 24 Jahre alt und spielte bei Mamelodi Sundowns, dem südafrikanischen Rekordmeister. Am 19. Dezember zog er sich eine Kopfverletzung zu, von der er sich nicht mehr erholte.",
+      "url": "https://www.sueddeutsche.de/sport/arthur-sales-mamelodi-sundowns-trainingsunfall-suedafrika-fussball-li.3603790",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/f01bcf78-cd81-4f6e-ada6-590eaaf70021.jpg?rect=0,102,1920,1080&width=630&fm=jpeg&q=60"
     },
     {
       "title": "FC Bayern:Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
@@ -201,36 +207,42 @@
       "image_url": "https://www.sueddeutsche.de/2024/12/27/95df91da-63cb-4e89-bd49-4124f03c3e5d.jpeg?rect=0,159,3000,1687&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "2. Fußball-Bundesliga:Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou",
-      "url": "https://www.sueddeutsche.de/sport/2-fussball-bundesliga-karlsruher-sc-testet-ex-hoffenheimer-ihlas-bebou-dpa.urn-newsml-dpa-com-20090101-270101-930-228531"
+      "title": "WM in London:Darts-Halbfinale der Lukes: Littler gegen Humphries",
+      "url": "https://www.sueddeutsche.de/sport/wm-in-london-darts-halbfinale-der-lukes-littler-gegen-humphries-dpa.urn-newsml-dpa-com-20090101-270101-930-228710"
     },
     {
-      "title": "Früher Bundesliga-Spieler:Arp kritisiert Umgang mit Fußballprofis und warnt vor Folgen",
-      "url": "https://www.sueddeutsche.de/sport/frueher-bundesliga-spieler-arp-kritisiert-umgang-mit-fussballprofis-und-warnt-vor-folgen-dpa.urn-newsml-dpa-com-20090101-270101-930-228548"
+      "title": "Trauer in Südafrika:Fußballprofi stirbt nach Trainingsunfall",
+      "url": "https://www.sueddeutsche.de/sport/arthur-sales-mamelodi-sundowns-trainingsunfall-suedafrika-fussball-li.3603790"
     },
     {
-      "title": "SZ PlusSchach-Historie:„Kasparow war unglaublich“",
-      "url": "https://www.sueddeutsche.de/sport/schach-legenden-buch-kasparow-carlsen-sindarov-li.3590042"
+      "title": "Skispringen:Nachwuchs statt Routinier: Paschke muss Tournee verlassen",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-nachwuchs-statt-routinier-paschke-muss-tournee-verlassen-dpa.urn-newsml-dpa-com-20090101-270101-930-229131"
     },
     {
-      "title": "Victoria Carl bei der Tour de Ski:Sie versucht, dem Doping-Schatten zu entkommen",
-      "url": "https://www.sueddeutsche.de/sport/victoria-carl-skilanglauf-tour-de-ski-li.3603617"
+      "title": "Fußball-Bundesliga:Ex-Herthaner Davie Selke soll Unions Offensive ankurbeln",
+      "url": "https://www.sueddeutsche.de/sport/fussball-bundesliga-ex-herthaner-davie-selke-soll-unions-offensive-ankurbeln-dpa.urn-newsml-dpa-com-20090101-270101-930-229106"
     },
     {
-      "title": "Anna-Fay Scharfenberg:Sie schenkt den deutschen Skispringern neue Hoffnung",
-      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401"
+      "title": "Sehr frischer Jahresstart:„So“ kalt - Stimmungsvolles Neujahrsschwimmen in Hürth",
+      "url": "https://www.sueddeutsche.de/sport/sehr-frischer-jahresstart-so-kalt-stimmungsvolles-neujahrsschwimmen-in-huerth-dpa.urn-newsml-dpa-com-20090101-270101-930-229095"
     },
     {
-      "title": "Soziales Eishockey-Projekt:Eine deutsch-kanadische Luftbrücke für Helme, Schläger und Trikots",
-      "url": "https://www.sueddeutsche.de/sport/eishockey-kanada-idigene-jugendliche-projekt-li.3590456"
+      "title": "Vierschanzentournee in Garmisch:Deschwanden gewinnt stürmisches Neujahrsspringen",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-garmisch-wind-wellinger-deschwanden-li.3603765"
     },
     {
-      "title": "Neuer Impuls:Tennisstar Sabalenka heuert Federers Ex-Trainer an",
-      "url": "https://www.sueddeutsche.de/sport/neuer-impuls-tennisstar-sabalenka-heuert-federers-ex-trainer-an-dpa.urn-newsml-dpa-com-20090101-270101-930-228156"
+      "title": "Trauer in Südafrika:Nach Trainingsunfall mit Kopfverletzung: Fußballprofi tot",
+      "url": "https://www.sueddeutsche.de/sport/trauer-in-suedafrika-nach-trainingsunfall-mit-kopfverletzung-fussballprofi-tot-dpa.urn-newsml-dpa-com-20090101-270101-930-228950"
     },
     {
-      "title": "Nationalspielerin:Wie Basketball-Star Fiebich ihre Planänderung begründet",
-      "url": "https://www.sueddeutsche.de/sport/nationalspielerin-wie-basketball-star-fiebich-ihre-planaenderung-begruendet-dpa.urn-newsml-dpa-com-20090101-270101-930-227501"
+      "title": "Vierschanzentournee in Garmisch:Deschwanden gewinnt das Neujahrsspringen",
+      "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-neujahrsspringen-deschwanden-li.3603769"
+    },
+    {
+      "title": "Vierschanzentournee in Garmisch:Deschwanden gewinnt das Neujahrsspringen",
+      "teaser": "Zunehmender Wind während des Wettkampfs verkompliziert den Ablauf des zweiten Tournee-Springens. Der zweite Durchgang fällt aus – ein Schweizer profitiert von seinem starken ersten Sprung.",
+      "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-neujahrsspringen-deschwanden-li.3603769",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/a370ca50-e342-4775-84d6-b21ceafa368e.jpg?rect=427,109,3209,2407&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Schach-Historie:„Kasparow war unglaublich“",
@@ -525,12 +537,6 @@
       "teaser": "Die Skirennfahrerin wird für ihre Silbermedaillen bei Winterolympia geehrt, der Tennisprofi für zwei Grand-Slam-Titel und die Führung in der Weltrangliste. Auch ein Team wird ausgezeichnet.",
       "url": "https://www.sueddeutsche.de/sport/zverev-aicher-sporter-sportlerin-des-jahres-baden-baden-zdf-gala-olympia-hockey-li.3599329",
       "image_url": "https://www.sueddeutsche.de/2026/12/20/13ba274c-c998-4150-8955-e0310a92c822.jpg?rect=678,125,2017,1513&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Handball:Frankreich zu stark: Deutschland verliert das EM-Finale deutlich",
-      "teaser": "Die deutschen Handballerinnen erwischen im Endspiel der Handball-EM einen katastrophalen Start. Frankreich wird mit 28:18 souverän Europameister.",
-      "url": "https://www.sueddeutsche.de/sport/handball-em-2026-frauen-finale-deutschland-frankreich-li.3599256",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/258798e7-74f0-408e-a801-cf503a96e8b0.jpg?rect=269,5,3017,2263&width=240&fm=jpeg&q=60"
     }
   ]
 }

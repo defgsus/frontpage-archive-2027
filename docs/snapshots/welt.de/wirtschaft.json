@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:01+00:00",
+  "timestamp": "2027-01-01T22:29:25+00:00",
   "url": "https://www.welt.de/wirtschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "„Orkanartige Böen“ ziehen über Deutschland – Frau in Freiburg unter umgestürztem Baum eingeklemmt",
+      "teaser": "Der DWD warnt für Süddeutschland vor „schweren Sturmböen“ sowie „Unwetter durch orkanartige Böen“. Der Höhepunkt wird in der Nacht auf Samstag erwartet. Rund um Freiburg blockieren umgestürzte Bäume mehrere Straßen und Gleise. Es gibt erste Verletzte.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b37ef9b5a25007e0a374358/d6022bcd634b536a54cd6ece18208c5b-master/ci23x11-w200/dpa-com-270101-99-711404-jpg",
+      "image_title": "Menschen beobachten während des Sturms „Eric“ die Wellen, die gegen den Hafendeich in Granville im Nordwesten Frankreichs branden",
+      "topic": "Tief „Lotta“"
+    },
     {
       "title": "In Spanien leben, auf deutschem Niveau verdienen – der lange Weg zum Auswandererglück",
       "teaser": "Mit 950 Euro netto im Monat scheiterte Laura Prats Prats beim ersten Versuch, nach Spanien auszuwandern. Heute lebt sie wieder in Barcelona. Wie ihr ein Remote-Job die Rückkehr ermöglichte – und wie sie in die Gehaltsverhandlung ging.",
@@ -77,15 +85,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Karriere-Experte",
       "author": "Felix Seifert"
-    },
-    {
-      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
-      "teaser": "Deutschland verliert seine wirtschaftliche Stärke, während Kosten für Rente, Soziales und Verteidigung steigen. Der Ökonom Hans-Werner Sinn erklärt, warum die Deutschen auf Wohlstand verzichten müssen und welche unbequemen Wahrheiten die Politik verschweigt.",
-      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
-      "image_url": "https://images.welt.de/6b290c84cb4650fa248ac9c6/819dcb9c942385da63a7ee6dca665225-master/ci23x11-w200/641603710-jpg",
-      "image_title": "Hans-Werner Sinn",
-      "topic": "Ökonom Hans-Werner Sinn",
-      "author": "Michael Höfling"
     },
     {
       "title": "Ohne Sicherheit keine KI",
@@ -289,6 +288,11 @@
       "author": "Hendrikje Rudnick"
     },
     {
+      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
+      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
+      "topic": "Ökonom Hans-Werner Sinn"
+    },
+    {
       "title": "Jedes vierte Fahrzeug – mehr als 800.000 neue Elektroautos 2026 zugelassen",
       "url": "https://www.welt.de/wirtschaft/article6b360aa920b5bc5974c4ac61/mobilitaet-jedes-vierte-fahrzeug-mehr-als-800-000-neue-elektroautos-2026-zugelassen.html",
       "topic": "Mobilität"
@@ -432,11 +436,6 @@
       "title": "Nahles sieht Erfolge beim Jobturbo – Zahl der Flüchtlinge in Grundsicherung sinkt",
       "url": "https://www.welt.de/wirtschaft/article6b313ff65a25007e0a36d455/buergergeld-reform-nahles-sieht-erfolge-beim-jobturbo-zahl-der-fluechtlinge-in-grundsicherung-sinkt.html",
       "topic": "Bürgergeld-Reform"
-    },
-    {
-      "title": "So teuer ist Deutschlands Beamtenstaat wirklich",
-      "url": "https://www.welt.de/wirtschaft/plus6a2bf2a06bb5c7fe2e1c37ca/beamte-kosten-deutschland-milliarden-wie-teuer-der-beamtenstaat-wirklich-ist.html",
-      "topic": "Öffentlicher Dienst"
     },
     {
       "title": "EU und Indonesien bauen Zölle ab",
@@ -625,6 +624,15 @@
       "author": "Steffen Fründt"
     },
     {
+      "title": "So teuer ist Deutschlands Beamtenstaat wirklich",
+      "teaser": "Es gibt keine zentrale Statistik darüber, was der deutsche Staat für seinen Beamtenapparat ausgibt. WELT hat nach- und hochgerechnet, was Bund, Länder und Kommunen für Besoldung, Pensionen, Beihilfe und Rückstellungen ausgeben. Die finale Zahl ist schier unglaublich.",
+      "url": "https://www.welt.de/wirtschaft/plus6a2bf2a06bb5c7fe2e1c37ca/beamte-kosten-deutschland-milliarden-wie-teuer-der-beamtenstaat-wirklich-ist.html",
+      "image_url": "https://images.welt.de/6a2bf2a06bb5c7fe2e1c37ca/82169c5def3ec93285528f7ff185f743/ci23x11-w200/dpa-com-20090101-251113-911-024981-jpg",
+      "image_title": "dpatopbilder - 13.11.2025, Berlin: Abgeordnete gehen durch den Verbindungstunntel zwischen dem Reichstagsgebäude und Paul-Löbe-Haus. Bis in die späte Nacht tagt der Bundestag. Darüberhinaus findet auch die Haushaltsbereinigungssitzung statt. Foto: Kay Nietfeld/dpa +++ dpa-Bildfunk +++",
+      "topic": "Öffentlicher Dienst",
+      "author": "Felix Seifert"
+    },
+    {
       "title": "Der Niedergang einer Weinlegende",
       "teaser": "Die Nachfrage nach schweren Rotweinen bricht ein, Winzer roden ihre Reben, traditionsreiche Weingüter verlieren dramatisch an Wert. Um zu überleben, müssen die Winzer mit jenen Traditionen brechen, die ihren Ruhm einst begründeten.",
       "url": "https://www.welt.de/wirtschaft/plus6b2ba2ec756b1eb7ae8ac847/bordeaux-in-der-krise-der-niedergang-einer-rotwein-legende.html",
@@ -632,15 +640,6 @@
       "image_title": "Weinreben im Winter in Bordeaux von Schnee umgeben: ein seltenes Ereignis",
       "topic": "Bordeaux",
       "author": "Tobias Kaiser"
-    },
-    {
-      "title": "Die unsichtbare Gefahr, die in Millionen deutschen Häusern lauert",
-      "teaser": "Es ist unsichtbar, geruchlos und gelangt durch Risse in Wohnhäuser: 2800 Lungenkrebstodesfälle gehen rechnerisch auf das radioaktive Gas Radon zurück. Was Besitzer auch von modernen Immobilien tun können.",
-      "url": "https://www.welt.de/wirtschaft/plus6aef32f180d3a1c6aa66c3fb/radioaktives-gas-im-eigenheim-warum-auch-moderne-haeuser-betroffen-sein-koennen.html",
-      "image_url": "https://images.welt.de/6aef32f180d3a1c6aa66c3fb/d59453f3c67e85746bd22821b6bf6099/ci23x11-w200/97d420af-edd5-4a06-9ffe-1586fe837eb6-srgb-kopie-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Radioaktives Gas",
-      "author": "Michael Höfling"
     }
   ]
 }

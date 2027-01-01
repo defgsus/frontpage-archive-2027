@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:06+00:00",
+  "timestamp": "2027-01-01T22:29:30+00:00",
   "url": "https://www.faz.net/aktuell/sport/",
   "response": {
     "status": 200
@@ -34,13 +34,33 @@
       "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
       "id": null,
       "text": null
+    },
+    {
+      "type": "text/javascript",
+      "src": "https://core.dpa-infocom.net/js/dpa.js",
+      "id": null,
+      "text": null
     }
   ],
   "articles": [
     {
+      "title": "Nach Trainingsunfall: Brasilianischer Fußball-Profi gestorben",
+      "teaser": "Bei einem Zusammenprall im Training verletzte sich Arthur Sales schwer. Jetzt, rund zwei Wochen später, ist der Spieler der Mamelodi Sundows aus Südafrika verstorben.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/arthur-sales-mit-24-jahren-gestorben-fussballprofi-erliegt-verletzungen-accg-201820197.html"
+    },
+    {
+      "title": "Vierschanzentournee: „Ein großer Step nach vorn“",
+      "teaser": "Viel Wind und lange Wartezeiten wirbeln das Neujahrsspringen der Vierschanzentournee durcheinander. Andreas Wellinger sorgt nach dem schwachen Auftakt seines Teams für einen Lichtblick.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-viel-wind-und-ein-lichtblick-beim-neujahrsspringen-accg-201820080.html",
+      "image_url": "https://media0.faz.net/image/w1200/d6012ee818e6/w5742h3230x0y0/202701/3c5017fc-0df5-4274-a495-5433f074780e/andreas-wellinger-gelingt-ein.webp",
+      "image_title": "Andreas Wellinger gelingt ein guter Sprung – der sich als besonders wichtig entpuppt."
+    },
+    {
       "title": "Vierschanzentournee: Sie hat den (Hand-)Dreh raus",
       "teaser": "Als große Außenseiterin springt Anna-Fay Scharfenberg bei der zweiten Station der Vierschanzentournee aufs Podium. Entscheidend dafür ist eine simple Frage an ihren Trainer.",
-      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-springt-bei-vierschanzentournee-aufs-podium-accg-201819453.html"
+      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-springt-bei-vierschanzentournee-aufs-podium-accg-201819453.html",
+      "image_url": "https://media0.faz.net/image/w1200/52fde1c303aa/w2969h1670x198y213/202701/6cf00efd-ea5b-4293-bad6-daabd8f1d682/darf-ich-die-haende-im-flug.webp",
+      "image_title": "„Darf ich die Hände im Flug drehen?“: Seitdem Anna-Fay Scharfenberg ihrem Trainer diese Frage gestellt hat, läuft es für sie bei der Vierschanzentournee."
     },
     {
       "title": "Transferticker: „Sehr seltsam. Ich weiß nicht, wo er ist“: Rätselraten in Hull",
@@ -53,14 +73,14 @@
       "title": "Eintracht Frankfurt: Mehr Freiburg wagen",
       "teaser": "Zum Jahresstart 2027 liegen die Frankfurter in der Bundesliga auf Platz acht: Warum es für die Eintracht nur ein Katzensprung sein könnte, in dieser Saison einen europäischen Wettbewerb zu erreichen.",
       "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-als-spitzenteam-mehr-sc-freiburg-wagen-accg-201808694.html",
-      "image_url": "https://media0.faz.net/image/w1200/c999837804c8/w1485h835x325y173/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c999837804c8/w1485h835x325y173/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
       "image_title": "Stabilitätsfaktor: Trainer Adi Hütter gelingt es mehr und mehr, das Potential seines Teams zu wecken."
     },
     {
       "title": "Unglück in Brasilien: Santos-Torwart gestorben: Ehefrau schildert Bootsunfall",
       "teaser": "Ein Bootsausflug mit Freunden und Familie endet mit einem großen Unglück. Jetzt spricht die Ehefrau des gestorbenen Torwarts Diógenes Vinícius da Silva über den tödlichen Unfall und erhebt Vorwürfe.",
       "url": "https://www.faz.net/aktuell/sport/fussball/frau-von-fc-santos-torwart-schildert-bootsunglueck-in-brasilien-accg-201819258.html",
-      "image_url": "https://media0.faz.net/image/w1200/c9165009b99d/w1209h680x0y180/202612/17056810-3ef2-43d5-9c94-4649eb33b4f3/sicherheitskraefte-im-wasser.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c9165009b99d/w1209h680x0y180/202612/17056810-3ef2-43d5-9c94-4649eb33b4f3/sicherheitskraefte-im-wasser.webp",
       "image_title": "Sicherheitskräfte im Wasser direkt an der Küste (Das Bild wurde am 30. Dezember veröffentlicht.)"
     },
     {
@@ -69,20 +89,6 @@
       "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-ueber-fall-jamal-musiala-beim-fc-bayern-muenchen-accg-201818836.html",
       "image_url": "https://media0.faz.net/image/w1100/b0443f0d5745/w5802h3264x258y885/202701/f2b81743-731c-4c88-8a4e-26f7f8ec2c2f/wir-werden-jamal-mit-aller.webp",
       "image_title": "„Wir werden Jamal mit aller Kraft unterstützen, aber wir müssen auch die Situation des Vereins betrachten“: Uli Hoeneß"
-    },
-    {
-      "title": "Von NBA bis Formel 1: Das ist neu im Sportjahr 2027 - nicht nur beim DFB",
-      "teaser": "Ein emotionaler Ausrüsterwechsel, erstmals eine WM der Fußballerinnen in Südamerika, eine Premiere bei den Leichtathletik-Weltmeisterschaften und vieles mehr. Das gibt es Neues im Sportjahr 2027.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-jahr-2027-das-ist-neu-im-fussball-in-der-formel-1-und-im-handball-accg-201815214.html",
-      "image_url": "https://media0.faz.net/image/w1100/5ca85a7e99a7/w5258h2958x163y601/202612/ece6d956-2d3d-438f-b969-a19cba8d570b/im-neuen-jahr-muss-sich.webp",
-      "image_title": "Im neuen Jahr muss sich Jürgen Klopp eine neue Kappe suchen."
-    },
-    {
-      "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
-      "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
-      "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
-      "image_url": "https://media0.faz.net/image/w1100/7d3b9e122b4e/w3000h1687x0y287/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
-      "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
     },
     {
       "title": "Sport im Jahr 2026: Der Mensch, die KI und der Spiegeleffekt",
@@ -153,18 +159,18 @@
       "image_title": "Tammo Blomberg"
     },
     {
-      "title": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
-      "teaser": "Anna-Fay Scharfenberg beschert Deutschland den ersten Podestplatz der Vierschanzentournee. Schon vorher wird sie emotional. Die Favoritin landet auf Platz zwei. Die deutschen Männer springen weiter hinterher.",
-      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html",
-      "image_url": "https://media0.faz.net/image/w880/bc4117bce4ac/w2320h1305x552y794/202612/1314b8c3-3adf-4321-b008-0fc3245d54b4/ich-kann-meine-emotionen-nicht.webp",
-      "image_title": "„Ich kann meine Emotionen nicht ganz kontrollieren“: Anna-Fay Scharfenberg"
+      "title": "Von NBA bis Formel 1: Das ist neu im Sportjahr 2027 - nicht nur beim DFB",
+      "teaser": "Ein emotionaler Ausrüsterwechsel, erstmals eine WM der Fußballerinnen in Südamerika, eine Premiere bei den Leichtathletik-Weltmeisterschaften und vieles mehr. Das gibt es Neues im Sportjahr 2027.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-jahr-2027-das-ist-neu-im-fussball-in-der-formel-1-und-im-handball-accg-201815214.html",
+      "image_url": "https://media0.faz.net/image/w880/5ca85a7e99a7/w5258h2958x163y601/202612/ece6d956-2d3d-438f-b969-a19cba8d570b/im-neuen-jahr-muss-sich.webp",
+      "image_title": "Im neuen Jahr muss sich Jürgen Klopp eine neue Kappe suchen."
     },
     {
-      "title": "Eklat nach WM-Finale: Paredes schlägt zu und wird dennoch Fußballer des Jahres",
-      "teaser": "Weltweite Berühmtheit erlangt der Argentinier Leandro Paredes, als er nach dem WM-Finale auf spanische Gegner einschlägt und dann lange gesperrt wird. Dennoch wird er in Südamerika nun ausgezeichnet.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/leandro-paredes-fussballer-des-jahres-nach-eklat-im-wm-finale-2026-accg-201817986.html",
-      "image_url": "https://media0.faz.net/image/w880/5780e11ff83f/w2258h1270x1071y324/202607/43601.0.2352586249/nach-dem-wm-finale-schlaegt.webp",
-      "image_title": "Nach dem WM-Finale schlägt der Argentinien Leandro Paredes (Nummer 5) Gavi aus Spanien."
+      "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
+      "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
+      "image_url": "https://media0.faz.net/image/w880/7d3b9e122b4e/w3000h1687x0y287/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
+      "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
     },
     {
       "title": "FAZ+Boklöv im Interview: „Ich bin der wahrscheinlich teuerste Athlet der Geschichte“",
@@ -195,10 +201,17 @@
       "image_title": "In Frankfurt gab es ein Kreisligaspiel wie bei „Captain Tsubasa“."
     },
     {
+      "title": "Eklat nach WM-Finale: Paredes schlägt zu und wird dennoch Fußballer des Jahres",
+      "teaser": "Weltweite Berühmtheit erlangt der Argentinier Leandro Paredes, als er nach dem WM-Finale auf spanische Gegner einschlägt und dann lange gesperrt wird. Dennoch wird er in Südamerika nun ausgezeichnet.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/leandro-paredes-fussballer-des-jahres-nach-eklat-im-wm-finale-2026-accg-201817986.html",
+      "image_url": "https://media0.faz.net/image/w1200/5780e11ff83f/w2258h1270x1071y324/202607/43601.0.2352586249/nach-dem-wm-finale-schlaegt.webp",
+      "image_title": "Nach dem WM-Finale schlägt der Argentinien Leandro Paredes (Nummer 5) Gavi aus Spanien."
+    },
+    {
       "title": "Lars Bünning: „Ich hasse es, dass es passierte“: Dresden-Profi nach Hirnblutung",
       "teaser": "Fußballspieler Lars Bünning erleidet eine Hirnblutung. Kurz vor dem Ende des Jahres gibt er mit eindrücklichen Worten Einblick in den Weg zur Genesung. Auf die „typischen Floskeln“ verzichtet er.",
       "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/lars-buenning-von-sg-dynamo-dresden-mit-instagram-post-nach-hirnblutung-accg-201817602.html",
-      "image_url": "https://media0.faz.net/image/w1200/666f77eee7c0/w1651h929x1831y265/202612/b0f06d72-fb75-47c8-8e83-eb0f704ab961/heute-habe-ich-einen-neuen.webp",
+      "image_url": "https://media0.faz.net/image/w1100/666f77eee7c0/w1651h929x1831y265/202612/b0f06d72-fb75-47c8-8e83-eb0f704ab961/heute-habe-ich-einen-neuen.webp",
       "image_title": "„Heute habe ich einen neuen Traum: wieder auf dem Platz zu stehen. Und dafür werde ich weiter alles geben“: Lars Bünning"
     },
     {
@@ -214,13 +227,6 @@
       "url": "https://www.faz.net/aktuell/sport/fussball/tabellenfuehrer-arsenal-bleibt-in-der-premier-league-souveraen-201816922.html",
       "image_url": "https://media0.faz.net/image/w1100/d1797c461f0a/w3607h2029x0y97/202612/2f0801f6-5c3d-48b2-b1b7-d89987cb87e9/kai-havertz-mit-der-vorlage.webp",
       "image_title": "Kai Havertz mit der Vorlage zum Siegtreffer vorbei an Bernd Leno"
-    },
-    {
-      "title": "FIFA-Wahl: Gianni und das liebe Geld",
-      "teaser": "FIFA-Präsident Gianni Infantino bekommt es im März mit einem Gegenkandidaten zu tun. Dass er wohl trotz einiger Machenschaften gewinnen wird, liegt an schönen Versprechungen.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/praesident-gianni-infantino-lockt-fifa-wahlvolk-vor-abstimmung-mit-geld-201799237.html",
-      "image_url": "https://media0.faz.net/image/w1100/63505daa721d/w2674h1504x0y70/202611/1b2a1dc8-825f-4938-a37c-f77ff527ab97/wer-wirkt-vielversprechender.webp",
-      "image_title": "Wer wirkt vielversprechender? Gianni Infantino (links) und der UEFA-Favorit Philippe Diallo"
     },
     {
       "title": "FAZ+Remco Evenepoel: „Ich bin ein geborener Gewinner und werde mich auch so verhalten“",
@@ -363,10 +369,17 @@
       "image_title": "Frage an IOC-Präsidentin Kirsty Coventry: „Warum ist Ihnen das Leben der ukrainischen Athleten weniger wichtig als die Chance russischer Sportler?“"
     },
     {
+      "title": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
+      "teaser": "Anna-Fay Scharfenberg beschert Deutschland den ersten Podestplatz der Vierschanzentournee. Schon vorher wird sie emotional. Die Favoritin landet auf Platz zwei. Die deutschen Männer springen weiter hinterher.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html",
+      "image_url": "https://media0.faz.net/image/w1200/bc4117bce4ac/w2320h1305x552y794/202612/1314b8c3-3adf-4321-b008-0fc3245d54b4/ich-kann-meine-emotionen-nicht.webp",
+      "image_title": "„Ich kann meine Emotionen nicht ganz kontrollieren“: Anna-Fay Scharfenberg"
+    },
+    {
       "title": "Deutsche Skispringer: Die Definition des Wortes Krise",
       "teaser": "Haben die deutschen Skispringer schon im Sommer den Anschluss an die Weltspitze verpasst? Der Auftakt der Vierschanzentournee spricht dafür. Eine Trainerdiskussion will das Team im Keim ersticken.",
       "url": "https://www.faz.net/aktuell/sport/wintersport/deutsches-team-bei-vierschanzentournee-2026-27-definition-von-krise-accg-201815664.html",
-      "image_url": "https://media0.faz.net/image/w1200/48f8966db046/w5062h2847x0y486/202612/eff9e320-f670-4ef8-9f7a-8515aab04620/kein-licht-aufgegangen-karl.webp",
+      "image_url": "https://media0.faz.net/image/w1100/48f8966db046/w5062h2847x0y486/202612/eff9e320-f670-4ef8-9f7a-8515aab04620/kein-licht-aufgegangen-karl.webp",
       "image_title": "Kein Licht aufgegangen: Karl Geiger und seine Teamkollegen suchen nach den Ursachen für ihre schwachen Ergebnisse."
     },
     {
@@ -382,13 +395,6 @@
       "url": "https://www.faz.net/aktuell/sport/wintersport/otto-schneitberger-eishockey-legende-von-duesseldorfer-eg-ist-tot-accg-201815250.html",
       "image_url": "https://media0.faz.net/image/w1100/556b1c851c89/w5802h3264x0y375/202612/513b360c-a417-438d-8778-db9d57e9c19c/eine-legende-der-duesseldorfer.webp",
       "image_title": "Eine Legende der Düsseldorfer EG: Trainer Otto Schneitberger in der Saison 1986/1987"
-    },
-    {
-      "title": "Vierschanzentournee: Der deutsche Skisprung-Absturz zum Start und die Folgen",
-      "teaser": "Der Auftakt der Vierschanzentournee endet für die deutschen Skispringer so schlecht wie nie zuvor. Nun geht es sogar um die Frage, ob wie im Fußball ein Trainerwechsel helfen könnte.",
-      "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-deutscher-absturz-mit-debatte-um-bundestrainer-accg-201814919.html",
-      "image_url": "https://media0.faz.net/image/w1100/6008ebd02107/w5481h3083x228y536/202612/d618cff1-9eab-434c-83f4-3e0bf74f2d8d/wir-sind-hier-nicht-im.webp",
-      "image_title": "„Wir sind hier nicht im Fußball. Der Andi macht seinen Job gut“, sagt Olympiasieger Philipp Raimund."
     },
     {
       "title": "Ausblick auf 2027: Die Eintracht spielt wieder im Europapokal",

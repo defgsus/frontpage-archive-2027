@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:48+00:00",
+  "timestamp": "2027-01-01T22:29:13+00:00",
   "url": "https://web.de/magazine/gesundheit/",
   "response": {
     "status": 200
@@ -38,6 +38,24 @@
   ],
   "articles": [
     {
+      "title": "Berliner Neujahrslauf: 4.474 Laufbegeisterte begrüßen das neue Jahr",
+      "url": "https://web.de/magazine/gesundheit/berliner-neujahrslauf-4474-laufbegeisterte-begruessen-jahr-43105746",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/748/43105748,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Das RUNNER'S WORLD Ernährungscoaching: So funktioniert unser neues Ernährungscoaching im Alltag",
+      "url": "https://web.de/magazine/gesundheit/runners-world-ernaehrungscoaching-funktioniert-ernaehrungscoaching-alltag-43105734",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/736/43105736,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues",
+      "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
+    },
+    {
       "title": "2027 endlich rauchfrei: Strategien gegen Verlockungen und den Rückfall",
       "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
       "topic": "Zitronen und kalte Duschen",
@@ -48,12 +66,6 @@
       "url": "https://web.de/magazine/gesundheit/bereit-marathon-marathon-jahr-mach-kurz-check-43104564",
       "topic": "Runner’s World",
       "image_url": "https://i0.web.de/image/566/43104566,pd=1,f=responsive169-w300.jpg"
-    },
-    {
-      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
-      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
-      "topic": "Video Neujahrsblues",
-      "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
     },
     {
       "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
@@ -324,19 +336,6 @@
       "url": "https://web.de/magazine/gesundheit/gefaehrlich-mers-coronavirus-43074988",
       "topic": "Wichtige Fragen und Antworten",
       "image_url": "https://i0.web.de/image/076/43075076,pd=1,f=responsive169-w300/virale-atemwegsinfektion-vri-3d-illustration.jpg"
-    },
-    {
-      "title": "Kostenloser Download: Lauftagebuch 2027",
-      "url": "https://web.de/magazine/gesundheit/kostenloser-download-lauftagebuch-2027-43076382",
-      "topic": "Runner’s World",
-      "image_url": "https://i0.web.de/image/198/39980198,pd=2,f=partner-w40/runners-world-logo.png",
-      "image_title": "Runner’s World"
-    },
-    {
-      "title": "Renato Canova: Der Mann, der Amanal Petros in die Weltklasse führte",
-      "url": "https://web.de/magazine/gesundheit/renato-canova-amanal-petros-weltklasse-fuehrte-43075876",
-      "topic": "Runner’s World",
-      "image_url": "https://i0.web.de/image/096/43094096,pd=1,f=responsive169-w300.jpg"
     }
   ]
 }

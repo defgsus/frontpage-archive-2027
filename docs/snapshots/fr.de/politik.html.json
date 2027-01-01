@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:50+00:00",
+  "timestamp": "2027-01-01T22:29:14+00:00",
   "url": "https://www.fr.de/politik/",
   "response": {
     "status": 200
@@ -92,9 +92,21 @@
   ],
   "articles": [
     {
+      "title": "Hacker-Angriffe auf Kühlregale in ganz Europa: Die Spuren führen nach Russland und Deutschland",
+      "url": "https://www.fr.de/politik/hacker-angriffe-auf-supermarkt-kuehlregale-spuren-fuehren-nach-russland-zr-94661493.html",
+      "image_url": "https://www.fr.de/asset/olga-evstratova-auf-drei-vom-bundeskrimalamt-veroeffentlichten-fotos-14pso4rno0ivywdi84be120.webp",
+      "image_title": "Olga Evstratova auf drei vom Bundeskrimalamt veröffentlichten Fotos."
+    },
+    {
+      "title": "Ukraine-Krieg: Russlands Vormarsch bricht um 98 Prozent ein – ISW meldet hohe Verluste",
+      "url": "https://www.fr.de/politik/ukraine-krieg-russlands-vormarsch-bricht-um-98-prozent-ein-zr-94661490.html",
+      "image_url": "https://www.fr.de/asset/ein-ukrainischer-soldat-geht-eine-strasse-in-der-frontstadt-kostjantyniwka-entlang-dem-schauplatz-schwerer-kaempfe-in-donezk-iaortokxb17oczkxixbewcb.webp",
+      "image_title": "Ein ukrainischer Soldat geht eine Straße in der Frontstadt Kostjantyniwka entlang, dem Schauplatz schwerer Kämpfe in Donezk."
+    },
+    {
       "title": "Machtwechsel im US-Kongress: Wie sich Trumps Republikaner beim Gerrymandering verrechneten",
       "url": "https://www.fr.de/politik/gerrymandering-gescheitert-republikaner-verlieren-trotz-wahlbezirks-tricks-94661401.html",
-      "image_url": "https://www.fr.de/asset/im-november-herrschte-bei-den-anhaengerinnen-der-us-demokraten-feierstimmung-p5btwsphlsj1yxhvqfzcsmm.webp",
+      "image_url": "https://www.fr.de/asset/im-november-herrschte-bei-den-anhaengerinnen-der-us-demokraten-feierstimmung-neie8mb4g65jy3flanhrsqu.webp",
       "image_title": "Im November herrschte bei den Anhängerinnen der US-Demokraten Feierstimmung."
     },
     {
@@ -105,14 +117,16 @@
     },
     {
       "title": "US-Sanktionen gegen Strafgerichtshof könnten Kreise ziehen",
+      "teaser": "Trumps Strafe würde auch Firmen und Banken in den Niederlanden treffen.",
       "url": "https://www.fr.de/politik/us-sanktionen-gegen-strafgerichtshof-koennten-kreise-ziehen-94661370.html",
-      "image_url": "https://www.fr.de/asset/demonstration-in-den-haag-gegen-die-us-sanktionen-9nmorkjalo1en3qjxdro2i5.webp",
+      "image_url": "https://www.fr.de/asset/demonstration-in-den-haag-gegen-die-us-sanktionen-cd9420mpzq4dqcy56m4h1vu.webp",
       "image_title": "demonstration-in-den-haag-gegen-die-us-sanktionen"
     },
     {
       "title": "Machtwechsel im US-Kongress: „Die Demokraten werden Trumps Republikaner zwingen, Farbe zu bekennen“",
+      "teaser": "Die Demokraten übernehmen die Mehrheit in Senat und Repräsentantenhaus. Politologe Michael Werz erklärt, warum selbst ein Veto Trumps den Demokraten nützt – und wie sich nun die Blicke auf 2028 richten.",
       "url": "https://www.fr.de/politik/demokraten-im-us-kongress-republikaner-zwingen-farbe-zu-bekennen-94661339.html",
-      "image_url": "https://www.fr.de/asset/der-us-kongress-in-washington-ag1gvbeildypjnuizuwa5bt.webp",
+      "image_url": "https://www.fr.de/asset/der-us-kongress-in-washington-eraics0iy47zq5aozs051b6.webp",
       "image_title": "Der US-Kongress in Washington, D. C."
     },
     {
@@ -186,18 +200,16 @@
       "image_title": "Plenardebatte im Deutschen Bundestag über rentenpolitische Anträge."
     },
     {
-      "title": "Trump im Jahr 2026: Bizarre Wutanfälle, virale KI-Memes und peinliche Geografie-Pannen",
-      "teaser": "Umbenannte Seen, bewaffnete KI-Gänse und mehr als 8300 Posts: Donald Trumps Jahr 2026 oszillierte wie nie zuvor zwischen Weltpolitik und absurdem Internet-Phänomen.",
-      "url": "https://www.fr.de/politik/trump-2026-bizarre-posts-ki-memes-und-pannen-ein-rueckblick-zr-94660529.html",
-      "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-trifft-am-27-oktober-2026-im-hafen-von-corpus-christi-zu-einer-wahlkampfveranstaltung-ein-tqf7nf36lmvoljcuo2rogcu.webp",
-      "image_title": "US-Präsident Donald Trump trifft am 27. Oktober 2026 im Hafen von Corpus Christi zu einer Wahlkampfveranstaltung ein."
+      "title": "Trump spricht von Drohnengefahr für Mar-a-Lago – Experten zweifeln an Reichweite",
+      "url": "https://www.fr.de/politik/drohnen-streit-nach-us-angriffen-bedrohung-fuer-usa-zr-94661570.html",
+      "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-neie8mb4gq0jy3flizhtjqu.webp",
+      "image_title": "US-Präsident Donald Trump"
     },
     {
-      "title": "Tödlicher Schuss auf Kind in Ungarn: Rassistischer Angriff weckt Erinnerungen an Terror gegen Roma",
-      "teaser": "Nach rassistischen Drohungen wurde in Ungarn ein neunjähriges Roma-Mädchen erschossen. Der Fall wirft Fragen an die Polizei auf – und weckt alte Traumata.",
-      "url": "https://www.fr.de/politik/schuss-auf-roma-maedchen-rassistische-tat-in-ungarn-zr-94660468.html",
-      "image_url": "https://www.fr.de/asset/nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet-30zjolmxysxovng4lera3cs.webp",
-      "image_title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet"
+      "title": "Von 5,1 Millionen auf 150.000 Euro: Bei der AfD versiegt der Geldstrom – BSW verliert Gönner",
+      "url": "https://www.fr.de/politik/parteispenden-2026-grossspenden-brechen-ein-afd-verliert-zr-94661545.html",
+      "image_url": "https://www.fr.de/asset/deutsche-parteien-erhalten-nach-dem-wahljahr-deutlich-weniger-grossspenden-alice-weidel-friedrich-merz-lars-klingbeil-und-sahra-wagenknecht-im-h2ju8yxwfb2pu3qv0nfjt1t.webp",
+      "image_title": "Deutsche Parteien erhalten nach dem Wahljahr deutlich weniger Großspenden: Alice Weidel, Friedrich Merz, Lars Klingbeil und Sahra Wagenknecht im Bundestag."
     },
     {
       "title": "„Kampfzone“ Silvesternacht: Reul attackiert „Pyro-Feiglinge“ nach nächtlichen Polizei-Angriffen",
@@ -240,18 +252,6 @@
       "url": "https://www.fr.de/politik/washington-kommission-beraet-trumps-bauplaene-noch-an-silvester-zr-94660936.html",
       "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-u3v2lo6fng8p0jeoxnl7ut8.webp",
       "image_title": "US-Präsident Donald Trump."
-    },
-    {
-      "title": "Neujahrsansprache im Video: Friedrich Merz wirbt um Vertrauen ins Jahr 2027",
-      "url": "https://www.fr.de/politik/friedrich-merz-in-der-neujahrsansprache-zum-jahreswechsel-2026-2027-zr-94660870.html",
-      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-neujahrsansprache-merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition-30zjolmgesuovng4lera3cs.webp",
-      "image_title": "Vorschaubild zum Video: Neujahrsansprache: Merz wirbt für Zuversicht - und Zutrauen in die Koalition"
-    },
-    {
-      "title": "„Die AfD wird das alles als Supererfolg verkaufen“ – Warum die Wahlabende 2027 täuschen können",
-      "url": "https://www.fr.de/politik/afd-bei-landtagswahlen-2027-warum-der-supererfolg-in-wahrkeit-keiner-ist-zr-94660711.html",
-      "image_url": "https://www.fr.de/asset/ministerpraesidentenwahl-sachsen-anhalt-9nmorkjo84te13qj56rbsi5.webp",
-      "image_title": "Ministerpräsidentenwahl Sachsen-Anhalt"
     }
   ]
 }

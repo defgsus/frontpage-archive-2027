@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:58+00:00",
+  "timestamp": "2027-01-01T22:29:22+00:00",
   "url": "https://www.welt.de/politik/",
   "response": {
     "status": 200
@@ -25,6 +25,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
+      "teaser": "Donald Trump berät laut US-Medien über neue Angriffe gegen den Iran. Es werde erwartet, dass der Präsident neue aggressive Luftschläge anordnet. Dazu soll er sich auch mit Israels neuem Ministerpräsidenten Gadi Eisenkot abgestimmt haben.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3820ec5a25007e0a374593/fcc36e292c2a8cab4257f784bc0153a7-master/ci23x11-w200/dpa-com-270101-935-1842804-jpg",
+      "image_title": "US-Präsident Donald Trump hört zu, nachdem er auf dem Anwesen Mar-a-Lago an einem Telefonat mit Angehörigen der Streitkräfte teilgenommen hat",
+      "topic": "Krieg in Nahost"
+    },
+    {
+      "title": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
+      "teaser": "Der MDR sendet die Neujahrsreden der Ministerpräsidenten aus Sachsen, Thüringen und Sachsen-Anhalt. Doch nur den Auftritt von AfD-Politiker Siegmund begleiten ein Politikwissenschaftler und der Direktor des Senders kritisch.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b37f8b9a11b8fcd31851cf9/f1d096f236be9e91c601af7c108198d5-master/ci23x11-w200/638631337-jpg",
+      "image_title": "Ulrich Siegmund (AfD), Ministerpräsident von Sachsen-Anhalt,",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "SPD-Politiker kritisiert Tankrabatt als „teuren Fehler“ – und nutzt ihn selbst",
+      "teaser": "Der Hamburger SPD-Politiker Tim Stoberock kritisiert den Tankrabatt als teuer und unsozial. Trotzdem tankt er kurz vor dessen Ende noch einmal voll. Nach Kritik rechtfertigt er sein Verhalten – und verweist auf ein abzuzahlendes Haus.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b37d7ed5a25007e0a3741fa/3a0cd67d2641c5f02f8f57ad1b69d32e/ci23x11-w200/bildschirmfoto-2027-01-01-um-17-52-03-png",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hamburg"
+    },
     {
       "title": "Rückschlag für Newsom – Oberstes Gericht kippt Umwandlung hunderter Todesurteile in Haftstrafen",
       "teaser": "Kaliforniens Gouverneur wollte über 500 Todesurteile in lebenslange Haftstrafen umwandeln. Drei Richter stimmten dafür, Newsom hätte die Zustimmung von vier Richtern benötigt.",
@@ -59,15 +83,6 @@
       "image_title": "Zwei muslimische Frauen (Symbolbild)",
       "topic": "Asylpolitik",
       "author": "Ricarda Breyton"
-    },
-    {
-      "title": "Wenn auf Trump kein Verlass mehr ist – So rüsten sich US-Verbündete für die Zukunft",
-      "teaser": "Weltweit wollen die langjährigen Partner der USA nicht mehr auf Präsident Trump und die Sicherheitsgarantien Washingtons vertrauen. An vier wichtigen Ländern werden die neuen Strategien der Verbündeten deutlich – aber auch ihre Fallstricke.",
-      "url": "https://www.welt.de/politik/ausland/plus6b24e154c07b4235d0165354/drahtseilakt-wenn-auf-trump-kein-verlass-mehr-ist-so-ruesten-sich-us-verbuendete-fuer-die-zukunft.html",
-      "image_url": "https://images.welt.de/6b24e154c07b4235d0165354/ca410b8eefd751ab6af19ce1a649cefa-master/ci23x11-w200/dwosb-ap-pax-americana-3-js-jpg",
-      "image_title": "Collage",
-      "topic": "Drahtseilakt",
-      "author": "Gregor Schwung"
     },
     {
       "title": "„Warum ist Merz eigentlich noch im Amt?“ – CDU nimmt Mitgliederplattform nach Angriff vom Netz",
@@ -122,20 +137,13 @@
       "topic": "Hohe Pflegekosten"
     },
     {
-      "title": "„Wegen jedem Furz wird Staat eingeschaltet“ – Schroeder wirft Merz und Habeck „Sprachlosigkeit“ vor",
-      "teaser": "Kritik müsse man aushalten, statt vor Gericht zu ziehen, sagt ZDF-Satiriker Florian Schroeder – und nennt im gleichen Atemzug Friedrich Merz und Robert Habeck. Er erklärt auch, was ihn am Lachen der AfD stört.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b3773c1f77ba27546d01463/1be4c56e51734d14c6e329a446eb8d36-master/ci23x11-w200/599786702-jpg",
-      "image_title": "Der Kabarettist und Satiriker Florian Schroder im WDR-Funkhaus in Köln",
-      "topic": "ZDF-Satiriker"
-    },
-    {
-      "title": "„An Dreistigkeit kaum zu überbieten“ – Land erließ SPD-Ratsfrau bei vollem Gehalt halbe Arbeitszeit",
-      "teaser": "Vier Stunden Sollarbeitszeit am Tag, volles Gehalt: Zwei Jahre galt diese Regelung für eine SPD-Ratsfrau im Sozialministerium in Hannover. Die CDU fordert Antworten.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b376018d273f7f900ef3bd4/dd4d45dae450aa464d18934ec9f876df-master/ci23x11-w200/387416003-jpg",
-      "image_title": "Belgin Zaman im Dezember 2022",
-      "topic": "Niedersachsen"
+      "title": "Wenn auf Trump kein Verlass mehr ist – So rüsten sich US-Verbündete für die Zukunft",
+      "teaser": "Weltweit wollen die langjährigen Partner der USA nicht mehr auf Präsident Trump und die Sicherheitsgarantien Washingtons vertrauen. An vier wichtigen Ländern werden die neuen Strategien der Verbündeten deutlich – aber auch ihre Fallstricke.",
+      "url": "https://www.welt.de/politik/ausland/plus6b24e154c07b4235d0165354/drahtseilakt-wenn-auf-trump-kein-verlass-mehr-ist-so-ruesten-sich-us-verbuendete-fuer-die-zukunft.html",
+      "image_url": "https://images.welt.de/6b24e154c07b4235d0165354/ca410b8eefd751ab6af19ce1a649cefa-master/ci23x11-w200/dwosb-ap-pax-americana-3-js-jpg",
+      "image_title": "Collage",
+      "topic": "Drahtseilakt",
+      "author": "Gregor Schwung"
     },
     {
       "title": "Trump schließt Bodentruppen in Kuba nicht aus – Ex-Präsident Castro meldet sich erstmals zu Wort",
@@ -179,14 +187,6 @@
       "topic": "Ukraine-Krieg"
     },
     {
-      "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
-      "teaser": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b36f3e35a25007e0a3732cf/e5e72340f7b57b78b3445114e93136a4-master/ci23x11-w200/1798471568645-2312014534-jpg",
-      "image_title": "US-Präsident Donald Trump",
-      "topic": "Donald Trump"
-    },
-    {
       "title": "1,5 Millionen Menschen fordern Böllerverbot in Deutschland",
       "url": "https://www.welt.de/politik/deutschland/video6b37a564276c1fdc4cfafe00/debatte-um-feuerwerk-1-5-millionen-menschen-fordern-boellerverbot-in-deutschland.html",
       "image_url": "https://images.welt.de/6b37a564276c1fdc4cfafe00/2abcc48397a84930b75e9f7c637741c4-master/ci16x9-w200/dpa-com-270101-935-1841140-jpg",
@@ -227,12 +227,36 @@
       "author": "8 Min"
     },
     {
+      "title": "„Wegen jedem Furz wird Staat eingeschaltet“ – Schroeder wirft Merz und Habeck „Sprachlosigkeit“ vor",
+      "teaser": "Kritik müsse man aushalten, statt vor Gericht zu ziehen, sagt ZDF-Satiriker Florian Schroeder – und nennt im gleichen Atemzug Friedrich Merz und Robert Habeck. Er erklärt auch, was ihn am Lachen der AfD stört.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3773c1f77ba27546d01463/1be4c56e51734d14c6e329a446eb8d36-master/ci23x11-w200/599786702-jpg",
+      "image_title": "Der Kabarettist und Satiriker Florian Schroder im WDR-Funkhaus in Köln",
+      "topic": "ZDF-Satiriker"
+    },
+    {
+      "title": "„An Dreistigkeit kaum zu überbieten“ – Land erließ SPD-Ratsfrau bei vollem Gehalt halbe Arbeitszeit",
+      "teaser": "Vier Stunden Sollarbeitszeit am Tag, volles Gehalt: Zwei Jahre galt diese Regelung für eine SPD-Ratsfrau im Sozialministerium in Hannover. Die CDU fordert Antworten.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b376018d273f7f900ef3bd4/dd4d45dae450aa464d18934ec9f876df-master/ci23x11-w200/387416003-jpg",
+      "image_title": "Belgin Zaman im Dezember 2022",
+      "topic": "Niedersachsen"
+    },
+    {
       "title": "„Kleine Entlastung für die Praxen“ – Kassenärzte wollen telefonische Krankschreibung erhalten",
       "teaser": "Wenn Patienten von Krankheitssymptomen berichten, müssten Ärzte ihnen häufig glauben, sagt Andreas Gassen. Das geplante Aus der telefonischen Krankschreibung hätte kaum Auswirkungen auf Fehlzeiten.",
       "url": "https://www.welt.de/politik/deutschland/",
       "image_url": "https://images.welt.de/6b37124ea11b8fcd31850d65/c4d7db6929822542d6be04e1a0487a80/ci23x11-w200/dpa-com-261221-935-1822083-jpg",
       "image_title": "Andreas Gassen",
       "topic": "Schwarz-rote Reformpläne"
+    },
+    {
+      "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
+      "teaser": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b36f3e35a25007e0a3732cf/e5e72340f7b57b78b3445114e93136a4-master/ci23x11-w200/1798471568645-2312014534-jpg",
+      "image_title": "US-Präsident Donald Trump",
+      "topic": "Donald Trump"
     },
     {
       "title": "Israel setzt Trumps Friedensrat Frist, um Hamas zu entwaffnen – und beansprucht danach „freie Hand“",
@@ -401,30 +425,6 @@
       "topic": "Erste Neujahrsansprache"
     },
     {
-      "title": "„Die Tür für eine Rückkehr bleibt offen“ – Austritt der USA aus Unesco wird wirksam",
-      "teaser": "Zum Jahreswechsel endet die US-Mitgliedschaft in der Unesco – zum dritten Mal seit 1984. Die Organisation hält die Tür für eine Rückkehr offen.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35ce635a25007e0a3722e1/f86854bd0595eafb6333efe631f874b6-master/ci23x11-w200/597732902-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "UN-Organisation"
-    },
-    {
-      "title": "Trump-Regierung erwägt offenbar neue Angriffe gegen den Iran",
-      "teaser": "Die US-Regierung berät laut Medienberichten über das weitere Vorgehen gegenüber dem Iran. Zur Debatte stünden auch größere Angriffe – zuletzt beschränkte sich das US-Militär auf einzelne Schläge. Eine Entscheidung stehe noch aus.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35af06a11b8fcd3184fc47/43cf7af3bad466fe594302f97fad2375-master/ci23x11-w200/dpa-com-261228-99-684418-jpg",
-      "image_title": "Der US-Präsident bei einer Presseonferenz in Mar-a-Lago nach Weihnachten",
-      "topic": "Medienberichte"
-    },
-    {
-      "title": "Kuba bestreitet formellen Dialog mit Washington – Schicksal von Regierungskritiker unklar",
-      "teaser": "Trump sprach zuletzt von täglichen Kontakten mit Havanna – Kubas Regierung bestreitet formelle Verhandlungen. Derweil berichten Menschenrechtler über stärkere Maßnahmen gegen kubanische Dissidenten. Einer bleibt bislang verschwunden.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35a06ea11b8fcd3184fc2e/30010f1b5c8cb28c7621f2b783337a4c-master/ci23x11-w200/dpa-com-261230-99-700955-jpg",
-      "image_title": "Demonstranten in New York halten bei einer Protestkundgebung nach den US-Militärschlägen Flaggen in die Höhe",
-      "topic": "Nach US-Militärschlag"
-    },
-    {
       "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",
       "teaser": "Eine Woche linear fernsehen: Dafür muss man hart im Nehmen sein – zumal beim Programm von ARD und ZDF. Unsere Autoren wagen es. Und gelangen zu Erkenntnissen wie: Am Ende ist immer Israel schuld. Und man kann auch über Abgründe des Islam berichten, ohne diesen je zu erwähnen.",
       "url": "https://www.welt.de/politik/deutschland/plus256311628/ard-und-zdf-eine-woche-mit-den-oeffentlich-rechtlichen-der-selbstversuch.html",
@@ -432,15 +432,6 @@
       "image_title": "DWOSB_Broder_Mohr_TV_ms",
       "topic": "ARD und ZDF",
       "author": "Henryk M. Broder"
-    },
-    {
-      "title": "Das geheime Dokument, das den Ukraine-Krieg hätte beenden können",
-      "teaser": "Kurz nach Russlands Überfall auf die Ukraine hatten Unterhändler auf beiden Seiten einen Friedensvertrag entworfen. Das 17-seitige Papier liegt WELT AM SONNTAG exklusiv vor. Selbst nach mehr als zwei Jahren Krieg erscheint der Deal im Nachhinein immer noch vorteilhaft.",
-      "url": "https://www.welt.de/politik/ausland/plus251243756/Ukraine-und-Russland-Das-geheime-Dokument-das-den-Krieg-haette-beenden-koennen.html",
-      "image_url": "https://images.welt.de/662bb232170d590bdf8ffb10/09834e771bac7c8ed6c6c226ab7d151a/ci23x11-w200/dwo-teaser-dokument-jb-jpg",
-      "image_title": "Die Verhandlungen liefen in Istanbul unter Vermittlung des türkischen Präsidenten Recep Tayyip Erdogan",
-      "topic": "„Permanente Neutralität“",
-      "author": "Gregor Schwung"
     },
     {
       "title": "„Das macht es umso rätselhafter“ – Polens Hoffnung auf Kanzler Merz wurde enttäuscht",

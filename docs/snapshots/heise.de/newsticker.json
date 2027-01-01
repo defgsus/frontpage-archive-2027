@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:03+00:00",
+  "timestamp": "2027-01-01T22:29:27+00:00",
   "url": "https://www.heise.de/newsticker/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €",
+      "url": "https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9#id-16-15-xiaomi-mi-scooter-pro-2"
+    },
+    {
+      "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+      "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
     {
       "title": "Cyberangriff auf französische Ausweisbehörde",
       "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html",
@@ -77,20 +86,6 @@
     {
       "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
       "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
-      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
-    },
-    {
-      "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
-      "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",
-      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
-    },
-    {
-      "title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
-      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77"
-    },
-    {
-      "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
       "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
     }
   ]

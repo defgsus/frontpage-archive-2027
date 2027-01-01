@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:59+00:00",
+  "timestamp": "2027-01-01T22:29:24+00:00",
   "url": "https://www.spiegel.de/plus/",
   "response": {
     "status": 200
@@ -38,11 +38,38 @@
   ],
   "articles": [
     {
-      "title": "Krise des transatlantischen Bündnisses Der Zerstörer Trump – und die vergeudeten Jahre von Merkel und Scholz",
-      "teaser": "Die zweite Präsidentschaft von Donald Trump trifft Deutschland mit solcher Härte, weil Angela Merkel und Olaf Scholz es versäumt haben, Europa auf die neue Zeit vorzubereiten. Rekonstruktion eines politischen Versagens. Von René Pfister, Berlin",
+      "title": "Schwarz-Rot unter Druck Das wird 2027 in Deutschland politisch wichtig",
+      "teaser": "Der strapazierten Koalition droht bereits neuer Streit. In fünf Bundesländern wird gewählt. Und die EU könnte einen Rechtsruck erleben. Was das Politikjahr für Deutschland bringen könnte. Von Felix Keßler und Paul-Anton Krüger",
+      "url": "https://www.spiegel.de/politik/deutschland/politik-das-wird-2027-fuer-deutschland-wichtig-a-9b2511df-d77b-4410-b76d-47db6bb02aac",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/ab1c1777-8b40-445b-9a8a-e95fd645e9c0_w488_r1.5_fpx39.34_fpy45.jpg",
+      "image_title": "Das wird 2027 in Deutschland politisch wichtig - Michele Tantussi / Getty Images",
+      "author": "Felix Keßler und Paul-Anton Krüger"
+    },
+    {
+      "title": "Neujahrsspringen in Garmisch-Partenkirchen Lebenszeichen im Windchaos",
+      "teaser": "Der Wind wirbelt die Vierschanzentournee durcheinander: Favorit Domen Prevc stürzt völlig ab, Andreas Wellinger macht Hoffnung. Und ein umstrittener Norweger führt nun die Gesamtwertung an. Aus Garmisch-Partenkirchen berichtet Jonas Kraus",
+      "url": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4",
+      "image_title": "Lebenszeichen im Windchaos - Frank Hoermann / Sven Simon / IMAGO"
+    },
+    {
+      "title": "Horrordiagnose Zirrhose Was schützt die Leber vor Alkoholschäden?",
+      "teaser": "Viele Menschen haben eine erstaunlich widerstandsfähige Leber. Offenbar wurden ihnen bestimmte Trinker-Gene in die Wiege gelegt. Oder sie achten auf ihre Ernährung. Von Jörg Blech",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc",
+      "image_title": "Was schützt die Leber vor Alkoholschäden? - Oleksandra Troian / Moment / Getty Images",
+      "author": "Jörg Blech"
+    },
+    {
+      "title": "Portugals berühmteste Liebesgeschichte Eine verhängnisvolle Affäre",
+      "teaser": "Um eine Staatskrise zu verhindern, ließ König Alfons im Jahr 1355 die Geliebte seines Sohnes töten. Ein blutiges Drama soll seinen Lauf genommen haben. Von Frank Thadeusz",
+      "url": "https://www.spiegel.de/geschichte/portugals-koenige-im-mittelalter-die-verhaengnisvolle-liebe-von-prinz-pedro-zu-ines-a-6cb11e33-50ad-44ac-84df-8a1924d7fe3d",
+      "image_title": "Eine verhängnisvolle Affäre - fine art images / INTERFOTO",
+      "author": "Frank Thadeusz"
+    },
+    {
+      "title": "Krise des transatlantischen Bündnisses Trump kam zurück – und Deutschland hatte keinen Plan. Wie Merkel und Scholz acht Jahre verstreichen ließen",
+      "teaser": "Ein ausgeschlagenes Dinner, ein Papier unter Verschluss, ein greiser US-Präsident: Insider berichten, Angela Merkel und Olaf Scholz hätten im Umgang mit Donald Trump versagt. Von René Pfister, Berlin",
       "url": "https://www.spiegel.de/politik/deutschland/wie-angela-merkel-und-olaf-scholz-beim-umgang-mit-dem-problem-donald-trump-versagten-a-5bf98553-e454-44d0-93e5-c2e01398b173",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/89c09473-8565-451d-976a-d916ba546caa_w488_r1.5_fpx33.33_fpy50.jpg",
-      "image_title": "Der Zerstörer Trump – und die vergeudeten Jahre von Merkel und Scholz - Jonathan Ernst / REUTERS",
+      "image_title": "Trump kam zurück – und Deutschland hatte keinen Plan. Wie Merkel und Scholz acht Jahre verstreichen ließen - Jonathan Ernst / REUTERS",
       "author": "René Pfister, Berlin"
     },
     {
@@ -139,34 +166,6 @@
       "title": "Zuversicht für 2027 Wie Menschen seelische Krisen überstehen – und was dabei helfen kann",
       "teaser": "Ob jemand aus einem Tief schnell zurück ins Leben findet, hängt von der inneren Widerstandskraft ab. Es ist eine Stärke, die sich trainieren lässt. Zwei Frauen und ein Mann erzählen, wie sie einen Schicksalsschlag bewältigt haben. Die SPIEGEL-Titelstory von Maik Großekathöfer",
       "url": "https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307"
-    },
-    {
-      "title": "Ein Jahr nach dem Brand in Crans-Montana Eine Katastrophe, die leicht hätte vermieden werden können",
-      "teaser": "41 Tote, 115 Verletzte: Die Brandkatastrophe von Crans-Montana hat die Schweiz zu Jahresbeginn erschüttert. Ein Land, das auf Ordnung und Gesetze hält, sucht bis heute nach einer Antwort: Wie konnten die Kontrollen versagen? Von Serafin Reiber",
-      "url": "https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte-a-0889ed6c-173a-4443-b8be-c3095fe1dfd1",
-      "image_title": "Eine Katastrophe, die leicht hätte vermieden werden können - Cyril Zingaro / EPA",
-      "author": "Serafin Reiber"
-    },
-    {
-      "title": "Nachruf auf Eishockeystar Schneitberger »Marmor, Stein und Eisen bricht, aber unser Otto nicht«",
-      "teaser": "Gebrochene Knochen hielten ihn kaum vom Eis fern, die Fans sangen für ihn: Otto Schneitberger prägte den Aufstieg der Düsseldorfer EG. Seine Verbindung zum Club hielt ein Leben lang. Von Peter Ahrens",
-      "url": "https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235",
-      "image_title": "»Marmor, Stein und Eisen bricht, aber unser Otto nicht« - WEREK / IMAGO",
-      "author": "Peter Ahrens"
-    },
-    {
-      "title": "Folgen der verschleppten Steuerreform Die Bundesregierung beschert uns den Januar-Blues",
-      "teaser": "Im neuen Jahr steigen die Sozialbeiträge teils heftig – aber die Entlastung bei der Steuer lässt auf sich warten: Vom Brutto bleibt teils viel weniger Netto als geplant. In unseren Tabellen erfahren Sie, was das für Sie bedeutet. Von Florian Diekmann",
-      "url": "https://www.spiegel.de/wirtschaft/service/steuerreform-verschleppt-die-bundesregierung-beschert-uns-den-januar-blues-a-6bebc6f4-28a9-4c8c-8793-20a2162cc643",
-      "image_title": "Die Bundesregierung beschert uns den Januar-Blues - Mariyariya / Moment / Getty Images",
-      "author": "Florian Diekmann"
-    },
-    {
-      "title": "Jahresrückblick SPIEGEL Debatte Über diese zehn Themen haben Sie 2026 am meisten diskutiert",
-      "teaser": "Mehr als 1300 Fragen zu aktuellen Nachrichten haben unsere Leserinnen und Leser dieses Jahr beschäftigt. Hier sind die zehn Debatten, die Sie am meisten interessiert haben. Sind Sie einer Meinung mit der Mehrheit? Testen Sie es! Von Tom Franke, Patrick Stotz und Rina Wilkin",
-      "url": "https://www.spiegel.de/politik/spiegel-debatte-diese-zehn-themen-haben-sie-2026-am-meisten-beschaeftigt-a-696beaaf-6655-4d51-9904-1fa060477ea4",
-      "image_title": "Über diese zehn Themen haben Sie 2026 am meisten diskutiert - [M] Mara Teichmann / DER SPIEGEL",
-      "author": "Tom Franke, Patrick Stotz und Rina Wilkin"
     }
   ]
 }

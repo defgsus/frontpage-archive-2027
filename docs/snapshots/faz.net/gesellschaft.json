@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:08+00:00",
+  "timestamp": "2027-01-01T22:29:32+00:00",
   "url": "https://www.faz.net/aktuell/gesellschaft/",
   "response": {
     "status": 200
@@ -38,9 +38,23 @@
   ],
   "articles": [
     {
+      "title": "Sturm „Eric“: 550.000 Haushalte in Frankreich ohne Strom – Eifelturm geschlossen",
+      "teaser": "Sturm „Eric“ trifft Frankreich mit heftigen Böen: Hunderttausende Haushalte sind ohne Strom, viele Züge fahren nicht. Auch ein wichtiges Wahrzeichen ist von Einschränkungen betroffen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/sturm-eric-in-frankreich-550-000-haushalte-ohne-strom-eiffelturm-geschlossen-accg-201820221.html"
+    },
+    {
+      "title": "Dänemark: Fähre läuft auf dem Weg nach Rostock auf Grund",
+      "teaser": "Eine Fahrt über die Ostsee vom dänischen Hafen Gedser nach Rostock endet abrupt, als die Fähre auf Grund läuft. Die Passagiere sitzen eine ganze Weile fest, bevor es weitergeht.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/scandlines-faehre-laeuft-vor-gedser-auf-grund-rund-290-passagiere-an-bord-accg-201820153.html",
+      "image_url": "https://media0.faz.net/image/w1200/3e71fb4c058e/w6000h3375x0y227/202701/c41e606b-554c-430c-9f0a-c55a0d301962/das-faehrschiff-berlin-der.webp",
+      "image_title": "Das Fährschiff „Berlin“ der Reederei Scandlines fährt in den Rostocker Hafen."
+    },
+    {
       "title": "Sternhimmel im Januar: Wenn Mira, die Wundersame, am Himmel leuchtet",
       "teaser": "Was bringt der Januarhimmel? Mit Mira ist ein Stern zu sehen, der sich regelmäßig aufbläht und wieder zusammensinkt. Ausgerechnet wenn der Stern am größten ist, leuchtet er am schwächsten.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/mira-was-den-stern-im-januar-2027-besonders-macht-accg-201797115.html"
+      "url": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/mira-was-den-stern-im-januar-2027-besonders-macht-accg-201797115.html",
+      "image_url": "https://media0.faz.net/image/w1200/35121a039671/w6144h3456x0y320/202612/07cfaf73-d3ed-4186-ae55-23cb009cdacf/die-sonne-kommt-naeher-hier.webp",
+      "image_title": "Die Sonne kommt näher: Hier warten die Menschen am 20. Dezember bei Evansville im amerikanischen Bundesstaat Indiana noch auf die Wintersonnenwende – Anfang Januar ist schon das nächste Highlight am Himmel zu sehen."
     },
     {
       "title": "Faszination Eisbaden: Der wirkliche Kick kommt nach dem Abtrocknen",
@@ -53,14 +67,14 @@
       "title": "Gedenken in Crans-Montana: „Wie oft habe ich mir gesagt, dass ich nicht hier sein sollte“",
       "teaser": "Auf der Gedenkfeier zum Brand von Crans-Montana spricht auch eine Überlebende: über den Tod ihrer Freunde und ihre Schuldgefühle. Der Bundespräsident verspricht Aufklärung – ohne die Fehler der Schweizer Justiz zu erwähnen.",
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-crans-montana-ueberlebende-charlotte-spricht-ueber-schuld-und-schmerz-accg-201818796.html",
-      "image_url": "https://media0.faz.net/image/w1200/537ea6a8e7c0/w5424h3051x0y185/202701/98906e38-6383-4a63-b920-6c1c6abbfcbc/charlotte-ueberlebte-die.webp",
+      "image_url": "https://media0.faz.net/image/w1100/537ea6a8e7c0/w5424h3051x0y185/202701/98906e38-6383-4a63-b920-6c1c6abbfcbc/charlotte-ueberlebte-die.webp",
       "image_title": "Charlotte überlebte die Katastrophe mit 30 Prozent verbrannter Hautfläche. Sechs ihrer Freunde starben."
     },
     {
       "title": "Traumjobs für 2027: Sie wissen, was Ragebait bedeutet? Dann werden Sie doch Gen-Z-Versteher!",
       "teaser": "Zwischen empörten Jugendlichen und Sicherheitskräften vermitteln, ein Motto für den Kanzler dichten und der KI die Apokalypse ausreden: die sieben besten Jobs, die im neuen Jahr zu vergeben sind.",
       "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/traumjobs-fuer-2027-werden-sie-redenschreiber-accg-201751431.html",
-      "image_url": "https://media0.faz.net/image/w1200/a331ca0e2563/w6258h3520x0y504/angebote/3988ca64-153d-46b6-a961-303bc94d12c3-imago_st_1031_17110001_0871423900.jpg/eine-demonstration-von-genz-z.webp",
+      "image_url": "https://media0.faz.net/image/w1100/a331ca0e2563/w6258h3520x0y504/angebote/3988ca64-153d-46b6-a961-303bc94d12c3-imago_st_1031_17110001_0871423900.jpg/eine-demonstration-von-genz-z.webp",
       "image_title": "Eine Demonstration von „Genz Z regelt“ in München am 31. Oktober 2026"
     },
     {
@@ -69,20 +83,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-warum-die-positive-bilanz-ein-armutszeugnis-ist-201819266.html",
       "image_url": "https://media0.faz.net/image/w1100/7aaab41cd790/w6144h3456x0y320/202701/0a2dc0ce-929c-41c3-b18c-29d23a75df78/und-wieder-berlin-unweit-der.webp",
       "image_title": "Und wieder Berlin: Unweit der Frankfurter Allee löscht die Feuerwehr in der Silvesternacht brennende Fahrzeuge."
-    },
-    {
-      "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Die Berliner Polizei verkündigt mehr als 400 Festnahmen. Zwei Menschen sterben.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
-      "image_url": "https://media0.faz.net/image/w1100/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
-      "image_title": "Feuerwerk zündet bei der Veranstaltung „Yeah27“ am Brandenburger Tor."
-    },
-    {
-      "title": "Unwetter in Kalifornien: So viel Regen wie seit 81 Jahren nicht",
-      "teaser": "Kalifornien erlebt historisches Nass. In Berkeley regnet es seit 50 Stunden ohne Unterlass. Die Fluten und vor allem Schneemassen könnten langfristig aber sogar gut für den Bundesstaat sein.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-in-kalifornien-so-viel-regen-wie-seit-mehr-als-80-jahren-nicht-accg-201819024.html",
-      "image_url": "https://media0.faz.net/image/w1100/78d743f84e4b/w3419h1923x91y0/202612/b45d1228-0c46-4028-be32-607d4bdf3950/ueberflutet-ein-paar-faehrt.webp",
-      "image_title": "Überflutet: Ein Paar fährt auf einem gesperrten Abschnitt der Sanford Road in der Nähe der Laguna de Santa Rosa durch tiefes Hochwasser."
     },
     {
       "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
@@ -109,18 +109,18 @@
       "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html"
     },
     {
-      "title": "Brief an Innenminister: 1,5 Millionen Menschen unterzeichnen Aufruf zu Böllerverbot",
-      "teaser": "Am 6. Januar soll der offene Brief an das Bundesinnenministerium übergeben werden. Die Deutsche Umwelthilfe, die die Aktion koordiniert, verweist auf extreme Feinstaubwerte, die in der Silvesternacht gemessen wurden.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/1-5-millionen-fordern-boellerverbot-brief-geht-ans-bundesinnenministerium-accg-201819160.html",
-      "image_url": "https://media0.faz.net/image/w880/52af9bfc8ffa/w5500h3094x0y95/202612/467f36f1-430a-4e33-a9c9-7f33d242103a/sorgt-auch-fuer-extreme.webp",
-      "image_title": "Sorgt auch für extreme Feinstaubwerte: Feuerwerk."
+      "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Die Berliner Polizei verkündigt mehr als 400 Festnahmen. Zwei Menschen sterben.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
+      "image_url": "https://media0.faz.net/image/w880/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
+      "image_title": "Feuerwerk zündet bei der Veranstaltung „Yeah27“ am Brandenburger Tor."
     },
     {
-      "title": "„day 13 post op“: Bill Kaulitz teilt Bilder nach Schönheitsoperation",
-      "teaser": "Erst moderierte er „Wetten, dass..?“, dann ließ er sein Gesicht umoperieren: Bill Kaulitz hatte schon im Podcast mit seinem Bruder von seinen umfangreichen Schönheitseingriffen berichtet. Jetzt zeigt er Fotos.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/bill-kaulitz-zeigt-fotos-nach-mehreren-schoenheitsoperationen-accg-201818984.html",
-      "image_url": "https://media0.faz.net/image/w880/3e57edc24cec/w6144h3456x0y21/202701/bd811d59-3bea-4c7e-8a95-574ed7eb58af/vor-dem-eingriff-bill-kaulitz.webp",
-      "image_title": "Vor dem Eingriff: Bill Kaulitz im Juli in Berlin"
+      "title": "Unwetter in Kalifornien: So viel Regen wie seit 81 Jahren nicht",
+      "teaser": "Kalifornien erlebt historisches Nass. In Berkeley regnet es seit 50 Stunden ohne Unterlass. Die Fluten und vor allem Schneemassen könnten langfristig aber sogar gut für den Bundesstaat sein.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-in-kalifornien-so-viel-regen-wie-seit-mehr-als-80-jahren-nicht-accg-201819024.html",
+      "image_url": "https://media0.faz.net/image/w880/78d743f84e4b/w3419h1923x91y0/202612/b45d1228-0c46-4028-be32-607d4bdf3950/ueberflutet-ein-paar-faehrt.webp",
+      "image_title": "Überflutet: Ein Paar fährt auf einem gesperrten Abschnitt der Sanford Road in der Nähe der Laguna de Santa Rosa durch tiefes Hochwasser."
     },
     {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
@@ -144,11 +144,11 @@
       "image_title": "Freund des offenen Wortes: Luca de Meo, der CEO des Luxuskonzerns Kering"
     },
     {
-      "title": "Nach den Feiertagen: Das Fest der Liebe zum Müll",
-      "teaser": "Vor Weihnachten sind die Paketboten im Dauereinsatz, danach schieben die Müllwerker Extraschichten. Was vom Fest übrig bleibt, sind Reste des übersteigerten Konsums.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/weihnachten-und-der-muell-wie-das-fest-der-liebe-zur-verschwendung-wurde-201801896.html",
-      "image_url": "https://media0.faz.net/image/w1100/f357d7911a54/w6144h3456x0y586/202612/741d0919-4817-49a6-8909-42ee17c3996c/in-den-tagen-danach.webp",
-      "image_title": "In den Tagen danach: Städtische Mitarbeiter beseitigen den Müll des Weihnachtsmarkts auf dem Römerberg in Frankfurt."
+      "title": "Anna Wintour: Im Sommer beging sie den vielleicht größten Fehler",
+      "teaser": "Nie wurde die ehemalige Chefin der amerikanischen „Vogue“ so stark kritisiert wie in diesem Jahr. Kein Wunder: Schon im Januar zeigte sie sich mit der geschmacksbefreiten Lauren Sánchez Bezos. Und es wurde nicht besser.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/besiegelt-2026-anna-wintours-karriereende-accg-201813268.html",
+      "image_url": "https://media0.faz.net/image/w1100/beaae603ab97/w6144h3456x0y320/202612/a46017fa-a1e7-4da0-a545-73f300704689/beim-met-ball-im-mai-anna.webp",
+      "image_title": "Beim Met Ball im Mai: Anna Wintour eröffnet die Modeausstellung im Metropolitan Museum in New York."
     },
     {
       "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",

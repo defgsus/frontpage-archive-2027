@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:59+00:00",
+  "timestamp": "2027-01-01T22:29:25+00:00",
   "url": "https://www.t-online.de/finanzen/",
   "response": {
     "status": 200
@@ -176,9 +176,15 @@
   ],
   "articles": [
     {
+      "title": "Deutscher Glashersteller kämpft ums Überleben",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101599578/insolvenz-bei-glaskoch-firma-hinter-leonardo-glaesern-muss-sich-sanieren.html",
+      "image_url": "https://images.t-online.de/2027/01/F4SOtAjepBfE/0x253:3504x1971/fit-in/1920x0/glaswaren-von-leonardo-auf-einer-messe.jpg",
+      "image_title": "Glaswaren von Leonardo auf einer Messe: Die Firma hinter der bekannten Marke aus Bad Driburg-Herste muss sich sanieren. (Archivfoto)"
+    },
+    {
       "title": "Das wird im neuen Jahr teurer",
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598866/preise-steigen-ab-januar-was-sprit-porto-und-deutschlandticket-nun-kosten.html",
-      "image_url": "https://images.t-online.de/2027/01/QBs2uxl2Jz3t/0x213:4138x2328/fit-in/1920x0/andrang-an-der-tankstelle-kurz-vor-zwoelf-an-silvester-oldenburg-deutschland-31-122026-kurz-vor-12-uhr-stehen-an-silvester-mehrere-autos-dicht-beieinander-vor-dem-shop-einer-aral-tankstelle-zwei-fussgaenger-sind-zwischen-den-fahrzeugen-zu-sehen-links-im-bild-stehen-das-aral-logo-und-die-kraftstoffpreistafel-zum-jahreswechsel-endet-der-tankrabatt-und-tankstellen-duerfen-ihre-kraftstoffpreise-wieder-zu-jeder-tageszeit-erhoehen-crowds-at-the-gas-station-shortly-before-midnight-on-new-year-s-eve-in-olden.jpg",
+      "image_url": "https://images.t-online.de/2027/01/QBs2uxl2Jz3t/4x0:4130x2753/fit-in/1920x0/andrang-an-der-tankstelle-kurz-vor-zwoelf-an-silvester-oldenburg-deutschland-31-122026-kurz-vor-12-uhr-stehen-an-silvester-mehrere-autos-dicht-beieinander-vor-dem-shop-einer-aral-tankstelle-zwei-fussgaenger-sind-zwischen-den-fahrzeugen-zu-sehen-links-im-bild-stehen-das-aral-logo-und-die-kraftstoffpreistafel-zum-jahreswechsel-endet-der-tankrabatt-und-tankstellen-duerfen-ihre-kraftstoffpreise-wieder-zu-jeder-tageszeit-erhoehen-crowds-at-the-gas-station-shortly-before-midnight-on-new-year-s-eve-in-olden.jpg",
       "image_title": "imago images 0891897971"
     },
     {
@@ -204,12 +210,6 @@
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598296/insolvenz-an-heiligabend-logistikfirma-mit-230-mitarbeitern-ist-insolvent.html",
       "image_url": "https://images.t-online.de/2026/12/SrWJCmaTJLty/1871x959:3252x2168/fit-in/1920x0/ein-schwerlasttransport-in-kiel-symbolbild-das-logistikunternehmen-hansa-meyer-hat-an-heiligabend-insolvenz-angemeldet.jpg",
       "image_title": "Ein Schwerlasttransport in Kiel (Symbolbild): Das Logistikunternehmen Hansa Meyer hat an Heiligabend Insolvenz angemeldet."
-    },
-    {
-      "title": "Bau-Gruppe stellt Insolvenzantrag",
-      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598034/insolvenz-naechste-grosse-bau-gruppe-insolvent-bis-zu-700-jobs-gefaehrdet.html",
-      "image_url": "https://images.t-online.de/2026/12/DXyy8iDfu7Jn/0x0:1280x853/fit-in/1280x0/image.webp",
-      "image_title": "Holztafelbau-Vorhangfassaden von Brünighoff, die bereits im Werk vollständig fertiggestellt worden waren, erden an einem Haus montiert."
     },
     {
       "title": "DAX Top Aktien heute",
@@ -287,6 +287,12 @@
       "image_title": "Ältere Frau prüft ihre Finanzen: Ob sich der Wechsel ins Altersvorsorgedepot kurz vor der Rente lohnt, hängt vom alten Vertrag ab."
     },
     {
+      "title": "Diesen Rentnern drohen Einschnitte ab Januar 2027",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101437238/rente-2027-krankengeld-trick-wo-rentner-mit-einschnitten-rechnen-muessen.html",
+      "image_url": "https://images.t-online.de/2026/09/1B5hYblhn6c0/0x0:2048x1365/fit-in/1920x0/wer-weiterarbeitet-sollte-rechnen-neue-regeln-treffen-arbeitende-rentner-mit-teilrente-beim-krankengeld-gibt-s-einschnitte.jpg",
+      "image_title": "Ein älterer Mann arbeitet in einer Autowerkstatt"
+    },
+    {
       "title": "Ab Januar sollten diese Minijobber ihren Lohnzettel prüfen",
       "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101596176/minijob-2027-mindestlohn-steigt-auf-14-60-euro-lohnzettel-pruefen.html",
       "image_url": "https://images.t-online.de/2026/12/31mxn1yrLpv0/0x0:5568x3712/fit-in/1920x0/asylant-asylbewerber-fluechtling-farbiger-mann-schwarzer-auslaendischer-arbeiter-arbeitnehmer-kuechenhilfe-in-der-gastronomie-aushilfe-minijobber-jobber-1-euro-job-minijob.jpg",
@@ -297,12 +303,6 @@
       "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-hoehere-beitrage-fuer-versicherte-dieser-krankenkassen.html",
       "image_url": "https://images.t-online.de/2026/12/L8b8P6mGY6Fn/0x0:4252x2835/fit-in/1920x0/gesundheitskarte-einer-krankenkasse-zahlreiche-kassen-heben-zum-jahreswechsel-ihre-zusatzbeitraege-an-bei-anderen-kassen-sinken-sie-derweil.jpg",
       "image_title": "Gesundheitskarte einer Krankenkasse: Zahlreiche Kassen heben zum Jahreswechsel ihre Zusatzbeiträge an, bei anderen Kassen sinken sie derweil."
-    },
-    {
-      "title": "Diese Versicherung verteuert sich auch 2027",
-      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/gebaeudeversicherung/id_101596318/wohngebaeudeversicherung-2027-warum-die-praemie-dieses-jahr-erneut-steigt.html",
-      "image_url": "https://images.t-online.de/2026/12/NHpkaHQgQm2o/0x0:8640x5760/fit-in/1920x0/bauarbeiter-begutachtet-bauarbeiten-die-gebaeudeversicherung-verteuert-sich-auch-2027.jpg",
-      "image_title": "Bauarbeiter begutachtet Bauarbeiten: Die Gebäudeversicherung verteuert sich auch 2027."
     },
     {
       "title": "Postbank Hotline – so erreichen Sie Ihr Kreditinstitut",

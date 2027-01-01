@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:48+00:00",
+  "timestamp": "2027-01-01T22:29:13+00:00",
   "url": "https://www.volksstimme.de/",
   "response": {
     "status": 200
@@ -44,22 +44,29 @@
   ],
   "articles": [
     {
+      "title": "Angriff, Waffen und Verletzte: 32 Einsätze halten zu Silvester die Polizei in der Börde in Atem",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/68fbe81e-396e-4532-a5ba-26aac2f10697.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Mit einer Schreckschusspistole ist ein Mann nach einem eskalierten Streit in der Börde auf seinen Nachbarn losgegangen.",
+      "topic": "Notfälle zum neuen Jahr"
+    },
+    {
       "title": "31-Jähriger sprengt sich mit Kugelbombe in den Tod",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5e6b3c32-a5d2-4ed0-921a-57c9f8500f10.jpeg?rect=0%2C156%2C2048%2C1152&width=100",
       "image_title": "In Karstädt explodierte Feuerwerk, für das man eine behördliche Genehmigung braucht. (Illustration)",
       "topic": "Silvesternacht"
     },
     {
-      "title": "So feierten die Magdeburger Silvester auf dem Weihnachtsmarkt",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/c98c4c30-1e5d-4b72-9b68-01f15f96321f.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
-      "image_title": "Einige Magdeburger sind am Silvesterabend auf dem Wintermarkt unterwegs. Auch Gäste aus Wiesbaden sind dabei.",
-      "topic": "Kein Feuerwerk, dafür Glühwein"
+      "title": "Körperverletzung und Waffen: Magdeburger Polizei zieht Bilanz für Silvesternacht",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/120add52-470f-41db-9c1b-84998be0f42a.jpeg?rect=0%2C205%2C4000%2C2249&width=100",
+      "image_title": "In der Silvesternacht gab es über 150 Einsätze der Polizei in Magdeburg.",
+      "topic": "Hunderte Einsatzkräfte"
     },
     {
-      "title": "Frauen in Burg mit Böllern beworfen: Die Polizei im Jerichower Land ermittelt",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/ba99991e-f37e-4219-a39f-ebdf30f6a7ba.jpeg?rect=64%2C75%2C3808%2C2539&width=100",
-      "image_title": "Verbotene Böller können große Schäden anrichten. In Burg wurden in der Silvesternacht Frauen beworfen.",
-      "topic": "Vorfall in der Silvesternacht"
+      "title": "So feierten die Magdeburger Silvester auf dem Weihnachtsmarkt",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/so-feierten-die-magdeburger-silvester-auf-dem-weihnachtsmarkt-4382528",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/817af738-6349-4dae-815b-6af648e282bd.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Einige Magdeburger sind am Silvesterabend auf dem Wintermarkt unterwegs. Auch Gäste aus Wiesbaden sind dabei.",
+      "topic": "Kein Feuerwerk, dafür Glühwein"
     },
     {
       "title": "Mehrere Tonnen Silvester-Müll: Schwerpunkt hat sich verlagert",
@@ -69,6 +76,20 @@
       "topic": "Abfall in Magdeburger Innenstadt"
     },
     {
+      "title": "Dramatische Silvesternacht im Harzkreis: Schwer verletzte Kinder, Wohnhausbrand, brennendes Auto",
+      "url": "https://www.volksstimme.de/lokal/wernigerode/dramatische-silvesternacht-im-harzkreis-schwer-verletzte-kinder-wohnhausbrand-brennendes-auto-4382502",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5497657a-c4b5-49fe-86ff-418489f7d3db.jpeg?rect=31%2C112%2C998%2C561&width=100",
+      "image_title": "Am Neujahrmorgen mussten Kameraden der Halberstädter Feuerwehr unter anderem zu einem Fahrzeugbrand in der Straße des 20. Juli ausrücken.",
+      "topic": "Einsätze zum Jahreswechsel 2026/27"
+    },
+    {
+      "title": "Silvesterbaby geboren: Patrik erblickt in Burg das Licht der Welt",
+      "url": "https://www.volksstimme.de/lokal/burg/silvesterbaby-geboren-patrik-erblickt-in-burg-das-licht-der-welt-4382547",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/64889376-cd68-435b-8cc7-3cffdfd2b1bd.jpeg?rect=0%2C606%2C1536%2C1024&width=100",
+      "image_title": "Patrick erblickte am 31. Dezember 2026 in der Burger Helios-Klinik das Licht der Welt.",
+      "topic": "Helios-Klinik Jerichower Land"
+    },
+    {
       "title": "Fast 300 Notrufe: So lief die Silvesternacht in Magdeburg",
       "url": "https://www.volksstimme.de/lokal/magdeburg/fast-300-notrufe-so-lief-die-silvesternacht-in-magdeburg-4382508",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/ecabc0bd-1841-4eef-8472-c90633579bc3.jpeg?rect=0%2C0%2C4000%2C2251&width=100",
@@ -76,11 +97,11 @@
       "topic": "Verletzungen und Brände"
     },
     {
-      "title": "Dramatische Silvesternacht im Harzkreis: Schwer verletzte Kinder, Wohnhausbrand, brennendes Auto",
-      "url": "https://www.volksstimme.de/lokal/wernigerode/dramatische-silvesternacht-im-harzkreis-schwer-verletzte-kinder-wohnhausbrand-brennendes-auto-4382502",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5497657a-c4b5-49fe-86ff-418489f7d3db.jpeg?rect=31%2C112%2C998%2C561&width=100",
-      "image_title": "Am Neujahrmorgen mussten Kameraden der Halberstädter Feuerwehr unter anderem zu einem Fahrzeugbrand in der Straße des 20. Juli ausrücken.",
-      "topic": "Einsätze zum Jahreswechsel 2026/27"
+      "title": "Für Feuerwehren in Havelberg startet das neue Jahr mit Brandeinsatz",
+      "url": "https://www.volksstimme.de/lokal/havelberg/fur-feuerwehren-in-havelberg-startet-das-neue-jahr-mit-brandeinsatz-4382613",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/09e54cda-d1c0-4260-ae2b-8c0e9ecb12a0.jpeg?rect=0%2C0%2C2542%2C1866&width=100",
+      "image_title": "Zum Brand auf einem Balkon in der Breiten Straße in Havelberg wurden die Feuerwehren aus Havelberg, Jederitz und Nitzow am Neujahrstag gegen 0.30 Uhr alarmiert.",
+      "topic": "Zweimal Alarm in der Neujahrsnacht"
     },
     {
       "title": "Explosion in Klötze: Täter sprengen Tankstelle auf – Betreiber spricht von „neuer Dimension“",
@@ -111,95 +132,74 @@
       "topic": "Sturz in den Innenstadt"
     },
     {
-      "title": "Silvesterbaby geboren: Patrik erblickt in Burg das Licht der Welt",
-      "url": "https://www.volksstimme.de/lokal/burg/silvesterbaby-geboren-patrik-erblickt-in-burg-das-licht-der-welt-4382547",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/64889376-cd68-435b-8cc7-3cffdfd2b1bd.jpeg?rect=0%2C606%2C1536%2C1024&width=100",
-      "image_title": "Patrick erblickte am 31. Dezember 2026 in der Burger Helios-Klinik das Licht der Welt.",
-      "topic": "Helios-Klinik Jerichower Land"
-    },
-    {
-      "title": "Brennendes Auto, Dachstuhlbrand und Feuer auf Balkon: So erlebte Stendals Feuerwehr Silvester",
-      "url": "https://www.volksstimme.de/blaulicht/stendal/brennendes-auto-dachstuhlbrand-und-feuer-auf-balkon-so-erlebte-stendals-feuerwehr-silvester-4382494",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/0a09d1e3-05ac-4871-82f8-2e9fa3d508e3.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Am Neujahrsmorgen hatten an der Poststraße in Stendal die Flammen eines brennenden Müllcontainers auf ein Fahrzeug übergegriffen und dies in Brand gesetzt.",
-      "topic": "Zwischen Feuerwerk und Flammen"
-    },
-    {
-      "title": "Zwei Brände zum Jahreswechsel: Erst Silvester, dann Neujahr muss die Feuerwehr ausrücken",
-      "url": "https://www.volksstimme.de/lokal/oebisfelde/zwei-brande-zum-jahreswechsel-erst-silvester-dann-neujahr-muss-die-feuerwehr-ausrucken-4382573",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/35cea668-8040-40ed-9123-4dfa498e6332.jpeg?rect=584%2C861%2C3204%2C1803&width=100",
-      "image_title": "Der erste Feuerwehreinsatz des Jahres führt die Kameraden zum Schildplatz. Nach dem Löschen kontrollieren sie den Bereich mit einer Wärmebildkamera auf mögliche Glutnester.",
-      "topic": "Alarm zwischen den Jahren"
-    },
-    {
-      "title": "Für Feuerwehren in Havelberg startet das neue Jahr mit Brandeinsatz",
-      "url": "https://www.volksstimme.de/lokal/havelberg/fur-feuerwehren-in-havelberg-startet-das-neue-jahr-mit-brandeinsatz-4382613",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/09e54cda-d1c0-4260-ae2b-8c0e9ecb12a0.jpeg?rect=0%2C0%2C2542%2C1866&width=100",
-      "image_title": "Zum Brand auf einem Balkon in der Breiten Straße in Havelberg wurden die Feuerwehren aus Havelberg, Jederitz und Nitzow am Neujahrstag gegen 0.30 Uhr alarmiert.",
-      "topic": "Zweimal Alarm in der Neujahrsnacht"
-    },
-    {
-      "title": "Roter Umschlag mit 2.000 Euro: Besondere Weihnachtspost erreicht Lebenshof bei Möckern",
-      "url": "https://www.volksstimme.de/lokal/burg/roter-umschlag-mit-2-000-euro-besondere-weihnachtspost-erreicht-lebenshof-bei-mockern-4381996",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/e9e40395-3cdd-4366-aa28-5643bf28e2cb.jpeg?rect=0%2C71%2C1366%2C768&width=100",
-      "image_title": "Nancy Riediger kümmert sich auf ihrem \"Tierseitenhof\" in Glienicke um alte, kranke und misshandelte Tiere.",
-      "topic": "Weihnachtsaktion für Tierschützer"
+      "title": "Arendseer Seeweg nahe Zießau blockiert",
+      "url": "https://www.volksstimme.de/lokal/arendsee/arendseer-seeweg-nahe-ziessau-blockiert-4382485",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/91846485-260f-41d4-9b04-fa513eb44be5.jpeg?rect=0%2C920%2C3000%2C1688&width=100",
+      "image_title": "Teile des Baumes mitten auf dem Weg.",
+      "topic": "Starker Wind"
     },
     {
       "title": "Sechs Freunde erleben drei Tage Darts-Wahnsinn: 5.000 Fans im Party-Ausnahmezustand",
-      "url": "https://www.volksstimme.de/lokal/sechs-freunde-erleben-drei-tage-darts-wahnsinn-5-000-fans-im-party-ausnahmezustand-4382569",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e964255d-a1d0-4e5d-a75b-8be81d756c5c.jpeg?rect=59%2C37%2C1488%2C836&width=100",
+      "url": "https://www.volksstimme.de/lokal/haldensleben/sechs-freunde-erleben-drei-tage-darts-wahnsinn-5-000-fans-im-party-ausnahmezustand-4382569",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/0e1b7b0b-dc49-4405-8075-d9461c98f6e6.jpeg?rect=59%2C37%2C1488%2C836&width=100",
       "image_title": "Auch abseits der Darts-Arena herrscht Partystimmung: Die sechs Freunde machen während ihres London-Ausflugs vor Molly’s Bar Halt und zeigen, dass sie auch außerhalb des „Ally Pally“ für jeden Spaß zu haben sind.",
       "topic": "Männer-Trip zur WM nach London"
     },
     {
-      "title": "Kommentar zur „Ein Herz für Spenden“-Aktion von Together Event: Mit Wertschätzung ins neue Jahr",
-      "url": "https://www.volksstimme.de/lokal/salzwedel/kommentar-zur-ein-herz-fur-spenden-aktion-von-together-event-mit-wertschatzung-ins-neue-jahr-4381774",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/58bc53cf-569d-4c03-99a3-2e46bbca366c.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
-      "image_title": "Leif Goetzie ist Reporter bei der Salzwedeler Volksstimme",
-      "topic": "Hilfsprojekt"
+      "title": "Silvesternacht in Burg: Fünf Einsätze für die Feuerwehr",
+      "url": "https://www.volksstimme.de/lokal/burg/silvesternacht-in-burg-funf-einsatze-fur-die-feuerwehr-4382606",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/99ec9e2e-4dcb-4ea4-8d60-c6e945af7e8b.jpeg?rect=13%2C236%2C1853%2C1234&width=100",
+      "image_title": "Die der Burger Innenstadt löschte die Feuerwehr mehrere brennende Müllcontainer.",
+      "topic": "Fehlalarme und brennende Container"
     },
     {
-      "title": "3,36 Millionen Euro für Bernburg, Schönebeck und Güsten: Diese Projekte profitieren",
-      "url": "https://www.volksstimme.de/lokal/schoenebeck/3-36-millionen-euro-fur-bernburg-schonebeck-und-gusten-diese-projekte-profitieren-4381638",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/a10718fc-6dd8-431e-9c9e-d6f2bf95dc3f.jpeg?rect=0%2C117%2C1920%2C1080&width=100",
-      "image_title": "Das Kurhaus in Bernburg wird saniert.",
-      "topic": "Städtebauförderung im Salzlandkreis"
+      "title": "Besonderer Jahresauftakt: Bachs Weihnachtsoratorium in Schwanebeck",
+      "url": "https://www.volksstimme.de/lokal/halberstadt/besonderer-jahresauftakt-bachs-weihnachtsoratorium-in-schwanebeck-4381567",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/b422e75e-e2ab-484b-b488-5055620e2e66.jpeg?rect=0%2C573%2C4000%2C2250&width=100",
+      "image_title": "Zahlreiche Hände werden gebraucht, um das Claviorganum in die Schwanebecker Kirche zu transportieren, wo es beim Weihnachtsoratorium eine wichtige Rolle spielen wird.",
+      "topic": "Veranstaltung im Vorharz"
     },
     {
-      "title": "Jahresrückblick mit vielen Bildern: Das war am Jahresbeginn 2026 in Zerbst los",
-      "url": "https://www.volksstimme.de/lokal/zerbst/jahresruckblick-mit-vielen-bildern-das-war-am-jahresbeginn-2026-in-zerbst-los-4381976",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ebeef6bd-97de-4a72-ae4d-4bb778e656d3.jpeg?rect=0%2C645%2C4000%2C2250&width=100",
-      "image_title": "6. Januar: Gemeinsamens und abwechselndes Singen auf beiden Elbseiten ist am Dreikönigstag an der Fähre Barby-Ronney zu erleben. Das „Über-Elbe-Singen“ findet zum fünften Mal statt und feiert kleines Jubiläum. Bei schönem Winterwetter kommen die Sänger zusammen.Fotos: Pwi",
-      "topic": "Jahresrückblick Teil 1"
+      "title": "Mehr als 1.000 Kommentare auf Facebook: Was ein Wernigeröder Unternehmer der AfD zu sagen hat",
+      "url": "https://www.volksstimme.de/lokal/wernigerode/mehr-als-1-000-kommentare-auf-facebook-was-ein-wernigeroder-unternehmer-der-afd-zu-sagen-hat-4382190",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/38505e4f-5ffd-4413-86c8-a94b9fa94650.jpeg?rect=0%2C0%2C4000%2C2250&width=100",
+      "image_title": "Der Wernigeröder Konditormeister Michael Wiecker hat zur Chocolart unter anderem eine neue Schokoladen-Stolle kreiert.",
+      "topic": "Debatte um Botschaft an Landesregierung"
     },
     {
-      "title": "Neue Wege am Magdeburger Strombrückenzug: Was jetzt wieder möglich ist und was nicht",
-      "url": "https://www.volksstimme.de/lokal/magdeburg/neue-wege-am-magdeburger-strombruckenzug-was-jetzt-wieder-moglich-ist-und-was-nicht-4381866",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7c6cd62d-dbe6-4faf-b097-f92089aa9a03.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
-      "image_title": "Rund um die Zollbrücke in Magdeburg wird weiter gebaut. Immerhin ist der Abschnitt zwischen Zollstraße und Mittelstraße inzwischen wieder frei.",
-      "topic": "Autofahrer und Fußgänger"
+      "title": "Lärm von A2 belastet Einwohner: Warum viele Fragen beim Lärmschutz bei Möser weiter offen sind",
+      "url": "https://www.volksstimme.de/lokal/burg/larm-von-a2-belastet-einwohner-warum-viele-fragen-beim-larmschutz-bei-moser-weiter-offen-sind-4381997",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c520241e-e56f-4270-8097-10e9b6433d55.jpeg?rect=0%2C0%2C1747%2C983&width=100",
+      "image_title": "Die Autobahn 2 bei Hohenwarthe. Hier ist der Autobahnlärm von der A2 besonders belastend.",
+      "topic": "Autobahn 2"
     },
     {
-      "title": "„Wein Stein“ an der Löderburger Bahn in Staßfurt schließt im Februar",
-      "url": "https://www.volksstimme.de/lokal/stassfurt/wein-stein-an-der-loderburger-bahn-in-stassfurt-schliesst-im-februar-4382515",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3a227eee-e96a-449a-8f83-49e0b282110b.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
-      "image_title": "Der Schließung der Magdeburger Filiale folgt die des Staßfurter Stammsitzes: „Wein Stein“ an der Löderburger Bahn schließt Ende Februar.",
-      "topic": "Staßfurter Geschäftswelt"
+      "title": "Mit vielen Fotos: Das sind die außergewöhnlichsten Dekorationen",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/mit-vielen-fotos-das-sind-die-aussergewohnlichsten-dekorationen-4382635",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e93ac58d-fdab-4211-9d93-1ae80319ae5b.jpeg?rect=0%2C375%2C4000%2C2250&width=100",
+      "image_title": "Bei der Lichterfahrt Magdeburg gibt es neben bunten Lichtern auch Plakate mit Statements.",
+      "topic": "Bunte Traktoren in der City"
     },
     {
-      "title": "In alter Werkstatt - Küchenmeister eröffnet offene Küche „S51“ mit Industriecharme in Osterburg",
-      "url": "https://www.volksstimme.de/lokal/osterburg/in-alter-werkstatt-kuchenmeister-eroffnet-offene-kuche-s51-mit-industriecharme-in-osterburg-4382570",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/67f8aea5-0eb2-4fcd-a486-aa5e10640a49.jpeg?rect=0%2C79%2C2122%2C1194&width=100",
-      "image_title": "Von der Mopedwerkstatt zur offenen Küche: Rudolf Sasse lädt ab diesem Jahr zu Veranstaltungen ins „S51“ in Osterburg (Altmark) ein.",
-      "topic": "Wo an Mopeds geschraubt wurde"
+      "title": "Mit Video: Handwerk, Tanz und Italienisch: Wie weit kommt man in einem Monat?",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/handwerk-tanz-und-italienisch-wie-weit-kommt-man-in-einem-monat-4381878",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e0c0bf20-199e-45d9-a289-9ff155b1be1c.jpeg?rect=0%2C0%2C1600%2C900&width=100",
+      "image_title": "Die Magdeburger Volksstimme-Reporterinnen Lena Bellon, Romy Bergmann und Sabine Lindenau (v. l.) stellen sich 2027 wieder eine Januar-Challenge. Sie wollen herausfinden, ob vier Wochen für eine neue Fähigkeit reichen.",
+      "topic": "Januar-Serie der Magdeburger Volksstimme"
     },
     {
-      "title": "Pfarrerin Henrike Kant geht in Babypause: Wie es mit Gottesdiensten und Veranstaltungen weitergeht",
-      "url": "https://www.volksstimme.de/lokal/burg/pfarrerin-henrike-kant-geht-in-babypause-wie-es-mit-gottesdiensten-und-veranstaltungen-weitergeht-4381987",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/2692d303-b08b-4467-9ac8-0ea0b3c5ab35.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Pfarrerin Henrike Kant verabschiedet sich zum neuen Jahr in eine Babypause.",
-      "topic": "Kirche Biederitz"
+      "title": "Nach 60 Jahren in der Pumpenfabrik Oschersleben: Joachim Kunkel nimmt Abschied",
+      "url": "https://www.volksstimme.de/lokal/oschersleben/nach-60-jahren-in-der-pumpenfabrik-oschersleben-joachim-kunkel-nimmt-abschied-4381770",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/0ded5394-3f56-453f-ad24-5b60605bc2e5.jpeg?rect=275%2C74%2C1171%2C821&width=100",
+      "image_title": "Der Geschäftsführer der Oddesse Pumpen- und Motorenfabrik Oschersleben, Joachim Kunkel, bekommt zum Abschied ein Präsent von der Belegschaft.",
+      "topic": "Wirtschaft in der Börde"
+    },
+    {
+      "title": "Sprachförderung in Kitas: Warum ein einheitliches Konzept entwickelt wird",
+      "url": "https://www.volksstimme.de/lokal/salzwedel/sprachforderung-in-kitas-warum-ein-einheitliches-konzept-entwickelt-wird-4381802",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7f205276-ebf1-4ad1-9364-0bb4796d4d0b.jpeg?rect=0%2C584%2C3252%2C1830&width=100",
+      "image_title": "Die Sprachkompetenz von Klindern soll in den Kitas des Altmarkkreises gesteigert werden.",
+      "topic": "Veränderungen im Altmarkkreis"
     },
     {
       "title": "Verurteilter Kriegsverbrecher sitzt jetzt in der Justizvollzugsanstalt Burg seine Strafe ab",
@@ -237,6 +237,20 @@
       "topic": "Prozess am Magdeburger Landgericht"
     },
     {
+      "title": "Zwei Männer in Burg von Unbekannten zusammengeschlagen",
+      "url": "https://www.volksstimme.de/blaulicht/burg/zwei-manner-in-burg-von-unbekannten-zusammengeschlagen-4382628",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/c8c4267b-94f4-4cfa-8bf2-cea759595421.jpeg?rect=88%2C67%2C3836%2C2558&width=100",
+      "image_title": "Die Polizei in Burg musste in der Silvesternacht eine Schlägerei in der Innenstadt beenden.",
+      "topic": "Polizeieinsatz in der Silvesternacht"
+    },
+    {
+      "title": "Brennendes Auto, Dachstuhlbrand und Feuer auf Balkon: So erlebte Stendals Feuerwehr Silvester",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/brennendes-auto-dachstuhlbrand-und-feuer-auf-balkon-so-erlebte-stendals-feuerwehr-silvester-4382494",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/0a09d1e3-05ac-4871-82f8-2e9fa3d508e3.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Am Neujahrsmorgen hatten an der Poststraße in Stendal die Flammen eines brennenden Müllcontainers auf ein Fahrzeug übergegriffen und dies in Brand gesetzt.",
+      "topic": "Zwischen Feuerwerk und Flammen"
+    },
+    {
       "title": "Autofahrt endet in Burg: Ohne Kennzeichen und Versicherung erwischt",
       "url": "https://www.volksstimme.de/blaulicht/burg/autofahrt-endet-in-burg-ohne-kennzeichen-und-versicherung-erwischt-4382169",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1b7e5f4f-80ab-4d35-9313-1fb0d7d61d85.jpeg?rect=0%2C143%2C3596%2C2023&width=100",
@@ -258,35 +272,6 @@
       "topic": "Nächtlicher Brand"
     },
     {
-      "title": "Einbruch in Magdeburg: Täter stehlen Schmuck und Bargeld aus Einfamilienhaus",
-      "url": "https://www.volksstimme.de/blaulicht/magdeburg/einbruch-in-magdeburg-tater-stehlen-schmuck-und-bargeld-aus-einfamilienhaus-4381703",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/44517265-cac0-495e-9933-b7fa44f0dcf0.jpeg?rect=0%2C125%2C2048%2C1152&width=100",
-      "image_title": "Nach einem Einbruch in Magdeburg ermittelt die Polizei.",
-      "topic": "Ermittlungen laufen"
-    },
-    {
-      "title": "Falsche Polizisten in Magdeburg: Betrüger wollen 86-Jährigen ausspionieren",
-      "url": "https://www.volksstimme.de/blaulicht/magdeburg/falsche-polizisten-in-magdeburg-betruger-wollen-86-jahrigen-ausspionieren-4381699",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ffd32459-ebcc-49b1-bf57-a65b50f76532.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Wegen des Verdachts des Betruges ermittelt die Magdeburger Polizei.",
-      "topic": "Anzeige aufgenommen"
-    },
-    {
-      "title": "Landrat Markus Bauer tritt aus der SPD aus - weitere Genossen folgen ihm",
-      "url": "https://www.volksstimme.de/lokal/stassfurt/spd-landrat-markus-bauer-parteiaustritt-afd-4381710",
-      "topic": "Sachsen-Anhalt"
-    },
-    {
-      "title": "65 Ehejahre: Mit einer dreisten Lüge rettete ein Wernigeröder seine große Liebe",
-      "url": "https://www.volksstimme.de/lokal/wernigerode/65-ehejahre-mit-einer-dreisten-luge-rettete-ein-wernigeroder-seine-grosse-liebe-4381234",
-      "topic": "Eiserne Hochzeit im Harz"
-    },
-    {
-      "title": "Einsturzgefahr für Jugendherberge: Aufmerksame Nachbarin hat offenbar noch Schlimmeres verhindert",
-      "url": "https://www.volksstimme.de/lokal/magdeburg/einsturz-jugendherberge-sperrung-grosseinsatz-gefahr-4382020",
-      "topic": "Großalarm für Feuerwehr und THW"
-    },
-    {
       "title": "Mehrere Tonnen Silvester-Müll: Schwerpunkt hat sich verlagert",
       "url": "https://www.volksstimme.de/lokal/magdeburg/mehrere-tonnen-silvester-mull-schwerpunkt-hat-sich-verlagert-4382493",
       "topic": "Abfall in Magdeburger Innenstadt"
@@ -295,6 +280,21 @@
       "title": "Margot Honecker war dagegen: Lehrerin gründet Schülerzeitung in der DDR",
       "url": "https://www.volksstimme.de/lokal/salzwedel/margot-honecker-war-dagegen-lehrerin-grundet-schulerzeitung-in-der-ddr-4381881",
       "topic": "Schulgeschichte aus Henningen"
+    },
+    {
+      "title": "65 Ehejahre: Mit einer dreisten Lüge rettete ein Wernigeröder seine große Liebe",
+      "url": "https://www.volksstimme.de/lokal/wernigerode/65-ehejahre-mit-einer-dreisten-luge-rettete-ein-wernigeroder-seine-grosse-liebe-4381234",
+      "topic": "Eiserne Hochzeit im Harz"
+    },
+    {
+      "title": "Landrat Markus Bauer tritt aus der SPD aus - weitere Genossen folgen ihm",
+      "url": "https://www.volksstimme.de/lokal/stassfurt/spd-landrat-markus-bauer-parteiaustritt-afd-4381710",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
+      "title": "So feierten die Magdeburger Silvester auf dem Weihnachtsmarkt",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/so-feierten-die-magdeburger-silvester-auf-dem-weihnachtsmarkt-4382528",
+      "topic": "Kein Feuerwerk, dafür Glühwein"
     },
     {
       "title": "Abgesagt! 1. FC Lok Stendal gegen Tennis Borussia Berlin: Wer wird gewinnen?",
@@ -409,6 +409,13 @@
       "topic": "Podcast „2,1 Millionen”"
     },
     {
+      "title": "FCM-Trainingsauftakt am Sonnabend wird spannende Fragen beantworten",
+      "url": "https://www.volksstimme.de/sport/1-fc-magdeburg/fcm-trainingsstart-personalthemen-einheit-am-sonnabend-4382652",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/7c35da59-a269-4606-b8bc-75fde7ab5591.jpeg?rect=334%2C125%2C3385%2C1904&width=100",
+      "image_title": "Die Profis des 1. FC Magdeburg kehren auf den Rasen zurück.",
+      "topic": "OFFENE PERSONALIEN"
+    },
+    {
       "title": "Wahnsinns-Sieg, Ungeschlagen-Serie und der FC Bayern: Die Höhepunkte des FCM-Jahres",
       "url": "https://www.volksstimme.de/sport/1-fc-magdeburg/fcm-jahr-2026-rueckblick-die-zehn-hoehepunkte-4381561",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/095a350a-e232-40ba-a084-44760abb9c0e.jpeg?rect=0%2C306%2C4000%2C2250&width=100",
@@ -423,41 +430,62 @@
       "topic": "erster teil"
     },
     {
-      "title": "Von Schork zu Jaekel: 2026 war beim FCM ein Jahr der Veränderung",
-      "url": "https://www.volksstimme.de/sport/1-fc-magdeburg/fcm-peer-jaekel-fuehrung-befoerderung-geschaeftsfuehrer-4381238",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/29/bad35fea-50a4-4266-8806-1ab6bc29f083.jpeg?rect=554%2C328%2C1973%2C1110&width=100",
-      "image_title": "Auch nach dem Abschied als Sportgeschäftsführer fieberte Otmar Schork schon mehrfach bei Heimspielen des 1. FC Magdeburg auf der Tribüne mit.",
-      "topic": "WIRD DER SPORTDIREKTOR 2027 befördert?"
-    },
-    {
-      "title": "4:0 – SV Allemannia 08 Jessen behält gegen HSV Gröbern eindeutig die Oberhand",
-      "teaser": "Fußball-Landesklasse 4: Mit einem überzeugenden 4:0 (4:0) ging der SV Allemannia 08 Jessen von Trainer Julius Sahr aus dem Spiel mit dem HSV Gröbern vom Platz.",
-      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-4-sachsen-anhalt/4-0-sv-allemannia-08-jessen-behalt-gegen-hsv-grobern-eindeutig-die-oberhand-4373042",
+      "title": "SV Allemannia 08 Jessen klar überlegen im Spiel gegen HSV Gröbern – 4:0",
+      "teaser": "Der SV Allemannia 08 Jessen unter Leitung von Trainer Julius Sahr feierte einen überlegenen Erfolg über den HSV Gröbern mit einem 4:0 (4:0) in der Fußball-Landesklasse 4-Partie.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-4-sachsen-anhalt/sv-allemannia-08-jessen-klar-uberlegen-im-spiel-gegen-hsv-grobern-4-0-4373042",
       "topic": "Ergebnis 13. Spieltag"
     },
     {
-      "title": "Überdeutlicher Sieg für VfB Germania Halberstadt 2 gegen FC Einheit Wernigerode II mit 8:1",
-      "teaser": "Kantersieg für den VfB Germania Halberstadt 2: Am 13. Spieltag der Fußball-Landesklasse 3 konnten die Gastgeber einen souveränen Sieg gegen den FC Einheit Wernigerode II feiern. Vor 42 Zuschauern gewann das Team 8:1 (5:0).",
-      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-3-sachsen-anhalt/uberdeutlicher-sieg-fur-vfb-germania-halberstadt-2-gegen-fc-einheit-wernigerode-ii-mit-8-1-4372738",
+      "title": "Kantersieg für VfB Germania Halberstadt 2 gegen FC Einheit Wernigerode II mit 8:1",
+      "teaser": "Kantersieg für den VfB Germania Halberstadt 2: Am 13. Spieltag der Fußball-Landesklasse 3 konnten die Gastgeber einen souveränen Erfolg gegen den FC Einheit Wernigerode II feiern. Vor 42 Zuschauern gewann das Team 8:1 (5:0).",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-3-sachsen-anhalt/kantersieg-fur-vfb-germania-halberstadt-2-gegen-fc-einheit-wernigerode-ii-mit-8-1-4372738",
       "topic": "Ergebnis 13. Spieltag"
     },
     {
-      "title": "4:0 – SV Lok Aschersleben im Spiel gegen SV Einheit Bernburg deutlich souverän",
-      "teaser": "Fußball-A-Junioren Landesliga Staffel II: Mit einem beeindruckenden 4:0 (2:0) ging der SV Lok Aschersleben von Trainer Florian Schmuck aus dem Duell mit dem SV Einheit Bernburg vom Platz.",
-      "url": "https://www.volksstimme.de/sport/fussball-landesliga-2-a-sachsen-anhalt/4-0-sv-lok-aschersleben-im-spiel-gegen-sv-einheit-bernburg-deutlich-souveran-4372724",
+      "title": "4:0 – SV Lok Aschersleben behält gegen SV Einheit Bernburg eindeutig den Vorteil",
+      "teaser": "Einen überragenden Sieg in der Fußball-A-Junioren Landesliga Staffel II errangen Florian Schmuck und sein Team SV Lok Aschersleben gegen den SV Einheit Bernburg – die überlegene Leistung spiegelt sich in einem 4:0 (2:0) wider.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesliga-2-a-sachsen-anhalt/4-0-sv-lok-aschersleben-behalt-gegen-sv-einheit-bernburg-eindeutig-den-vorteil-4372724",
       "topic": "Ergebnis 12. Spieltag"
     },
     {
-      "title": "Kantersieg für SG Reußen gegen FC Hettstedt mit 7:0",
-      "teaser": "Fußball-Landesklasse 5: Mit einem unfassbaren 7:0 (4:0) fegte das Team der SG Reußen den FC Hettstedt am Samstag vom Platz.",
-      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-5-sachsen-anhalt/kantersieg-fur-sg-reussen-gegen-fc-hettstedt-mit-7-0-4368714",
+      "title": "SG Reußen siegt gegen FC Hettstedt mit haushohem 7:0",
+      "teaser": "Fußball-Landesklasse 5: Mit einem unfassbaren 7:0 (4:0) fegte das Team der SG Reußen den FC Hettstedt am Samstag vom Spielfeld.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-5-sachsen-anhalt/sg-reussen-siegt-gegen-fc-hettstedt-mit-haushohem-7-0-4368714",
       "topic": "Ergebnis 12. Spieltag"
     },
     {
-      "title": "1:1 – Zörbiger FC und SG Reußen spielen remis",
-      "teaser": "Ein 1:1 (0:0)-Unentschieden war das Ergebnis des Aufeinandertreffens von Zörbiger FC und SG Reußen am 13. Spieltag der Fußball-Landesklasse 5.",
-      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-5-sachsen-anhalt/1-1-zorbiger-fc-und-sg-reussen-spielen-remis-4372964",
+      "title": "5:0 – SV Kelbra behält gegen Sportring Mücheln eindeutig die Oberhand",
+      "teaser": "Einen herausragenden Sieg in der Fußball-Landesklasse 6 errangen Marcus Gothe und sein Team SV Kelbra gegen den Sportring Mücheln – die überlegene Leistung spiegelt sich in einem 5:0 (0:0) wider.",
+      "url": "https://www.volksstimme.de/sport/fussball-landesklasse-6-sachsen-anhalt/5-0-sv-kelbra-behalt-gegen-sportring-mucheln-eindeutig-die-oberhand-4372959",
       "topic": "Ergebnis 13. Spieltag"
+    },
+    {
+      "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten-4382665",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5d17a586-1d25-4830-acd7-68cf4d0dd798.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Über Trumps weiteres Vorgehen im Iran-Krieg wird seit Tagen spekuliert. (Archivbild)",
+      "topic": "Iran-Konflikt"
+    },
+    {
+      "title": "Neujahrs-Waffenruhe in der Ukraine beendet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/neujahrs-waffenruhe-in-der-ukraine-beendet-4382428",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/f420b1fb-6830-4423-b3bc-82f965753361.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die zweite von insgesamt drei Feuerpausen im Ukraine-Krieg rund um den Jahreswechsel ist abgelaufen. (Archivbild)",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kreise-viele-tote-bei-neuen-angriffen-israels-in-gaza-4382452",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/1891bb2d-bb5e-479d-a574-3cf6f82d3aff.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Trotz Waffenruhe gibt es weiterhin Angriffe im Gazastreifen. (Archivbild)",
+      "topic": "Nahost"
+    },
+    {
+      "title": "14 Lotto-Millionäre auf einmal",
+      "url": "https://www.volksstimme.de/panorama/aufgespiesst/14-lotto-millionare-auf-einmal-4382634",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e21dc181-5675-432d-b7d6-dc96714e33c1.jpeg?rect=0%2C157%2C4000%2C2251&width=100",
+      "image_title": "So viele richtige Nummern.",
+      "topic": "Aufgespießt"
     },
     {
       "title": "Jahrestag der Revolution: Kubas Führung zeigt Zuversicht",
@@ -481,13 +509,6 @@
       "topic": "Recherchen in alten Briefen"
     },
     {
-      "title": "Nur kurze Atempause für Ukraine durch Neujahrswaffenruhe",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nur-kurze-atempause-fur-ukraine-durch-neujahrswaffenruhe-4382428",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/b7b7d68a-2280-44a2-9d92-c62188f47524.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Die Aussichten für die Ukraine sind auch 2027 schwierig.",
-      "topic": "Krieg gegen die Ukraine"
-    },
-    {
       "title": "Der Mindestlohn beträgt nun 14,60 Euro",
       "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/der-mindestlohn-betragt-nun-14-60-euro-4382540",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/0dc98e4d-73e5-4afe-9ed0-1f84cdbeeae6.jpeg?rect=0%2C137%2C2048%2C1152&width=100",
@@ -507,27 +528,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e9edc53d-6e84-4d95-be5a-b5db10002088.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
       "image_title": "Wurde die CDU erneut gehackt? (Symbolbild)",
       "topic": "Cyberkriminalität"
-    },
-    {
-      "title": "Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/trump-gegen-kanada-geht-der-zollkrieg-in-die-nachste-runde-4382306",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e2697b57-15d4-4541-95a4-d78ecde7fcf8.jpeg?rect=0%2C83%2C2048%2C1152&width=100",
-      "image_title": "Der Handelsstreit zwischen den USA und Kanada ist eskaliert.",
-      "topic": "Handelsstreit eskaliert"
-    },
-    {
-      "title": "Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kreise-viele-tote-bei-neuen-angriffen-israels-in-gaza-4382452",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/50561556-0818-46be-aa05-c264a699f52f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Trotz Waffenruhe gibt es weiterhin Angriffe im Gazastreifen. (Archivbild)",
-      "topic": "Nahost"
-    },
-    {
-      "title": "Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/krankenkassen-zusatzbeitrage-bleiben-insgesamt-stabil-4382332",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/21c9ae1f-07c3-4468-a049-0f28efdef621.jpeg?rect=0%2C73%2C2048%2C1152&width=100",
-      "image_title": "Die Zusatzbeiträge der gesetzlichen Krankenkassen bleiben insgesamt stabil.",
-      "topic": "Krankenkassen"
     },
     {
       "title": "Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",

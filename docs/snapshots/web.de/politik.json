@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:02+00:00",
+  "timestamp": "2027-01-01T22:29:25+00:00",
   "url": "https://web.de/magazine/politik/",
   "response": {
     "status": 200
@@ -38,10 +38,16 @@
   ],
   "articles": [
     {
-      "title": "2027 wird wegweisendes Wahljahr für Europa",
-      "url": "https://web.de/magazine/politik/frankreich-italien-polen-2027-wegweisendes-wahljahr-europa-43104704",
-      "topic": "Frankreich, Italien und Polen",
-      "image_url": "https://i0.web.de/image/722/43104722,pd=1,f=responsive169-w950.jpg"
+      "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+      "url": "https://web.de/magazine/politik/us-politik/medien-trump-regierung-iran-beraten-43105750",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/752/43105752,pd=1,f=responsive169-w950/us-praesident-donald-trump.jpg"
+    },
+    {
+      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
+      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
+      "topic": "Analyse \"Hinterhof Lateinamerika\"",
+      "image_url": "https://i0.web.de/image/372/43085372,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Wer ab 2009 geboren wurde, darf in Großbritannien nie wieder Tabak kaufen",
@@ -84,12 +90,6 @@
       "url": "https://web.de/magazine/politik/inland/spd-riesige-hoffnung-erfolgsrezept-birgt-dilemma-43068226",
       "topic": "Porträt Manuela Schwesig",
       "image_url": "https://i0.web.de/image/390/43068390,pd=9,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "CDU-Innenminister mit Vorschlag: Wohngeld soll Heimbewohner entlasten",
-      "url": "https://web.de/magazine/politik/videos/inland/cdu-innenminister-vorschlag-wohngeld-heimbewohner-entlasten-43101434",
-      "topic": "Video Kosten in Pflegeheimen",
-      "image_url": "https://i0.web.de/image/436/43101436,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
@@ -164,6 +164,12 @@
       "image_url": "https://i0.web.de/image/300/43102300,pd=1,f=responsive169-w450/regierung-israel.jpg"
     },
     {
+      "title": "CDU-Innenminister mit Vorschlag: Wohngeld soll Heimbewohner entlasten",
+      "url": "https://web.de/magazine/politik/videos/inland/cdu-innenminister-vorschlag-wohngeld-heimbewohner-entlasten-43101434",
+      "topic": "Video Kosten in Pflegeheimen",
+      "image_url": "https://i0.web.de/image/436/43101436,pd=2,f=responsive169-w450.jpg"
+    },
+    {
       "title": "SPD-Politiker attackiert Ministerin: \"Frau Reiche schützt die Ticket-Mafia\"",
       "url": "https://web.de/magazine/politik/videos/inland/spd-politiker-attackiert-ministerin-reiche-schuetzt-ticket-mafia-43101538",
       "topic": "Video Gesetz gegen Ticket-Wucher",
@@ -192,12 +198,6 @@
       "url": "https://web.de/magazine/politik/videos/us-politik/trump-bestaetigt-gespraeche-kuba-43097962",
       "topic": "Video Nach Militärschlag",
       "image_url": "https://i0.web.de/image/964/43097964,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Verbraucherschützer kritisieren höhere Zuzahlungen für Medikamente",
-      "url": "https://web.de/magazine/politik/videos/inland/verbraucherschuetzer-kritisieren-hoehere-zuzahlungen-medikamente-43097974",
-      "topic": "Video Sparpaket im Gesundheitswesen",
-      "image_url": "https://i0.web.de/image/976/43097976,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:00+00:00",
+  "timestamp": "2027-01-01T22:29:25+00:00",
   "url": "https://www.heise.de/newsticker/wirtschaft/",
   "response": {
     "status": 200
@@ -20,8 +20,13 @@
   ],
   "articles": [
     {
-      "title": "Tesla zeigt Optimus 3: Bis Fußballbundesliga-Niveau ist's noch ein Stück",
-      "teaser": "Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fußball spielen. Die Bewegungen wirken recht geschmeidig.",
+      "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+      "teaser": "Photovoltaikanlagen haben 2026 in Deutschland etwas mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen. Teures Gas trieb den Strompreis nach oben.",
+      "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html"
+    },
+    {
+      "title": "Tesla zeigt Roboter Optimus Gen 3Bis Fußballbundesliga-Niveau ist's noch ein Stück",
+      "teaser": "Tesla zeigt Videos, in denen Optimus Gen 3 Fußball spielt. Die Bewegungen des humanoiden Roboters wirken geschmeidig.",
       "url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html"
     },
     {
@@ -37,12 +42,6 @@
       "image_title": "Bahn-Chefin Evelyn Palla"
     },
     {
-      "title": "Berlin, Leipzig, HeidelbergWasserstoff-Müllwagen massenhaft außer Betrieb",
-      "teaser": "Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still. Der Bund streicht die Förderung, Städte setzen auf Batterie.",
-      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
-      "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
-    },
-    {
       "title": "HintergrundSpeicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
       "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
       "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
@@ -55,6 +54,12 @@
     {
       "title": "HintergrundKommentar: Selftracking und die Macht der Zahlen",
       "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "Berlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",
+      "teaser": "Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still, in Leipzig und Heidelberg gibt es Pannen. Der Bund streicht die Förderung, Städte setzen auf Batterie.",
+      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
+      "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
     },
     {
       "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
@@ -139,12 +144,6 @@
       "teaser": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
       "url": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html",
       "image_title": "Das Logo der Firma, das aus einem stilisierten \"M\" und dem Text \"Megaspeed International\" besteht."
-    },
-    {
-      "title": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
-      "teaser": "Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.",
-      "url": "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html",
-      "image_title": "Competition,In,Advanced,Technology,Between,Us,And,China.,Semiconductor,Chips"
     },
     {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",

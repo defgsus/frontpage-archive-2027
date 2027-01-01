@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:12+00:00",
+  "timestamp": "2027-01-01T22:29:37+00:00",
   "url": "https://www.spiegel.de/geschichte/",
   "response": {
     "status": 200
@@ -37,6 +37,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Portugals berühmteste Liebesgeschichte Eine verhängnisvolle Affäre",
+      "teaser": "Um eine Staatskrise zu verhindern, ließ König Alfons im Jahr 1355 die Geliebte seines Sohnes töten. Ein blutiges Drama soll seinen Lauf genommen haben. Von Frank Thadeusz",
+      "url": "https://www.spiegel.de/geschichte/portugals-koenige-im-mittelalter-die-verhaengnisvolle-liebe-von-prinz-pedro-zu-ines-a-6cb11e33-50ad-44ac-84df-8a1924d7fe3d",
+      "image_title": "Eine verhängnisvolle Affäre - fine art images / INTERFOTO",
+      "author": "Frank Thadeusz"
+    },
     {
       "title": "Desaster von Eyemouth Der Sturm machte 73 Frauen zu Witwen. 263 Kinder verloren ihre Väter",
       "teaser": "Der 14. Oktober 1881 geht als Schwarzer Freitag in die britische Geschichte ein. Ein Orkan überfällt die Fischer vor der Ostküste Schottlands. Im Hafen von Eyemouth zählt man 129 Tote. Wie konnte das geschehen? Von Olaf Kanter",
@@ -164,12 +171,6 @@
       "url": "https://www.spiegel.de/geschichte/offiziere-im-zweiten-weltkrieg-was-hans-lothar-domroese-mit-dem-spiegel-tool-ueber-seinen-vater-herausfand-a-4fabee3c-dcd2-46f3-ab1f-ed85abfbfee5",
       "image_title": "»Passionierter Offizier, guter Kamerad, steht zur nationalsozialistischen Weltanschauung« - Privat; Anja Segermann / DER SPIEGEL",
       "author": "Frederik Seeler"
-    },
-    {
-      "title": "Kurz erklärt im Video So recherchieren Sie im neuen Nazi-Archiv mit dem SPIEGEL-Chatbot",
-      "teaser": "Neue Datensätze, neue Funktionen: Der SPIEGEL hat Millionen Akten aus der Hitlerzeit aufbereitet. Redakteurin Eva-Maria Schnurr und Dokumentationsjournalist Gerret von Nordheim erklären, wie das Nazi-Archiv funktioniert.",
-      "url": "https://www.spiegel.de/geschichte/nazi-archiv-zu-wehrmacht-offizieren-ss-sa-so-recherchieren-sie-im-neuen-das-neue-tool-des-spiegel-a-f0a0b4a7-80ea-40b6-9884-da57d3719d2b",
-      "image_title": "So recherchieren Sie im neuen Nazi-Archiv mit dem SPIEGEL-Chatbot - SPIEGEL"
     }
   ]
 }

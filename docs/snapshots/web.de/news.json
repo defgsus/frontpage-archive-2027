@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:55+00:00",
+  "timestamp": "2027-01-01T22:29:20+00:00",
   "url": "https://web.de/magazine/news/",
   "response": {
     "status": 200
@@ -38,22 +38,107 @@
   ],
   "articles": [
     {
+      "title": "Sturm fegt durch Frankreich - Auswirkungen auch in Deutschland zu spüren",
+      "url": "https://web.de/magazine/panorama/wetter/sturm-fegt-frankreich-auswirkungen-deutschland-spueren-43105582",
+      "topic": "550.000 Haushalte ohne Strom",
+      "image_url": "https://i0.web.de/image/584/43105584,pd=2,f=responsive169-w300/wetter-frankreich.jpg"
+    },
+    {
+      "title": "Siegmund: Geben Sie uns eine faire Chance",
+      "url": "https://web.de/magazine/politik/videos/siegmund-faire-chance-43105756",
+      "topic": "Video Politik",
+      "image_url": "https://i0.web.de/image/758/43105758,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Neujahrs-\"Tatort: Schützenfest\": Wie gefährlich sind Sportwaffen?",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/neujahrs-tatort-schuetzenfest-gefaehrlich-sportwaffen-43076268",
+      "topic": "Galerie Krimi im Check",
+      "image_url": "https://i0.web.de/image/170/43076170,pd=1,f=responsive169-w300/charlotte-lindholm-maria-furtwaengler.jpg"
+    },
+    {
+      "title": "\"Traumschiff\" mit Florian Silbereisen und Uschi Glas: Fremdscham mit Meerblick",
+      "url": "https://web.de/magazine/unterhaltung/tv-shows/traumschiff-florian-silbereisen-uschi-glas-fremdscham-meerblick-43081686",
+      "topic": "Satire Reise nach Phú Quốc"
+    },
+    {
+      "title": "Darum greifen immer mehr Menschen zu alkoholfreien Getränken",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/greifen-menschen-alkoholfreien-getraenken-43101512",
+      "topic": "Nicht nur im \"Dry January\""
+    },
+    {
+      "title": "Eurojackpot am Freitag: Die aktuellen Gewinnzahlen vom 01. Januar 2027",
+      "url": "https://web.de/magazine/panorama/lotto/eurojackpot-freitag-aktuelle-gewinnzahlen-01-januar-2027-43098686",
+      "topic": "Lotto"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues"
+    },
+    {
+      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
+      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
+      "topic": "Analyse \"Hinterhof Lateinamerika\""
+    },
+    {
+      "title": "Beim \"Silvester-Schlagerbooom\": Nicoles rührender Song für Ralph Siegel",
+      "url": "https://web.de/magazine/unterhaltung/tv-shows/silvester-schlagerbooom-nicoles-ruehrender-song-ralph-siegel-43105324",
+      "topic": "Besondere Geste"
+    },
+    {
+      "title": "\"2026 ich wusste du wirst mein Jahr!!!\": Laura Wontorra zieht Bilanz",
+      "url": "https://web.de/magazine/unterhaltung/stars/laura-wontorra-feiert-silvester-riccardo-promis-43105566",
+      "topic": "Silvester beim Promi-Wirt"
+    },
+    {
+      "title": "\"La Bamba\"-Star Louie Pérez stirbt mit 73 Jahren",
+      "url": "https://web.de/magazine/unterhaltung/stars/la-bamba-star-louie-perez-stirbt-73-jahren-43105610",
+      "topic": "Mitbegründer von Los Lobos"
+    },
+    {
+      "title": "Nach schwerem Trainingsunfall: Fußballprofi Arthur Sales tot",
+      "url": "https://web.de/magazine/sport/fussball/international/schwerem-trainingsunfall-fussballprofi-arthur-sales-tot-43105644",
+      "topic": "Mit 24 Jahren gestorben"
+    },
+    {
+      "title": "\"Tatort: Schützenfest\": Hannover ist \"Super Bowl der Schützenumzüge\"",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort-schuetzenfest-hannover-super-bowl-schuetzenumzuege-43105666",
+      "topic": "Filme und Serien"
+    },
+    {
+      "title": "Wellinger Siebter im Windchaos",
+      "url": "https://web.de/magazine/sport/videos/wintersport/skispringen/vierschanzentournee/vierschanzentournee-wellinger-siebter-windchaos-43105600",
+      "topic": "Video Vierschanzentournee"
+    },
+    {
+      "title": "Tromsø oder Rovaniemi: Welches Ziel im Norden ist das Richtige?",
+      "url": "https://web.de/magazine/reise/troms-rovaniemi-ziel-norden-richtige-43105592",
+      "topic": "Urlaub & Reise"
+    },
+    {
+      "title": "Chaotisches Neujahrsspringen abgebrochen",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/dsv-lichtblick-garmisch-chaotisches-neujahrsspringen-abgebrochen-43105528",
+      "topic": "DSV-Lichtblick in Garmisch"
+    },
+    {
+      "title": "Überlebender: \"Ich denke jeden Tag an sie\"",
+      "url": "https://web.de/magazine/panorama/videos/ueberlebender-crans-montana-denke-tag-43105444",
+      "topic": "Video Ein Jahr nach Crans-Montana"
+    },
+    {
+      "title": "Dieser \"Tatort\" ist ein Neujahrsknaller",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/hannover-tatort-neujahrsknaller-43085214",
+      "topic": "Kritik Neuer Fall aus Hannover"
+    },
+    {
       "title": "Nachrichten sind langweilig und dröge? Es kommt auf den Blickwinkel an",
       "url": "https://web.de/magazine/unterhaltung/comic/aktuelle-karikaturen-18584042",
-      "topic": "Galerie Aktuelle Karikaturen",
-      "image_url": "https://i0.web.de/image/508/43105508,pd=3,f=responsive169-w300.jpg"
+      "topic": "Galerie Aktuelle Karikaturen"
     },
     {
       "title": "2027 beginnt mit zwei Preissprüngen",
       "url": "https://web.de/magazine/wirtschaft/tanken-teurer-2027-beginnt-preisspruengen-43105364",
-      "topic": "Überraschung zur Mittagsstunde",
-      "image_url": "https://i0.web.de/image/372/43105372,pd=4,f=responsive169-w300/aktuelle-entwicklung-spritpreise-hamburg.jpg"
-    },
-    {
-      "title": "Überlebender von Crans-Montana: \"Ich denke jeden Tag an sie\"",
-      "url": "https://web.de/magazine/panorama/videos/ueberlebender-crans-montana-denke-tag-43105444",
-      "topic": "Video Jahrestag der Brandkatastrophe",
-      "image_url": "https://i0.web.de/image/446/43105446,pd=1,f=responsive169-w300/ueberlebender-crans-montana-denke-tag.jpg"
+      "topic": "Überraschung zur Mittagsstunde"
     },
     {
       "title": "Spritpreise springen um Mitternacht - Reaktion an den Tankstellen",
@@ -94,11 +179,6 @@
       "title": "Häftling soll Brand in JVA Lübeck gelegt haben",
       "url": "https://web.de/magazine/panorama/verbrechen-vermisste/haeftling-brand-jva-luebeck-gelegt-43103686",
       "topic": "Kriminalpolizei ermittelt"
-    },
-    {
-      "title": "Nicoles rührender Song für Ralph Siegel",
-      "url": "https://web.de/magazine/unterhaltung/tv-shows/silvester-schlagerbooom-nicoles-ruehrender-song-ralph-siegel-43105324",
-      "topic": "Beim \"Schlagerbooom\""
     },
     {
       "title": "Ellie Goulding feierte ihren 40. Geburtstag in einem Palast in Rom",
@@ -469,11 +549,6 @@
       "title": "Raunächte: Zwischen Trend und Tradition",
       "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
       "topic": "Video Geheimnisvolle Zeit"
-    },
-    {
-      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
-      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
-      "topic": "Video Neujahrsblues"
     },
     {
       "title": "20 Verletzte bei Explosion an Silvesterfeuer in Frankreich",
@@ -999,11 +1074,6 @@
       "topic": "Filme und Serien"
     },
     {
-      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
-      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
-      "topic": "Analyse \"Hinterhof Lateinamerika\""
-    },
-    {
       "title": "\"Same procedure\" an Silvester: Hier siehst du \"Dinner for One\" im TV und Stream",
       "url": "https://web.de/magazine/unterhaltung/tv-shows/dinner-one-tv-stream-32089534",
       "topic": "TV-Programm"
@@ -1179,16 +1249,16 @@
       "topic": "Kognitive Ergonomie"
     },
     {
-      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
-      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/walter-sittler-abschied-figur-afd-verbotsverfahren-43099160",
-      "topic": "Interview ZDF-Krimireihe",
-      "image_url": "https://i0.web.de/image/752/43100752,pd=1,f=responsive169-w300.jpg"
-    },
-    {
       "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
       "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
       "topic": "Verborgen in einer Höhle",
       "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w300/blick-see.jpg"
+    },
+    {
+      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/walter-sittler-abschied-figur-afd-verbotsverfahren-43099160",
+      "topic": "Interview ZDF-Krimireihe",
+      "image_url": "https://i0.web.de/image/752/43100752,pd=1,f=responsive169-w300.jpg"
     },
     {
       "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
@@ -1197,14 +1267,14 @@
       "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w300/kronkorken.jpg"
     },
     {
-      "title": "Roland Kaiser tritt nicht im Erzgebirge auf – das steckt dahinter",
-      "url": "https://web.de/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-waldbuehne-43095140",
-      "topic": "Konzertabsage"
-    },
-    {
       "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
       "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
       "topic": "Hans Sigl über seine Ehe"
+    },
+    {
+      "title": "Darum sagte Kerstin Ott ihren Auftritt beim \"Silvester-Schlagerbooom\" ab",
+      "url": "https://web.de/magazine/unterhaltung/musik/schlager/kerstin-ott-auftritt-silvester-schlagerbooom-43104682",
+      "topic": "Silbereisen-Show"
     },
     {
       "title": "Janni Hönscheid trennt sich von Peer Kusmagk",
@@ -1235,6 +1305,18 @@
       "topic": "Verborgen in einer Höhle"
     },
     {
+      "title": "Siegmund: Geben Sie uns eine faire Chance",
+      "url": "https://web.de/magazine/politik/videos/siegmund-faire-chance-43105756",
+      "topic": "Video Politik",
+      "image_url": "https://i0.web.de/image/758/43105758,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
+      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
+      "topic": "Analyse \"Hinterhof Lateinamerika\"",
+      "image_url": "https://i0.web.de/image/372/43085372,pd=2,f=responsive169-w300.jpg"
+    },
+    {
       "title": "Wer ab 2009 geboren wurde, darf in Großbritannien nie wieder Tabak kaufen",
       "url": "https://web.de/magazine/politik/2009-geboren-grossbritannien-tabak-kaufen-43105292",
       "topic": "\"Historischer Meilenstein\"",
@@ -1243,14 +1325,12 @@
     {
       "title": "Mehrfach die gleiche Nachricht mit Merz-Kritik: Partei geht von Angriff aus",
       "url": "https://web.de/magazine/politik/inland/mehrfach-gleiche-nachricht-merz-kritik-partei-angriff-43105164",
-      "topic": "Internes CDU-Portal offline",
-      "image_url": "https://i0.web.de/image/166/43105166,pd=1,f=responsive169-w300/parteizentrale-cdu.jpg"
+      "topic": "Internes CDU-Portal offline"
     },
     {
       "title": "Kalifornien: Plan für Todesstrafen scheitert vor Gericht",
       "url": "https://web.de/magazine/politik/videos/us-politik/kalifornien-plan-todesstrafen-scheitert-gericht-43105076",
-      "topic": "Video Vorhaben gestoppt",
-      "image_url": "https://i0.web.de/image/078/43105078,pd=3,f=responsive169-w300.jpg"
+      "topic": "Video Vorhaben gestoppt"
     },
     {
       "title": "Trump hält sich zu Kuba \"alle Optionen offen\"",
@@ -1349,11 +1429,6 @@
       "title": "In sie setzt die SPD riesige Hoffnung – doch ihr Erfolgsrezept birgt ein Dilemma",
       "url": "https://web.de/magazine/politik/inland/spd-riesige-hoffnung-erfolgsrezept-birgt-dilemma-43068226",
       "topic": "Porträt Manuela Schwesig"
-    },
-    {
-      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
-      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
-      "topic": "Analyse \"Hinterhof Lateinamerika\""
     },
     {
       "title": "Trump erwägt offenbar neue Militärschläge gegen Iran",
@@ -1456,22 +1531,32 @@
       "image_url": "https://i0.web.de/image/466/43102466,pd=1,f=responsive169-w300/andrang-preissprung-tankrabatt-endet-neujahr.jpg"
     },
     {
-      "title": "Überlebender von Crans-Montana: \"Ich denke jeden Tag an sie\"",
+      "title": "Sturm fegt durch Frankreich - Auswirkungen auch in Deutschland zu spüren",
+      "url": "https://web.de/magazine/panorama/wetter/sturm-fegt-frankreich-auswirkungen-deutschland-spueren-43105582",
+      "topic": "550.000 Haushalte ohne Strom",
+      "image_url": "https://i0.web.de/image/584/43105584,pd=2,f=responsive169-w300/wetter-frankreich.jpg"
+    },
+    {
+      "title": "Eurojackpot am Freitag: Die aktuellen Gewinnzahlen vom 01. Januar 2027",
+      "url": "https://web.de/magazine/panorama/lotto/eurojackpot-freitag-aktuelle-gewinnzahlen-01-januar-2027-43098686",
+      "topic": "Lotto",
+      "image_url": "https://i0.web.de/image/220/36460220,pd=3,f=responsive169-w300/lottoschein-eurojackpot-ausgefuellt.jpg"
+    },
+    {
+      "title": "Überlebender: \"Ich denke jeden Tag an sie\"",
       "url": "https://web.de/magazine/panorama/videos/ueberlebender-crans-montana-denke-tag-43105444",
-      "topic": "Video Jahrestag der Brandkatastrophe",
+      "topic": "Video Ein Jahr nach Crans-Montana",
       "image_url": "https://i0.web.de/image/446/43105446,pd=1,f=responsive169-w300/ueberlebender-crans-montana-denke-tag.jpg"
     },
     {
       "title": "Stürmisch, teils weiß und glatt – so startet das Wetterjahr",
       "url": "https://web.de/magazine/panorama/videos/wetter/stuermisch-teils-weiss-glatt-wetterjahr-43105320",
-      "topic": "Video Ausblick aufs Wochenende",
-      "image_url": "https://i0.web.de/image/318/43105318,pd=1,f=responsive169-w300/stuermisch-teils-weiss-glatt-wetterjahr.jpg"
+      "topic": "Video Ausblick aufs Wochenende"
     },
     {
       "title": "Häftling soll Brand in JVA Lübeck gelegt haben",
       "url": "https://web.de/magazine/panorama/verbrechen-vermisste/haeftling-brand-jva-luebeck-gelegt-43103686",
-      "topic": "Kriminalpolizei ermittelt",
-      "image_url": "https://i0.web.de/image/224/43105224,pd=1,f=responsive169-w300/feuerwehreinsatz.jpg"
+      "topic": "Kriminalpolizei ermittelt"
     },
     {
       "title": "Stadtreinigung ist nach Silvesternacht in Berlin unterwegs",
@@ -1682,27 +1767,57 @@
       "topic": "Angriffe auf Beamte"
     },
     {
+      "title": "Neujahrs-\"Tatort: Schützenfest\": Wie gefährlich sind Sportwaffen?",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/neujahrs-tatort-schuetzenfest-gefaehrlich-sportwaffen-43076268",
+      "topic": "Galerie Krimi im Check",
+      "image_url": "https://i0.web.de/image/170/43076170,pd=1,f=responsive169-w300/charlotte-lindholm-maria-furtwaengler.jpg"
+    },
+    {
+      "title": "\"Traumschiff\" mit Florian Silbereisen und Uschi Glas: Fremdscham mit Meerblick",
+      "url": "https://web.de/magazine/unterhaltung/tv-shows/traumschiff-florian-silbereisen-uschi-glas-fremdscham-meerblick-43081686",
+      "topic": "Satire Reise nach Phú Quốc",
+      "image_url": "https://i0.web.de/image/156/43082156,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Beim \"Silvester-Schlagerbooom\": Nicoles rührender Song für Ralph Siegel",
+      "url": "https://web.de/magazine/unterhaltung/tv-shows/silvester-schlagerbooom-nicoles-ruehrender-song-ralph-siegel-43105324",
+      "topic": "Besondere Geste",
+      "image_url": "https://i0.web.de/image/326/43105326,pd=2,f=responsive169-w300/nicole-ralph-siegel-jahr-2023.jpg"
+    },
+    {
+      "title": "\"2026 ich wusste du wirst mein Jahr!!!\": Laura Wontorra zieht Bilanz",
+      "url": "https://web.de/magazine/unterhaltung/stars/laura-wontorra-feiert-silvester-riccardo-promis-43105566",
+      "topic": "Silvester beim Promi-Wirt"
+    },
+    {
+      "title": "\"La Bamba\"-Star Louie Pérez stirbt mit 73 Jahren",
+      "url": "https://web.de/magazine/unterhaltung/stars/la-bamba-star-louie-perez-stirbt-73-jahren-43105610",
+      "topic": "Mitbegründer von Los Lobos"
+    },
+    {
+      "title": "\"Tatort: Schützenfest\": Hannover ist \"Super Bowl der Schützenumzüge\"",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort-schuetzenfest-hannover-super-bowl-schuetzenumzuege-43105666",
+      "topic": "Filme und Serien"
+    },
+    {
+      "title": "Dieser \"Tatort\" ist ein Neujahrsknaller",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/hannover-tatort-neujahrsknaller-43085214",
+      "topic": "Kritik Neuer Fall aus Hannover"
+    },
+    {
       "title": "Nachrichten sind langweilig und dröge? Es kommt auf den Blickwinkel an",
       "url": "https://web.de/magazine/unterhaltung/comic/aktuelle-karikaturen-18584042",
-      "topic": "Galerie Aktuelle Karikaturen",
-      "image_url": "https://i0.web.de/image/508/43105508,pd=3,f=responsive169-w300.jpg"
+      "topic": "Galerie Aktuelle Karikaturen"
     },
     {
       "title": "König Haakon VIII. spricht in bewegenden Worten über seine Familie",
       "url": "https://web.de/magazine/unterhaltung/adel/neujahrsansprache-koenig-haakon-viii-spricht-familie-43105482",
-      "topic": "Hartes Jahr für die Royals",
-      "image_url": "https://i0.web.de/image/484/43105484,pd=1,f=responsive169-w300/koenig-haakon-viii-neujahrsansprache-norwegischer-.jpg"
+      "topic": "Hartes Jahr für die Royals"
     },
     {
       "title": "A wie Avengers bis Z wie Zelda: Die kommenden Blockbuster 2027",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/a-avengers-z-zelda-kommenden-blockbuster-2027-43105478",
-      "topic": "Schlag auf Schlag",
-      "image_url": "https://i0.web.de/image/480/43105480,pd=1,f=responsive169-w300/doomsday-secret-wars-2027-avengers-leinwand.jpg"
-    },
-    {
-      "title": "Nicoles rührender Song für Ralph Siegel",
-      "url": "https://web.de/magazine/unterhaltung/tv-shows/silvester-schlagerbooom-nicoles-ruehrender-song-ralph-siegel-43105324",
-      "topic": "Beim \"Schlagerbooom\""
+      "topic": "Schlag auf Schlag"
     },
     {
       "title": "Ellie Goulding feierte ihren 40. Geburtstag in einem Palast in Rom",
@@ -2093,22 +2208,37 @@
       "topic": "Öffentliche Liebeserklärung"
     },
     {
+      "title": "Nach schwerem Trainingsunfall: Fußballprofi Arthur Sales tot",
+      "url": "https://web.de/magazine/sport/fussball/international/schwerem-trainingsunfall-fussballprofi-arthur-sales-tot-43105644",
+      "topic": "Mit 24 Jahren gestorben",
+      "image_url": "https://i0.web.de/image/660/43105660,pd=3,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Wellinger Siebter im Windchaos",
+      "url": "https://web.de/magazine/sport/videos/wintersport/skispringen/vierschanzentournee/vierschanzentournee-wellinger-siebter-windchaos-43105600",
+      "topic": "Video Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/602/43105602,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Chaotisches Neujahrsspringen abgebrochen",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/dsv-lichtblick-garmisch-chaotisches-neujahrsspringen-abgebrochen-43105528",
+      "topic": "DSV-Lichtblick in Garmisch",
+      "image_url": "https://i0.web.de/image/540/43105540,pd=5,f=responsive169-w300/vierschanzentournee-garmisch-partenkirchen.jpg"
+    },
+    {
       "title": "Uns steht ein grandioses Sportjahr 2027 bevor",
       "url": "https://web.de/magazine/sport/heim-turniere-samba-sommer-bringt-sportjahr-2027-43098902",
-      "topic": "Galerie Heim-Turniere und Samba-Sommer",
-      "image_url": "https://i0.web.de/image/978/43098978,pd=4,f=responsive169-w300/frauen-nationalteam.jpg"
+      "topic": "Galerie Heim-Turniere und Samba-Sommer"
     },
     {
       "title": "Darts-WM 2027: Wann und wo läuft das Turnier im TV oder Stream?",
       "url": "https://web.de/magazine/sport/darts/darts-wm-live-tv-viertelfinale-43027242",
-      "topic": "Fernsehprogramm",
-      "image_url": "https://i0.web.de/image/890/43028890,pd=2,f=responsive169-w300/luke-littler-feiert-weltmeistertitel-2026.jpg"
+      "topic": "Fernsehprogramm"
     },
     {
       "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
       "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-202627-tv-43028352",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/450/43028450,pd=2,f=responsive169-w300/vierschanzentournee.jpg"
+      "topic": "Wintersport"
     },
     {
       "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
@@ -2154,22 +2284,37 @@
       "topic": "Droht eine Gehaltsobergrenze?"
     },
     {
+      "title": "Darum greifen immer mehr Menschen zu alkoholfreien Getränken",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/greifen-menschen-alkoholfreien-getraenken-43101512",
+      "topic": "Nicht nur im \"Dry January\"",
+      "image_url": "https://i0.web.de/image/516/43101516,pd=1,f=responsive169-w300/alkoholfreier-wein.jpg"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues",
+      "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
+    },
+    {
+      "title": "Tromsø oder Rovaniemi: Welches Ziel im Norden ist das Richtige?",
+      "url": "https://web.de/magazine/reise/troms-rovaniemi-ziel-norden-richtige-43105592",
+      "topic": "Urlaub & Reise",
+      "image_url": "https://i0.web.de/image/594/43105594,pd=1,f=responsive169-w300/aurora-borealis-hauptgruende-reisen-troms-rovaniem.jpg"
+    },
+    {
       "title": "Spritpreise steigen zum Jahresstart",
       "url": "https://web.de/magazine/ratgeber/videos/spritpreise-jahresstart-43105460",
-      "topic": "Video Ratgeber",
-      "image_url": "https://i0.web.de/image/462/43105462,pd=1,f=responsive169-w300.jpg"
+      "topic": "Video Ratgeber"
     },
     {
       "title": "2027 endlich rauchfrei: Strategien gegen Verlockungen und den Rückfall",
       "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
-      "topic": "Zitronen und kalte Duschen",
-      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w300/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
+      "topic": "Zitronen und kalte Duschen"
     },
     {
       "title": "Das alles ändert sich 2027",
       "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/neuerungen-ueberblick-aendert-2027-43059322",
-      "topic": "Neuerungen im Überblick",
-      "image_url": "https://i0.web.de/image/684/43100684,pd=1,f=responsive169-w300.jpg"
+      "topic": "Neuerungen im Überblick"
     },
     {
       "title": "Warum ist Benzin an der Autobahn teurer?",
@@ -2200,11 +2345,6 @@
       "title": "Österreich verschärft Strafen für Temposünder und Drängler",
       "url": "https://web.de/magazine/auto/oesterreich-verschaerft-strafen-temposuender-draengler-43104206",
       "topic": "Neue Bußgelder"
-    },
-    {
-      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
-      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
-      "topic": "Video Neujahrsblues"
     },
     {
       "title": "Mehr Urlaub: Brückentage 2027 clever nutzen",
@@ -2411,22 +2551,37 @@
       "topic": "Traditionen zum Jahreswechsel"
     },
     {
-      "title": "Überlebender von Crans-Montana: \"Ich denke jeden Tag an sie\"",
+      "title": "Siegmund: Geben Sie uns eine faire Chance",
+      "url": "https://web.de/magazine/politik/videos/siegmund-faire-chance-43105756",
+      "topic": "Video Politik",
+      "image_url": "https://i0.web.de/image/758/43105758,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues",
+      "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
+    },
+    {
+      "title": "Wellinger Siebter im Windchaos",
+      "url": "https://web.de/magazine/sport/videos/wintersport/skispringen/vierschanzentournee/vierschanzentournee-wellinger-siebter-windchaos-43105600",
+      "topic": "Video Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/602/43105602,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Überlebender: \"Ich denke jeden Tag an sie\"",
       "url": "https://web.de/magazine/panorama/videos/ueberlebender-crans-montana-denke-tag-43105444",
-      "topic": "Video Jahrestag der Brandkatastrophe",
-      "image_url": "https://i0.web.de/image/446/43105446,pd=1,f=responsive169-w300/ueberlebender-crans-montana-denke-tag.jpg"
+      "topic": "Video Ein Jahr nach Crans-Montana"
     },
     {
       "title": "Spritpreise springen um Mitternacht - Reaktion an den Tankstellen",
       "url": "https://web.de/magazine/wirtschaft/videos/spritpreise-springen-mitternacht-reaktion-tankstellen-43104666",
-      "topic": "Video Tankrabatt endete",
-      "image_url": "https://i0.web.de/image/664/43104664,pd=1,f=responsive169-w300/spritpreise-springen-mitternacht.jpg"
+      "topic": "Video Tankrabatt endete"
     },
     {
       "title": "Spritpreise steigen zum Jahresstart",
       "url": "https://web.de/magazine/ratgeber/videos/spritpreise-jahresstart-43105460",
-      "topic": "Video Ratgeber",
-      "image_url": "https://i0.web.de/image/462/43105462,pd=1,f=responsive169-w300.jpg"
+      "topic": "Video Ratgeber"
     },
     {
       "title": "Jahrhundert-Sonnenfinsternis: So lange bleibt der Himmel dunkel",
@@ -2557,11 +2712,6 @@
       "title": "Raunächte: Zwischen Trend und Tradition",
       "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
       "topic": "Video Geheimnisvolle Zeit"
-    },
-    {
-      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
-      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
-      "topic": "Video Neujahrsblues"
     },
     {
       "title": "Das alles wird 2027 teurer",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:48+00:00",
+  "timestamp": "2027-01-01T22:29:13+00:00",
   "url": "https://www.heise.de/",
   "response": {
     "status": 200
@@ -19,6 +19,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €",
+      "url": "https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=intern.red.bestenlisten.newsticker.anrissliste.teaser.teaser#id-16-15-xiaomi-mi-scooter-pro-2"
+    },
+    {
+      "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+      "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html"
+    },
     {
       "title": "Cyberangriff auf französische Ausweisbehörde",
       "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
@@ -58,20 +66,10 @@
       "url": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html"
     },
     {
-      "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
-      "url": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html"
-    },
-    {
-      "title": "DIY-Wärmepumpe: Wie man als Hobby-Handwerker 10.000 Euro spart",
-      "url": "https://www.heise.de/hintergrund/DIY-Waermepumpe-Wie-man-als-Hobby-Handwerker-10-000-Euro-spart-11199114.html",
-      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
-      "image_title": "heise Plus"
-    },
-    {
-      "title": "Berlin, Leipzig, HeidelbergWasserstoff-Müllwagen massenhaft außer Betrieb",
-      "teaser": "Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still. Der Bund streicht die Förderung, Städte setzen auf Batterie.",
-      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
-      "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
+      "title": "ClaudeAnthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+      "teaser": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Anthropic nennt keine Zahl.",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+      "image_title": "Anthropic Claude Logo auf Handy"
     },
     {
       "title": "KI-Jahresrückblick 2026Was lokale KI jetzt wirklich kann",
@@ -80,10 +78,10 @@
       "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
     },
     {
-      "title": "UpdateDefacement-AttackeAuch Daten abgegriffen: Cyberangriff auf französische Nationalversammlung",
-      "teaser": "Bei der französischen Nationalversammlung wurden Daten erbeutet – womöglich auch personenbezogene.",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
-      "image_title": "Blick auf die Fassade der französischen Nationalversammlung"
+      "title": "NIST für schnelleren Umstieg bei VerschlüsselungAus für P-256 und Ed25519 bereits Ende 2027",
+      "teaser": "Nach ihrer ersten Liste kategorisieren US-Behörden nun, welche Verschlüsselung weg muss. Die NIST zieht das Aus für P-256 auf 2027 vor.",
+      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+      "image_title": "Jackie Niam"
     },
     {
       "title": "Root-Zugriff auf StarlinkHacker knacken Satellitenschüssel",
@@ -116,10 +114,9 @@
       "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
     },
     {
-      "title": "NIST für schnelleren Umstieg bei VerschlüsselungAus für P-256 und Ed25519 bereits Ende 2027",
-      "teaser": "Nach ihrer ersten Liste kategorisieren US-Behörden nun, welche Verschlüsselung weg muss. Die NIST zieht das Aus für P-256 auf 2027 vor.",
-      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
-      "image_title": "Jackie Niam"
+      "title": "Tesla zeigt Roboter Optimus Gen 3Bis Fußballbundesliga-Niveau ist's noch ein Stück",
+      "teaser": "Tesla zeigt Videos, in denen Optimus Gen 3 Fußball spielt. Die Bewegungen des humanoiden Roboters wirken geschmeidig.",
+      "url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html"
     },
     {
       "title": "UpdateDigitale Wallet d-youBMDS und Sprind antworten auf 40C3-Kritik an d-you",
@@ -128,9 +125,9 @@
       "image_title": "Ein Samsung Galaxy S23 Ultra in den Händen einer Person"
     },
     {
-      "title": "Schon ab 30 Euro gutTop 10: Die beste Gaming-Maus im Test",
-      "teaser": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten.",
-      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=intern.red.bestenlisten.topteaser.startseite.teaser.teaser"
+      "title": "Über 100 E-Scooter getestetDas sind die besten günstigen E-Roller bis 300 €",
+      "teaser": "Ein guter E-Scooter muss nicht teuer sein. Wir haben über 100 Modelle getestet und zeigen die drei besten günstigen E-Roller.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=intern.red.bestenlisten.topteaser.startseite.teaser.teaser#id-16-15-xiaomi-mi-scooter-pro-2"
     },
     {
       "title": "Speichern im eigenen NetzwerkSo wählen Sie das richtige NAS",
@@ -215,14 +212,14 @@
       "image_title": "Mehrere Dokumente mit dem BaFin-Logo"
     },
     {
+      "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+      "teaser": "Photovoltaikanlagen haben 2026 in Deutschland etwas mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen. Teures Gas trieb den Strompreis nach oben.",
+      "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html"
+    },
+    {
       "title": "Cyberangriff auf französische Ausweisbehörde",
       "teaser": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
       "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
-    },
-    {
-      "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
-      "teaser": "Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen. Brandenburg nahm einen Teil seiner Internetangebote vorsorglich vom Netz.",
-      "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
     },
     {
       "title": "Ein moderner und sicherer Arbeitsplatz",
@@ -230,21 +227,15 @@
       "url": "https://pubads.g.doubleclick.net/gampad/clk?id=7510887311&iu=%2F6514%2FClicktracking"
     },
     {
+      "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
+      "teaser": "Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen. Brandenburg nahm einen Teil seiner Internetangebote vorsorglich vom Netz.",
+      "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
+    },
+    {
       "title": "Angriff auf Probe: Wann eine Cyber Range mehr beweist als ein Tabletop",
       "teaser": "Cyber Ranges, abgeschottete IT-Simulationsumgebungen, versprechen realistische Angriffe ohne Risiko für die Produktion zu simulieren.",
       "url": "https://www.heise.de/hintergrund/Angriff-auf-Probe-Wann-eine-Cyber-Range-mehr-beweist-als-ein-Tabletop-11551230.html",
       "image_title": ","
-    },
-    {
-      "title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
-      "teaser": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
-      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
-      "image_title": "Anthropic Claude Logo auf Handy"
-    },
-    {
-      "title": "Tesla zeigt Optimus 3: Bis Fußballbundesliga-Niveau ist's noch ein Stück",
-      "teaser": "Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fußball spielen. Die Bewegungen wirken recht geschmeidig.",
-      "url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html"
     },
     {
       "title": "Datensouveränität als zentrales Architekturkriterium",
@@ -263,6 +254,12 @@
       "teaser": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie.",
       "url": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html",
       "image_title": "Strategisches IT-Management entwickeln und umsetzen (iX-Workshop)"
+    },
+    {
+      "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
+      "teaser": "Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.",
+      "url": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html",
+      "image_title": "Verkehrsschild mit Aufschrift .NET"
     },
     {
       "title": "Raus aus Öl und Gas?Die Energiewende 2026 im Realitätscheck",
@@ -325,6 +322,11 @@
       "url": "https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html"
     },
     {
+      "title": "Schon ab 30 Euro gutTop 10: Die beste Gaming-Maus im Test",
+      "teaser": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
+    },
+    {
       "title": "Oura Ring vor RingconnTop 10: Der beste Smart Ring im Test",
       "teaser": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
@@ -335,20 +337,9 @@
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
     },
     {
-      "title": "Gazelle vor EngweTop 10: Das beste Tiefeinsteiger-E-Bike",
-      "teaser": "Ein Tiefeinsteiger-E-Bike ist für Damen und Herren bequem, denn man muss das Bein beim Aufsteigen kaum heben.",
-      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tiefeinsteiger-e-bike-fuer-damen-und-herren-gazelle-vor-engwe/4x3lw9p?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
-    },
-    {
       "title": "Warme Finger ab 15 EuroDer beste elektrische Handwärmer mit Akku",
       "teaser": "Hand- und Taschenwärmer gibt es in vielen Formen. Wir zeigen die besten elektrischen Modelle aus unseren Tests.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-6-der-beste-elektrische-handwaermer-mit-akku-und-usb-warme-finger-ab-15-euro/9lw15kg?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
-    },
-    {
-      "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
-      "teaser": "Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.",
-      "url": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html",
-      "image_title": "Verkehrsschild mit Aufschrift .NET"
     },
     {
       "title": "DIY-Wärmepumpe: Wie man als Hobby-Handwerker 10.000 Euro spart",
@@ -366,6 +357,12 @@
       "teaser": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!",
       "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",
       "image_title": "Auf einem blauen Hintergrund liegen vier Holzwürfel mit den Ziffern 2, 0, 2 und 7, darüber der Text LOADING..."
+    },
+    {
+      "title": "UpdateAuch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
+      "teaser": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Blick auf die Fassade der französischen Nationalversammlung"
     },
     {
       "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
@@ -421,10 +418,9 @@
       "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
     },
     {
-      "title": "Wenn KI-Agenten zu viel Zugriff haben",
-      "teaser": "KI-Agenten treffen zunehmend eigenständig Entscheidungen und handeln immer öfter ohne menschliche Freigabe. Doch was können sie im Unternehmensnetz tatsächlich erreichen – und wie lässt sich das begrenzen? Antworten liefert ein Webcast.",
-      "url": "https://business-services.heise.de/security/security-management/beitrag/wenn-ki-agenten-zu-viel-zugriff-haben-wie-sie-ihren-wirkungsradius-begrenzen-5142/?source=hbsad-ersatz",
-      "image_title": "Dieses Bild wurde mit KI generiert"
+      "title": "Virtualisierung mit Weitblick: Kosten im Griff, Verfügbarkeit gesichert, Wechsel möglich",
+      "teaser": "Neue Lizenzmodelle und steigende Kosten stellen viele Virtualisierungsstrategien infrage. Welche Plattform zu welchen Anforderungen passt, erfahren Sie in dieser Webcast-Aufzeichnung.",
+      "url": "https://business-services.heise.de/it-management/infrastruktur-management/beitrag/virtualisierung-mit-weitblick-kosten-im-griff-verfuegbarkeit-gesichert-wechsel-moeglich-5126/?source=hbsad-ersatz"
     },
     {
       "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
@@ -657,10 +653,10 @@
       "url": "https://www.heise.de/en/news/Hydrogen-Garbage-Trucks-Costly-Flop-Not-a-Climate-Friendly-Future-11573816.html"
     },
     {
-      "title": "InterviewWarum Arne Semsrott weiter fürs IFG kämpft",
-      "teaser": "Arne Semsrott zieht auf dem 40C3 Bilanz zu den Angriffen aufs IFG und erklärt, warum er weitermacht.",
-      "url": "https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html",
-      "image_title": "Gefahr für Informationsfreiheit, 40C3 Logo, Foto von Özgür Uludaǧ und Arne Semsrott"
+      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
+      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
+      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
     },
     {
       "title": "c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
@@ -669,10 +665,9 @@
       "image_title": "3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss"
     },
     {
-      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
-      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
-      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
-      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+      "title": "c’t-Story: Oma, es ist so weit!",
+      "teaser": "Medizintechnischer Fortschritt kann eine Gesellschaft nach vorn bringen. Hinreichend raffiniert eingesetzt, kann er sie jedoch auch in einen Abgrund stoßen.",
+      "url": "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html"
     },
     {
       "title": "USB-CWarum Sie immer das falsche Kabel anschließen",
@@ -680,7 +675,7 @@
       "url": "https://www.heise.de/hintergrund/USB-C-Warum-Sie-eigentlich-immer-das-falsche-Kabel-anschliessen-11162436.html"
     },
     {
-      "title": "Lokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
+      "title": "Lokale KIWie weit man mit Mac mini und MacBook Air kommt",
       "teaser": "Kein Abo, keine Datenpreisgabe: Viel spricht dafür, KI-Modelle selbst zu betreiben statt für ChatGPT & Co. zu blechen. Was bezahlbare Macs dabei leisten.",
       "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
       "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
@@ -796,9 +791,9 @@
       "url": "https://t3n.de/news/ki-ist-ein-geschichtenerzaehler-worauf-freelancer-2027-achten-sollten-um-an-projekte-zu-kommen-1779511/"
     },
     {
-      "title": "Europäische Alternativen: Google, Microsoft & Co. ersetzen",
-      "teaser": "Ob Familienfotos oder Geschäftszahlen: Sensible Daten sind bei US-Anbietern nicht ideal aufgehoben. Wir zeigen Alternativen zu Big Tech.",
-      "url": "https://www.heise.de/download/specials/Unabhaengig-von-Big-Tech-Alternativen-zu-Google-Microsoft-Co-10015382"
+      "title": "VPN-Test 2026: Die besten VPN-Anbieter im Vergleich",
+      "teaser": "Eine VPN-Verbindung ist die beste Lösung, um anonym zu surfen oder Geoblocking-Sperren zu umgehen. Wir stellen eine Auswahl der besten VPN-Anbieter 2026 vor.",
+      "url": "https://www.heise.de/download/specials/Anonym-surfen-mit-VPN-Die-besten-VPN-Anbieter-im-Vergleich-3798036"
     },
     {
       "title": "ArtCraft",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:11+00:00",
+  "timestamp": "2027-01-01T22:29:35+00:00",
   "url": "https://www.faz.net/aktuell/rhein-main/",
   "response": {
     "status": 200
@@ -44,23 +44,23 @@
   ],
   "articles": [
     {
+      "title": "Pläne für 2027: Mit Kuckuck und Bargeld durch das neue Jahr",
+      "teaser": "Jeden Einkauf mit Kreditkarte zu erledigen, ist nicht immer eine gute Idee. Warum wir im nächsten Jahr wieder mehr bar bezahlen wollen und uns schon auf den nächsten Radurlaub freuen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/plaene-fuer-2027-zurueck-zum-bargeld-und-seltener-ins-uber-accg-201810910.html"
+    },
+    {
+      "title": "Unheilig: Fans feiern Rückkehr des Grafen",
+      "teaser": "Die Band Unheilig wird in der Frankfurter Festhalle umjubelt, als sei sie nie weg gewesen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/kultur/unheilig-feiern-rueckkehr-in-der-festhalle-accg-201818877.html",
+      "image_url": "https://media0.faz.net/image/w1200/bc4d84e00c43/w5760h3240x0y300/433a10a2-e56c-449c-9f24-c9e17281e1bf-Unheilig-365.jpg/geboren-um-im-rampenlicht-zu.webp",
+      "image_title": "Geboren, um im Rampenlicht zu stehen: Der Graf, Sänger der Band Unheilig, während des Konzerts in der Frankfurter Festhalle"
+    },
+    {
       "title": "Energiepreise 2027: Berlin hat die Stromrechnung gerettet",
       "teaser": "Wer die Entwicklungen an den Energiemärkten seit Beginn des Irankriegs verfolgt hat, musste das Schlimmste vom eigenen Versorger befürchten. Doch die Preiserhöhungen zum Jahreswechsel fallen glimpflich aus.",
-      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/strom-und-gas-in-frankfurt-und-hessen-wo-es-2027-besonders-teuer-wird-accg-201812181.html"
-    },
-    {
-      "title": "Hessens höchster Berg: Wintersportsaison auf der Wasserkuppe beginnt",
-      "teaser": "Zunächst wird am Samstag nur die Ski- und Rodelarena auf Hessens höchstem Berg geöffnet. Dank Neuschnee und künstlicher Beschneiung sollen bald auch die ersten Skilifte folgen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wintersport-auf-der-wasserkuppe-rodel-und-kinderpiste-oeffnen-am-2-1-2027-accg-201819978.html",
-      "image_url": "https://media0.faz.net/image/w1200/bb366964c88c/w3000h1687x0y156/202601/43601.0.1639550521/laeuft-am-samstag-wieder-an.webp",
-      "image_title": "Läuft am Samstag wieder an: Der Zauberteppich an der Kinderpiste auf der Wasserkuppe"
-    },
-    {
-      "title": "Vorsätze für 2027: Alle könnten etwas abrüsten",
-      "teaser": "Mehr Sport, gewiss, aber auch: mehr Regieren. Einige Vorschläge für gute Vorsätze für das neue Jahr.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gute-vorsaetze-fuer-2027-fuer-frankfurt-abruesten-und-regieren-201812186.html",
-      "image_url": "https://media0.faz.net/image/w1200/0c7d88d5c002/w4660h2621x282y0/59da4eee-b6ef-44d9-83c8-df12a28d1a29-15_20261216_201738457_Skyline_LUBA.jpg/was-bringt-das-neue-jahr-in.webp",
-      "image_title": "Was bringt das neue Jahr in der Region? Die Frankfurter Skyline in der Dämmerung."
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/strom-und-gas-in-frankfurt-und-hessen-wo-es-2027-besonders-teuer-wird-accg-201812181.html",
+      "image_url": "https://media0.faz.net/image/w1200/3b2dbac2e542/w3240h1822x0y335/b78d8e9f-625b-46e8-a419-8f2a6fa46b69-MainovaKraftwerk4-1762450.jpg/das-energiezentrum-frankfurts.webp",
+      "image_title": "Das Energiezentrum Frankfurts: Stromleitungen führen vom neuen Kraftwerk der Mainova in die Stadt."
     },
     {
       "title": "Rhein-Main-Liveblog: Betrunkener zündelt in Notaufnahme und verletzt Pflegekraft",
@@ -70,25 +70,25 @@
       "image_title": "Wegweiser in Richtung Notaufnahme: Immer häufiger kommt es vor, dass dort Ärzte und Pflegekräfte angegriffen werden."
     },
     {
+      "title": "Hessens höchster Berg: Wintersportsaison auf der Wasserkuppe beginnt",
+      "teaser": "Zunächst wird am Samstag nur die Ski- und Rodelarena auf Hessens höchstem Berg geöffnet. Dank Neuschnee und künstlicher Beschneiung sollen bald auch die ersten Skilifte folgen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wintersport-auf-der-wasserkuppe-rodel-und-kinderpiste-oeffnen-am-2-1-2027-accg-201819978.html",
+      "image_url": "https://media0.faz.net/image/w1100/bb366964c88c/w3000h1687x0y156/202601/43601.0.1639550521/laeuft-am-samstag-wieder-an.webp",
+      "image_title": "Läuft am Samstag wieder an: Der Zauberteppich an der Kinderpiste auf der Wasserkuppe"
+    },
+    {
+      "title": "Vorsätze für 2027: Alle könnten etwas abrüsten",
+      "teaser": "Mehr Sport, gewiss, aber auch: mehr Regieren. Einige Vorschläge für gute Vorsätze für das neue Jahr.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gute-vorsaetze-fuer-2027-fuer-frankfurt-abruesten-und-regieren-201812186.html",
+      "image_url": "https://media0.faz.net/image/w1100/0c7d88d5c002/w4660h2621x282y0/59da4eee-b6ef-44d9-83c8-df12a28d1a29-15_20261216_201738457_Skyline_LUBA.jpg/was-bringt-das-neue-jahr-in.webp",
+      "image_title": "Was bringt das neue Jahr in der Region? Die Frankfurter Skyline in der Dämmerung."
+    },
+    {
       "title": "Jahreswechsel in Hessen: Polizei kontrolliert an Silvester in Frankfurt 2200 Personen",
       "teaser": "Die Silvesternacht ist ruhiger als in den Vorjahren verlaufen. Dafür waren allein in Frankfurt 1500 Polizisten im Dienst. Vielerorts löste Feuerwerk Brände aus, mehrmals flogen Böller gegen Sicherheitskräfte.",
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/silvester-in-frankfurt-und-hessen-1500-polizisten-ueber-2000-kontrollen-dutzende-braende-accg-201818352.html",
       "image_url": "https://media0.faz.net/image/w1100/6cb33789c90c/w7222h4062x2y0/b9866455-3ec9-4a49-b623-6fadc6321ff0-_1VL8614.jpg/die-stadt-feiert-blick-von-der.webp",
       "image_title": "Die Stadt feiert: Blick von der Alten Brücke auf das Feuerwerk vor der Frankfurter Skyline"
-    },
-    {
-      "title": "Traum von Monte Carlo: Diese Schwestern tragen sich auf Händen und Füßen",
-      "teaser": "Als Kinder von Artisten reisten sie durch die Welt, jetzt sind die Bello-Schwestern selbst auf dem Weg zum Olymp der Zirkuskunst: Sie treten mit ihrer Hand-in-Hand-Artistik beim Festival in Monte Carlo an.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zirkusfestival-von-monte-carlo-2027-drei-schwestern-und-ihr-traum-accg-201793970.html",
-      "image_url": "https://media0.faz.net/image/w1100/1cf2e7b0d1af/w8256h4644x0y576/09f57b0a-983c-41aa-a84d-75b9451ff4da-IK_05122026_Zirkus_197.jpg/geben-einander-halt-und.webp",
-      "image_title": "Geben einander Halt und Balance: Die Bello Sisters bei ihrem Auftritt im Frankfurter Weihnachtszirkus"
-    },
-    {
-      "title": "Kontrolle eskaliert: Polizei schießt nach Tankbetrug auf Autofahrer",
-      "teaser": "Ein Fahrer flüchtet über die Autobahn 4, nachdem er beim Tanken nicht bezahlt hat. Die Polizei verfolgt und stellt ihn – dann versucht der Mann noch einmal zu entkommen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/autobahn-a4-polizei-schiesst-nach-tankbetrug-auf-autofahrer-accg-201819327.html",
-      "image_url": "https://media0.faz.net/image/w1100/b6714bab9cc3/w6000h3375x0y212/202612/b1076920-a450-4b1e-8c93-9551b5e2e989/einsatz-in-neujahrsnacht-bei.webp",
-      "image_title": "Einsatz in Neujahrsnacht: Bei einer Kontrolle in Osthessen sind zwei Polizisten verletzt worden (Symbolbild)."
     },
     {
       "title": "Spitzensportler: Wenn der Applaus verhallt",
@@ -192,18 +192,18 @@
       "image_title": "Eva-Maria Magel"
     },
     {
-      "title": "projekte für 2027: Hier wird in Rhein-Main in diesem Jahr investiert",
-      "teaser": "Steigende Energiepreise, hohe Lohnkosten und lästige Bürokratie: Über die Nachteile des Standorts Deutschland wird viel gesprochen. Doch nicht alle Unternehmen lassen sich davon abschrecken.",
-      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/wirtschaftsaufschwung-in-hessen-wo-unternehmen-2027-investieren-accg-201796062.html",
-      "image_url": "https://media0.faz.net/image/w880/cd523f547302/w4258h2395x0y222/202601/43601.0.1660645955/von-frankfurt-nach-offenbach.webp",
-      "image_title": "Von Frankfurt nach Offenbach: Samson investiert für seinen Umzug nach Offenbach Millionen."
+      "title": "Traum von Monte Carlo: Diese Schwestern tragen sich auf Händen und Füßen",
+      "teaser": "Als Kinder von Artisten reisten sie durch die Welt, jetzt sind die Bello-Schwestern selbst auf dem Weg zum Olymp der Zirkuskunst: Sie treten mit ihrer Hand-in-Hand-Artistik beim Festival in Monte Carlo an.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zirkusfestival-von-monte-carlo-2027-drei-schwestern-und-ihr-traum-accg-201793970.html",
+      "image_url": "https://media0.faz.net/image/w880/1cf2e7b0d1af/w8256h4644x0y576/09f57b0a-983c-41aa-a84d-75b9451ff4da-IK_05122026_Zirkus_197.jpg/geben-einander-halt-und.webp",
+      "image_title": "Geben einander Halt und Balance: Die Bello Sisters bei ihrem Auftritt im Frankfurter Weihnachtszirkus"
     },
     {
-      "title": "Kloster Eberbach: Aus dem Sternelokal wird ein Café",
-      "teaser": "Kloster Eberbach blickt auf ein turbulentes Jahr zurück. Die Generalsanierung ist abgeschlossen, doch den Handwerkern gehen die Aufträge nicht aus. Das geplante Bienenhaus wird dagegen nicht gebaut.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/jahresrueckblick-auf-kloster-eberbach-cafe-statt-sternerestaurant-im-pfortenhaus-accg-201802993.html",
-      "image_url": "https://media0.faz.net/image/w880/c1f3152c990a/w7456h4194x0y195/0d0cb24b-0bb9-4b3b-b37e-35093ccc1114-_1VL7974.jpg/blick-auf-das-kloster-eberbach.webp",
-      "image_title": "Blick auf das Kloster Eberbach, am Mittwoch, den 23.12.2026"
+      "title": "Kontrolle eskaliert: Polizei schießt nach Tankbetrug auf Autofahrer",
+      "teaser": "Ein Fahrer flüchtet über die Autobahn 4, nachdem er beim Tanken nicht bezahlt hat. Die Polizei verfolgt und stellt ihn – dann versucht der Mann noch einmal zu entkommen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/autobahn-a4-polizei-schiesst-nach-tankbetrug-auf-autofahrer-accg-201819327.html",
+      "image_url": "https://media0.faz.net/image/w880/b6714bab9cc3/w6000h3375x0y212/202612/b1076920-a450-4b1e-8c93-9551b5e2e989/einsatz-in-neujahrsnacht-bei.webp",
+      "image_title": "Einsatz in Neujahrsnacht: Bei einer Kontrolle in Osthessen sind zwei Polizisten verletzt worden (Symbolbild)."
     },
     {
       "title": "FAZ+Das Elternhaus räumen: „Kauft nichts für später. Keine Münzen. Keine Sammelteller“",
@@ -255,10 +255,17 @@
       "image_title": "Mit Essensvideos erfolgreich: der Frankfurter Foodinfluencer Kevin Ushky („Lebenwiekevin“, Mitte), sein Cousin und Manager Philip Knuth (rechts) und Freund und Kollege Emmanuel Deku „Tacokaiser“ (links)"
     },
     {
+      "title": "Kloster Eberbach: Aus dem Sternelokal wird ein Café",
+      "teaser": "Kloster Eberbach blickt auf ein turbulentes Jahr zurück. Die Generalsanierung ist abgeschlossen, doch den Handwerkern gehen die Aufträge nicht aus. Das geplante Bienenhaus wird dagegen nicht gebaut.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/jahresrueckblick-auf-kloster-eberbach-cafe-statt-sternerestaurant-im-pfortenhaus-accg-201802993.html",
+      "image_url": "https://media0.faz.net/image/w920/06c81146a939/w7456h3195x0y670/0d0cb24b-0bb9-4b3b-b37e-35093ccc1114-_1VL7974.jpg/blick-auf-das-kloster-eberbach.webp",
+      "image_title": "Blick auf das Kloster Eberbach, am Mittwoch, den 23.12.2026"
+    },
+    {
       "title": "Anerkennung für Helfer: Rabatt auf Konzertkarten und Brötchen für Ehrenamtler",
       "teaser": "Hessen will sozialem Engagement mehr Anerkennung entgegenbringen. Deshalb gibt es die Ehrenamtskarte künftig auch digital. Das könnte attraktive Angebote bekannter machen.",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-will-engagement-mit-ehrenamtskarte-besser-belohnen-accg-201812490.html",
-      "image_url": "https://media0.faz.net/image/w920/3204dcd7661c/w2582h1106x3792y3054/202412/43601.0.734022004/selbst-der-fussball-lebt-noch.webp",
+      "image_url": "https://media0.faz.net/image/w1100/d8d586510b1f/w2869h1614x3384y2786/202412/43601.0.734022004/selbst-der-fussball-lebt-noch.webp",
       "image_title": "Selbst der Fußball lebt noch vom Ehrenamt: Die Bundesliga würdigt Engagement einmal im Jahr mit dem Ehrenamtsspieltag."
     },
     {
@@ -269,17 +276,17 @@
       "image_title": "Die beiden Kinder wurden mit leichten Verletzungen in ein Krankenhaus transportiert."
     },
     {
-      "title": "Wiesbaden: Fahrer streamt mutmaßliches illegales Autorennen",
-      "teaser": "Mitten in der Nacht rast ein grauer Audi durch Wiesbaden. Der Fahrer filmt die Fahrt live und verbreitet sie in den sozialen Netzwerken.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiesbaden-fahrer-streamt-mutmassliches-illegales-autorennen-201818063.html",
-      "image_url": "https://media0.faz.net/image/w1100/fbf3fdc79c7b/w6000h3375x0y366/202612/a39356cb-7d13-4b40-846a-fa02ce5ef431/die-polizei-beschlagnahmte-den.webp",
-      "image_title": "Die Polizei beschlagnahmte den Führerschein, das Auto und das Mobiltelefon des Fahrers."
+      "title": "projekte für 2027: Hier wird in Rhein-Main in diesem Jahr investiert",
+      "teaser": "Steigende Energiepreise, hohe Lohnkosten und lästige Bürokratie: Über die Nachteile des Standorts Deutschland wird viel gesprochen. Doch nicht alle Unternehmen lassen sich davon abschrecken.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/wirtschaftsaufschwung-in-hessen-wo-unternehmen-2027-investieren-accg-201796062.html",
+      "image_url": "https://media0.faz.net/image/w920/f5b74d583506/w4258h1824x0y507/202601/43601.0.1660645955/von-frankfurt-nach-offenbach.webp",
+      "image_title": "Von Frankfurt nach Offenbach: Samson investiert für seinen Umzug nach Offenbach Millionen."
     },
     {
       "title": "An Silvester: Feuerwerkerei schließt nach fast 100 Jahren",
       "teaser": "Die Traditionsfeuerwerkerei Schwab aus Frankfurt schließt. Und das, kurz bevor sie 100 Jahre alt wird. Dafür gibt es viele Gründe.",
       "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/feuerwerkerei-schwab-in-frankfurt-schliesst-nach-fast-100-jahren-accg-201815360.html",
-      "image_url": "https://media0.faz.net/image/w920/4dce1daff2c8/w5236h2244x0y623/202212/43600.0.1365828243/letzter-tag-am-silvestertag.webp",
+      "image_url": "https://media0.faz.net/image/w1100/91cf57c2df7d/w5236h2945x0y273/202212/43600.0.1365828243/letzter-tag-am-silvestertag.webp",
       "image_title": "Letzter Tag: Am Silvestertag gehen bei der Feuerwerkerei Schwab die letzten Produkte über die Ladentheke."
     },
     {
@@ -288,13 +295,6 @@
       "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/start-ups-was-hessen-von-muenchen-lernen-kann-201788183.html",
       "image_url": "https://media0.faz.net/image/w1100/164c0e097f7c/w7403h4164x0y365/202512/43601.0.1548959507/fuehrt-das-aktuell-wohl.webp",
       "image_title": "Führt das aktuell wohl erfolgreichste Start-up-Zentrum Deutschlands: Helmut Schönenberger, Chef der UnternehmerTUM GmbH"
-    },
-    {
-      "title": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
-      "teaser": "Während Kunden für Raketen und Böller Schlange stehen, verzichten manche Händler bewusst auf das Geschäft.",
-      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/boeller-und-raketen-warum-manche-haendler-bewusst-auf-den-verkauf-verzichten-201811702.html",
-      "image_url": "https://media0.faz.net/image/w1100/f163da3e6972/w6144h3456x0y320/202612/3dd4e705-5a6b-483f-9236-d4fefd76862e/geht-nicht-ueber-die.webp",
-      "image_title": "Geht nicht über die Ladentheke: Manche Händler verzichten bewusst auf den Verkauf"
     },
     {
       "title": "Eintracht Frankfurt: Mehr Freiburg wagen",

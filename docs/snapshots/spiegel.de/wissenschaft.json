@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:09+00:00",
+  "timestamp": "2027-01-01T22:29:34+00:00",
   "url": "https://www.spiegel.de/wissenschaft/",
   "response": {
     "status": 200
@@ -38,10 +38,17 @@
   ],
   "articles": [
     {
+      "title": "Horrordiagnose Zirrhose Was schützt die Leber vor Alkoholschäden?",
+      "teaser": "Viele Menschen haben eine erstaunlich widerstandsfähige Leber. Offenbar wurden ihnen bestimmte Trinker-Gene in die Wiege gelegt. Oder sie achten auf ihre Ernährung. Von Jörg Blech",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/5ec2e38a-125d-4dbf-8e2d-d92dbdea9a3c_w488_r1.5_fpx74_fpy18.jpg",
+      "image_title": "Was schützt die Leber vor Alkoholschäden? - Oleksandra Troian / Moment / Getty Images",
+      "author": "Jörg Blech"
+    },
+    {
       "title": "Augenhornhaut, Herzklappen, Blutgefäße Zahl der Gewebespenden erneut gestiegen",
       "teaser": "Rund 10.000 Patienten haben 2026 über die Deutsche Gesellschaft für Gewebetransplantation eine neue Herzklappe oder ein anderes Organteil eingesetzt bekommen. Engpässe gibt es laut der Organisation weiterhin.",
       "url": "https://www.spiegel.de/wissenschaft/medizin/transplantationen-zahl-der-gewebespenden-erneut-gestiegen-a-64e4b1f0-3345-459a-a5d1-b244c5540d99",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/54d048ec-dacd-47b2-a684-e5a9b850f960_w488_r1.5_fpx44_fpy45.jpg",
       "image_title": "Zahl der Gewebespenden erneut gestiegen - Sebastian Gollnow / dpa"
     },
     {
@@ -93,13 +100,6 @@
       "teaser": "Millionen Menschen sterben vorzeitig, weil sie sich ungesund ernähren. Eine Untersuchung zeigt, welche Sünden besonders schädlich sind.",
       "url": "https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7",
       "image_title": "Diese drei schlechten Essgewohnheiten kosten die meisten Lebensjahre - Maskot / Getty Images"
-    },
-    {
-      "title": "Horrordiagnose Zirrhose Was schützt die Leber vor Alkoholschäden?",
-      "teaser": "Viele Menschen haben eine erstaunlich widerstandsfähige Leber. Offenbar wurden ihnen bestimmte Trinker-Gene in die Wiege gelegt. Oder sie achten auf ihre Ernährung. Von Jörg Blech",
-      "url": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc",
-      "image_title": "Was schützt die Leber vor Alkoholschäden? - Oleksandra Troian / Moment / Getty Images",
-      "author": "Jörg Blech"
     },
     {
       "title": "Stürme, Fluten, Hitzewellen Klimakatastrophen sollen 2026 mindestens 136 Milliarden Dollar gekostet haben",

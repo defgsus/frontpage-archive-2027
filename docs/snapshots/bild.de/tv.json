@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:11:18+00:00",
+  "timestamp": "2027-01-01T22:29:42+00:00",
   "url": "https://www.bild.de/unterhaltung/tv/tv/tv-15479870.bild.html",
   "response": {
     "status": 200
@@ -50,9 +50,15 @@
   ],
   "articles": [
     {
+      "title": "„Tatort“ Hannover: Diese Verstärkung bekommt Lindholm",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/tatort-hannover-diese-ermittlerin-steht-lindholm-kuenftig-zur-seite-68da3c4488300c7476b9ad24",
+      "image_url": "https://images.bild.de/68da3c4488300c7476b9ad24/6a477de7d86a03e657637823b213d756,2f40151b?w=656",
+      "image_title": "„Tatort“ Hannover: Diese Ermittlerin steht Lindholm künftig zur Seite"
+    },
+    {
       "title": "„Germany Shore“ 2026: Diese Kandidaten mischen die Party-Villa auf",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/germany-shore-2026-diese-kandidaten-sorgen-fuer-ordentlich-zuendstoff-6af5c592d2f851d14ad015c8",
-      "image_url": "https://images.bild.de/6af5c592d2f851d14ad015c8/05a5ad08c6f269e2aa37d952cf0d95d4,aabfdf0?w=656",
+      "image_url": "https://images.bild.de/6af5c592d2f851d14ad015c8/4767ce3b6e10d94f6e7dfac19b3d3865,aabfdf0?w=320",
       "image_title": "„Germany Shore“ 2026: Diese Kandidaten sorgen für ordentlich Zündstoff"
     },
     {
@@ -76,13 +82,14 @@
     {
       "title": "Vorschau AWZ heute auf RTL+: Für Charlie wird Collins Ex zur Bedrohung",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/awz-heute-auf-rtl-charlie-muss-um-ihre-zukunft-auf-dem-eis-bangen-6b362f39b4dce2e65c89e0ae",
-      "image_url": "https://images.bild.de/6b362f39b4dce2e65c89e0ae/9ebbf5d59a1ae65f72f8e146110b57c1,a974f4ec?w=320",
+      "image_url": "https://images.bild.de/6b362f39b4dce2e65c89e0ae/fc8d8f90f15cbe303d2eb07934cfe923,a974f4ec?w=656",
       "image_title": "AWZ heute auf RTL+: Charlie muss um ihre Zukunft auf dem Eis bangen"
     },
     {
       "title": "„Bares für Rares“ am 31. Dezember 2026: Weggeworfener Louis-Vuitton-Koffer ist ein Schatz",
+      "teaser": "Die Lieblingsstücke aus „Bares für Rares“ werden in der heutigen Folge präsentiert.",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/bares-fuer-rares-dieser-gratis-louis-vuitton-fund-ist-tausende-euro-wert-6b360870f35c4bc558321dd6",
-      "image_url": "https://images.bild.de/6b360870f35c4bc558321dd6/d9be86c9c14dafe876f9c4914417c6da,c9bbadfe?w=656",
+      "image_url": "https://images.bild.de/6b360870f35c4bc558321dd6/62aa9fed1e10289687d9ca3ae5ac3a79,d5723cdf?w=320",
       "image_title": "Bares für Rares: Dieser gratis Louis-Vuitton-Fund ist Tausende Euro wert"
     },
     {
@@ -210,13 +217,6 @@
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/wetten-dass-der-kaulitz-zwillinge-erfolgreichste-show-des-jahres-6b2a55b09418357c2b2fca95",
       "image_url": "https://images.bild.de/6b2a55b09418357c2b2fca95/f79960f3a820aaa6ce31d7050a6dbdd8,3a2ddb95?w=320",
       "image_title": "„Wetten, dass..?“ der Kaulitz-Zwillinge erfolgreichste Show des Jahres"
-    },
-    {
-      "title": "Ex-Dschungel-Star Anya angefasst: Berührung im Schlaf! Eklat bei „Prominent verwandt“",
-      "teaser": "Eine nächtliche Berührung sorgt bei „Prominent verwandt“ für Streit.",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/prominent-verwandt-marwin-klute-fasst-anya-elsner-im-schlaf-an-6b33f1435a25007e0a370613",
-      "image_url": "https://images.bild.de/6b33f1435a25007e0a370613/b14c3e3daab8f9bc458e3a8de01e2a9d,c4738068?w=320",
-      "image_title": "„Prominent verwandt“: Marwin Klute fasst Anya Elsner im Schlaf an"
     },
     {
       "title": "Hogwarts-Fans aufgepasst!: Das erwartet Sie in der neuen Harry-Potter-Serie",

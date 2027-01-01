@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:10:58+00:00",
+  "timestamp": "2027-01-01T22:29:21+00:00",
   "url": "https://www.faz.net/aktuell/wirtschaft/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Hyperloop bekommt Teststrecke: Mit 1000 Stundenkilometern durch Deutschland",
+      "teaser": "Elon Musk hat eine Idee aufgegriffen: Menschen werden in einer Art Rohrpost durchs Land geschossen. Jetzt lässt die Bundesregierung das testen.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/hyperloop-in-deutschland-bundesregierung-plant-teststrecke-fuer-1000-km-h-accg-201677937.html"
+    },
+    {
       "title": "Trotzdem steigen die Preise: Rekord für erneuerbaren Strom in der EU",
       "teaser": "Noch nie haben Sonne und Wind in der EU so viel Elektrizität erzeugt wie 2026. In Deutschland gab es aber keinen Spitzenwert, die Ausbauvorgaben wurden verfehlt.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rekordanteil-erneuerbarer-energien-in-der-eu-aber-deutschland-verfehlt-ausbauziele-accg-201819526.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rekordanteil-erneuerbarer-energien-in-der-eu-aber-deutschland-verfehlt-ausbauziele-accg-201819526.html",
+      "image_url": "https://media0.faz.net/image/w1200/eadc5bd0f849/w3998h2249x0y375/202610/d3ec7f06-ea29-4681-a3ce-f0147e78871d/windkraftanlagen-drehen-sich.webp",
+      "image_title": "Windkraftanlagen drehen sich hinter Solaranlagen in Zerbst in Sachsen-Anhalt."
     },
     {
       "title": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
@@ -50,18 +57,18 @@
       "image_title": "Verschärft die Handelskonflikte: Donald Trump auf einer Silvesterfeier in seinem Privatklub Mar-a-Lago in Florida."
     },
     {
-      "title": "Volle wartezimmer: „Die Fachärzteschaft ist frustriert, sie glaubt der Politik nichts mehr“",
-      "teaser": "Im Gesundheitswesen muss gespart werden. Der Fachärzte-Verbandschef erwartet deswegen längere Wartezeiten, Praxisschließungen und weniger Umsatz. Und er regt eine Debatte über teure Arzneien mit wenig Wirkung am Lebensende an.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/dirk-heinrich-warnt-spargesetze-kosten-kassenpatienten-30-prozent-ihrer-termine-accg-201818933.html",
-      "image_url": "https://media0.faz.net/image/w1200/04479cac814e/w4512h2538x0y460/202402/43601.0.139362287/volle-wartebereiche-die.webp",
-      "image_title": "Volle Wartebereiche: Die deutschen Fachärzte erwarten, dass sie wegen der neuen Spargesetze im Gesundheitswesen die Terminangebote für Kassenpatienten um bis zu 30 Prozent verringern müssen."
-    },
-    {
       "title": "Business-Ticker: Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein",
       "teaser": "BMW und Mercedes rufen in China Hunderttausende Autos zurück +++ China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ alle Neuigkeiten im Unternehmen-Liveblog",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-grossbritannien-fuehrt-generationen-verkaufsverbot-fuer-tabakwaren-ein-faz-200452404.html",
       "image_url": "https://media0.faz.net/image/w1200/0ac2e9c714a8/w1954h1099x0y112/202007/43600.0.60684063/grossbritannien-hat-am-freitag.webp",
       "image_title": "Großbritannien hat am Freitag als erstes europäisches Land ein Tabak-Verkaufsverbot für alle am oder nach dem 1. ⁠Januar 2009 Geborenen eingeführt."
+    },
+    {
+      "title": "Volle wartezimmer: „Die Fachärzteschaft ist frustriert, sie glaubt der Politik nichts mehr“",
+      "teaser": "Im Gesundheitswesen muss gespart werden. Der Fachärzte-Verbandschef erwartet deswegen längere Wartezeiten, Praxisschließungen und weniger Umsatz. Und er regt eine Debatte über teure Arzneien mit wenig Wirkung am Lebensende an.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/dirk-heinrich-warnt-spargesetze-kosten-kassenpatienten-30-prozent-ihrer-termine-accg-201818933.html",
+      "image_url": "https://media0.faz.net/image/w1100/04479cac814e/w4512h2538x0y460/202402/43601.0.139362287/volle-wartebereiche-die.webp",
+      "image_title": "Volle Wartebereiche: Die deutschen Fachärzte erwarten, dass sie wegen der neuen Spargesetze im Gesundheitswesen die Terminangebote für Kassenpatienten um bis zu 30 Prozent verringern müssen."
     },
     {
       "title": "Ausufernde Kosten: Die unangenehme Debatte über teure Therapien ist nötig",
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/von-oliver-blume-bis-manuela-schwesig-diese-sieben-persoenlichkeiten-werden-2027-wichtig-accg-201809604.html",
       "image_url": "https://media0.faz.net/image/w1100/5ccf4253b0f4/w6144h3456x0y527/202612/f4fcc106-40cf-47bc-b9e5-46377013f170/steht-vor-einem-weiteren.webp",
       "image_title": "Steht vor einem weiteren schwierigen Jahr: VW-Chef Oliver Blume"
-    },
-    {
-      "title": "Tierschutz: 40 Jahre bis zum Ende der Käfighaltung",
-      "teaser": "Die EU-Kommission will den Tierschutz in Geflügelbetrieben verbessern. Neue Standards sollen auch für Importe gelten. Aber der Weg ist lang, und es bleiben Lücken.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-plant-kaefigverbot-fuer-legehennen-40-jahre-bis-zum-ziel-accg-201801482.html",
-      "image_url": "https://media0.faz.net/image/w1100/92f3df266fe1/w6000h3375x0y625/202612/d35b7fe4-1d83-40dc-89e1-dbb4cb7d0bfb/legehennen-hocken-im-modernen.webp",
-      "image_title": "Legehennen hocken im modernen mobilen Hühnerstall des Biohofs Theiß in Grünberg-Lumda. Tagsüber können sie jederzeit nach draußen auf die Wiesenfläche laufen."
     },
     {
       "title": "Steuererhöhungen: Politik gegen die Mitte",
@@ -185,18 +185,18 @@
       "url": "https://www.faz.net/podcasts/vw-story/vw-story-als-sich-betriebsraete-luxusreisen-und-prostituierte-vom-konzern-bezahlen-liessen-faz-podcast-200852342.html"
     },
     {
+      "title": "Tierschutz: 40 Jahre bis zum Ende der Käfighaltung",
+      "teaser": "Die EU-Kommission will den Tierschutz in Geflügelbetrieben verbessern. Neue Standards sollen auch für Importe gelten. Aber der Weg ist lang, und es bleiben Lücken.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-plant-kaefigverbot-fuer-legehennen-40-jahre-bis-zum-ziel-accg-201801482.html",
+      "image_url": "https://media0.faz.net/image/w880/92f3df266fe1/w6000h3375x0y625/202612/d35b7fe4-1d83-40dc-89e1-dbb4cb7d0bfb/legehennen-hocken-im-modernen.webp",
+      "image_title": "Legehennen hocken im modernen mobilen Hühnerstall des Biohofs Theiß in Grünberg-Lumda. Tagsüber können sie jederzeit nach draußen auf die Wiesenfläche laufen."
+    },
+    {
       "title": "FAZ+Hohe preise: „Mit diesen Lohnkosten kommt niemand gegen die spanische Tomate an“",
       "teaser": "Viele Menschen empören sich über höhere Lebensmittelpreise. Zwei Professoren diskutieren, wer sich hier die Taschen füllt – und ob die Macht der Supermärkte zu groß ist.",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wer-ist-schuld-an-den-hohen-preisen-fuer-lebensmittel-accg-201795875.html",
       "image_url": "https://media0.faz.net/image/w880/90dff4510358/w6145h3457x0y545/202612/1ec61e53-fa98-498c-9e86-ee3b2f489e52/ein-supermarktmitarbeiter.webp",
       "image_title": "Ein Supermarktmitarbeiter sortiert Waren in einem Kühlregal."
-    },
-    {
-      "title": "Der große Überblick: Das ändert sich alles 2027",
-      "teaser": "Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
-      "image_url": "https://media0.faz.net/image/w880/a81560124d52/w6000h3375x0y313/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
-      "image_title": "Kindergeld ohne Antrag: Eltern sollen vom kommenden Jahr an mit etwas weniger Bürokratie konfrontiert sein."
     },
     {
       "title": "FAZ+Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
@@ -220,11 +220,11 @@
       "image_title": "„Als würde man Knochenmark ausschlürfen“: Metas KI-Chef Alexandr Wang"
     },
     {
-      "title": "Wertvoller Rohstoff: Das Interesse der Amerikaner am kubanischen Kobalt",
-      "teaser": "Kobalt steckt in Smartphones und in E-Autos, ist schwer zu gewinnen und zu raffinieren. Das Metall liegt auch im Boden von Kuba und Kongo – und Amerika weiß, was es will.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
-      "image_url": "https://media0.faz.net/image/w1100/d21785974b1b/w3740h2104x0y35/202503/43601.0.897193306/das-blaugraue-metall-kobalt.webp",
-      "image_title": "Das blaugraue Metall Kobalt ist für die Herstellung von Lithium-Ionen-Batterien wichtig."
+      "title": "Der große Überblick: Das ändert sich alles 2027",
+      "teaser": "Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
+      "image_url": "https://media0.faz.net/image/w1100/a81560124d52/w6000h3375x0y313/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
+      "image_title": "Kindergeld ohne Antrag: Eltern sollen vom kommenden Jahr an mit etwas weniger Bürokratie konfrontiert sein."
     },
     {
       "title": "Was kostet die Welt?: Was läuft schief bei Biontech?",
@@ -248,10 +248,17 @@
       "image_title": "1"
     },
     {
+      "title": "Der große Überblick: Das ändert sich alles 2027",
+      "teaser": "Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
+      "image_url": "https://media0.faz.net/image/w920/aff01f603747/w6000h2571x0y714/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
+      "image_title": "Kindergeld ohne Antrag: Eltern sollen vom kommenden Jahr an mit etwas weniger Bürokratie konfrontiert sein."
+    },
+    {
       "title": "Lange Schlangen: Tankrabatt endet mit „Chaos“ an Tankstellen",
       "teaser": "Vor dem Ende des Tankrabatts bilden sich an vielen Tankstellen lange Schlangen. Beobachter sprechen von „dünnhäutigen“ Kunden.",
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html",
-      "image_url": "https://media0.faz.net/image/w920/0b4458330900/w6144h2633x0y863/202612/f394d467-780c-4e7d-9535-723c0251f081/anstellen-bitte-viele.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c9bc417c16a3/w6144h3456x0y452/202612/f394d467-780c-4e7d-9535-723c0251f081/anstellen-bitte-viele.webp",
       "image_title": "Anstellen bitte: Viele Autofahrer wollen an der Zapfsäule vor dem Jahreswechsel nochmal vom Tankrabatt profitieren."
     },
     {
@@ -259,13 +266,6 @@
       "teaser": "Was wissen Sie von 2026? So hat die F.A.S. im großen Jahresquiz gefragt. Tausende Leser haben mitgemacht. Hier sind die Gewinner.",
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/f-a-s-jahresquiz-2026-das-raetsel-ist-geloest-das-sind-die-gewinner-accg-201797408.html",
       "image_url": "https://media0.faz.net/image/w1100/3c9b1aa78fda/w2440h1372x586y707/202612/46ee431d-4401-4cf0-a691-85ff81206bd9/sbmlvd7untmr.webp"
-    },
-    {
-      "title": "Autoverbote und Sanktionen: Eine fast unvermeidliche Kollision mit China",
-      "teaser": "Die EU und die USA überziehen China mit Sanktionen. Washington legt nun mit einem Verbot von chinesischen Autos auf dem US-Markt nach. Peking hält dagegen. Unternehmen bleibt die Wahl zwischen Pest und Cholera.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
-      "image_url": "https://media0.faz.net/image/w1100/b0eb8c262f20/w3968h2232x1064y1391/202611/3d809814-19a6-47f0-b57c-d647e524dec7/chinas-staatschef-xi-jinping.webp",
-      "image_title": "Chinas Staatschef Xi Jinping mit seiner Frau Peng Liyuan bei einem Treffen mit US-Präsident Donald Trump und der First Lady Melania."
     },
     {
       "title": "„Artificial“: Eine Horrorgeschichte aus dem Silicon Valley",
