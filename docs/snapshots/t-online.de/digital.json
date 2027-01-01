@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:04+00:00",
+  "timestamp": "2027-01-01T16:11:08+00:00",
   "url": "https://www.t-online.de/digital/",
   "response": {
     "status": 200
@@ -194,9 +194,15 @@
   ],
   "articles": [
     {
+      "title": "Hackerangriff: 350 Millionen iPhones potenziell gefährdet",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101599364/hacker-angriff-350-millionen-iphones-potenziell-gefaehrdet-alle-infos.html",
+      "image_url": "https://images.t-online.de/2026/12/p8I5eOmKZTIS/0x293:5626x3165/fit-in/1920x0/apple-s-iphone-17-series-goes-on-sale-in-hong-kong-a-customer-holding-up-two-iphone-air-inside-the-apple-store-in-causeway-bay-on-september-18-2025-in-hong-kong-apple-s-iphone-17-series-goes-on-sale-in-hong-kong-photo-by-vernon-yuen-nexpher-images.jpg",
+      "image_title": "imago images 0834379962"
+    },
+    {
       "title": "Silvester- und Neujahrsgrüße auf WhatsApp",
       "url": "https://www.t-online.de/digital/aktuelles/id_100305764/neujahrs-gruesse-fuer-whatsapp-witzige-silvester-sprueche-zum-weiterschicken.html",
-      "image_url": "https://images.t-online.de/2026/12/nZW4Lih-vnsF/0x293:5600x3150/fit-in/1920x0/goldene-folienballonzahlen-2027-in-einer-horizontalen-reihe-eingerahmt-von-hell-leuchtenden-sternfoermigen-lichterketten-auf-einem-schimmernden-goldenen-glitzerhintergrund-festliche-neujahrsgrusskarte-als-flatlay-golden-foil-balloon-numbers-2027-in-a-horizontal-series-framed-from-bright-shining-star-light-chains-at-a-shimmering-golden-glitter-background-festive-neujahrsgrusskarte-as-flatlay-1102843055.jpg",
+      "image_url": "https://images.t-online.de/2026/12/nZW4Lih-vnsF/0x1:5600x3733/fit-in/1920x0/goldene-folienballonzahlen-2027-in-einer-horizontalen-reihe-eingerahmt-von-hell-leuchtenden-sternfoermigen-lichterketten-auf-einem-schimmernden-goldenen-glitzerhintergrund-festliche-neujahrsgrusskarte-als-flatlay-golden-foil-balloon-numbers-2027-in-a-horizontal-series-framed-from-bright-shining-star-light-chains-at-a-shimmering-golden-glitter-background-festive-neujahrsgrusskarte-as-flatlay-1102843055.jpg",
       "image_title": "imago images 0889784770"
     },
     {
@@ -236,12 +242,6 @@
       "image_title": "imago images 0888434414"
     },
     {
-      "title": "WhatsApp testet neue Übersicht für Medien",
-      "url": "https://www.t-online.de/digital/aktuelles/id_101597156/whatsapp-testet-neue-funktion-medienuebersicht-fuer-fotos-videos-und-links.html",
-      "image_url": "https://images.t-online.de/2026/12/jUIBOAO-VJRE/0x86:6750x4500/fit-in/1920x0/image.jpg",
-      "image_title": "imago images 0863603387"
-    },
-    {
       "title": "Diese Geschenke kommen garantiert noch pünktlich",
       "url": "https://www.t-online.de/digital/gaming/id_101589038/spiele-gutscheine-zu-weihnachten-wo-es-sie-gibt-und-wie-man-sie-einloest.html",
       "image_url": "https://images.t-online.de/2026/12/ttquSdzF0uBU/494x103:3267x2178/fit-in/1920x0/image.jpg",
@@ -278,10 +278,10 @@
       "image_title": "Illustration - Smartphone-Nutzung"
     },
     {
-      "title": "Kompass in Google Maps: So finden Sie ihn ganz einfach",
-      "url": "https://www.t-online.de/digital/smartphone/id_100432096/google-maps-kompass-so-finden-sie-immer-die-richtige-richtung.html",
-      "image_url": "https://images.t-online.de/2024/07/fBQCBfU2fgOm/0x167:4000x2667/fit-in/1920x0/app-store-apple-apple-app-store-auf-einem-iphone-apps-charts-gratis-google-maps-transit-essen-13-122023-app-store-apple-apple-app-store-on-an-iphone-apps-charts-free-google-maps-transit-essen-13-12-2023.jpg",
-      "image_title": "imago images 0374436121"
+      "title": "Was tun, wenn Face ID nicht mehr funktioniert?",
+      "url": "https://www.t-online.de/digital/smartphone/id_100114478/iphone-was-tun-wenn-face-id-nicht-mehr-funktioniert-.html",
+      "image_url": "https://images.t-online.de/2023/01/1SphQgSRd5hi/0x1:2119x1413/fit-in/1920x0/face-id-funktioniert-nicht-mehr-haeufig-kann-ein-fehlendes-softwareupdate-der-grund-sein.jpg",
+      "image_title": "Face-ID funktioniert nicht mehr: Häufig kann ein fehlendes Softwareupdate der Grund sein."
     },
     {
       "title": "So nutzen Sie WhatsApp im Browser",
@@ -314,10 +314,10 @@
       "image_title": "Der Instagram-Name lässt sich sowohl in der Smartphone-App als auch im Browser auf dem PC ändern."
     },
     {
-      "title": "Google Maps nimmt nicht den kürzesten Weg – das ist der Grund",
-      "url": "https://www.t-online.de/digital/internet/id_101055412/google-maps-zeigt-nicht-den-kuerzesten-weg-der-grund.html",
-      "image_url": "https://images.t-online.de/2025/10/IbpZWIby32FN/545x210:3455x2304/fit-in/1920x0/autofahrer-unterwegs-mit-google-maps-symbolfoto-in-koeln-kommt-es-offenbar-seit-laengerem-zu-einer-panne-bei-dem-kartendienst.jpg",
-      "image_title": "Autofahrer unterwegs mit Google Maps (Symbolfoto): In Köln kommt es offenbar seit längerem zu einer Panne bei dem Kartendienst."
+      "title": "\"brb\" Abkürzung: Was ist gemeint?",
+      "url": "https://www.t-online.de/digital/internet/id_100484248/-brb-abkuerzung-was-ist-mit-der-chat-abkuerzung-gemeint-.html",
+      "image_url": "https://images.t-online.de/2024/09/DQuKuIycaKha/0x0:1280x853/fit-in/1280x0/abkuerzungen-wie-brb-erleichtern-die-schnelle-kommunikation.jpg",
+      "image_title": "Abkürzungen wie \"brb\" erleichtern die schnelle Kommunikation."
     },
     {
       "title": "Leicht, ausdauernd, aber mit Kompromissen",
@@ -356,10 +356,10 @@
       "image_title": "Mann arbeitet vor einem Computerbildschirm"
     },
     {
-      "title": "Laptop Hard Reset: So funktioniert das Zurücksetzen der Computerhardware",
-      "url": "https://www.t-online.de/digital/hardware/id_100321720/laptop-hard-reset-so-funktioniert-das-zuruecksetzen-richtig.html",
-      "image_url": "https://images.t-online.de/2022/07/HQQj7aaA3WsX/0x0:4000x2667/fit-in/1920x0/woman-getting-frustrated-while-working-on-laptop-at-home-model-released-symbolfoto-property-released-rbf08041.jpg",
-      "image_title": "imago images 128536838"
+      "title": "Tastatur auf Deutsch umstellen: So klappt es in wenigen Schritten",
+      "url": "https://www.t-online.de/digital/hardware/id_100089532/tastatur-auf-deutsch-umstellen-so-geht-es-in-wenigen-schritten.html",
+      "image_url": "https://images.t-online.de/2022/11/g68JYYjCKA-g/0x0:4000x2667/fit-in/1920x0/aenderungen-an-der-tastatur-kann-bei-jeden-pc-ueber-die-einstellungen-erfolgen.jpg",
+      "image_title": "Änderungen an der Tastatur können über die Einstellungen vorgenommen werden."
     },
     {
       "title": "Toniebox-Codewort Igel: Was jetzt zu tun ist",
@@ -368,10 +368,28 @@
       "image_title": "imago images 0388509161"
     },
     {
+      "title": "Taschenlampe am iPhone geht nicht an – so klappt's wieder",
+      "url": "https://www.t-online.de/digital/hardware/id_100523544/iphone-taschenlampe-geht-nicht-an-so-klappt-s-wieder.html",
+      "image_url": "https://images.t-online.de/2024/11/cKARlgyATK-F/0x0:4000x2667/fit-in/1920x0/close-up-shot-for-scratch-on-iphone11-pro-max-rear-camera-lens-the-triple-camera-system-of-ultra-wide-wide-and-telephoto-lenses-lenses-should-have-been-protected-34310352-jpg-optic-scratch-destroyed-broken-damaged-trace-reflection-dirty-aperture-camera-lens-optical-photography-lens-apple-application-camera-creative-design-device-digital-editorial-electronic-equipment-flashlight-gadget-illustrative-iphone-iphone-11-pro-max-luxury-microphone-mobile-modern-phone-portrait.jpg",
+      "image_title": "imago images 167636073"
+    },
+    {
       "title": "Toniebox blinkt blau – so beheben Sie das Problem",
       "url": "https://www.t-online.de/digital/hardware/id_100378396/toniebox-blinkt-blau-so-beheben-sie-das-problem.html",
       "image_url": "https://images.t-online.de/2024/07/-9WH1TUWyIqd/0x0:4000x2667/fit-in/1920x0/10-082023-der-tonie-lieblings-kinderlieder-spiel-und-bewegungslieder-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-082023-tonie-auf-der-toniebox-10-08-2023-the-tonie-favorite-childrens-songs-play-and-movement-songs-on-the-toniebox-10-08-2023-tonie-on-the-toniebox-10-08-2023-tonie-on-the-toniebox.jpg",
       "image_title": "imago images 0388509161"
+    },
+    {
+      "title": "Laptop Hard Reset: So funktioniert das Zurücksetzen der Computerhardware",
+      "url": "https://www.t-online.de/digital/hardware/id_100321720/laptop-hard-reset-so-funktioniert-das-zuruecksetzen-richtig.html",
+      "image_url": "https://images.t-online.de/2022/07/HQQj7aaA3WsX/0x0:4000x2667/fit-in/1920x0/woman-getting-frustrated-while-working-on-laptop-at-home-model-released-symbolfoto-property-released-rbf08041.jpg",
+      "image_title": "imago images 128536838"
+    },
+    {
+      "title": "So drucken Sie Fotos direkt vom Handy aus",
+      "url": "https://www.t-online.de/digital/hardware/id_82766396/fotos-direkt-vom-smartphone-ausdrucken-per-wlan-oder-nfc.html",
+      "image_url": "https://images.t-online.de/2021/05/82766490v2/151x134:1617x1078/fit-in/1617x0/instagram-app-immer-mehr-smartphone-bilder-immer-weniger-ausdrucke.jpg",
+      "image_title": "Instagram-App: Immer mehr Smartphone-Bilder, immer weniger Ausdrucke."
     },
     {
       "title": "Schreibschutz beim USB-Stick entfernen – so geht's",
@@ -386,28 +404,10 @@
       "image_title": "Apple-Deal: Amazon und Cyberport reduzieren das iPad auf nur 333 Euro."
     },
     {
-      "title": "360-Grad-Videos: Mittendrin im Film",
-      "url": "https://www.t-online.de/digital/hardware/id_77311462/360-grad-videos-aufnehmen-so-geht-s.html",
-      "image_url": "https://images.t-online.de/2021/09/77311548v6/242x0:1407x938/fit-in/1407x0/dank-360-grad-aufnahmen-kann-der-zuschauer-in-die-szenen-eintauchen.jpg",
-      "image_title": "Dank 360-Grad-Aufnahmen kann der Zuschauer in die Szenen eintauchen."
-    },
-    {
       "title": "Sky Receiver geht nicht an: So lösen Sie das Problem",
       "url": "https://www.t-online.de/digital/hardware/id_100512732/sky-receiver-geht-nicht-an-so-loesen-sie-das-problem.html",
       "image_url": "https://images.t-online.de/2021/05/88157954v2/0x47:1920x1280/fit-in/1920x0/der-pay-tv-sender-sky-auf-einem-fernseher-ein-neues-abo-modell-soll-mehr-flexibilitaet-bieten.jpg",
       "image_title": "Der Pay-TV-Sender Sky auf einem Fernseher: Ein neues Abo-Modell soll mehr Flexibilität bieten."
-    },
-    {
-      "title": "Gigaset Mobilteil anmelden: Wie funktioniert es?",
-      "url": "https://www.t-online.de/digital/hardware/id_100650040/gigaset-mobilteil-anmelden-wie-funktioniert-es-.html",
-      "image_url": "https://images.t-online.de/2025/03/gzeXQJPzmH3v/150x0:1620x1080/fit-in/1620x0/deutsche-steigen-um-festnetz-telefon-wird-immer-weniger-genutzt.jpg",
-      "image_title": "Deutsche steigen um: Festnetz-Telefon wird immer weniger genutzt."
-    },
-    {
-      "title": "Ein Heimnetzwerk per Router einrichten - so geht's",
-      "url": "https://www.t-online.de/digital/hardware/id_71301752/netzwerk-einrichten-so-geht-es-ueber-den-router.html",
-      "image_url": "https://images.t-online.de/2023/03/Njvt8prlMQa0/0x0:2121x1414/fit-in/1920x0/laptop-findet-wlan-nicht-alternative-kann-es-helfen-wenn-sie-den-treiber-auf-ihrem-geraet-neu-installieren.jpg",
-      "image_title": "Laptop findet WLAN nicht: Alternative kann es helfen, wenn Sie den Treiber auf Ihrem Gerät neu installieren."
     },
     {
       "title": "Was ein Geschenk wirklich besonders macht",

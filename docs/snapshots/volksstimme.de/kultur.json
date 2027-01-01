@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:57+00:00",
+  "timestamp": "2027-01-01T16:10:59+00:00",
   "url": "https://www.volksstimme.de/kultur",
   "response": {
     "status": 200
@@ -44,6 +44,27 @@
   ],
   "articles": [
     {
+      "title": "„Spiegel“: Adenauer hatte Affäre mit Nachbarstochter",
+      "url": "https://www.volksstimme.de/kultur/buch/spiegel-adenauer-hatte-affare-mit-nachbarstochter-4382581",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5ff98895-6e8e-4c2b-925f-88adca9e9570.jpeg?rect=0%2C175%2C2048%2C1152&width=100",
+      "image_title": "Konrad Adenauer (CDU) war von 1949 bis 1963 der erste Kanzler der Bundesrepublik Deutschland. (Archivbild)",
+      "topic": "Recherchen in alten Briefen"
+    },
+    {
+      "title": "Wiener Neujahrskonzert: Walzershow trotz Protest und Boykott",
+      "url": "https://www.volksstimme.de/kultur/wiener-neujahrskonzert-walzershow-trotz-protest-und-boykott-4382560",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/d7485498-4d94-455f-b5ca-79c0d23ccea6.jpeg?rect=0%2C88%2C2048%2C1152&width=100",
+      "image_title": "Der russische Dirigent war mit großer Geste am Werk.",
+      "topic": "Musikalischer Jahresauftakt"
+    },
+    {
+      "title": "„The Audacity“: Intrigen und schräge Typen im Silicon Valley",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/the-audacity-intrigen-und-schrage-typen-im-silicon-valley-4382437",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/fbf08614-65a6-41b9-bae7-0e169560ecf1.jpeg?rect=0%2C156%2C2048%2C1152&width=100",
+      "image_title": "Womit die Serie auf jeden Fall überzeugt, sind die Schauspielleistungen. (Handout)",
+      "topic": "Streaming"
+    },
+    {
       "title": "„Hope“ bei Mubi: 2027 beginnt südkoreanisch und monströs",
       "url": "https://www.volksstimme.de/kultur/tv-und-streaming/hope-bei-mubi-2027-beginnt-sudkoreanisch-und-monstros-4382418",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/cb630d3b-bcbe-4cd7-90c6-48016de3ea09.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
@@ -79,45 +100,24 @@
       "topic": "Solidarität mit Ukraine"
     },
     {
-      "title": "„Rosenheim-Cops“ ermitteln erstmals im Quartett",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/rosenheim-cops-ermitteln-erstmals-im-quartett-4381501",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/66564bd8-4a92-4a55-a673-bd5e89ee82ca.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Zum ersten Mal ermitteln die vier amtierenden „Rosenheim-Cops“ zusammen.",
-      "topic": "TV-Ausblick"
-    },
-    {
-      "title": "Filmförderchef: Kinos holen junge Menschen zurück",
-      "url": "https://www.volksstimme.de/kultur/filmforderchef-kinos-holen-junge-menschen-zuruck-4381489",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7b10daf0-6f2e-417f-b8e5-fc41e8cc9670.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Tom Holland und Zendaya spielen im Blockbuster „Spider-Man: Brand New Day“ mit. (Archivbild)",
-      "topic": "Kinojahr 2026"
-    },
-    {
-      "title": "Das bockige NEINhorn stapft flauschig und frech durchs Kino",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/das-bockige-neinhorn-stapft-flauschig-und-frech-durchs-kino-4381485",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7aa91403-92ff-4ab0-924c-ce2e4fead6da.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Der Film lebt nicht nur von den schönen Animationen und der bekannten Geschichte, sondern auch von den Stimmen, die Torsten Sträter, Karoline Herfurth und Nora Tschirner den Figuren geliehen haben. (Archivbild)",
-      "topic": "Kinderbuch-Verfilmung"
-    },
-    {
       "title": "50 Jahre Ekel Alfred: Serie „Ein Herz und eine Seele“",
       "url": "https://www.volksstimme.de/kultur/tv-und-streaming/50-jahre-ekel-alfred-serie-ein-herz-und-eine-seele-3515062",
       "topic": "Jubiläum"
     },
     {
-      "title": "Trotz harter Kritik an Wotan Wilke Möhring: \"Wer weiß denn sowas?\" punktet bei Zuschauern",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/wer-weiss-denn-sowas-wotan-wilke-moehring-kritik-quote-4230015",
-      "topic": "ARD-Quizshow"
-    },
-    {
-      "title": "Todesschüsse auf den ABV",
-      "url": "https://www.volksstimme.de/kultur/buch/todesschusse-auf-den-abv-995220",
-      "topic": "Krimiroman"
-    },
-    {
       "title": "Ein Berliner für das Schauspielhaus",
       "url": "https://www.volksstimme.de/kultur/ein-berliner-fur-das-schauspielhaus-997887",
       "topic": "Theater"
+    },
+    {
+      "title": "Über Sex, Beziehungen und Schreiblust",
+      "url": "https://www.volksstimme.de/kultur/buch/uber-sex-beziehungen-und-schreiblust-951453",
+      "topic": "Buchvorstellung"
+    },
+    {
+      "title": "Polaroids und Vinyl",
+      "url": "https://www.volksstimme.de/kultur/polaroids-und-vinyl-1097885",
+      "topic": "Kunst"
     },
     {
       "title": "Harry Potter: Rowling verteidigt Essiedu gegen Rassismus",
@@ -260,6 +260,20 @@
       "topic": "Konzert von US-Sänger"
     },
     {
+      "title": "„Rosenheim-Cops“ ermitteln erstmals im Quartett",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/rosenheim-cops-ermitteln-erstmals-im-quartett-4381501",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/66564bd8-4a92-4a55-a673-bd5e89ee82ca.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Zum ersten Mal ermitteln die vier amtierenden „Rosenheim-Cops“ zusammen.",
+      "topic": "TV-Ausblick"
+    },
+    {
+      "title": "Das bockige NEINhorn stapft flauschig und frech durchs Kino",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/das-bockige-neinhorn-stapft-flauschig-und-frech-durchs-kino-4381485",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/7aa91403-92ff-4ab0-924c-ce2e4fead6da.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Film lebt nicht nur von den schönen Animationen und der bekannten Geschichte, sondern auch von den Stimmen, die Torsten Sträter, Karoline Herfurth und Nora Tschirner den Figuren geliehen haben. (Archivbild)",
+      "topic": "Kinderbuch-Verfilmung"
+    },
+    {
       "title": "Zärtliche Soldaten im Weltkrieg: „Coward“",
       "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zartliche-soldaten-im-weltkrieg-coward-4381483",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/dc7f71c1-10da-4af3-a5a4-171f2850c6ee.jpeg?rect=0%2C41%2C2048%2C1152&width=100",
@@ -300,20 +314,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/3fc913b7-37d2-4292-b447-b6811aabe038.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
       "image_title": "Beim Landgang auf Phu Quoc freut sich die Traumschiff-Crew über Suppe. (Handout)",
       "topic": "Fernsehen"
-    },
-    {
-      "title": "Beutezug im Blumenbeet: Walter Sittler beichtet Jugendsünde",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/beutezug-im-blumenbeet-walter-sittler-beichtet-jugendsunde-4380521",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/28/cc125522-80d2-475a-84bc-f0734cd63003.jpeg?rect=0%2C181%2C2048%2C1152&width=100",
-      "image_title": "Walter Sittler legt nach fast 60 Jahren ein Geständnis ab. (Archivbild)",
-      "topic": "TV-Ermittler"
-    },
-    {
-      "title": "TV-Tipps für den sogenannten dritten Feiertag",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/tv-tipps-fur-den-sogenannten-dritten-feiertag-4379859",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/f77ffc41-1f21-4f09-a1a8-7e4fdc3ba460.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "TV mit Tannenbaum im Zimmer ist auch am sogenannten dritten Feiertag - Sonntag, 27. Dezember - möglich. (Symbolbild)",
-      "topic": "Sonntag, 27. Dezember"
     }
   ]
 }

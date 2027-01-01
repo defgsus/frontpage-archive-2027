@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:06+00:00",
+  "timestamp": "2027-01-01T16:11:12+00:00",
   "url": "https://www.faz.net/aktuell/wissen/",
   "response": {
     "status": 200
@@ -38,50 +38,51 @@
   ],
   "articles": [
     {
+      "title": "Mathe-Apokalypse 2026: Wie KI die Mathematik zu einer anderen Wissenschaft machte",
+      "teaser": "Das Jahr 2026 hat in der Mathematik keinen Stein auf dem anderen gelassen. Die altehrwürdige Wissenschaft muss sich nun völlig neu erfinden.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/wie-ki-die-mathematik-fuer-immer-veraendert-hat-accg-201809400.html"
+    },
+    {
+      "title": "Neujahrsvorsätze: Nehmen Sie sich was vor!",
+      "teaser": "Das neue Jahr ist für viele der Startschuss, endlich abzunehmen oder zum Sport zu gehen. Eine neue Studie zeigt, solche guten Vorsätze funktionieren besser, als man erwartet.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/neujahrsvorsaetze-neue-studie-zeigt-wie-gut-sie-wirklich-funktionieren-accg-201812230.html",
+      "image_url": "https://media0.faz.net/image/w1200/45cc2f877908/w4724h2657x0y338/202612/be03e2b2-44e6-468e-ae7f-3a4fa5f2dcfb/gluecksschweinchen-statt.webp",
+      "image_title": "Glücksschweinchen statt innerer Schweinehund? Ein neuer Start ins Jahr kann funktionieren."
+    },
+    {
+      "title": "Wahrnehmung: Wenn die Zeit kurz stehen bleibt",
+      "teaser": "Wo ist das Jahr schon wieder hin? Oft scheinen Tage, Stunden oder Minuten zu schnell zu vergehen, manchmal aber auch eigentümlich langsam. Warum das Zeitgefühl oft so gar nicht zu dem passt, was die Uhr anzeigt.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/woher-unser-zeitgefuehl-kommt-und-wie-es-von-unseren-emotionen-abhaengt-accg-201731464.html",
+      "image_url": "https://media0.faz.net/image/w1200/fe3716856a03/w2053h1155x0y1005/202612/0cdbbe25-e90d-4fd0-afb3-52cbe5c34185/in-ehrfurchtsvollen-momenten.webp",
+      "image_title": "In ehrfurchtsvollen Momenten, wie hier an der Westküste Islands, scheint sich die Zeit auszudehnen. Der Fotograf Xavi Bou versucht, solche Eindrücke festzuhalten, indem er einzelne Flugsequenzen von Vögeln als Bild zusammensetzt."
+    },
+    {
       "title": "Jugendliche: PISA-Schock und psychische Probleme",
       "teaser": "Werden Schüler schlauer, wenn sie mithilfe eines persönlichen KI-Tutors am Computer lernen? Erste Ergebnisse liegen nun vor.",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/pisa-studie-im-ki-zeitalter-schueler-ohne-chatbots-lernen-besser-accg-201805004.html"
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/pisa-studie-im-ki-zeitalter-schueler-ohne-chatbots-lernen-besser-accg-201805004.html",
+      "image_url": "https://media0.faz.net/image/w1200/3e4b7420c4ae/w6000h3375x0y313/202509/43601.0.1598099897/tablets-gehoeren-zum.webp",
+      "image_title": "Tablets gehören zum Lernalltag von Schülerinnen und Schülern dazu - und auf vielen ist auch eine KI installiert."
     },
     {
       "title": "Postliberalismus und Religion: Das Phantom der Kirche",
       "teaser": "Die intellektuelle Bewegung des Postliberalismus knüpft wie der präfaschistische Antiliberalismus um 1900 an die Staatsphilosophie der Gegenrevolution um 1800 an. Politisches Heil verspricht „das Katholische“.",
       "url": "https://www.faz.net/aktuell/wissen/geist-soziales/postliberalismus-und-katholizismus-accg-201712938.html",
-      "image_url": "https://media0.faz.net/image/w1200/8fda927e76d7/w1152h648x0y579/202612/bd9d78ed-9e0c-4b2b-a54d-27ac5db1b655/koenig-ludwig-i-von-bayern.webp",
+      "image_url": "https://media0.faz.net/image/w1100/8fda927e76d7/w1152h648x0y579/202612/bd9d78ed-9e0c-4b2b-a54d-27ac5db1b655/koenig-ludwig-i-von-bayern.webp",
       "image_title": "König Ludwig I. von Bayern fasste 1843 den Entschluss, einen der alten Dome seines Königreichs gänzlich ausmalen zu lassen. Im Dom von Speyer, der für diese Umgestaltung ausgewählt wurde, sind nach den Restaurierungen des zwanzigsten Jahrhunderts nur noch die 24 Fresken des Marienzyklus im Mittelschiff am ursprünglichen Ort erhalten. Die Geburt Christi malte 1851 Andreas Mayr."
     },
     {
       "title": "FAZ+Kolumne „Gesundheitsmythen“: „In etwa 90 Prozent der Fälle findet man eine Ursache für den Schwindel“",
       "teaser": "Gegen Schwindel kann man nichts machen, glauben viele. Doch gerade die häufigste Form lässt sich gut behandeln. Was hinter dem Schwindel steckt und wann es ein Notfall ist.",
       "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/schwindel-ursachen-warnsignale-und-wann-er-gut-behandelbar-ist-accg-201815110.html",
-      "image_url": "https://media0.faz.net/image/w1200/0330b8848bc6/w4000h2250x0y209/e46a317e-1b3c-4f27-afec-2bca4933834d-AV_Kreisel_231221.jpg/ploetzlich-dreht-sich-alles.webp",
+      "image_url": "https://media0.faz.net/image/w1100/0330b8848bc6/w4000h2250x0y209/e46a317e-1b3c-4f27-afec-2bca4933834d-AV_Kreisel_231221.jpg/ploetzlich-dreht-sich-alles.webp",
       "image_title": "Plötzlich dreht sich alles? Jeder Dritte erlebt einmal eine Schwindelepisode."
     },
     {
       "title": "FAZ+Anfänge des Zündelns: Seit wir am Feuer sitzen",
       "teaser": "Kaum eine Erfindung war folgenreicher als das gezielte Entfachen von Flammen. Neuen Funden zufolge waren Angehörige unserer Gattung schon früh dazu imstande.",
       "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zaehmung-des-feuers-welche-menschen-das-zuendeln-erfanden-accg-110810844.html",
-      "image_url": "https://media0.faz.net/image/w1200/5a6e3edaa887/w3600h2025x0y338/201805/431.0.19938120/feuer-verbindet.webp",
+      "image_url": "https://media0.faz.net/image/w1100/5a6e3edaa887/w3600h2025x0y338/201805/431.0.19938120/feuer-verbindet.webp",
       "image_title": "Feuer verbindet."
-    },
-    {
-      "title": "FAZ+Theologie und Gesellschaft: Der Tod des Kulturprotestantismus",
-      "teaser": "Durch Anpassung der kirchlichen Botschaft an die bürgerliche Leitkultur wollten protestantische Theologen die Eliten und das Volk missionieren. Das Projekt war akademisch erfolgreich und ist praktisch gescheitert.",
-      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/der-kulturprotestantismus-ist-tot-accg-201710531.html",
-      "image_url": "https://media0.faz.net/image/w1100/4998ce3343c9/w5698h3205x0y146/202612/7074577c-695d-433d-ae9c-6b5f9072c6c8/den-historischen-hintergrund.webp",
-      "image_title": "Den historischen Hintergrund darf man nach Belieben ergänzen: Die Krippe im Berliner Dom legt den Kulturprotestantismus als Universalismus aus."
-    },
-    {
-      "title": "Cyberangriffe: Ist nichts mehr sicher?",
-      "teaser": "Die Zeiten, in denen es online noch sicher war, sind vorbei. Das zeigten diverse Vorfälle in diesem Jahr. Doch es gibt auch eine gute Seite der neuen KI-Welt.",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-cyberangriffe-wie-openai-agenten-die-digitale-sicherheit-erschuettern-accg-201806897.html",
-      "image_url": "https://media0.faz.net/image/w1100/4f90cc481572/w4300h2419x0y313/202609/43601.0.2590090696/openai-chef-sam-altman-nimmt.webp",
-      "image_title": "OpenAI-Chef Sam Altman nimmt an einer UN-Sicherheitssitzung nach dem Huggingface-Vorfall teil."
-    },
-    {
-      "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
-      "teaser": "Öffnen",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
-      "image_url": "https://media0.faz.net/image/w1100/0e9c743205fb/w2884h1622x260y0/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
     },
     {
       "title": "Zwischen den Jahren: An den Geburtstagen der Götter bleibt man besser faul",
@@ -154,32 +155,25 @@
       "image_title": "Ulf von Rauchhaupt"
     },
     {
-      "title": "FAZ+Botanik-Kolumne: Streber und Schmarotzer",
-      "teaser": "Manche Tiere sind fleißiger, geschickter oder haben andere Vorlieben als ihre Artgenossen. Das könnte sich für bestimmte Ökosysteme, etwa den Bergwald, als Vorteil erweisen.",
-      "url": "https://www.faz.net/aktuell/wissen/ab-in-die-botanik/tannenhaeher-mit-vorlieben-die-den-bergwald-retten-accg-201781795.html",
-      "image_url": "https://media0.faz.net/image/w880/ce18ca1e90c1/w7581h4264x0y396/202612/e45f4510-2f57-4c58-a553-3a1b379fb646/wird-von-geschickten.webp",
-      "image_title": "Wird von geschickten Tannenhähern gesät: Zirbelkiefern an der Baumgrenze."
+      "title": "FAZ+Theologie und Gesellschaft: Der Tod des Kulturprotestantismus",
+      "teaser": "Durch Anpassung der kirchlichen Botschaft an die bürgerliche Leitkultur wollten protestantische Theologen die Eliten und das Volk missionieren. Das Projekt war akademisch erfolgreich und ist praktisch gescheitert.",
+      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/der-kulturprotestantismus-ist-tot-accg-201710531.html",
+      "image_url": "https://media0.faz.net/image/w880/4998ce3343c9/w5698h3205x0y146/202612/7074577c-695d-433d-ae9c-6b5f9072c6c8/den-historischen-hintergrund.webp",
+      "image_title": "Den historischen Hintergrund darf man nach Belieben ergänzen: Die Krippe im Berliner Dom legt den Kulturprotestantismus als Universalismus aus."
     },
     {
-      "title": "JAhreswechsel: Das bessere Feuerwerk",
-      "teaser": "Silberne Funken und goldene Sterne am Silvesterhimmel könnten so schön sein. Wären da nicht Lärm, Rauch und Dreck. Daran kann man etwas ändern.",
-      "url": "https://www.faz.net/aktuell/wissen/erde-klima/silvesterfeuerwerk-kann-es-leiser-sauberer-und-sicherer-werden-accg-201776745.html",
-      "image_url": "https://media0.faz.net/image/w880/92b41067ed68/w5000h2812x0y61/202212/43600.0.1367348011/grossfeuerwerk-in-rikuzen.webp",
-      "image_title": "Großfeuerwerk in Rikuzen-Takata, Japan"
+      "title": "Cyberangriffe: Ist nichts mehr sicher?",
+      "teaser": "Die Zeiten, in denen es online noch sicher war, sind vorbei. Das zeigten diverse Vorfälle in diesem Jahr. Doch es gibt auch eine gute Seite der neuen KI-Welt.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-cyberangriffe-wie-openai-agenten-die-digitale-sicherheit-erschuettern-accg-201806897.html",
+      "image_url": "https://media0.faz.net/image/w880/4f90cc481572/w4300h2419x0y313/202609/43601.0.2590090696/openai-chef-sam-altman-nimmt.webp",
+      "image_title": "OpenAI-Chef Sam Altman nimmt an einer UN-Sicherheitssitzung nach dem Huggingface-Vorfall teil."
     },
     {
       "title": "Evolution: „Da, wo ich geboren bin, kann es nicht schlecht gewesen sein“",
       "teaser": "Auch Tiere haben ein Zuhause: Nester, Bauten, Höhlen. Aber was sind die Kriterien für ihre Wahl? Gespräch mit dem Zoologen und Evolutionsbiologen Josef Reichholf.",
       "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-tiere-ihr-zuhause-waehlen-accg-201773109.html",
-      "image_url": "https://media0.faz.net/image/w1100/310526ec8766/w4441h2498x257y326/202605/43601.0.2157836173/zuhause-ein-sicherer-bau-fuer.webp",
+      "image_url": "https://media0.faz.net/image/w1800/310526ec8766/w4441h2498x257y326/202605/43601.0.2157836173/zuhause-ein-sicherer-bau-fuer.webp",
       "image_title": "Zuhause: ein sicherer Bau für Mensch und Tier."
-    },
-    {
-      "title": "Biodiversität: Der neue Artenschutz",
-      "teaser": "Beim Artenschutz wurden bisher vor allem die Regionen geschützt, in denen besonders viele Spezies bedroht sind. Nun schlagen Forscher ein anderes Konzept vor – und definieren neue Hotspots.",
-      "url": "https://www.faz.net/aktuell/wissen/leben-gene/artenschutz-neu-gedacht-forscher-definieren-globale-hotspots-der-biodiversitaet-accg-201783649.html",
-      "image_url": "https://media0.faz.net/image/w1100/bb18a7f61b95/w3400h1912x0y182/201408/431.0.37445431/neu-vorgeschlagener-hotspot.webp",
-      "image_title": "Neu vorgeschlagener Hotspot: Regenwald im Kongo-Becken"
     },
     {
       "title": "Hirnforschung: „Ich bin für eine Altersbeschränkung von KI“",
@@ -266,10 +260,17 @@
       "image_title": "Neu vorgeschlagener Hotspot: Regenwald im Kongo-Becken"
     },
     {
+      "title": "JAhreswechsel: Das bessere Feuerwerk",
+      "teaser": "Silberne Funken und goldene Sterne am Silvesterhimmel könnten so schön sein. Wären da nicht Lärm, Rauch und Dreck. Daran kann man etwas ändern.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/silvesterfeuerwerk-kann-es-leiser-sauberer-und-sicherer-werden-accg-201776745.html",
+      "image_url": "https://media0.faz.net/image/w920/21e25a460d3f/w5000h2142x0y396/202212/43600.0.1367348011/grossfeuerwerk-in-rikuzen.webp",
+      "image_title": "Großfeuerwerk in Rikuzen-Takata, Japan"
+    },
+    {
       "title": "Stromversorgung: Wenn das Wasser fehlt",
       "teaser": "Gastbeitrag Um auch in Zukunft genügend Energie zu haben, müssen Länder den Klimawandel stärker mit einberechnen. Wie kann man Kraftwerke klimasicher machen?",
       "url": "https://www.faz.net/aktuell/wissen/erde-klima/klimawandel-bedroht-kraftwerke-wenn-wasser-fuer-strom-fehlt-accg-201795168.html",
-      "image_url": "https://media0.faz.net/image/w920/eee21e5f5885/w6144h2633x0y1026/202606/43601.0.2261270989/das-schweizer-atomkraftwerk.webp",
+      "image_url": "https://media0.faz.net/image/w1100/41a59fc33fa4/w6144h3456x0y470/202606/43601.0.2261270989/das-schweizer-atomkraftwerk.webp",
       "image_title": "Das Schweizer Atomkraftwerk Beznau musste im Sommer vom Netz genommen werden: Die Aare war zu warm geworden, um Wasser für die Kühlung zu liefern."
     },
     {
@@ -278,13 +279,6 @@
       "url": "https://www.faz.net/aktuell/wissen/erde-klima/wann-bricht-ein-supervulkan-aus-seismische-wellen-liefern-neue-antworten-accg-201778429.html",
       "image_url": "https://media0.faz.net/image/w1100/75ac94d31fb6/w5849h3290x0y0/202612/e2a4ad7e-23de-400f-b4d2-00f869a6b37a/truegerisches-idyll-blick.webp",
       "image_title": "Trügerisches Idyll? Blick über die Landschaft zum Tobasee auf Sumatra"
-    },
-    {
-      "title": "Frühe Deichbauprojekte: Kluger Küstenschutz und alte Konflikte",
-      "teaser": "Wie Umwelthistoriker helfen, die Klimaanpassung an der deutschen Nordseeküste zu verbessern. Eine Bestandsaufnahme zu den Anfängen des Deichschutzes.",
-      "url": "https://www.faz.net/aktuell/wissen/erde-klima/die-umweltgeschichte-der-ersten-deichbau-konflikte-an-der-nordsee-accg-201774419.html",
-      "image_url": "https://media0.faz.net/image/w1100/ae155b069c13/w3000h1687x0y154/201703/431.0.25825785/ein-deich-in-der-groessten.webp",
-      "image_title": "Ein Deich in der größten nordfriesischen Hallig Langeneß, die während eines Orkans überspült wurde."
     },
     {
       "title": "FAZ+Seltene Erden: Schätze aus alten High-Tech-Magneten",
@@ -308,10 +302,16 @@
       "image_title": "Phantasie oder Beobachtung? Forscher fordern, van Goghs „Sternennacht“ neu zu bewerten."
     },
     {
+      "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
+      "image_url": "https://media0.faz.net/image/w920/23297cf9242f/w3403h1458x0y81/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
+    },
+    {
       "title": "Silvesterrätsel 2026: Leiden Sie an Computernostalgie?",
       "teaser": "Öffnen",
       "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/klick-silvesterraetsel-2026-201738410.html",
-      "image_url": "https://media0.faz.net/image/w920/6050fed83b20/w6532h2799x0y100/202612/12944549-a647-418c-afa0-470509f4f0b1/knum6djkqltj.webp"
+      "image_url": "https://media0.faz.net/image/w1100/5053dd702d11/w6532h3674x0y57/202612/12944549-a647-418c-afa0-470509f4f0b1/knum6djkqltj.webp"
     },
     {
       "title": "Mathematik und KI: KI-Modell von OpenAI beweist unter anderem die Schanuel- und die ABC-Vermutung",
@@ -319,13 +319,6 @@
       "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-mathematik-wie-openai-mit-anthropic-gleichzieht-accg-201774521.html",
       "image_url": "https://media0.faz.net/image/w1100/0dd18ce65f20/w4368h2457x182y0/202612/110ad7cb-1af8-4ada-bcf1-2e534bb62022/kein-kinderkram-die-sogenannte.webp",
       "image_title": "Kein Kinderkram: Die sogenannte ABC-Vermutung spaltet seit 14 Jahren die Mathematiker."
-    },
-    {
-      "title": "Kryptographie: Was ist noch sicher vor KI?",
-      "teaser": "KI-Systeme lösen ein mathematisches Problem nach dem anderen. Für die Sicherheit von Internet oder Kryptowährungen verheißt das nichts Gutes.",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/das-mathe-talent-der-ki-gefaehrdet-die-kryptographie-201731666.html",
-      "image_url": "https://media0.faz.net/image/w1100/790f9aa154e2/w7104h3996x0y226/202612/2714f399-11f4-45e2-a4f4-0e0d1487eafd/gitter-kryptographie-anno-1550.webp",
-      "image_title": "Gitter-Kryptographie anno 1550: Replik eines „Cardan-Grille“. Es wurde über einen unverfänglichen Text gelegt. Die Löcher markierten dann die Buchstaben einer darin verborgenen Geheimbotschaft."
     },
     {
       "title": "Griechenland: Gewaltiges Mosaik aus Zeiten Alexanders des Großen freigelegt",

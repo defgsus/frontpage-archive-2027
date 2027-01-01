@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:00+00:00",
+  "timestamp": "2027-01-01T16:11:02+00:00",
   "url": "https://www.spiegel.de/politik/",
   "response": {
     "status": 200
@@ -38,10 +38,23 @@
   ],
   "articles": [
     {
+      "title": "Krise des transatlantischen Bündnisses Der Zerstörer Trump – und die vergeudeten Jahre von Merkel und Scholz",
+      "teaser": "Die zweite Präsidentschaft von Donald Trump trifft Deutschland mit solcher Härte, weil Angela Merkel und Olaf Scholz es versäumt haben, Europa auf die neue Zeit vorzubereiten. Rekonstruktion eines politischen Versagens. Von René Pfister, Berlin",
+      "url": "https://www.spiegel.de/politik/deutschland/wie-angela-merkel-und-olaf-scholz-beim-umgang-mit-dem-problem-donald-trump-versagten-a-5bf98553-e454-44d0-93e5-c2e01398b173",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/89c09473-8565-451d-976a-d916ba546caa_w488_r1.5_fpx33.33_fpy50.jpg",
+      "image_title": "Der Zerstörer Trump – und die vergeudeten Jahre von Merkel und Scholz - Jonathan Ernst / REUTERS",
+      "author": "René Pfister, Berlin"
+    },
+    {
+      "title": "Posts mit Kritik am Kanzler CDU nimmt Mitgliedernetz nach mutmaßlichem Hackerangriff offline",
+      "teaser": "Unbekannte haben auf einer internen Plattform der CDU Posts veröffentlicht, die Bundeskanzler Friedrich Merz kritisieren. Die Partei geht von einem Hackerangriff aus und schaltete die Seite ab.",
+      "url": "https://www.spiegel.de/politik/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47",
+      "image_title": "CDU nimmt Mitgliedernetz nach mutmaßlichem Hackerangriff offline - dts Nachrichtenagentur GmbH / picture alliance"
+    },
+    {
       "title": "Steigende Preise Miersch sieht keinen Spielraum für neue Steuersenkung auf Kraftstoffe",
       "teaser": "Ab Neujahr fällt der Tankrabatt weg – die Spritpreise werden damit wieder deutlich steigen. Von einer Neuauflage der Subvention will SPD-Fraktionschef Miersch aber nichts wissen. Er setzt auf ein anderes Mittel.",
       "url": "https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/bfc4fd44-0544-4b61-9b95-0d65b5a5e4ff_w488_r1.5_fpx60_fpy32_fd55.56.jpg",
       "image_title": "Miersch sieht keinen Spielraum für neue Steuersenkung auf Kraftstoffe - Lenny Karpe / Andreas Gora / IMAGO"
     },
     {
@@ -147,18 +160,6 @@
       "teaser": "Ein Ministerpräsident, der sein Amt an die AfD verlor, ein Parteichef, der sich verzockte, und eine ehemalige Staatsministerin, die einen Eklat auslöste: Hier sind die politischen Verlierer des Jahres.",
       "url": "https://www.spiegel.de/politik/deutschland/sven-schulze-lars-klingbeil-claudia-roth-die-politischen-absteiger-2026-a-ae89b0b8-a08d-4426-aad6-5603a0e57b69",
       "image_title": "Das sind die politischen Absteiger des Jahres - [M] DER SPIEGEL; Fotos: Markus Schreiber / AFP; Ebrahim Noroozi / AP; Kay Nietfeld / dpa"
-    },
-    {
-      "title": "Die Lage am Abend Trumps Märchen von der kubanischen Gefahr Von Philipp Wittrock",
-      "teaser": "Experten zerpflücken Trumps Begründung für den Kuba-Angriff. Die Debatte über ein Böllerverbot verpufft auch dieses Jahr. Und: die beliebtesten Vornamen des Jahres. Das ist die Lage am Dienstagabend.",
-      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-militaerschlag-gegen-kuba-silvesterboeller-beliebteste-vornamen-2026-a-ab7a7788-3901-43a0-ab16-187b646debe7",
-      "image_title": "Trumps Märchen von der kubanischen Gefahr - Rebecca Blackwell / AP / dpa"
-    },
-    {
-      "title": "meinung •US-Attacke auf Kuba Wenn selbst Russland und China das Völkerrecht verteidigen Ein Kommentar von Dietmar Hipp",
-      "teaser": "Ausgerechnet die Reaktionen von Russland und China auf die Bombardierung Havannas zeigen, warum das Gewaltverbot der Uno-Charta nicht am Ende ist. Und was Berlin und Brüssel versäumen.",
-      "url": "https://www.spiegel.de/politik/kuba-vs-usa-wenn-selbst-russland-und-china-das-voelkerrecht-verteidigen-kommentar-a-872d51f7-5ee1-444b-b640-a03f0030605b",
-      "image_title": "Wenn selbst Russland und China das Völkerrecht verteidigen - Sergey Bobylev / SPUTNIK / KREMLIN / EPA"
     }
   ]
 }

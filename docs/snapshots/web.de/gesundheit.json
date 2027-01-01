@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:51+00:00",
+  "timestamp": "2027-01-01T16:10:48+00:00",
   "url": "https://web.de/magazine/gesundheit/",
   "response": {
     "status": 200
@@ -38,16 +38,22 @@
   ],
   "articles": [
     {
+      "title": "2027 endlich rauchfrei: Strategien gegen Verlockungen und den Rückfall",
+      "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
+      "topic": "Zitronen und kalte Duschen",
+      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w300/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
+    },
+    {
+      "title": "Bereit für deinen Marathon?: Marathon dieses Jahr? Mach diesen Kurz-Check",
+      "url": "https://web.de/magazine/gesundheit/bereit-marathon-marathon-jahr-mach-kurz-check-43104564",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/566/43104566,pd=1,f=responsive169-w300.jpg"
+    },
+    {
       "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
       "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
       "topic": "Video Neujahrsblues",
       "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
-    },
-    {
-      "title": "Rauchstopp: Diese Tricks erleichtern die ersten Tage",
-      "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
-      "topic": "Gesundheit",
-      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w300/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
     },
     {
       "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
@@ -331,12 +337,6 @@
       "url": "https://web.de/magazine/gesundheit/renato-canova-amanal-petros-weltklasse-fuehrte-43075876",
       "topic": "Runner’s World",
       "image_url": "https://i0.web.de/image/096/43094096,pd=1,f=responsive169-w300.jpg"
-    },
-    {
-      "title": "Mehr Herzinfarkte rund um Weihnachten? Was dahintersteckt",
-      "url": "https://web.de/magazine/gesundheit/herzinfarkte-weihnachten-dahintersteckt-43075154",
-      "topic": "\"Christmas Holiday Effect\"",
-      "image_url": "https://i0.web.de/image/264/43075264,pd=1,f=responsive169-w300/haelt-haende-brustkorb-hintergrund-weihnachtsbaum.jpg"
     }
   ]
 }

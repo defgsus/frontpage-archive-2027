@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:05+00:00",
+  "timestamp": "2027-01-01T16:11:12+00:00",
   "url": "https://www.faz.net/aktuell/technik-motor/",
   "response": {
     "status": 200
@@ -38,29 +38,42 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Biathlon-Handschuhe: Was ein Schießgefühl",
+      "teaser": "Biathleten brauchen Fingerlinge mit Feingefühl am Abzug. Kinetixx sagt: Kriegen wir hin.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/biathlon-handschuhe-fuer-spitzensportler-von-kinetixx-accg-201780856.html"
+    },
+    {
+      "title": "Fünf am Freitag: Erleuchtung zum neuen Jahr",
+      "teaser": "Eine Schaltsteckdose mit Verbrauchsmessung, Updates von Whatsapp, ein neuer UltraGear-evo-GX9-Monitor, ein KI-Buch und eine Stablampe: Das sind unsere Neuheiten aus der Technikkiste.",
+      "url": "https://www.faz.net/aktuell/technik-motor/whatsapp-diese-updates-kommen-in-den-naechsten-monaten-accg-201202901.html",
+      "image_url": "https://media0.faz.net/image/w1200/514def87446c/w3840h2160x0y400/202612/aa8ac8dc-308a-4d23-abae-a155e9d59847/s-bgbeiurvaf.webp"
+    },
+    {
       "title": "FAZ+Votivschiffe: Segel setzen in der Kirche",
       "teaser": "Kirchenschiffsmodelle haben in Norddeutschland eine jahrhundertalte Tradition. Eine Spurensuche in Schwarz-Weiß.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/votivschiffe-in-kirchen-eine-norddeutsche-tradition-accg-201795134.html"
-    },
-    {
-      "title": "Testbilanz 2026: Währung Strom",
-      "teaser": "157 Fahrzeuge sind 2026 durch die prüfenden Hände der Redaktion Technik und Motor gelaufen: Autos, Fahrräder, Motorräder und Wohnmobile. Mobilität wandelt sich. Aber sie bleibt. Ein Garant für Freiheit nämlich.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/jahresrueckblick-157-fahrzeuge-strom-als-neue-waehrung-accg-201799394.html",
-      "image_url": "https://media0.faz.net/image/w1200/9a5162c066f4/w5286h2973x0y550/202610/43601.0.2655029932/ist-noch-gar-nicht-da-hat-aber.webp",
-      "image_title": "Ist noch gar nicht da, hat aber zum Messeauftakt in Paris schon alle Aufmerksamkeit abgeräumt: die neue Ente von Citroën, künftig elektrisch"
-    },
-    {
-      "title": "FAZ+Gläser für Spirituosen: Ein Kelch für alle Fälle",
-      "teaser": "Ob Whisky, Edelbrand oder Rum: Spirituosen brauchen ein spezielles Glas. Nur welches? Vielleicht taugt aber auch eines für alle. Wir haben vier Gläser getestet.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/das-sind-die-besten-glaeser-fuer-spirituosen-accg-201797249.html",
-      "image_url": "https://media0.faz.net/image/w1200/ce1b843eca59/w4000h2250x0y165/9ccf31b9-698f-4ea5-9c07-34831e3acb92-AV_Glaeser_171216_13.jpg/vier-nach-vier-eisch-riedel.webp",
-      "image_title": "Vier nach vier: Eisch, Riedel, Zalto und Josephinenhütte"
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/votivschiffe-in-kirchen-eine-norddeutsche-tradition-accg-201795134.html",
+      "image_url": "https://media0.faz.net/image/w1200/29ce510401b0/w3000h1687x0y656/202612/d18f8f3f-0550-41db-9662-7d7c37349614/segelschiff-vor-orgel.webp",
+      "image_title": "Segelschiff vor Orgel: Katharinenkirche in Middelhagen auf Rügen"
     },
     {
       "title": "Der F.A.Z.-Autoticker: Fahrtenschreiber",
       "teaser": "Lotus Esprit kehrt als Kleinserie zurück ++ Saab-Fahrer müssen Airbag-Rückruf selbst bezahlen ++ ZF will Abrollgeräusche mit Gegenschall dämpfen",
       "url": "https://www.faz.net/aktuell/technik-motor/auto-liveticker-neues-infotainment-fuer-porsche-faz-18137164.html",
       "image_url": "https://media0.faz.net/image/w1200/6a3620dffed8/w1600h900x0y0/202204/1.7951806/pp-1-7951806.webp"
+    },
+    {
+      "title": "Testbilanz 2026: Währung Strom",
+      "teaser": "157 Fahrzeuge sind 2026 durch die prüfenden Hände der Redaktion Technik und Motor gelaufen: Autos, Fahrräder, Motorräder und Wohnmobile. Mobilität wandelt sich. Aber sie bleibt. Ein Garant für Freiheit nämlich.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/jahresrueckblick-157-fahrzeuge-strom-als-neue-waehrung-accg-201799394.html",
+      "image_url": "https://media0.faz.net/image/w1100/9a5162c066f4/w5286h2973x0y550/202610/43601.0.2655029932/ist-noch-gar-nicht-da-hat-aber.webp",
+      "image_title": "Ist noch gar nicht da, hat aber zum Messeauftakt in Paris schon alle Aufmerksamkeit abgeräumt: die neue Ente von Citroën, künftig elektrisch"
+    },
+    {
+      "title": "FAZ+Gläser für Spirituosen: Ein Kelch für alle Fälle",
+      "teaser": "Ob Whisky, Edelbrand oder Rum: Spirituosen brauchen ein spezielles Glas. Nur welches? Vielleicht taugt aber auch eines für alle. Wir haben vier Gläser getestet.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/das-sind-die-besten-glaeser-fuer-spirituosen-accg-201797249.html",
+      "image_url": "https://media0.faz.net/image/w1100/ce1b843eca59/w4000h2250x0y165/9ccf31b9-698f-4ea5-9c07-34831e3acb92-AV_Glaeser_171216_13.jpg/vier-nach-vier-eisch-riedel.webp",
+      "image_title": "Vier nach vier: Eisch, Riedel, Zalto und Josephinenhütte"
     },
     {
       "title": "Microlino legt nach: Das SUVli vom Zürisee",
@@ -70,18 +83,11 @@
       "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
     },
     {
-      "title": "Ausbildung im Gefängnis: Die Probefahrt muss warten",
-      "teaser": "An kaum einem Ort ist das Auto so fern wie im Gefängnis. Und dennoch lernen Gefangene in der Justizvollzugsanstalt Siegburg den Beruf des Kfz-Mechatronikers.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/jva-siegburg-bildet-zum-kfz-mechatroniker-aus-accg-201785125.html",
-      "image_url": "https://media0.faz.net/image/w1100/7ccd5f23390f/w6192h3483x0y645/202612/6903fe80-ed60-4b33-9ffc-b0aa27ff78f4/hinter-diesen-toren-geht-das.webp",
-      "image_title": "Hinter diesen Toren geht das Leben weiter: und voran."
-    },
-    {
-      "title": "FAZ+Fans in Kalifornien: Die Opel-Gang aus Orange County",
-      "teaser": "Opel in Amerika? Da war mal was. Obwohl die Geschichte schon gut 50 Jahre her ist, lebt sie bei Todd, Tammy und Debbie im kalifornischen Riverside weiter.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/opel-fans-in-kalifornien-das-groesste-gt-ersatzteillager-accg-201736759.html",
-      "image_url": "https://media0.faz.net/image/w1100/7332bcaad530/w8064h4536x0y1512/202612/4d672be5-9b77-432c-85fc-f4ceaef580c2/alles-uebersichtlich.webp",
-      "image_title": "Alles übersichtlich aufgeräumt: Blick in den Opel-Shop"
+      "title": "Crashtest ohne Sinn: Euro Ndepp",
+      "teaser": "Es bimmelt, es klingelt, es rüttelt im neuen Auto. Perfekt, sagt die Testorganisation Euro NCAP und verteilt die Höchstwertung. Die Prüfer sind falsch abgebogen.",
+      "url": "https://www.faz.net/aktuell/technik-motor/euro-ncap-im-crashtest-warum-die-fuenf-sterne-wertung-in-die-irre-fuehrt-201795997.html",
+      "image_url": "https://media0.faz.net/image/w100/f5a7fb3c0676/w485h485x256y68/201108/1.1123746/holger-appel.webp",
+      "image_title": "Holger Appel"
     },
     {
       "title": "EU-Regulierung: Müssen leider draußen bleiben",
@@ -89,13 +95,6 @@
       "url": "https://www.faz.net/aktuell/technik-motor/eu-verhindert-ki-funktionen-standortnachteil-made-in-eu-201797364.html",
       "image_url": "https://media0.faz.net/image/w100/e18647d9aed4/w667h667x0y201/201305/1.2170960/michael-spehr.webp",
       "image_title": "Michael Spehr"
-    },
-    {
-      "title": "Werbung ohne KI: Natürliche Intelligenz",
-      "teaser": "Je tiefer die Künstliche Intelligenz in die Bilderwelt vordringt, desto größer scheint die Sehnsucht nach Ungekünstelten. So besinnt sich die Weihnachtswerbung auf echte Kreativität, handgefertigte Figuren und die Schönheit kleiner Unvollkommenheiten.",
-      "url": "https://www.faz.net/aktuell/technik-motor/weihnachtswerbung-2025-coca-cola-und-andere-marken-setzen-auf-echte-menschen-statt-ki-201788997.html",
-      "image_url": "https://media0.faz.net/image/w100/377389c4c115/w458h458x230y95/202403/1.9586311/joshua-hildebrand.webp",
-      "image_title": "Joshua Hildebrand"
     },
     {
       "title": "Schlusslicht: In heller Aufregung",
@@ -119,32 +118,32 @@
       "image_title": "Bereichert die Sammlung: Patek Philippe Grand Complication"
     },
     {
-      "title": "Am Start: Nissan skyline: Hand ans Herz",
-      "teaser": "Der neue Nissan Skyline ist eine Liebeserklärung an eine automobile Spezies, die fast ausgestorben schien. Und er weckt Hoffnungen, die weit über eine Sportlimousine hinausreichen.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/mit-v6-und-handschaltung-nissan-legt-neuen-skyline-auf-accg-201785309.html",
-      "image_url": "https://media0.faz.net/image/w1100/c29d1ea2fa22/w3842h2161x640y526/202612/0cce43ad-13fc-4557-8c66-f6f29b46caa4/schalten-und-walten-nissan.webp",
-      "image_title": "Schalten und walten: Nissan beglückt Puristen. Und die Fans."
+      "title": "FAZ+Fans in Kalifornien: Die Opel-Gang aus Orange County",
+      "teaser": "Opel in Amerika? Da war mal was. Obwohl die Geschichte schon gut 50 Jahre her ist, lebt sie bei Todd, Tammy und Debbie im kalifornischen Riverside weiter.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/opel-fans-in-kalifornien-das-groesste-gt-ersatzteillager-accg-201736759.html",
+      "image_url": "https://media0.faz.net/image/w1100/7332bcaad530/w8064h4536x0y1512/202612/4d672be5-9b77-432c-85fc-f4ceaef580c2/alles-uebersichtlich.webp",
+      "image_title": "Alles übersichtlich aufgeräumt: Blick in den Opel-Shop"
+    },
+    {
+      "title": "Ausbildung im Gefängnis: Die Probefahrt muss warten",
+      "teaser": "An kaum einem Ort ist das Auto so fern wie im Gefängnis. Und dennoch lernen Gefangene in der Justizvollzugsanstalt Siegburg den Beruf des Kfz-Mechatronikers.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/jva-siegburg-bildet-zum-kfz-mechatroniker-aus-accg-201785125.html",
+      "image_url": "https://media0.faz.net/image/w920/44d6a9908e78/w6192h2653x0y1020/202612/6903fe80-ed60-4b33-9ffc-b0aa27ff78f4/hinter-diesen-toren-geht-das.webp",
+      "image_title": "Hinter diesen Toren geht das Leben weiter: und voran."
+    },
+    {
+      "title": "FAZ+Fans in Kalifornien: Die Opel-Gang aus Orange County",
+      "teaser": "Opel in Amerika? Da war mal was. Obwohl die Geschichte schon gut 50 Jahre her ist, lebt sie bei Todd, Tammy und Debbie im kalifornischen Riverside weiter.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/opel-fans-in-kalifornien-das-groesste-gt-ersatzteillager-accg-201736759.html",
+      "image_url": "https://media0.faz.net/image/w1100/7332bcaad530/w8064h4536x0y1512/202612/4d672be5-9b77-432c-85fc-f4ceaef580c2/alles-uebersichtlich.webp",
+      "image_title": "Alles übersichtlich aufgeräumt: Blick in den Opel-Shop"
     },
     {
       "title": "Spannende AutoS: Unsere Elf des Jahres",
       "teaser": "Kurz vor Jahreswechsel stellen wir traditionell unser Lieblingsteam zusammen. 2026 hat wieder jede Menge für die Freude an der Mobilität getan. Elf Modelle haben es uns besonders angetan.",
       "url": "https://www.faz.net/aktuell/technik-motor/motor/die-elf-des-jahres-2026-diese-autos-haben-uns-begeistert-accg-201744504.html",
-      "image_url": "https://media0.faz.net/image/w920/dfef4efee881/w1920h822x0y129/202612/2f4c202e-4f14-4fda-b0b7-4476998120f7/ein-starkes-team-unsere-elf.webp",
+      "image_url": "https://media0.faz.net/image/w1100/3db0270ab766/w1920h1080x0y0/202612/2f4c202e-4f14-4fda-b0b7-4476998120f7/ein-starkes-team-unsere-elf.webp",
       "image_title": "Ein starkes Team: Unsere Elf des Jahres 2026"
-    },
-    {
-      "title": "Lambo Temerario: Stierisch stark",
-      "teaser": "Statt des legendären V10 entfacht im Lamborghini Temerario ein elektrifizierter V8 mit 920 PS sein Feuer. Er büßt kaum Temperament ein, Klang und Charakter aber schon. Trotzdem bleibt’s ein Spektakel.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/lamborghini-temerario-im-test-920-ps-starker-hybrid-supersportler-accg-201781000.html",
-      "image_url": "https://media0.faz.net/image/w1100/53bba6fb2d96/w2772h1559x638y142/202612/3e8eeee1-5433-4859-a94f-acbbffc2f0ad/wer-hoerner-hat-braucht-keine.webp",
-      "image_title": "Wer Hörner hat, braucht keine Flügel: Lamborghini Temerario"
-    },
-    {
-      "title": "Am Start: Nissan skyline: Hand ans Herz",
-      "teaser": "Der neue Nissan Skyline ist eine Liebeserklärung an eine automobile Spezies, die fast ausgestorben schien. Und er weckt Hoffnungen, die weit über eine Sportlimousine hinausreichen.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/mit-v6-und-handschaltung-nissan-legt-neuen-skyline-auf-accg-201785309.html",
-      "image_url": "https://media0.faz.net/image/w1100/c29d1ea2fa22/w3842h2161x640y526/202612/0cce43ad-13fc-4557-8c66-f6f29b46caa4/schalten-und-walten-nissan.webp",
-      "image_title": "Schalten und walten: Nissan beglückt Puristen. Und die Fans."
     },
     {
       "title": "FAZ+Im Test: DS NumÉro 7: Fern au weh",
@@ -182,10 +181,11 @@
       "image_title": "Ihr gefluteter Stern auf allen Straßen: Mercedes-Benz gehen Hunderte Lichter auf."
     },
     {
-      "title": "Fünf am Feiertag: Zieht euch warm an",
-      "teaser": "Von galaktischer Garderobe über steinerne Bauklötze bis zu automobilen Auswüchsen. Diesmal ist die Technik-Kiste warm, bunt, wohltätig und ziemlich schräg.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik-kiste-warm-bunt-wohltaetig-und-ziemlich-schraeg-accg-201202899.html",
-      "image_url": "https://media0.faz.net/image/w1100/def6bad05bd2/w5243h2949x964y537/202612/8e3ecefa-a6c7-40be-8f4d-1ed5ddb458ed/s2xtmhbec1hk.webp"
+      "title": "Lambo Temerario: Stierisch stark",
+      "teaser": "Statt des legendären V10 entfacht im Lamborghini Temerario ein elektrifizierter V8 mit 920 PS sein Feuer. Er büßt kaum Temperament ein, Klang und Charakter aber schon. Trotzdem bleibt’s ein Spektakel.",
+      "url": "https://www.faz.net/aktuell/technik-motor/motor/lamborghini-temerario-im-test-920-ps-starker-hybrid-supersportler-accg-201781000.html",
+      "image_url": "https://media0.faz.net/image/w1100/53bba6fb2d96/w2772h1559x638y142/202612/3e8eeee1-5433-4859-a94f-acbbffc2f0ad/wer-hoerner-hat-braucht-keine.webp",
+      "image_title": "Wer Hörner hat, braucht keine Flügel: Lamborghini Temerario"
     },
     {
       "title": "Smartphone im Test: Grenzüberschreitung",

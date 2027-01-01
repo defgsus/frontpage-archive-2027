@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:01+00:00",
+  "timestamp": "2027-01-01T16:11:05+00:00",
   "url": "https://www.faz.net/aktuell/karriere-hochschule/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Stress in der Arbeitswelt: Bitte mehr Tiefgang",
+      "teaser": "Alle hetzen durch die Transformation, Austausch erfolgt bestenfalls flüchtig und gefühlt werden Beziehungen am Arbeitsplatz banaler. Dabei wünschen sich viele weniger Oberflächlichkeit. Gibt es einen Ausweg?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/zwingen-uns-ki-soziale-medien-und-dauerstress-zur-oberflaechlichkeit-was-dagegen-helfen-kann-accg-201776957.html"
+    },
+    {
       "title": "Unworte 2026: Zeitnahe Pitches, mega Learnings",
       "teaser": "Wenn Phrasen gedroschen werden, bleibt der Inhalt oft auf der Strecke. Über diese Begriffe und verbalen Luftnummern wollen wir uns im neuen Jahr lieber nicht mehr aufregen.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/pitchen-afk-mega-learning-zeitnah-die-buerosprache-ist-voller-unwoerter-accg-201647983.html"
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/pitchen-afk-mega-learning-zeitnah-die-buerosprache-ist-voller-unwoerter-accg-201647983.html",
+      "image_url": "https://media0.faz.net/image/w1200/92f304865e0a/w4032h2268x0y0/202612/e22ab7ba-191a-4425-befd-15232085e234/moin-im-buero-wo-sind-die.webp",
+      "image_title": "„Moin“ im Büro: Wo sind die guten alten Zeiten hin, als man sich „einen guten Morgen“ wünschte?"
     },
     {
       "title": "Kolumne „Mein Urteil“: Versetzungen wegen Konflikten sind möglich",
@@ -60,7 +67,7 @@
       "title": "Soziologie-Debatte: Der große Wurf ist nahezu unmöglich",
       "teaser": "Die Publikationspraxis in den Sozialwissenschaften verhindert das Entstehen großer Gedanken und Werke. Sich ihr zu entziehen, ist schwer.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/gefangen-im-detail-zur-laufenden-soziologie-debatte-accg-201795035.html",
-      "image_url": "https://media0.faz.net/image/w1200/faca7c274ec6/w3000h1687x0y154/201411/431.0.36350142/sammelstelle-der-staendig.webp",
+      "image_url": "https://media0.faz.net/image/w1100/faca7c274ec6/w3000h1687x0y154/201411/431.0.36350142/sammelstelle-der-staendig.webp",
       "image_title": "Sammelstelle der ständig wachsenden Publlikationslasten: Blick in eine Universitätsbibliothek"
     },
     {
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/karriere-hochschule/unternehmergespraech/selecta-one-weihnachtssterne-fuer-die-welt-accg-201806325.html",
       "image_url": "https://media0.faz.net/image/w1100/dde687f25795/w5569h3133x0y585/ebcbd3e9-1bc9-4aaf-840b-c050fe9c6c51-VMue_SelectaOne_201647074_003.jpg/per-klemm-ist.webp",
       "image_title": "Per Klemm ist Geschäftsführer von Selecta One."
-    },
-    {
-      "title": "FAZ+Überforderung im Schulalltag: Und nebenbei sollen Lehrer noch unterrichten",
-      "teaser": "Lehrkräfte sollen erziehen, therapieren und Konflikte schlichten. Bei all diesen Aufgaben drohen ausgerechnet die Lernwilligen aus dem Blick zu geraten.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/ueberforderung-von-lehrern-und-nebenbei-sollen-sie-noch-unterrichten-accg-201766470.html",
-      "image_url": "https://media0.faz.net/image/w1100/84a9bf39e46d/w4725h2658x0y251/202612/14454b2b-ed60-408f-a38f-196762d7b116/deutschunterricht-an-einem.webp",
-      "image_title": "Deutschunterricht an einem Gymnasium, undatiert, um 1970"
     },
     {
       "title": "Kolumne „Uni live“: Was bringt Gruppenarbeit an der Uni?",
@@ -116,11 +116,11 @@
       "url": "https://www.faz.net/aktuell/karriere-hochschule/uni-live/studieren-mit-adhs-accg-201719381.html"
     },
     {
-      "title": "Neuorientierung im Job: Schaulaufen für den Jobwechsel",
-      "teaser": "Lohnt sich der Besuch einer Karrieremesse auch für Arbeitnehmer, die beruflich neu anfangen wollen? Ein Selbstversuch mit Tipps von einem Karrierecoach.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/schaulaufen-fuer-den-jobwechsel-accg-201761530.html",
-      "image_url": "https://media0.faz.net/image/w1200/b23982ee6fab/w4500h2531x0y261/202605/43601.0.2107777385/markt-der-moeglichkeiten-auf.webp",
-      "image_title": "Markt der Möglichkeiten: Auf Karrieretagen wie hier in Saarbrücken treffen Bewerber auf Unternehmen."
+      "title": "FAZ+Überforderung im Schulalltag: Und nebenbei sollen Lehrer noch unterrichten",
+      "teaser": "Lehrkräfte sollen erziehen, therapieren und Konflikte schlichten. Bei all diesen Aufgaben drohen ausgerechnet die Lernwilligen aus dem Blick zu geraten.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/ueberforderung-von-lehrern-und-nebenbei-sollen-sie-noch-unterrichten-accg-201766470.html",
+      "image_url": "https://media0.faz.net/image/w1200/84a9bf39e46d/w4725h2658x0y251/202612/14454b2b-ed60-408f-a38f-196762d7b116/deutschunterricht-an-einem.webp",
+      "image_title": "Deutschunterricht an einem Gymnasium, undatiert, um 1970"
     },
     {
       "title": "Archiv der Jugendkulturen: Das Gedächtnis der Subkultur",
@@ -130,18 +130,18 @@
       "image_title": "Der südafrikanische Rapper Patrick Mashegwana nutzte das Archiv zur Vorbereitung eines Culture Camps."
     },
     {
+      "title": "Neuorientierung im Job: Schaulaufen für den Jobwechsel",
+      "teaser": "Lohnt sich der Besuch einer Karrieremesse auch für Arbeitnehmer, die beruflich neu anfangen wollen? Ein Selbstversuch mit Tipps von einem Karrierecoach.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/schaulaufen-fuer-den-jobwechsel-accg-201761530.html",
+      "image_url": "https://media0.faz.net/image/w1100/b23982ee6fab/w4500h2531x0y261/202605/43601.0.2107777385/markt-der-moeglichkeiten-auf.webp",
+      "image_title": "Markt der Möglichkeiten: Auf Karrieretagen wie hier in Saarbrücken treffen Bewerber auf Unternehmen."
+    },
+    {
       "title": "FAZ+Miteinander im Job: „Das Du kann ein Einfallstor für Übergriffigkeit sein“",
       "teaser": "Du oder Sie: Die Anreden stehen für Begriffe wie Freundschaft oder Respekt – und die Aufregung darüber ist oft groß. Ein Linguist, eine Trainerin und ein Arbeitsrechtler erläutern, warum das so ist.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/richtige-anrede-im-job-wann-darf-ich-ein-du-ablehnen-201776036.html",
       "image_url": "https://media0.faz.net/image/w1100/c674a365b9cf/w7952h4473x0y831/202407/43601.0.463160285/auch-im-beruf-laesst-sich.webp",
       "image_title": "Auch im Beruf lässt sich Nähe nicht anordnen."
-    },
-    {
-      "title": "Entfernte Publikationen: Das seltsame Verschwinden von Fachartikeln",
-      "teaser": "Ein Juraprofessor publiziert dutzendfach Fachaufsätze, die danach still und leise wieder verschwinden. Der Fall wirft ein Schlaglicht auf eine zweifelhafte Verlagspraxis.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/die-zweifelhafte-publikationspraxis-eines-juraprofessors-accg-201697600.html",
-      "image_url": "https://media0.faz.net/image/w1100/de1451cece18/w3000h1688x0y155/201906/431.0.15017560/die-stille-depublikation-von.webp",
-      "image_title": "Die stille Depublikation von Fachartikeln kommt in Deutschland häufig vor, ist aber international unüblich"
     },
     {
       "title": "FAZ+Verschüttetes Wissen: „Ich kann mit meinem Englisch losreden – auch vor den Geschäftsführern“",
@@ -186,10 +186,17 @@
       "image_title": "Historisch desinteressiert: der Bundesnachrichtendienst in Berlin"
     },
     {
+      "title": "FAZ+Überforderung im Schulalltag: Und nebenbei sollen Lehrer noch unterrichten",
+      "teaser": "Lehrkräfte sollen erziehen, therapieren und Konflikte schlichten. Bei all diesen Aufgaben drohen ausgerechnet die Lernwilligen aus dem Blick zu geraten.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/ueberforderung-von-lehrern-und-nebenbei-sollen-sie-noch-unterrichten-accg-201766470.html",
+      "image_url": "https://media0.faz.net/image/w920/37cc6992a6b7/w4725h2024x0y219/202612/14454b2b-ed60-408f-a38f-196762d7b116/deutschunterricht-an-einem.webp",
+      "image_title": "Deutschunterricht an einem Gymnasium, undatiert, um 1970"
+    },
+    {
       "title": "PISA ohne Folgen: Die Demontage des Bildungsbegriffs",
       "teaser": "Gastbeitrag Vielleicht liegen die jüngsten PISA-Ergebnisse nicht trotz der vielen Schulreformen auf so niedrigem Niveau – sondern wegen ihnen. Ein Lehrer, der anonym bleiben möchte, blickt zurück auf die letzten 25 Jahre.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/gastbeitrag-eines-lehrers-die-demontage-des-bildungsbegriffs-accg-201744864.html",
-      "image_url": "https://media0.faz.net/image/w920/e189c397f694/w5444h2333x0y648/202604/43601.0.2010918926/in-diesem-klassenraum-beginnt.webp",
+      "image_url": "https://media0.faz.net/image/w1100/908ba7b587f6/w5444h3062x0y283/202604/43601.0.2010918926/in-diesem-klassenraum-beginnt.webp",
       "image_title": "In diesem Klassenraum beginnt gleich der Unterricht in „Digitaler Bildung“."
     },
     {
@@ -198,13 +205,6 @@
       "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/sitz-still-und-reiss-dich-endlich-mal-zusammen-was-kindern-mit-adhs-wirklich-hilft-accg-201734686.html",
       "image_url": "https://media0.faz.net/image/w1100/a1835e28a62b/w5756h3238x0y445/202612/dd1e3b5f-55a0-4a0a-b1e5-04ee3745f8ba/herausforderung-hausaufgaben.webp",
       "image_title": "Herausforderung Hausaufgaben"
-    },
-    {
-      "title": "Politische Bildung: Rechtspopulisten deuten den Beutelsbacher Konsens um",
-      "teaser": "Aktuell hat sich die Debatte über den „Beutelsbacher Konsens“ verschoben. Inzwischen lässt sich von einem rechtspopulistischen Missbrauch sprechen.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/rechtspopulisten-deuten-den-beutelsbacher-konsens-um-accg-201624911.html",
-      "image_url": "https://media0.faz.net/image/w1100/07fb68a5a03c/w2835h1595x0y181/202610/d8d59167-6fbf-4d80-b905-88adf29952f4/gruppenbild-von-der.webp",
-      "image_title": "Gruppenbild von der Beutelsbacher Tagung 1986. Von links nach rechts: Klaus Hornung, Herbert Schneider, Bernhard Sutor, Walter Gagel, Dieter Grosser, Bernhard Claußen, Wolfgang Hilligen, Siegfried Schiele. Von der ersten Tagung im Jahr 1976 liegt leider kein Bildmaterial vor."
     },
     {
       "title": "FAZ+Die Karrierefrage: Wie gestalte ich ein Gap Year?",

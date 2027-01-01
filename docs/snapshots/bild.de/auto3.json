@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:15+00:00",
+  "timestamp": "2027-01-01T16:11:21+00:00",
   "url": "https://m.bild.de/auto/startseite/auto/auto-home-15478182.bildMobile.html",
   "response": {
     "status": 200
@@ -50,9 +50,15 @@
   ],
   "articles": [
     {
-      "title": "Sonst droht Verwarnungsgeld: Diese Führerscheine müssen jetzt getauscht werden",
+      "title": "Italienischer Sportwagen für 1,6 Millionen Euro: Gegen diesen Flitzer ist selbst ein Ferrari Massenware",
+      "url": "https://m.bild.de/leben-wissen/auto/1-6-millionen-euro-gegen-diesen-flitzer-ist-ein-ferrari-massenware-6b1bb896ab5ac9bfce4cda19",
+      "image_url": "https://images.bild.de/6b1bb896ab5ac9bfce4cda1a/ade9b892fdf62f75b3ffb5bcb42bf307,b54b23e6?w=992",
+      "image_title": "1,6 Millionen Euro: Gegen diesen Flitzer ist ein Ferrari Massenware"
+    },
+    {
+      "title": "Verwarnungsgeld droht: Diese Führerscheine müssen jetzt getauscht werden",
       "url": "https://m.bild.de/leben-wissen/auto/fahrerlaubnis-wird-ungueltig-fuehrschein-tausch-fuer-diese-jahrgaenge-6b34db3ec30273e51803e220",
-      "image_url": "https://images.bild.de/6b34db3ec30273e51803e221/61fed02e66be651f4199ccb3eff3f167,138150a9?w=992",
+      "image_url": "https://images.bild.de/6b34db3ec30273e51803e220/d1d9bcc0eda884cf4399f7956d17a0d6,fc8b2c35?w=576",
       "image_title": "Fahrerlaubnis wird ungültig: Führerschein-Tausch für diese Jahrgänge!"
     },
     {
@@ -63,9 +69,7 @@
     },
     {
       "title": "Sie war 15 Minuten zu spät!: BILD-Leserin tappt in 200-Euro-Mautfalle in Österreich",
-      "url": "https://m.bild.de/leben-wissen/sparfochs/oesterreich-vignette-15-minuten-zu-spaet-200-euro-ersatzmaut-6b1005bd39eb86163fa38de0",
-      "image_url": "https://images.bild.de/6b1005bd39eb86163fa38de0/196324bbf9e8f8fb220304b756e8613d,b29fdc5f?w=576",
-      "image_title": "Österreich-Vignette: 15 Minuten zu spät, 200 Euro Ersatzmaut"
+      "url": "https://m.bild.de/leben-wissen/sparfochs/oesterreich-vignette-15-minuten-zu-spaet-200-euro-ersatzmaut-6b1005bd39eb86163fa38de0"
     },
     {
       "title": "Erste Fahrt: Kia PV7: Hat Kia den besseren Elektro-Bulli gebaut?",
@@ -74,10 +78,6 @@
     {
       "title": "Jetzt sind sie Oldtimer!: Diese Autos sind 2027 reif fürs H-Kennzeichen",
       "url": "https://m.bild.de/leben-wissen/auto/jetzt-sind-sie-oldtimer-diese-autos-sind-2027-reif-fuers-h-kennzeichen-6b23ec432864999b0c26aa26"
-    },
-    {
-      "title": "Silvester kann teuer werden: Welche Versicherung zahlt für Böller-Schäden am Auto?",
-      "url": "https://m.bild.de/leben-wissen/auto/silvester-kann-teuer-werden-welche-versicherung-zahlt-fuer-boeller-schaeden-am-auto-6b336577a4f50cb842f6b8c5"
     },
     {
       "title": "Action auf vier Rädern - Wir sind die Auto-Instanz!: AUTO BILD TV",
@@ -254,10 +254,16 @@
       "image_title": "China-Auto versagt im Crashtest: Schwaches Ergebnis vom Leapmotor T03"
     },
     {
-      "title": "Vor allem Kurzstrecken sind der Killer: Vorsicht, so schaden Sie Ihrem Auto im Winter!",
+      "title": "Silvester kann teuer werden: Welche Versicherung zahlt für Böller-Schäden am Auto?",
+      "url": "https://m.bild.de/leben-wissen/auto/silvester-kann-teuer-werden-welche-versicherung-zahlt-fuer-boeller-schaeden-am-auto-6b336577a4f50cb842f6b8c5",
+      "image_url": "https://images.bild.de/6b336577a4f50cb842f6b8c6/6dd8cad649c1ba2f11641876d7cd70aa,e67c7c30?w=992",
+      "image_title": "Silvester kann teuer werden: Welche Versicherung zahlt für Böller-Schäden am Auto?"
+    },
+    {
+      "title": "Kurzstrecken sind der Killer: Vorsicht, so schaden Sie Ihrem Auto im Winter!",
       "url": "https://m.bild.de/leben-wissen/auto/vor-allem-kurzstrecken-sind-der-killer-vorsicht-so-schaden-sie-ihrem-auto-im-winter-6b2bd0d9e9cfd9da2668f223",
-      "image_url": "https://images.bild.de/6b2bd0d9e9cfd9da2668f223/763cbd934325a2eed54ed97bd78538a0,30df6f80?w=992",
-      "image_title": "Vor allem Kurzstrecken sind der Killer: Vorsicht, so schaden Sie Ihrem Auto im Winter!"
+      "image_url": "https://images.bild.de/6b2bd0d9e9cfd9da2668f223/be330efca852217baab853689b1adadf,8c5faeb3?w=576",
+      "image_title": "Kurzstrecken sind der Killer: Vorsicht, so schaden Sie Ihrem Auto im Winter!"
     },
     {
       "title": "Härtetest über 100.000 Kilometer: Diese Hybridautos halten wirklich durch!",
@@ -268,13 +274,13 @@
     {
       "title": "TÜV-Schock: Warum viele Diesel beim Abgastest durchfallen",
       "url": "https://m.bild.de/leben-wissen/tuev-schock-fuer-diesel-fahrer-dieser-defekt-kann-3000-euro-kosten-6b2257830a225cf940a83e70",
-      "image_url": "https://images.bild.de/6b2257830a225cf940a83e70/1990fae5c097fd7878922e011ce50df2-miniSquare,3162fbbc?w=576",
+      "image_url": "https://images.bild.de/6b2257830a225cf940a83e70/1990fae5c097fd7878922e011ce50df2-landscape,3162fbbc?w=992",
       "image_title": "TÜV-Schock für Diesel-Fahrer: Dieser Defekt kann 3000 Euro kosten"
     },
     {
       "title": "Note 1 nach 100.000 Kilometern: Diese Allrad-SUVs halten richtig was aus!",
       "url": "https://m.bild.de/leben-wissen/auto/allrad-suvs-im-dauertest-6b1fdfc3f2ae1d5916e09088",
-      "image_url": "https://images.bild.de/6b1fdfc3f2ae1d5916e09088/adaaef6428ead550df0775d11cdd026c-landscape,ea8b7d93?w=992",
+      "image_url": "https://images.bild.de/6b1fdfc3f2ae1d5916e09088/adaaef6428ead550df0775d11cdd026c-miniSquare,ea8b7d93?w=576",
       "image_title": "Allrad-SUVs im Dauertest"
     },
     {
@@ -282,12 +288,6 @@
       "url": "https://m.bild.de/leben-wissen/auto/autos-fuer-den-winter-gebrauchte-allradler-fuer-rund-2500-euro-6b17dedd30bdf775a197e16a",
       "image_url": "https://images.bild.de/6b17dedd30bdf775a197e16a/d469b01034ab164231a4977ae515f491,22316dd0?w=576",
       "image_title": "Autos für den Winter: Gebrauchte Allradler für rund 2500 Euro"
-    },
-    {
-      "title": "Nebel-Falle: Warum die Lichtautomatik gefährlich werden kann",
-      "url": "https://m.bild.de/leben-wissen/auto/nebel-falle-warum-die-lichtautomatik-gefaehrlich-werden-kann-6b12882766480c799eaa4513",
-      "image_url": "https://images.bild.de/6b12882766480c799eaa4513/eae7528120a1b489563e69309578e9ae-miniSquare,d4e7db1?w=576",
-      "image_title": "Nebel-Falle: Warum die Lichtautomatik gefährlich werden kann"
     },
     {
       "title": "Er ist heißer Kandidat: Wird ein Deutscher neuer Hamilton-Boss?",

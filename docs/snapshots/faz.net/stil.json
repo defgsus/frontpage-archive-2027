@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:03+00:00",
+  "timestamp": "2027-01-01T16:11:09+00:00",
   "url": "https://www.faz.net/aktuell/stil/",
   "response": {
     "status": 200
@@ -38,10 +38,31 @@
   ],
   "articles": [
     {
+      "title": "Faszination Eisbaden: Der wirkliche Kick kommt nach dem Abtrocknen",
+      "teaser": "Unsere Autorin war ihr Leben lang eine Frostbeule. Bis sie das Baden im winterlichen See für sich entdeckt hat.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/eisbaden-wie-sich-eine-frostbeule-ans-kalte-wasser-gewoehnt-hat-accg-201704629.html",
+      "image_url": "https://media0.faz.net/image/w1000/96219459c033/w1751h2627x668y0/202608/43601.0.2474227310/drei-minuten-im-wintersee.webp",
+      "image_title": "Drei Minuten im Wintersee machen so high wie drei Stunden Tanzen: Stefanie von Wietersheim an einem zugefrorenen Berliner See Anfang des Jahres"
+    },
+    {
+      "title": "FAZ+Stress in der Arbeitswelt: Bitte mehr Tiefgang",
+      "teaser": "Alle hetzen durch die Transformation, Austausch erfolgt bestenfalls flüchtig und gefühlt werden Beziehungen am Arbeitsplatz banaler. Dabei wünschen sich viele weniger Oberflächlichkeit. Gibt es einen Ausweg?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/zwingen-uns-ki-soziale-medien-und-dauerstress-zur-oberflaechlichkeit-was-dagegen-helfen-kann-accg-201776957.html",
+      "image_url": "https://media0.faz.net/image/w1000/ef2335b3392e/w2069h3104x2183y0/202612/90a5b08c-7668-4a0b-b1b5-9b8a6a1efc0d/viele-menschen-sind-auf-der.webp",
+      "image_title": "Viele Menschen sind auf der Suche nach Tiefgang und Entschleunigung."
+    },
+    {
+      "title": "OE10 Octobre Éditions: Diesen Sneaker trägt der Mann an meiner Seite",
+      "teaser": "Ein Sneaker, der sich von der Menge abhebt und dabei nicht zu gewollt aussieht: Die OE10 Octobre Éditions sind etwas für Kenner, die Wert auf bequeme und gut kombinierbare Schuhe legen. So wie mein Freund.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/oe10-octobre-editions-der-sneaker-allrounder-fuer-wahre-kenner-accg-201763081.html",
+      "image_url": "https://media0.faz.net/image/w1000/9c6f00e084f4/w3580h5370x164y0/202611/d2d1c828-792e-4bc4-923a-763672057872/die-oe10-octobre-ditions.webp",
+      "image_title": "Die OE10 Octobre Éditions: Bequem und selten auf der Straße gesehen."
+    },
+    {
       "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
       "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
       "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
-      "image_url": "https://media0.faz.net/image/w1000/d9337cad66bd/w1333h2000x1165y0/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
+      "image_url": "https://media0.faz.net/image/w900/a7dd2c696b53/w2000h2000x940y0/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
       "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
     },
     {
@@ -62,7 +83,7 @@
       "title": "Umfrage: Frauen wollen Klarheit vor dem Sex – Männer weniger",
       "teaser": "Wie sieht es mit der Verhütung aus? Und treffen wir noch andere Menschen? Solche Themen möchten Frauen besprechen, bevor es ins Bett geht. Die meisten Männer können darauf verzichten.",
       "url": "https://www.faz.net/aktuell/besser-leben/liebe/verhuetung-grenzen-exklusivitaet-was-frauen-vor-dem-sex-besprechen-wollen-accg-201817257.html",
-      "image_url": "https://media0.faz.net/image/w900/e8766276e731/w4254h4254x945y0/202612/5acb6651-bf16-44f0-8201-27fa051de427/als-am-wichtigsten-bewerten.webp",
+      "image_url": "https://media0.faz.net/image/w850/f8166d5e110c/w2836h4254x1654y0/202612/5acb6651-bf16-44f0-8201-27fa051de427/als-am-wichtigsten-bewerten.webp",
       "image_title": "Als am wichtigsten bewerten beide Geschlechter die Themen sexuelle Wünsche und persönliche Grenzen."
     },
     {
@@ -83,7 +104,7 @@
       "title": "FAZ+Die Karrierefrage: Wie stocke ich meine Arbeitszeit auf?",
       "teaser": "Steigende Lebenshaltungskosten oder das Ende einer Lebensphase: Viele, die in Teilzeit arbeiten, wollen ihre Stunden erhöhen. Aber der Arbeitgeber spielt nicht mit. Wie es trotzdem klappen kann.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/nach-elternzeit-oder-reduzierung-wie-stocke-ich-arbeitszeit-wieder-auf-201798854.html",
-      "image_url": "https://media0.faz.net/image/w850/36c7591e7833/w2347h3520x1941y0/202612/9c38419b-b201-4002-be5b-01c61a6665b9/wieder-mehr-stunden-arbeiten.webp",
+      "image_url": "https://media0.faz.net/image/w900/7bcce7612716/w3520h3520x983y0/202612/9c38419b-b201-4002-be5b-01c61a6665b9/wieder-mehr-stunden-arbeiten.webp",
       "image_title": "Wieder mehr Stunden arbeiten – das zu erreichen, kann von gut platzierten Argumenten abhängen"
     },
     {
@@ -104,29 +125,8 @@
       "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
       "teaser": "Seit einem Jahr besitzt unser Autor einen Racletteofen. Es war Liebe auf den ersten Schwenk. Das Gerät beschert ihm kulinarische Auszeiten im Alltag – nicht nur zwischen den Jahren.",
       "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
-      "image_url": "https://media0.faz.net/image/w900/ec5a75454c0c/w3632h3632x751y0/202610/e226ed27-b5e3-43ac-b0cf-02e5248411cc/eine-ofenbarung-ein.webp",
+      "image_url": "https://media0.faz.net/image/w850/156d0f2b0ff4/w2422h3632x962y0/202610/e226ed27-b5e3-43ac-b0cf-02e5248411cc/eine-ofenbarung-ein.webp",
       "image_title": "Eine „Ofenbarung“: ein eingespanntes Stück Käse"
-    },
-    {
-      "title": "FAZ+Weg zum Triathlon: „Ein Stück Kuchen ist völlig in Ordnung“",
-      "teaser": "Helfen Gels beim Laufen? Wie viel Proteine muss ich essen? Eine Ernährungswissenschaftlerin klärt über die perfekte Ernährung vor dem Training auf. Und sie empfiehlt ein spezielles Küchengerät.",
-      "url": "https://www.faz.net/aktuell/sport/sport-tipps/triathlon-training-das-ist-die-beste-ernaehrung-vor-dem-wettkampf-201775457.html",
-      "image_url": "https://media0.faz.net/image/w1000/ed46d4761743/w770h1155x609y0/202612/2da3ab38-ee21-46b1-a332-093e94de0edf/ein-stueck-kuchen-auf-dem-weg.webp",
-      "image_title": "Ein Stück Kuchen auf dem Weg zum Triathlon? Auch das ist nicht verboten!"
-    },
-    {
-      "title": "Kinder als Techniker: Updates und ein Salat aus HDMI-Kabeln? Papa, ich rette dich!",
-      "teaser": "Zwischen den Jahren werden Töchter und Söhne zu Elektrikern und IT-Beauftragten. Für unseren Autor ist das mühsam – aber auch ein schöner Beweis, wie sehr er zu Hause gebraucht wird.",
-      "url": "https://www.faz.net/aktuell/besser-leben/familie/technik-support-fuer-die-eltern-warum-diese-pflicht-auch-freude-macht-201775407.html",
-      "image_url": "https://media0.faz.net/image/w1000/8d23b9e372fc/w3849h5773x1913y0/202612/44987785-28ee-41c6-84a5-0297c790c42f/je-grauer-die-haare-der-eltern.webp",
-      "image_title": "Je grauer die Haare der Eltern, desto größer die Überforderung angesichts des technischen Fortschritts. (Symbolbild)"
-    },
-    {
-      "title": "FAZ+Bürgerengagement: Die Kneipe bleibt im Dorf",
-      "teaser": "Wenn ihre Dorfkneipe zu verschwinden droht, werden mancherorts Gäste und Anwohner selbst aktiv. Sie investieren viel, um die Gaststätten als Treffpunkte erhalten. Zwei Beispiele.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/dorfkneipen-retten-mit-genossenschaften-gegen-das-kneipensterben-accg-201744125.html",
-      "image_url": "https://media0.faz.net/image/w850/a1405d83dd90/w1778h2667x1111y0/55dcf4d1-342c-4c6c-aee2-6b1540b73ffb-AV_Waldeslust_1612121.jpg/am-tresen-sophie-mrazovac.webp",
-      "image_title": "Am Tresen: Sophie Mrazovac betreibt gemeinsam mit ihrer Schwester die Dorfkneipe Waldeslust."
     },
     {
       "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
@@ -239,6 +239,13 @@
       "image_title": "Fernzug mit geschlossenem Bordbistro: aber schöner Aussicht"
     },
     {
+      "title": "Kinder als Techniker: Updates und ein Salat aus HDMI-Kabeln? Papa, ich rette dich!",
+      "teaser": "Zwischen den Jahren werden Töchter und Söhne zu Elektrikern und IT-Beauftragten. Für unseren Autor ist das mühsam – aber auch ein schöner Beweis, wie sehr er zu Hause gebraucht wird.",
+      "url": "https://www.faz.net/aktuell/besser-leben/familie/technik-support-fuer-die-eltern-warum-diese-pflicht-auch-freude-macht-201775407.html",
+      "image_url": "https://media0.faz.net/image/w1000/8d23b9e372fc/w3849h5773x1913y0/202612/44987785-28ee-41c6-84a5-0297c790c42f/je-grauer-die-haare-der-eltern.webp",
+      "image_title": "Je grauer die Haare der Eltern, desto größer die Überforderung angesichts des technischen Fortschritts. (Symbolbild)"
+    },
+    {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
       "teaser": "Bernadine Bluntly wurde als Tradwife berühmt – dann trennte sie sich von ihrem Mann. Ein Gespräch über konservative Scheinwelten in den USA und häusliche Gewalt unter dem Deckmantel der Bibel.",
       "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bernadine-bluntly-war-mal-tradwife-wie-sieht-sie-konservative-heute-accg-201777194.html",
@@ -256,15 +263,15 @@
       "title": "FAZ+Geliebte Lüge: Warum der Weihnachtsmann ruhig enttarnt werden darf",
       "teaser": "Erfahren Kinder, dass es den Weihnachtsmann nicht gibt, erleben sie eine Enttäuschung. Aber zugleich gewinnen sie etwas Wertvolles.",
       "url": "https://www.faz.net/aktuell/wissen/geist-soziales/warum-kinder-die-geliebte-luege-vom-weihnachtsmann-enttarnen-duerfen-accg-201782184.html",
-      "image_url": "https://media0.faz.net/image/w1000/1f6943fe4e81/w933h1400x545y0/202612/fc70dba6-70f1-4723-a8a3-e350db2cf708/nur-in-lappland-moeglich-hier.webp",
+      "image_url": "https://media0.faz.net/image/w850/1f6943fe4e81/w933h1400x545y0/202612/fc70dba6-70f1-4723-a8a3-e350db2cf708/nur-in-lappland-moeglich-hier.webp",
       "image_title": "Nur in Lappland möglich? Hier fährt ein echter Weihnachtsmann mit einem echten Rentier durch echten Schnee."
     },
     {
-      "title": "FAZ+Kolumne „Boys Do Cry“: „Nein, das ist nicht angebrannt, das sind Röstaromen“",
-      "teaser": "An Weihnachten geraten Männer an der Gans in einen unguten Ehrgeiz und am Tisch ins Dozieren. Vom richtigen Lob bis zum Factory-Reset – ein Überlebensprogramm für die Feiertage.",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/wie-beruhigt-man-maenner-am-besten-an-weihnachten-201791485.html",
-      "image_url": "https://media0.faz.net/image/w850/60a84f9b8f64/w4128h6192x2064y0/202608/43601.0.2401876855/der-autor-und-f-a-z-kolumnist.webp",
-      "image_title": "Der Autor und F.A.Z.-Kolumnist Alexander Krützfeldt"
+      "title": "FAZ+Weg zum Triathlon: „Ein Stück Kuchen ist völlig in Ordnung“",
+      "teaser": "Helfen Gels beim Laufen? Wie viel Proteine muss ich essen? Eine Ernährungswissenschaftlerin klärt über die perfekte Ernährung vor dem Training auf. Und sie empfiehlt ein spezielles Küchengerät.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/triathlon-training-das-ist-die-beste-ernaehrung-vor-dem-wettkampf-201775457.html",
+      "image_url": "https://media0.faz.net/image/w1000/ed46d4761743/w770h1155x609y0/202612/2da3ab38-ee21-46b1-a332-093e94de0edf/ein-stueck-kuchen-auf-dem-weg.webp",
+      "image_title": "Ein Stück Kuchen auf dem Weg zum Triathlon? Auch das ist nicht verboten!"
     },
     {
       "title": "FAZ+Experte klärt auf: Das bringen die klassischen Fitnessübungen wirklich",
@@ -284,15 +291,8 @@
       "title": "FAZ+Trendsport Hyrox: Der Traum vom fitteren Ich",
       "teaser": "Hyrox hat sich zu einem Massensport entwickelt. Zum Wettkampf in Frankfurt werden 10.000 Teilnehmer erwartet. Woher kommt der Hype? Zu Besuch bei zwei Männern, die den Sport zum Geschäft machten.",
       "url": "https://www.faz.net/aktuell/sport/sport-tipps/hyrox-in-frankfurt-warum-der-trendsport-begeistert-201754554.html",
-      "image_url": "https://media0.faz.net/image/w1000/84f602e1d9d7/w1336h2004x1331y663/44cd3af6-dd67-4ffd-a99c-64dc1fe94f17-AV_0712_Hyrox26.jpg/trainingspartner-und-hyrox.webp",
+      "image_url": "https://media0.faz.net/image/w850/84f602e1d9d7/w1336h2004x1331y663/44cd3af6-dd67-4ffd-a99c-64dc1fe94f17-AV_0712_Hyrox26.jpg/trainingspartner-und-hyrox.webp",
       "image_title": "Trainingspartner und Hyrox-Studio-Besitzer: Max Spiegel (rechts) und Konrad Machinchick"
-    },
-    {
-      "title": "FAZ+Sport in der Kälte: Warum wir im Winter weniger leistungsfähig sind",
-      "teaser": "Dass man im Winter zunimmt, liegt nicht nur an Plätzchenteller und Festessen. Wissenschaftler verweisen vielmehr auf Evolution, Biochemie und Bewegungsmangel. Doch der Körper lässt sich austricksen.",
-      "url": "https://www.faz.net/aktuell/sport/sport-tipps/sport-im-winter-warum-ein-bisschen-winterspeck-ganz-normal-ist-accg-201757454.html",
-      "image_url": "https://media0.faz.net/image/w850/0b39e0623b9b/w2234h3351x1723y0/202612/501edcaa-07ba-4de5-9209-f8fd12662482/gegen-den-blues-im-winter.webp",
-      "image_title": "Gegen den Blues: Im Winter bewegen sich die Menschen weniger. Dabei könnte ihnen das helfen."
     },
     {
       "title": "FAZ+Qualität Sinkt: Selbst an einer 5000-Euro-Jacke hakt der Reißverschluss",

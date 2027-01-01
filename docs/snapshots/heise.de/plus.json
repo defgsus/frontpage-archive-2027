@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:03+00:00",
+  "timestamp": "2027-01-01T16:11:04+00:00",
   "url": "https://www.heise.de/plus/",
   "response": {
     "status": 200
@@ -51,6 +51,11 @@
       "title": "NewsMobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
       "teaser": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
       "url": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html"
+    },
+    {
+      "title": "c’t-Story: Oma, es ist so weit!",
+      "teaser": "Medizintechnischer Fortschritt kann eine Gesellschaft nach vorn bringen. Hinreichend raffiniert eingesetzt, kann er sie jedoch auch in einen Abgrund stoßen.",
+      "url": "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html"
     },
     {
       "title": "Warum Coding-Agenten allein die Entwicklung nicht beschleunigen",
@@ -136,12 +141,6 @@
       "image_title": "Abstrakte Darstellung eines neuronalen Netzes, das binäre Eingaben verarbeitet und in Programmcode überführt."
     },
     {
-      "title": "UpdateWie der CCC zur größten Hackerparty Europas wurde",
-      "teaser": "Der Chaos Communication Congress begann (CCC) als familiäres Hackertreffen – heute füllt die Hackerparty ganze Messehallen. Wir zeichnen die Entwicklung nach.",
-      "url": "https://www.heise.de/hintergrund/Wie-der-CCC-gress-zur-groessten-Hackerparty-Europas-wurde-11558196.html",
-      "image_title": "Collage aus dem Schriftzug Eidelstedter Bürgerhaus und einem beleuchteten Veranstaltungsgebäude"
-    },
-    {
       "title": "Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?",
       "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html",
       "image_title": "Hyundai Ioniq 3 Prime"
@@ -154,6 +153,12 @@
     {
       "title": "E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
       "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html"
+    },
+    {
+      "title": "UpdateWie der CCC zur größten Hackerparty Europas wurde",
+      "teaser": "Der Chaos Communication Congress begann (CCC) als familiäres Hackertreffen – heute füllt die Hackerparty ganze Messehallen. Wir zeichnen die Entwicklung nach.",
+      "url": "https://www.heise.de/hintergrund/Wie-der-CCC-gress-zur-groessten-Hackerparty-Europas-wurde-11558196.html",
+      "image_title": "Collage aus dem Schriftzug Eidelstedter Bürgerhaus und einem beleuchteten Veranstaltungsgebäude"
     },
     {
       "title": "Passwortmanager auch ohne Cloud: Als Anfänger mit KeePassXC arbeiten",
@@ -234,11 +239,6 @@
       "url": "https://www.heise.de/ratgeber/Home-Assistant-So-gelingt-Ihr-Einstieg-mit-der-Smart-Home-Zentrale-fuer-160-Euro-11524200.html"
     },
     {
-      "title": "Oura Ring und Whoop: Warum das Körpergefühl wichtiger bleibt als jeder Score",
-      "teaser": "Wearables wie das Whoop-Armband oder der Oura-Ring sollen helfen, das Leben gesünder zu gestalten. Doch wie sehr sollte man sich auf die Werte verlassen?",
-      "url": "https://www.heise.de/hintergrund/Oura-Ring-und-Whoop-Warum-das-Koerpergefuehl-wichtiger-bleibt-als-jeder-Score-11567998.html"
-    },
-    {
       "title": "Heizung, Strom, FörderungPlanungsleitfaden für 2027",
       "teaser": "Das Jahr 2027 setzt bekannte Entwicklungen fort, wirft aber auch ein paar neue Fragen auf. Ein kleiner Planungsleitfaden für die wichtigsten Punkte.",
       "url": "https://www.heise.de/hintergrund/Heizung-Strom-Foerderung-Planungsleitfaden-fuer-2027-11554427.html"
@@ -316,6 +316,10 @@
       "image_title": "Elektroauto an der heimischen Wallbox"
     },
     {
+      "title": "c’t-Story: Oma, es ist so weit!",
+      "url": "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html"
+    },
+    {
       "title": "Bit-Rauschen: Intel plant starken Start ins Jahr 2027",
       "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
       "image_title": "Aufmacher Kolumne Bit-Rauschen"
@@ -324,11 +328,6 @@
       "title": "Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
       "url": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html",
       "image_title": "Mein Onkel"
-    },
-    {
-      "title": "Vorsicht, Kunde: MediaMarkt Tarifwelt liefert Galaxy mit griechischer Kennung",
-      "url": "https://www.heise.de/ratgeber/Vorsicht-Kunde-MediaMarkt-Tarifwelt-liefert-Galaxy-mit-griechischer-Kennung-11499857.html",
-      "image_title": "Ein Mann hält zwei Schachteln mit einer antiken Säule und einem Smartphone."
     },
     {
       "title": "Backup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",

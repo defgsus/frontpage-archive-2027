@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:03+00:00",
+  "timestamp": "2027-01-01T16:11:07+00:00",
   "url": "https://www.spiegel.de/sport/",
   "response": {
     "status": 200
@@ -38,15 +38,11 @@
   ],
   "articles": [
     {
-      "title": "Ausgeschieden gegen Angstgegner Letzter Deutscher ist raus – Martin Schindler verpasst bei Darts-WM Einzug ins Viertelfinale",
-      "teaser": "Hintenraus wurde es ein Nervenspiel – mit dem besseren Ende für Angstgegner Andrew Gilding: Martin Schindler ist als Letzter von neun gestarteten Deutschen bei der Darts-WM ausgeschieden.",
-      "url": "https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/7a38ea87-0f6a-498e-9d1e-5d4ee0a96922_w872_r1.5_fpx6_fpy12.jpg",
-      "image_title": "Letzter Deutscher ist raus – Martin Schindler verpasst bei Darts-WM Einzug ins Viertelfinale - Steven Paston / PA / AP"
-    },
-    {
-      "title": "Darts-WM Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel",
-      "url": "https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f"
+      "title": "Premier League »Weiß nicht, wo er ist« – Hull-City-Trainer vermisst Stürmer Vaz",
+      "teaser": "Fußballtalent Robinio Vaz sollte Aufsteiger Hull City in der Premier League helfen. Doch der Franzose setzte sich sportlich nicht durch – und erschien zuletzt nicht einmal mehr zum Training. Sein Trainer wundert sich.",
+      "url": "https://www.spiegel.de/sport/fussball/premier-league-hull-city-trainer-sergej-jakirovic-vermisst-stuermer-robinio-vaz-a-8b7c9e23-9788-4e0a-a1ea-f46cf8d1bb77",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/46fb3b20-c4ca-41db-8adb-973bcf353392_w872_r1.5_fpx63.8_fpy50.jpg",
+      "image_title": "»Weiß nicht, wo er ist« – Hull-City-Trainer vermisst Stürmer Vaz - Annabel Lee-Ellis / PA / AP"
     },
     {
       "title": "Sportquiz 2026 Wer gewann sechsmal Winter-Olympiagold, welche deutschen Fußballer scheiterten vom Punkt?",
@@ -54,12 +50,6 @@
       "url": "https://www.spiegel.de/sport/fussball/sport-quiz-2026-wer-gewann-sechsmal-olympiagold-welche-deutschen-fussballer-scheiterten-vom-punkt-a-1ea41cee-4224-4f01-a0e6-cc130c7519cc",
       "image_title": "Wer gewann sechsmal Winter-Olympiagold, welche deutschen Fußballer scheiterten vom Punkt? - Alexander Hassenstein / Getty Images",
       "author": "Marco Fuchs"
-    },
-    {
-      "title": "In zwei Sätzen Zverev verliert auch Spiel um Platz drei beim »Six Kings Slam«",
-      "teaser": "Das sonst so erfolgreiche Sportjahr endet für Alexander Zverev mit einer Enttäuschung: Beim »Six Kings Slam« in Saudi-Arabien verlor der Weltranglistenerste das kleine Finale deutlich – die zweite Pleite binnen 48 Stunden.",
-      "url": "https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34",
-      "image_title": "Zverev verliert auch Spiel um Platz drei beim »Six Kings Slam« - EPA"
     },
     {
       "title": "Wo liegen die Grenzen menschlicher Leistung?",
@@ -82,6 +72,18 @@
       "title": "Was Ihre Griffkraft über ein langes Leben verrät",
       "url": "https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet-a-405706ba-023e-4be1-bb5a-c46328bc0f84",
       "image_title": "Was Ihre Griffkraft über ein langes Leben verrät - Jenny Bewer / DER SPIEGEL"
+    },
+    {
+      "title": "Nach tödlichem Unglück Ehefrau von verstorbenem Torwart erhebt Vorwürfe gegen Bootsführer",
+      "teaser": "Der brasilianische Keeper Diógenes Vinícius da Silva, sein Sohn und weitere Menschen kamen bei einem Bootsunglück zu Tode, seine Frau Maria Clara Coutinho überlebte. Nun hat sie sich zu dem Vorfall geäußert.",
+      "url": "https://www.spiegel.de/sport/fussball/fc-santos-torwart-diogenes-vinicius-da-silva-stirbt-bei-bootsunglueck-ehefrau-erhebt-vorwuerfe-a-7b7fac56-e5e5-401b-9836-b3bf4caee6a1",
+      "image_title": "Ehefrau von verstorbenem Torwart erhebt Vorwürfe gegen Bootsführer - AFP"
+    },
+    {
+      "title": "FC-Bayern-Ehrenpräsident Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+      "teaser": "Die Bayernbosse Uli Hoeneß und Karl-Heinz Rummenigge mussten für ihre Aussagen über den erkrankten Jamal Musiala viel Kritik einstecken. Nun spricht Hoeneß erneut über das »Dilemma« für den Verein.",
+      "url": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9",
+      "image_title": "Uli Hoeneß verteidigt Äußerungen über Jamal Musiala - Peter Kneffel / dpa"
     },
     {
       "title": "Vierschanzentournee der Frauen Diese 20-Jährige zeigt, wie viel Spaß Skispringen machen kann",
@@ -121,6 +123,18 @@
       "image_title": "Comeback nach Dopingsperre – Langläuferin Carl wappnete sich mit Mentaltrainer für Kritik - Gian Ehrenzeller / KEYSTONE / dpa"
     },
     {
+      "title": "In zwei Sätzen Zverev verliert auch Spiel um Platz drei beim »Six Kings Slam«",
+      "teaser": "Das sonst so erfolgreiche Sportjahr endet für Alexander Zverev mit einer Enttäuschung: Beim »Six Kings Slam« in Saudi-Arabien verlor der Weltranglistenerste das kleine Finale deutlich – die zweite Pleite binnen 48 Stunden.",
+      "url": "https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34",
+      "image_title": "Zverev verliert auch Spiel um Platz drei beim »Six Kings Slam« - EPA"
+    },
+    {
+      "title": "Ausgeschieden gegen Angstgegner Letzter Deutscher ist raus – Martin Schindler verpasst bei Darts-WM Einzug ins Viertelfinale",
+      "teaser": "Hintenraus wurde es ein Nervenspiel – mit dem besseren Ende für Angstgegner Andrew Gilding: Martin Schindler ist als Letzter von neun gestarteten Deutschen bei der Darts-WM ausgeschieden.",
+      "url": "https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080",
+      "image_title": "Letzter Deutscher ist raus – Martin Schindler verpasst bei Darts-WM Einzug ins Viertelfinale - Steven Paston / PA / AP"
+    },
+    {
       "title": "Teamkollege von Neymar Torwart des FC Santos bei Bootsunglück gestorben",
       "teaser": "Ein Ausflug mit zwei Motorbooten endete für den brasilianischen Torhüter Diógenes Vinícius da Silva tödlich. Auch seine Mutter und sein kleiner Sohn überlebten nicht.",
       "url": "https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben-a-75af1355-2c7e-426b-b7a4-2c310d46b7f1",
@@ -143,6 +157,12 @@
       "teaser": "Er gilt als größter Spieler in der Vereinshistorie der Düsseldorfer EG und blieb dem Club trotz Angeboten aus der NHL treu: Nun ist der 119-fache Eishockey-Nationalspieler Otto Schneitberger gestorben.",
       "url": "https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot-a-20aa0ec9-c0d8-4ab5-be29-e1f74d2b178b",
       "image_title": "Düsseldorfer Eishockeylegende Otto Schneitberger ist tot - Roth / dpa"
+    },
+    {
+      "title": "Darts-WM Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel",
+      "teaser": "Die erste Frau in einem WM-Achtelfinale ist vorerst nicht die erste Frau in einem WM-Viertelfinale: Beau Greaves verliert gegen Rob Cross. Und: Michael van Gerwen scheitert sportlich so früh wie seit 2011 nicht mehr.",
+      "url": "https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f",
+      "image_title": "Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel - Mark Dunn / Pro Sports Images / IMAGO"
     },
     {
       "title": "Rennfahrerin Hannelore Werner »Die Männer sind in ihrer Ehre gekränkt, wenn eine Frau sie überholt«",
@@ -174,38 +194,6 @@
       "teaser": "In der letzten Runde kommt der amtierende Schnellschach-Champion nicht über ein Remis hinaus. Magnus Carlsen verliert seinen WM-Titel an den 20-jährigen Inder Pranav Venkatesh und hadert danach mit sich.",
       "url": "https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a",
       "image_title": "Magnus Carlsen verpasst Titel und klagt über seine Nervenschwäche - Arife Karakum / Anadolu Agency / IMAGO"
-    },
-    {
-      "title": "Sportspektakel in Saudi-Arabien Zverev verpasst Finale beim umstrittenen »Six Kings Slam«",
-      "teaser": "Novak Djokovic war stärker: Alexander Zverev kann sich das Jahresende nicht vergolden. Das lukrative Turnier hätte eigentlich im Oktober stattfinden sollen, musste wegen der Huthi-Angriffe auf das saudische Königreich aber verschoben werden.",
-      "url": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd",
-      "image_title": "Zverev verpasst Finale beim umstrittenen »Six Kings Slam« - REUTERS"
-    },
-    {
-      "title": "Vierschanzentournee der Frauen Kvandal gewinnt Premiere in Oberstdorf, deutsche Skispringerin Freitag überrascht als Fünfte",
-      "teaser": "Selina Freitags Start bei der ersten Vierschanzentournee der Frauen war nach einem Sturz vor Weihnachten unsicher. Nun setzte die Deutsche in Oberstdorf ein Ausrufezeichen. Den Tagessieg holte eine Norwegerin.",
-      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7",
-      "image_title": "Kvandal gewinnt Premiere in Oberstdorf, deutsche Skispringerin Freitag überrascht als Fünfte - Matthias Schrader / AP"
-    },
-    {
-      "title": "Darts-WM 2027 Majorsieg, Neundarter, Weltmeister? Für Martin Schindler scheint alles möglich",
-      "teaser": "Martin Schindler hat bereits mehrfach deutsche Dartsgeschichte geschrieben. Wer ist der Mann, der bei der Weltmeisterschaft in London aktuell die Massen begeistert? Von Sven Scharf",
-      "url": "https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9",
-      "image_title": "Majorsieg, Neundarter, Weltmeister? Für Martin Schindler scheint alles möglich - EMPICS Sport / PA Images / IMAGO",
-      "author": "Sven Scharf"
-    },
-    {
-      "title": "Augenblicke 2026 So schön können Bilder von Sportfotografen sein. Aber hat der Job noch Zukunft?",
-      "teaser": "Die Agentur Getty Images gilt als führend auf dem Feld der Sportfotografie – das haben ihre Bilder in diesem Jahr erneut unterstrichen. Doch die Konkurrenz durch KI ist brutal. Von Peter Ahrens",
-      "url": "https://www.spiegel.de/sport/sportfotos-2026-die-schoenheit-des-augenblicks-die-last-des-augenblicks-a-ca047228-0a8f-4ba5-aae1-070a1aa7052e",
-      "image_title": "So schön können Bilder von Sportfotografen sein. Aber hat der Job noch Zukunft? - Quinn Rooney / Getty Images",
-      "author": "Peter Ahrens"
-    },
-    {
-      "title": "Für Frankreich bei Olympia Langläuferin Perry offenbart Zwangseinweisung wegen Magersucht und Depressionen",
-      "teaser": "Das Jahr startete für Langläuferin Léonie Perry verheißungsvoll. Sie nahm an Olympia teil und gewann bei der U23-WM mehrere Medaillen. Wie sie aber nun erzählt, verlor sie dann die Kontrolle über sich selbst.",
-      "url": "https://www.spiegel.de/sport/wintersport/wintersport-leonie-perry-offenbart-zwangseinweisung-wegen-magersucht-und-depressionen-a-4be7ed7c-dce8-40bc-8ca2-45788c916b01",
-      "image_title": "Langläuferin Perry offenbart Zwangseinweisung wegen Magersucht und Depressionen - Maxim Thore / Bildbyran / ZUMA Press / dpa"
     }
   ]
 }

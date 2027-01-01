@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:00+00:00",
+  "timestamp": "2027-01-01T16:11:06+00:00",
   "url": "https://web.de/magazine/sport/",
   "response": {
     "status": 200
@@ -38,46 +38,52 @@
   ],
   "articles": [
     {
-      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-skispringer-garmisch-quali-deutlich-abgehaengt-43102810",
-      "topic": "Vierschanzentournee",
-      "image_url": "https://i0.web.de/image/814/43102814,pd=1,f=responsive169-w950/vierschanzentournee-garmisch-partenkirchen.jpg"
+      "title": "Tennisstar Sabalenka heuert Federers Ex-Trainer an",
+      "url": "https://web.de/magazine/sport/tennis/french-open/tennisstar-sabalenka-heuert-federers-ex-trainer-43105238",
+      "topic": "Tennis",
+      "image_url": "https://i0.web.de/image/240/43105240,pd=1,f=responsive169-w950/aryna-sabalenka.jpg"
     },
     {
-      "title": "Scharfenberg sorgt für riesige Skisprung-Überraschung",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-scharfenberg-sorgt-skisprung-ueberraschung-43102672",
-      "topic": "Vierschanzentournee",
-      "image_url": "https://i0.web.de/image/674/43102674,pd=3,f=responsive169-w450/scharfenberg-vierschanzentournee.jpg"
+      "title": "Starke Winde angekündigt: Neujahrsspringen beginnt früher",
+      "url": "https://web.de/magazine/sport/wintersport/starke-winde-angekuendigt-neujahrsspringen-beginnt-frueher-43105066",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/068/43105068,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
     },
     {
-      "title": "Biathletin Grotian gibt vorzeitiges Saison-Aus bekannt",
-      "url": "https://web.de/magazine/sport/wintersport/biathlon/biathletin-grotian-vorzeitiges-saison-43102756",
-      "topic": "\"Funktionelle Auffälligkeiten\"",
-      "image_url": "https://i0.web.de/image/758/43102758,pd=2,f=responsive169-w450/selina-grotian.jpg"
+      "title": "Uns steht ein grandioses Sportjahr 2027 bevor",
+      "url": "https://web.de/magazine/sport/heim-turniere-samba-sommer-bringt-sportjahr-2027-43098902",
+      "topic": "Galerie Heim-Turniere und Samba-Sommer",
+      "image_url": "https://i0.web.de/image/978/43098978,pd=4,f=responsive169-w450/frauen-nationalteam.jpg"
+    },
+    {
+      "title": "Santos-Torwart gestorben: Ehefrau schildert den Bootsunfall",
+      "url": "https://web.de/magazine/sport/fussball/international/santos-torwart-gestorben-ehefrau-schildert-bootsunfall-43104936",
+      "topic": "Fußball",
+      "image_url": "https://i0.web.de/image/938/43104938,pd=1,f=responsive169-w450/santos-torwart-bootsunfall-gestorben.jpg"
+    },
+    {
+      "title": "Zweifel an Kompany?",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/zweifel-kompany-hoeness-wuerde-vertrag-verlaengern-43104546",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/548/43104548,pd=1,f=responsive169-w450/vincent-kompany.jpg"
+    },
+    {
+      "title": "Hoeneß zum Musiala-Thema: Ansprechen war \"notwendig\"",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/hoeness-musiala-thema-ansprechen-notwendig-43104506",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/508/43104508,pd=1,f=responsive169-w450/osc-lille-bayern-muenchen.jpg"
+    },
+    {
+      "title": "Uli Hoeneß: \"Harry Kane hat jeden Euro zurückbezahlt\"",
+      "url": "https://web.de/magazine/sport/fussball/bundesliga/uli-hoeness-harry-kane-euro-zurueckbezahlt-43104478",
+      "topic": "Bundesliga",
+      "image_url": "https://i0.web.de/image/480/43104480,pd=1,f=responsive169-w450/uli-hoeness.jpg"
     },
     {
       "title": "\"Bock\" auf mehr: Darum geht's im ersten ganzen Klopp-Jahr",
       "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/bock-gehts-klopp-jahr-43104442",
       "topic": "DFB-Elf",
       "image_url": "https://i0.web.de/image/444/43104444,pd=1,f=responsive169-w450/juergen-klopp.jpg"
-    },
-    {
-      "title": "Bayern, BVB, Manchester: Das wird im Transferwinter spannend",
-      "url": "https://web.de/magazine/sport/fussball/international/bayern-bvb-manchester-transferwinter-spannend-43104026",
-      "topic": "Fußball",
-      "image_url": "https://i0.web.de/image/028/43104028,pd=1,f=responsive169-w450/athletic-bilbao-real-madrid.jpg"
-    },
-    {
-      "title": "Supertalent JJ Gabriel wechselt von England nach Spanien",
-      "url": "https://web.de/magazine/sport/fussball/international/supertalent-jj-gabriel-wechselt-england-spanien-43102846",
-      "topic": "Fußball",
-      "image_url": "https://i0.web.de/image/848/43102848,pd=1,f=responsive169-w450/jj-gabriel.jpg"
-    },
-    {
-      "title": "Farke verlängert Vertrag bei Leeds United langfristig",
-      "url": "https://web.de/magazine/sport/fussball/international/farke-verlaengert-vertrag-leeds-united-langfristig-43102642",
-      "topic": "Fußball",
-      "image_url": "https://i0.web.de/image/644/43102644,pd=1,f=responsive169-w450/daniel-farke.jpg"
     },
     {
       "title": "Der HSV zieht rote Linien, die niemand fürchtet",
@@ -102,12 +108,6 @@
       "url": "https://web.de/magazine/sport/videos/fussball/bundesliga/fc-bayern/fc-bayern-kaempft-millionen-olise-43100656",
       "topic": "Video Droht ein Wechsel?",
       "image_url": "https://i0.web.de/image/658/43100658,pd=1,f=responsive169-w450/bayern-kaempft-millionen-olise.jpg"
-    },
-    {
-      "title": "Statt BVB beinahe Juventus: Götze verrät Details zu geplatztem Wechsel",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/bvb-juventus-goetze-verraet-details-geplatztem-wechsel-43099618",
-      "topic": "\"Es ist alles wahr\"",
-      "image_url": "https://i0.web.de/image/672/43099672,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Liebesglück bei Influencerin und BVB-Profi",
@@ -176,6 +176,12 @@
       "image_url": "https://i0.web.de/image/300/43082300,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "Fotofinish: Gimmler verpasst Podest zum Tour-Auftakt knapp",
+      "url": "https://web.de/magazine/sport/wintersport/fotofinish-gimmler-verpasst-podest-tour-auftakt-knapp-43104942",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/944/43104944,pd=1,f=responsive169-w450/laura-gimmler.jpg"
+    },
+    {
       "title": "Im TV statt Klopp: Skisprung-Talent verzückt und weint",
       "url": "https://web.de/magazine/sport/wintersport/skispringen/tv-klopp-skisprung-talent-verzueckt-weint-43103988",
       "topic": "Skispringen",
@@ -194,16 +200,10 @@
       "image_url": "https://i0.web.de/image/778/43101778,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Sven Hannawald findet klare Worte zu historisch schlechtem Tournee-Auftakt",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/debakel-vierschanzentournee-hannawalds-worte-historisch-schlechtem-auftakt-43102398",
-      "topic": "Saison der DSV-Adler",
-      "image_url": "https://i0.web.de/image/434/43102434,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Hettich-Walz verzichtet auf Weltcup-Start in Pokljuka",
-      "url": "https://web.de/magazine/sport/wintersport/hettich-walz-verzichtet-weltcup-start-pokljuka-43102356",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/358/43102358,pd=1,f=responsive169-w450/janina-hettich-walz.jpg"
+      "title": "Skispringer auch in Garmisch-Quali deutlich abgehängt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-skispringer-garmisch-quali-deutlich-abgehaengt-43102810",
+      "topic": "Vierschanzentournee",
+      "image_url": "https://i0.web.de/image/814/43102814,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
     },
     {
       "title": "Erfolgsjahr endet enttäuschend: Zverevs heikle 0:10-Bilanz",
@@ -242,6 +242,12 @@
       "image_url": "https://i0.web.de/image/680/43090680,pd=3,f=responsive169-w450/tennis-atp-tour.jpg"
     },
     {
+      "title": "Namensroulette um Ferrari-Teamchefposten - Deutscher dabei",
+      "url": "https://web.de/magazine/sport/formel-1/namensroulette-ferrari-teamchefposten-deutscher-43104568",
+      "topic": "Formel 1",
+      "image_url": "https://i0.web.de/image/570/43104570,pd=1,f=responsive169-w450/florian-modlinger.jpg"
+    },
+    {
       "title": "FIA-Präsident kritisiert Millionengehälter der Formel-1-Stars",
       "url": "https://web.de/magazine/sport/formel-1/fia-praesident-kritisiert-millionengehaelter-formel-1-stars-43101488",
       "topic": "Droht eine Gehaltsobergrenze?",
@@ -264,12 +270,6 @@
       "url": "https://web.de/magazine/sport/formel-1/mick-schumachers-ziele-indy500-gewinnen-43091800",
       "topic": "Formel 1",
       "image_url": "https://i0.web.de/image/802/43091802,pd=1,f=responsive169-w450/mick-schumacher.jpg"
-    },
-    {
-      "title": "Michael Schumachers früherer gelber Bugatti wird versteigert",
-      "url": "https://web.de/magazine/sport/formel-1/michael-schumachers-frueherer-gelber-bugatti-versteigert-43085586",
-      "topic": "Formel 1",
-      "image_url": "https://i0.web.de/image/588/43085588,pd=1,f=responsive169-w450/schumachers-frueherer-bugatti-sportwagen-versteige.jpg"
     },
     {
       "title": "Bengals sichern sich Playoff-Ticket nach Silvester-Thriller",

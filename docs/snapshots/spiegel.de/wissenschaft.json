@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:04+00:00",
+  "timestamp": "2027-01-01T16:11:09+00:00",
   "url": "https://www.spiegel.de/wissenschaft/",
   "response": {
     "status": 200
@@ -38,10 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Augenhornhaut, Herzklappen, Blutgefäße Zahl der Gewebespenden erneut gestiegen",
+      "teaser": "Rund 10.000 Patienten haben 2026 über die Deutsche Gesellschaft für Gewebetransplantation eine neue Herzklappe oder ein anderes Organteil eingesetzt bekommen. Engpässe gibt es laut der Organisation weiterhin.",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/transplantationen-zahl-der-gewebespenden-erneut-gestiegen-a-64e4b1f0-3345-459a-a5d1-b244c5540d99",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/54d048ec-dacd-47b2-a684-e5a9b850f960_w488_r1.5_fpx44_fpy45.jpg",
+      "image_title": "Zahl der Gewebespenden erneut gestiegen - Sebastian Gollnow / dpa"
+    },
+    {
       "title": "Selbsthilfe bei Schmerzen So können Betroffene lernen, Migräneattacken vorzubeugen",
       "teaser": "Rund zehn Millionen Menschen in Deutschland leiden unter Migräne. Viele Patienten sind nicht optimal versorgt. Dabei hat die Forschung längst gezeigt: Gezielte Methoden können Beschwerden lindern. Von Eva Saß und Antje Windmann",
       "url": "https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/b8dfd2cd-ba8f-4b0b-8559-3de3d74e08b5_w488_r1.5_fpx50_fpy51.33.jpg",
       "image_title": "So können Betroffene lernen, Migräneattacken vorzubeugen - Kaja Grope / DER SPIEGEL",
       "author": "Eva Saß und Antje Windmann"
     },
@@ -87,6 +93,13 @@
       "teaser": "Millionen Menschen sterben vorzeitig, weil sie sich ungesund ernähren. Eine Untersuchung zeigt, welche Sünden besonders schädlich sind.",
       "url": "https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7",
       "image_title": "Diese drei schlechten Essgewohnheiten kosten die meisten Lebensjahre - Maskot / Getty Images"
+    },
+    {
+      "title": "Horrordiagnose Zirrhose Was schützt die Leber vor Alkoholschäden?",
+      "teaser": "Viele Menschen haben eine erstaunlich widerstandsfähige Leber. Offenbar wurden ihnen bestimmte Trinker-Gene in die Wiege gelegt. Oder sie achten auf ihre Ernährung. Von Jörg Blech",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc",
+      "image_title": "Was schützt die Leber vor Alkoholschäden? - Oleksandra Troian / Moment / Getty Images",
+      "author": "Jörg Blech"
     },
     {
       "title": "Stürme, Fluten, Hitzewellen Klimakatastrophen sollen 2026 mindestens 136 Milliarden Dollar gekostet haben",
@@ -149,20 +162,6 @@
       "teaser": "Wenn das Baby weint, kann der Vater oft nicht viel ausrichten. Psychologin Fabienne Becker-Stoll erklärt, wie Eltern mit diesem Ungleichgewicht umgehen können und welche Rolle das Stillen dabei spielt. Interview von Anika Freier",
       "url": "https://www.spiegel.de/wissenschaft/mensch/wie-kann-gleichberechtigte-elternschaft-gelingen-a-540f9c9a-9af2-44f5-a083-c8500bfc791b",
       "image_title": "»Es geht darum, dass die Väter den Müttern den Rücken freihalten« - Stephanie Uhlenbrock / plainpicture"
-    },
-    {
-      "title": "Heilkraft des Schweigens Die Welt ist so laut. Wie Stille unserer Psyche hilft",
-      "teaser": "Was geschieht mit uns, wenn es leise wird? Wissenschaftler erforschen, wie Menschen geräuschlose Momente erleben und ob diese sich therapeutisch nutzen lassen. Von Olaf Stampf",
-      "url": "https://www.spiegel.de/wissenschaft/psychologie-heilkraft-des-schweigens-was-stille-unserer-psyche-bringt-a-ed860c58-91fa-434f-b532-041ea0f49754",
-      "image_title": "Die Welt ist so laut. Wie Stille unserer Psyche hilft - John Leyba / Denver Post / Getty Images",
-      "author": "Olaf Stampf"
-    },
-    {
-      "title": "Maria und das Frauenbild Mutter unser",
-      "teaser": "Die Mutter Jesu ist die wirkmächtigste Frau der Weltgeschichte. Obwohl über sie fast nichts bekannt ist, prägt sie unser Frauenbild bis heute. Von Markus Verbeet",
-      "url": "https://www.spiegel.de/wissenschaft/mutter-jesu-wie-maria-unser-bild-von-frauen-bis-heute-praegt-a-58369959-f665-4c24-8528-5e3dd0f24621",
-      "image_title": "Mutter unser - Gregor Beltzig / plainpicture",
-      "author": "Markus Verbeet"
     }
   ]
 }

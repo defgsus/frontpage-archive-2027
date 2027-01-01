@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:55+00:00",
+  "timestamp": "2027-01-01T16:10:53+00:00",
   "url": "https://www.heise.de/newsticker/it/",
   "response": {
     "status": 200
@@ -20,28 +20,27 @@
   ],
   "articles": [
     {
-      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
-      "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
-      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
-      "image_title": "Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab."
+      "title": "Cyberangriff auf französische Ausweisbehörde",
+      "teaser": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
+      "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
     },
     {
-      "title": "UpdateDefacement-AttackeAuch Daten abgegriffen: Cyberangriff auf französische Nationalversammlung",
-      "teaser": "Bei der französischen Nationalversammlung wurden Daten erbeutet – womöglich auch personenbezogene.",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
-      "image_title": "Blick auf die Fassade der französischen Nationalversammlung"
+      "title": "Angriff auf Probe: Wann eine Cyber Range mehr beweist als ein Tabletop",
+      "teaser": "Cyber Ranges, abgeschottete IT-Simulationsumgebungen, versprechen realistische Angriffe ohne Risiko für die Produktion zu simulieren.",
+      "url": "https://www.heise.de/hintergrund/Angriff-auf-Probe-Wann-eine-Cyber-Range-mehr-beweist-als-ein-Tabletop-11551230.html",
+      "image_title": ","
     },
     {
-      "title": "NIST für schnelleren Umstieg bei VerschlüsselungAus für P-256 und Ed25519 bereits Ende 2027",
-      "teaser": "Nach ihrer ersten Liste kategorisieren US-Behörden nun, welche Verschlüsselung weg muss. Die NIST zieht das Aus für P-256 auf 2027 vor.",
-      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
-      "image_title": "Jackie Niam"
+      "title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+      "teaser": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+      "image_title": "Anthropic Claude Logo auf Handy"
     },
     {
-      "title": "Recht auf Reparatur ist vielen noch unbekannt",
-      "teaser": "Ein halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Dabei könnten sie viel Geld sparen.",
-      "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html",
-      "image_title": "Repairman,Is,Repairing,A,Washing,Machine,On,The,White,Background."
+      "title": "iX-Workshop: Grundlagen und Prinzipien eines modernen IT-Managements",
+      "teaser": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie.",
+      "url": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html",
+      "image_title": "Strategisches IT-Management entwickeln und umsetzen (iX-Workshop)"
     },
     {
       "title": "HintergrundWarum Coding-Agenten allein die Entwicklung nicht beschleunigen",
@@ -56,6 +55,41 @@
     {
       "title": "HintergrundLeitplanken zur Einführung und Nutzung von Datenprodukten",
       "url": "https://www.heise.de/hintergrund/Leitplanken-zur-Einfuehrung-und-Nutzung-von-Datenprodukten-11563028.html"
+    },
+    {
+      "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
+      "teaser": "Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.",
+      "url": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html",
+      "image_title": "Verkehrsschild mit Aufschrift .NET"
+    },
+    {
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
+      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
+      "image_title": "Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab."
+    },
+    {
+      "title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
+      "teaser": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "UpdateAuch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
+      "teaser": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "image_title": "Blick auf die Fassade der französischen Nationalversammlung"
+    },
+    {
+      "title": "NIST verkürzt Fristen: Aus für P-256 und Ed25519 bereits Ende 2027",
+      "teaser": "Nach ihrer ersten Liste Anfang Dezember kategorisieren US-Behörden nun, welche Verschlüsselung zuerst weg muss. NIST zieht das Aus für P-256 auf 2027 vor.",
+      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+      "image_title": "Jackie Niam"
+    },
+    {
+      "title": "Recht auf Reparatur ist vielen noch unbekannt",
+      "teaser": "Ein halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Dabei könnten sie viel Geld sparen.",
+      "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html",
+      "image_title": "Repairman,Is,Repairing,A,Washing,Machine,On,The,White,Background."
     },
     {
       "title": "iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
@@ -111,39 +145,6 @@
       "image_title": "Das Symbol der Google-Gemini-App auf einem Smartphone."
     },
     {
-      "title": "secIT 2027: Das ist die neue Bühne von c’t und heise security",
-      "teaser": "Auf der Kongressmesse im März 2027 gibt es Vorträge aus den Redaktionen – von Security-KI bis Quantensicherheit.",
-      "url": "https://www.heise.de/news/secIT-2027-Das-ist-die-neue-Buehne-von-c-t-und-heise-security-11566306.html"
-    },
-    {
-      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
-      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
-      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
-      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
-    },
-    {
-      "title": "Top 10: Bester KVM-Switch im Test – Tastatur und Monitor mit mehreren PCs teilen",
-      "teaser": "Maus, Tastatur und Monitor ohne Umstecken mit mehreren Computern verbinden: Wir zeigen die besten KVM-Switches.",
-      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
-    },
-    {
-      "title": "40C3: Privatsphäre ist kein Selbstzweck",
-      "teaser": "Wer nur Privatheit fordert, verhindert noch keinen Schaden, warnt Carmela Troncoso auf dem 40C3.",
-      "url": "https://www.heise.de/news/40C3-Privatsphaere-ist-kein-Selbstzweck-11573133.html",
-      "image_title": "Eine Folie aus der Präsentation von Carmela Troncoso, die davor warnt, dass Privatsphärenschutz bei Onlinewerbung die Nutzer selbst nicht schütze. Daneben ist Carmela Troncoso zu sehen."
-    },
-    {
-      "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
-      "teaser": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
-      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
-      "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
-    },
-    {
-      "title": "BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant",
-      "teaser": "Der Solakon One Pro kombiniert 2,64 kWh LFP-Speicher mit 4.000 Watt PV-Eingang, präziser Nulleinspeisung und einer tiefen Home-Assistant-Integration.",
-      "url": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
-    },
-    {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",
       "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
       "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
@@ -159,9 +160,9 @@
       "image_title": "Porträt von Alexandr Wang"
     },
     {
-      "title": "UpdateNewsBMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
-      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
-      "image_title": "Ein Samsung Galaxy S23 Ultra in den Händen einer Person"
+      "title": "NewsClaude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+      "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
     },
     {
       "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",

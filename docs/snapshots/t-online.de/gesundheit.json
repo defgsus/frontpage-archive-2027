@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:00+00:00",
+  "timestamp": "2027-01-01T16:11:01+00:00",
   "url": "https://www.t-online.de/gesundheit/",
   "response": {
     "status": 200
@@ -170,9 +170,21 @@
   ],
   "articles": [
     {
+      "title": "So bekämpften unsere Vorfahren den Kater",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101531256/kater-durch-alkohol-das-taten-vorfahren-dagegen-und-das-hilft-wirklich.html",
+      "image_url": "https://images.t-online.de/2026/11/6vq6ONbPFlAd/0x418:8009x4505/fit-in/1920x0/trinkgewohnheiten-im-mittelalter-symbolbild-in-dieser-zeit-soll-es-eine-reihe-von-kater-mitteln-gegeben-haben.jpg",
+      "image_title": "Trinkgewohnheiten im Mittelalter (Symbolbild): In dieser Zeit soll es eine Reihe von Kater-Mitteln gegeben haben."
+    },
+    {
+      "title": "Gewebespenden steigen deutlich – doch Entwarnung gibt es nicht",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101599172/gewebespenden-steigen-weiter-wieso-herzklappen-knapp-bleiben.html",
+      "image_url": "https://images.t-online.de/2027/01/5AiGf520SDDq/0x0:2048x1365/fit-in/1920x0/in-einer-gewebebank-zeigt-eine-mitarbeiterin-eine-praeparierte-hornhaut-eines-auges-archivbild.jpg",
+      "image_title": "Gewebespenden"
+    },
+    {
       "title": "Neues Brustkrebsmedikament: Für wen es infrage kommt",
       "url": "https://www.t-online.de/gesundheit/aktuelles/id_101597716/neue-brustkrebs-tablette-fuer-wen-das-medikament-infrage-kommt.html",
-      "image_url": "https://images.t-online.de/2026/12/mvtuDDUYOkNE/0x317:6000x3375/fit-in/1920x0/arzt-betrachtet-mammographie-scan-symbolbild-in-deutschland-erhalten-etwa-25-prozent-aller-brustkrebspatientinnen-im-laufe-ihrer-erkrankung-die-diagnose-eines-lokal-fortgeschrittenen-oder-metastasierten-brustkrebses.jpg",
+      "image_url": "https://images.t-online.de/2026/12/mvtuDDUYOkNE/0x4:6000x4000/fit-in/1920x0/arzt-betrachtet-mammographie-scan-symbolbild-in-deutschland-erhalten-etwa-25-prozent-aller-brustkrebspatientinnen-im-laufe-ihrer-erkrankung-die-diagnose-eines-lokal-fortgeschrittenen-oder-metastasierten-brustkrebses.jpg",
       "image_title": "Arzt betrachtet Mammographie-Scan (Symbolbild): In Deutschland erhalten etwa 25 Prozent aller Brustkrebspatientinnen im Laufe ihrer Erkrankung die Diagnose eines lokal fortgeschrittenen oder metastasierten Brustkrebses."
     },
     {
@@ -194,18 +206,6 @@
       "image_title": "Apotheken-Schild: In Baden-Württemberg darf nun erstmals eine Apotheke öffnen, selbst wenn der Apotheker nicht anwesend ist."
     },
     {
-      "title": "Hersteller ruft Arthritis-Mittel zurück",
-      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101597692/rheumatoide-arthritis-aristo-ruft-leflunomid-zurueck.html",
-      "image_url": "https://images.t-online.de/2026/12/6SrFDRTyolfN/0x0:6707x4471/fit-in/1920x0/frau-nimmt-tablette-ein-symbolbild-zwei-wirkstoffkonzentrationen-sind-vom-rueckruf-betroffen.jpg",
-      "image_title": "Frau nimmt Tablette ein (Symbolbild): Zwei Wirkstoffkonzentrationen sind vom Rückruf betroffen."
-    },
-    {
-      "title": "Dieses Bundesland trinkt besonders viel",
-      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101596070/alkohol-dieses-bundesland-trinkt-am-meisten.html",
-      "image_url": "https://images.t-online.de/2026/12/sk-1lXvmG0MN/0x0:5568x3712/fit-in/1920x0/mann-trinkt-einen-grossen-schluck-bier-aus-einem-masskrug-symbolbild-alkoholmissbrauch-ist-in-deutschland-weit-verbreitet.jpg",
-      "image_title": "Mann trinkt einen großen Schluck Bier aus einem Masskrug (Symbolbild): Alkoholmissbrauch ist in Deutschland weit verbreitet."
-    },
-    {
       "title": "Dieser Wirkstoff könnte die Stimmung verbessern",
       "url": "https://www.t-online.de/gesundheit/kolumne-yael-adler/id_101580656/serotonin-was-das-glueckshormon-wirklich-im-koerper-macht.html",
       "image_url": "https://images.t-online.de/authors/2024/01/ewqKVyZnwoQO/216x0:2305x2305/fit-in/1920x0/image.jpg"
@@ -223,16 +223,16 @@
       "image_title": "Wenn es auf der Kopfhaut kribbelt, stecken oft Läuse dahinter."
     },
     {
+      "title": "Dieses Schmerzmittel sollten Sie nach Alkohol besser nicht nehmen",
+      "url": "https://www.t-online.de/gesundheit/gesund-leben/id_47402816/nach-silvester-elektrolyte-gegen-kater-welche-hausmittel-wirklich-helfen.html",
+      "image_url": "https://images.t-online.de/2026/12/Vm9IoPUzfH7Y/0x0:5301x3534/fit-in/1920x0/die-kopfschmerzen-bei-einem-kater-sind-unter-anderem-auf-eine-dehydrierung-zurueckzufuehren.jpg",
+      "image_title": "Die Kopfschmerzen bei einem Kater sind unter anderem auf eine Dehydrierung zurückzuführen."
+    },
+    {
       "title": "So schnell erholt sich der Körper nach dem Rauchstopp",
       "url": "https://www.t-online.de/gesundheit/gesund-leben/rauchen/id_58354428/rauchstopp-so-schnell-erholt-sich-der-koerper.html",
       "image_url": "https://images.t-online.de/2022/08/6HXN9D2tk7eC/0x0:3456x2304/fit-in/1920x0/rauchen-im-laufe-der-corona-pandemie-haben-offenbar-mehr-menschen-angefangen-zu-rauchen.jpg",
       "image_title": "Rauchen: Im Laufe der Corona-Pandemie haben offenbar mehr Menschen angefangen zu rauchen."
-    },
-    {
-      "title": "Welche Hausmittel gegen Kater helfen",
-      "url": "https://www.t-online.de/gesundheit/gesund-leben/id_47402816/elektrolyte-gegen-silvester-kater-welche-hausmittel-nach-dem-feiern-helfen.html",
-      "image_url": "https://images.t-online.de/2026/12/Vm9IoPUzfH7Y/0x0:5301x3534/fit-in/1920x0/die-kopfschmerzen-bei-einem-kater-sind-unter-anderem-auf-eine-dehydrierung-zurueckzufuehren.jpg",
-      "image_title": "Die Kopfschmerzen bei einem Kater sind unter anderem auf eine Dehydrierung zurückzuführen."
     },
     {
       "title": "Zeitumstellung: Das ist 2027 besonders",

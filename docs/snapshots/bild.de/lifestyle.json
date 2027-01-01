@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:14+00:00",
+  "timestamp": "2027-01-01T16:11:20+00:00",
   "url": "https://www.bild.de/lifestyle/startseite/lifestyle/lifestyle-15478526.bild.html",
   "response": {
     "status": 200
@@ -50,21 +50,25 @@
   ],
   "articles": [
     {
-      "title": "Gesellschaftshoroskop: 2027 stehen die Sterne auf Umbruch",
-      "url": "https://www.bild.de/leben-wissen/lifestyle/jahreshoroskop-2027-was-die-sterne-fuer-die-gesellschaft-bereithalten-6a79d23e35268e50270247f5",
-      "image_url": "https://images.bild.de/6a79d23e35268e50270247f6/bbeca4b1eeef7626004406ef962886e3,740892cf?w=656",
-      "image_title": "Jahreshoroskop 2027: Was die Sterne für die Gesellschaft bereithalten"
+      "title": "Jahreswechsel im Freudenhaus: Bordell-Chefin: „Die Mädels hassen Silvester!“",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/neujahr-im-bordell-um-6-uhr-bricht-die-hoelle-los-6b3221d65a25007e0a36dfc0",
+      "image_url": "https://images.bild.de/6b3221d65a25007e0a36dfc1/7f6fb6ac4f7e433b80b118a5eae316ec,552c72ab?w=656",
+      "image_title": "Neujahr im Bordell: Um 6 Uhr bricht die Hölle los"
     },
     {
-      "title": "5 Regeln für einen starken Body: „Ich baute erst mit 40 sichtbar Muskeln auf – so schaffen Sie es auch“",
-      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-muskelaufbau-das-sind-meine-wichtigsten-regeln-6a268db08d84dbd8a4ed8b7d",
-      "image_url": "https://images.bild.de/6a268db08d84dbd8a4ed8b7e/b5eedeacd712e8920c2a83b49ca653c5,a9845c86?w=320",
-      "image_title": "Muskelaufbau: Das sind meine 5 wichtigsten Regeln"
+      "title": "Gesellschaftshoroskop: 2027 stehen die Sterne auf Umbruch",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/jahreshoroskop-2027-was-die-sterne-fuer-die-gesellschaft-bereithalten-6a79d23e35268e50270247f5",
+      "image_url": "https://images.bild.de/6a79d23e35268e50270247f6/bbeca4b1eeef7626004406ef962886e3,740892cf?w=320",
+      "image_title": "Jahreshoroskop 2027: Was die Sterne für die Gesellschaft bereithalten"
     },
     {
       "title": "Smartphone ins Klo geplumpst: So können Sie Ihr Handy (vielleicht) noch retten",
       "url": "https://hey.bild.de/x/handy-nass-was-tun-e35104a4",
       "image_url": "https://images.bild.de/689d91c80872952345bf738a/fbceeea2dc3f2f0a6d26362093fd9052,d70277f2?w=320"
+    },
+    {
+      "title": "5 Regeln für einen starken Body: „Ich baute erst mit 40 sichtbar Muskeln auf – so schaffen Sie es auch“",
+      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-muskelaufbau-das-sind-meine-wichtigsten-regeln-6a268db08d84dbd8a4ed8b7d"
     },
     {
       "title": "Silvester 2026: Hier wird Silvester schon seit 11 Uhr gefeiert",
@@ -73,10 +77,6 @@
     {
       "title": "„Goethe? Ist das der mit der Faust?“: Was soll nur aus dir werden, mein Kind?",
       "url": "https://www.bild.de/leben-wissen/erwartungen-an-kinder-warum-eltern-ihre-traeume-loslassen-sollten-6b17d8b1cdffd8080a37504d"
-    },
-    {
-      "title": "Das große Geld-Horoskop: Für diese Sternzeichen klingelt 2027 die Kasse",
-      "url": "https://www.bild.de/leben-wissen/lifestyle/horoskop-2027-diese-sternzeichen-starten-im-job-richtig-durch-6acf9b2b77d7df6c69d6c3ba"
     },
     {
       "title": "Rentenexperte klärt auf:: Soll ich meinen Riester-Vertrag behalten oder wechseln?",
@@ -103,9 +103,23 @@
       "image_title": "Thomas Soltau: Wie viel monatlich einzahlen, damit sich das Altersvorsorgedepot lohnt?"
     },
     {
+      "title": "Zur Prävention: Große Herzorganisationen empfehlen jetzt Krafttraining",
+      "url": "https://www.bild.de/leben-wissen/medizin/herzkrankheiten-vorbeugen-neue-leitlinien-setzen-auf-krafttraining-6b34c8805a25007e0a370fc7",
+      "image_url": "https://images.bild.de/6b34c8805a25007e0a370fc7/a98149c744f5c65bb4d14061df8ed85c,bf44da15?w=656",
+      "image_title": "Herzkrankheiten vorbeugen: Neue Leitlinien setzen auf Krafttraining"
+    },
+    {
+      "title": "Prost Neujahr: Training trotz Kater! (K)eine gute Idee?",
+      "teaser": "Bei einem echten Kater ist hartes Training keine gute Idee, sagt die Expertin. Aber warum?",
+      "url": "https://www.bild.de/leben-wissen/fitness/training-mit-kater-ja-oder-nein-expertin-antwortet-6b2138a904944194581be046",
+      "image_url": "https://images.bild.de/6b2138a904944194581be046/467a38d7047ca54ec7dd19bb7ef8d33e-landscape,b5d33c73?w=320",
+      "image_title": "Training mit Kater - ja oder nein? Expertin antwortet"
+    },
+    {
       "title": "Training, Ernährung, Meditation: Das Fitness-Geheimnis von Clint Eastwood (†96)",
+      "teaser": "Krafttraining, gesunde Ernährung und Meditation hielten den Hollywood-Star lange aktiv.",
       "url": "https://www.bild.de/leben-wissen/fitness/clint-eastwood-so-hielt-er-sich-bis-ins-hohe-alter-fit-6b3252a8a11b8fcd3184bf6f",
-      "image_url": "https://images.bild.de/6b3252a8a11b8fcd3184bf70/821bb5816ba32b3bbf49dc07cecf93e8,5bb9a549?w=656",
+      "image_url": "https://images.bild.de/6b3252a8a11b8fcd3184bf6f/f2d4db424c998c65a9de46388d25dc4e-landscape,82dc59c9?w=320",
       "image_title": "Clint Eastwood: So hielt er sich bis ins hohe Alter fit"
     },
     {
@@ -128,20 +142,6 @@
       "url": "https://www.bild.de/leben-wissen/fitness/selbsttest-sind-sie-solide-trainiert-6b17c53f5f60270cb3822940",
       "image_url": "https://images.bild.de/6b17c53f5f60270cb3822940/1fde08e1fe3030b8691d0a25fc8621bb-landscape,159faaaa?w=320",
       "image_title": "Selbsttest: Sind Sie solide trainiert?"
-    },
-    {
-      "title": "Schon 15.000 Abonnenten: Der Newsletter für gesunde Longevity und Fitness",
-      "teaser": "Jeden Sonntag kompakte Tipps, spannende Studien und persönliche Routinen von Nuno Alves.",
-      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-highway-to-health-der-newsletter-um-gesuender-laenger-zu-leben-679484d659448f2fa9a40724",
-      "image_url": "https://images.bild.de/679484d659448f2fa9a40724/19dfa08d584d5593e95f4f8d23dc1388,c51b5d5?w=320",
-      "image_title": "Highway to Health: Der Newsletter, um gesünder länger zu leben"
-    },
-    {
-      "title": "Um nicht zuzunehmen: So können Sie Weihnachtskalorien vor-verbrennen",
-      "teaser": "Mehr Bewegung vor den Feiertagen schafft rechnerisch Spielraum für Festessen.",
-      "url": "https://www.bild.de/leben-wissen/ernaehrung-diaet/um-nicht-zuzunehmen-wie-man-weihnachtskalorien-vorverbrennen-kann-6b26407f27544939c2f0f41b",
-      "image_url": "https://images.bild.de/6b26407f27544939c2f0f41b/f6be1f37c607142d51ee8ca9474d7847,ef37e4f9?w=320",
-      "image_title": "Um nicht zuzunehmen: So kann man Weihnachtskalorien „vor-verbrennen“"
     },
     {
       "title": "Er lästerte über die eigenen Kunden: Gucci-Konzernchef kriecht zu Kreuze",
@@ -178,9 +178,16 @@
       "image_title": "Florian Wirtz: Mit pinker Louis-Vuitton-Handtasche beim DFB"
     },
     {
-      "title": "Das große Gesundheits-Horoskop: Für wen 2027 zum absoluten Power-Jahr wird",
+      "title": "Das große Geld-Horoskop: Für diese Sternzeichen klingelt 2027 die Kasse",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/horoskop-2027-diese-sternzeichen-starten-im-job-richtig-durch-6acf9b2b77d7df6c69d6c3ba",
+      "image_url": "https://images.bild.de/6acf9b2b77d7df6c69d6c3ba/a82836d4c2069b6b277d86beb387c9b5,a1decd75?w=656",
+      "image_title": "Horoskop 2027: Diese Sternzeichen starten im Job richtig durch"
+    },
+    {
+      "title": "Großes Gesundheits-Horoskop: Für wen 2027 zum absoluten Power-Jahr wird",
+      "teaser": "Mars, Jupiter und Saturn beeinflussen Gesundheit und Wohlbefinden der Sternzeichen.",
       "url": "https://www.bild.de/leben-wissen/lifestyle/gesundheitshoroskop-2027-wann-ihr-sternzeichen-erholung-braucht-6acf9b8b8793815072940b36",
-      "image_url": "https://images.bild.de/6acf9b8b8793815072940b36/ceabf5d4ec82244d088b45bcf1b16a92,8ed13577?w=656",
+      "image_url": "https://images.bild.de/6acf9b8b8793815072940b36/c182b5414521cc24f0f045746b9e9b7b,8ed13577?w=320",
       "image_title": "Gesundheitshoroskop 2027: Wann Ihr Sternzeichen Erholung braucht"
     },
     {
@@ -210,13 +217,6 @@
       "url": "https://www.bild.de/leben-wissen/lifestyle/ingo-lenssen-warum-auch-gute-menschen-manchmal-schlimmes-tun-6af41f65e22aeb948141f64f",
       "image_url": "https://images.bild.de/6af41f65e22aeb948141f64f/82fa534cfda8e1e520f47cf4aba1c3f2,f7ce60ce?w=320",
       "image_title": "Ingo Lenßen: Warum auch gute Menschen manchmal Schlimmes tun"
-    },
-    {
-      "title": "Seitensprung im Büro: Weihnachtsfeier! Hat mein Partner fremdgeknutscht?",
-      "teaser": "Diese acht Anzeichen können auf einen Weihnachtsfeier-Seitensprung hindeuten.",
-      "url": "https://www.bild.de/leben-wissen/lifestyle/weihnachtsfeier-8-warnzeichen-dass-sie-betrogen-wurden-6b210a67f68742fe093efe11",
-      "image_url": "https://images.bild.de/6b210a67f68742fe093efe11/eb8b785985d12cc4bd6d9d2f42e24cf0,835b5154?w=320",
-      "image_title": "Weihnachtsfeier: 8 Warnzeichen, dass Sie betrogen wurden"
     },
     {
       "title": "Forscher entdeckt „neues“ Geburtsdatum: Ups! Feiern wir Rubens im falschen Jahr?",
@@ -253,9 +253,16 @@
       "image_title": "Dino statt da Vinci: Dinosaurier sind das neue Statussymbol"
     },
     {
+      "title": "Eingebranntes, Fett und Co.: So wird Ihr Raclette-Grill wieder sauber",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/so-wird-ihr-raclette-grill-wieder-sauber-6aff129c39a3e8110f0e29bf",
+      "image_url": "https://images.bild.de/6aff129c39a3e8110f0e29bf/82174a6ff720b49d8dbbf82747fd852e-square,529f3b38?w=656",
+      "image_title": "So wird Ihr Raclette-Grill wieder sauber"
+    },
+    {
       "title": "Trend-Vorschau: So verändert sich unser Wohnzimmer 2027",
+      "teaser": "Einrichtungstrends setzen auf flexible Bereiche, Vintage-Möbel und selbst gemachte Deko.",
       "url": "https://www.bild.de/leben-wissen/wohnen-living/wohnzimmer-2027-mehr-platz-fuer-lesen-hobbys-und-persoenlichkeit-6b23b5d913d9c2a4b2c3f457",
-      "image_url": "https://images.bild.de/6b23b5d913d9c2a4b2c3f457/caa7174a3144893ac212b9696b812aa2-square,6469721e?w=656",
+      "image_url": "https://images.bild.de/6b23b5d913d9c2a4b2c3f457/caa7174a3144893ac212b9696b812aa2-landscape,6469721e?w=320",
       "image_title": "Wohnzimmer 2027: Mehr Platz für Lesen, Hobbys und Persönlichkeit"
     },
     {
@@ -285,13 +292,6 @@
       "url": "https://www.bild.de/leben-wissen/wohnen-living/57-000-euro-weg-einbruchsserie-nur-seine-versicherung-zahlt-nicht-6b1f95058b14dffe6f15278a",
       "image_url": "https://images.bild.de/6b1f95058b14dffe6f15278a/da2b64b01d881e6922480a562c06a63b-landscape,1a7369d8?w=320",
       "image_title": "57 000 Euro weg: Einbruchsserie! Nur seine Versicherung zahlt nicht"
-    },
-    {
-      "title": "Inspiriert vom Ōsōji-Ritual: Diese Stellen vergessen viele beim Jahresendputz",
-      "teaser": "Der japanische Großputz Ōsōji schafft Ordnung und Platz für das neue Jahr.",
-      "url": "https://www.bild.de/leben-wissen/wohnen-living/osoji-das-japanische-ritual-fuer-einen-gruendlichen-jahresputz-6b1ba461cb5b5040a94f55da",
-      "image_url": "https://images.bild.de/6b1ba461cb5b5040a94f55da/95f6e1ea141e6232a368657badd4f6b5-landscape,3f41462?w=320",
-      "image_title": "Ōsōji: Das japanische Ritual für einen gründlichen Jahresputz"
     },
     {
       "title": "Zwei einfache Zutaten: Dieser Trick macht Rotkohl besonders saftig",

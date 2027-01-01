@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:03+00:00",
+  "timestamp": "2027-01-01T16:11:08+00:00",
   "url": "https://www.faz.net/aktuell/gesellschaft/",
   "response": {
     "status": 200
@@ -38,51 +38,51 @@
   ],
   "articles": [
     {
+      "title": "Sternhimmel im Januar: Wenn Mira, die Wundersame, am Himmel leuchtet",
+      "teaser": "Was bringt der Januarhimmel? Mit Mira ist ein Stern zu sehen, der sich regelmäßig aufbläht und wieder zusammensinkt. Ausgerechnet wenn der Stern am größten ist, leuchtet er am schwächsten.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/mira-was-den-stern-im-januar-2027-besonders-macht-accg-201797115.html"
+    },
+    {
+      "title": "Faszination Eisbaden: Der wirkliche Kick kommt nach dem Abtrocknen",
+      "teaser": "Unsere Autorin war ihr Leben lang eine Frostbeule. Bis sie das Baden im winterlichen See für sich entdeckt hat.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/eisbaden-wie-sich-eine-frostbeule-ans-kalte-wasser-gewoehnt-hat-accg-201704629.html",
+      "image_url": "https://media0.faz.net/image/w1200/bb6920c0ab7d/w3087h1736x0y731/202608/43601.0.2474227310/drei-minuten-im-wintersee.webp",
+      "image_title": "Drei Minuten im Wintersee machen so high wie drei Stunden Tanzen: Stefanie von Wietersheim an einem zugefrorenen Berliner See Anfang des Jahres"
+    },
+    {
+      "title": "Gedenken in Crans-Montana: „Wie oft habe ich mir gesagt, dass ich nicht hier sein sollte“",
+      "teaser": "Auf der Gedenkfeier zum Brand von Crans-Montana spricht auch eine Überlebende: über den Tod ihrer Freunde und ihre Schuldgefühle. Der Bundespräsident verspricht Aufklärung – ohne die Fehler der Schweizer Justiz zu erwähnen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-crans-montana-ueberlebende-charlotte-spricht-ueber-schuld-und-schmerz-accg-201818796.html",
+      "image_url": "https://media0.faz.net/image/w1200/537ea6a8e7c0/w5424h3051x0y185/202701/98906e38-6383-4a63-b920-6c1c6abbfcbc/charlotte-ueberlebte-die.webp",
+      "image_title": "Charlotte überlebte die Katastrophe mit 30 Prozent verbrannter Hautfläche. Sechs ihrer Freunde starben."
+    },
+    {
+      "title": "Traumjobs für 2027: Sie wissen, was Ragebait bedeutet? Dann werden Sie doch Gen-Z-Versteher!",
+      "teaser": "Zwischen empörten Jugendlichen und Sicherheitskräften vermitteln, ein Motto für den Kanzler dichten und der KI die Apokalypse ausreden: die sieben besten Jobs, die im neuen Jahr zu vergeben sind.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/traumjobs-fuer-2027-werden-sie-redenschreiber-accg-201751431.html",
+      "image_url": "https://media0.faz.net/image/w1200/a331ca0e2563/w6258h3520x0y504/angebote/3988ca64-153d-46b6-a961-303bc94d12c3-imago_st_1031_17110001_0871423900.jpg/eine-demonstration-von-genz-z.webp",
+      "image_title": "Eine Demonstration von „Genz Z regelt“ in München am 31. Oktober 2026"
+    },
+    {
+      "title": "Silvester 2026: Ein Armutszeugnis für unsere Gesellschaft",
+      "teaser": "Die ersten Silvesterbilanzen klingen positiver als in den vergangenen Jahren. Doch ohne immer mehr Verbotszonen und massive Polizeipräsenz scheint es nicht zu gehen. Das ist doch keine gute Nachricht.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-warum-die-positive-bilanz-ein-armutszeugnis-ist-201819266.html",
+      "image_url": "https://media0.faz.net/image/w1100/7aaab41cd790/w6144h3456x0y320/202701/0a2dc0ce-929c-41c3-b18c-29d23a75df78/und-wieder-berlin-unweit-der.webp",
+      "image_title": "Und wieder Berlin: Unweit der Frankfurter Allee löscht die Feuerwehr in der Silvesternacht brennende Fahrzeuge."
+    },
+    {
       "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html"
+      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Die Berliner Polizei verkündigt mehr als 400 Festnahmen. Zwei Menschen sterben.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
+      "image_url": "https://media0.faz.net/image/w1100/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
+      "image_title": "Feuerwerk zündet bei der Veranstaltung „Yeah27“ am Brandenburger Tor."
     },
     {
-      "title": "Jahrestag: Die Schweiz gedenkt der Brandkatastrophe von Crans-Montana",
-      "teaser": "In Crans-Montana wird es nachts still: Dutzende Menschen versammeln sich vor der Bar, in der vergangenes Jahr mehr als 40 Menschen starben. Der Bundespräsident findet tröstende Worte.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/die-schweiz-gedenkt-der-brandkatastrophe-von-crans-montana-accg-201818394.html",
-      "image_url": "https://media0.faz.net/image/w1200/c926e8bba5f0/w5228h2941x0y271/202701/2552c428-bc18-4e1c-9636-84bb5a611ee8/mitglieder-der-opferfamilien.webp",
-      "image_title": "Mitglieder der Opferfamilien gedachten in der Silvesternacht am Unglücksort den Toten und Verletzten."
-    },
-    {
-      "title": "Bilder der Feierlichkeiten: Die Welt begrüßt das Jahr 2027",
-      "teaser": "Mit Feuerwerk und Hoffnung auf Frieden wird das neue Jahr begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen jedoch mit Sorge in die Zukunft. Die Bilder zum Jahreswechsel.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
-      "image_url": "https://media0.faz.net/image/w1200/71e7a961203d/w9428h5303x0y491/202612/5b2f30cc-ebce-4cde-9030-18e916baf863/sydney-war-eine-der-ersten.webp",
-      "image_title": "Sydney war eine der ersten Großstädte, in denen das neue Jahr mit Feuerwerk begrüßt wurde."
-    },
-    {
-      "title": "Ein Toter: Trotz Böllerverbot knallt es in den Niederlanden",
-      "teaser": "Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/trotz-boellerverbot-knallt-es-in-den-niederlanden-accg-201818338.html",
-      "image_url": "https://media0.faz.net/image/w1200/fda79717eda3/w6144h3456x0y321/202612/196126f7-b8a7-430d-bf2e-efbc8ddaf2e4/niederlaender-zuendeten-am.webp",
-      "image_title": "Niederländer zündeten am Silvesterabend Feuerwerkskörper der noch erlaubten Kategorie F1. Feuerwerkskörper der Kategorien F2, F3 und F4 sind neuerdings verboten."
-    },
-    {
-      "title": "Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter",
-      "teaser": "Binnen Minuten kommt es auf einer Autobahn in Niedersachsen inmitten heftiger Hagelschauer zu mehreren Unfällen. Die Polizei spricht von einer chaotischen Lage.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hagelschauer-auf-a31-mindestens-ein-toter-und-sieben-unfallstellen-in-niedersachsen-accg-201818035.html",
-      "image_url": "https://media0.faz.net/image/w1100/4d78cc0c7d45/w6000h3375x0y168/202611/a9b08743-efb0-4eb1-964c-1baa87e3e34e/einsatzkraefte-von-feuerwehr.webp",
-      "image_title": "Einsatzkräfte von Feuerwehr und Polizei auf der Autobahn (Symbolbild)"
-    },
-    {
-      "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 31 Tote",
-      "teaser": "Die Region Kaschmir kämpft mit einem heftigen Wintereinbruch. Ein Dorf wurde offenbar komplett unter Schneemassen begraben. Etwa 25 Menschen könnten noch verschüttet sein.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
-      "image_url": "https://media0.faz.net/image/w1100/4afe5390473c/w960h540x0y0/202612/54a8fd68-da88-44c6-a84e-d6463ba41ff7/indische-einsatzkraefte-suchen.webp",
-      "image_title": "Indische Einsatzkräfte suchen mit langen Stäben nach Lawinenverschütteten."
-    },
-    {
-      "title": "Niedersachsen: Mehrere Kubikmeter Pyrotechnik bei 24-Jährigem beschlagnahmt",
-      "teaser": "In einer Gartenhütte in Stade lagerte der junge Mann mehr als ein Dutzend Kugelbomben, hochexplosive Dum-Dum-Böller und weitere Pyrotechnik. Die Beamten schätzen die Nettoexplosivmasse auf 50 Kilogramm.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegale-pyrotechnik-in-stade-polizei-beschlagnahmt-50-kilogramm-sprengstoff-accg-201817869.html",
-      "image_url": "https://media0.faz.net/image/w1100/13d33b66e1d8/w5033h2831x0y37/202612/cf243af2-4f84-4b7c-8032-329d9d308b6c/ein-ermittler-zeigt.webp",
-      "image_title": "Ein Ermittler zeigt Pressevertreter eine Kugelbombe (Symbolbild)."
+      "title": "Unwetter in Kalifornien: So viel Regen wie seit 81 Jahren nicht",
+      "teaser": "Kalifornien erlebt historisches Nass. In Berkeley regnet es seit 50 Stunden ohne Unterlass. Die Fluten und vor allem Schneemassen könnten langfristig aber sogar gut für den Bundesstaat sein.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-in-kalifornien-so-viel-regen-wie-seit-mehr-als-80-jahren-nicht-accg-201819024.html",
+      "image_url": "https://media0.faz.net/image/w1100/78d743f84e4b/w3419h1923x91y0/202612/b45d1228-0c46-4028-be32-607d4bdf3950/ueberflutet-ein-paar-faehrt.webp",
+      "image_title": "Überflutet: Ein Paar fährt auf einem gesperrten Abschnitt der Sanford Road in der Nähe der Laguna de Santa Rosa durch tiefes Hochwasser."
     },
     {
       "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
@@ -109,18 +109,18 @@
       "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html"
     },
     {
-      "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",
-      "teaser": "Lukas Irmler und Antonia Rüede-Passul begehen Slacklines in schwindelerregender Höhe. Wie sie ihre Angst überwinden. Und was sie tun, wenn etwas schiefläuft – und eine Helikopterrettung unmöglich ist.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
-      "image_url": "https://media0.faz.net/image/w880/296da925330b/w4160h2340x0y1968/202610/a68345ed-8cdb-474e-aadb-3caafaf4da97/ueber-den-abgrund-lukas-irmler.webp",
-      "image_title": "Über den Abgrund: Lukas Irmler auf der Highline an den Angel Falls in Venezuela"
+      "title": "Brief an Innenminister: 1,5 Millionen Menschen unterzeichnen Aufruf zu Böllerverbot",
+      "teaser": "Am 6. Januar soll der offene Brief an das Bundesinnenministerium übergeben werden. Die Deutsche Umwelthilfe, die die Aktion koordiniert, verweist auf extreme Feinstaubwerte, die in der Silvesternacht gemessen wurden.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/1-5-millionen-fordern-boellerverbot-brief-geht-ans-bundesinnenministerium-accg-201819160.html",
+      "image_url": "https://media0.faz.net/image/w880/52af9bfc8ffa/w5500h3094x0y95/202612/467f36f1-430a-4e33-a9c9-7f33d242103a/sorgt-auch-fuer-extreme.webp",
+      "image_title": "Sorgt auch für extreme Feinstaubwerte: Feuerwerk."
     },
     {
-      "title": "England: Sie hielten 84 Hunde in ihrem Haus – Ehepaar zu Bewährungsstrafen verurteilt",
-      "teaser": "Die Tiere lebten in Räumen, deren Wände zentimeterdick mit Kot und anderem Schmutz bedeckt waren. Weil nur ein Hund kastriert war, vermehrten sie sich rasant.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/84-hunde-in-verdrecktem-haus-ehepaar-aus-doncaster-zu-bewaehrungsstrafen-verurteilt-accg-201817510.html",
-      "image_url": "https://media0.faz.net/image/w880/2512e27ef6c4/w3072h1728x0y1251/202604/43601.0.1966754053/ein-foto-der.webp",
-      "image_title": "Ein Foto der Tierschutzorganisation RSPCA zeigt eine Szene aus dem verdreckten Inneren des Hauses in Doncaster mit den völlig verwahrlosten Hunden."
+      "title": "„day 13 post op“: Bill Kaulitz teilt Bilder nach Schönheitsoperation",
+      "teaser": "Erst moderierte er „Wetten, dass..?“, dann ließ er sein Gesicht umoperieren: Bill Kaulitz hatte schon im Podcast mit seinem Bruder von seinen umfangreichen Schönheitseingriffen berichtet. Jetzt zeigt er Fotos.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/bill-kaulitz-zeigt-fotos-nach-mehreren-schoenheitsoperationen-accg-201818984.html",
+      "image_url": "https://media0.faz.net/image/w880/3e57edc24cec/w6144h3456x0y21/202701/bd811d59-3bea-4c7e-8a95-574ed7eb58af/vor-dem-eingriff-bill-kaulitz.webp",
+      "image_title": "Vor dem Eingriff: Bill Kaulitz im Juli in Berlin"
     },
     {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
@@ -151,10 +151,17 @@
       "image_title": "In den Tagen danach: Städtische Mitarbeiter beseitigen den Müll des Weihnachtsmarkts auf dem Römerberg in Frankfurt."
     },
     {
+      "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",
+      "teaser": "Lukas Irmler und Antonia Rüede-Passul begehen Slacklines in schwindelerregender Höhe. Wie sie ihre Angst überwinden. Und was sie tun, wenn etwas schiefläuft – und eine Helikopterrettung unmöglich ist.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
+      "image_url": "https://media0.faz.net/image/w920/f9067ce01403/w4160h1782x0y2156/202610/a68345ed-8cdb-474e-aadb-3caafaf4da97/ueber-den-abgrund-lukas-irmler.webp",
+      "image_title": "Über den Abgrund: Lukas Irmler auf der Highline an den Angel Falls in Venezuela"
+    },
+    {
       "title": "Königliche Ehre: „Wallace & Gromit“-Schöpfer Nick Park wird zum Ritter geschlagen",
       "teaser": "Königliches Lob: Der vierfache Oscarpreisträger wird für Kultur, Animationsfilm und wohltätiges Engagement geehrt.",
       "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wallace-gromit-schoepfer-nick-park-wird-zum-ritter-geschlagen-accg-201817009.html",
-      "image_url": "https://media0.faz.net/image/w920/2a602c2f1211/w7488h3209x0y892/202612/71bd99b1-732f-486e-bd25-64c4c131fce3/der-britische-filmemacher-und.webp",
+      "image_url": "https://media0.faz.net/image/w1100/8953c36f54b3/w7488h4212x0y391/202612/71bd99b1-732f-486e-bd25-64c4c131fce3/der-britische-filmemacher-und.webp",
       "image_title": "Der britische Filmemacher und vierfache Oscarpreisträger Nick Park"
     },
     {
@@ -165,17 +172,17 @@
       "image_title": "Bittet um Entschuldigung: Luca de Meo (Archivbild)"
     },
     {
-      "title": "Anzeige ist raus: Mann mit Fallschirm springt vom Schiefen Turm von Pisa",
-      "teaser": "Viele Touristen staunten nicht schlecht, als am Dienstag plötzlich ein Mann vom Schiefen Turm von Pisa sprang – und mit einem Fallschirm sicher landete. Erlaubt war die Aktion allerdings nicht.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/mann-mit-fallschirm-springt-vom-schiefen-turm-von-pisa-201816297.html",
-      "image_url": "https://media0.faz.net/image/w1100/baca01e5a705/w3072h1728x0y0/202608/43601.0.2400895348/eigentlich-kein-sprungturm-der.webp",
-      "image_title": "Eigentlich kein Sprungturm: der Schiefe Turm von Pisa (Archivbild)"
+      "title": "Niedersachsen: Mehrere Kubikmeter Pyrotechnik bei 24-Jährigem beschlagnahmt",
+      "teaser": "In einer Gartenhütte in Stade lagerte der junge Mann mehr als ein Dutzend Kugelbomben, hochexplosive Dum-Dum-Böller und weitere Pyrotechnik. Die Beamten schätzen die Nettoexplosivmasse auf 50 Kilogramm.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegale-pyrotechnik-in-stade-polizei-beschlagnahmt-50-kilogramm-sprengstoff-accg-201817869.html",
+      "image_url": "https://media0.faz.net/image/w920/a23e7bc5c20c/w5033h2157x0y350/202612/cf243af2-4f84-4b7c-8032-329d9d308b6c/ein-ermittler-zeigt.webp",
+      "image_title": "Ein Ermittler zeigt Pressevertreter eine Kugelbombe (Symbolbild)."
     },
     {
       "title": "Böller und Raketen: Berliner Polizei findet fünf Tonnen Pyrotechnik in Lagerhalle",
       "teaser": "Ein Werbeplakat machte die Polizei auf eine Halle neben einem Asia-Großmarkt aufmerksam. Dort lagerten mehrere Lkw-Ladungen Böller und Raketen.",
       "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/berliner-polizei-beschlagnahmt-fuenf-tonnen-pyrotechnik-in-lagerhalle-201816933.html",
-      "image_url": "https://media0.faz.net/image/w920/a2278415ddeb/w6144h2633x0y833/202612/9680be5f-4a55-4609-aad3-65e2bf316209/ein-fahrzeug-vom.webp",
+      "image_url": "https://media0.faz.net/image/w1100/6ff45d6bf635/w6144h3456x0y384/202612/9680be5f-4a55-4609-aad3-65e2bf316209/ein-fahrzeug-vom.webp",
       "image_title": "Ein Fahrzeug vom Kampfmittelräumdienst steht vor einer Lagerhalle in Berlin-Lichtenberg, in der die Polizei bei der Kontrolle einer Feuerwerk-Verkaufsstelle große Mengen Pyrotechnik beschlagnahmt hat."
     },
     {
@@ -186,32 +193,25 @@
       "image_title": "Ein Mann erlag in Berlin seinen bei einem Polizeieinsatz erlittenen Schussverletzungen. (Symbolbild)."
     },
     {
-      "title": "Einbruch bei Liz Mohn?: Schmuck im zweistelligen Millionenwert verschwunden",
-      "teaser": "In Gütersloh kam es zu einem Diebstahl in einem gesicherten Anwesen. Die Polizei ermittelt und schweigt bisher über die Umstände und den Namen des bekannten Opfers.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/liz-mohn-opfer-eines-diebstahls-schmuck-im-millionenwert-gestohlen-accg-201812218.html",
-      "image_url": "https://media0.faz.net/image/w1100/86d76358fa3b/w6144h3456x0y320/202609/43601.0.2537105786/opfer-eines-einbruchs-im-haus.webp",
-      "image_title": "Opfer eines Einbruchs: Im Haus von Liz Mohn soll Schmuck im zweistelligen Millionenwert gestohlen worden sein."
+      "title": "Jahrestag: Die Schweiz gedenkt der Brandkatastrophe von Crans-Montana",
+      "teaser": "In Crans-Montana wird es nachts still: Dutzende Menschen versammeln sich vor der Bar, in der vergangenes Jahr mehr als 40 Menschen starben. Der Bundespräsident findet tröstende Worte.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/die-schweiz-gedenkt-der-brandkatastrophe-von-crans-montana-accg-201818394.html",
+      "image_url": "https://media0.faz.net/image/w920/e0614a5ee82b/w5228h2240x0y621/202701/2552c428-bc18-4e1c-9636-84bb5a611ee8/mitglieder-der-opferfamilien.webp",
+      "image_title": "Mitglieder der Opferfamilien gedachten in der Silvesternacht am Unglücksort den Toten und Verletzten."
     },
     {
-      "title": "Nach Brandkatastrophe: „Das war ein Vergehen an der Jugend – und ihrer Zukunft“",
-      "teaser": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
-      "image_url": "https://media0.faz.net/image/w920/ae00ebfdb752/w1920h822x0y489/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp",
-      "image_title": "Antonis Kallergis mit seiner verstorbenen Tochter Alice im Jahr 2025"
+      "title": "Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter",
+      "teaser": "Binnen Minuten kommt es auf einer Autobahn in Niedersachsen inmitten heftiger Hagelschauer zu mehreren Unfällen. Die Polizei spricht von einer chaotischen Lage.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hagelschauer-auf-a31-mindestens-ein-toter-und-sieben-unfallstellen-in-niedersachsen-accg-201818035.html",
+      "image_url": "https://media0.faz.net/image/w1100/4d78cc0c7d45/w6000h3375x0y168/202611/a9b08743-efb0-4eb1-964c-1baa87e3e34e/einsatzkraefte-von-feuerwehr.webp",
+      "image_title": "Einsatzkräfte von Feuerwehr und Polizei auf der Autobahn (Symbolbild)"
     },
     {
-      "title": "50 Meter Abgestürzt: 23 Tote bei Busunglück im Osten der Türkei",
-      "teaser": "Ein Reisebus in der Türkei stürzt eine Böschung hinab, zahlreiche Menschen sterben. Was ist über den Unfallhergang bekannt?",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/busunglueck-in-der-tuerkei-mindestens-23-tote-nach-absturz-in-erzurum-accg-201817329.html",
-      "image_url": "https://media0.faz.net/image/w1100/84ab509eb8ac/w6144h3456x0y320/202612/c6e445bb-17e4-417f-b2d8-96b071cbcff2/ein-tuerkischer-krankenwagen.webp",
-      "image_title": "Ein türkischer Krankenwagen (Symbolbild)"
-    },
-    {
-      "title": "Sprengstoffwerk: Zahl der Toten nach Explosion in Serbien auf 21 gestiegen",
-      "teaser": "Die Ursache für die Explosionskatastrophe ist weiter unklar. Nun ist ein weiteres Opfer im Krankenhaus gestorben.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosion-in-serbien-zahl-der-todesopfer-steigt-auf-21-accg-201817055.html",
-      "image_url": "https://media0.faz.net/image/w1100/d7cb9f1587de/w4024h2263x0y210/202612/2b4941a2-1097-4c49-85a1-7f6e6ab1d642/in-den-schwelenden-truemmern.webp",
-      "image_title": "In den schwelenden Trümmern der Sprengstofffabrik „Prva Iskra Baric\" lodern Feuer."
+      "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 31 Tote",
+      "teaser": "Die Region Kaschmir kämpft mit einem heftigen Wintereinbruch. Ein Dorf wurde offenbar komplett unter Schneemassen begraben. Etwa 25 Menschen könnten noch verschüttet sein.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
+      "image_url": "https://media0.faz.net/image/w1100/4afe5390473c/w960h540x0y0/202612/54a8fd68-da88-44c6-a84e-d6463ba41ff7/indische-einsatzkraefte-suchen.webp",
+      "image_title": "Indische Einsatzkräfte suchen mit langen Stäben nach Lawinenverschütteten."
     },
     {
       "title": "FAZ+Arzt über Feuerwerk: „Nach jedem Jahreswechsel zählen wir, wie viele Menschen Finger verloren haben“",
@@ -235,10 +235,17 @@
       "image_title": "Thomas Aßmann, Internist und F.A.S. Kolumnist, bei einem Auftritt im F.A.Z.-Tower im November 2026."
     },
     {
+      "title": "England: Sie hielten 84 Hunde in ihrem Haus – Ehepaar zu Bewährungsstrafen verurteilt",
+      "teaser": "Die Tiere lebten in Räumen, deren Wände zentimeterdick mit Kot und anderem Schmutz bedeckt waren. Weil nur ein Hund kastriert war, vermehrten sie sich rasant.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/84-hunde-in-verdrecktem-haus-ehepaar-aus-doncaster-zu-bewaehrungsstrafen-verurteilt-accg-201817510.html",
+      "image_url": "https://media0.faz.net/image/w920/79171c27ee91/w3072h1316x0y1382/202604/43601.0.1966754053/ein-foto-der.webp",
+      "image_title": "Ein Foto der Tierschutzorganisation RSPCA zeigt eine Szene aus dem verdreckten Inneren des Hauses in Doncaster mit den völlig verwahrlosten Hunden."
+    },
+    {
       "title": "Mit Klassik gegen Panik: „Bei Hundebesitzern ist die Sendung besonders beliebt“",
       "teaser": "Die Böllerei an Silvester ist für Haustiere eine Belastung. Der Brite Dan Walker moderiert deshalb für sie die Radiosendung „Pet Classics“: Die Musik soll sie beruhigen.",
       "url": "https://www.faz.net/aktuell/gesellschaft/tiere/gegen-panik-an-silvester-ein-britischer-radiosender-spielt-musik-fuer-haustiere-accg-201796071.html",
-      "image_url": "https://media0.faz.net/image/w920/f0559b70e9cb/w6000h2571x0y714/202612/3e07fadd-86a6-4bb1-828d-1e9df563d5db/auch-hinterm-vorhang.webp",
+      "image_url": "https://media0.faz.net/image/w1100/95312a8e5a8a/w6000h3375x0y625/202612/3e07fadd-86a6-4bb1-828d-1e9df563d5db/auch-hinterm-vorhang.webp",
       "image_title": "Auch hinterm Vorhang verursachen die Knaller vor der Tür bei manchem Hund Panik. Vielleicht sollten es die Besitzer dann mal mit klassischer Musik versuchen."
     },
     {
@@ -249,17 +256,17 @@
       "image_title": "Der kleine Prinz-Alfred-Hirsch namens Amara im Kölner Zoo."
     },
     {
-      "title": "Wer kümmert sich?: So kam Chow-Chow-Welpe Max zu Papst Leo XIV.",
-      "teaser": "Trotz Tierhaltungsverbot lebt im Vatikan seit Kurzem der Chow-Chow-Welpe Max. Nun gibt der Kirchenstaat Auskunft darüber, woher der Hund kam und wer sich um ihn kümmert. Bilder gibt es auch.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/so-kam-chow-chow-welpe-max-zu-papst-leo-xiv-accg-201812550.html",
-      "image_url": "https://media0.faz.net/image/w1100/37e0b8d8fb2c/w958h539x0y478/202612/d71b6057-73a2-4824-884a-b30c241e70e2/in-den-vatikanischen-gaerten.webp",
-      "image_title": "In den Vatikanischen Gärten: Hundewelpe Max"
+      "title": "OE10 Octobre Éditions: Diesen Sneaker trägt der Mann an meiner Seite",
+      "teaser": "Ein Sneaker, der sich von der Menge abhebt und dabei nicht zu gewollt aussieht: Die OE10 Octobre Éditions sind etwas für Kenner, die Wert auf bequeme und gut kombinierbare Schuhe legen. So wie mein Freund.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/oe10-octobre-editions-der-sneaker-allrounder-fuer-wahre-kenner-accg-201763081.html",
+      "image_url": "https://media0.faz.net/image/w920/cdc10d871b65/w4281h1834x0y1423/202611/d2d1c828-792e-4bc4-923a-763672057872/die-oe10-octobre-ditions.webp",
+      "image_title": "Die OE10 Octobre Éditions: Bequem und selten auf der Straße gesehen."
     },
     {
       "title": "Diane von Fürstenberg: Das Wickelkleid hält sie jung",
       "teaser": "Diane von Fürstenberg, die Tochter einer Holocaust-Überlebenden, wurde zur größten amerikanischen Modemacherin. Mit einer genialen Idee. Heute wird die Designerin 80 Jahre alt.",
       "url": "https://www.faz.net/aktuell/besser-leben/stil/diane-von-fuerstenberg-wird-80-die-frau-mit-dem-wickelkleid-accg-201816971.html",
-      "image_url": "https://media0.faz.net/image/w920/44f909d42bc4/w3399h1456x0y126/200910/431.0.57099840/ueber-den-daechern-von.webp",
+      "image_url": "https://media0.faz.net/image/w1100/129603200c3e/w3399h1912x0y26/200910/431.0.57099840/ueber-den-daechern-von.webp",
       "image_title": "Über den Dächern von Manhattan: Diane von Fürstenberg 2009 zu Hause"
     },
     {
@@ -268,13 +275,6 @@
       "url": "https://www.faz.net/aktuell/besser-leben/stil/f-a-z-titelbilder-2026-das-jahr-von-trump-merz-und-der-afd-accg-201783789.html",
       "image_url": "https://media0.faz.net/image/w1100/37119c12164e/w3895h2191x0y175/202602/43601.0.1765609230/verbotener-protest-von-den.webp",
       "image_title": "Verbotener Protest: Von den Olympischen Winterspielen wurde Wladyslaw Heraskewytsch ausgeschlossen, auf die Titelseite vom 13. Februar hat er es geschafft."
-    },
-    {
-      "title": "FAZ+Qualität Sinkt: Selbst an einer 5000-Euro-Jacke hakt der Reißverschluss",
-      "teaser": "Der Reißverschluss ist zum Ärgernis des Alltags geworden. Selbst an teurer Kleidung geht er nach wenigen Tagen kaputt. Wie konnte es so weit kommen? Und wie kann man sich als Verbraucher gegen diese Misere wehren?",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-reissverschluesse-immer-schlechter-werden-und-was-dagegen-hilft-accg-201289125.html",
-      "image_url": "https://media0.faz.net/image/w1100/63fa33d61a1a/w3864h2173x0y201/202612/e4157523-b621-414c-b0b4-9dbf94bd325b/schliesst-er-oder-schliesst-er.webp",
-      "image_title": "Schließt er, oder schließt er nicht? Unzuverlässige Reißverschlüsse kosten Nerven, besonders im Winter."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:01+00:00",
+  "timestamp": "2027-01-01T16:11:00+00:00",
   "url": "https://www.heise.de/newsticker/wirtschaft/",
   "response": {
     "status": 200
@@ -20,16 +20,15 @@
   ],
   "articles": [
     {
+      "title": "Tesla zeigt Optimus 3: Bis Fußballbundesliga-Niveau ist's noch ein Stück",
+      "teaser": "Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fußball spielen. Die Bewegungen wirken recht geschmeidig.",
+      "url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html"
+    },
+    {
       "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
       "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
       "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
       "image_title": "Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab."
-    },
-    {
-      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
-      "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
-      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
-      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
     },
     {
       "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",

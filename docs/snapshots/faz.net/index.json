@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:51+00:00",
+  "timestamp": "2027-01-01T16:10:48+00:00",
   "url": "https://www.faz.net/aktuell/",
   "response": {
     "status": 200
@@ -50,94 +50,129 @@
   ],
   "articles": [
     {
-      "title": "Start von 2027: Was 2027 kommt, ist ungewiss. Gut so!",
-      "teaser": "Ungewissheit gilt als etwas Bedrohliches. Doch warum eigentlich? Ist eine Wendung zum Besseren nicht genauso gut möglich? Ein bisschen Neugier und Hoffnung zum Jahresanfang.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-2027-kommt-ist-ungewiss-gut-so-accg-201753371.html",
-      "image_url": "https://media0.faz.net/image/w1200/5e806f5580d0/w6144h3456x0y423/202612/ee259e1d-3b8b-437c-a89c-ba806687a44d/die-sonne-geht-am-ende-des.webp",
-      "image_title": "Die Sonne geht am Ende des Jahres 2026 bei Bad Honnef über dem Rhein auf."
+      "title": "Mathe-Apokalypse 2026: Wie KI die Mathematik zu einer anderen Wissenschaft machte",
+      "teaser": "Das Jahr 2026 hat in der Mathematik keinen Stein auf dem anderen gelassen. Die altehrwürdige Wissenschaft muss sich nun völlig neu erfinden.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/wie-ki-die-mathematik-fuer-immer-veraendert-hat-accg-201809400.html"
+    },
+    {
+      "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
+      "teaser": "Am vorvorletzten Tag des Jahres lädt jemand anonym einen offenbar KI-generierten mathematischen Beweis im Internet hoch. Seine Bedeutung übersteigt den der Riemannschen Vermutung bei Weitem.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/levent-alpoege-und-das-langlands-programm-war-er-es-wieder-201814850.html"
+    },
+    {
+      "title": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
+      "teaser": "Ein neues Gesetz sperrt Automarken wie BYD bis 2042 vom amerikanischen Markt aus. Donald Trump verschärft auch den Handelskonflikt mit Kanada.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html",
+      "image_url": "https://media0.faz.net/image/w1200/706324b5de7c/w3667h2063x0y101/202701/52ceee09-bb0f-4e83-a6c2-a2773a370ccd/verschaerft-die.webp",
+      "image_title": "Verschärft die Handelskonflikte: Donald Trump auf einer Silvesterfeier in seinem Privatklub Mar-a-Lago in Florida."
+    },
+    {
+      "title": "Russlands Armee: „Niemand glaubt an den Heldentod fürs Vaterland, alle wissen, dass Menschen für Geld sterben“",
+      "teaser": "Der Tod als Wirtschaftsfaktor: Der russische Ökonom Wladislaw Inosemzew darüber, wie hohe Prämien Männer an die Ukraine-Front locken und weshalb die russische Gesellschaft trotz hoher Todeszahlen weiterhin schweigt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/wladislaw-inosemzew-ueber-russland-der-soldatentod-als-wirtschaftsfaktor-accg-201763154.html",
+      "image_url": "https://media0.faz.net/image/w1200/8cb11020e26b/w4847h2726x0y418/202609/43601.0.2534698007/statt-des.webp",
+      "image_title": "Statt des Einberufungsbescheids: Werbeplakat der russischen Streitkräfte in Moskau, August 2026"
+    },
+    {
+      "title": "Neuer UN-Botschafter: Ein Loyalist für Trump in New York",
+      "teaser": "Trump wurde auf Lee Zeldin aufmerksam, als der ihn im ersten Amtsenthebungsverfahren verteidigte. Seither ist der EPA-Chef treuer Weggefährte des Präsidenten – und nun auch UN-Botschafter.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/wer-ist-donald-trumps-neuer-un-botschafter-lee-zeldin-accg-201819345.html",
+      "image_url": "https://media0.faz.net/image/w1200/8afdf047d048/w5616h3159x0y336/202612/2a5f3bed-a8d2-4089-b26e-55e3b68678a5/lee-zeldin-chef-der-us.webp",
+      "image_title": "Lee Zeldin, Chef der US-Umweltschutzbehörde EPA, bei einem Termin mit Präsident Donald Trump im Oval Office am 21. Mai"
+    },
+    {
+      "title": "Volle wartezimmer: „Die Fachärzteschaft ist frustriert, sie glaubt der Politik nichts mehr“",
+      "teaser": "Im Gesundheitswesen muss gespart werden. Der Fachärzte-Verbandschef erwartet deswegen längere Wartezeiten, Praxisschließungen und weniger Umsatz. Und er regt eine Debatte über teure Arzneien mit wenig Wirkung am Lebensende an.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/dirk-heinrich-warnt-spargesetze-kosten-kassenpatienten-30-prozent-ihrer-termine-accg-201818933.html",
+      "image_url": "https://media0.faz.net/image/w1100/04479cac814e/w4512h2538x0y460/202402/43601.0.139362287/volle-wartebereiche-die.webp",
+      "image_title": "Volle Wartebereiche: Die deutschen Fachärzte erwarten, dass sie wegen der neuen Spargesetze im Gesundheitswesen die Terminangebote für Kassenpatienten um bis zu 30 Prozent verringern müssen."
+    },
+    {
+      "title": "Nach der Reform: Hat Ihre Stadt sich an der Grundsteuer bereichert?",
+      "teaser": "Deutschland hat seine Grundsteuer reformiert. Eigentlich sollte das keine Steuererhöhung sein. Doch eine F.A.S.-Auswertung zeigt: In vielen Orten zahlen die Bürger jetzt mehr.",
+      "url": "https://www.faz.net/aktuell/finanzen/grundsteuer-reform-hat-ihre-stadt-die-buerger-zu-viel-zur-kasse-gebeten-accg-201812729.html",
+      "image_url": "https://media0.faz.net/image/w1100/2aad6115b357/w2884h1622x260y0/202612/52595aa3-54ea-4918-80c2-9546fa3abd5b/die-reform-der-grundsteuer.webp",
+      "image_title": "Die Reform der Grundsteuer wirkt sich je nach Wohnort unterschiedlich aus"
+    },
+    {
+      "title": "Gedenken in Crans-Montana: „Wie oft habe ich mir gesagt, dass ich nicht hier sein sollte“",
+      "teaser": "Auf der Gedenkfeier zum Brand von Crans-Montana spricht auch eine Überlebende: über den Tod ihrer Freunde und ihre Schuldgefühle. Der Bundespräsident verspricht Aufklärung – ohne die Fehler der Schweizer Justiz zu erwähnen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-crans-montana-ueberlebende-charlotte-spricht-ueber-schuld-und-schmerz-accg-201818796.html",
+      "image_url": "https://media0.faz.net/image/w1100/537ea6a8e7c0/w5424h3051x0y185/202701/98906e38-6383-4a63-b920-6c1c6abbfcbc/charlotte-ueberlebte-die.webp",
+      "image_title": "Charlotte überlebte die Katastrophe mit 30 Prozent verbrannter Hautfläche. Sechs ihrer Freunde starben."
     },
     {
       "title": "Der große Überblick: Das ändert sich alles 2027",
       "teaser": "Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
+      "image_url": "https://media0.faz.net/image/w920/a81560124d52/w6000h3375x0y313/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
+      "image_title": "Kindergeld ohne Antrag: Eltern sollen vom kommenden Jahr an mit etwas weniger Bürokratie konfrontiert sein."
     },
     {
-      "title": "Bilder der Feierlichkeiten: Die Welt begrüßt das Jahr 2027",
-      "teaser": "Mit Feuerwerk und Hoffnung auf Frieden wird das neue Jahr begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen jedoch mit Sorge in die Zukunft. Die Bilder zum Jahreswechsel.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html"
+      "title": "Traumjobs für 2027: Sie wissen, was Ragebait bedeutet? Dann werden Sie doch Gen-Z-Versteher!",
+      "teaser": "Zwischen empörten Jugendlichen und Sicherheitskräften vermitteln, ein Motto für den Kanzler dichten und der KI die Apokalypse ausreden: die sieben besten Jobs, die im neuen Jahr zu vergeben sind.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/traumjobs-fuer-2027-werden-sie-redenschreiber-accg-201751431.html",
+      "image_url": "https://media0.faz.net/image/w1200/a331ca0e2563/w6258h3520x0y504/angebote/3988ca64-153d-46b6-a961-303bc94d12c3-imago_st_1031_17110001_0871423900.jpg/eine-demonstration-von-genz-z.webp",
+      "image_title": "Eine Demonstration von „Genz Z regelt“ in München am 31. Oktober 2026"
     },
     {
-      "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
-      "image_url": "https://media0.faz.net/image/w920/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
-      "image_title": "Feuerwerk zündet bei der Veranstaltung „Yeah27“ am Brandenburger Tor."
+      "title": "Traumjobs für 2027: Sie wissen, was Ragebait bedeutet? Dann werden Sie doch Gen-Z-Versteher!",
+      "teaser": "Zwischen empörten Jugendlichen und Sicherheitskräften vermitteln, ein Motto für den Kanzler dichten und der KI die Apokalypse ausreden: die sieben besten Jobs, die im neuen Jahr zu vergeben sind.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/traumjobs-fuer-2027-werden-sie-redenschreiber-accg-201751431.html"
     },
     {
-      "title": "Ein Toter: Trotz Böllerverbot knallt es in den Niederlanden",
-      "teaser": "Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/trotz-boellerverbot-knallt-es-in-den-niederlanden-accg-201818338.html",
-      "image_url": "https://media0.faz.net/image/w1200/fda79717eda3/w6144h3456x0y321/202612/196126f7-b8a7-430d-bf2e-efbc8ddaf2e4/niederlaender-zuendeten-am.webp",
-      "image_title": "Niederländer zündeten am Silvesterabend Feuerwerkskörper der noch erlaubten Kategorie F1. Feuerwerkskörper der Kategorien F2, F3 und F4 sind neuerdings verboten."
+      "title": "Fraktur: Warum Sie im neuen Jahr ins Gym gehen sollten",
+      "teaser": "Krafttraining ist angeblich nicht nur gut für den Körper, sondern auch für den Geist. Allerdings lässt der Fall des größten politischen Posers daran zweifeln.",
+      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-warum-sie-ins-gym-gehen-sollten-accg-201817472.html",
+      "image_url": "https://media0.faz.net/image/w1200/f85653ba36ac/w1897h1067x836y542/201705/43600.0.1400616734/ein-kraftprotz-dem-sollte-man.webp",
+      "image_title": "Ein Kraftprotz: Dem sollte man lieber den letzten Spind überlassen. Aber Trump auch Kuba?"
     },
     {
-      "title": "Ein Toter: Trotz Böllerverbot knallt es in den Niederlanden",
-      "teaser": "Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/trotz-boellerverbot-knallt-es-in-den-niederlanden-accg-201818338.html"
+      "title": "Fraktur: Warum Sie im neuen Jahr ins Gym gehen sollten",
+      "teaser": "Krafttraining ist angeblich nicht nur gut für den Körper, sondern auch für den Geist. Allerdings lässt der Fall des größten politischen Posers daran zweifeln.",
+      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-warum-sie-ins-gym-gehen-sollten-accg-201817472.html"
     },
     {
-      "title": "Bilanz der Polizei: Frankfurter Silvesternacht verläuft weitgehend friedlich",
-      "teaser": "Die Silvesternacht in Frankfurt ist diesmal ruhiger als in den Vorjahren verlaufen. Dennoch kam es zu etlichen Verstößen gegen das Böllerverbot in der Innenstadt. Und auch Rettungskräfte wurden angegriffen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/bilanz-der-polizei-so-feierte-frankfurt-in-das-jahr-2027-accg-201818352.html",
-      "image_url": "https://media0.faz.net/image/w1200/a47bf1f501e0/w8106h4560x0y844/4c96e349-3ffc-4fff-a5f0-762f5fd4758b-_1VL8555.jpg/am-mainuferin-frankurt-durfte.webp",
-      "image_title": "Am Mainuferin Frankurt durfte kein Feuerwerk gezündet werden. Während einige nur zuschauten, hielten sich andere nicht an das Verbot."
+      "title": "Vorsätze für 2027: Alle könnten etwas abrüsten",
+      "teaser": "Mehr Sport, gewiss, aber auch: mehr Regieren. Einige Vorschläge für gute Vorsätze für das neue Jahr.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gute-vorsaetze-fuer-2027-fuer-frankfurt-abruesten-und-regieren-201812186.html",
+      "image_url": "https://media0.faz.net/image/w100/d30400a6698d/w451h451x238y90/201810/1.5852312/manfred-koehler.webp",
+      "image_title": "Manfred Köhler"
     },
     {
-      "title": "Bilanz der Polizei: Frankfurter Silvesternacht verläuft weitgehend friedlich",
-      "teaser": "Die Silvesternacht in Frankfurt ist diesmal ruhiger als in den Vorjahren verlaufen. Dennoch kam es zu etlichen Verstößen gegen das Böllerverbot in der Innenstadt. Und auch Rettungskräfte wurden angegriffen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/bilanz-der-polizei-so-feierte-frankfurt-in-das-jahr-2027-accg-201818352.html"
+      "title": "Silvester 2026: Ein Armutszeugnis für unsere Gesellschaft",
+      "teaser": "Die ersten Silvesterbilanzen klingen positiver als in den vergangenen Jahren. Doch ohne immer mehr Verbotszonen und massive Polizeipräsenz scheint es nicht zu gehen. Das ist doch keine gute Nachricht.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-warum-die-positive-bilanz-ein-armutszeugnis-ist-201819266.html",
+      "image_url": "https://media0.faz.net/image/w100/430379c159ec/w481h481x275y62/201907/1.6281696/peter-philipp-schmitt.webp",
+      "image_title": "Peter-Philipp Schmitt"
     },
     {
-      "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
-      "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
-      "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
-      "image_url": "https://media0.faz.net/image/w1200/7d3b9e122b4e/w3000h1687x0y287/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
-      "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
+      "title": "Bundeswehr zieht ab: Wieder eine gescheiterte UN-Mission",
+      "teaser": "Das Ende der Unifil-Mission in Südlibanon bestätigt eine alte Einsicht: Friedensmissionen haben keinen Erfolg, wenn die Konfliktparteien nicht mitspielen.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/unifil-mission-in-libanon-gescheitert-was-das-fuer-berlin-bedeutet-201819415.html",
+      "image_url": "https://media0.faz.net/image/w100/be1bd9113910/w328h328x419y144/201905/1.6185113/nikolas-busse.webp",
+      "image_title": "Nikolas Busse"
     },
     {
-      "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada – Ottawa spricht von Bruch des Handelsabkommens",
-      "teaser": "Zölle werden von 25 auf 35 Prozent erhöht +++ Trump will Antikommunismus-Gesetz aus Kaltem Krieg gegen Anhänger Kubas nutzen +++ Trump ernennt US-Umweltbehördenchef Zeldin zum UN-Botschafter +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-erhoeht-zoelle-auf-autos-aus-kanada-faz-19444916.html",
-      "image_url": "https://media0.faz.net/image/w1200/85bb13cf34c8/w2610h1468x0y136/202612/96c59f77-b892-455b-a84d-8304c6d2387e/us-praesident-donald-trump.webp",
-      "image_title": "US-Präsident Donald Trump winkt am Silvestertag aus seiner Limousine, als er in West Palm Beach, Florida, von seinem Trump International Golf Club wegfährt."
+      "title": "Ausufernde Kosten: Die unangenehme Debatte über teure Therapien ist nötig",
+      "teaser": "Wie sinnvoll sind teure Therapien auf Kosten der Kassen, wenn sie das Leben kaum verlängern? Darüber muss man reden. Die üblichen Reflexe helfen nicht weiter.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/gesundheitsreform-warum-die-unangenehme-debatte-ueber-teure-therapien-noetig-ist-201819331.html",
+      "image_url": "https://media0.faz.net/image/w100/9e0eaa327aa0/w432h432x271y73/201406/1.2973535/christian-geinitz.webp",
+      "image_title": "Christian Geinitz"
     },
     {
-      "title": "FAZ+Geldanlage: So wird das Börsenjahr 2027",
-      "teaser": "Welche Aktien kaufen und welche meiden? Was ist mit Gold, Anleihen und der Künstlichen Intelligenz? Sechs Experten verraten ihre Anlagetipps für das neue Jahr.",
-      "url": "https://www.faz.net/aktuell/finanzen/boersenjahr-2027-was-experten-bei-ki-gold-und-anleihen-empfehlen-accg-201810070.html",
-      "image_url": "https://media0.faz.net/image/w1200/ccf45eb9a92e/w5990h3369x0y854/202611/aa3b3ef3-0f87-4971-a48d-97384e7f6c49/ein-haendler-sitzt-im.webp",
-      "image_title": "Ein Händler sitzt im Handelssaal der Deutschen Börse Frankfurt an seinem Arbeitsplatz."
+      "title": "Crashtest ohne Sinn: Euro Ndepp",
+      "teaser": "Es bimmelt, es klingelt, es rüttelt im neuen Auto. Perfekt, sagt die Testorganisation Euro NCAP und verteilt die Höchstwertung. Die Prüfer sind falsch abgebogen.",
+      "url": "https://www.faz.net/aktuell/technik-motor/euro-ncap-im-crashtest-warum-die-fuenf-sterne-wertung-in-die-irre-fuehrt-201795997.html",
+      "image_url": "https://media0.faz.net/image/w100/f5a7fb3c0676/w485h485x256y68/201108/1.1123746/holger-appel.webp",
+      "image_title": "Holger Appel"
     },
     {
-      "title": "FAZ+Hohe preise: „Mit diesen Lohnkosten kommt niemand gegen die spanische Tomate an“",
-      "teaser": "Viele Menschen empören sich über höhere Lebensmittelpreise. Zwei Professoren diskutieren, wer sich hier die Taschen füllt – und ob die Macht der Supermärkte zu groß ist.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wer-ist-schuld-an-den-hohen-preisen-fuer-lebensmittel-accg-201795875.html",
-      "image_url": "https://media0.faz.net/image/w1100/90dff4510358/w6145h3457x0y545/202612/1ec61e53-fa98-498c-9e86-ee3b2f489e52/ein-supermarktmitarbeiter.webp",
-      "image_title": "Ein Supermarktmitarbeiter sortiert Waren in einem Kühlregal."
-    },
-    {
-      "title": "Landflucht in Spanien: Ein Bäcker auf Rädern, sonst nichts",
-      "teaser": "Sogar Lappland ist dichter besiedelt als das bergige Zentrum Spaniens. Findige Bürgermeister versuchen, ihre Dörfer vor dem Aussterben zu bewahren.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/spanien-wie-buergermeister-ihre-sterbenden-doerfer-retten-201781054.html",
-      "image_url": "https://media0.faz.net/image/w1100/ddf9f268518c/w1024h576x0y148/202612/5898a722-6856-45bc-b014-b7727ec8c05c/fast-ausgestorben-blick-ueber.webp",
-      "image_title": "Fast ausgestorben: Blick über La Cierva."
-    },
-    {
-      "title": "Das Terrorjahr 1977: Wenn ein Zerrbild vom Staat zu Gewalt führt",
-      "teaser": "Gastbeitrag Das Jahr 1977 begann für Hanns-Eberhard Schleyer glücklich. Dann ermordete die RAF Buback und Ponto. Und Schleyers Vater bat den Sohn zu einem ernsten Gespräch.",
-      "url": "https://www.faz.net/aktuell/politik/geschichte/raf-terror-1977-wie-buback-ponto-und-schleyer-das-schicksalsjahr-praegten-accg-201006750.html",
-      "image_url": "https://media0.faz.net/image/w1100/1c9c025e10fe/w2985h1679x0y308/201709/431.0.23509567/der-tatort-in-koeln-am-5.webp",
-      "image_title": "Der Tatort in Köln am 5. September 1977"
+      "title": "Angriff auf Kuba: Trump findet immer einen Schuldigen, er selbst ist es nie",
+      "teaser": "Laut dem US-Präsidenten ging es bei dem Angriff auf Havanna um eine konkrete Gefahr für sein Land. Aber es fällt immer schwerer, Trump seine vielen Heldengeschichten abzukaufen.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/kommentar-wer-glaubt-trump-noch-seine-geschichten-201813702.html",
+      "image_url": "https://media0.faz.net/image/w100/03b2944e2a8d/w375h375x268y55/201806/1.5594717/sofia-dreisbach.webp",
+      "image_title": "Sofia Dreisbach, Washington"
     },
     {
       "title": "Das Börsenjahr: Überraschender Gewinn mit Amerika",
@@ -147,53 +182,11 @@
       "image_title": "Dennis Kremer"
     },
     {
-      "title": "Steuererhöhungen: Politik gegen die Mitte",
-      "teaser": "In Berlin sollen Immobilienkäufer mehr zahlen, im Bund wird über eine höhere Einkommen- und Mehrwertsteuer diskutiert. Das ist vor allem eines: demotivierend.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/steuererhoehungen-politik-gegen-die-mitte-201814610.html",
-      "image_url": "https://media0.faz.net/image/w100/739c54415291/w438h438x277y99/201907/1.6281631/julia-loehr.webp",
-      "image_title": "Julia Löhr"
-    },
-    {
-      "title": "Neujahrsvorsätze: Yoga für den Kopf",
-      "teaser": "Noch nie wollen so viele Menschen zum Jahreswechsel Stress abbauen wie dieses Mal. Das klappt, wenn die Unruhe im Geist neuer Frische weicht. Zum Beispiel mit gemieteten Hühnern oder einem Ehrenamt.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/neujahrsvorsatz-wie-sich-stress-reduzieren-laesst-201814637.html",
-      "image_url": "https://media0.faz.net/image/w100/216382bb4397/w417h417x294y86/201311/1.2906551/florentine-fritzen.webp",
-      "image_title": "Florentine Fritzen"
-    },
-    {
-      "title": "Wünsche für 2027: Die AfD einstellig und nirgendwo neue Schulden",
-      "teaser": "Was sollte 2027 so bleiben, wie es ist, was muss sich ändern? Hoffnungen, Erwartungen und Sorgen – eine ganz persönliche Wunschliste für die nächsten zwölf Monate.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wuensche-fuer-2027-schoene-ideen-fuer-frankfurt-und-hessen-201777890.html",
-      "image_url": "https://media0.faz.net/image/w100/6a6b90262fc6/w1000h1000x0y138/201505/1.3604352/katharina-iskandar.webp",
-      "image_title": "Katharina Iskandar, Ralf Euler"
-    },
-    {
-      "title": "Orgel-Transkriptionen: Walkürenritt auf Pfeifen",
-      "teaser": "Seit Jahrhunderten werden Orchesterstücke für Orgel bearbeitet. Gerade in Silvesterkonzerten sind solche Transkriptionen oft zu hören. Auf manche davon könnte man gut verzichten.",
-      "url": "https://www.faz.net/aktuell/rhein-main/kultur/walkuerenritt-auf-der-orgel-wenn-transkriptionen-mehr-schaden-als-nuetzen-201804053.html",
-      "image_url": "https://media0.faz.net/image/w100/f67a2f1359f3/w457h457x310y61/201511/1.3905924/sascha-zoske.webp",
-      "image_title": "Sascha Zoske"
-    },
-    {
-      "title": "Sport im Jahr 2026: Der Mensch, die KI und der Spiegeleffekt",
-      "teaser": "Maschine beherrscht Mensch? Bevor wir diese KI-Horrorvorstellung fürchten, könnten wir versuchen, das drohende Szenario als Spiegelbild zu betrachten für eine Rückschau auf das Sportjahr 2026.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-und-ki-beherrscht-die-maschine-bald-den-menschen-kommentar-201815097.html",
-      "image_url": "https://media0.faz.net/image/w100/d41e71bcc823/w412h412x292y76/201907/1.6279904/anno-hecker.webp",
-      "image_title": "Anno Hecker"
-    },
-    {
-      "title": "Feiertagsgelage: Essen verbindet, Essen trennt",
-      "teaser": "Nicht nur die Gesellschaften, auch Tischgesellschaften sind heute von Empfindlichkeiten geprägt. Ein ideales Terrain, um sich in Langmut zu üben.",
-      "url": "https://www.faz.net/aktuell/politik/inland/das-essen-an-feiertagen-verbindet-wie-es-trennt-201801573.html",
-      "image_url": "https://media0.faz.net/image/w100/96ae7e2dd859/w461h461x252y85/201312/1.2906582/timo-frasch.webp",
-      "image_title": "Timo Frasch"
-    },
-    {
-      "title": "Investmentbanking: US-Banken enteilt",
-      "teaser": "Dank Rekordbörsengängen von SpaceX und Anthropic und vielen Unternehmenskäufen war 2026 ein gutes Jahr für Investmentbanken. An der Deutschen Bank geht der Boom ein Stück weit vorbei.",
-      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/deutsche-bank-abgehaengt-wie-us-banken-das-investmentbanking-dominieren-201815148.html",
-      "image_url": "https://media0.faz.net/image/w100/621f01b4c237/w469h469x275y83/201905/1.6185152/hanno-mussler.webp",
-      "image_title": "Hanno Mußler"
+      "title": "Deutsches Design Museum: Wo Berlin eine Form von Gegenwart fand",
+      "teaser": "Nach ein paar aufsehenerregenden Ausstellungen stellt das Deutsche Design Museum in Berlin seinen Betrieb ein. Das ist ein Verlust für die Hauptstadt – und die deutsche Designkultur.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/das-deutsche-design-museum-in-berlin-gibt-auf-accg-201813947.html",
+      "image_url": "https://media0.faz.net/image/w100/b7016a8d0b50/w435h435x263y74/201911/1.6467771/niklas-maak.webp",
+      "image_title": "Niklas Maak"
     },
     {
       "title": "Ulrich Siegmund: Der Landesdigga vorm McDonald’s",
@@ -203,53 +196,60 @@
       "image_title": "Jasper von Altenbockum"
     },
     {
-      "title": "Business-Ticker: BMW und Mercedes rufen in China Hunderttausende Autos zurück",
-      "teaser": "China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ Trump verhängt Zölle auf Kupfer – Preise schnellen hoch +++ alle Neuigkeiten im Unternehmen-Liveblog",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html"
+      "title": "Trotzdem steigen die Preise: Rekord für erneuerbaren Strom in der EU",
+      "teaser": "Noch nie haben Sonne und Wind in der EU so viel Elektrizität erzeugt wie 2026. In Deutschland gab es aber keinen Spitzenwert, die Ausbauvorgaben wurden verfehlt.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rekordanteil-erneuerbarer-energien-in-der-eu-aber-deutschland-verfehlt-ausbauziele-accg-201819526.html"
     },
     {
-      "title": "Liveblog Ukrainekrieg: Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“",
-      "teaser": "Russland und Ukraine tauschen 350 Gefangene aus +++ Russischer Drohnenangriff auf Charkiw inmitten von Waffenruhe +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-vergleicht-ukraine-mit-verwundeter-loewin-faz-110683325.html"
+      "title": "USA unter Trump: Raúl Castro wendet sich mit einer Botschaft an die Kubaner",
+      "teaser": "Früherer kubanischer Präsident Castro äußert sich erstmals öffentlich nach US-Angriff +++ Trump hält sich zu Kuba „alle Optionen offen“ +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-raul-castro-wendet-sich-mit-einer-botschaft-an-die-kubaner-faz-19444916.html"
     },
     {
-      "title": "Grenze zu Afghanistan: Mindestens 18 Soldaten bei Angriff in Pakistan getötet",
-      "teaser": "Die Gewalt in Pakistan nimmt zu, besonders in den Grenzprovinzen zu Afghanistan. Nun meldet das Militär schwere Verluste bei mehreren Einsätzen – was hinter der Eskalation steckt.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/mindestens-18-soldaten-bei-angriff-in-pakistan-getoetet-accg-201818638.html"
+      "title": "Energiepreise 2027: Berlin hat die Stromrechnung gerettet",
+      "teaser": "Wer die Entwicklungen an den Energiemärkten seit Beginn des Irankriegs verfolgt hat, musste das Schlimmste vom eigenen Versorger befürchten. Doch die Preiserhöhungen zum Jahreswechsel fallen glimpflich aus.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/strom-und-gas-in-frankfurt-und-hessen-wo-es-2027-besonders-teuer-wird-accg-201812181.html"
     },
     {
-      "title": "Jahrestag: Die Schweiz gedenkt der Brandkatastrophe von Crans-Montana",
-      "teaser": "In Crans-Montana wird es nachts still: Dutzende Menschen versammeln sich vor der Bar, in der vergangenes Jahr mehr als 40 Menschen starben. Der Bundespräsident findet tröstende Worte.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/die-schweiz-gedenkt-der-brandkatastrophe-von-crans-montana-accg-201818394.html"
+      "title": "„day 13 post op“: Bill Kaulitz teilt Bilder nach Schönheitsoperation",
+      "teaser": "Erst moderierte er „Wetten, dass..?“, dann ließ er sein Gesicht umoperieren: Bill Kaulitz hatte schon im Podcast mit seinem Bruder von seinen umfangreichen Schönheitseingriffen berichtet. Jetzt zeigt er Fotos.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/bill-kaulitz-zeigt-fotos-nach-mehreren-schoenheitsoperationen-accg-201818984.html"
     },
     {
-      "title": "Sender von ARD und ZDF: Kinderkanal Kika wird 30 Jahre alt – und steht vor dem Umbruch",
-      "teaser": "Vor 30 Jahren wurde der Kinderkanal Kika ins Leben gerufen. Er ist eine Erfolgsgeschichte von ARD und ZDF. Zum Jubiläum steht dem Kika indes ein Umbruch ins Haus. Er wird digital.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/jubilaeum-kinderkanal-kika-wird-30-jahre-alt-accg-201813001.html"
+      "title": "Transferticker: „Sehr seltsam. Ich weiß nicht, wo er ist“: Rätselraten in Hull",
+      "teaser": "Englischer Klub vermisst ausgeliehenen Spieler +++ Neuzugang in Darmstadt +++ Hoeneß würde gerne mit Kompany verlängern +++ Talent JJ Gabriel wechselt zu Real Madrid +++ alle Infos im Transferticker.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-hull-city-vermisst-robinio-vaz-faz-18134600.html"
     },
     {
-      "title": "Streamer und Sender: Diese Serien starten im Januar",
-      "teaser": "Von der Verfilmung des Cyberpunk-Romans „Neuromancer“ über den Island-Krimi „The Darkness: Tod im Eis“ bis zu „Perfekt zusammen?!“ mit Anke Engelke und Bastian Pastewka: Wichtige Serienstarts im Januar.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html"
+      "title": "Unglück in Brasilien: Santos-Torwart gestorben: Ehefrau schildert Bootsunfall",
+      "teaser": "Ein Bootsausflug mit Freunden und Familie endet mit einem großen Unglück. Jetzt spricht die Ehefrau des gestorbenen Torwarts Diógenes Vinícius da Silva über den tödlichen Unfall und erhebt Vorwürfe.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/frau-von-fc-santos-torwart-schildert-bootsunglueck-in-brasilien-accg-201819258.html"
     },
     {
-      "title": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
-      "teaser": "Anna-Fay Scharfenberg beschert Deutschland den ersten Podestplatz der Vierschanzentournee. Schon vorher wird sie emotional. Die Favoritin landet auf Platz zwei. Die deutschen Männer springen weiter hinterher.",
-      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html"
+      "title": "Hessens höchster Berg: Wintersportsaison auf der Wasserkuppe beginnt",
+      "teaser": "Zunächst wird am Samstag nur die Ski- und Rodelarena auf Hessens höchstem Berg geöffnet. Dank Neuschnee und künstlicher Beschneiung sollen bald auch die ersten Skilifte folgen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wintersport-auf-der-wasserkuppe-rodel-und-kinderpiste-oeffnen-am-2-1-2027-accg-201819978.html"
     },
     {
-      "title": "Unterwegs im Alentejo: Früher Witzfiguren, jetzt Vorbilder",
-      "teaser": "Die Bewohner des Alentejo und Évoras, der Europäischen Kulturhauptstadt 2027, erledigen alles mit Bedacht. Im Korkeichenwald, einer Knochenkapelle und auf den Spuren eines versunkenen Dorfes kann man ihre Philosophie der Langsamkeit lernen.",
-      "url": "https://www.faz.net/aktuell/reise/unterwegs-in-evora-der-europaeischen-kulturhauptstadt-2027-und-im-alentejo-accg-201717764.html",
-      "image_url": "https://media0.faz.net/image/w880/0035c96ce432/w6016h3384x0y316/202612/3c6bf5b8-f790-4c02-8374-f3dd2ff651e4/eine-echte-schatztruhe-durch.webp",
-      "image_title": "Eine echte Schatztruhe: Durch Évoras kopfsteingepflasterte Straßen wandelt man wie auf einer Zeitschiene, überall finden sich Zeugnisse dessen, was hier einmal war."
+      "title": "„Tatort“ aus Hannover: Die Kommissarin will nicht schießen",
+      "teaser": "Im „Tatort: Schützenfest“ stirbt eine Frau, die vor einem Anschlag in Hannover warnte. Kommissarin Lindholm ermittelt gegen die Zeit und arbeitet die Themen Waffenbesitz, Tradition und Zeitenwende ab. Das ist mühsam.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/tatort-schuetzenfest-mit-furtwaengler-in-der-ard-201813489.html",
+      "image_url": "https://media0.faz.net/image/w880/7330b4258947/w4134h2325x0y36/202612/1303002d-6717-4eb1-9e5f-ede6bb0bc11e/droht-ein-anschlag-auf-das.webp",
+      "image_title": "Droht ein Anschlag auf das Schützenfest? Charlotte Lindholm (Maria Furtwängler) in Sorge."
     },
     {
-      "title": "Copan in São Paulo: In diesem Haus leben 3500 Menschen – und es verfällt",
-      "teaser": "Ein Verwalter will das Gebäude Copan in São Paulo als Ganzes vermarkten, doch ein Architekt will Oscar Niemeyers Erbe schützen. Währenddessen verschwinden Mahagonischränke und Marmorplatten – und das Geld für die Fassade reicht nicht.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/die-gefaehrdete-sanierung-von-niemeyers-wohngebaeude-copan-accg-201314950.html",
-      "image_url": "https://media0.faz.net/image/w880/46e6157ea280/w5000h2812x0y260/202608/43601.0.2392154923/hochhaus-mit-hueftschwung.webp",
-      "image_title": "Hochhaus mit Hüftschwung: Oscar Niemeyers Copan in São Paulo, gesehen vom Restaurant Terraço Itália"
+      "title": "Sternhimmel im Januar: Wenn Mira, die Wundersame, am Himmel leuchtet",
+      "teaser": "Was bringt der Januarhimmel? Mit Mira ist ein Stern zu sehen, der sich regelmäßig aufbläht und wieder zusammensinkt. Ausgerechnet wenn der Stern am größten ist, leuchtet er am schwächsten.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/mira-was-den-stern-im-januar-2027-besonders-macht-accg-201797115.html",
+      "image_url": "https://media0.faz.net/image/w880/35121a039671/w6144h3456x0y320/202612/07cfaf73-d3ed-4186-ae55-23cb009cdacf/die-sonne-kommt-naeher-hier.webp",
+      "image_title": "Die Sonne kommt näher: Hier warten die Menschen am 20. Dezember bei Evansville im amerikanischen Bundesstaat Indiana noch auf die Wintersonnenwende – Anfang Januar ist schon das nächste Highlight am Himmel zu sehen."
+    },
+    {
+      "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
+      "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
+      "image_url": "https://media0.faz.net/image/w1000/d9337cad66bd/w1333h2000x1165y0/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
+      "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
     },
     {
       "title": "FAZ+Kolumne „Gesundheitsmythen“: „In etwa 90 Prozent der Fälle findet man eine Ursache für den Schwindel“",
@@ -262,28 +262,22 @@
       "title": "FAZ+Das empfehlen Experten: „Wurst sollte man gar nicht essen“",
       "teaser": "Wie gefährlich sind Alkohol, Zucker und Wurst wirklich? Wir haben vier weltweit führende Experten befragt. Ihre Antworten sind eindeutig.",
       "url": "https://www.faz.net/aktuell/besser-leben/essen/so-gefaehrlich-sind-alkohol-zucker-und-wurst-wirklich-accg-200696398.html",
-      "image_url": "https://media0.faz.net/image/w1000/5ef3c54de798/w1331h1996x835y0/v/2026/07/10/e8_uCvkT/je-weniger-wurst-man-isst.webp",
+      "image_url": "https://media0.faz.net/image/w900/3a736074f3f2/w1996h1996x589y0/v/2026/07/10/e8_uCvkT/je-weniger-wurst-man-isst.webp",
       "image_title": "Je weniger Wurst man isst, desto besser."
     },
     {
       "title": "FAZ+Kolumne „Midlife Crisis“: Es kommt kein neuer Hund ins Haus, hatte ich mir geschworen",
       "teaser": "Drei Monate hat es gedauert, bis unsere Kolumnistin nach dem Tod ihres alten Hundes einen neuen Begleiter bei sich aufgenommen hat. Sie hat das Gefühl: Nur er kann ihr über den Verlust hinweghelfen. Entgegen all ihrer Vorsätze.",
       "url": "https://www.faz.net/aktuell/besser-leben/psychologie/nach-dem-tod-meines-hundes-hilft-nur-ein-neuer-hund-ueber-den-verlust-hinweg-accg-201812620.html",
-      "image_url": "https://media0.faz.net/image/w900/15a77dca1db1/w4002h4002x1380y0/202507/43601.0.1172800678/im-sommer-ging-stefanie-de.webp",
+      "image_url": "https://media0.faz.net/image/w1000/71eeccc829e6/w2668h4002x1765y0/202507/43601.0.1172800678/im-sommer-ging-stefanie-de.webp",
       "image_title": "Im Sommer ging Stefanie de Velasco noch mit ihrem Hund Pinsel durch ihren Berliner Kiez, jetzt ist Lupe ihr Begleiter. Stefanie de Velasco schreibt Romane und Essays – und die Kolumne „Midlife Crisis“ auf FAZ.NET."
     },
     {
-      "title": "FAZ+Nahrungsergänzung: „Vor manchen Dosierungen muss man Angst haben“",
-      "teaser": "Nahrungsergänzungsmittel boomen. Der Nährstoffexperte Martin Smollich erklärt im Gespräch, worauf man achten sollte, von welchen Präparaten er seinen Patienten abrät – und was für fast jeden sinnvoll ist.",
-      "url": "https://www.faz.net/aktuell/besser-leben/essen/nahrungsergaenzungsmittel-experte-martin-smollich-warnt-vor-gefaehrlichen-dosierungen-accg-201758779.html",
-      "image_url": "https://media0.faz.net/image/w1000/74e0366860d8/w3089h4634x3427y569/202612/cf782f37-5beb-444c-a77b-1eae4594ab37/guten-appetit-der-verkauf-von.webp",
-      "image_title": "Guten Appetit: Der Verkauf von Nahrungsergänzungsmitteln ist in Deutschland ein Milliardengeschäft."
-    },
-    {
-      "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
-      "teaser": "Öffnen",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
-      "image_url": "https://media0.faz.net/image/w1000/01a0dc701e9c/w1081h1622x1161y0/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
+      "title": "FAZ+Stress in der Arbeitswelt: Bitte mehr Tiefgang",
+      "teaser": "Alle hetzen durch die Transformation, Austausch erfolgt bestenfalls flüchtig und gefühlt werden Beziehungen am Arbeitsplatz banaler. Dabei wünschen sich viele weniger Oberflächlichkeit. Gibt es einen Ausweg?",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/zwingen-uns-ki-soziale-medien-und-dauerstress-zur-oberflaechlichkeit-was-dagegen-helfen-kann-accg-201776957.html",
+      "image_url": "https://media0.faz.net/image/w1000/ef2335b3392e/w2069h3104x2183y0/202612/90a5b08c-7668-4a0b-b1b5-9b8a6a1efc0d/viele-menschen-sind-auf-der.webp",
+      "image_title": "Viele Menschen sind auf der Suche nach Tiefgang und Entschleunigung."
     },
     {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
@@ -293,11 +287,23 @@
       "image_title": "„Heute kann ich endlich ich selbst sein“: die frühere Tradwife Bernadine Bluntly"
     },
     {
+      "title": "JahresAusblick: Diese zehn Trends werden die Weltwirtschaft 2027 prägen",
+      "teaser": "2026 wurde das Jahr des Irankriegs und des Ölpreisschocks. Und 2027? F.A.Z. Weltwirtschaft wagt zehn Prognosen – über Streit zwischen Washington und Peking, die Wirkung Künstlicher Intelligenz und ein ungeahntes Aufsteigerland.",
+      "url": "https://www.faz.net/premium/weltwirtschaft/weltwissen/weltwirtschaft-2027-zehn-trends-von-ki-chips-bis-lateinamerika-accg-201816549.html",
+      "image_url": "https://media0.faz.net/image/w920/b647edc42a59/w6500h3656x0y339/202612/e1df5720-54dd-4ed3-bb12-a7f61c221f0d/der-stromzugang-entscheidet.webp",
+      "image_title": "Der Stromzugang entscheidet weltweit: In Venezuela stehen Ölpumpen wegen Strommangels still."
+    },
+    {
       "title": "Weiterbildung: 100 KI-Kurse für 25 Berufe – die besten Angebote im Überblick",
       "teaser": "Unternehmen suchen Mitarbeiter immer öfter nach ihren KI-Kompetenzen aus – bieten aber selbst keine Schulung an. Wir stellen 100 aktuelle KI-Kurse für 25 Berufe und Einsatzgebiete vor. Das Beste: Viele davon sind kostenlos.",
       "url": "https://www.faz.net/premium/digitalwirtschaft/ki-akademie/100-ki-kurse-fuer-25-berufe-die-besten-angebote-im-ueberblick-accg-201812064.html",
-      "image_url": "https://media0.faz.net/image/w920/f3dc38157b56/w3909h2199x280y872/202612/ebf4091f-9720-49fa-ac20-166aa2b5e94b/ki-will-gelernt-sein-dabei.webp",
+      "image_url": "https://media0.faz.net/image/w1200/f3dc38157b56/w3909h2199x280y872/202612/ebf4091f-9720-49fa-ac20-166aa2b5e94b/ki-will-gelernt-sein-dabei.webp",
       "image_title": "KI will gelernt sein. Dabei helfen Kurse – und manchmal auch der Tischnachbar."
+    },
+    {
+      "title": "Weiterbildung: 100 KI-Kurse für 25 Berufe – die besten Angebote im Überblick",
+      "teaser": "Unternehmen suchen Mitarbeiter immer öfter nach ihren KI-Kompetenzen aus – bieten aber selbst keine Schulung an. Wir stellen 100 aktuelle KI-Kurse für 25 Berufe und Einsatzgebiete vor. Das Beste: Viele davon sind kostenlos.",
+      "url": "https://www.faz.net/premium/digitalwirtschaft/ki-akademie/100-ki-kurse-fuer-25-berufe-die-besten-angebote-im-ueberblick-accg-201812064.html"
     },
     {
       "title": "Lokale KI für Einsteiger: KI, die auf dem Laptop bleibt",
@@ -312,29 +318,10 @@
       "url": "https://www.faz.net/premium/digitalwirtschaft/ki-akademie/ollama-ki-lokal-auf-dem-laptop-nutzen-ohne-daten-zu-teilen-accg-201810767.html"
     },
     {
-      "title": "Von Dell bis Meta: Die besten KI-Aktien des Jahres",
-      "teaser": "In diesem Jahr hat die Börse noch einmal die Ausrüster favorisiert, die Rechenzentren mit Chips, Speichern, Servern und Netztechnik versorgen. Für 2027 deutet sich aber eine Wachablösung an.",
-      "url": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/die-besten-ki-aktien-2026-wer-profitiert-nach-nvidia-accg-201813405.html",
-      "image_url": "https://media0.faz.net/image/w1200/f17157c4f634/w8192h4608x0y428/202610/4358779c1a-bd9b-11f1-9d3f-466bf7c4ade6/welche-ki-aktien-haben-sich.webp",
-      "image_title": "Welche KI-Aktien haben sich als die besten des Jahres herausgestellt? Ein Blick auf die Kursentwicklung."
-    },
-    {
-      "title": "Von Dell bis Meta: Die besten KI-Aktien des Jahres",
-      "teaser": "In diesem Jahr hat die Börse noch einmal die Ausrüster favorisiert, die Rechenzentren mit Chips, Speichern, Servern und Netztechnik versorgen. Für 2027 deutet sich aber eine Wachablösung an.",
-      "url": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/die-besten-ki-aktien-2026-wer-profitiert-nach-nvidia-accg-201813405.html"
-    },
-    {
-      "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
-      "teaser": "Am vorvorletzten Tag des Jahres lädt jemand anonym einen offenbar KI-generierten mathematischen Beweis im Internet hoch. Seine Bedeutung übersteigt den der Riemannschen Vermutung bei Weitem.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/levent-alpoege-und-das-langlands-programm-war-er-es-wieder-201814850.html",
-      "image_url": "https://media0.faz.net/image/w1200/eb4995dca86e/w400h225x0y21/202612/0d30601f-5e4e-43d3-8ad7-91fdfdce90de/levent-alpoege-hier-im-jahr.webp",
-      "image_title": "Levent Alpöge, hier im Jahr 2024 auf einem der wenigen Bilder, die von ihm im Umlauf sind. Mittlerweile soll der türkischstämmige Amerikaner einen Vollbart tragen."
-    },
-    {
       "title": "Das Depot startet: Die besten Angebote für die Altersvorsorge",
       "teaser": "Altersvorsorgedepot heißt der bessere Nachfolger der Riester-Rente. Von Januar an können Sparer Verträge abschließen. Die F.A.S. hat Preise und Leistungen verglichen.",
       "url": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-startet-das-sind-die-besten-angebote-im-vergleich-accg-201797507.html",
-      "image_url": "https://media0.faz.net/image/w1100/2492ba5a45f5/w3917h2203x0y387/202210/43600.0.1255572120/auf-dem-weg-zur-bank.webp",
+      "image_url": "https://media0.faz.net/image/w1200/2492ba5a45f5/w3917h2203x0y387/202210/43600.0.1255572120/auf-dem-weg-zur-bank.webp",
       "image_title": "Auf dem Weg zur Bank?"
     },
     {
@@ -345,11 +332,18 @@
       "image_title": "Den historischen Hintergrund darf man nach Belieben ergänzen: Die Krippe im Berliner Dom legt den Kulturprotestantismus als Universalismus aus."
     },
     {
-      "title": "FAZ+Bill Gates Warnt: Das turbulente Zeitalter der Künstlichen Intelligenz hat begonnen",
-      "teaser": "Gastbeitrag Wir erleben einen epochalen Umbruch. Der Übergang in die KI-Ära wird zu den unruhigsten Phasen der Menschheitsgeschichte gehören. Bislang bereiten wir uns nicht ausreichend darauf vor. Was uns droht – und was zu tun ist.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/bill-gates-warnt-wir-sind-auf-die-kuenstliche-intelligenz-nicht-vorbereitet-accg-201170877.html",
-      "image_url": "https://media0.faz.net/image/w1100/6f80966a85f9/w4911h2762x0y266/202602/43601.0.1796871408/microsoft-mitgruender-bill.webp",
-      "image_title": "Microsoft-Mitgründer Bill Gates warnt in einem dramatischen Aufsatz vor der Künstlichen Intelligenz."
+      "title": "FAZ+Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
+      "teaser": "Bernard Krone leitet ein Familienunternehmen für Landtechnik und Nutzfahrzeuge. Er wünscht sich einen stärkeren Blick auf mittelständische Unternehmer – und spricht über die Bundespolitik und die Brandmauer.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/unternehmer-krone-zur-afd-und-regierung-ich-halte-eine-brandmauer-fuer-falsch-accg-201633072.html",
+      "image_url": "https://media0.faz.net/image/w1100/971892d1cf85/w5755h3237x0y300/202412/43601.0.748598877/bernard-krone-jahrgang-1977.webp",
+      "image_title": "Bernard Krone, Jahrgang 1977, führt das seit 1906 im Familienbesitz befindliche Unternehmen in vierter Generation und ist seit 2020 Vorsitzender des Aufsichtsrats der Bernard-Krone-Holding. Die Krone-Gruppe aus Spelle zählt zu den größten Trailerherstellern und führenden Erntemaschinenherstellern Europas."
+    },
+    {
+      "title": "FAZ+Fehldiagnose Hashimoto: „Bis zur Hälfte der Menschen, die Schilddrüsenhormone nehmen, brauchen sie nicht“",
+      "teaser": "Viele Ärzte verschreiben vorschnell Schilddrüsenmedikamente, kritisiert der Endokrinologe Martin Fassnacht. Hier erklärt er, welche Menschen wirklich unter Hashimoto leiden – und wie fehldiagnostizierten Patienten geholfen werden könnte.",
+      "url": "https://www.faz.net/aktuell/besser-leben/gesundheit/schilddruesenhormone-warum-jeder-zweite-sie-womoeglich-gar-nicht-braucht-accg-201134687.html",
+      "image_url": "https://media0.faz.net/image/w1100/5ce81f55e796/w2072h1165x2664y1965/202608/43601.0.2466080645/schilddruesenerkrankungen.webp",
+      "image_title": "Schilddrüsenerkrankungen lassen sich mit einem nuklearmedizinischen Untersuchungsverfahren, der Szintigraphie, diagnostizieren."
     },
     {
       "title": "erste neujahrsfeiern: Neuseeland: Happy New Year 2027!",
@@ -393,101 +387,102 @@
       "image_url": "https://media0.faz.net/image/w1100/f6f2920d5b22/w5101h2869x0y266/202612/67b89874-4380-4d34-8565-8d25f692cf3b/ccb3jr98xkqs.webp"
     },
     {
-      "title": "Liveblog Nahost: Zusammenstöße in Libanon – mehrere verletzte Soldaten",
-      "teaser": "Trump: Keine neuen Angriffe auf Iran unmittelbar geplant +++ Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html",
+      "title": "Liveblog Nahost: Libanesische Streitkräfte warnen Demonstranten",
+      "teaser": "Mehrere Verletzte nach Zusammenstößen mit Hizbullah-Sympathisanten in Beirut +++ Israel setzt Trumps „Friedensrat“ Frist zur Entwaffnung der Hamas +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-libanesische-streitkraefte-warnen-demonstranten-faz-200583539.html",
       "image_url": "https://media0.faz.net/image/w1200/620af9c86ca1/w5838h3284x0y304/202701/54eb902d-c4f9-49da-9ae8-7c33f07ffc7b/soldaten-der-libanesischen.webp",
       "image_title": "Soldaten der libanesischen Armee setzen in der Silvesternacht Tränengas gegen Anhänger der Hizbullah ein."
     },
     {
-      "title": "Deutschland Liveblog: Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
-      "teaser": "Verwaltung schaltet sicherheitshalber mehrere Angebote ab +++ Sachsen-Anhalts Ministerpräsident Siegmund bittet in Neujahrsansprache um „faire Chance“+++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-mutmasslicher-cyberangriff-auf-landtag-von-brandenburg-faz-110093143.html",
-      "image_url": "https://media0.faz.net/image/w1100/d0d6b36ddbe7/w6000h3375x0y303/202612/4d0a04ed-7e7a-42ee-bb5a-774479a6635b/das-landtagsgebaeude-in.webp",
-      "image_title": "Das Landtagsgebäude in Potsdam"
+      "title": "Deutschland Liveblog: CDU geht von Cyberangriff auf internes Portal aus",
+      "teaser": "Serviceplattform für CDU-Mitglieder vorübergehend abgeschaltet +++ Deutlich weniger Großspenden für Parteien im vergangenen Jahr +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-internes-cdu-portal-offline-partei-geht-von-angriff-aus-faz-110093143.html",
+      "image_url": "https://media0.faz.net/image/w1100/86751231969e/w5211h2931x740y1056/202612/ace7254f-e322-419d-b4a0-240af4ebd53f/die-cdu-parteizentrale-in.webp",
+      "image_title": "Die CDU-Parteizentrale in Berlin im November"
     },
     {
-      "title": "Westsahara: 30 Jahre UN-Einsatz und keine Lösung",
-      "teaser": "Die letzten Soldaten der UN-Mission Minurso haben sich aus der Westsahara zurückgezogen. Der Konflikt zwischen Marokko und der Polisario-Front bleibt.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/westsahara-neue-kriegsgefahr-nach-ende-der-un-mission-201784246.html",
-      "image_url": "https://media0.faz.net/image/w1100/a9b5e96b7696/w5903h3320x0y356/202611/cbc1f33e-ed14-4feb-b2eb-9830d9d9c346/seit-mehr-als-30-jahren-in-der.webp",
-      "image_title": "Seit mehr als 30 Jahren in der Westsahara: Das Minurso-Hauptquartier in El Aaiún vor dem Rückzug."
+      "title": "Entsetzen in Ungarn: Neun Jahre altes Roma-Mädchen getötet",
+      "teaser": "In Ungarn ist ein Mädchen aus einer Roma-Familie mutmaßlich von einem Nachbarn erschossen worden. Ministerpräsident Magyar reiste an den Tatort und versprach den Roma Schutz.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/roma-maedchen-in-ungarn-erschossen-peter-magyar-reist-zum-tatort-accg-201819418.html",
+      "image_url": "https://media0.faz.net/image/w1100/5c9f4821ad94/w5807h3266x290y830/202612/05ecc556-af87-461a-8da9-b6af35539876/blumen-und-kerzen-vor-dem-haus.webp",
+      "image_title": "Blumen und Kerzen vor dem Haus der Familie des neunjährigen Roma-Mädchens im ungarischen Zalaszentbalazs"
     },
     {
-      "title": "Weimar-Vergleich: Babylon ante portas?",
-      "teaser": "Berlin ist nicht Weimar, aber es gibt durchaus Ähnlichkeiten, meint der Freiburger Historiker Jörn Leonhard. Und warum er die Serie „Babylon Berlin“ für wichtig hält.",
-      "url": "https://www.faz.net/aktuell/politik/inland/weimar-vergleich-babylon-ante-portas-accg-201814665.html",
-      "image_url": "https://media0.faz.net/image/w1100/4df06da3db58/w5183h2915x0y395/201709/431.0.23193796/geschichtskrimi.webp",
-      "image_title": "Geschichtskrimi: Kriminalkommissar Gereon Rath (Volker Bruch) umgeben von Demonstranten während der Unruhen am 1. Mai 1929 in der Serie „Babylon Berlin“"
+      "title": "Liveblog Ukrainekrieg: Kiew und Moskau melden Verstöße gegen Feuerpause",
+      "teaser": "Ukraine spricht von sechs getöteten Zivilisten +++ Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“ +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-kiew-und-moskau-melden-verstoesse-gegen-feuerpause-faz-110683325.html",
+      "image_url": "https://media0.faz.net/image/w1100/625181326b29/w5553h3124x0y578/202612/2b7bcf60-d3ed-4c97-ba6b-73459a3c95d1/ein-mann-legt-am.webp",
+      "image_title": "Ein Mann legt am Silvesterabend Blumen ab am Gedenkort für im Krieg gegen Russland gefallene Soldaten auf dem Kiewer Unabhängigkeitsplatz"
     },
     {
-      "title": "Lange Schlangen: Tankrabatt endet mit „Chaos“ an Tankstellen",
-      "teaser": "Vor dem Ende des Tankrabatts bilden sich an vielen Tankstellen lange Schlangen. Beobachter sprechen von „dünnhäutigen“ Kunden.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html",
-      "image_url": "https://media0.faz.net/image/w1200/c9bc417c16a3/w6144h3456x0y452/202612/f394d467-780c-4e7d-9535-723c0251f081/anstellen-bitte-viele.webp",
-      "image_title": "Anstellen bitte: Viele Autofahrer wollen an der Zapfsäule vor dem Jahreswechsel nochmal vom Tankrabatt profitieren."
+      "title": "Business-Ticker: Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein",
+      "teaser": "BMW und Mercedes rufen in China Hunderttausende Autos zurück +++ China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ alle Neuigkeiten im Unternehmen-Liveblog",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-grossbritannien-fuehrt-generationen-verkaufsverbot-fuer-tabakwaren-ein-faz-200452404.html",
+      "image_url": "https://media0.faz.net/image/w1200/0ac2e9c714a8/w1954h1099x0y112/202007/43600.0.60684063/grossbritannien-hat-am-freitag.webp",
+      "image_title": "Großbritannien hat am Freitag als erstes europäisches Land ein Tabak-Verkaufsverbot für alle am oder nach dem 1. ⁠Januar 2009 Geborenen eingeführt."
     },
     {
-      "title": "Des Rätsels Lösung: Das sind die Gewinner des F.A.S-Jahresquiz",
-      "teaser": "Was wissen Sie von 2026? So hat die F.A.S. im großen Jahresquiz gefragt. Tausende Leser haben mitgemacht. Hier sind die Gewinner.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/f-a-s-jahresquiz-2026-das-raetsel-ist-geloest-das-sind-die-gewinner-accg-201797408.html",
-      "image_url": "https://media0.faz.net/image/w1100/3c9b1aa78fda/w2440h1372x586y707/202612/46ee431d-4401-4cf0-a691-85ff81206bd9/sbmlvd7untmr.webp"
+      "title": "Wichtige Personalien: Diese Namen sollten Sie sich fürs neue Jahr merken",
+      "teaser": "Kann sich Oliver Blume an der Spitze von VW halten? Wie sehr krempelt Manuela Schwesig die SPD um? Diese sieben Persönlichkeiten werden 2027 wichtig.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/von-oliver-blume-bis-manuela-schwesig-diese-sieben-persoenlichkeiten-werden-2027-wichtig-accg-201809604.html",
+      "image_url": "https://media0.faz.net/image/w1100/5ccf4253b0f4/w6144h3456x0y527/202612/f4fcc106-40cf-47bc-b9e5-46377013f170/steht-vor-einem-weiteren.webp",
+      "image_title": "Steht vor einem weiteren schwierigen Jahr: VW-Chef Oliver Blume"
     },
     {
-      "title": "Autoverbote und Sanktionen: Eine fast unvermeidliche Kollision mit China",
-      "teaser": "Die EU und die USA überziehen China mit Sanktionen. Washington legt nun mit einem Verbot von chinesischen Autos auf dem US-Markt nach. Peking hält dagegen. Unternehmen bleibt die Wahl zwischen Pest und Cholera.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
-      "image_url": "https://media0.faz.net/image/w1100/b0eb8c262f20/w3968h2232x1064y1391/202611/3d809814-19a6-47f0-b57c-d647e524dec7/chinas-staatschef-xi-jinping.webp",
-      "image_title": "Chinas Staatschef Xi Jinping mit seiner Frau Peng Liyuan bei einem Treffen mit US-Präsident Donald Trump und der First Lady Melania."
+      "title": "Tierschutz: 40 Jahre bis zum Ende der Käfighaltung",
+      "teaser": "Die EU-Kommission will den Tierschutz in Geflügelbetrieben verbessern. Neue Standards sollen auch für Importe gelten. Aber der Weg ist lang, und es bleiben Lücken.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-plant-kaefigverbot-fuer-legehennen-40-jahre-bis-zum-ziel-accg-201801482.html",
+      "image_url": "https://media0.faz.net/image/w1100/92f3df266fe1/w6000h3375x0y625/202612/d35b7fe4-1d83-40dc-89e1-dbb4cb7d0bfb/legehennen-hocken-im-modernen.webp",
+      "image_title": "Legehennen hocken im modernen mobilen Hühnerstall des Biohofs Theiß in Grünberg-Lumda. Tagsüber können sie jederzeit nach draußen auf die Wiesenfläche laufen."
     },
     {
-      "title": "Immobilien vor Gericht: Wiederholtes Feuerwerk auf dem Balkon kann zur Kündigung führen",
-      "teaser": "Wer vom Balkon der Mietwohnung aus Feuerwerk zündet, droht den Hausfrieden zu stören. Ein Mieter böllerte trotz vorheriger Abmahnung erneut – und bekam eine fristlose Kündigung.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wiederholtes-feuerwerk-auf-dem-balkon-kann-zur-kuendigung-fuehren-accg-201811145.html",
-      "image_url": "https://media0.faz.net/image/w1100/f3e59b6f785e/w3000h1687x0y760/202601/43601.0.1623910524/boellern-auf-dem-balkon-als.webp",
-      "image_title": "Böllern auf dem Balkon: Als Mieter muss man Rücksicht auf die Nachbarn nehmen."
+      "title": "FAZ+Hohe preise: „Mit diesen Lohnkosten kommt niemand gegen die spanische Tomate an“",
+      "teaser": "Viele Menschen empören sich über höhere Lebensmittelpreise. Zwei Professoren diskutieren, wer sich hier die Taschen füllt – und ob die Macht der Supermärkte zu groß ist.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wer-ist-schuld-an-den-hohen-preisen-fuer-lebensmittel-accg-201795875.html",
+      "image_url": "https://media0.faz.net/image/w1100/90dff4510358/w6145h3457x0y545/202612/1ec61e53-fa98-498c-9e86-ee3b2f489e52/ein-supermarktmitarbeiter.webp",
+      "image_title": "Ein Supermarktmitarbeiter sortiert Waren in einem Kühlregal."
+    },
+    {
+      "title": "Neujahrsvorsätze: Nehmen Sie sich was vor!",
+      "teaser": "Das neue Jahr ist für viele der Startschuss, endlich abzunehmen oder zum Sport zu gehen. Eine neue Studie zeigt, solche guten Vorsätze funktionieren besser, als man erwartet.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/neujahrsvorsaetze-neue-studie-zeigt-wie-gut-sie-wirklich-funktionieren-accg-201812230.html",
+      "image_url": "https://media0.faz.net/image/w920/cb3c8e46d9da/w4724h2024x0y467/202612/be03e2b2-44e6-468e-ae7f-3a4fa5f2dcfb/gluecksschweinchen-statt.webp",
+      "image_title": "Glücksschweinchen statt innerer Schweinehund? Ein neuer Start ins Jahr kann funktionieren."
+    },
+    {
+      "title": "Start von 2027: Was kommt, ist ungewiss. Gut so!",
+      "teaser": "Ungewissheit gilt als etwas Bedrohliches. Doch warum eigentlich? Ist eine Wendung zum Besseren nicht genauso gut möglich? Ein bisschen Neugier und Hoffnung zum Jahresanfang.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-2027-kommt-ist-ungewiss-gut-so-accg-201753371.html",
+      "image_url": "https://media0.faz.net/image/w1100/5e806f5580d0/w6144h3456x0y423/202612/ee259e1d-3b8b-437c-a89c-ba806687a44d/die-sonne-geht-am-ende-des.webp",
+      "image_title": "Die Sonne geht am Ende des Jahres 2026 bei Bad Honnef über dem Rhein auf."
     },
     {
       "title": "Kuba-Experte: „Castros Enkel scheint für die Amerikaner der einfachste Zugang zu sein“",
       "teaser": "Wer hat Einfluss in Kuba? Und warum spricht Washington offenbar mit einem Enkel Castros? Ein Interview mit Johannes Hügel von der Konrad Adenauer Stiftung.",
       "url": "https://www.faz.net/aktuell/politik/ausland/wer-hat-einfluss-in-kuba-warum-die-usa-offenbar-mit-castros-enkel-sprechen-accg-201817307.html",
-      "image_url": "https://media0.faz.net/image/w920/c5db63187392/w2526h1082x0y344/202612/0a6bcb4d-d678-431c-882f-79b44e3c0c1e/kubas-frueherer-praesident-ra.webp",
+      "image_url": "https://media0.faz.net/image/w1100/673510c5a8b9/w2526h1421x0y146/202612/0a6bcb4d-d678-431c-882f-79b44e3c0c1e/kubas-frueherer-praesident-ra.webp",
       "image_title": "Kubas früherer Präsident Raúl Castro (Mitte) und sein Enkel Raúl Guillermo Rodríguez Castro (rechts) im Mai in Havanna"
     },
     {
-      "title": "Vorfreude auf 2027: Mit dem Jahreswechsel kehrt das Licht zurück",
-      "teaser": "Von einem Online-Magazin für Filme, deutschem Sekt, mehr weiblicher Solidarität und zahlreichen neuen Planeten: F.A.Z.-Autoren erzählen, worauf sie sich 2027 freuen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-wir-2026-positiv-fanden-accg-201779121.html",
-      "image_url": "https://media0.faz.net/image/w1100/8dde95684555/w8215h4621x0y0/202401/43601.0.9958026/so-kann-das-neue-jahr-kommen.webp",
-      "image_title": "So kann das neue Jahr kommen: Blick von der Deutschherrnbrücke im Frankfurter Ostend"
+      "title": "Frühbucher im Vorteil?: Wann sich der Onlinekauf von Skipässen wirklich lohnt",
+      "teaser": "Manche Skigebiete belohnen Frühbucher. In der Schweiz spart man am meisten. Aber auch in Deutschland und Österreich gibt es Chancen.",
+      "url": "https://www.faz.net/aktuell/finanzen/skipass-im-vorverkauf-wann-sich-der-online-kauf-in-der-schweiz-wirklich-lohnt-accg-201811041.html",
+      "image_url": "https://media0.faz.net/image/w920/146694b096d9/w4500h1928x0y781/202505/43601.0.1005595869/der-skipass-fuer-das.webp",
+      "image_title": "Der Skipass für das „Matterhorn Ski Paradise“ kann 104 Franken am Tag kosten."
     },
     {
-      "title": "FAZ+Anlagejahr 2026: Was in diesem Jahr aus 100.000 Euro wurde",
-      "teaser": "Ein globaler Streifzug durch die rentabelsten Anlagen im vergangenen Jahr – und die großen Verlierer.",
-      "url": "https://www.faz.net/aktuell/finanzen/anlagejahr-2026-was-aus-100-000-euro-wurde-und-wer-verlor-accg-201814664.html",
-      "image_url": "https://media0.faz.net/image/w1100/8c6786fa06fe/w4267h2400x856y145/202404/43601.0.253946751/wer-in-diesem-jahr-den-blick.webp",
-      "image_title": "Wer in diesem Jahr den Blick über den Tellerrand beim Aktienkauf gewagt hat, kann sich freuen."
+      "title": "FAZ+Geldanlage: So wird das Börsenjahr",
+      "teaser": "Welche Aktien kaufen und welche meiden? Was ist mit Gold, Anleihen und der Künstlichen Intelligenz? Sechs Experten verraten ihre Anlagetipps für das neue Jahr.",
+      "url": "https://www.faz.net/aktuell/finanzen/boersenjahr-2027-was-experten-bei-ki-gold-und-anleihen-empfehlen-accg-201810070.html",
+      "image_url": "https://media0.faz.net/image/w1100/ccf45eb9a92e/w5990h3369x0y854/202611/aa3b3ef3-0f87-4971-a48d-97384e7f6c49/ein-haendler-sitzt-im.webp",
+      "image_title": "Ein Händler sitzt im Handelssaal der Deutschen Börse Frankfurt an seinem Arbeitsplatz."
     },
     {
       "title": "Geldpolitik: Der Euro steht vor seinem schwierigsten Test",
       "teaser": "Die Europäische Zentralbank bekommt 2027 eine neue Führung. Sie trifft auf eine hohe Inflation. Doch das wird nicht mal ihr größtes Problem.",
       "url": "https://www.faz.net/aktuell/finanzen/ezb-vor-schwerem-jahr-fuehrungswechsel-inflation-und-frankreichs-schulden-201812419.html",
-      "image_url": "https://media0.faz.net/image/w920/9bb24a14f557/w5921h2537x0y156/12e6d46a-3899-4a5e-9a6c-b94846036f04-201641114_Innenstadt_Nebel_041.jpg/die-euro-skulptur-in-frankfurt.webp",
+      "image_url": "https://media0.faz.net/image/w1100/2afabb5bd9e3/w5921h3331x0y205/12e6d46a-3899-4a5e-9a6c-b94846036f04-201641114_Innenstadt_Nebel_041.jpg/die-euro-skulptur-in-frankfurt.webp",
       "image_title": "Die Euro-Skulptur in Frankfurt am Main"
-    },
-    {
-      "title": "Kurz vor dem Start: Viele Deutsche wissen nur wenig über das Altersvorsorgedepot",
-      "teaser": "Von Januar an gibt es in Deutschland das Altersvorsorgedepot. Viele Bürger haben schon davon gehört. Nur wenige wissen aber, was genau damit gemeint ist.",
-      "url": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-viele-deutsche-wissen-nicht-worum-es-dabei-geht-accg-201817872.html",
-      "image_url": "https://media0.faz.net/image/w1100/f930955cbadb/w7642h4299x0y17/202610/43601.0.2631431549/ein-anbieter-wirbt-auf-einer.webp",
-      "image_title": "Ein Anbieter wirbt auf einer Litfaßsäule in Frankfurt für sein Angebot zur Altersvorsorge."
-    },
-    {
-      "title": "Unter 50.000: KI-Sorgen und Fed-Protokoll belasten Dow Jones",
-      "teaser": "An der ⁠Wall Street hat der Dow Jones am Mittwoch nachgegeben. ‌Der US-Standardwerteindex verliert ein Prozent auf 49.962 Punkte. Für Unsicherheit sorgt auch ein Bericht, wonach SpaceX-Ingenieure heimlich KI-Modelle von ⁠Anthropic genutzt hätten.",
-      "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/aktien-indizes/dow-jones-unter-druck-ki-sorgen-und-fed-protokoll-belasten-wall-street-201816928.html",
-      "image_url": "https://media0.faz.net/image/w1100/1d65be0ad6ce/w6000h3375x0y313/202612/907888b3-ce8d-4e07-96c3-45e3986784b9/haendler-an-der-new-york-stock.webp",
-      "image_title": "Händler an der New York Stock Exchange (Archivfoto)"
     },
     {
       "title": "FAZ+U.S. tech mogul: How Elon Musk Became a One-Man Superpower in the Ukraine War",
@@ -511,32 +506,32 @@
       "image_title": "Dominic McLaughlin is the new Harry Potter."
     },
     {
-      "title": "Brief aus dem Krieg: Ich wünschte, ich würde mich verlieben",
-      "teaser": "Fast ein Jahr lang erzählte unsere iranische Autorin unter Pseudonym jede Woche von ihrem Leben mit und aus dem Irankrieg. Nun erscheint ihr Brief zum vorerst letzten Mal.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/iranische-autorin-schreibt-letzten-brief-aus-dem-krieg-201811928.html",
-      "image_url": "https://media0.faz.net/image/w1200/a6aa4ff3e602/w6000h3375x0y313/202611/6ce83879-b4b0-4ae8-8855-0959a0219e04/sonnenuntergang-und-smog-ueber.webp",
-      "image_title": "Sonnenuntergang und Smog über Teheran"
+      "title": "Nachruf auf Bora Ćosić: 94 Jahre und 800 Meter",
+      "teaser": "Bora Ćosić, Autor des furiosen Romans „Die Rolle meiner Familie in der Weltrevolution“, war einer der vielseitigsten Schriftsteller seiner Zeit. Nun ist er in Zagreb gestorben.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/jugoslawischer-weltautor-bora-osi-gestorben-accg-201819030.html",
+      "image_url": "https://media0.faz.net/image/w1200/7d9f286d409f/w1705h959x336y596/200607/431.0.68797175/bora-osi-1932-bis-2026.webp",
+      "image_title": "Bora Ćosić (1932 bis 2026)"
     },
     {
-      "title": "Was kommt 2027: Volle Fahrt voraus?",
-      "teaser": "Die Reform der Fahrschulausbildung soll den Führerschein günstiger und zugänglicher machen. Gründe, das Thema hinauszuzögern, gibt es trotzdem. Ausblick einer Führerscheinlosen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/volle-fahrt-voraus-ein-ausblick-auf-die-fuehrerscheinreform-accg-201774005.html",
-      "image_url": "https://media0.faz.net/image/w1100/529750b5d110/w4056h2281x0y156/202611/0a7199f5-18c4-415d-b195-a3034d58b42f/blick-in-die-zukunft-trauen.webp",
-      "image_title": "Blick in die Zukunft: Trauen sich bald mehr Menschen an den Führerschein heran?"
+      "title": "Ki in Serien: Neurotische Mädchen, vom Teufel besessen",
+      "teaser": "Die Netflix-Serie „The Body“ über ein Tanzteam einer katholischen Highschool entstand mithilfe von KI. Ihr Erfolg ist aber echten Kreativen zu verdanken. Warum es sich dennoch lohnt, sich in Mustererkennung zu schulen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/erfolgreiche-netflix-serie-the-body-mit-ki-erstellt-accg-201798634.html",
+      "image_url": "https://media0.faz.net/image/w1100/844a49151530/w3600h2025x0y77/202612/cc4fce00-2cbd-4166-84df-107c393d3c1b/ganz-bestimmt-beste.webp",
+      "image_title": "Ganz bestimmt beste Freundinnen: Kristina Bogic als Anya und Sara Boustany als Elise in „The Body“."
     },
     {
-      "title": "Deutsches Design Museum: Ihr naht euch wieder, schwankende Gestalter",
-      "teaser": "Erst ein paar aufsehenerregende Ausstellungen, jetzt das Ende: Das Deutsche Design Museum in Berlin gibt auf. Das ist ein Verlust für die Hauptstadt – und die deutsche Designkultur.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/das-deutsche-design-museum-in-berlin-gibt-auf-accg-201813947.html",
-      "image_url": "https://media0.faz.net/image/w1100/00c706cb8835/w4284h2410x0y2680/202612/242dfb23-d353-4eb1-b3fd-1158f375f85a/so-sah-vor-hundert-jahren.webp",
-      "image_title": "So sah vor hundert Jahren Zukunft aus: Ruhefauteuil B 25 von Marcel Breuer im Deutschen Design Museum."
+      "title": "Was kommt 2027?: Man kann es auch übertreiben mit den Jubiläen",
+      "teaser": "Hundert Jahre Gabriel García Márquez, 60 Jahre „Hundert Jahre Einsamkeit“. Und andere Gründe, diesen Kolumbianer zu feiern.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/die-jubilaeen-der-familie-garcia-marquez-accg-201784432.html",
+      "image_url": "https://media0.faz.net/image/w1100/e9f7a5e124d1/w2984h1678x0y256/200702/431.0.67100012/gabriel-garc-a-marquez-mit.webp",
+      "image_title": "Gabriel García Marquez mit einer Kopie seines Buchs auf dem Kopf"
     },
     {
-      "title": "Was kommt 2027: Selbst die KI-Apokalypse langweilt inzwischen",
-      "teaser": "Gastbeitrag Die Luft ist raus bei KI: Jede Woche ein neues Modell, eine neue Milliarde und jedes Szenario hat man irgendwo schon mal gehört. Wie langweilig! Dabei haben die Umstände mehr Wunder, Schönheit und Horror verdient.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/wiederholung-und-langeweile-die-luft-ist-raus-bei-ki-accg-201777237.html",
-      "image_url": "https://media0.faz.net/image/w1100/32e33de4a2ee/w5823h3275x0y303/202612/2dd35099-4804-4fac-83b1-a506bd412d18/selbst-das-ende-ist-nicht-das.webp",
-      "image_title": "Selbst das Ende ist nicht das Ende: Hinterm Horizont geht’s weiter"
+      "title": "Brief aus Istanbul: Mustafas Geschichte",
+      "teaser": "Können die Menschen in der Türkei 2027 auf Gutes hoffen? Das Regime Erdoǧans ist zuletzt noch strenger geworden. Das Beispiel des Journalisten Mustafa Balcı zeigt es. Er trug mit Recherchen zur Aufklärung des Fondsskandals bei. Und ging in Haft.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-istanbul/brief-aus-istanbul-der-mut-des-journalisten-mustafa-balc-accg-201815544.html",
+      "image_url": "https://media0.faz.net/image/w1100/760a7e4c8b87/w787h443x0y28/202612/0b231fc8-cf02-405f-acec-037f08cf1278/seine-persoenliche-freiheit.webp",
+      "image_title": "Seine persönliche Freiheit hat er nach 49 Tagen in Gewahrsam wieder, doch sein Arbeitsplatz ist nicht mehr frei: Der Journalist Mustafa Balcı hatte mit seinen Recherchen zur Aufklärung des Fondsskandals beigetragen."
     },
     {
       "title": "Unworte 2026: Zeitnahe Pitches, mega Learnings",
@@ -560,60 +555,67 @@
       "image_title": "Wieder mehr Stunden arbeiten – das zu erreichen, kann von gut platzierten Argumenten abhängen"
     },
     {
-      "title": "Transferticker: Supertalent JJ Gabriel wechselt von England nach Spanien",
-      "teaser": "16-Jähriger schließt sich Real Madrid an +++ Nationalspielerin Lea Schüller kehrt in Bundesliga zurück +++ Trainer Daniel Farke verlängert in Leeds +++ Vertrag für Arsenal-Talent zum Geburtstag +++ alle Infos im Transferticker.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-jj-gabriel-wechselt-zu-real-madrid-faz-18134600.html",
-      "image_url": "https://media0.faz.net/image/w1200/8056e366ab1a/w4060h2284x0y248/202612/881ff11c-76e7-4ed7-a210-27633a5ca288/spielt-bald-bei-real-madrid-jj.webp",
-      "image_title": "Spielt bald bei Real Madrid: JJ Gabriel verlässt Manchester United"
+      "title": "Vierschanzentournee: Sie hat den (Hand-)Dreh raus",
+      "teaser": "Als große Außenseiterin springt Anna-Fay Scharfenberg bei der zweiten Station der Vierschanzentournee aufs Podium. Entscheidend dafür ist eine simple Frage an ihren Trainer.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-springt-bei-vierschanzentournee-aufs-podium-accg-201819453.html",
+      "image_url": "https://media0.faz.net/image/w1200/52fde1c303aa/w2969h1670x198y213/202701/6cf00efd-ea5b-4293-bad6-daabd8f1d682/darf-ich-die-haende-im-flug.webp",
+      "image_title": "„Darf ich die Hände im Flug drehen?“: Seitdem Anna-Fay Scharfenberg ihrem Trainer diese Frage gestellt hat, läuft es für sie bei der Vierschanzentournee."
     },
     {
-      "title": "Eklat nach WM-Finale: Paredes schlägt zu und wird dennoch Fußballer des Jahres",
-      "teaser": "Weltweite Berühmtheit erlangt der Argentinier Leandro Paredes, als er nach dem WM-Finale auf spanische Gegner einschlägt und dann lange gesperrt wird. Dennoch wird er in Südamerika nun ausgezeichnet.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/leandro-paredes-fussballer-des-jahres-nach-eklat-im-wm-finale-2026-accg-201817986.html",
-      "image_url": "https://media0.faz.net/image/w1100/5780e11ff83f/w2258h1270x1071y324/202607/43601.0.2352586249/nach-dem-wm-finale-schlaegt.webp",
-      "image_title": "Nach dem WM-Finale schlägt der Argentinien Leandro Paredes (Nummer 5) Gavi aus Spanien."
+      "title": "Eintracht Frankfurt: Mehr Freiburg wagen",
+      "teaser": "Zum Jahresstart 2027 liegen die Frankfurter in der Bundesliga auf Platz acht: Warum es für die Eintracht nur ein Katzensprung sein könnte, in dieser Saison einen europäischen Wettbewerb zu erreichen.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-als-spitzenteam-mehr-sc-freiburg-wagen-accg-201808694.html",
+      "image_url": "https://media0.faz.net/image/w1100/c999837804c8/w1485h835x325y173/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
+      "image_title": "Stabilitätsfaktor: Trainer Adi Hütter gelingt es mehr und mehr, das Potential seines Teams zu wecken."
     },
     {
-      "title": "Ausblick auf 2027: Die Eintracht spielt wieder im Europapokal",
-      "teaser": "Nur in welchem Wettbewerb? Das Bleigießen ergibt verschiedene Prognosen. Der neue Sportvorstand hebt derweil die Spielerschätze. Und Hoffenheim gewinnt im Waldstadion die Europa League.",
-      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/silvester-bleigiessen-bei-eintracht-frankfurt-zurueck-nach-europa-accg-201775571.html",
-      "image_url": "https://media0.faz.net/image/w1100/1fc2270b2cd0/w6203h3489x1361y381/202210/43600.0.1202241466/2022-gewinnt-die-eintracht-die.webp",
-      "image_title": "2022 gewinnt die Eintracht die Europa League. Spielt sie in der kommenden Saison wieder im Europapokal?"
+      "title": "FC Bayern München: Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
+      "teaser": "Wie geht es weiter mit Nationalspieler Jamal Musiala? Das schwierige Thema wird den FC Bayern auch 2027 begleiten. Ehrenpräsident Uli Hoeneß äußert sich nun noch einmal zum „Dilemma“ für den Verein.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-ueber-fall-jamal-musiala-beim-fc-bayern-muenchen-accg-201818836.html",
+      "image_url": "https://media0.faz.net/image/w1100/b0443f0d5745/w5802h3264x258y885/202701/f2b81743-731c-4c88-8a4e-26f7f8ec2c2f/wir-werden-jamal-mit-aller.webp",
+      "image_title": "„Wir werden Jamal mit aller Kraft unterstützen, aber wir müssen auch die Situation des Vereins betrachten“: Uli Hoeneß"
     },
     {
-      "title": "FAZ+Remco Evenepoel: „Ich bin ein geborener Gewinner und werde mich auch so verhalten“",
-      "teaser": "Radstar Remco Evenepoel spricht im Interview über seine prägenden Anfänge im Fußball, sein schwieriges Verhältnis zu seinen Landsleuten und das Pech, sich mit Tadej Pogačar messen zu müssen.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/radsport-star-remco-evenepoel-im-interview-ueber-sich-und-tadej-pogaar-accg-201796803.html",
-      "image_url": "https://media0.faz.net/image/w1100/8ec07f1fab19/w5416h3047x0y564/hotfolder/picture-alliance/81fb9f1d-ed12-409e-9c6e-361db1ae34d4-609467357.jpg/fuehlt-sich-in-belgien-nicht.webp",
-      "image_title": "Fühlt sich in Belgien nicht genug wertgeschätzt: Remco Evenepoel"
+      "title": "Von NBA bis Formel 1: Das ist neu im Sportjahr 2027 - nicht nur beim DFB",
+      "teaser": "Ein emotionaler Ausrüsterwechsel, erstmals eine WM der Fußballerinnen in Südamerika, eine Premiere bei den Leichtathletik-Weltmeisterschaften und vieles mehr. Das gibt es Neues im Sportjahr 2027.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-jahr-2027-das-ist-neu-im-fussball-in-der-formel-1-und-im-handball-accg-201815214.html",
+      "image_url": "https://media0.faz.net/image/w1100/5ca85a7e99a7/w5258h2958x163y601/202612/ece6d956-2d3d-438f-b969-a19cba8d570b/im-neuen-jahr-muss-sich.webp",
+      "image_title": "Im neuen Jahr muss sich Jürgen Klopp eine neue Kappe suchen."
     },
     {
-      "title": "Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter",
-      "teaser": "Binnen Minuten kommt es auf einer Autobahn in Niedersachsen inmitten heftiger Hagelschauer zu mehreren Unfällen. Die Polizei spricht von einer chaotischen Lage.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hagelschauer-auf-a31-mindestens-ein-toter-und-sieben-unfallstellen-in-niedersachsen-accg-201818035.html",
-      "image_url": "https://media0.faz.net/image/w1200/4d78cc0c7d45/w6000h3375x0y168/202611/a9b08743-efb0-4eb1-964c-1baa87e3e34e/einsatzkraefte-von-feuerwehr.webp",
-      "image_title": "Einsatzkräfte von Feuerwehr und Polizei auf der Autobahn (Symbolbild)"
+      "title": "Faszination Eisbaden: Der wirkliche Kick kommt nach dem Abtrocknen",
+      "teaser": "Unsere Autorin war ihr Leben lang eine Frostbeule. Bis sie das Baden im winterlichen See für sich entdeckt hat.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/eisbaden-wie-sich-eine-frostbeule-ans-kalte-wasser-gewoehnt-hat-accg-201704629.html",
+      "image_url": "https://media0.faz.net/image/w1200/bb6920c0ab7d/w3087h1736x0y731/202608/43601.0.2474227310/drei-minuten-im-wintersee.webp",
+      "image_title": "Drei Minuten im Wintersee machen so high wie drei Stunden Tanzen: Stefanie von Wietersheim an einem zugefrorenen Berliner See Anfang des Jahres"
     },
     {
-      "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 31 Tote",
-      "teaser": "Die Region Kaschmir kämpft mit einem heftigen Wintereinbruch. Ein Dorf wurde offenbar komplett unter Schneemassen begraben. Etwa 25 Menschen könnten noch verschüttet sein.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
-      "image_url": "https://media0.faz.net/image/w1100/4afe5390473c/w960h540x0y0/202612/54a8fd68-da88-44c6-a84e-d6463ba41ff7/indische-einsatzkraefte-suchen.webp",
-      "image_title": "Indische Einsatzkräfte suchen mit langen Stäben nach Lawinenverschütteten."
+      "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Die Berliner Polizei verkündigt mehr als 400 Festnahmen. Zwei Menschen sterben.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
+      "image_url": "https://media0.faz.net/image/w1100/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
+      "image_title": "Feuerwerk zündet bei der Veranstaltung „Yeah27“ am Brandenburger Tor."
     },
     {
-      "title": "Niedersachsen: Mehrere Kubikmeter Pyrotechnik bei 24-Jährigem beschlagnahmt",
-      "teaser": "In einer Gartenhütte in Stade lagerte der junge Mann mehr als ein Dutzend Kugelbomben, hochexplosive Dum-Dum-Böller und weitere Pyrotechnik. Die Beamten schätzen die Nettoexplosivmasse auf 50 Kilogramm.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegale-pyrotechnik-in-stade-polizei-beschlagnahmt-50-kilogramm-sprengstoff-accg-201817869.html",
-      "image_url": "https://media0.faz.net/image/w1100/13d33b66e1d8/w5033h2831x0y37/202612/cf243af2-4f84-4b7c-8032-329d9d308b6c/ein-ermittler-zeigt.webp",
-      "image_title": "Ein Ermittler zeigt Pressevertreter eine Kugelbombe (Symbolbild)."
+      "title": "Unwetter in Kalifornien: So viel Regen wie seit 81 Jahren nicht",
+      "teaser": "Kalifornien erlebt historisches Nass. In Berkeley regnet es seit 50 Stunden ohne Unterlass. Die Fluten und vor allem Schneemassen könnten langfristig aber sogar gut für den Bundesstaat sein.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-in-kalifornien-so-viel-regen-wie-seit-mehr-als-80-jahren-nicht-accg-201819024.html",
+      "image_url": "https://media0.faz.net/image/w1100/78d743f84e4b/w3419h1923x91y0/202612/b45d1228-0c46-4028-be32-607d4bdf3950/ueberflutet-ein-paar-faehrt.webp",
+      "image_title": "Überflutet: Ein Paar fährt auf einem gesperrten Abschnitt der Sanford Road in der Nähe der Laguna de Santa Rosa durch tiefes Hochwasser."
     },
     {
-      "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",
-      "teaser": "Lukas Irmler und Antonia Rüede-Passul begehen Slacklines in schwindelerregender Höhe. Wie sie ihre Angst überwinden. Und was sie tun, wenn etwas schiefläuft – und eine Helikopterrettung unmöglich ist.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
-      "image_url": "https://media0.faz.net/image/w1100/296da925330b/w4160h2340x0y1968/202610/a68345ed-8cdb-474e-aadb-3caafaf4da97/ueber-den-abgrund-lukas-irmler.webp",
-      "image_title": "Über den Abgrund: Lukas Irmler auf der Highline an den Angel Falls in Venezuela"
+      "title": "Brief an Innenminister: 1,5 Millionen Menschen unterzeichnen Aufruf zu Böllerverbot",
+      "teaser": "Am 6. Januar soll der offene Brief an das Bundesinnenministerium übergeben werden. Die Deutsche Umwelthilfe, die die Aktion koordiniert, verweist auf extreme Feinstaubwerte, die in der Silvesternacht gemessen wurden.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/1-5-millionen-fordern-boellerverbot-brief-geht-ans-bundesinnenministerium-accg-201819160.html",
+      "image_url": "https://media0.faz.net/image/w1100/52af9bfc8ffa/w5500h3094x0y95/202612/467f36f1-430a-4e33-a9c9-7f33d242103a/sorgt-auch-fuer-extreme.webp",
+      "image_title": "Sorgt auch für extreme Feinstaubwerte: Feuerwerk."
+    },
+    {
+      "title": "OE10 Octobre Éditions: Diesen Sneaker trägt der Mann an meiner Seite",
+      "teaser": "Ein Sneaker, der sich von der Menge abhebt und dabei nicht zu gewollt aussieht: Die OE10 Octobre Éditions sind etwas für Kenner, die Wert auf bequeme und gut kombinierbare Schuhe legen. So wie mein Freund.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/oe10-octobre-editions-der-sneaker-allrounder-fuer-wahre-kenner-accg-201763081.html",
+      "image_url": "https://media0.faz.net/image/w1100/f4037fcd5b95/w4281h2408x0y1021/202611/d2d1c828-792e-4bc4-923a-763672057872/die-oe10-octobre-ditions.webp",
+      "image_title": "Die OE10 Octobre Éditions: Bequem und selten auf der Straße gesehen."
     },
     {
       "title": "Diane von Fürstenberg: Das Wickelkleid hält sie jung",
@@ -623,59 +625,58 @@
       "image_title": "Über den Dächern von Manhattan: Diane von Fürstenberg 2009 zu Hause"
     },
     {
-      "title": "Chronik: Das waren die F.A.Z.-Titelbilder des Jahres 2026",
-      "teaser": "Proteste, Wahlen und Kriegsfolgen. Wir blicken auf ein bewegendes Jahr 2026 mit einer Auswahl der Titelbilder der Frankfurter Allgemeinen Zeitung.",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/f-a-z-titelbilder-2026-das-jahr-von-trump-merz-und-der-afd-accg-201783789.html",
-      "image_url": "https://media0.faz.net/image/w1100/37119c12164e/w3895h2191x0y175/202602/43601.0.1765609230/verbotener-protest-von-den.webp",
-      "image_title": "Verbotener Protest: Von den Olympischen Winterspielen wurde Wladyslaw Heraskewytsch ausgeschlossen, auf die Titelseite vom 13. Februar hat er es geschafft."
+      "title": "Rhein-Main-Liveblog: Betrunkener zündelt in Notaufnahme und verletzt Pflegekraft",
+      "teaser": "Bestellung unvollständig: Mann schießt Essenslieferanten mit Pfefferpistole ins Gesicht +++ Dutzende Brände in der Silvesternacht in ganz Hessen +++ Leichtes Hochwasser an Neujahr erwartet +++ Liveblog zu Rhein-Main und Hessen",
+      "url": "https://www.faz.net/aktuell/rhein-main/betrunkener-schlaegt-im-weilburger-krankenhaus-eine-pflegekraft-zu-boden-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "image_url": "https://media0.faz.net/image/w1200/e7ee3a3af4f9/w5417h3047x0y282/202610/18b47595-5985-4ec6-8b36-7495991fa425/wegweiser-in-richtung.webp",
+      "image_title": "Wegweiser in Richtung Notaufnahme: Immer häufiger kommt es vor, dass dort Ärzte und Pflegekräfte angegriffen werden."
     },
     {
-      "title": "Rhein-Main-Liveblog: Dutzende Brände in der Silvesternacht",
-      "teaser": "Böller und Raketen trotz Feuerwerkverbots am Main +++ Leichtes Hochwasser an Neujahr erwartet +++ Gen-Z-Proteste in Frankfurt bleiben friedlich +++ Ermittlungen nach Dachstuhlbrand in Lampertheim +++ Liveblog zu Rhein-Main und Hessen",
-      "url": "https://www.faz.net/aktuell/rhein-main/feuerwehren-in-der-silvesternacht-ueber-50-einsaetze-allein-in-offenbach-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "image_url": "https://media0.faz.net/image/w1200/55e1f534c6fa/w6144h3456x0y320/202701/10c9fad8-1b41-433d-89e0-ed17fff46867/einsatzkraefte-der-feuerwehr.webp",
-      "image_title": "Einsatzkräfte der Feuerwehr löschen einen Wohnungsbrand im Stadtteil Sachsenhausen in Frankfurt."
+      "title": "Jahreswechsel in Hessen: Polizei kontrolliert an Silvester in Frankfurt 2200 Personen",
+      "teaser": "Die Silvesternacht ist ruhiger als in den Vorjahren verlaufen. Dafür waren allein in Frankfurt 1500 Polizisten im Dienst. Vielerorts löste Feuerwerk Brände aus, mehrmals flogen Böller gegen Sicherheitskräfte.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/silvester-in-frankfurt-und-hessen-1500-polizisten-ueber-2000-kontrollen-dutzende-braende-accg-201818352.html",
+      "image_url": "https://media0.faz.net/image/w1100/6cb33789c90c/w7222h4062x2y0/b9866455-3ec9-4a49-b623-6fadc6321ff0-_1VL8614.jpg/die-stadt-feiert-blick-von-der.webp",
+      "image_title": "Die Stadt feiert: Blick von der Alten Brücke auf das Feuerwerk vor der Frankfurter Skyline"
     },
     {
-      "title": "Anerkennung für Helfer: Rabatt auf Konzertkarten und Brötchen für Ehrenamtler",
-      "teaser": "Hessen will sozialem Engagement mehr Anerkennung entgegenbringen. Deshalb gibt es die Ehrenamtskarte künftig auch digital. Das könnte attraktive Angebote bekannter machen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-will-engagement-mit-ehrenamtskarte-besser-belohnen-accg-201812490.html",
-      "image_url": "https://media0.faz.net/image/w1100/d8d586510b1f/w2869h1614x3384y2786/202412/43601.0.734022004/selbst-der-fussball-lebt-noch.webp",
-      "image_title": "Selbst der Fußball lebt noch vom Ehrenamt: Die Bundesliga würdigt Engagement einmal im Jahr mit dem Ehrenamtsspieltag."
+      "title": "Traum von Monte Carlo: Diese Schwestern tragen sich auf Händen und Füßen",
+      "teaser": "Als Kinder von Artisten reisten sie durch die Welt, jetzt sind die Bello-Schwestern selbst auf dem Weg zum Olymp der Zirkuskunst: Sie treten mit ihrer Hand-in-Hand-Artistik beim Festival in Monte Carlo an.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zirkusfestival-von-monte-carlo-2027-drei-schwestern-und-ihr-traum-accg-201793970.html",
+      "image_url": "https://media0.faz.net/image/w1100/1cf2e7b0d1af/w8256h4644x0y576/09f57b0a-983c-41aa-a84d-75b9451ff4da-IK_05122026_Zirkus_197.jpg/geben-einander-halt-und.webp",
+      "image_title": "Geben einander Halt und Balance: Die Bello Sisters bei ihrem Auftritt im Frankfurter Weihnachtszirkus"
     },
     {
-      "title": "Westerwald: Hessin stirbt an Silvester bei Autounfall",
-      "teaser": "Auf einer Bundesstraße stoßen zwei Autos zusammen. Ein Wagen überschlägt sich, eine 37 Jahre alte Frau kommt ums Leben. In ihrem Fahrzeug sitzen auch zwei Kinder.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html",
-      "image_url": "https://media0.faz.net/image/w1100/041d4ea41398/w5353h3011x0y279/202612/c1891328-01b0-4ae9-926e-ebddd2b4af79/die-beiden-kinder-wurden-mit.webp",
-      "image_title": "Die beiden Kinder wurden mit leichten Verletzungen in ein Krankenhaus transportiert."
+      "title": "Kontrolle eskaliert: Polizei schießt nach Tankbetrug auf Autofahrer",
+      "teaser": "Ein Fahrer flüchtet über die Autobahn 4, nachdem er beim Tanken nicht bezahlt hat. Die Polizei verfolgt und stellt ihn – dann versucht der Mann noch einmal zu entkommen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/autobahn-a4-polizei-schiesst-nach-tankbetrug-auf-autofahrer-accg-201819327.html",
+      "image_url": "https://media0.faz.net/image/w1100/b6714bab9cc3/w6000h3375x0y212/202612/b1076920-a450-4b1e-8c93-9551b5e2e989/einsatz-in-neujahrsnacht-bei.webp",
+      "image_title": "Einsatz in Neujahrsnacht: Bei einer Kontrolle in Osthessen sind zwei Polizisten verletzt worden (Symbolbild)."
     },
     {
-      "title": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
-      "teaser": "Aus Sorge vor möglichen Ausschreitungen warnte die Bundesinitiative von „Gen Z regelt“ vor den Silvesterprotesten in Frankfurt. Doch die Demonstration bleibt friedlich – mit weit weniger Teilnehmern als erwartet.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-100-teilnehmer-bei-silvester-protest-in-frankfurt-201813512.html",
-      "image_url": "https://media0.faz.net/image/w1100/6c58b5cd508d/w7818h4398x0y407/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
-      "image_title": "Der Demonstrationszug begann am Willy-Brandt-Platz. Gegen 16 Uhr versammelten sich die Demonstranten zu einer Kundgebung."
+      "title": "FAZ+Biathlon-Handschuhe: Was ein Schießgefühl",
+      "teaser": "Biathleten brauchen Fingerlinge mit Feingefühl am Abzug. Kinetixx sagt: Kriegen wir hin.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/biathlon-handschuhe-fuer-spitzensportler-von-kinetixx-accg-201780856.html",
+      "image_url": "https://media0.faz.net/image/w1100/0dd19d7b1cb3/w6869h3864x732y1588/202612/9506751c-5438-4115-8e16-42a517faa7d3/massanfertigung-der-biathlon.webp",
+      "image_title": "Maßanfertigung: der Biathlon-Handschuh für den Franzosen Quentin Fillon Maillet"
     },
     {
-      "title": "FAZ+Votivschiffe: Segel setzen in der Kirche",
-      "teaser": "Kirchenschiffsmodelle haben in Norddeutschland eine jahrhundertalte Tradition. Eine Spurensuche in Schwarz-Weiß.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/votivschiffe-in-kirchen-eine-norddeutsche-tradition-accg-201795134.html",
-      "image_url": "https://media0.faz.net/image/w1100/29ce510401b0/w3000h1687x0y656/202612/d18f8f3f-0550-41db-9662-7d7c37349614/segelschiff-vor-orgel.webp",
-      "image_title": "Segelschiff vor Orgel: Katharinenkirche in Middelhagen auf Rügen"
+      "title": "Fünf am Freitag: Erleuchtung zum neuen Jahr",
+      "teaser": "Eine Schaltsteckdose mit Verbrauchsmessung, Updates von Whatsapp, ein neuer UltraGear-evo-GX9-Monitor, ein KI-Buch und eine Stablampe: Das sind unsere Neuheiten aus der Technikkiste.",
+      "url": "https://www.faz.net/aktuell/technik-motor/whatsapp-diese-updates-kommen-in-den-naechsten-monaten-accg-201202901.html",
+      "image_url": "https://media0.faz.net/image/w1100/514def87446c/w3840h2160x0y400/202612/aa8ac8dc-308a-4d23-abae-a155e9d59847/s-bgbeiurvaf.webp"
     },
     {
-      "title": "Testbilanz 2026: Währung Strom",
-      "teaser": "157 Fahrzeuge sind 2026 durch die prüfenden Hände der Redaktion Technik und Motor gelaufen: Autos, Fahrräder, Motorräder und Wohnmobile. Mobilität wandelt sich. Aber sie bleibt. Ein Garant für Freiheit nämlich.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/jahresrueckblick-157-fahrzeuge-strom-als-neue-waehrung-accg-201799394.html",
-      "image_url": "https://media0.faz.net/image/w1100/9a5162c066f4/w5286h2973x0y550/202610/43601.0.2655029932/ist-noch-gar-nicht-da-hat-aber.webp",
-      "image_title": "Ist noch gar nicht da, hat aber zum Messeauftakt in Paris schon alle Aufmerksamkeit abgeräumt: die neue Ente von Citroën, künftig elektrisch"
+      "title": "Wahrnehmung: Wenn die Zeit kurz stehen bleibt",
+      "teaser": "Wo ist das Jahr schon wieder hin? Oft scheinen Tage, Stunden oder Minuten zu schnell zu vergehen, manchmal aber auch eigentümlich langsam. Warum das Zeitgefühl oft so gar nicht zu dem passt, was die Uhr anzeigt.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/woher-unser-zeitgefuehl-kommt-und-wie-es-von-unseren-emotionen-abhaengt-accg-201731464.html",
+      "image_url": "https://media0.faz.net/image/w920/f9f69e03116a/w2053h879x0y1272/202612/0cdbbe25-e90d-4fd0-afb3-52cbe5c34185/in-ehrfurchtsvollen-momenten.webp",
+      "image_title": "In ehrfurchtsvollen Momenten, wie hier an der Westküste Islands, scheint sich die Zeit auszudehnen. Der Fotograf Xavi Bou versucht, solche Eindrücke festzuhalten, indem er einzelne Flugsequenzen von Vögeln als Bild zusammensetzt."
     },
     {
       "title": "Jugendliche: PISA-Schock und psychische Probleme",
       "teaser": "Werden Schüler schlauer, wenn sie mithilfe eines persönlichen KI-Tutors am Computer lernen? Erste Ergebnisse liegen nun vor.",
       "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/pisa-studie-im-ki-zeitalter-schueler-ohne-chatbots-lernen-besser-accg-201805004.html",
-      "image_url": "https://media0.faz.net/image/w920/028386b67a8d/w6000h2571x0y714/202509/43601.0.1598099897/tablets-gehoeren-zum.webp",
+      "image_url": "https://media0.faz.net/image/w1100/3e4b7420c4ae/w6000h3375x0y313/202509/43601.0.1598099897/tablets-gehoeren-zum.webp",
       "image_title": "Tablets gehören zum Lernalltag von Schülerinnen und Schülern dazu - und auf vielen ist auch eine KI installiert."
     },
     {
@@ -686,13 +687,6 @@
       "image_title": "König Ludwig I. von Bayern fasste 1843 den Entschluss, einen der alten Dome seines Königreichs gänzlich ausmalen zu lassen. Im Dom von Speyer, der für diese Umgestaltung ausgewählt wurde, sind nach den Restaurierungen des zwanzigsten Jahrhunderts nur noch die 24 Fresken des Marienzyklus im Mittelschiff am ursprünglichen Ort erhalten. Die Geburt Christi malte 1851 Andreas Mayr."
     },
     {
-      "title": "FAZ+Anfänge des Zündelns: Seit wir am Feuer sitzen",
-      "teaser": "Kaum eine Erfindung war folgenreicher als das gezielte Entfachen von Flammen. Neuen Funden zufolge waren Angehörige unserer Gattung schon früh dazu imstande.",
-      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zaehmung-des-feuers-welche-menschen-das-zuendeln-erfanden-accg-110810844.html",
-      "image_url": "https://media0.faz.net/image/w1100/5a6e3edaa887/w3600h2025x0y338/201805/431.0.19938120/feuer-verbindet.webp",
-      "image_title": "Feuer verbindet."
-    },
-    {
       "title": "Greser & Lenz: Immer im Bilde",
       "teaser": "195 Bilder",
       "url": "https://www.faz.net/aktuell/faz-karikaturen-von-greser-und-lenz-aus-dem-jahr-2024-bis-heute-110218020.html",
@@ -700,10 +694,17 @@
       "image_title": "Greser & Lenz Ukraine; krieg; Drohnen; Raketen; Väterchen Frost"
     },
     {
+      "title": "Immobilien vor Gericht: Wiederholtes Feuerwerk auf dem Balkon kann zur Kündigung führen",
+      "teaser": "Wer vom Balkon der Mietwohnung aus Feuerwerk zündet, droht den Hausfrieden zu stören. Ein Mieter böllerte trotz vorheriger Abmahnung erneut – und bekam eine fristlose Kündigung.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wiederholtes-feuerwerk-auf-dem-balkon-kann-zur-kuendigung-fuehren-accg-201811145.html",
+      "image_url": "https://media0.faz.net/image/w920/077434a1cf6f/w3000h1285x0y1103/202601/43601.0.1623910524/boellern-auf-dem-balkon-als.webp",
+      "image_title": "Böllern auf dem Balkon: Als Mieter muss man Rücksicht auf die Nachbarn nehmen."
+    },
+    {
       "title": "Krise: Offene Immobilienfonds brauchen echte Reformen",
       "teaser": "Gastbeitrag Ein Bürohaus lässt sich nicht so schnell verkaufen wie eine Aktie. Offene Immobilienfonds wecken dennoch die Erwartung, dass das Geld täglich verfügbar ist.",
       "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/buero-gewerbe/offene-immobilienfonds-in-not-echte-reformen-sind-noetig-accg-201762318.html",
-      "image_url": "https://media0.faz.net/image/w920/a373dabcd744/w7073h3031x0y839/202608/43601.0.2475272044/hochhaus-im-blick-fuer-offene.webp",
+      "image_url": "https://media0.faz.net/image/w1100/3c4184c951fa/w7073h3979x0y365/202608/43601.0.2475272044/hochhaus-im-blick-fuer-offene.webp",
       "image_title": "Hochhaus im Blick: Für offene Immobilienfonds stellt sich die Frage nach der Ehrlichkeit des Produktversprechens."
     },
     {
@@ -714,18 +715,11 @@
       "image_title": "Mietpreisbremse: In angespannten Wohnungsmärkten darf die Miete höchstens zehn Prozent oberhalb der Vergleichsmiete liegen."
     },
     {
-      "title": "Bauen im Jahr 2027: Was gegen die Wohnungsflaute helfen soll",
-      "teaser": "Höhere Bauzinsen, wenig Neubau: Nun sinken selbst die Kaufpreise in den Städten. Welche Überraschungen bringt das nächste Immobilienjahr?",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/immobilienmarkt-in-deutschland-kaufchancen-trotz-hoher-bauzinsen-201785675.html",
-      "image_url": "https://media0.faz.net/image/w1100/905088dfc6d7/w5000h2812x0y179/202612/4dd9c613-f5b5-4ac7-a18c-c6729c754a46/kommt-der-wohnungsbau-2027-in.webp",
-      "image_title": "Kommt der Wohnungsbau 2027 in Gang? Im zurückliegenden Jahr wurden voraussichtlich weniger als 200.000 neue Wohnungen gebaut."
-    },
-    {
-      "title": "Was uns amüsiert: Kurioses aus der Reisewelt",
-      "teaser": "Eislaufen in New York für 400.000 Dollar, ein Heldentod mit vielen Tatorten, faule Reiseleiter, ein gefaktes Amphitheater und Hummer über den Wolken: Verrückter geht’s nicht.",
-      "url": "https://www.faz.net/aktuell/reise/kurioses-aus-der-reisewelt-eislaufen-in-new-york-fuer-400-000-dollar-accg-201809861.html",
-      "image_url": "https://media0.faz.net/image/w1800/96d40a03a763/w2000h1125x0y213/202612/4b8af25b-b32d-44e4-9d0c-dd286eef4acc/richtig-aufregend-und-teuer.webp",
-      "image_title": "Richtig aufregend und teuer wird es in der 16. Etage: Das The Mark Hotel in New York"
+      "title": "Unterwegs im Alentejo: Früher Witzfiguren, jetzt Vorbilder",
+      "teaser": "Die Bewohner des Alentejo und Évoras, der Europäischen Kulturhauptstadt 2027, erledigen alles mit Bedacht. Im Korkeichenwald, einer Knochenkapelle und auf den Spuren eines versunkenen Dorfes kann man ihre Philosophie der Langsamkeit lernen.",
+      "url": "https://www.faz.net/aktuell/reise/unterwegs-in-evora-der-europaeischen-kulturhauptstadt-2027-und-im-alentejo-accg-201717764.html",
+      "image_url": "https://media0.faz.net/image/w1800/0035c96ce432/w6016h3384x0y316/202612/3c6bf5b8-f790-4c02-8374-f3dd2ff651e4/eine-echte-schatztruhe-durch.webp",
+      "image_title": "Eine echte Schatztruhe: Durch Évoras kopfsteingepflasterte Straßen wandelt man wie auf einer Zeitschiene, überall finden sich Zeugnisse dessen, was hier einmal war."
     },
     {
       "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
@@ -777,22 +771,22 @@
       "image_title": "Damit es künftig noch Eisvögel gibt, reicht es nicht, die Verbindung zur Natur durch Vogelmotive auf den neuen Eurobanknoten durch Vogelmotive zu symbolisieren."
     },
     {
+      "title": "F.A.Z.-Serie Schneller Schlau: Was von den Neujahrsvorsätzen bleibt",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/neujahrsvorsaetze-der-deutschen-weniger-alkohol-mehr-achtsamkeit-201785204.html",
+      "image_url": "https://media0.faz.net/image/w920/7c0755e117c3/w7887h3380x35y84/202612/d4d8d0db-a3bf-4331-8692-8f468a8161cc/hs95wc9sfba5.webp"
+    },
+    {
       "title": "FAZ+Jahresrückblick: Das war 2026 in Rhein-Main in Bildern",
       "teaser": "Öffnen",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-in-frankfurt-und-rhein-main-ein-rueckblick-in-bildern-201790232.html",
-      "image_url": "https://media0.faz.net/image/w920/2c11321a899d/w3301h1414x0y392/bf00dc67-0a71-4747-b39e-9539ee1eb573-01_20260106_600.0.572484419_Schnee_LUBA.jpg/ake9fitwvgqz.webp"
+      "image_url": "https://media0.faz.net/image/w1100/e4bd4dde05d6/w3301h1857x0y168/bf00dc67-0a71-4747-b39e-9539ee1eb573-01_20260106_600.0.572484419_Schnee_LUBA.jpg/ake9fitwvgqz.webp"
     },
     {
-      "title": "Silvesterrätsel 2026: Leiden Sie an Computernostalgie?",
+      "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
       "teaser": "Öffnen",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/klick-silvesterraetsel-2026-201738410.html",
-      "image_url": "https://media0.faz.net/image/w1100/5053dd702d11/w6532h3674x0y57/202612/12944549-a647-418c-afa0-470509f4f0b1/knum6djkqltj.webp"
-    },
-    {
-      "title": "FAZ+Neue Toupets: „Wie würde es sich anfühlen, wieder Haare zu haben?“",
-      "teaser": "Öffnen",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/toupets-heute-viele-anbieter-erfinden-sie-neu-sind-sie-jetzt-weniger-peinlich-201710545.html",
-      "image_url": "https://media0.faz.net/image/w1100/ec9c4f41f21f/w7500h4219x0y220/2daf383c-c951-45f2-ab9b-5c4f0b4f9fc6-3_Haarsysteme.jpg/xp4r3jn-ml5i.webp"
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
+      "image_url": "https://media0.faz.net/image/w1100/0e9c743205fb/w2884h1622x260y0/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
     },
     {
       "title": "Rückblick auf 2026: Das sind die Bilder des Jahres",

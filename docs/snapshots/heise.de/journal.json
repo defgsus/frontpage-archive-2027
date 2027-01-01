@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:02+00:00",
+  "timestamp": "2027-01-01T16:11:02+00:00",
   "url": "https://www.heise.de/newsticker/journal/",
   "response": {
     "status": 200
@@ -20,16 +20,21 @@
   ],
   "articles": [
     {
+      "title": "Leuchtgalerie, Supercar und V12-Motor: Drei Lego-Alternativen im Praxistest",
+      "teaser": "Als echter Fan hat man um Plastikklötzchen traditionell einen großen Bogen gemacht, wenn nicht auf jeder Noppe LEGO stand. Ist das noch berechtigt?",
+      "url": "https://www.heise.de/tests/Leuchtgalerie-Supercar-und-V12-Motor-Drei-Lego-Alternativen-im-Praxistest-11497115.html",
+      "image_title": "Ein LEGO Gebäude mit Figuren auf dem Gehweg"
+    },
+    {
+      "title": "c’t-Story: Oma, es ist so weit!",
+      "teaser": "Medizintechnischer Fortschritt kann eine Gesellschaft nach vorn bringen. Hinreichend raffiniert eingesetzt, kann er sie jedoch auch in einen Abgrund stoßen.",
+      "url": "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html"
+    },
+    {
       "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
       "teaser": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
       "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html",
       "image_title": "Helfer im Drohnenvisier - Ruben Neugebauer vor Cadus-Bulli"
-    },
-    {
-      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
-      "teaser": "Weniger Bildschirmzeit, mehr rausgehen, endlich rauchfrei – Vorsätze umzusetzen ist schwierig. c’t-Redakteure empfehlen Helfer, mit denen es wirklich klappt.",
-      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
-      "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
     },
     {
       "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
@@ -38,10 +43,8 @@
       "image_title": "KI-Update-Logo"
     },
     {
-      "title": "OnePlus 15 wird zum FunklaborQualcomm-Modem funkt auch mit LoRa und DECT",
-      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem des OnePlus 15: Es funkt auch mit LoRa und DECT.",
-      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
-      "image_title": "Screenshot vom Vortrag auf dem 40C3"
+      "title": "Hintergrundc’t-Story: Oma, es ist so weit!",
+      "url": "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html"
     },
     {
       "title": "RatgeberVorsicht, Kunde: MediaMarkt Tarifwelt liefert Galaxy mit griechischer Kennung",
@@ -54,9 +57,10 @@
       "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
     },
     {
-      "title": "UpdateHintergrundWie der CCC zur größten Hackerparty Europas wurde",
-      "url": "https://www.heise.de/hintergrund/Wie-der-CCC-gress-zur-groessten-Hackerparty-Europas-wurde-11558196.html",
-      "image_title": "Collage aus dem Schriftzug Eidelstedter Bürgerhaus und einem beleuchteten Veranstaltungsgebäude"
+      "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
+      "teaser": "Ein Forscher manipulierte das Qualcomm-Modem seines OnePlus 15: Neben Mobilfunk beherrscht das Smartphone nun auch LoRa, DECT und FM.",
+      "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html",
+      "image_title": "Screenshot vom Vortrag auf dem 40C3"
     },
     {
       "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
@@ -91,6 +95,12 @@
       "teaser": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
       "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html",
       "image_title": "KI-Update-Logo"
+    },
+    {
+      "title": "UpdateWie der CCC zur größten Hackerparty Europas wurde",
+      "teaser": "Der Chaos Communication Congress begann (CCC) als familiäres Hackertreffen – heute füllt die Hackerparty ganze Messehallen. Wir zeichnen die Entwicklung nach.",
+      "url": "https://www.heise.de/hintergrund/Wie-der-CCC-gress-zur-groessten-Hackerparty-Europas-wurde-11558196.html",
+      "image_title": "Collage aus dem Schriftzug Eidelstedter Bürgerhaus und einem beleuchteten Veranstaltungsgebäude"
     },
     {
       "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
@@ -131,18 +141,6 @@
       "teaser": "Neues Jahr, neue Vorsätze: Doch warum fällt es so schwer, sie durchzuhalten – und was lässt sich dagegen tun? Hilfe verschafft ein Blick in die Wissenschaft.",
       "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
       "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
-    },
-    {
-      "title": "Die jüngsten Themen im heise newsticker",
-      "teaser": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
-      "url": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html",
-      "image_title": "Person tippt im Dunkeln auf Laptop; Mittwoch: Journalisten-Doxxing, Starship-Wiederverwendbarkeit, KI-Regulierungsgesetz, KI-Angriffsschutz & Govee-Lücken"
-    },
-    {
-      "title": "Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
-      "teaser": "„Ich mag Journalisten nicht”, begründet der Täter das umfassende Doxxing französischer Journalisten, samt Pseudonymen, Adressen und Ausweisfotos.",
-      "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html",
-      "image_title": "Französische Presseausweise"
     },
     {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",

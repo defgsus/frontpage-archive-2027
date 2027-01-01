@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:59+00:00",
+  "timestamp": "2027-01-01T16:11:03+00:00",
   "url": "https://www.faz.net/aktuell/feuilleton/",
   "response": {
     "status": 200
@@ -38,51 +38,58 @@
   ],
   "articles": [
     {
-      "title": "Start von 2027: Was 2027 kommt, ist ungewiss. Gut so!",
-      "teaser": "Ungewissheit gilt als etwas Bedrohliches. Doch warum eigentlich? Ist eine Wendung zum Besseren nicht genauso gut möglich? Ein bisschen Neugier und Hoffnung zum Jahresanfang.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-2027-kommt-ist-ungewiss-gut-so-accg-201753371.html"
+      "title": "Russlands Armee: „Niemand glaubt an den Heldentod fürs Vaterland, alle wissen, dass Menschen für Geld sterben“",
+      "teaser": "Der Tod als Wirtschaftsfaktor: Der russische Ökonom Wladislaw Inosemzew darüber, wie hohe Prämien Männer an die Ukraine-Front locken und weshalb die russische Gesellschaft trotz hoher Todeszahlen weiterhin schweigt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/wladislaw-inosemzew-ueber-russland-der-soldatentod-als-wirtschaftsfaktor-accg-201763154.html"
     },
     {
-      "title": "Sender von ARD und ZDF: Kinderkanal Kika wird 30 Jahre alt – und steht vor dem Umbruch",
-      "teaser": "Vor 30 Jahren wurde der Kinderkanal Kika ins Leben gerufen. Er ist eine Erfolgsgeschichte von ARD und ZDF. Zum Jubiläum steht dem Kika indes ein Umbruch ins Haus. Er wird digital.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/jubilaeum-kinderkanal-kika-wird-30-jahre-alt-accg-201813001.html",
-      "image_url": "https://media0.faz.net/image/w1200/c9227bf020ee/w6144h3456x0y503/202612/d0eb2a44-9de7-4bf3-a084-67777f6249de/ihn-duerften-die-meisten-wohl.webp",
-      "image_title": "Ihn dürften die meisten wohl kennen: Bernd, das Brot ist eine Aushängefigur des Kinderkanals Kika."
+      "title": "„Tatort“ aus Hannover: Die Kommissarin will nicht schießen",
+      "teaser": "Im „Tatort: Schützenfest“ stirbt eine Frau, die vor einem Anschlag in Hannover warnte. Kommissarin Lindholm ermittelt gegen die Zeit und arbeitet die Themen Waffenbesitz, Tradition und Zeitenwende ab. Das ist mühsam.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/tatort-schuetzenfest-mit-furtwaengler-in-der-ard-201813489.html",
+      "image_url": "https://media0.faz.net/image/w1200/7330b4258947/w4134h2325x0y36/202612/1303002d-6717-4eb1-9e5f-ede6bb0bc11e/droht-ein-anschlag-auf-das.webp",
+      "image_title": "Droht ein Anschlag auf das Schützenfest? Charlotte Lindholm (Maria Furtwängler) in Sorge."
     },
     {
-      "title": "Streamer und Sender: Diese Serien starten im Januar",
-      "teaser": "Von der Verfilmung des Cyberpunk-Romans „Neuromancer“ über den Island-Krimi „The Darkness: Tod im Eis“ bis zu „Perfekt zusammen?!“ mit Anke Engelke und Bastian Pastewka: Wichtige Serienstarts im Januar.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html",
-      "image_url": "https://media0.faz.net/image/w1200/0d6d55214395/w2785h1567x116y37/202405/43601.0.315990709/sie-kehren-mit-einer-zweiten.webp",
-      "image_title": "Sie kehren mit einer zweiten Staffel zurück: Sunnyi Melles, Mark Ivanir, Mike Burstyn, Eleanor Reissa, Saffron Marni Coomber und Aaron Altaras (v. l.) als „Die Zweiflers“."
+      "title": "Nachruf auf Bora Ćosić: 94 Jahre und 800 Meter",
+      "teaser": "Bora Ćosić, Autor des furiosen Romans „Die Rolle meiner Familie in der Weltrevolution“, war einer der vielseitigsten Schriftsteller seiner Zeit. Nun ist er in Zagreb gestorben.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/jugoslawischer-weltautor-bora-osi-gestorben-accg-201819030.html",
+      "image_url": "https://media0.faz.net/image/w1200/7d9f286d409f/w1705h959x336y596/200607/431.0.68797175/bora-osi-1932-bis-2026.webp",
+      "image_title": "Bora Ćosić (1932 bis 2026)"
     },
     {
-      "title": "Brief aus dem Krieg: Ich wünschte, ich würde mich verlieben",
-      "teaser": "Fast ein Jahr lang erzählte unsere iranische Autorin unter Pseudonym jede Woche von ihrem Leben mit und aus dem Irankrieg. Nun erscheint ihr Brief zum vorerst letzten Mal.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/iranische-autorin-schreibt-letzten-brief-aus-dem-krieg-201811928.html",
-      "image_url": "https://media0.faz.net/image/w1200/a6aa4ff3e602/w6000h3375x0y313/202611/6ce83879-b4b0-4ae8-8855-0959a0219e04/sonnenuntergang-und-smog-ueber.webp",
-      "image_title": "Sonnenuntergang und Smog über Teheran"
+      "title": "Ki in Serien: Neurotische Mädchen, vom Teufel besessen",
+      "teaser": "Die Netflix-Serie „The Body“ über ein Tanzteam einer katholischen Highschool entstand mithilfe von KI. Ihr Erfolg ist aber echten Kreativen zu verdanken. Warum es sich dennoch lohnt, sich in Mustererkennung zu schulen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/erfolgreiche-netflix-serie-the-body-mit-ki-erstellt-accg-201798634.html",
+      "image_url": "https://media0.faz.net/image/w1200/844a49151530/w3600h2025x0y77/202612/cc4fce00-2cbd-4166-84df-107c393d3c1b/ganz-bestimmt-beste.webp",
+      "image_title": "Ganz bestimmt beste Freundinnen: Kristina Bogic als Anya und Sara Boustany als Elise in „The Body“."
     },
     {
-      "title": "Was kommt 2027: Volle Fahrt voraus?",
-      "teaser": "Die Reform der Fahrschulausbildung soll den Führerschein günstiger und zugänglicher machen. Gründe, das Thema hinauszuzögern, gibt es trotzdem. Ausblick einer Führerscheinlosen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/volle-fahrt-voraus-ein-ausblick-auf-die-fuehrerscheinreform-accg-201774005.html",
-      "image_url": "https://media0.faz.net/image/w1100/529750b5d110/w4056h2281x0y156/202611/0a7199f5-18c4-415d-b195-a3034d58b42f/blick-in-die-zukunft-trauen.webp",
-      "image_title": "Blick in die Zukunft: Trauen sich bald mehr Menschen an den Führerschein heran?"
+      "title": "Was kommt 2027?: Man kann es auch übertreiben mit den Jubiläen",
+      "teaser": "Hundert Jahre Gabriel García Márquez, 60 Jahre „Hundert Jahre Einsamkeit“. Und andere Gründe, diesen Kolumbianer zu feiern.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/die-jubilaeen-der-familie-garcia-marquez-accg-201784432.html",
+      "image_url": "https://media0.faz.net/image/w1100/e9f7a5e124d1/w2984h1678x0y256/200702/431.0.67100012/gabriel-garc-a-marquez-mit.webp",
+      "image_title": "Gabriel García Marquez mit einer Kopie seines Buchs auf dem Kopf"
     },
     {
-      "title": "Copan in São Paulo: In diesem Haus leben 3500 Menschen – und es verfällt",
-      "teaser": "Ein Verwalter will das Gebäude Copan in São Paulo als Ganzes vermarkten, doch ein Architekt will Oscar Niemeyers Erbe schützen. Währenddessen verschwinden Mahagonischränke und Marmorplatten – und das Geld für die Fassade reicht nicht.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/die-gefaehrdete-sanierung-von-niemeyers-wohngebaeude-copan-accg-201314950.html",
-      "image_url": "https://media0.faz.net/image/w1100/46e6157ea280/w5000h2812x0y260/202608/43601.0.2392154923/hochhaus-mit-hueftschwung.webp",
-      "image_title": "Hochhaus mit Hüftschwung: Oscar Niemeyers Copan in São Paulo, gesehen vom Restaurant Terraço Itália"
+      "title": "Brief aus Istanbul: Mustafas Geschichte",
+      "teaser": "Können die Menschen in der Türkei 2027 auf Gutes hoffen? Das Regime Erdoǧans ist zuletzt noch strenger geworden. Das Beispiel des Journalisten Mustafa Balcı zeigt es. Er trug mit Recherchen zur Aufklärung des Fondsskandals bei. Und ging in Haft.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-istanbul/brief-aus-istanbul-der-mut-des-journalisten-mustafa-balc-accg-201815544.html",
+      "image_url": "https://media0.faz.net/image/w1100/760a7e4c8b87/w787h443x0y28/202612/0b231fc8-cf02-405f-acec-037f08cf1278/seine-persoenliche-freiheit.webp",
+      "image_title": "Seine persönliche Freiheit hat er nach 49 Tagen in Gewahrsam wieder, doch sein Arbeitsplatz ist nicht mehr frei: Der Journalist Mustafa Balcı hatte mit seinen Recherchen zur Aufklärung des Fondsskandals beigetragen."
     },
     {
-      "title": "Deutsches Design Museum: Ihr naht euch wieder, schwankende Gestalter",
-      "teaser": "Erst ein paar aufsehenerregende Ausstellungen, jetzt das Ende: Das Deutsche Design Museum in Berlin gibt auf. Das ist ein Verlust für die Hauptstadt – und die deutsche Designkultur.",
+      "title": "Clever-Hans-Effekt: Das Pferd, das scheinbar rechnen konnte",
+      "teaser": "Von klugen Antworten schließen wir rasch auf einen denkenden Geist. Reto U. Schneider zeigt am Fall eines berühmten Pferdes, wie sehr Erwartungen täuschen können. Der Clever-Hans-Effekt trifft auch auf KI zu.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ki-und-der-clever-hans-effekt-das-pferd-das-rechnen-konnte-accg-201259420.html",
+      "image_url": "https://media0.faz.net/image/w1100/fc332a825ac9/w4542h2555x0y142/202503/43601.0.913015414/das-scheinbar-rechnende-pferd.webp",
+      "image_title": "Das scheinbar rechnende Pferd: Wilhelm von Osten mit dem klugen Hans"
+    },
+    {
+      "title": "Deutsches Design Museum: Wo Berlin eine Form von Gegenwart fand",
+      "teaser": "Nach ein paar aufsehenerregenden Ausstellungen stellt das Deutsche Design Museum in Berlin seinen Betrieb ein. Das ist ein Verlust für die Hauptstadt – und die deutsche Designkultur.",
       "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/das-deutsche-design-museum-in-berlin-gibt-auf-accg-201813947.html",
-      "image_url": "https://media0.faz.net/image/w1100/00c706cb8835/w4284h2410x0y2680/202612/242dfb23-d353-4eb1-b3fd-1158f375f85a/so-sah-vor-hundert-jahren.webp",
-      "image_title": "So sah vor hundert Jahren Zukunft aus: Ruhefauteuil B 25 von Marcel Breuer im Deutschen Design Museum."
+      "image_url": "https://media0.faz.net/image/w100/b7016a8d0b50/w435h435x263y74/201911/1.6467771/niklas-maak.webp",
+      "image_title": "Niklas Maak"
     },
     {
       "title": "„Eurotrash“: Der passende Film zum Jahresende",
@@ -148,25 +155,18 @@
       "image_title": "Andreas Platthaus"
     },
     {
-      "title": "Brauch Baumloben: Der Wille zur Pracht",
-      "teaser": "Am Weihnachtsbaum scheiden sich die Geister, dabei ist er mehr als ein dekoratives Ding. Er ist eine Feier des Lebens. Um ihn als solche gebührend zu würdigen, muss eine alte Tradition wiederbelebt werden: das Baumloben.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-ist-aus-der-tradition-des-baumlobens-geworden-201794367.html",
-      "image_url": "https://media0.faz.net/image/w100/1394efca71aa/w477h477x258y74/202501/1.10224032/tania-martini.webp",
-      "image_title": "Tania Martini"
+      "title": "Start von 2027: Was kommt, ist ungewiss. Gut so!",
+      "teaser": "Ungewissheit gilt als etwas Bedrohliches. Doch warum eigentlich? Ist eine Wendung zum Besseren nicht genauso gut möglich? Ein bisschen Neugier und Hoffnung zum Jahresanfang.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-2027-kommt-ist-ungewiss-gut-so-accg-201753371.html",
+      "image_url": "https://media0.faz.net/image/w880/5e806f5580d0/w6144h3456x0y423/202612/ee259e1d-3b8b-437c-a89c-ba806687a44d/die-sonne-geht-am-ende-des.webp",
+      "image_title": "Die Sonne geht am Ende des Jahres 2026 bei Bad Honnef über dem Rhein auf."
     },
     {
-      "title": "Was kommt 2027: Selbst die KI-Apokalypse langweilt inzwischen",
-      "teaser": "Gastbeitrag Die Luft ist raus bei KI: Jede Woche ein neues Modell, eine neue Milliarde und jedes Szenario hat man irgendwo schon mal gehört. Wie langweilig! Dabei haben die Umstände mehr Wunder, Schönheit und Horror verdient.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/wiederholung-und-langeweile-die-luft-ist-raus-bei-ki-accg-201777237.html",
-      "image_url": "https://media0.faz.net/image/w880/32e33de4a2ee/w5823h3275x0y303/202612/2dd35099-4804-4fac-83b1-a506bd412d18/selbst-das-ende-ist-nicht-das.webp",
-      "image_title": "Selbst das Ende ist nicht das Ende: Hinterm Horizont geht’s weiter"
-    },
-    {
-      "title": "Silvester mit Anke Engelke: „Scheiß auf die Klunker“",
-      "teaser": "Wer braucht Juwelen, wenn man Familie hat? Anke Engelke und Michael Ostrowski bringen uns mit einer durchgeknallten Komödie wieder grandios über den Jahreswechsel.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/zwillingszoff-anke-engelkes-silvesterfilm-in-der-ard-201771725.html",
-      "image_url": "https://media0.faz.net/image/w880/4b3eeaefe93e/w3877h2181x257y397/202612/6054aade-29c3-4c64-9d80-e3843e1b057f/im-hotelzimmer-geht-es-rund.webp",
-      "image_title": "Im Hotelzimmer geht es rund: Anke Engelke (r.) und Maraam Tarraf in „Eine halbe Stunde ist viel Zeit – Der Diebstahl“."
+      "title": "Sender von ARD und ZDF: Kinderkanal Kika wird 30 Jahre alt – und steht vor dem Umbruch",
+      "teaser": "Vor 30 Jahren wurde der Kinderkanal Kika ins Leben gerufen. Er ist eine Erfolgsgeschichte von ARD und ZDF. Zum Jubiläum steht dem Kika indes ein Umbruch ins Haus. Er wird digital.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/jubilaeum-kinderkanal-kika-wird-30-jahre-alt-accg-201813001.html",
+      "image_url": "https://media0.faz.net/image/w880/c9227bf020ee/w6144h3456x0y503/202612/d0eb2a44-9de7-4bf3-a084-67777f6249de/ihn-duerften-die-meisten-wohl.webp",
+      "image_title": "Ihn dürften die meisten wohl kennen: Bernd, das Brot ist eine Aushängefigur des Kinderkanals Kika."
     },
     {
       "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
@@ -176,32 +176,11 @@
       "image_title": "Levent Alpöge, hier im Jahr 2024 auf einem der wenigen Bilder, die von ihm im Umlauf sind. Mittlerweile soll der türkischstämmige Amerikaner einen Vollbart tragen."
     },
     {
-      "title": "Altkanzler über Ukraine: Schröders Leideform",
-      "teaser": "Der Altkanzler Gerhard Schröder beklagt in seiner Weihnachtsbotschaft den andauernden Krieg in der Ukraine – und erwähnt Putin und Russland darin mit keinem Wort. Ralf Stegner findet, jeder Satz stimme. Das ist das Kunststück.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/gerhard-schroeder-weihnachtsvideo-zur-ukraine-ohne-putin-accg-201805121.html",
-      "image_url": "https://media0.faz.net/image/w1100/d6c3855a4bf6/w2896h1629x0y154/202612/251df14a-f29e-4b2f-b2af-e8e3050349b6/spricht-gern-im-passiv.webp",
-      "image_title": "Spricht gern im Passiv: Altkanzler Gerhard Schröder im Oktober 2026 in Xiong’an, China."
-    },
-    {
-      "title": "Was kommt 2027?: Trump baut Washington zum zweiten Mar-a-Lago um",
-      "teaser": "Donald Trump will sich mit Ballsaal, Triumphbogen und weißen Säulen am Kennedy Center in der Hauptstadt verewigen. 2027 dürften ihm Gerichte und die Demokraten im Kongress öfter Grenzen setzen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/trumps-bauprojekte-2027-ballsaal-triumphbogen-kennedy-center-accg-201790220.html",
-      "image_url": "https://media0.faz.net/image/w1100/7b21128f80e1/w4873h2741x0y254/202607/43601.0.2283385755/dem-mond-so-nah-die.webp",
-      "image_title": "Dem Mond so nah: Die geflügelte Figur krönt Trumps Triumphbogen, den es bisher nur als Modell gibt, hier Ende Juni auf der National Mall in Washington."
-    },
-    {
       "title": "Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“",
       "teaser": "Elfriede Jelinek scheut die Öffentlichkeit, ihre Lieblingspublikationsform ist die eigene Homepage. Dort hat die 80 Jahre alte Nobelpreisträgerin ihren nach eigener Aussage letzten Text veröffentlicht. Was besagt er, was besagt das?",
       "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-steht-im-angeblich-letzten-text-von-elfriede-jelinek-accg-201807526.html",
       "image_url": "https://media0.faz.net/image/w1100/c774343a320c/w1900h1069x0y42/202610/43601.0.2767080906/die-oesterreichische.webp",
       "image_title": "Die österreichische Schriftstellerin Elfriede Jelinek erhielt 2004 den Nobelpreis für Literatur."
-    },
-    {
-      "title": "Vorfreude auf 2027: Mit dem Jahreswechsel kehrt das Licht zurück",
-      "teaser": "Von einem Online-Magazin für Filme, deutschem Sekt, mehr weiblicher Solidarität und zahlreichen neuen Planeten: F.A.Z.-Autoren erzählen, worauf sie sich 2027 freuen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-wir-2026-positiv-fanden-accg-201779121.html",
-      "image_url": "https://media0.faz.net/image/w920/4de908550175/w8215h3520x0y864/202401/43601.0.9958026/so-kann-das-neue-jahr-kommen.webp",
-      "image_title": "So kann das neue Jahr kommen: Blick von der Deutschherrnbrücke im Frankfurter Ostend"
     },
     {
       "title": "FAZ+Arbeitslosigkeit: Wie in Großbritannien eine „verlorene Generation“ entsteht",
@@ -211,11 +190,32 @@
       "image_title": "Studenten entspannen sich im Piccadilly Park in Manchester: Die ungewisse Zukunft macht vielen zu schaffen"
     },
     {
-      "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
-      "teaser": "Am vorvorletzten Tag des Jahres lädt jemand anonym einen offenbar KI-generierten mathematischen Beweis im Internet hoch. Seine Bedeutung übersteigt den der Riemannschen Vermutung bei Weitem.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/levent-alpoege-und-das-langlands-programm-war-er-es-wieder-201814850.html",
-      "image_url": "https://media0.faz.net/image/w1100/eb4995dca86e/w400h225x0y21/202612/0d30601f-5e4e-43d3-8ad7-91fdfdce90de/levent-alpoege-hier-im-jahr.webp",
-      "image_title": "Levent Alpöge, hier im Jahr 2024 auf einem der wenigen Bilder, die von ihm im Umlauf sind. Mittlerweile soll der türkischstämmige Amerikaner einen Vollbart tragen."
+      "title": "Silvester mit Anke Engelke: „Scheiß auf die Klunker“",
+      "teaser": "Wer braucht Juwelen, wenn man Familie hat? Anke Engelke und Michael Ostrowski bringen uns mit einer durchgeknallten Komödie wieder grandios über den Jahreswechsel.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/zwillingszoff-anke-engelkes-silvesterfilm-in-der-ard-201771725.html",
+      "image_url": "https://media0.faz.net/image/w1100/4b3eeaefe93e/w3877h2181x257y397/202612/6054aade-29c3-4c64-9d80-e3843e1b057f/im-hotelzimmer-geht-es-rund.webp",
+      "image_title": "Im Hotelzimmer geht es rund: Anke Engelke (r.) und Maraam Tarraf in „Eine halbe Stunde ist viel Zeit – Der Diebstahl“."
+    },
+    {
+      "title": "Was kommt 2027: Volle Fahrt voraus?",
+      "teaser": "Die Reform der Fahrschulausbildung soll den Führerschein günstiger und zugänglicher machen. Gründe, das Thema hinauszuzögern, gibt es trotzdem. Ausblick einer Führerscheinlosen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/volle-fahrt-voraus-ein-ausblick-auf-die-fuehrerscheinreform-accg-201774005.html",
+      "image_url": "https://media0.faz.net/image/w920/2b012b923e68/w4056h1738x0y499/202611/0a7199f5-18c4-415d-b195-a3034d58b42f/blick-in-die-zukunft-trauen.webp",
+      "image_title": "Blick in die Zukunft: Trauen sich bald mehr Menschen an den Führerschein heran?"
+    },
+    {
+      "title": "Was kommt 2027: Selbst die KI-Apokalypse langweilt inzwischen",
+      "teaser": "Gastbeitrag Die Luft ist raus bei KI: Jede Woche ein neues Modell, eine neue Milliarde und jedes Szenario hat man irgendwo schon mal gehört. Wie langweilig! Dabei haben die Umstände mehr Wunder, Schönheit und Horror verdient.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/wiederholung-und-langeweile-die-luft-ist-raus-bei-ki-accg-201777237.html",
+      "image_url": "https://media0.faz.net/image/w1100/32e33de4a2ee/w5823h3275x0y303/202612/2dd35099-4804-4fac-83b1-a506bd412d18/selbst-das-ende-ist-nicht-das.webp",
+      "image_title": "Selbst das Ende ist nicht das Ende: Hinterm Horizont geht’s weiter"
+    },
+    {
+      "title": "Vorfreude auf 2027: Mit dem Jahreswechsel kehrt das Licht zurück",
+      "teaser": "Von einem Online-Magazin für Filme, deutschem Sekt, mehr weiblicher Solidarität und zahlreichen neuen Planeten: F.A.Z.-Autoren erzählen, worauf sie sich 2027 freuen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/debatten/was-wir-2026-positiv-fanden-accg-201779121.html",
+      "image_url": "https://media0.faz.net/image/w1100/8dde95684555/w8215h4621x0y0/202401/43601.0.9958026/so-kann-das-neue-jahr-kommen.webp",
+      "image_title": "So kann das neue Jahr kommen: Blick von der Deutschherrnbrücke im Frankfurter Ostend"
     },
     {
       "title": "Historie der Freiheit: Wie Shopping unsere Idee von Freiheit prägt",
@@ -239,25 +239,25 @@
       "image_title": "Ein Accessoire, das kaum von ihm zu trennen ist: Günter Grass raucht eine seiner Pfeifen."
     },
     {
+      "title": "Streamer und Sender: Diese Serien starten im Januar",
+      "teaser": "Von der Verfilmung des Cyberpunk-Romans „Neuromancer“ über den Island-Krimi „The Darkness: Tod im Eis“ bis zu „Perfekt zusammen?!“ mit Anke Engelke und Bastian Pastewka: Wichtige Serienstarts im Januar.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html",
+      "image_url": "https://media0.faz.net/image/w920/2a645a0da3fc/w3000h1285x0y94/202405/43601.0.315990709/sie-kehren-mit-einer-zweiten.webp",
+      "image_title": "Sie kehren mit einer zweiten Staffel zurück: Sunnyi Melles, Mark Ivanir, Mike Burstyn, Eleanor Reissa, Saffron Marni Coomber und Aaron Altaras (v. l.) als „Die Zweiflers“."
+    },
+    {
+      "title": "Silvester mit Anke Engelke: „Scheiß auf die Klunker“",
+      "teaser": "Wer braucht Juwelen, wenn man Familie hat? Anke Engelke und Michael Ostrowski bringen uns mit einer durchgeknallten Komödie wieder grandios über den Jahreswechsel.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/zwillingszoff-anke-engelkes-silvesterfilm-in-der-ard-201771725.html",
+      "image_url": "https://media0.faz.net/image/w1100/4b3eeaefe93e/w3877h2181x257y397/202612/6054aade-29c3-4c64-9d80-e3843e1b057f/im-hotelzimmer-geht-es-rund.webp",
+      "image_title": "Im Hotelzimmer geht es rund: Anke Engelke (r.) und Maraam Tarraf in „Eine halbe Stunde ist viel Zeit – Der Diebstahl“."
+    },
+    {
       "title": "belgischer kinofilm: In jedem Blick spürt man ihr gegenseitiges Begehren",
       "teaser": "Lukas Dhonts neuer Film „Coward“ erzählt die Liebesgeschichte zweier Soldaten während des Ersten Weltkriegs. Die Intimität zwischen den Hauptdarstellern ist berauschend.",
       "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/lucas-dhonts-coward-im-kino-201812163.html",
-      "image_url": "https://media0.faz.net/image/w920/0ce6b9e4ca0a/w3529h1512x0y1097/202612/95d7df03-f3a6-498b-a115-646cb262fca1/pierre-emmanuel-macchia-mit.webp",
+      "image_url": "https://media0.faz.net/image/w1100/e915a76ff949/w3529h1985x0y294/202612/95d7df03-f3a6-498b-a115-646cb262fca1/pierre-emmanuel-macchia-mit.webp",
       "image_title": "Pierre (Emmanuel Macchia) mit seinen Kameraden in Lukas Dhonts „Coward“"
-    },
-    {
-      "title": "Bei der „Tagesschau“: Susanne Holst hört auf",
-      "teaser": "„Es war mir eine große Freude“: Eine Viertelstunde lang moderiert Susanne Holst wie gewohnt die „Tagesschau“ – dann verabschiedet sie sich.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/susanne-holst-verabschiedet-sich-nach-25-jahren-von-der-tagesschau-accg-201817394.html",
-      "image_url": "https://media0.faz.net/image/w1100/9adba345895d/w5034h2832x1110y20/202612/a186a186-3a4a-4e8e-a37e-d16a4f3cbc04/susanne-holst.webp",
-      "image_title": "Susanne Holst"
-    },
-    {
-      "title": "Im Alter von 90 Jahren: Schauspielerin Gudrun Ritter ist gestorben",
-      "teaser": "Die Schauspielerin ist im Alter von 90 Jahren gestorben. Lange stand Gudrun Ritter auf der Theaterbühne - und vor der Kamera.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/schauspielerin-gudrun-ritter-mit-90-jahren-gestorben-201816939.html",
-      "image_url": "https://media0.faz.net/image/w1100/245f38bb7cde/w6000h3375x0y313/202612/76b65b72-21b7-4857-8f80-283e64229c32/die-schauspielerin-gudrun.webp",
-      "image_title": "Die Schauspielerin Gudrun Ritter bei der Vergabe des Götz George Preises im Jahr 2021."
     },
     {
       "title": "F.A.Z.-Jahresrückblick: Das sind die Pop-Alben des Jahres 2026",
@@ -281,10 +281,17 @@
       "image_title": "Zwischenstopp in Berlin, 2002: Patti Smith im Café Einstein (Stammhaus, Kurfürstenstraße, heute geschlossen)"
     },
     {
+      "title": "Copan in São Paulo: In diesem Haus leben 3500 Menschen – und es verfällt",
+      "teaser": "Ein Verwalter will das Gebäude Copan in São Paulo als Ganzes vermarkten, doch ein Architekt will Oscar Niemeyers Erbe schützen. Währenddessen verschwinden Mahagonischränke und Marmorplatten – und das Geld für die Fassade reicht nicht.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/die-gefaehrdete-sanierung-von-niemeyers-wohngebaeude-copan-accg-201314950.html",
+      "image_url": "https://media0.faz.net/image/w920/34b978822ddb/w5000h2142x0y595/202608/43601.0.2392154923/hochhaus-mit-hueftschwung.webp",
+      "image_title": "Hochhaus mit Hüftschwung: Oscar Niemeyers Copan in São Paulo, gesehen vom Restaurant Terraço Itália"
+    },
+    {
       "title": "Fund in Rom: Michelangelos verborgener Dämon am Petersdom",
       "teaser": "Nicht alle Tage wird ein neues Werk von Michelangelo entdeckt. Nun ist einem italienischen Forscher genau dies gelungen. Unser Autor war dafür auf dem Dach des Petersdoms in Rom.",
       "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/daemon-von-michelangelo-im-petersdom-entdeckt-201799548.html",
-      "image_url": "https://media0.faz.net/image/w920/faefaa7c2a51/w2970h1272x0y151/202612/90eb0347-f168-44d5-b0af-2ff1251083c2/aus-michelangelos-werkstatt.webp",
+      "image_url": "https://media0.faz.net/image/w1100/5555ff028a60/w2555h1437x209y13/202612/90eb0347-f168-44d5-b0af-2ff1251083c2/aus-michelangelos-werkstatt.webp",
       "image_title": "Aus Michelangelos Werkstatt der Phantasie: ein maskenhafter Dämon mit Flügeln vom Tympanon des zentralen Fensters der Südapsis von Sankt Peter in Rom"
     },
     {
@@ -293,13 +300,6 @@
       "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/f-a-z-ausstellungskalender-welche-museen-lohnen-sich-im-januar-2027-accg-201755982.html",
       "image_url": "https://media0.faz.net/image/w1100/1c3731451794/w3000h1687x0y122/202002/43600.0.16952742/dresdner-gemaeldegalerie-alte.webp",
       "image_title": "Dresdner Gemäldegalerie Alte Meister"
-    },
-    {
-      "title": "FAZ+Louvre-Architektin: Ein neuer Raum für die Mona Lisa",
-      "teaser": "In Doha hat sie nach Ideen Gerhard Richters gebaut, in New York und London Museen erweitert. Jetzt wird Annabelle Selldorf auch den Pariser Louvre renovieren. Wie geht die deutsche Architektin ihre Projekte an?",
-      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/annabelle-selldorf-renoviert-den-louvre-die-architektin-hinter-der-neuen-mona-lisa-halle-accg-201800160.html",
-      "image_url": "https://media0.faz.net/image/w1100/3d1aad583e0b/w2162h1216x465y493/202512/43601.0.1607374363/leonardo-da-vincis-mona-lisa.webp",
-      "image_title": "Leonardo da Vincis Mona Lisa und sehr viele Smartphones im Pariser Louvre, Dezember 2025"
     },
     {
       "title": "F.A.Z. Jahresrückblick: Die zehn teuersten Kunstwerke in Auktionen 2026",
@@ -323,10 +323,17 @@
       "image_title": "Eines der Toplose: Pokal in Form eines Schiffs, Georg Müllner, Nürnberg, 1625/1629, Taxe 70.000 bis 100.000 Euro"
     },
     {
+      "title": "Brief aus dem Krieg: Ich wünschte, ich würde mich verlieben",
+      "teaser": "Fast ein Jahr lang erzählte unsere iranische Autorin unter Pseudonym jede Woche von ihrem Leben mit und aus dem Irankrieg. Nun erscheint ihr Brief zum vorerst letzten Mal.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/iranische-autorin-schreibt-letzten-brief-aus-dem-krieg-201811928.html",
+      "image_url": "https://media0.faz.net/image/w920/a181e02903f7/w6000h2571x0y1357/202611/6ce83879-b4b0-4ae8-8855-0959a0219e04/sonnenuntergang-und-smog-ueber.webp",
+      "image_title": "Sonnenuntergang und Smog über Teheran"
+    },
+    {
       "title": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
       "teaser": "Medien und Politik sind sich einig: 2026 war ein schlechtes Jahr, das jetzt endlich zu Ende geht. Für die Familie unseres Autors hatte es zum Schluss aber eine gute Nachricht bereit, die ihn optimistisch ins neue Jahr schauen lässt.",
       "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/eine-ads-diagnose-kann-anspornend-sein-201813435.html",
-      "image_url": "https://media0.faz.net/image/w920/8c8a7767518d/w3000h1285x0y327/201201/431.0.48745399/fuer-manche-eltern-und-kinder.webp",
+      "image_url": "https://media0.faz.net/image/w1100/b22527e51770/w3000h1687x0y127/201201/431.0.48745399/fuer-manche-eltern-und-kinder.webp",
       "image_title": "Für manche Eltern und Kinder ist eine ADS-Diagnose ein Segen. Endlich erkennen sie eine Ursache für die Abgelenktheit im Schulunterricht."
     },
     {
@@ -335,13 +342,6 @@
       "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-dem-iran-krieg-teheran-ist-jetzt-ein-anderer-ort-accg-201798320.html",
       "image_url": "https://media0.faz.net/image/w1100/40850855e9ee/w4630h2604x0y47/202611/15d9453a-ba1c-4d2c-9353-d7633d25cd81/regen-ueber-teheran-ein-mann.webp",
       "image_title": "Regen über Teheran: Ein Mann mit Regenschirm geht über den Hauptbasar der Stadt."
-    },
-    {
-      "title": "FAZ+Familiengottesdienst: Warum interessiert sich die Kirche nicht für unsere Kinder?",
-      "teaser": "Zu Weihnachten kommen Menschen in die Kirche, die man für die Frohe Botschaft begeistern könnte. Warum langweilt man sie stattdessen? Gedanken zu einem Besuch in einem Berliner Familiengottesdienst im Advent.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/wenn-der-adventsgottesdienst-kinder-langweilt-201782463.html",
-      "image_url": "https://media0.faz.net/image/w1100/ddc7cf2a0a58/w5548h3121x0y578/202612/dc438de9-4506-4086-903b-2684a0800c0e/lasset-die-kindlein-zu-ihm.webp",
-      "image_title": "Lasset die Kindlein zu ihm kommen: Krippenspiel 2017 in der Basilika in Weingarten in Baden-Württemberg."
     },
     {
       "title": "Neuer „Lucky Luke“: Er ist ein einsamer Kuhhirte, weit weg von zu Hause",

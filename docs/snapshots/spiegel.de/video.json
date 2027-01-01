@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:09+00:00",
+  "timestamp": "2027-01-01T16:11:16+00:00",
   "url": "https://www.spiegel.de/video/",
   "response": {
     "status": 200
@@ -37,6 +37,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Silvesternacht in Deutschland »Ich würde mir einfach fürs nächste Jahr Frieden wünschen«",
+      "teaser": "Mehr als 200 Festnahmen in Berlin, zwei Tote bei Feuerwerksunfällen. Vielerorts wurde friedlich gefeiert. Beim Blick auf das neue Jahr treiben manche die Kriege in der Welt um. Von Fabius Leibrock",
+      "url": "https://www.spiegel.de/panorama/silvester-in-deutschland-mehr-als-200-festnahmen-und-zwei-tote-bei-feuerwerk-a-d3beb9ba-d11b-418e-91b3-05077a01d2fc",
+      "image_title": "»Ich würde mir einfach fürs nächste Jahr Frieden wünschen« - Reuters",
+      "author": "Fabius Leibrock"
+    },
     {
       "title": "Brandkatastrophe Crans-Montana »Ich sehe wieder ein wenig Licht«",
       "teaser": "Fünfzig Prozent seiner Haut sind verbrannt. Leonardo überlebte die Brandkatastrophe von Crans-Montana nur knapp, 41 Menschen starben in der Silvesternacht. Im Video spricht er über seinen Weg zurück ins Leben. Von Birgit Großekathöfer",
@@ -148,12 +155,6 @@
       "teaser": "Tannenbäume, Glühweinstände, feiernde Menschen – dann steuert der IS-Terrorist Anis Amri einen Lkw in die Menge. 13 Menschen sterben, mehr als 100 werden verletzt. Rekonstruktion des Anschlags, den die Behörden nicht verhinderten. Ein Video von Fabian Pieper und Jonathan Miske (Animation)",
       "url": "https://www.spiegel.de/panorama/gesellschaft/berlin-breitscheidplatz-anschlag-zehn-jahre-danach-die-tat-und-ihre-folgen-a-df815161-59ac-4dcc-b580-aa81c12cf3cb",
       "image_title": "Als ein Lkw 80 Meter über den Weihnachtsmarkt in Berlin raste - Bernd von Jutrczenka / dpa"
-    },
-    {
-      "title": "Abstimmung im US-Kongress »Trumps eiserner Griff um die Republikaner ist vorbei«",
-      "teaser": "Mit ungewöhnlich klaren Worten attackieren Abgeordnete seiner eigenen Partei US-Präsident Donald Trump. Zuvor hatten sie mit überwältigender Mehrheit sein Veto im Fall Jeffrey Epstein gekippt.",
-      "url": "https://www.spiegel.de/ausland/veto-von-donald-trump-im-fall-jeffrey-epstein-viele-republikaner-stimmen-im-us-kongress-dagegen-a-4fcee802-6704-4039-a44e-f9d959cbf485",
-      "image_title": "»Trumps eiserner Griff um die Republikaner ist vorbei« - Anna Rose Layden / REUTERS"
     }
   ]
 }

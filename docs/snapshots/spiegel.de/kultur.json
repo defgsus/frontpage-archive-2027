@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:05+00:00",
+  "timestamp": "2027-01-01T16:11:10+00:00",
   "url": "https://www.spiegel.de/kultur/",
   "response": {
     "status": 200
@@ -38,6 +38,13 @@
   ],
   "articles": [
     {
+      "title": "Der Schnellcheck zum Lindholm-»Tatort« Kinder an die Waffen, heut feiern wir Schützenfest!",
+      "teaser": "Schießstand im Hobbykeller, Alphamännchen mit kurzer Lunte: Kommissarin Lindholm ermittelt unter Sportschützen. Ein Aufreger-»Tatort«, der am stärksten wirkt, wenn er am leisesten ist. Von Christian Buß",
+      "url": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-charlotte-lindholm-schuetzenfest-im-schnellcheck-a-c58f16cf-2ddf-4bd8-92d5-114a5d41e9e1",
+      "image_title": "Kinder an die Waffen, heut feiern wir Schützenfest! - Frizzi Kurkhaus / NDR",
+      "author": "Christian Buß"
+    },
+    {
       "title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«?",
       "teaser": "Von Elisa von Hof",
       "url": "https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd",
@@ -56,6 +63,12 @@
       "teaser": "Für viele Menschen ist der beschwipste Sketch »Dinner for One« ein Muss zum Jahresende. Auch für Sie? Dann finden Sie hier alle Sendetermine am Silvestertag.",
       "url": "https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d",
       "image_title": "Hier läuft heute »Dinner for One« - Annemarie Aldag / NDR / picture alliance"
+    },
+    {
+      "title": "Cartoons des Monats Dezember",
+      "teaser": "Jeden Tag beschäftigen sich Karikaturisten und Karikaturistinnen mit den aktuellen Geschehnissen. Sehen Sie hier gesammelt die Cartoons des Monats Dezember.",
+      "url": "https://www.spiegel.de/kultur/literatur/cartoons-im-dezember-von-thomas-plassmann-klaus-stuttmann-julian-fiebach-miriam-wurster-leonard-riegel-helena-baumeister-a-79503bc0-d8d8-485a-9cd3-5bf0792ea01f",
+      "image_title": "Dezember - Klaus Stuttmann"
     },
     {
       "title": "Überraschender Auftritt Susanne Holst verabschiedet sich nach 25 Jahren von der »Tagesschau«",
@@ -149,18 +162,6 @@
       "url": "https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9",
       "image_title": "Das Schicksal ist ein wiehernder Verräter - Krzysztof Wiktor / ZDF",
       "author": "Wolfgang Höbel"
-    },
-    {
-      "title": "Ganz in Weiß Kanye West gibt Einblicke in seine Hochzeitsfeier",
-      "teaser": "Weiße Kleider, Rosenblätter, eingeblendete Gebetszeilen: Kanye West und Bianca Censori zeigen jüngste Bilder ihrer Hochzeitsfeier. Verheiratet sind die beiden aber schon länger.",
-      "url": "https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37",
-      "image_title": "Kanye West gibt Einblicke in seine Hochzeitsfeier - Presley Ann / Complex / Getty Images"
-    },
-    {
-      "title": "SPIEGEL Debatte Haben wir die richtigen Serien ausgezeichnet? Diskutieren Sie hier mit Kulturautor Michail Hengstenberg",
-      "teaser": "Unsere SPIEGEL-Jury hat die 100 besten Serien gekürt. Wie finden Sie die Auswahl und welche Serien fehlen Ihnen? Schreiben Sie uns Ihre Meinung in unserer Live-Debatte!",
-      "url": "https://www.spiegel.de/debatten/debatte/spiegel-serienkanon-haben-wir-die-richtigen-serien-ausgezeichnet-diskutieren-sie-mit-kulturautor-mi",
-      "image_title": "Haben wir die richtigen Serien ausgezeichnet? Diskutieren Sie hier mit Kulturautor Michail Hengstenberg"
     }
   ]
 }

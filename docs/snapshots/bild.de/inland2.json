@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:09+00:00",
+  "timestamp": "2027-01-01T16:11:14+00:00",
   "url": "https://www.bild.de/politik/inland/politik-inland/home-15682786.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,88 @@
   ],
   "articles": [
     {
-      "title": "Tankrabatt weg, Steuern rauf: Nach Mitternacht kam der Tank-Schock",
-      "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
-      "image_url": "https://images.bild.de/6b3612781dbc9f294681e27d/b31b838facd62bb3e721b5dac775162c,d1ed8436?w=656",
-      "image_title": "Tankrabatt weg, Steuern rauf: Nach Mitternacht kam der Tank-Schock"
+      "title": "Adenauer liebte fast 50 Jahre jüngere Nachbarstochter!: „Du gefielst mir als unreifes, junges Ding“",
+      "url": "https://www.bild.de/politik/inland/adenauer-liebte-fast-50-jahre-juengere-nachbarstochter-du-gefielst-mir-als-unreifes-junges-ding-6b37a38b0547fc4e3fd4c08b",
+      "image_url": "https://images.bild.de/6b37a38b0547fc4e3fd4c08c/7e51e1f13c95f6b1d2509d5c7480146c,422f7ab0?w=656",
+      "image_title": "Adenauer liebte fast 50 Jahre jüngere Nachbarstochter!: „Du gefielst mir als unreifes, junges Ding“"
     },
     {
-      "title": "„d-you“ startet Samstag: Wie sicher ist die neue Ausweis-App der Regierung?",
+      "title": "Der große BILD-Geldkalender: Wer 2027 wann wie viel mehr Lohn und Rente kriegt!",
+      "url": "https://www.bild.de/politik/inland/lohn-und-rente-2027-wer-wann-wie-viel-mehr-geld-bekommt-6b255f3c4a81c74d09009faa",
+      "image_url": "https://images.bild.de/6b255f3c4a81c74d09009fab/72f7764c6e547e6e166272a09ee501ba,ef9f0947?w=320",
+      "image_title": "Lohn und Rente 2027: Wer wann wie viel mehr Geld bekommt"
+    },
+    {
+      "title": "Sprung bei Benzin und Diesel: 12-Uhr-Regel ist weg: Tankstellen erhöhen trotzdem!",
+      "url": "https://www.bild.de/politik/inland/nach-grossem-ansturm-viele-tankstellen-sind-noch-tagelang-ohne-sprit-6b36129120b5bc5974c4ace9",
+      "image_url": "https://images.bild.de/6b36129120b5bc5974c4acea/bb3083f3d19faeb751a6db92e5b6af88,4c36a05f?w=320",
+      "image_title": "Benzin und Diesel: 12-Uhr-Regel ist weg! Tankstellen erhöhen mittags trotzdem"
+    },
+    {
+      "title": "Cyberangriff! Kanzler-Kritik auf CDU-Website: „Warum ist Friedrich Merz eigentlich noch im Amt?“",
+      "url": "https://www.bild.de/politik/inland/cduplus-nach-hackerangriff-offline-beitraege-gegen-merz-veroeffentlicht-6b377a5ba11b8fcd3185135c",
+      "image_url": "https://images.bild.de/6b377a5ba11b8fcd3185135c/59e21f797ae947833cecd972f592b876,536046d1?w=320",
+      "image_title": "CDUplus nach Hackerangriff offline: Beiträge gegen Merz veröffentlicht"
+    },
+    {
+      "title": "Und das zwei Jahre lang: SPD-Politikerin kassierte volles Gehalt für halbe Arbeit",
+      "url": "https://www.bild.de/politik/inland/hannover-bei-vollem-gehalt-spd-politikerin-arbeitete-zwei-jahre-nur-halbtags-6b3783caa11b8fcd31851442",
+      "image_url": "https://images.bild.de/6b3783caa11b8fcd31851443/610479fea2713b105e0605964d2484e0,6bb09981?w=320",
+      "image_title": "Hannover: Bei vollem Gehalt! SPD-Politikerin arbeitete zwei Jahre nur halbtags"
+    },
+    {
+      "title": "Arzt-Termine, Notarzt, Zuzahlung: Alles anders ab 2027!",
+      "url": "https://www.bild.de/politik/inland/arzt-termine-notarzt-zuzahlung-alles-anders-ab-2027-6b2a4731b3d7a2398e63f873",
+      "image_url": "https://images.bild.de/6b2a4731b3d7a2398e63f874/d5fb6f19a7f5bdc51977c15804606669,2142cc17?w=656",
+      "image_title": "Arzt-Termine, Notarzt, Zuzahlung: Alles anders ab 2027!"
+    },
+    {
+      "title": "Wehrbeauftragter warnt vor Attacken: Russland wird 2027 testen, wie weit es gehen kann",
+      "teaser": "Berlin – Russische Sabotage und Cyberangriffe könnten jederzeit auch Deutschland treffen.",
+      "url": "https://www.bild.de/politik/inland/wehrbeauftragter-warnt-russland-wird-2027-testen-wie-weit-es-gehen-kann-6b3768005a25007e0a373848",
+      "image_url": "https://images.bild.de/6b3768005a25007e0a373848/4ff9214a47142c876ccbb749861dc152,41d84dcb?w=320",
+      "image_title": "Wehrbeauftragter warnt: Russland wird 2027 testen, wie weit es gehen kann"
+    },
+    {
+      "title": "„d-you“ startet am Samstag: Wie sicher ist die neue Ausweis-App der Regierung?",
+      "teaser": "Manipulierte Apps können PINs abfangen und digitale Identitäten gefährden.",
       "url": "https://www.bild.de/politik/inland/so-sicher-ist-die-neue-app-fuer-ausweise-d-you-von-der-bundesregierung-6b3652bd4c0bb151399da1bf",
-      "image_url": "https://images.bild.de/6b3652bd4c0bb151399da1bf/ade01ae025669ef0af68cfefbe2d316e,52a20c9b?w=320",
+      "image_url": "https://images.bild.de/6b3652bd4c0bb151399da1bf/3f63de8150b64d4aa2356ded7f2cb863,52a20c9b?w=320",
       "image_title": "So sicher ist die neue App für Ausweise d-you von der Bundesregierung"
     },
     {
+      "title": "Tankrabatt weg, Steuern steigen: Nach Mitternacht kam der Tank-Schock",
+      "teaser": "Kraftstoff kostet wieder über zwei Euro; der Deckel dämpft nur Preisspitzen.",
+      "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
+      "image_url": "https://images.bild.de/6b3612781dbc9f294681e27d/4aad35760c9e0c793885588824621510,dda41317?w=320",
+      "image_title": "Tankrabatt weg, Steuern steigen: Nach Mitternacht kam der Tank-Schock"
+    },
+    {
       "title": "BILD-Netto-Rechner: Wie viel teurer wird 2027 für meine Familie?",
+      "teaser": "Höherer Mindestlohn und Rentenplus bringen Entlastung, doch Sprit und Abgaben kosten mehr.",
       "url": "https://www.bild.de/politik/inland/aenderungen-2027-wo-mehr-geld-bleibt-und-was-teurer-wird-6b3631c6a11b8fcd3185023c",
-      "image_url": "https://images.bild.de/6b3631c6a11b8fcd3185023d/d4edb00bbabec5fc0e7a9c60aa4495db,6a8e0a6a?w=320",
+      "image_url": "https://images.bild.de/6b3631c6a11b8fcd3185023c/ef186b4b9ca532d949b6cab08cc5b66b-landscape,87e0ab8a?w=320",
       "image_title": "Änderungen 2027: Wo mehr Geld bleibt – und was teurer wird"
     },
     {
       "title": "Iran-Krieg, Siegmund-Wahl, WM-Blamage: Das Jahr 2026 in Eilmeldungen",
+      "teaser": "Die Zahl der Kurznachrichten erreicht den höchsten Stand seit 17 Jahren.",
       "url": "https://www.bild.de/politik/inland/iran-krieg-siegmund-wahl-wm-blamage-das-jahr-2026-in-eilmeldungen-6b3672745a25007e0a372ca2",
-      "image_url": "https://images.bild.de/6b3672745a25007e0a372ca3/07fbf137e60665095bb9dbcfa57c8769,24250427?w=320",
+      "image_url": "https://images.bild.de/6b3672745a25007e0a372ca2/55971296969befe99587b97802e1ce80-landscape,b114ef4e?w=320",
       "image_title": "Iran-Krieg, Siegmund-Wahl, WM-Blamage: Das Jahr 2026 in Eilmeldungen"
     },
     {
       "title": "Teuer gebaut, streng bewacht: BND-Zentrale wird zur Knips-Verbotszone",
+      "teaser": "Ein beliebtes Foto-Motiv in der Hauptstadt Berlin ist für Schnappschüsse nun streng tabu.",
       "url": "https://www.bild.de/politik/inland/teuer-gebaut-streng-bewacht-bnd-zentrale-wird-zur-knips-verbotszone-6b366e2a5a25007e0a372c3d",
-      "image_url": "https://images.bild.de/6b366e2a5a25007e0a372c3d/34f31fed64e54f04a2d2cb9bf9b6a66b,f99c5593?w=320",
+      "image_url": "https://images.bild.de/6b366e2a5a25007e0a372c3d/0c54d4db71866a09b51f1fbcb7e5668e-landscape,9be7de8b?w=320",
       "image_title": "Teuer gebaut, streng bewacht: BND-Zentrale wird zur Knips-Verbotszone"
     },
     {
       "title": "Interne Fraktionsklausur: AfD plant Renten-Angriff auf Schwarz-Rot",
+      "teaser": "Die AfD geht in der Rentenpolitik voll auf Konfrontationskurs mit der Regierung!",
       "url": "https://www.bild.de/politik/inland/interne-fraktionsklausur-afd-plant-renten-angriff-auf-schwarz-rot-6b360ffb5a25007e0a3725c1",
-      "image_url": "https://images.bild.de/6b360ffb5a25007e0a3725c2/c8d0ebbe4462cf703eb5bb054f00bcb5,21ce3110?w=656",
+      "image_url": "https://images.bild.de/6b360ffb5a25007e0a3725c1/bd3c1227dee6d7d4f3dbc5ee64f121ea-landscape,d880ea56?w=320",
       "image_title": "Interne Fraktionsklausur: AfD plant Renten-Angriff auf Schwarz-Rot"
     },
     {
@@ -168,55 +217,6 @@
       "url": "https://www.bild.de/politik/inland/im-januar-entscheidet-sich-das-schicksal-von-37-galeria-kaufhaeusern-6b33aab65a25007e0a36fea6",
       "image_url": "https://images.bild.de/6b33aab65a25007e0a36fea6/2bf134ef3bee395d1500c4df8ffb5f44,da677073?w=320",
       "image_title": "Im Januar entscheidet sich das Schicksal von 37 Galeria-Kaufhäusern"
-    },
-    {
-      "title": "Neujahrsansprache des Bundeskanzlers: Merz warnt vor unbezahlbarem Sozialstaat",
-      "teaser": "In seiner Neujahrsansprache ruft der Kanzler zu Geduld, Zusammenhalt und Optimismus auf.",
-      "url": "https://www.bild.de/politik/inland/friedrich-merz-seien-wir-geduldig-wenn-demokratie-zeit-braucht-6b3511185a25007e0a37192f",
-      "image_url": "https://images.bild.de/6b3511185a25007e0a37192f/9b377a5ab55db5900077f1d1701cb72c-landscape,1d47f6a8?w=320",
-      "image_title": "Friedrich Merz: „Seien wir geduldig, wenn Demokratie Zeit braucht“"
-    },
-    {
-      "title": "Nach mehr als 12 Jahren im Amt: Landrat tritt aus SPD aus und fordert Ende der Brandmauer",
-      "teaser": "Markus Bauer kritisiert den Parteikurs und mangelnde Hilfe für Kommunen.",
-      "url": "https://www.bild.de/politik/inland/markus-bauer-verlaesst-spd-streit-um-kurs-und-afd-brandmauer-6b3549f8a11b8fcd3184f80b",
-      "image_url": "https://images.bild.de/6b3549f8a11b8fcd3184f80b/9365a34498c19c0e83f4091651f4ef76-landscape,b1b899b5?w=320",
-      "image_title": "Markus Bauer verlässt SPD: Streit um Kurs und AfD-Brandmauer"
-    },
-    {
-      "title": "Es geht um 126.000 Euro: SPD-Frau bekommt volles Gehalt für halbe Arbeit",
-      "teaser": "Im Sozialministerium gab es zwei Jahre bezahlte Freistellung; die CDU verlangt Aufklärung.",
-      "url": "https://www.bild.de/politik/inland/niedersachsen-halbe-arbeitszeit-volles-gehalt-6b352eb2c30273e51803ebdf",
-      "image_url": "https://images.bild.de/6b352eb2c30273e51803ebdf/00992ab5bb0a4955d41d2c27fdf0f43d-landscape,9c18b714?w=320",
-      "image_title": "Niedersachsen: Halbe Arbeitszeit, volles Gehalt"
-    },
-    {
-      "title": "BILD-Rechner: Hier lohnt sich das Tanken im Ausland",
-      "teaser": "Ab Januar steigen die Preise für Benzin und Diesel; ein Rechner vergleicht Fahrtkosten.",
-      "url": "https://www.bild.de/politik/inland/spritpreise-steigen-so-finden-sie-guenstige-tankstellen-im-ausland-6b3534805a25007e0a371c91",
-      "image_url": "https://images.bild.de/6b3534805a25007e0a371c91/5845be0126d6ea166429ef3166eaf9ce-landscape,3b2c8a8?w=320",
-      "image_title": "Spritpreise steigen: So finden Sie günstige Tankstellen im Ausland"
-    },
-    {
-      "title": "Mehr Geld im Alter: Zum Start des Renten-Depots! Das raten die Experten",
-      "teaser": "Ab 2027 fördert der Staat private Altersvorsorge; Experten warnen vor hohen Kosten.",
-      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-was-rentenexperten-jetzt-wirklich-raten-6b2a7f9485328b2dcf4ead7b",
-      "image_url": "https://images.bild.de/6b2a7f9485328b2dcf4ead7b/dc5edfe4987e91251beefb78f9acc4a1-landscape,bc2ef159?w=320",
-      "image_title": "Altersvorsorgedepot: Was Rentenexperten jetzt wirklich raten"
-    },
-    {
-      "title": "Geld vom Staat: Das müssen Sie über das neue Renten-Depot wissen",
-      "teaser": "Ab 2027 bezuschusst der Staat die private Altersvorsorge schon bei kleinen Einzahlungen.",
-      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-schon-10-euro-im-monat-bringen-foerderung-6b2a5919304ac5b55875fe7d",
-      "image_url": "https://images.bild.de/6b2a5919304ac5b55875fe7d/95b29feb4de279c2056bac6556df90d4-landscape,47e39d34?w=320",
-      "image_title": "Altersvorsorgedepot: Schon 10 Euro im Monat bringen Förderung"
-    },
-    {
-      "title": "Exklusiv! Taskforces gegen Reise-Frust: Was wird 2027 besser, Frau Bahn-Chefin?",
-      "teaser": "Wichtigste Eigenschaft für Bahn-Fahrer: Geduld! Und das wird auch 2027 so bleiben.",
-      "url": "https://www.bild.de/politik/inland/bahn-chefin-palla-drei-service-plaene-fuer-2027-6b33affea11b8fcd3184d9f7",
-      "image_url": "https://images.bild.de/6b33affea11b8fcd3184d9f7/b7d5fb9d687a15465bb249f02b0abd31,928f9c61?w=320",
-      "image_title": "Bahn-Chefin Palla: Drei Service-Pläne für 2027"
     },
     {
       "title": "Neujahrsansprache des Bundeskanzlers: Merz fordert Arbeit „mit Herz und Hand“",

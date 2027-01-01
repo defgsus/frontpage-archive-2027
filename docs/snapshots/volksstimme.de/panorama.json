@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:56+00:00",
+  "timestamp": "2027-01-01T16:10:57+00:00",
   "url": "https://www.volksstimme.de/panorama",
   "response": {
     "status": 200
@@ -44,39 +44,49 @@
   ],
   "articles": [
     {
-      "title": "Rund 20 Böllerverletzte im Berliner Unfallkrankenhaus",
-      "url": "https://www.volksstimme.de/panorama/rund-20-bollerverletzte-im-berliner-unfallkrankenhaus-4382430",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/4e1d4b95-a12e-40d8-8580-ab69c7dac0a0.jpeg?rect=0%2C108%2C2048%2C1152&width=100",
-      "image_title": "Verlorene Fingerteile, verletzte Weichteile: Beim Böllern in der Hauptstadt wurden wieder etliche Menschen versehrt - einige von ihnen schwer.",
-      "topic": "Bilanz der Silvesternacht"
+      "title": "Waffen und Messer in Silvesternacht an Berliner Bahnhöfen",
+      "url": "https://www.volksstimme.de/panorama/waffen-und-messer-in-silvesternacht-an-berliner-bahnhofen-4382612",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/2ef35dea-e161-4f05-b9c2-ae729f819048.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Bundespolizisten haben am S-Bahnhof Hackescher Markt zwei Männer festgenommen, die mit einer scharfen Waffe unterwegs waren. (Symbolbild)",
+      "topic": "Bundespolizei"
     },
     {
-      "title": "2027 startet meist friedlich - Wieder tödliche Böllerunfälle",
-      "url": "https://www.volksstimme.de/panorama/2027-startet-meist-friedlich-wieder-todliche-bollerunfalle-4382310",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3c282610-9594-4530-b1f8-534ad75157b9.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Meist - wie hier am Hamburger Hafen - ging es fröhlich zu.",
+      "title": "So verlief der Jahreswechsel in Thüringen",
+      "url": "https://www.volksstimme.de/panorama/so-verlief-der-jahreswechsel-in-thuringen-4382394",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/7510db6c-3b1f-4cae-9d27-24c2bd0229d0.jpeg?rect=0%2C103%2C2048%2C1152&width=100",
+      "image_title": "Durch Böller wurden in diesem Jahr wieder mehrere Menschen in Thüringen verletzt. (Archivbild)",
+      "topic": "Silvesternacht"
+    },
+    {
+      "title": "Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
+      "url": "https://www.volksstimme.de/panorama/auto-erfasst-zwei-fussganger-auf-gehweg-ein-mensch-stirbt-4382607",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/335c290a-2799-41ad-8806-94698f6e482e.jpeg?rect=0%2C104%2C2048%2C1152&width=100",
+      "image_title": "Ein Auto erfasste am Neujahrsmorgen zwei Fußgänger - einer von ihnen überlebte den schweren Unfall nicht. (Symbolbild)",
+      "topic": "Schwerer Verkehrsunfall"
+    },
+    {
+      "title": "Steine auf Gleise der Döllnitzbahn gelegt",
+      "url": "https://www.volksstimme.de/panorama/steine-auf-gleise-der-dollnitzbahn-gelegt-4382596",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/6634aa0f-ef72-4500-b670-28a6d910ff22.jpeg?rect=92%2C0%2C1865%2C1049&width=100",
+      "image_title": "Unbekannte haben Steine auf die Gleise der Döllnitzbahn gelegt. (Archivbild)",
+      "topic": "Lok beschädigt"
+    },
+    {
+      "title": "82-Jährige nach Wohnhausbrand vermisst",
+      "url": "https://www.volksstimme.de/panorama/82-jahrige-nach-wohnhausbrand-vermisst-4382592",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/486eb966-6b58-41db-82c5-95f779f4d75e.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "In der Silvesternacht kam es in dem Einfamilienhaus in Wulfen im Landkreis Anhalt-Bitterfeld zum Brand. (Symbolbild)",
+      "topic": "Feuer in Silvesternacht"
+    },
+    {
+      "title": "Tote, Verletzte, Angriffe - dennoch positive Silvesterbilanz",
+      "url": "https://www.volksstimme.de/panorama/tote-verletzte-angriffe-dennoch-positive-silvesterbilanz-4382310",
       "topic": "Jahreswechsel"
     },
     {
-      "title": "Toter bei Böllerunfall in der Prignitz",
-      "url": "https://www.volksstimme.de/panorama/toter-bei-bollerunfall-in-der-prignitz-4382426",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3f15b4f4-d63e-47c1-9ced-945584291505.jpeg?rect=0%2C156%2C2048%2C1152&width=100",
-      "image_title": "Der Unfall steht laut Polizei in Zusammenhang mit Böllern. (Symbolbild)",
-      "topic": "Unfall"
-    },
-    {
-      "title": "Tödlicher Feuerwerksunfall überschattet Silvesternacht",
-      "url": "https://www.volksstimme.de/panorama/todlicher-feuerwerksunfall-uberschattet-silvesternacht-4382425",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/a3882d6b-28d8-494f-9d97-33ccf4e849ed.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "In Niedersachsen starb ein Mann nach einem Unfall mit Feuerwerk. (Symbolfoto)",
-      "topic": "Erste Bilanz in Niedersachsen"
-    },
-    {
-      "title": "Retreats für mehr Achtsamkeit: Klöster in Brandenburg",
-      "url": "https://www.volksstimme.de/panorama/retreats-fur-mehr-achtsamkeit-kloster-in-brandenburg-4382421",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3b2b37f3-b52c-4b37-9803-ddcf9e6af338.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "In Heiligengrabe gibt es Kurse und Einzeleinkehr. (Archivbild)",
-      "topic": "Auszeit und Einkehr"
+      "title": "31-Jähriger sprengt sich mit Kugelbombe in den Tod",
+      "url": "https://www.volksstimme.de/panorama/31-jahriger-sprengt-sich-mit-kugelbombe-in-den-tod-4382426",
+      "topic": "Silvesternacht"
     },
     {
       "title": "Staatsanwalt: Holt will nicht 20 Jahre in Dubai verbringen",
@@ -84,19 +94,9 @@
       "topic": "Geflüchteter Windkraftbetrüger"
     },
     {
-      "title": "Sachsen-Anhalt stellt trotz Haushaltssperre Referendare ein",
-      "url": "https://www.volksstimme.de/panorama/sachsen-anhalt-stellt-trotz-haushaltssperre-referendare-ein-4381777",
-      "topic": "Schulen"
-    },
-    {
-      "title": "AfD-Politiker Baumann: Wahl in Magdeburg nur Zwischenschritt",
-      "url": "https://www.volksstimme.de/panorama/afd-politiker-baumann-wahl-in-magdeburg-nur-zwischenschritt-4370078",
-      "topic": "Ministerpräsidentenwahl"
-    },
-    {
-      "title": "Unterstützung für die Arbeitssuche: Projekte laufen weiter",
-      "url": "https://www.volksstimme.de/panorama/unterstutzung-fur-die-arbeitssuche-projekte-laufen-weiter-4381114",
-      "topic": "Arbeitsmarktintegration"
+      "title": "Auto fährt in Adlershof auf Marktplatz - drei Verletzte",
+      "url": "https://www.volksstimme.de/panorama/auto-fahrt-in-adlershof-auf-marktplatz-drei-verletzte-4382314",
+      "topic": "Schwerer Unfall"
     },
     {
       "title": "Die ollen Römer sind an allem Schuld",
@@ -134,6 +134,13 @@
       "topic": "Aufgespießt"
     },
     {
+      "title": "Bill Kaulitz teilt Bilder nach Schönheits-OP",
+      "url": "https://www.volksstimme.de/panorama/stars/bill-kaulitz-teilt-bilder-nach-schonheits-op-4382467",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/4434f0bf-ea2c-4d3c-b116-32f44ca6dc07.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Bill Kaulitz berichtet selbst über seine Schönheits-OP. (Archivbild)",
+      "topic": "Leute"
+    },
+    {
       "title": "Queeres Kinojahr 2027: Werden es auch die schwulsten Oscars?",
       "url": "https://www.volksstimme.de/panorama/stars/queeres-kinojahr-2027-werden-es-auch-die-schwulsten-oscars-4382406",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/68703a9c-4507-4ca5-b792-bba82a398ed8.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
@@ -162,27 +169,6 @@
       "topic": "Ehrungen des Königshauses"
     },
     {
-      "title": "„Boxhagener Platz“: Schauspielerin Gudrun Ritter ist tot",
-      "url": "https://www.volksstimme.de/panorama/stars/boxhagener-platz-schauspielerin-gudrun-ritter-ist-tot-4381809",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/d9456cf6-6d35-4a7d-b00c-90b9358a7147.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Schauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. (Archivbild)",
-      "topic": "Theater, Film und Fernsehen"
-    },
-    {
-      "title": "Schulze kündigt Neuwahl des CDU-Landesvorstands an - Müller will kandidieren",
-      "url": "https://www.volksstimme.de/panorama/vermischtes/cdu-wahl-niederlage-sven-schulze-sepp-mueller-kandidatur-4315685",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/09/07/d3bd7a0d-6ab3-44fc-9124-b8bca36ffcc0.jpeg?rect=0%2C14%2C2875%2C1617&width=100",
-      "image_title": "Sachsen-Anhalts derzeitiger Ministerpräsident Sven Schulze zieht Konsequenzen nach der Niederlage bei der Landtagswahl. Im Herbst soll es eine Neuwahl für den CDU-Landesvorstand geben.",
-      "topic": "Nach Landtagswahlen in Sachsen-Anhalt"
-    },
-    {
-      "title": "Revolverheld Merz",
-      "url": "https://www.volksstimme.de/panorama/vermischtes/revolverheld-merz-4282764",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/07/09/c33015d6-94d6-4cd9-b39a-b82fd5ee8540.jpeg?rect=0%2C83%2C2048%2C1151&width=100",
-      "image_title": "<source><sha1>Tb1l2f9oYf6Wsb4oO0e6595tU5f</sha1><p>Das Entschlossene, das Django-Mäßige hat ihm schon immer ein bisschen gefehlt. So sehr er sich auch mühte – Bundeskanzler Friedrich Merz (CDU) kann einfach nicht glaubhaft die große Härte. Die es bei einem Staatenlenker definitiv manchmal braucht. </p><p>Das hat der türkische Präsident Recep Tayyip Erdogan offensichtlich messerscharf erkannt. Und unseren Kanzler umgehend mit ein paar einschlägigen Argumenten versorgt.</p><p>In Form eines scharfen Revolvers. Eine Schachtel Munition obendrauf, um auch komplexere Argumentationslinien durchsetzen zu können. Okay, nicht nur Merz bekam so eine Knarre, alle hochrangigen Teilnehmer des Nato-Gipfels in Ankara wurden damit versorgt. Briten-Premier Keir Starmer hat es ausgeplaudert.</p><p>Merz hat das Geschenk lieber dem deutschen Botschafter in der Türkei übergeben. Der soll es im Einklang mit allen waffenrechtlichen Bestimmungen ordnungsgemäß nach Deutschland transferieren, wo dem Revolver einen Platz im Devotionalien-Kabinett der Bundesregierung winkt. </p><p>Knallharte Kanzler-Entscheidung, fast ein bisschen Django-mäßig. </p>",
-      "topic": "Aufgespießt"
-    },
-    {
       "title": "Nach Angriff in Dölzig: Das sagt Carmen Zander über erschossenen Tiger",
       "url": "https://www.volksstimme.de/panorama/vermischtes/carmen-zander-tiger-angriff-doelzig-statement-4253839",
       "image_url": "https://bmg-images.forward-publishing.io/2026/05/21/340c2eea-aa3f-41ba-b73b-f99afd6542e4.jpeg?rect=0%2C174%2C3088%2C1737&width=100",
@@ -204,144 +190,158 @@
       "topic": "Frost Mitte Mai"
     },
     {
-      "title": "100.000 Euro Schaden bei Dachstuhlbrand in Roßwein",
-      "url": "https://www.volksstimme.de/panorama/100-000-euro-schaden-bei-dachstuhlbrand-in-rosswein-4382415",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3a5707a1-0d9b-4bf6-ba73-bb2144395ea1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Es wurde niemand verletzt. (Symbolbild)",
-      "topic": "Brände"
+      "title": "DDR-Sensation 1986: Wie die Concorde plötzlich am Flughafen Leipzig landete",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/flughafen-leipzig-halle-ddr-concorde-landung-geschichte-4225584",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/03/31/0e761195-6286-46ac-968a-9035e3790233.jpeg?rect=0%2C158%2C4000%2C2250&width=100",
+      "image_title": "Die Concorde der Air France landete erstmalig 1986 am Flughafen Leipzig. Damals brachte die Maschine Gäste zur Leipziger Frühjahrsmesse.",
+      "topic": "Zur Frühjahrsmesse"
+    },
+    {
+      "title": "DDR-Kreuzfahrtlegende \"Völkerfreundschaft\": So wurde das Schiff zur Ost-Ikone",
+      "url": "https://www.volksstimme.de/panorama/vermischtes/voelkerfreundschaft-traumschiff-ddr-kult-reisen-urlaub-4218927",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/05/05/e0a2f0a0-6719-4577-b583-a4a15627dc8d.jpeg?rect=0%2C153%2C4000%2C2250&width=100",
+      "image_title": "Die \"Völkerfreundschaft\" war für viele Bürger in der DDR ein seltenes Fenster zur Welt und ein Symbol für Fernweh.",
+      "topic": "Traumschiff der Ostdeutschen"
+    },
+    {
+      "title": "Kalte Tradition - Neujahrsschwimmen in Niedersachsen",
+      "url": "https://www.volksstimme.de/panorama/kalte-tradition-neujahrsschwimmen-in-niedersachsen-4382594",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/bb0424b2-24c6-4031-83a7-93014fb08d17.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Hunderte Menschen begrüßten das neue Jahr auf Norderney mit einem Sprung in die Nordsee.",
+      "topic": "Anbaden"
+    },
+    {
+      "title": "Kugelbombe tötet Mann - Silvester-Krawall in Potsdam",
+      "url": "https://www.volksstimme.de/panorama/kugelbombe-totet-mann-silvester-krawall-in-potsdam-4382587",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e289623e-a078-4bd4-94b2-f33b136a1311.jpeg?rect=0%2C102%2C2048%2C1152&width=100",
+      "image_title": "Wie gefährlich Feuerwerkskörper sein können, zeigte sich in der Silvesternacht in Brandenburg. (Symbolbild)",
+      "topic": "Unruhige Silvesternacht"
+    },
+    {
+      "title": "Mutmaßlicher Cyberangriff - Landtag betroffen",
+      "url": "https://www.volksstimme.de/panorama/mutmasslicher-cyberangriff-landtag-betroffen-4382551",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/092f6764-b6c8-4bea-b826-2ecbbe712986.jpeg?rect=0%2C104%2C2048%2C1152&width=100",
+      "image_title": "Ein Dienstleister des Brandenburger Landtags ist mutmaßlich von einem Cyberangriff betroffen. (Archivbild)",
+      "topic": "Möglicher Hackerangriff"
+    },
+    {
+      "title": "Geflügelpest in Bad Zwischenahn - Aufstallung angeordnet",
+      "url": "https://www.volksstimme.de/panorama/geflugelpest-in-bad-zwischenahn-aufstallung-angeordnet-4382582",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/10534aaa-2f3c-439b-b3fc-90238fdb7f84.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Von einem Ausbruch der Geflügelpest im Landkreis Ammerland ist auch die Stadt Oldenburg betroffen. (Symbolbild)",
+      "topic": "Etwa 700 Tiere in dem Bereich"
+    },
+    {
+      "title": "Friedo, Valentina und Co - Neujahrsbabys in Sachsen",
+      "url": "https://www.volksstimme.de/panorama/friedo-valentina-und-co-neujahrsbabys-in-sachsen-4382543",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/15b9bc0a-e153-47ce-985d-965d0cacd616.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "In Sachsen sind Neujahrsbabys zur Welt gekommen. (Symbolbild)",
+      "topic": "Große Freude"
+    },
+    {
+      "title": "Betrunkener rast mit Auto in Solarpark - hoher Schaden",
+      "url": "https://www.volksstimme.de/panorama/betrunkener-rast-mit-auto-in-solarpark-hoher-schaden-4382576",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/88e65770-40f5-471e-8787-a853f063913e.jpeg?rect=0%2C111%2C2048%2C1152&width=100",
+      "image_title": "Die Polizei hat den Führerschein des Mannes sichergestellt. (Symbolbild)",
+      "topic": "Unfall"
+    },
+    {
+      "title": "Müllabfuhr räumt tonnenweise Überbleibsel von Silvester weg",
+      "url": "https://www.volksstimme.de/panorama/mullabfuhr-raumt-tonnenweise-uberbleibsel-von-silvester-weg-4382571",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/a781a363-34c9-4f4b-ae87-640940df974e.jpeg?rect=0%2C97%2C2048%2C1152&width=100",
+      "image_title": "Die Stadtreinigung hat nach Silvester viel zu tun.",
+      "topic": "Silvester"
+    },
+    {
+      "title": "Mehr Silvester-Einsätze der Polizei",
+      "url": "https://www.volksstimme.de/panorama/mehr-silvester-einsatze-der-polizei-4382565",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/6adb0870-9b84-4aaa-9a79-2316d641f2f2.jpeg?rect=1%2C0%2C2046%2C1151&width=100",
+      "image_title": "Die Silvesternacht war von zahlreichen Rettungseinsätzen überschattet. (Symbolbild)",
+      "topic": "Folgen des Feuerwerks"
+    },
+    {
+      "title": "Hunderte starten in Jena mit Neujahrsschwimmen ins Jahr",
+      "url": "https://www.volksstimme.de/panorama/hunderte-starten-in-jena-mit-neujahrsschwimmen-ins-jahr-4382563",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/a76d3d3b-0b7c-4a77-a38b-2e68070520c6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Teils trugen die Teilnehmer bunte Kostüme.",
+      "topic": "Neujahr"
+    },
+    {
+      "title": "Einbruch: Tankstellentür in der Silvesternacht aufgesprengt",
+      "url": "https://www.volksstimme.de/panorama/einbruch-tankstellentur-in-der-silvesternacht-aufgesprengt-4382559",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/a3ff7d2d-36a9-45f6-a876-02558b6977b8.jpeg?rect=0%2C98%2C2048%2C1152&width=100",
+      "image_title": "Mindestens drei maskierte Einbrecher drangen in die Tankstelle ein und klauten Tabakwaren. (Symbolbild)",
+      "topic": "Tabakwaren gestohlen"
     },
     {
       "title": "Stürmisch, teils weiß und glatt - so startet das Wetterjahr",
       "url": "https://www.volksstimme.de/panorama/sturmisch-teils-weiss-und-glatt-so-startet-das-wetterjahr-4382411",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/09c7b534-3137-4665-8f8e-e9930058d80c.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Das neue Wetterjahr startet mit einem wilden Mix.",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/52f77077-3041-4744-b184-27172c8d26d3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Auch in anderen Teilen Süddeutschlands kann es Sturmböen geben.",
       "topic": "Vorhersage"
     },
     {
-      "title": "Berliner Feuerwehr zieht positive Silvesterbilanz",
-      "url": "https://www.volksstimme.de/panorama/berliner-feuerwehr-zieht-positive-silvesterbilanz-4382412",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/1423707e-7d76-4679-9d25-5ab491b50f4d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "In der Silvesternacht musste die Feuerwehr mehrere brennende Autos löschen.",
+      "title": "Messerattacke bei Streit - zahlreiche Verletzungen",
+      "url": "https://www.volksstimme.de/panorama/messerattacke-bei-streit-zahlreiche-verletzungen-4382550",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/334acda6-6f4d-4c47-a925-499647420bf8.jpeg?rect=0%2C39%2C2048%2C1152&width=100",
+      "image_title": "Ein 25-jähriger Mann hat bei einer Messerattacke zahlreiche Schnitt- und Stichverletzungen davongetragen. (Symbolbild)",
+      "topic": "Kriminalität"
+    },
+    {
+      "title": "Silvesterbilanz: Feuerwehren rücken oft aus",
+      "url": "https://www.volksstimme.de/panorama/silvesterbilanz-feuerwehren-rucken-oft-aus-4382451",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3f0aa424-422e-411f-a787-bc03a148d91b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Vor allem Containerbrände mussten von den Feuerwehren gelöscht werden.",
+      "topic": "Feuerwehren"
+    },
+    {
+      "title": "Redmann zu Angriffen: Täter schnell zur Verantwortung ziehen",
+      "url": "https://www.volksstimme.de/panorama/redmann-zu-angriffen-tater-schnell-zur-verantwortung-ziehen-4382545",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/6c1b5b73-2ed7-46fb-9117-407eb148285b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "„Die Angriffe auf unsere Polizistinnen und Polizisten machen mich wütend“, sagt Brandenburgs Innenminister Jan Redmann (CDU).",
+      "topic": "Silvesternacht in Potsdam"
+    },
+    {
+      "title": "Polizeieinsatz im Maßregelvollzug - Schüsse mit Taser",
+      "url": "https://www.volksstimme.de/panorama/polizeieinsatz-im-massregelvollzug-schusse-mit-taser-4382539",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/492053cc-55dc-47d0-ab98-4e4c66661ad0.jpeg?rect=0%2C170%2C2048%2C1152&width=100",
+      "image_title": "Polizisten haben in Berlin im Maßregelvollzug einen Mann mit Hilfe eines Tasers überwältigt. (Symbolbild)",
+      "topic": "Patient überwältigt"
+    },
+    {
+      "title": "Bilanz der Partynacht: 409 Festnahmen, 294 Strafanzeigen",
+      "url": "https://www.volksstimme.de/panorama/bilanz-der-partynacht-409-festnahmen-294-strafanzeigen-4382527",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/b3ac315d-18a6-48ea-8532-63f51783071a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "28 Polizisten wurden nach Angaben der Innenverwaltung während des Silvestereinsatzes verletzt.",
       "topic": "Jahreswechsel"
     },
     {
-      "title": "80.000 Euro Schaden bei Hausbrand in Kölleda",
-      "url": "https://www.volksstimme.de/panorama/80-000-euro-schaden-bei-hausbrand-in-kolleda-4382410",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/1260725d-4aed-486b-95b0-1bce5796cf44.jpeg?rect=0%2C149%2C2048%2C1152&width=100",
-      "image_title": "Drei Bewohner des Hauses retteten sich nach draußen. (Symbolbild)",
-      "topic": "Brände"
+      "title": "41 Tote: Gedenkfeier erinnert an Brand von Crans-Montana",
+      "url": "https://www.volksstimme.de/panorama/41-tote-gedenkfeier-erinnert-an-brand-von-crans-montana-4382331",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/1957c7f2-f622-402a-a045-6a21c9ff4669.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Sprach über den Schmerz und Schuldgefühle: die Überlebende Charlotte.",
+      "topic": "Drama in Neujahrsnacht"
     },
     {
-      "title": "Böller landet in Kinderwagen - Zweijähriger leicht verletzt",
-      "url": "https://www.volksstimme.de/panorama/boller-landet-in-kinderwagen-zweijahriger-leicht-verletzt-4382400",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/13c96523-d653-4a11-83e9-c9e4e8cfe737.jpeg?rect=0%2C90%2C2048%2C1152&width=100",
-      "image_title": "Wer den Böller geworfen hat, ist bisher nicht geklärt. (Symbolbild)",
-      "topic": "Silvesternacht"
-    },
-    {
-      "title": "Social-Media-Verbot für unter 15-Jährige in Griechenland",
-      "url": "https://www.volksstimme.de/panorama/social-media-verbot-fur-unter-15-jahrige-in-griechenland-4382403",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/a5b73e18-4e8a-44e9-83c0-6f7732e9443a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Für unter 15-Jährige in Griechenland künftig tabu: Facebook, TikTok und Co. (Symbolbild)",
-      "topic": "Gesellschaft"
-    },
-    {
-      "title": "Aus den Wiesen steigt der Nebel - Düsterer Odenthal-„Tatort“",
-      "url": "https://www.volksstimme.de/panorama/aus-den-wiesen-steigt-der-nebel-dusterer-odenthal-tatort-4382402",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/f0d080b9-b627-4458-8ffe-58ff0868e6fe.jpeg?rect=0%2C79%2C2048%2C1152&width=100",
-      "image_title": "Bei diesem Fall geht es für Johanna Stern (Lisa Bitter, l) und Lena Odenthal (Ulrike Folkerts) oft um ganz genaues Zuhören.",
-      "topic": "Schweigen und andere Lügen"
-    },
-    {
-      "title": "Mann prallt gegen fahrende Tram und stirbt",
-      "url": "https://www.volksstimme.de/panorama/mann-prallt-gegen-fahrende-tram-und-stirbt-4382396",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/08a30f03-4026-449c-be94-7f3447f764b3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Der Tramfahrer bemerkte den tödlichen Unfall zunächst nicht, wie die Polizei mitteilt.",
-      "topic": "„Mehrere Meter mitgeschleift“"
-    },
-    {
-      "title": "Böller explodiert in Hand: Mann verliert mehrere Finger",
-      "url": "https://www.volksstimme.de/panorama/boller-explodiert-in-hand-mann-verliert-mehrere-finger-4382395",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/d87cea65-05cf-48be-8c2e-6584d40acba6.jpeg?rect=0%2C116%2C2048%2C1152&width=100",
-      "image_title": "Ein in der Hand explodierender Böller hat einem jungen Mann in Recklinghausen mehrere Finger abgetrennt. (Symbolbild)",
-      "topic": "Jahreswechsel"
-    },
-    {
-      "title": "Mann nach Böllerexplosion an der Hand notoperiert",
-      "url": "https://www.volksstimme.de/panorama/mann-nach-bollerexplosion-an-der-hand-notoperiert-4382394",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/dbd8e93a-d7b5-496b-a73e-09853cc4bedb.jpeg?rect=0%2C110%2C2048%2C1152&width=100",
-      "image_title": "Ob es sich um einen selbstgebauten Böller handelte, war zunächst nicht bekannt. (Symbolbild)",
-      "topic": "Silvesternacht"
-    },
-    {
-      "title": "Ungewöhnlicher Einsatz für die Feuerwehr: Reh befreit",
-      "url": "https://www.volksstimme.de/panorama/ungewohnlicher-einsatz-fur-die-feuerwehr-reh-befreit-4382390",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/44bce09d-25ff-489e-992c-695490b9f958.jpeg?rect=0%2C123%2C2048%2C1152&width=100",
-      "image_title": "Im Landkreis Göttingen musste die Feuerwehr ein Reh befreien. (Symbolbild)",
-      "topic": "Silvester"
-    },
-    {
-      "title": "Schicksalsjahr für Orang-Utans: Wenn der Wald zur Falle wird",
-      "url": "https://www.volksstimme.de/panorama/schicksalsjahr-fur-orang-utans-wenn-der-wald-zur-falle-wird-4382381",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/88a0c2af-548f-42d1-a4c0-25ad402f9852.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Das Orang-Utan-Mädchen Novita wurde durch die Feuer schwer verletzt.",
-      "topic": "Feuerkatastrophe im Dschungel"
-    },
-    {
-      "title": "Im TV statt Klopp: Skisprung-Talent verzückt und weint",
-      "url": "https://www.volksstimme.de/panorama/im-tv-statt-klopp-skisprung-talent-verzuckt-und-weint-4382379",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/2840c3b4-406f-47cf-b6f6-56d37b7e39ad.jpeg?rect=0%2C78%2C2048%2C1152&width=100",
-      "image_title": "Saß lange neben der Adler-Trophäe: Anna-Fay Scharfenberg.",
+      "title": "Starke Winde angekündigt: Neujahrsspringen beginnt früher",
+      "url": "https://www.volksstimme.de/panorama/starke-winde-angekundigt-neujahrsspringen-beginnt-fruher-4382523",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/18ab3811-16e5-4ee1-89fa-020ec536a28b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Wegen des Wetters ändert sich der Zeitplan in Garmisch-Partenkirchen.",
       "topic": "Vierschanzentournee"
     },
     {
-      "title": "15-Jähriger steuert Auto gegen Baum - Totalschaden",
-      "url": "https://www.volksstimme.de/panorama/15-jahriger-steuert-auto-gegen-baum-totalschaden-4382369",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e65a9546-6225-47d6-b08c-bccf4f2082c3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
-      "image_title": "Das Auto wurde völlig zerstört.",
-      "topic": "Verkehrsunfall"
+      "title": "Diebe stehlen Werkzeug im Wert von 100.000 Euro",
+      "url": "https://www.volksstimme.de/panorama/diebe-stehlen-werkzeug-im-wert-von-100-000-euro-4382518",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/40ba1b1a-6e09-4e73-b569-6271d56d9eca.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Die Kriminalpolizei ermittelt nach dem Einbruch. (Symbolbild)",
+      "topic": "Kriminalität"
     },
     {
-      "title": "Wie geht es nach dem Kohlebrand in Meuselwitz weiter?",
-      "url": "https://www.volksstimme.de/panorama/wie-geht-es-nach-dem-kohlebrand-in-meuselwitz-weiter-4382366",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/f112218d-5552-4ddc-9733-b171adbb1ed8.jpeg?rect=0%2C105%2C2048%2C1152&width=100",
-      "image_title": "Der Brand war Ende Juni ausgebrochen. (Archivbild)",
-      "topic": "Schwelbrand"
-    },
-    {
-      "title": "Spektakuläre Prozesse - Was 2027 die Justiz beschäftigt",
-      "url": "https://www.volksstimme.de/panorama/spektakulare-prozesse-was-2027-die-justiz-beschaftigt-4382364",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/afbdcde1-4fe8-414a-a321-bf0d413b31f3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Zahlreiche Menschen trauerten um Lorenz und forderten eine umfassende Aufklärung der tödlichen Polizeischüsse. (Archivbild)",
-      "topic": "Große Prozessvorschau"
-    },
-    {
-      "title": "Polizei-Bewerbungen: „Land kann aus dem Vollen schöpfen“",
-      "url": "https://www.volksstimme.de/panorama/polizei-bewerbungen-land-kann-aus-dem-vollen-schopfen-4382358",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/3bfd053f-f5e1-4b46-9880-af9dfa65ef6d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Innenminister Jan Redmann (CDU) will die Landespolizei ausbauen mit mehr Stellen. (Archivbild)",
-      "topic": "Polizei-Nachwuchs"
-    },
-    {
-      "title": "Wo in Berlin 2027 neue Parkzonen entstehen",
-      "url": "https://www.volksstimme.de/panorama/wo-in-berlin-2027-neue-parkzonen-entstehen-4382359",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/b4476223-860f-49f0-ab8a-72f67943d648.jpeg?rect=0%2C108%2C2048%2C1152&width=100",
-      "image_title": "Parkzonen gibt es in vielen Berliner Bezirken, weitere sind geplant.",
-      "topic": "Verkehrsplanung"
-    },
-    {
-      "title": "Brennendes Haus in Bad Frankenhausen - hoher Schaden",
-      "url": "https://www.volksstimme.de/panorama/brennendes-haus-in-bad-frankenhausen-hoher-schaden-4382356",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/fd658349-68d8-4f45-829a-3f37849095be.jpeg?rect=0%2C116%2C2048%2C1152&width=100",
-      "image_title": "Warum das Feuer ausbrach, ist vorerst nicht bekannt. (Symbolbild)",
-      "topic": "Brände"
-    },
-    {
-      "title": "Eingeschneites Norddeutschland - Wie krass war Anfang 2026?",
-      "url": "https://www.volksstimme.de/panorama/eingeschneites-norddeutschland-wie-krass-war-anfang-2026-4382351",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/2baafbf6-e541-407b-989d-55b942af37e5.jpeg?rect=0%2C67%2C2048%2C1152&width=100",
-      "image_title": "Anfang des Jahres 2026 waren Landschaften in Norddeutschland mit Schnee bedeckt. (Archivbild)",
-      "topic": "Wetter"
+      "title": "Barrikaden, Brände und Randale zu Silvester in Sachsen",
+      "url": "https://www.volksstimme.de/panorama/barrikaden-brande-und-randale-zu-silvester-in-sachsen-4382322",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/0ca1f05c-ee05-4ce1-9a53-4303eb93245c.jpeg?rect=0%2C75%2C2048%2C1152&width=100",
+      "image_title": "Die Polizei setzte bei der Räumung körperlichen Zwang und Reizgas ein.",
+      "topic": "Silvesternacht"
     }
   ]
 }

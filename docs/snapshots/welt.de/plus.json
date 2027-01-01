@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:53+00:00",
+  "timestamp": "2027-01-01T16:10:53+00:00",
   "url": "https://www.welt.de/weltplus/",
   "response": {
     "status": 200
@@ -26,28 +26,40 @@
   ],
   "articles": [
     {
-      "title": "Gesünder leben – Handbuch und Kurzanleitung zum Ausdrucken",
-      "teaser": "Ergänzend zum Gesünder-leben-Pass stellen die Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger ein ausführliches Handbuch und eine Kurzanleitung zum Herunterladen und Ausdrucken bereit.",
-      "url": "https://www.welt.de/premium/plus6b1bebf868370b80b0981c42/nur-fuer-premium-abonnenten-gesuender-leben-handbuch-und-kurzanleitung-zum-ausdrucken.html",
-      "image_url": "https://images.welt.de/6b1bebf868370b80b0981c42/90bbae8f78f80b10d548146a7e24d430/ci23x11-w200/dwosb-schnittbogen-gesuenderleben-handout-jpg",
-      "image_title": "WELT Rhetorik Pass Teil 1: Grundlagen",
-      "topic": "Nur für Premium-Abonnenten"
+      "title": "Anatomie einer Diktatur und die Frage, wann sie zusammenbricht",
+      "teaser": "Kubas Kommunisten stützen sich auf einen Machtapparat, in dem vieles an die DDR erinnert. Dass das System so viel länger überleben konnte, liegt auch an der Geografie und dem Personenkult rund um die mächtige Familie Castro. Und doch gerät nun etwas ins Rutschen.",
+      "url": "https://www.welt.de/politik/ausland/plus6b378751276c1fdc4cfafb7c/kuba-anatomie-einer-diktatur-und-die-frage-wann-sie-zusammenbricht.html",
+      "image_url": "https://images.welt.de/6b378751276c1fdc4cfafb7c/6612c4c489822e3410add65d820fdb06-master/ci23x11-w200/dpa-com-261230-99-699584-jpg",
+      "image_title": "Polizisten patrouillieren im Bereich um das Kapitol in Havanna zwei Tage nach dem US-Angriff auf die Insel",
+      "topic": "Kuba",
+      "author": "Tobias Käufer"
     },
     {
-      "title": "Gewinnen Sie eine persönliche Gesundheitsberatung",
-      "teaser": "Starten Sie nicht nur mit guten Vorsätzen ins neue Jahr, sondern packen Sie diese auch an. Als Teil des Gesünder-leben-Passes verlosen wir drei exklusive Online-Beratungsgespräche mit den Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger.",
-      "url": "https://www.welt.de/premium/plus6b193ec5c5abb272d628ec50/gesuender-leben-pass-gewinnen-sie-eine-stunde-mit-zwei-experten.html",
-      "image_url": "https://images.welt.de/6b193ec5c5abb272d628ec50/7aaed8f18fdbb412ea2ec14efa0e5d47/ci23x11-w200/gewinnspiel-zum-gesuender-leben-pass",
-      "image_title": "GESÜNDER-LEBEN-PASS",
-      "topic": "Nur für Premium-Abonnenten"
+      "title": "„Einsatzkräfte aus der Deckung angreifen, um danach wegzurennen wie kleine Kinder“",
+      "teaser": "Dutzende Angriffe auf Polizisten und Feuerwehrleute: Die Gewalt der Silvesternacht soll politische Konsequenzen haben. Die AfD vermutet Linksextreme als Haupttäter.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b376ac25a25007e0a373870/silvester-gewalt-einsatzkraefte-aus-der-deckung-angreifen-um-danach-wegzurennen-wie-kleine-kinder.html",
+      "image_url": "https://images.welt.de/6b376ac25a25007e0a373870/0a342a07e089f2d72558c010f0116b91-master/ci23x11-w200/641860162-jpg",
+      "image_title": "Polizisten stehen in der Silvesternacht am Connewitzer Kreuz in Leipzig",
+      "topic": "Silvester-Gewalt",
+      "author": "Claudia Kade"
     },
     {
-      "title": "Gesünder leben – warum Motivation überschätzt wird",
-      "teaser": "Neues Jahr, neue Vorsätze: Die Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger erklären, wie Sie mit ihrer Methode langfristig gesund werden, ohne sich zu quälen. Der Gesünder-leben-Pass mit Handbuch zum Ausdrucken.",
-      "url": "https://www.welt.de/premium/plus6b1bd6e6cb5b5040a94f5ccc/nur-fuer-premium-abonnenten-gesuender-leben-warum-motivation-ueberschaetzt-wird.html",
-      "image_url": "https://images.welt.de/6b1bd6e6cb5b5040a94f5ccc/16d57a2b517c4541b77fbb1debfafcbe/ci23x11-w200/dwosb-gesuenderleben-schnittbogen-jpg",
-      "image_title": "WELT Rhetorik Pass Teil 1: Grundlagen",
-      "topic": "Nur für Premium-Abonnenten"
+      "title": "So waren die sechs wichtigsten Neujahrskonzerte – und hier kann man sie noch streamen",
+      "teaser": "In Wien, Berlin und Dresden, den drei traditionellen Hauptstädten der klassischen Musik im deutschsprachigen Raum, gab es zum Jahreswechsel hochkarätige Konzerte. Unser Kritiker hat sie alle gesehen und gehört. Hier sind seine Bewertungen.",
+      "url": "https://www.welt.de/kultur/klassik/plus6b3783050547fc4e3fd4bdf3/wien-berlin-dresden-so-koennen-sie-die-sechs-wichtigsten-neujahrskonzerte-heute-streamen.html",
+      "image_url": "https://images.welt.de/6b3783050547fc4e3fd4bdf3/ff471e03b3a4b9c578b23d2dce4d096c-master/ci23x11-w200/silvesterkonzert-staatskapelle-2026-9931-jpg",
+      "image_title": "Jahreswechselkonzert 2026 mit Christian Thielemann und der Staatskapelle Berlin Credits: Simon Pauly, simonpauly.com",
+      "topic": "Wien, Berlin, Dresden",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
+      "teaser": "Deutschland verliert seine wirtschaftliche Stärke, während Kosten für Rente, Soziales und Verteidigung steigen. Der Ökonom Hans-Werner Sinn erklärt, warum die Deutschen auf Wohlstand verzichten müssen und welche unbequemen Wahrheiten die Politik verschweigt.",
+      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
+      "image_url": "https://images.welt.de/6b290c84cb4650fa248ac9c6/819dcb9c942385da63a7ee6dca665225-master/ci23x11-w200/641603710-jpg",
+      "image_title": "Hans-Werner Sinn",
+      "topic": "Ökonom Hans-Werner Sinn",
+      "author": "Michael Höfling"
     },
     {
       "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
@@ -59,22 +71,21 @@
       "author": "Don Alphonso"
     },
     {
-      "title": "„Das Böllerverbot ist zum Synonym für alles geworden“",
-      "teaser": "Familienväter, Feuerwerksfans und Stammkunden pilgern in das Industriegebiet in Eitorf, um beim Marktführer Weco Silvesterfeuerwerk direkt aus der Werkhalle abzuholen. Der Besuch zeigt ein anderes Land, als die Verbotsdebatte es zeichnet.",
-      "url": "https://www.welt.de/wirtschaft/plus6b33cc855a25007e0a37029d/feuerwerk-zu-silvester-das-boellerverbot-ist-zum-synonym-fuer-alles-geworden.html",
-      "image_url": "https://images.welt.de/6b33cc855a25007e0a37029d/d895cbd098d1ab04b7118e9bb7b02027/ci23x11-w200/gettyimages-664296420-jpg",
-      "image_title": "Raketen von Weco",
-      "topic": "Feuerwerk",
-      "author": "Benedikt Fuest"
+      "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
+      "teaser": "Resilient ist man oder nicht. Dieser weitverbreiteten Annahme widerspricht Resilienzforscher Klaus Lieb. Warum viele Menschen widerstandsfähiger sind, als sie denken, und wie sich mentale Kraft trainieren lässt.",
+      "url": "https://www.welt.de/gesundheit/plus69df61ae4706f3bdb8a96b56/resilienzforscher-diese-faktoren-stabilisieren-die-psyche-staerker-als-viele-denken.html",
+      "image_url": "https://images.welt.de/69df61ae4706f3bdb8a96b56/dc676465fa1945e410dacd822045a497-master/ci23x11-w200/gettyimages-2254012274-1-jpg",
+      "image_title": "Close-up of thoughtful man with hand on chin",
+      "topic": "Mentale Stärke",
+      "author": "Larena Klöckner"
     },
     {
-      "title": "Die Wärmepumpen-Rechnung geht für viele nicht auf – selbst die Befürworter wissen das",
-      "teaser": "Wie rechnet sich eine Wärmepumpe im Vergleich zu einer neuen Gastherme? Eine aktuelle Studie liefert ernüchternde Beispiele. Besonders in Mehrfamilienhäusern droht die Rechnung nicht aufzugehen. Und neue Förderregeln könnten das Problem verschärfen.",
-      "url": "https://www.welt.de/finanzen/plus6b2a727d5d22e006c25def18/strom-die-waermepumpen-rechnung-geht-fuer-viele-nicht-auf-selbst-die-befuerworter-wissen-das.html",
-      "image_url": "https://images.welt.de/6b2a727d5d22e006c25def18/3400c047e9c0527bf940900028e00900/ci23x11-w200/1557d8a6-9e39-4995-9915-e6338d74e579-srgb-kopie-jpg",
-      "image_title": "Wärmepumpe an einem alten Mehrfamilienhaus in Bayern: Die Rechnung geht oft nicht auf",
-      "topic": "Hohe Stromkosten",
-      "author": "Michael Fabricius"
+      "title": "Gewinnen Sie eine persönliche Gesundheitsberatung",
+      "teaser": "Starten Sie nicht nur mit guten Vorsätzen ins neue Jahr, sondern packen Sie diese auch an. Als Teil des Gesünder-leben-Passes verlosen wir drei exklusive Online-Beratungsgespräche mit den Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger.",
+      "url": "https://www.welt.de/premium/plus6b193ec5c5abb272d628ec50/gesuender-leben-pass-gewinnen-sie-eine-stunde-mit-zwei-experten.html",
+      "image_url": "https://images.welt.de/6b193ec5c5abb272d628ec50/7aaed8f18fdbb412ea2ec14efa0e5d47/ci23x11-w200/gewinnspiel-zum-gesuender-leben-pass",
+      "image_title": "GESÜNDER-LEBEN-PASS",
+      "topic": "Nur für Premium-Abonnenten"
     },
     {
       "title": "Gewinnen Sie Ihren TUI-Reisegutschein",
@@ -91,14 +102,6 @@
       "image_url": "https://images.welt.de/6b1fff6a0a225cf940a814f1/5b91fac49845e9bc95d7ffaf7a046265/ci23x11-w200/dwosb-schnittbogen-macbookair-jpg",
       "image_title": "Gewinnspiel ECHO DOT",
       "topic": "Exklusiv für Abonnenten"
-    },
-    {
-      "title": "Lösung des Sonntagsrätsels digital einreichen!",
-      "teaser": "Sonntagsrätsel jetzt auch online lösen – exklusiv für Abonnenten. Rätseln gehört für viele Leser fest zum Sonntag dazu. Jetzt wird die Teilnahme jetzt noch komfortabler:",
-      "url": "https://www.welt.de/weltplus/gewinnspiele/plus6b2102fb21942aee3d5349bf/gewinnspiele-exklusiv-fuer-abonnenten-loesung-des-sonntagsraetsels-digital-einreichen.html",
-      "image_url": "https://images.welt.de/6b2102fb21942aee3d5349bf/b0f0eaeb8aea5707ef7a9584f4b181e3/ci23x11-w200/dwosb-gewinnspiele-kreuzwort-schnittbogen-jpg",
-      "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
-      "topic": "Gewinnspiele exklusiv für Abonnenten"
     },
     {
       "title": "Alltag smarter, gesünder und effizienter gestalten – das erwartet Sie beim KI-Pass",
@@ -126,49 +129,67 @@
       "author": "Daniel Eckert"
     },
     {
-      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
-      "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
-      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
-      "image_url": "https://images.welt.de/6b365d78a11b8fcd31850537/065403000a6bb53bee39b4f8b2302073-master/ci23x11-w200/1798706155177-afp-e3pk6qe-jpg",
-      "image_title": "Iran's Foreign Minsiter Abbas Araghchi speaks during a visit to the destroyed Shajareh Taybeh primary school in Minab, in Iran's Hormozgan province on Decemer 31, 2026. In the early hours of the US and Israel's war with Iran in late February, the school in southern Iran was hit, killing at least 73 boys and 47 girls among more than 150 fatalities, Iranian officials had said. (Photo by ATTA KENARE / AFP)",
-      "topic": "Gegenseitige Drohungen",
-      "author": "Daniel-Dylan Böhmer"
+      "title": "Wie die Fälle zweier Frauen die neuen Asylgrenzverfahren auszubremsen drohen",
+      "teaser": "Das Verfassungsgericht stärkt die Rechte von Asylbewerbern, die direkt vom Flughafen abgeschoben werden sollen. In der Union werden weitreichende Folgen der Entscheidungen befürchtet.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b369d7f5a25007e0a372f2f/asylpolitik-wie-die-faelle-zweier-frauen-die-neuen-asylgrenzverfahren-auszubremsen-drohen.html",
+      "image_url": "https://images.welt.de/6b369d7f5a25007e0a372f2f/77779b2264ebfc702d66c7b263084327-master/ci23x11-w200/gettyimages-902175950-jpg",
+      "image_title": "Zwei muslimische Frauen (Symbolbild)",
+      "topic": "Asylpolitik",
+      "author": "Ricarda Breyton"
     },
     {
-      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
-      "teaser": "Der Lateinamerika-Experte Elliott Abrams sieht gute Gründe für den US-Angriff auf Kuba. Sogar für ein weiteres Land hielte er diese Politik für sinnvoll. Aber die Herausforderungen und Risiken für Trump sind enorm.",
-      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
-      "image_url": "https://images.welt.de/6b360a0fa11b8fcd3184ff58/c00cbd9ecd7186f7640f69bf92d0d1a1-master/ci23x11-w200/456253033-jpg",
-      "image_title": "Arbeitete schon unter Ronald Reagan: Elliott Abrams",
-      "topic": "Ex-Präsidentenberater",
-      "author": "Annett Meiritz"
+      "title": "Wenn auf Trump kein Verlass mehr ist – So rüsten sich US-Verbündete für die Zukunft",
+      "teaser": "Weltweit wollen die langjährigen Partner der USA nicht mehr auf Präsident Trump und die Sicherheitsgarantien Washingtons vertrauen. An vier wichtigen Ländern werden die neuen Strategien der Verbündeten deutlich – aber auch ihre Fallstricke.",
+      "url": "https://www.welt.de/politik/ausland/plus6b24e154c07b4235d0165354/drahtseilakt-wenn-auf-trump-kein-verlass-mehr-ist-so-ruesten-sich-us-verbuendete-fuer-die-zukunft.html",
+      "image_url": "https://images.welt.de/6b24e154c07b4235d0165354/ca410b8eefd751ab6af19ce1a649cefa-master/ci23x11-w200/dwosb-ap-pax-americana-3-js-jpg",
+      "image_title": "Collage",
+      "topic": "Drahtseilakt",
+      "author": "Gregor Schwung"
     },
     {
-      "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
-      "teaser": "Lwiw liegt im Herzen Europas. Gerade deshalb ist die Geschichte der westukrainischen Stadt so blutig wie die kaum eines anderen Ortes auf dem Kontinent. Nun bringt Putins Krieg neues Leid – aber auch Chancen.",
-      "url": "https://www.welt.de/politik/ausland/plus6ae0733bdcd605c8d4cea15c/besuch-in-lwiw-hatte-nicht-realisiert-dass-mir-alle-gliedmassen-fehlten-wie-der-ukraine-krieg-in-den-westen-des-landes-kommt.html",
-      "image_url": "https://images.welt.de/6ae0733bdcd605c8d4cea15c/17524dc9a19ec0fc79571e963513eda7-master/ci23x11-w200/p1011612-jpg",
-      "image_title": "Verwundeter Soldat Mykola Shot",
-      "topic": "Ortsbesuch in Lwiw",
-      "author": "Florian Sädler"
+      "title": "„Da tut sich etwas an der AfD-Basis“",
+      "teaser": "NRW-Innenminister Reul (CDU) liest seinen Politiker-Kollegen die Leviten: Es gehe zu viel um „große Sprüche“. An der Basis der AfD stellt er eine fortschreitende Radikalisierung fest.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b338dd45a25007e0a36fa92/herbert-reul-da-tut-sich-etwas-an-der-afd-basis.html",
+      "image_url": "https://images.welt.de/6b338dd45a25007e0a36fa92/4ee43bce428592ae88e7b4bb7594c6fb-master/ci23x11-w200/611298740-jpg",
+      "image_title": "Herbert Reul (CDU)",
+      "topic": "Herbert Reul",
+      "author": "Kristian Frigelj"
     },
     {
-      "title": "„Das ist knallharter Haifisch-Imperialismus“",
-      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
-      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
-      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
-      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
-      "topic": "US-Außenpolitik",
-      "author": "Lara Jäkel"
+      "title": "Wo die Pläne der AfD die Grenzen der Verfassung überschreiten – und wo nicht",
+      "teaser": "Der Verfassungsschutz sieht in der Migrationspolitik der AfD Indizien für Bestrebungen der Partei gegen die freiheitlich-demokratische Grundordnung. Doch nicht jede der angeführten Positionen richtet sich gegen Verfassungsprinzipien.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b33b5912e7f6136c9ba7ebf/migrationspolitik-wo-die-plaene-der-afd-die-grenzen-der-verfassung-ueberschreiten-und-wo-nicht.html",
+      "image_url": "https://images.welt.de/6b33b5912e7f6136c9ba7ebf/f876de6977247c94a100d36fc2abf2b5/ci23x11-w200/583851992-jpg",
+      "image_title": "AfD-Chefs Alice Weidel und Tino Chrupalla",
+      "topic": "Migrationspolitik",
+      "author": "Ricarda Breyton"
     },
     {
-      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
-      "teaser": "Der katholische Bischof Michael Gerber warnt mit Blick auf die erste AfD-geführte Regierung: Ein „Wert wie der Schutz der Heimat“ dürfe nicht absolut werden. Er wirbt für einen stärkeren Dialog mit der Partei – zieht aber eine klare Grenze.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
-      "image_url": "https://images.welt.de/6b23cd852f70ce7336a317a8/00d0bc9eeee537dce2ef0b57fa4b9001-master/ci23x11-w200/2020bischofmichaelgerberfotojuliasteinbrecht-54-jpg",
-      "image_title": "Michael Gerber ist Bischof von Fulda",
-      "topic": "Katholische Kirche und AfD",
-      "author": "Sabine Menkens"
+      "title": "„Wer Deutschland retten will, muss die SPD retten“",
+      "teaser": "Vom Gastarbeiterkind zu einem der erfolgreichsten Technologieunternehmer Deutschlands: Hakan Koç wirbt im „Politico Deutschland“-Podcast für eine neue Aufstiegskultur und klare Regeln in der Integrationspolitik. Eine besondere Verantwortung sieht er bei der SPD.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b34beea05caf6f0d9125661/hakan-koc-wer-deutschland-retten-will-muss-die-spd-retten.html",
+      "image_url": "https://images.welt.de/6b34beea05caf6f0d9125661/acb018a4ebe754802f23e62676b5c53c-master/ci23x11-w200/portrait-koc-privat-blau-jpg",
+      "image_title": "Hakan Koç",
+      "topic": "Hakan Koç",
+      "author": "Michael Bröcker"
+    },
+    {
+      "title": "In Spanien leben, auf deutschem Niveau verdienen – der lange Weg zum Auswandererglück",
+      "teaser": "Mit 950 Euro netto im Monat scheiterte Laura Prats Prats beim ersten Versuch, nach Spanien auszuwandern. Heute lebt sie wieder in Barcelona. Wie ihr ein Remote-Job die Rückkehr ermöglichte – und wie sie in die Gehaltsverhandlung ging.",
+      "url": "https://www.welt.de/wirtschaft/plus6b116d3d5dd56e60f2c8ba63/auswandern-nach-spanien-wie-laura-mit-einem-remote-job-der-neustart-gelang.html",
+      "image_url": "https://images.welt.de/6b116d3d5dd56e60f2c8ba63/973eec5d95e12934d2900d84894ba753/ci23x11-w200/dwosb-auswanderer-barcelona-aw-jpg",
+      "image_title": "Collage",
+      "topic": "Auswandern nach Spanien",
+      "author": "Felix Pasternak"
+    },
+    {
+      "title": "Die alte Angst um den Euro – und die neue Dimension der Bedrohung",
+      "teaser": "Nach einem Vierteljahrhundert im Umlauf ist der Euro gefährdet wie selten zuvor. Diesmal steht Frankreich im Zentrum der Gefahr. Zwei Schlüsselfiguren der früheren Euro-Rettung im Zuge der Griechenland-Krise berichten von ihren geheimen Plänen – und was ihnen heute Sorgen bereitet.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2a61655d22e006c25decf2/25-jahre-euro-bargeld-warum-die-waehrung-2027-vor-einem-schicksalsjahr-steht.html",
+      "image_url": "https://images.welt.de/6b2a61655d22e006c25decf2/d87a4416df0f7eea17919cf0f55600fb-master/ci23x11-w200/dpa-com-261226-935-1829963-jpg",
+      "image_title": "ARCHIV - 25.07.2012, Nordrhein-Westfalen, Köln: Die Fahne der Europäischen Union (EU) spiegelt sich in einer Euro-Münze. (zu dpa: «Bundesbank-Vizepräsidentin: Wir sind größter Euro-Profiteur») Foto: Oliver Berg/dpa +++ dpa-Bildfunk +++",
+      "topic": "Währungskrise",
+      "author": "Jan Dams"
     },
     {
       "title": "Der große Satelliten-Rausch – Wie der Mensch den Himmel für immer verändert",
@@ -198,22 +219,12 @@
       "author": "Felix Seifert"
     },
     {
-      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
-      "teaser": "Deutschland verliert seine wirtschaftliche Stärke, während Kosten für Rente, Soziales und Verteidigung steigen. Der Ökonom Hans-Werner Sinn erklärt, warum die Deutschen auf Wohlstand verzichten müssen und welche unbequemen Wahrheiten die Politik verschweigt.",
-      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
-      "image_url": "https://images.welt.de/6b290c84cb4650fa248ac9c6/819dcb9c942385da63a7ee6dca665225-master/ci23x11-w200/641603710-jpg",
-      "image_title": "Hans-Werner Sinn",
-      "topic": "Ökonom Hans-Werner Sinn",
-      "author": "Michael Höfling"
-    },
-    {
-      "title": "Die Neuen von Tesla, Porsche, BMW & Co. – diese 9 Autos werden den Markt verändern",
-      "teaser": "Ein VW für 20.000 Euro, ein Jaguar mit mehr als 1000 PS und ein chinesischer Porsche-Rivale: Das neue Autojahr verspricht spektakuläre Premieren. WELT zeigt, auf welche Modelle sich das Warten lohnt – und welche Autos für ihre Hersteller zur Schicksalsfrage werden.",
-      "url": "https://www.welt.de/wirtschaft/plus6b325efbd4ca574e749cc47a/die-neuen-von-tesla-porsche-bmw-co-diese-9-autos-werden-den-markt-veraendern.html",
-      "image_url": "https://images.welt.de/6b325efbd4ca574e749cc47a/290f721d94ebf9ad5193d35dcffd78ab/ci23x11-w200/dwosb-wi-autoneuheiten-pd-jpg",
+      "title": "Mehr Sicherheit für Ihr Depot – diese 2 Investments schützen jetzt Ihr Vermögen",
+      "teaser": "Nach Jahren hoher Aktiengewinne rückt die Frage nach dem Vermögenserhalt in den Vordergrund. Schon eine Beimischung von zehn Prozent kann das Depot widerstandsfähiger machen. WELT zeigt, welche zwei Anlageklassen jetzt so wertvoll werden könnten.",
+      "url": "https://www.welt.de/finanzen/plus6b338172a11b8fcd3184d327/mehr-sicherheit-fuer-ihr-depot-diese-2-investments-schuetzen-jetzt-ihr-vermoegen.html",
+      "image_url": "https://images.welt.de/6b338172a11b8fcd3184d327/5b292e4d48d886bd58039ee87656a4ca/ci23x11-w200/dwosb-wi-vermoegenssicherung-pd-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Nächste Auto-Generation",
-      "author": "Christoph Kapalschinski"
+      "topic": "Jenseits von Aktien"
     },
     {
       "title": "Bis zu 217 Prozent staatliche Förderung – für wen die neue Rente jetzt ein Muss ist",
@@ -250,15 +261,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Immobilien",
       "author": "Michael Fabricius"
-    },
-    {
-      "title": "„Erinnert an einen Gefängnistransporter“ – der erstaunliche Rückschritt des E-Auto-Pioniers",
-      "teaser": "Mit seinem ersten elektrischen Kleinbus macht Kia dem ID. Buzz von Volkswagen eine Kampfansage: mehr Platz für deutlich weniger Geld. Doch im WELT-Test scheitert der Elektro-Pionier ausgerechnet an dem, was er anderen bislang voraus hatte.",
-      "url": "https://www.welt.de/finanzen/plus6b31895aa11b8fcd3184b12d/kia-pv5-im-test-erinnert-an-einen-gefaengnistransporter-doch-nicht-das-ist-das-problem.html",
-      "image_url": "https://images.welt.de/6b31895aa11b8fcd3184b12d/bfc5dbae117444568fb56533a4325978/ci23x11-w200/kia-pv5-passenger-lake-house-grey-dynamic-print-3600x2400-002-jpg",
-      "image_title": "KIA PV5 Passenger",
-      "topic": "Kleinbus im Test",
-      "author": "Nando Sommerfeldt"
     },
     {
       "title": "Fitness-Killer Feiertage – Um in Form zu bleiben, braucht es nicht viel",
@@ -351,6 +353,15 @@
       "author": "Elke Naters"
     },
     {
+      "title": "Der unterschätzte Faktor für ein langes Leben",
+      "teaser": "Soziale Beziehungen machen nicht nur glücklich – sondern auch gesund. Wer einsam ist, erkrankt hingegen schneller. Was es mit dem Roseto-Effekt auf sich hat und wie wir unser Herzinfarkt-Risiko minimieren.",
+      "url": "https://www.welt.de/kultur/plus6b23cef0551c32674851f1df/soziale-beziehungen-der-unterschaetzte-faktor-fuer-ein-langes-leben.html",
+      "image_url": "https://images.welt.de/6b23cef0551c32674851f1df/100040eec987809b4510043b206cf6c2-master/ci23x11-w200/gettyimages-508485345-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Soziale Beziehungen",
+      "author": "Nuno Alves"
+    },
+    {
       "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
       "teaser": "Man kennt das: Das Konzert des Jahres soll im Sommer sein, doch schon im Winter sind die Karten weg. Wenn Sie eins oder einige der wichtigsten Konzerte nicht verpassen wollen: Hier sind die Spielorte, Termine und Ticketchancen.",
       "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
@@ -387,13 +398,13 @@
       "author": "Elmar Krekeler"
     },
     {
-      "title": "Warum dieser Philosoph heute so wichtig werden könnte wie Sigmund Freud im 20. Jahrhundert",
-      "teaser": "Der Philosoph René Girard ist heute so wichtig, wie es Freud zu Beginn des 20. Jahrhunderts war. Für ihn hält ausgerechnet das Christentum Antworten auf die Fragen der Gegenwart bereit. Rechte lesen ihn schon. Warum das auch Linke dringend tun sollten.",
-      "url": "https://www.welt.de/kultur/literarischewelt/plus6b33a3a8a11b8fcd3184d85d/rene-girard-fuer-ihn-sind-abtreibung-und-sterbehilfe-nahe-bei-heidnischen-menschenopfern.html",
-      "image_url": "https://images.welt.de/6b33a3a8a11b8fcd3184d85d/04fff463e24f8e161b395e1b6ee91b2f-master/ci23x11-w200/dpapicture-2-498736940-jbh-jpg",
-      "image_title": "René Girard (1923-2015)",
-      "topic": "René Girard",
-      "author": "Jakob Hayner"
+      "title": "Eigentlich müsste die AfD eine Abschaffung der geheimen Kanzler-Wahl unterstützen",
+      "teaser": "Die SPD-Fraktion will die geheime Kanzler- und Ministerpräsidentenwahl abschaffen. Das wirkt wie eine rein parteitaktisch motivierte Eingebung, die sich gegen die AfD richtet. Trotzdem sollte man darüber nachdenken.",
+      "url": "https://www.welt.de/debatte/plus6b3511aec30273e51803e942/spd-vorstoss-eigentlich-muesste-die-afd-eine-abschaffung-der-geheimen-kanzler-wahl-unterstuetzen.html",
+      "image_url": "https://images.welt.de/6b3511aec30273e51803e942/e1a0397d5c0df2aa05689bc22fbd6426/ci23x11-w200/523342433-1-jpg",
+      "image_title": "WELT-Autor Alan Posener",
+      "topic": "SPD-Vorstoß",
+      "author": "Alan Posener"
     },
     {
       "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
@@ -432,15 +443,6 @@
       "author": "Dorothea Siems"
     },
     {
-      "title": "Warum 2027 das Jahr der analogen Renaissance werden muss",
-      "teaser": "Der Mensch konnte Jahrtausende offline überleben. Denkt heutzutage noch jemand darüber nach, welche Vorteile es hätte, wenn wir unser Smartphone einfach mal beiseitelegen würden?",
-      "url": "https://www.welt.de/debatte/plus6b2234fbf68742fe093f13ee/ki-muell-warum-2027-das-jahr-der-analogen-renaissance-werden-muss.html",
-      "image_url": "https://images.welt.de/6b2234fbf68742fe093f13ee/27e80488c231144ca37883ab6abb18e2/ci23x11-w200/img-0096-jpeg",
-      "image_title": "WELT-Gastautorin Rebecca Brodsky",
-      "topic": "KI-Müll",
-      "author": "Rebecca Brodsky"
-    },
-    {
       "title": "„Fünf Tage Scheinfasten, das ist der ideale Reiz für die Gesundheit im Januar oder Februar“",
       "teaser": "Ernährung, Fasten, Bewegung, gesunde Reize für den Körper. Ernährungsmediziner Andreas Michalsen zeigt, welche einfachen Veränderungen das Fundament für ein gesünderes Jahr legen. Sein erster Rat hat weder mit Sport noch mit Essen zu tun.",
       "url": "https://www.welt.de/gesundheit/plus6b25308034f03482bf1dabf3/ernaehrung-fuer-menschen-mit-einem-echten-jahresvorsatz-halte-ich-fasten-fuer-den-optimalen-einstieg.html",
@@ -448,15 +450,6 @@
       "image_title": "Prof. Andreas Michalsen",
       "topic": "Gesünder leben",
       "author": "Rouven Chlebna"
-    },
-    {
-      "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
-      "teaser": "Resilient ist man oder nicht. Dieser weitverbreiteten Annahme widerspricht Resilienzforscher Klaus Lieb. Warum viele Menschen widerstandsfähiger sind, als sie denken, und wie sich mentale Kraft trainieren lässt.",
-      "url": "https://www.welt.de/gesundheit/plus69df61ae4706f3bdb8a96b56/resilienzforscher-diese-faktoren-stabilisieren-die-psyche-staerker-als-viele-denken.html",
-      "image_url": "https://images.welt.de/69df61ae4706f3bdb8a96b56/dc676465fa1945e410dacd822045a497-master/ci23x11-w200/gettyimages-2254012274-1-jpg",
-      "image_title": "Close-up of thoughtful man with hand on chin",
-      "topic": "Mentale Stärke",
-      "author": "Larena Klöckner"
     },
     {
       "title": "„Dann könnte der Kessler-Effekt eintreten. Ein großes Schreckensszenario der Weltraumforschung“",
@@ -529,6 +522,15 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Schon wieder ein Jahr vorbei",
       "author": "Louis Polczynski"
+    },
+    {
+      "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
+      "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
+      "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
+      "image_url": "https://images.welt.de/6b12a083ddca4313c1253037/565eca9a28ab8708061c651f96ffe545-master/ci23x11-w200/r-thekla-ehling-4389-jpg",
+      "image_title": "Die Psychotherapeutin Claudia Haarmann",
+      "topic": "Zerstrittene Familie",
+      "author": "Lynn Pinders"
     },
     {
       "title": "Was die NSDAP-Mitgliederkartei über die Vergangenheit unserer Vorfahren verrät",
@@ -720,15 +722,6 @@
       "author": "Thorsten Jungholt"
     },
     {
-      "title": "„Die Tafeln gehören abgeschafft“",
-      "teaser": "Wenn man im Supermarkt nur noch fast abgelaufene Lebensmittel kaufen kann: Rentnerin Krause erzählt von ihrem Leben in Armut. Sie erklärt, warum das Tafelsystem abgeschafft gehöre – und was stattdessen nötig sei.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b2963a7aa1b70b3025aad2f/armut-in-deutschland-die-tafeln-gehoeren-abgeschafft.html",
-      "image_url": "https://images.welt.de/6b2963a7aa1b70b3025aad2f/8c057fdaca29235812230486d21fd29c/ci23x11-w200/105624660-jpg",
-      "image_title": "Lebensmittelausgabe an Bedürftige",
-      "topic": "Armut in Deutschland",
-      "author": "Janne Thomsen"
-    },
-    {
       "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
       "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
       "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
@@ -745,6 +738,15 @@
       "image_title": "Wärmepumpe an einem alten Mehrfamilienhaus in Bayern: Die Rechnung geht oft nicht auf",
       "topic": "Hohe Stromkosten",
       "author": "Michael Fabricius"
+    },
+    {
+      "title": "„Die Tafeln gehören abgeschafft“",
+      "teaser": "Wenn man im Supermarkt nur noch fast abgelaufene Lebensmittel kaufen kann: Rentnerin Krause erzählt von ihrem Leben in Armut. Sie erklärt, warum das Tafelsystem abgeschafft gehöre – und was stattdessen nötig sei.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b2963a7aa1b70b3025aad2f/armut-in-deutschland-die-tafeln-gehoeren-abgeschafft.html",
+      "image_url": "https://images.welt.de/6b2963a7aa1b70b3025aad2f/8c057fdaca29235812230486d21fd29c/ci23x11-w200/105624660-jpg",
+      "image_title": "Lebensmittelausgabe an Bedürftige",
+      "topic": "Armut in Deutschland",
+      "author": "Janne Thomsen"
     },
     {
       "title": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",

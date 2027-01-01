@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:53+00:00",
+  "timestamp": "2027-01-01T16:10:50+00:00",
   "url": "https://www.fr.de/politik/",
   "response": {
     "status": 200
@@ -19,7 +19,7 @@
     },
     {
       "type": null,
-      "src": "https://drug.excitedcello.pro/v8ms/Bpz-e28/sf4jg/pzv8/-_ZE-EjF-f95a513f.js",
+      "src": "https://gown.amazingzebra.mobi/hn5/Ctx-3wj/zr49/txhn/bIhGO5__-e047c77f.js",
       "id": null,
       "text": null
     },
@@ -92,27 +92,76 @@
   ],
   "articles": [
     {
+      "title": "Machtwechsel im US-Kongress: Wie sich Trumps Republikaner beim Gerrymandering verrechneten",
+      "url": "https://www.fr.de/politik/gerrymandering-gescheitert-republikaner-verlieren-trotz-wahlbezirks-tricks-94661401.html",
+      "image_url": "https://www.fr.de/asset/im-november-herrschte-bei-den-anhaengerinnen-der-us-demokraten-feierstimmung-p5btwsphlsj1yxhvqfzcsmm.webp",
+      "image_title": "Im November herrschte bei den Anhängerinnen der US-Demokraten Feierstimmung."
+    },
+    {
+      "title": "US-Kongress so jung wie seit acht Legislaturperioden nicht – doch wer sind die Jüngsten?",
+      "url": "https://www.fr.de/politik/us-kongress-so-jung-wie-seit-acht-legislaturperioden-nicht-doch-wer-sind-die-juengsten-94661376.html",
+      "image_url": "https://www.fr.de/asset/us-demokratin-melat-kiros-aus-dem-linken-lager-punktet-mit-israel-kritik-skqk8boyk2tqs8p6ri7rjxw.webp",
+      "image_title": "US-Demokratin Melat Kiros aus dem linken Lager punktet mit Israel-Kritik."
+    },
+    {
+      "title": "US-Sanktionen gegen Strafgerichtshof könnten Kreise ziehen",
+      "url": "https://www.fr.de/politik/us-sanktionen-gegen-strafgerichtshof-koennten-kreise-ziehen-94661370.html",
+      "image_url": "https://www.fr.de/asset/demonstration-in-den-haag-gegen-die-us-sanktionen-9nmorkjalo1en3qjxdro2i5.webp",
+      "image_title": "demonstration-in-den-haag-gegen-die-us-sanktionen"
+    },
+    {
+      "title": "Machtwechsel im US-Kongress: „Die Demokraten werden Trumps Republikaner zwingen, Farbe zu bekennen“",
+      "url": "https://www.fr.de/politik/demokraten-im-us-kongress-republikaner-zwingen-farbe-zu-bekennen-94661339.html",
+      "image_url": "https://www.fr.de/asset/der-us-kongress-in-washington-ag1gvbeildypjnuizuwa5bt.webp",
+      "image_title": "Der US-Kongress in Washington, D. C."
+    },
+    {
+      "title": "Klima-Portal startet neu: Zwischen Fakten und Fronten in der Klimadebatte",
+      "teaser": "Das Portal Klimafakten.de läuft künftig unter anderem Namen weiter. Dahinter steckt eine länderübergreifende Allianz, einige bisherige Geldgeber steigen aus.",
+      "url": "https://www.fr.de/politik/klimafakten-de-startet-neu-und-will-die-schweigende-mehrheit-aktivieren-94661288.html",
+      "image_url": "https://www.fr.de/asset/schwer-zu-bestreiten-gletscherschwund-in-den-alpen-fxd1pj5z8lupnpwahpbqlfs.webp",
+      "image_title": "Schwer zu bestreiten: Gletscherschwund in den Alpen."
+    },
+    {
+      "title": "Unsichere Lage in Nahost: Trump schimpft und verschiebt neuen Angriff – Ölpreis steigt",
+      "teaser": "Trump prüft Angriff auf Irans Nuklearanlage Pickaxe Mountain. Teheran droht mit Gegenwehr, der Ölpreis steigt. Das wissen wir über den Berg im Granit.",
+      "url": "https://www.fr.de/politik/trump-prueft-iran-schlag-moegliche-angriffe-treiben-den-oelpreis-zr-94661054.html",
+      "image_url": "https://www.fr.de/asset/der-druck-auf-den-us-praesidenten-steigt-welche-optionen-hat-trump-in-der-meerenge-von-hormus-0bs7d2cfl3qjkbec1mgxebh.webp",
+      "image_title": "Der Druck auf den US-Präsidenten steigt. Welche Optionen hat Trump in der Meerenge von Hormus?"
+    },
+    {
+      "title": "„Brachte mir eine Steuergutschrift“: Trump hält bizarre Geburtstagsrede für Sohn Donald Jr.",
+      "teaser": "Auf seiner Silvester-Gala in Mar-a-Lago gratulierte Donald Trump seinem Sohn Don Jr. zum 49. Geburtstag. Doch im Fokus stand Trumps eigener Steuervorteil.",
+      "url": "https://www.fr.de/politik/trump-gratuliert-don-jr-rede-ueber-steuergutschrift-zr-94660819.html",
+      "image_url": "https://www.fr.de/asset/hielt-eine-rede-auf-seiner-silvesterparty-us-praesident-donald-trump-kvh029nigt5e2cf09ywbxth.webp",
+      "image_title": "Hielt eine Rede auf seiner Silvesterparty: US-Präsident Donald Trump."
+    },
+    {
       "title": "Droht eine neue McCarthy-Ära? Trump macht mit Kalter-Krieg-Gesetz Jagd auf „Kommunisten“",
+      "teaser": "US-Präsident Donald Trump belebt ein Gesetz von 1954 wieder, um gegen angebliche Kuba-Verbindungen vorzugehen. Kritiker fürchten eine neue Jagd auf Oppositionelle.",
       "url": "https://www.fr.de/politik/trump-reaktiviert-gesetz-aus-mccarthy-aera-gegen-us-linke-zr-94660749.html",
-      "image_url": "https://www.fr.de/asset/us-praesident-trump-4y5scihtemw9ndf89cmrz1s.webp",
+      "image_url": "https://www.fr.de/asset/us-praesident-trump-xjw4z3gacfbna3fmega0cw2.webp",
       "image_title": "US-Präsident Trump"
     },
     {
       "title": "Ukraine-Krieg aktuell: Neujahrs-Waffenruhe wankt – Tausende Angriffe gemeldet",
+      "teaser": "News zum Ukraine-Krieg: Trotz Neujahrs-Waffenruhe meldet Kiew tausende und Moskau hunderte Verstöße und Angriffe.",
       "url": "https://www.fr.de/politik/ukraine-news-tausende-verstoesse-gegen-neujahrs-waffenruhe-zr-94660723.html",
-      "image_url": "https://www.fr.de/asset/symbolfoto-eine-ukrainische-brigade-uebt-den-einsatz-zur-drohnenabwehr-skqk8bob44pqk8p6ri7rjxw.webp",
+      "image_url": "https://www.fr.de/asset/symbolfoto-eine-ukrainische-brigade-uebt-den-einsatz-zur-drohnenabwehr-0bs7d2c0224jkbec1mgxebh.webp",
       "image_title": "Symbolfoto: Eine ukrainische Brigade übt den Einsatz zur Drohnenabwehr."
     },
     {
       "title": "Iran-Krieg: Israel in erhöhter Alarmbereitschaft – aber Trump dementiert neue Angriffe",
+      "teaser": "US-Präsident Donald Trump berät in Mar-a-Lago über Militärschläge gegen den Iran. In Israel wächst die Sorge vor einer neuen Eskalation.",
       "url": "https://www.fr.de/politik/trump-erwaegt-neue-us-militaerschlaege-gegen-den-iran-zr-94660207.html",
-      "image_url": "https://www.fr.de/asset/israelischer-ministerpraesident-eisenkot-trifft-us-praesident-trump-4y5sciht5p29ndf839ma91s.webp",
+      "image_url": "https://www.fr.de/asset/israelischer-ministerpraesident-eisenkot-trifft-us-praesident-trump-gm4yj3fa5u60m5i64p8x5on.webp",
       "image_title": "Israelischer Ministerpräsident Eisenkot trifft US-Präsident Trump"
     },
     {
       "title": "Russischer Kommandant warnt Rekruten im Ukraine-Krieg – „Du wirst zwei Wochen überleben“",
+      "teaser": "Ein russischer Soldat schildert in einem Video drastische Verluste und mangelnde Vorbereitung an der Front. Westliche Schätzungen stützen das Bild hoher Opferzahlen.",
       "url": "https://www.fr.de/politik/verluste-im-ukraine-krieg-nur-zwei-wochen-lebenserwartung-94660709.html",
-      "image_url": "https://www.fr.de/asset/ein-russischer-soldat-schildert-verlust-szenen-im-ukraine-krieg-r9gua41jrdu93jgddnvgi67.webp",
+      "image_url": "https://www.fr.de/asset/ein-russischer-soldat-schildert-verlust-szenen-im-ukraine-krieg-7crlua3g0x9vxuoxc2f41bd.webp",
       "image_title": "Ein russischer Soldat schildert Verlust-Szenen im Ukraine-Krieg."
     },
     {
@@ -151,107 +200,58 @@
       "image_title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet"
     },
     {
-      "title": "Trumps „tödliche Bedrohung“ im Daten-Check: 49.000 Soldaten gegen 1,3 Millionen",
-      "teaser": "Washington rechtfertigt Luftangriffe auf Havanna mit einer tödlichen Bedrohung durch hochmoderne Waffen. Ein Blick auf die realen Daten zeichnet ein anderes Bild.",
-      "url": "https://www.fr.de/politik/trump-warnt-vor-kubas-toedlicher-bedrohung-so-sieht-die-realitaet-aus-94660407.html",
-      "image_url": "https://www.fr.de/asset/ein-35b-tarnkappen-kampfflugzeug-des-us-marine-corps-das-sich-im-jahr-2023-zur-landung-auf-dem-deck-dem-flugzeugtraeger-hms-prince-of-wales-naehert-xjw4z30z6fnl3fmega0cw2.webp",
-      "image_title": "Ein F-35B Tarnkappen-Kampfflugzeug des US Marine Corps, das sich im Jahr 2023 zur Landung auf dem Deck dem Flugzeugträger HMS Prince of Wales nähert (Symbolbild)."
+      "title": "„Kampfzone“ Silvesternacht: Reul attackiert „Pyro-Feiglinge“ nach nächtlichen Polizei-Angriffen",
+      "url": "https://www.fr.de/politik/silvester-reul-verurteilt-angriffe-lage-in-muenchen-zr-94661301.html",
+      "image_url": "https://www.fr.de/asset/fotomontage-von-nordrhein-westfalens-innenminister-herbert-reul-cdu-und-silvester-feuerwerk-ueber-der-muenchner-frauenkirche-miyfxo4e8dd1vdakw4ai9us.webp",
+      "image_title": "Fotomontage von Nordrhein-Westfalens Innenminister Herbert Reul (CDU) und Silvester-Feuerwerk über der Münchner Frauenkirche"
     },
     {
-      "title": "Putins Tötungsverbot für Selenskyj aufgehoben? Budanow warnt vor neuer Verrohung",
-      "teaser": "Der ukrainische Präsidialamtschef Budanow äußert sich zu einem möglichen Tabubruch Putins und verweist auf die US-Militäroperation im Iran.",
-      "url": "https://www.fr.de/politik/putin-soll-toetungsverbot-aufgehoben-haben-budanow-reagiert-zr-94660330.html",
-      "image_url": "https://www.fr.de/asset/putin-soll-eine-ungeschriebene-regel-aufgehoben-haben-selenskyj-vertrauter-aeussert-sich-gm4yj3fawx10a5i64p8x5on.webp",
-      "image_title": "Putin soll eine ungeschriebene Regel aufgehoben haben – Selenskyj-Vertrauter äußert sich"
+      "title": "Missbrauch, Vertuschung, Schweigen: Was der neue Bericht über Epsteins Ranch enthüllt",
+      "url": "https://www.fr.de/politik/epstein-ranch-bericht-wirft-behoerden-jahrelanges-wegsehen-vor-zr-94660984.html",
+      "image_url": "https://www.fr.de/asset/epstein-und-maxwell-auf-einem-der-vom-us-aussenministerium-bisher-veroeffentlichten-bilder-o18phcgq6633r0ag61u5bi.webp",
+      "image_title": "Epstein und Maxwell auf einem der vom US-Außenministerium bisher veröffentlichten Bilder."
     },
     {
-      "title": "Kult-Kater Larry in Downing Street: Warum er für Premier Burnham zur Gefahr wird",
-      "teaser": "Premierminister kommen und gehen, doch Kater Larry bleibt. Weshalb ein Zwergpudel für Andy Burnham zur heiklen politischen Debatte werden könnte.",
-      "url": "https://www.fr.de/politik/downing-street-kater-larry-wird-fuer-premier-burnham-zur-pr-gefahr-94660323.html",
-      "image_url": "https://www.fr.de/asset/der-kater-wurde-einst-von-ex-premier-david-cameron-aus-einem-tierheim-in-die-downing-street-geholt-archivfoto-w7edabe2m9wr0bf3t6dbl1z.webp",
-      "image_title": "Der Kater wurde einst von Ex-Premier David Cameron aus einem Tierheim in die Downing Street geholt. (Archivfoto)"
+      "title": "„Ihr werdet ihn nie drankriegen“: Ex-Vertrauter packt über Trump aus",
+      "url": "https://www.fr.de/politik/scaramucci-ueber-trump-ehefrau-warnte-ihn-vor-job-zr-94661212.html",
+      "image_url": "https://www.fr.de/asset/fotomontage-von-donald-trump-und-anthony-scaramucci-gm4yj3fgpb60a5i64p8x5on.webp",
+      "image_title": "Fotomontage von Donald Trump und Anthony Scaramucci"
     },
     {
-      "title": "„Kein Lebensbeweis“: Kubas Oppositionspolitiker Cuesta Morúa spurlos verschwunden",
-      "teaser": "Nur Stunden nach dem US-Angriff auf Havanna fehlt von Manuel Cuesta Morúa jede Spur. Während Angehörige bangen, streiten die USA und Kuba über Gespräche.",
-      "url": "https://www.fr.de/politik/cuesta-morua-vermisst-opposition-nach-us-schlag-unter-druck-zr-94660243.html",
-      "image_url": "https://www.fr.de/asset/fahrzeuge-fahren-nach-den-gemeldeten-us-angriffen-am-fruehen-28-dezember-2026-auf-einer-strasse-im-hafen-von-havanna-u3v2loxjqqzp0jkoxnl7ut8.webp",
-      "image_title": "Fahrzeuge fahren nach den gemeldeten US-Angriffen am frühen 28. Dezember 2026 auf einer Straße im Hafen von Havanna."
+      "title": "Atomwaffen für die Ukraine: Polens Außenminister kontert Lawrows NATO-Forderung",
+      "url": "https://www.fr.de/politik/sikorski-kontert-lawrow-mit-atomwaffen-vorstoss-fuer-ukraine-zr-94661084.html",
+      "image_url": "https://www.fr.de/asset/polens-aussenminister-radosaw-sikorski-7crlua35yhrvxuoxc2f41bd.webp",
+      "image_title": "Polens Außenminister Radosław Sikorski"
     },
     {
-      "title": "US-Luftschlag mit F-35A-Jets: Kubas Flugabwehr bei Angriff völlig wirkungslos",
-      "teaser": "Beim US-Angriff auf Havanna blieben Kubas Raketenbatterien stumm. Ob das sowjetische Abwehrnetzwerk die modernen F-35-Jets erfassen konnte, ist bislang unklar.",
-      "url": "https://www.fr.de/politik/us-luftschlag-auf-kuba-sowjetische-flugabwehr-wirkungslos-zr-94660213.html",
-      "image_url": "https://www.fr.de/asset/ein-35-kampfjet-der-us-air-force-im-flug-symbolfoto-30zjolmxvtqovng4lera3cs.webp",
-      "image_title": "Ein F-35-Kampfjet der US Air Force im Flug. (Symbolfoto)"
+      "title": "Neuer Zoll-Hammer: Trump treibt Abgaben auf kanadische Autos auf 35 Prozent hoch",
+      "url": "https://www.fr.de/politik/trump-hebt-zoelle-auf-kanadische-autos-und-teile-auf-35-prozent-an-zr-94660955.html",
+      "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-symbolbild-0bs7d2on3djkbec1mgxebh.webp",
+      "image_title": "US-Präsident Donald Trump (Symbolbild)."
     },
     {
-      "title": "Putin schickt Neujahrsgrüße: Trump, Xi, Schröder und nur ein aktiver EU-Politiker auf der Liste",
-      "teaser": "Kurz vor Neujahr hat Russland eine Liste mit Namen veröffentlicht, an die Wladimir Putin Neujahrsgrüße schickt. Die Liste zeigt, wen er für wichtig oder befreundet hält.",
-      "url": "https://www.fr.de/politik/putin-schickt-neujahrsgruesse-an-politiker-nur-ein-eu-mann-auf-liste-zr-94660209.html",
-      "image_url": "https://www.fr.de/asset/auf-diesem-von-der-staatlichen-russischen-agentur-sputnik-via-ap-veroeffentlichten-foto-nimmt-der-russische-praesident-wladimir-putin-im-kreml-in-tqf7nf361epoljcuo2rogcu.webp",
-      "image_title": "Auf diesem von der staatlichen russischen Agentur Sputnik via AP veröffentlichten Foto nimmt der russische Präsident Wladimir Putin im Kreml in Moskau an einem Treffen mit dem Vorsitzenden der russischen Staatsduma, Wolodin, teil."
+      "title": "Nach US-Angriff auf Kuba: Panzer in Havanna – Trump rechnet mit Castro-Ende",
+      "url": "https://www.fr.de/politik/kuba-ruestet-nach-us-angriff-auf-panzer-in-havanna-trump-droht-zr-94660940.html",
+      "image_url": "https://www.fr.de/asset/ein-bewaffnetes-militaerfahrzeug-und-ein-soldat-stehen-am-rande-des-revolutionsplatzes-in-havanna-wache-skqk8boyuvlqk8p6bx725xw.webp",
+      "image_title": "Ein bewaffnetes Militärfahrzeug und ein Soldat stehen am Rande des Revolutionsplatzes in Havanna Wache."
     },
     {
-      "title": "Nach US-Angriffen auf Kuba: Trump legt keine Beweise für iranische Waffen vor",
-      "teaser": "Donald Trump vermutet iranische Waffen auf Kuba. Beweise legte der US-Präsident nach den Luftschlägen in Havanna nicht vor, Rüstungsanalyst Fabian Hinz sieht kleinere taktische Systeme.",
-      "url": "https://www.fr.de/politik/waffen-auf-kuba-donald-trump-vermutet-iran-verbindung-ohne-beweise-94660203.html",
-      "image_url": "https://www.fr.de/asset/donald-trump-usa-republikaner-legislatur-amtszeit-zustimmung-ablehnung-umfrage-683k90unuc61rzumi21yl5.webp",
-      "image_title": "Zum Zeitpunkt seiner Vereidigung lag die Zustimmung des Republikaners höher als zu Beginn seiner ersten Amtszeit. Nun jedoch erhält sie einen ersten Dämpfer."
+      "title": "Trump drückt aufs Tempo: Silvester-Sitzung soll Baupläne in Washington voranbringen",
+      "url": "https://www.fr.de/politik/washington-kommission-beraet-trumps-bauplaene-noch-an-silvester-zr-94660936.html",
+      "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-u3v2lo6fng8p0jeoxnl7ut8.webp",
+      "image_title": "US-Präsident Donald Trump."
+    },
+    {
+      "title": "Neujahrsansprache im Video: Friedrich Merz wirbt um Vertrauen ins Jahr 2027",
+      "url": "https://www.fr.de/politik/friedrich-merz-in-der-neujahrsansprache-zum-jahreswechsel-2026-2027-zr-94660870.html",
+      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-neujahrsansprache-merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition-30zjolmgesuovng4lera3cs.webp",
+      "image_title": "Vorschaubild zum Video: Neujahrsansprache: Merz wirbt für Zuversicht - und Zutrauen in die Koalition"
     },
     {
       "title": "„Die AfD wird das alles als Supererfolg verkaufen“ – Warum die Wahlabende 2027 täuschen können",
       "url": "https://www.fr.de/politik/afd-bei-landtagswahlen-2027-warum-der-supererfolg-in-wahrkeit-keiner-ist-zr-94660711.html",
       "image_url": "https://www.fr.de/asset/ministerpraesidentenwahl-sachsen-anhalt-9nmorkjo84te13qj56rbsi5.webp",
       "image_title": "Ministerpräsidentenwahl Sachsen-Anhalt"
-    },
-    {
-      "title": "Schluss mit den Versagensängsten! Die Stimmung ist schlimmer als die Lage",
-      "url": "https://www.fr.de/politik/mehr-optimismus-die-stimmung-ist-schlimmer-als-die-lage-zr-94660644.html",
-      "image_url": "https://www.fr.de/asset/siegmund-gottlieb-xjw4z3ga4funl3fmega0cw2.webp",
-      "image_title": "Siegmund Gottlieb"
-    },
-    {
-      "title": "Machtkampf um Iran-Krieg: Tucker Carlson erhebt schwere Vorwürfe gegen US-Minister Hegseth",
-      "url": "https://www.fr.de/politik/machtkampf-um-iran-krieg-tucker-carlson-attackiert-hegseth-zr-94660359.html",
-      "image_url": "https://www.fr.de/asset/er-will-praesident-werden-trumps-minister-soll-zu-neuen-iran-angriffen-draengen-2tll38d7hv7w8vs6zs7xgjk.webp",
-      "image_title": "„Er will Präsident werden“: Trumps Minister soll zu neuen Iran-Angriffen drängen"
-    },
-    {
-      "title": "Brisantes Truppen-Manöver in Kaliningrad: Putin lässt an NATO-Grenze aufhorchen",
-      "url": "https://www.fr.de/politik/putin-russland-truppenverlegung-kaliningrad-nato-ostsee-zr-94660611.html",
-      "image_url": "https://www.fr.de/asset/wladimir-putin-laesst-offenbar-neue-truppen-nach-kaliningrad-verlegen-die-nato-sichert-bereits-die-grenze-0bs7d2c02zyjkbec1mgxebh.webp",
-      "image_title": "Wladimir Putin lässt offenbar neue Truppen nach Kaliningrad verlegen – die NATO sichert bereits die Grenze."
-    },
-    {
-      "title": "„Eine Monstrosität“: Kritiker zerreißen Trumps Pläne für neue Promenade am Lincoln Memorial",
-      "url": "https://www.fr.de/politik/trump-promenade-am-lincoln-memorial-streit-um-bau-und-kosten-zr-94660349.html",
-      "image_url": "https://www.fr.de/asset/das-lincoln-memorial-in-washington-jl7g16k4cfly06yinkl2sxc.webp",
-      "image_title": "Das Lincoln Memorial in Washington."
-    },
-    {
-      "title": "„Kaum verhüllte Atomdrohung“: Putin deutet laut Experten Nuklearschlag gegen Finnland an",
-      "url": "https://www.fr.de/politik/kaum-verhuellte-atomdrohung-putin-deutet-laut-experten-nuklearschlag-gegen-finnland-an-zr-94660415.html",
-      "image_url": "https://www.fr.de/asset/kaum-verhuellte-atomdrohung-putin-deutet-laut-experten-nuklearschlag-gegen-finnland-an-vz2kxp1aqhh0mgi4qx4s92g.webp",
-      "image_title": "„Kaum verhüllte Atomdrohung“: Putin deutet laut Experten Nuklearschlag gegen Finnland an"
-    },
-    {
-      "title": "Deutschland hielt stand: Was vom Krisenjahr 2026 noch Hoffnung macht",
-      "url": "https://www.fr.de/politik/politik-2026-im-rueckblick-analyse-debatten-und-ausblick-2027-zr-94660491.html",
-      "image_url": "https://www.fr.de/asset/lagen-2026-wegen-des-iran-kriegs-oefter-im-clinch-us-praesident-donald-trump-und-bundeskanzler-friedrich-merz-cdu-zst0ydqrzq6wris8z9oeyg1.webp",
-      "image_title": "Lagen 2026 wegen des Iran-Kriegs öfter im Clinch: US-Präsident Donald Trump und Bundeskanzler Friedrich Merz (CDU)."
-    },
-    {
-      "title": "Teurer Tanken ab Neujahr: SPD lehnt neue Entlastung ab – „Uns fehlen Milliarden“",
-      "url": "https://www.fr.de/politik/spd-erteilt-neuem-tankrabatt-absage-teures-tanken-2027-zr-94660401.html",
-      "image_url": "https://www.fr.de/asset/schlangestehen-fuer-billiges-benzin-in-deutschland-laeuft-zum-jahreswechsel-der-tankrabatt-aus-h2ju8yx0cwlpu3qv0nfjt1t.webp",
-      "image_title": "Schlangestehen für billiges Benzin: In Deutschland läuft zum Jahreswechsel der Tankrabatt aus."
-    },
-    {
-      "title": "Russland blickt auf 2027: Jetzt geht die Zuversicht verloren",
-      "url": "https://www.fr.de/politik/russland-blickt-auf-2027-jetzt-geht-die-zuversicht-verloren-zr-94660334.html",
-      "image_url": "https://www.fr.de/asset/russland-blickt-auf-2027-jetzt-geht-die-zuversicht-verloren-30zjolmxyxeovng4lera3cs.webp",
-      "image_title": "Russland blickt auf 2027: Jetzt geht die Zuversicht verloren"
     }
   ]
 }

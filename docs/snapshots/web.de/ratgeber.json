@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:59+00:00",
+  "timestamp": "2027-01-01T16:11:03+00:00",
   "url": "https://web.de/magazine/ratgeber/",
   "response": {
     "status": 200
@@ -56,16 +56,22 @@
       "image_url": "https://i0.web.de/image/588/43099588,pd=2,f=responsive169-w450/sommerurlaub-fruehes-buchen-lohnt.jpg"
     },
     {
+      "title": "2027 endlich rauchfrei: Strategien gegen Verlockungen und den Rückfall",
+      "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
+      "topic": "Zitronen und kalte Duschen",
+      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w450/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
+    },
+    {
+      "title": "Bereit für deinen Marathon?: Marathon dieses Jahr? Mach diesen Kurz-Check",
+      "url": "https://web.de/magazine/gesundheit/bereit-marathon-marathon-jahr-mach-kurz-check-43104564",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/566/43104566,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
       "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
       "topic": "Video Neujahrsblues",
       "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w450/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
-    },
-    {
-      "title": "Rauchstopp: Diese Tricks erleichtern die ersten Tage",
-      "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
-      "topic": "Gesundheit",
-      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w450/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
     },
     {
       "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
@@ -80,10 +86,10 @@
       "image_url": "https://i0.web.de/image/520/43101520,pd=1,f=responsive169-w450/zimmer-schaut-fenster.jpg"
     },
     {
-      "title": "Was unser Gehirn wirklich braucht, um lange fit zu bleiben",
-      "url": "https://web.de/magazine/gesundheit/kognitive-ergonomie-bleibt-gehirn-langfristig-fit-43096494",
-      "topic": "Kognitive Ergonomie",
-      "image_url": "https://i0.web.de/image/682/43096682,pd=2,f=responsive169-w450/neuronales-netzwerkkonzept-ki-cognitive-computing.jpg"
+      "title": "Süßer Start ins neue Jahr: Kladdkaka aus Schweden",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/suesser-start-jahr-kladdkaka-schweden-43104466",
+      "topic": "Essen & Trinken",
+      "image_url": "https://i0.web.de/image/468/43104468,pd=1,f=responsive169-w450/kladdkaka-schluss-puderzucker-bestaeubt.jpg"
     },
     {
       "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
@@ -116,10 +122,10 @@
       "image_url": "https://i0.web.de/image/880/42924880,pd=2,f=responsive169-w450/geschaelte-clementine-zitrusfruechten.jpg"
     },
     {
-      "title": "Die besten Gerichte der Welt: Wie schneidet Deutschland ab?",
-      "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/besten-gerichte-welt-so-schneidet-deutschland-ab-43100438",
-      "topic": "Video \"TasteAtlas\"-Ranking",
-      "image_url": "https://i0.web.de/image/440/43100440,pd=2,f=responsive169-w450.jpg"
+      "title": "Das alles ändert sich 2027",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/neuerungen-ueberblick-aendert-2027-43059322",
+      "topic": "Neuerungen im Überblick",
+      "image_url": "https://i0.web.de/image/684/43100684,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Aus alt mach neu: Ist zirkuläres Bauen etwas für mich?",
@@ -144,12 +150,6 @@
       "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/funktioniert-vorabpauschale-fondsparer-43103898",
       "topic": "Finanzen & Verbraucher",
       "image_url": "https://i0.web.de/image/900/43103900,pd=1,f=responsive169-w450/smartphone-display-aktienkurse.jpg"
-    },
-    {
-      "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/gruene-happen-fuers-brot-microgreens-hause-43101786",
-      "topic": "Finanzen & Verbraucher",
-      "image_url": "https://i0.web.de/image/788/43101788,pd=1,f=responsive169-w450/keimlinge-butterbrot.jpg"
     },
     {
       "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
@@ -188,28 +188,28 @@
       "image_url": "https://i0.web.de/image/686/43087686,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "E-Gravelbikes von Cube, Bulls, KTM & mehr im Test: Die besten E-Gravelbikes im Test!",
-      "url": "https://web.de/magazine/auto/e-gravelbikes-cube-bulls-ktm-test-besten-e-gravelbikes-test-43104354",
-      "topic": "Bike-X",
-      "image_url": "https://i0.web.de/image/356/43104356,pd=1,f=responsive169-w450.jpg"
+      "title": "Verschleiß oder Betriebsgeräusch?: Mercedes M111 Kompressor heult – immer ein Warnsignal?",
+      "url": "https://web.de/magazine/auto/verschleiss-betriebsgeraeusch-mercedes-m111-kompressor-heult-warnsignal-43105494",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/496/43105496,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Ein Zweitakter namens Doppelbock: Preisgekrönter Zweitakt-Zweizylinder",
-      "url": "https://web.de/magazine/auto/zweitakter-namens-doppelbock-preisgekroenter-zweitakt-zweizylinder-43104350",
-      "topic": "Motorrad-Online",
-      "image_url": "https://i0.web.de/image/352/43104352,pd=1,f=responsive169-w450.jpg"
+      "title": "Techart GT3 Touring Club Edition im Fahrbericht: Wie viel Veredelung verträgt der Purismus?",
+      "url": "https://web.de/magazine/auto/techart-gt3-touring-club-edition-fahrbericht-veredelung-vertraegt-purismus-43105490",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/492/43105492,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Österreich verschärft Strafen für Temposünder und Drängler",
-      "url": "https://web.de/magazine/auto/oesterreich-verschaerft-strafen-temposuender-draengler-43104206",
-      "topic": "Neue Bußgelder",
-      "image_url": "https://i0.web.de/image/208/43104208,pd=2,f=responsive169-w450/strafenkatalog-verkehrsdelikte-oesterreich.jpg"
+      "title": "Opel Corsa B 1.5 TD mit über 400.000 km: Dieser Diesel-Corsa hat (fast) ganz Europa gesehen",
+      "url": "https://web.de/magazine/auto/opel-corsa-b-15-td-400000-km-diesel-corsa-europa-43105306",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/308/43105308,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Unfall: Wie weit darf es bis zur günstigeren Werkstatt sein?",
-      "url": "https://web.de/magazine/auto/unfall-weit-guenstigeren-werkstatt-43103996",
-      "topic": "Auto & Mobilität",
-      "image_url": "https://i0.web.de/image/998/43103998,pd=1,f=responsive169-w450/auto-stehen-werkstatt.jpg"
+      "title": "Markenidentität zwischen Tradition und Moderne: Warum BMW dem i3 andere Nieren gibt als dem iX3",
+      "url": "https://web.de/magazine/auto/markenidentitaet-tradition-moderne-bmw-i3-nieren-ix3-43105062",
+      "topic": "auto motor und sport",
+      "image_url": "https://i0.web.de/image/064/43105064,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Mehr Ruhe, weniger Stress: So wird der Vorsatz Wirklichkeit",
@@ -302,6 +302,12 @@
       "image_url": "https://i0.web.de/image/650/38967650,pd=3,f=responsive169-w450/junger-smartphone-silvester.jpg"
     },
     {
+      "title": "Rovikk FanCave aus den USA: Ein Wohnwagen für die Tailgate-Party",
+      "url": "https://web.de/magazine/reise/rovikk-fancave-usa-wohnwagen-tailgate-party-43105266",
+      "topic": "Promobil",
+      "image_url": "https://i0.web.de/image/268/43105268,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Nuts RV Aletta Typ RE: Platz für sechs am Tisch auf 4,85 Metern",
       "url": "https://web.de/magazine/reise/nuts-rv-aletta-typ-re-platz-tisch-485-metern-43104368",
       "topic": "Promobil",
@@ -324,12 +330,6 @@
       "url": "https://web.de/magazine/reise/sehenswuerdigkeiten-2027-besucht-42920918",
       "topic": "Galerie Für die Reiseplanung",
       "image_url": "https://i0.web.de/image/914/42920914,pd=2,f=responsive169-w450/arco-degli-innamorati.jpg"
-    },
-    {
-      "title": "Camping-Ratgeber für die Saison 2027: 5 gute Vorsätze für mehr Sicherheit und Komfort",
-      "url": "https://web.de/magazine/reise/camping-ratgeber-saison-2027-5-vorsaetze-sicherheit-komfort-43102818",
-      "topic": "Promobil",
-      "image_url": "https://i0.web.de/image/820/43102820,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "So schützt du ängstliche Haustiere vor Stress bei Feuerwerk",

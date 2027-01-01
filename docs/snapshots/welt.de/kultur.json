@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:04+00:00",
+  "timestamp": "2027-01-01T16:11:10+00:00",
   "url": "https://www.welt.de/kultur/",
   "response": {
     "status": 200
@@ -26,6 +26,50 @@
   ],
   "articles": [
     {
+      "title": "Schützenkönigin wider Willen",
+      "teaser": "Das hätte auch danebengehen können: Der Neujahrs-„Tatort“ mit Maria Furtwängler und Volker Bruch wagt sich auf das größte Schützenfest der Welt. Sehenswert ist er, weil er sich das Erwartbare schenkt.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b16ef345f60270cb3822064/37f5180f6afe79d3ff08a340cb134cf1-master/ci23x11-w200/1-tatort-schuetzenfest-jpg",
+      "image_title": "Der ungeliebte Teil Ihres Jobs: Kommissarin Lindholm (Maria Furtwängler) übt Schießen",
+      "topic": "So wird der Furtwängler-„Tatort“"
+    },
+    {
+      "title": "So waren die sechs wichtigsten Neujahrskonzerte – und hier kann man sie noch streamen",
+      "teaser": "In Wien, Berlin und Dresden, den drei traditionellen Hauptstädten der klassischen Musik im deutschsprachigen Raum, gab es zum Jahreswechsel hochkarätige Konzerte. Unser Kritiker hat sie alle gesehen und gehört. Hier sind seine Bewertungen.",
+      "url": "https://www.welt.de/kultur/klassik/plus6b3783050547fc4e3fd4bdf3/wien-berlin-dresden-so-koennen-sie-die-sechs-wichtigsten-neujahrskonzerte-heute-streamen.html",
+      "image_url": "https://images.welt.de/6b3783050547fc4e3fd4bdf3/ff471e03b3a4b9c578b23d2dce4d096c-master/ci23x11-w200/silvesterkonzert-staatskapelle-2026-9931-jpg",
+      "image_title": "Jahreswechselkonzert 2026 mit Christian Thielemann und der Staatskapelle Berlin Credits: Simon Pauly, simonpauly.com",
+      "topic": "Wien, Berlin, Dresden",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "Besser wird’s im Kinderfilmjahr nicht mehr werden",
+      "teaser": "Marc-Uwe Klings Kinderbuch vom alles verweigernden „NEINhorn“ steht in Millionen von Kinderzimmern. Jetzt kommt es als flauschig-stacheliger Zeichentrickfilm ins Kino. Macht glücklicher als eine Riesenportion gezuckerter Glücksklee.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b3192a9a11b8fcd3184b179/39f8e0f5c66c3ddffceac646bd7592ff-master/ci23x11-w200/dpa-com-261205-936-166025-jpg",
+      "image_title": "Schlechtgelaunt, aber flauschig: Das NEINhorn",
+      "topic": "Marc-Uwe Klings „NEINhorn“ im Kino",
+      "author": "Elmar Krekeler"
+    },
+    {
+      "title": "Neues Jahr, neues Leseglück – mit Buddhas vier edlen Wahrheiten",
+      "teaser": "Im neuen Jahr begleiten uns Götter, Gräber und Gelehrte beim Lesen. Aber auch alte Gespenster und notorische Herrscher. Neue archäologische Erkenntnisse gibt es zu den Ottonen. Für die lohnt sich die Reise nach Sachsen-Anhalt.",
+      "url": "https://www.welt.de/kultur/literarischewelt/",
+      "image_url": "https://images.welt.de/6b2bcabda11b8fcd318470da/af1a1ea898dca8cae06de17d5415d99c-master/ci23x11-w200/gettyimages-544895068-jpg",
+      "image_title": "Buddha-Statue in Hongkong",
+      "topic": "WELT-Bestenliste",
+      "author": "Marc Reichwein"
+    },
+    {
+      "title": "Der unterschätzte Faktor für ein langes Leben",
+      "teaser": "Soziale Beziehungen machen nicht nur glücklich – sondern auch gesund. Wer einsam ist, erkrankt hingegen schneller. Was es mit dem Roseto-Effekt auf sich hat und wie wir unser Herzinfarkt-Risiko minimieren.",
+      "url": "https://www.welt.de/kultur/plus6b23cef0551c32674851f1df/soziale-beziehungen-der-unterschaetzte-faktor-fuer-ein-langes-leben.html",
+      "image_url": "https://images.welt.de/6b23cef0551c32674851f1df/100040eec987809b4510043b206cf6c2-master/ci23x11-w200/gettyimages-508485345-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Soziale Beziehungen",
+      "author": "Nuno Alves"
+    },
+    {
       "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
       "teaser": "Man kennt das: Das Konzert des Jahres soll im Sommer sein, doch schon im Winter sind die Karten weg. Wenn Sie eins oder einige der wichtigsten Konzerte nicht verpassen wollen: Hier sind die Spielorte, Termine und Ticketchancen.",
       "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
@@ -51,42 +95,6 @@
       "image_title": "Walser, Grass, Lindgren, Beethoven, Presley, Hesse, Kleist",
       "topic": "Dichter, Denker, Musiker",
       "author": "Marc Reichwein"
-    },
-    {
-      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
-      "teaser": "Die negative Seite des Schweigens ist ein entscheidender Faktor bei vielen Trennungen, sagt der Psychologe Reinhard Haller. Er hat einen Tipp, wie man auf alltägliches Ghosting reagieren sollte.",
-      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
-      "image_url": "https://images.welt.de/69807d4afa531953d5218e94/1c94b74bdad2ff5e68fd44ccbc12f668-master/ci23x11-w200/gettyimages-159955152-jpg",
-      "image_title": "Serious brunette woman and man on the beach",
-      "topic": "Kommunikation",
-      "author": "Marie-Luise Goldmann"
-    },
-    {
-      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
-      "teaser": "Silvester ist der höchste Feiertag der Low-Trust-Society: Kein Wunder, dass die verängstigte Beuteklasse nach Verboten für feierfreudige Regelbrecher und neue Sitten ruft.",
-      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
-      "image_url": "https://images.welt.de/6b353ad8fe4745e33048ffb2/520bd2aadb37fc8989444eae55e0ea36/ci23x11-w200/dwosb-don-alphonso-bol201226-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Silvester mit Polenböller",
-      "author": "Don Alphonso"
-    },
-    {
-      "title": "Leben wir in einer Computersimulation?",
-      "teaser": "Ob uns eine mächtige Intelligenz unsere Existenz bloß vorgaukeln könnte, ist eine dumme Frage – bis die „Königliche Astronomin von Schottland“ sie stellt. Catherine Heymans ist Spezialistin für Dunkle Materie. Und ihre Antworten sind verblüffend.",
-      "url": "https://www.welt.de/kultur/plus6b25318a34f03482bf1dac1d/leben-wir-in-einer-computersimulation-dumme-frage-bis-die-koenigliche-astronomin-von-schottland-sie-stellt.html",
-      "image_url": "https://images.welt.de/6b25318a34f03482bf1dac1d/738752f0153effc85b38259481827c3e-master/ci23x11-w200/428974771-jpg",
-      "image_title": "Keanu Reeves Characters: Neo Film: The Matrix (USA/AUS 1999) Director: The Wachowski Brothers 31 March 1999 Date: 31 March 1999 Copyright (c) Mary Evans Picture Library 2020. Credit: Mary Evans/AF Archive/Warner Bros.",
-      "topic": "Bostrom-Problem",
-      "author": "Norbert Zähringer"
-    },
-    {
-      "title": "Ihr könnt euch gehackt legen mit eurem Umami",
-      "teaser": "Geschmack ist etwas Wunderbares: Heimat, Wärme, Menschlichkeit. Reden über Geschmack hingegen ist furchtbar. Mit jedem Jahr wächst die Liste von Gourmetbegriffen, die man verbieten müsste. Ganz oben steht immer derselbe.",
-      "url": "https://www.welt.de/kultur/plus6b2a422766f4895ef19b866d/ihr-koennt-euch-gehackt-legen-mit-eurem-umami.html",
-      "image_url": "https://images.welt.de/6b2a422766f4895ef19b866d/0bb179b52436d1d8b767c5c6099acbe0-master/ci23x11-w200/dpa-com-261212-935-1803334-jpg",
-      "image_title": "Geschmackskrönung: Steckrübeneintopf",
-      "topic": "Getue ums Essen",
-      "author": "Elmar Krekeler"
     },
     {
       "title": "Als das Lottospielen Lessing keine Sofortrente bescherte – ihn aber von seiner Angst befreite",
@@ -123,15 +131,6 @@
       "image_title": "Collage",
       "topic": "Deutscher Geist",
       "author": "Thomas Schmid"
-    },
-    {
-      "title": "„Lauter Kriegsfilme. Ein sehr guter dabei, über ein Schiff voller Flüchtlinge“",
-      "teaser": "Ich war 13, als ich George Orwells „1984“ in die Finger bekam. Dieses Jahr habe ich die Geschichte zum dritten Mal gelesen. Leider kommt sie mir immer näher.",
-      "url": "https://www.welt.de/kultur/plus6b1275daddca4313c1252a1c/doppeldenk-2026-lauter-kriegsfilme-ein-sehr-guter-dabei-ueber-ein-schiff-voller-fluechtlinge.html",
-      "image_url": "https://images.welt.de/6b1275daddca4313c1252a1c/34d52856d67abc5a134fc8f2b53f45ff-master/ci23x11-w200/93651386-jpg",
-      "image_title": "Hasswoche im „Miniwahr“? John Hurt in „1984“ von 1984",
-      "topic": "„Doppeldenk“ 2026",
-      "author": "Norbert Zähringer"
     },
     {
       "title": "„Zum Sterben ist es hier jedenfalls besser als in dem Shithole, in dem du wohnst“",
@@ -269,15 +268,6 @@
       "author": "Jakob Hayner"
     },
     {
-      "title": "„Dieses Gespräch sollte bereits im Alter von acht oder neun Jahren stattfinden“",
-      "teaser": "Wir müssen Söhne anders erziehen als Töchter, sagt die Psychologin Shefali Tsabari. Der Algorithmus habe das längst erkannt. Im Gespräch nennt sie kindergerechte Einstiegssätze für ein Gespräch über Pornografie und kritisiert das Label ADHS.",
-      "url": "https://www.welt.de/kultur/plus6b23efec2f70ce7336a31d29/erziehung-dieses-gespraech-sollte-bereits-im-alter-von-acht-oder-neun-jahren-stattfinden.html",
-      "image_url": "https://images.welt.de/6b23efec2f70ce7336a31d29/5a04f078afe09afd9a6e38ba6333b720-master/ci23x11-w200/unbenannt-2-jpg",
-      "image_title": "Kinder brauchen kein Social Media: Autorin Shefali Tsabary",
-      "topic": "Erziehung",
-      "author": "Lena Karger"
-    },
-    {
       "title": "Die Pflege als Verbrechen an alten, sparsamen Menschen",
       "teaser": "Die Pflegeversicherung wurde 1995 für ein Land eingeführt, das es heute nicht mehr gibt. Mit erzwungenen Hausverkäufen ruiniert sie die bürgerlichen Tugenden.",
       "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b2ecf72a11b8fcd3184907d/pflegeversicherung-warum-jahrzehntelanges-sparen-im-pflegefall-zum-problem-werden-kann.html",
@@ -285,6 +275,15 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Deutsch-russisches Roulette",
       "author": "Don Alphonso"
+    },
+    {
+      "title": "„Dieses Gespräch sollte bereits im Alter von acht oder neun Jahren stattfinden“",
+      "teaser": "Wir müssen Söhne anders erziehen als Töchter, sagt die Psychologin Shefali Tsabari. Der Algorithmus habe das längst erkannt. Im Gespräch nennt sie kindergerechte Einstiegssätze für ein Gespräch über Pornografie und kritisiert das Label ADHS.",
+      "url": "https://www.welt.de/kultur/plus6b23efec2f70ce7336a31d29/erziehung-dieses-gespraech-sollte-bereits-im-alter-von-acht-oder-neun-jahren-stattfinden.html",
+      "image_url": "https://images.welt.de/6b23efec2f70ce7336a31d29/5a04f078afe09afd9a6e38ba6333b720-master/ci23x11-w200/unbenannt-2-jpg",
+      "image_title": "Kinder brauchen kein Social Media: Autorin Shefali Tsabary",
+      "topic": "Erziehung",
+      "author": "Lena Karger"
     },
     {
       "title": "In dieser Lebensphase entscheiden Sie selbst, ob Sie verbittert altern – oder versöhnlich",
@@ -305,13 +304,13 @@
       "author": "Julian Theilen"
     },
     {
-      "title": "Wann verliert die Gesellschaft die Geduld mit aktivistischer Wissenschaft?",
-      "teaser": "20 Minuten nach Diskussionsbeginn können an Deutschlands ältester Universität nur noch Polizeikräfte helfen: Nach dem „Tag von Heidelberg“ stellt sich eine zentrale Frage.",
-      "url": "https://www.welt.de/kultur/plus6b22ac3e03a87499c1e43d03/universitaet-heidelberg-wie-ein-auftritt-von-olaf-scholz-zum-streit-um-die-wissenschaftsfreiheit-wurde.html",
-      "image_url": "https://images.welt.de/6b22ac3e03a87499c1e43d03/f622ddac551ea88796b3e4c362b47811-master/ci23x11-w200/gettyimages-93226197-jpg",
-      "image_title": "„We judge you for Palestine“: Universitätsbibliothek Heidelberg",
-      "topic": "Hochschulen",
-      "author": "Michael Sommer"
+      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
+      "teaser": "Silvester ist der höchste Feiertag der Low-Trust-Society: Kein Wunder, dass die verängstigte Beuteklasse nach Verboten für feierfreudige Regelbrecher und neue Sitten ruft.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
+      "image_url": "https://images.welt.de/6b353ad8fe4745e33048ffb2/520bd2aadb37fc8989444eae55e0ea36/ci23x11-w200/dwosb-don-alphonso-bol201226-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester mit Polenböller",
+      "author": "Don Alphonso"
     },
     {
       "title": "Die Eleven sprachen feinstes Cicero-Latein, dann kamen die Carabinieri",
@@ -332,13 +331,13 @@
       "author": "Don Alphonso"
     },
     {
-      "title": "„CEO-Ehemann, vier Kinder, seit über zehn Jahren aus dem Beruf raus“",
-      "teaser": "Seit wir in den Vorort gezogen sind, versuche ich manisch, eine „gute“ Mutter zu sein. Doch woher kommt mein neuer Drang zum Basteln, Kochen und Kinder-Chauffieren? Hier draußen, erklärt mir eine andere Mutter, seien Frauen genau drei Berufe erlaubt.",
-      "url": "https://www.welt.de/kultur/plus6b193f6fdc60c704fe70b6c4/feminismus-seit-ich-im-vorort-wohne-ertappe-ich-mich-dabei-wie-ich-zur-hausfrau-werde.html",
-      "image_url": "https://images.welt.de/6b193f6fdc60c704fe70b6c4/4729494c4c59f52c7764715023f796a4/ci23x11-w200/gettyimages-82249586-jpg",
-      "image_title": "Children arriving at birthday party with gifts",
-      "topic": "Was Vororte aus Frauen machen",
-      "author": "Hannah Lühmann"
+      "title": "Wann verliert die Gesellschaft die Geduld mit aktivistischer Wissenschaft?",
+      "teaser": "20 Minuten nach Diskussionsbeginn können an Deutschlands ältester Universität nur noch Polizeikräfte helfen: Nach dem „Tag von Heidelberg“ stellt sich eine zentrale Frage.",
+      "url": "https://www.welt.de/kultur/plus6b22ac3e03a87499c1e43d03/universitaet-heidelberg-wie-ein-auftritt-von-olaf-scholz-zum-streit-um-die-wissenschaftsfreiheit-wurde.html",
+      "image_url": "https://images.welt.de/6b22ac3e03a87499c1e43d03/f622ddac551ea88796b3e4c362b47811-master/ci23x11-w200/gettyimages-93226197-jpg",
+      "image_title": "„We judge you for Palestine“: Universitätsbibliothek Heidelberg",
+      "topic": "Hochschulen",
+      "author": "Michael Sommer"
     },
     {
       "title": "Leben wir in einer Computersimulation?",
@@ -348,6 +347,15 @@
       "image_title": "Keanu Reeves Characters: Neo Film: The Matrix (USA/AUS 1999) Director: The Wachowski Brothers 31 March 1999 Date: 31 March 1999 Copyright (c) Mary Evans Picture Library 2020. Credit: Mary Evans/AF Archive/Warner Bros.",
       "topic": "Bostrom-Problem",
       "author": "Norbert Zähringer"
+    },
+    {
+      "title": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
+      "teaser": "Erst türmt eine Frau aus seiner Lesung, dann fehlt ihm seine Playstation und dann kommen wir endlich zu seiner Depression. Wir haben Tony Tulathimutte getroffen, der der Millennial-Generation aus der wunden Seele spricht.",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-wir-kommen-an-einen-punkt-an-dem-menschen-lernen-therapie-als-waffe-einzusetzen.html",
+      "image_url": "https://images.welt.de/6b1003fcd732f4e951de62a7/30ce2a6f020c3e0f04aca48f719332c9-master/ci23x11-w200/gwe00178-jpg",
+      "image_title": "18.11.2026, Hamburg: US-amerikanischer Schriftsteller Tony Tulathimutte anlässlich eines Interviews im Hotel Reichshof. Foto: Georg Wendt/Welt",
+      "topic": "Millennial-Star Tony Tulathimutte",
+      "author": "Julian Theilen"
     },
     {
       "title": "Harry-Potter-Serie bricht Zuschauerrekord",
@@ -388,6 +396,24 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "„Wetten, dass..?“-Neuauflage",
       "author": "Dennis Sand5 Min"
+    },
+    {
+      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
+      "teaser": "Die negative Seite des Schweigens ist ein entscheidender Faktor bei vielen Trennungen, sagt der Psychologe Reinhard Haller. Er hat einen Tipp, wie man auf alltägliches Ghosting reagieren sollte.",
+      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
+      "image_url": "https://images.welt.de/69807d4afa531953d5218e94/1c94b74bdad2ff5e68fd44ccbc12f668-master/ci23x11-w200/gettyimages-159955152-jpg",
+      "image_title": "Serious brunette woman and man on the beach",
+      "topic": "Kommunikation",
+      "author": "Marie-Luise Goldmann"
+    },
+    {
+      "title": "Ihr könnt euch gehackt legen mit eurem Umami",
+      "teaser": "Geschmack ist etwas Wunderbares: Heimat, Wärme, Menschlichkeit. Reden über Geschmack hingegen ist furchtbar. Mit jedem Jahr wächst die Liste von Gourmetbegriffen, die man verbieten müsste. Ganz oben steht immer derselbe.",
+      "url": "https://www.welt.de/kultur/plus6b2a422766f4895ef19b866d/ihr-koennt-euch-gehackt-legen-mit-eurem-umami.html",
+      "image_url": "https://images.welt.de/6b2a422766f4895ef19b866d/0bb179b52436d1d8b767c5c6099acbe0-master/ci23x11-w200/dpa-com-261212-935-1803334-jpg",
+      "image_title": "Geschmackskrönung: Steckrübeneintopf",
+      "topic": "Getue ums Essen",
+      "author": "Elmar Krekeler"
     },
     {
       "title": "WELT TV mit stärkstem Marktanteil der Sendergeschichte",
@@ -504,24 +530,6 @@
       "author": "Veronika Tieschky"
     },
     {
-      "title": "An einem „Krieg gegen Weihnachten“ fehlt uns das Interesse",
-      "teaser": "New Yorker Juden gehen an Heiligabend traditionell chinesisch essen. Unser Autor besuchte stattdessen einen Hindutempel in Queens. Dort machte er eine für Kulturkämpfer womöglich deprimierende Entdeckung.",
-      "url": "https://www.welt.de/kultur/article6b28f48db95cbfb855ace719/new-york-an-einem-krieg-gegen-weihnachten-fehlt-uns-das-interesse.html",
-      "image_url": "https://images.welt.de/6b28f48db95cbfb855ace719/68c0ef83733fb492b6d9144bad621ab9-master/ci23x11-w200/apdpa-32b8860095515ef1-jpg",
-      "image_title": "Eine typische Restaurantszene in New York. Sie könnte auch an Weihnachten spielen",
-      "topic": "New York",
-      "author": "Hannes Stein"
-    },
-    {
-      "title": "„Wir brauchen die ganz große Freundlichkeit uns selbst gegenüber“",
-      "teaser": "Fühlen wir wirklich, was andere fühlen, oder lesen wir nur ihre Codes? Wir haben die Neurowissenschaftlerin Olga Klimecki nach den Grenzen der Empathie befragt und erfahren, worauf es ankommt, wenn jemand unsere Zuwendung und Hilfe braucht.",
-      "url": "https://www.welt.de/kultur/plus6b25360c8046f03a1d38c4e1/psychologie-mitgefuehl-ist-dafuer-da-dass-wir-nicht-ausbrennen-am-leid-der-anderen.html",
-      "image_url": "https://images.welt.de/6b25360c8046f03a1d38c4e1/d629382887e7bebf6400c9b380833be0/ci23x11-w200/olga-klimecki-foto-maria-noi-web-jpg",
-      "image_title": "Neurowissenschaftlerin Olga Klimecki Bilder via Olga Klimecki Olga.Klimecki-Lenz@uibk.ac.at",
-      "topic": "Neuronen und Nächstenliebe",
-      "author": "Jamin Schneider"
-    },
-    {
       "title": "Jubiläum der „Spot“-Paintings – Damien Hirst gestaltet die WELT",
       "teaser": "Damien Hirst geht es in seinen Werken fast immer um Leben und Tod. Kaum jemand prägte die Populärkultur wie er. Der britische Künstler gestaltete die siebzehnte WELT-Künstlerausgabe, die am 9. Oktober 2026 erscheint.",
       "url": "https://www.welt.de/kultur/",
@@ -585,6 +593,15 @@
       "author": "Manuel Brug"
     },
     {
+      "title": "„Wir brauchen die ganz große Freundlichkeit uns selbst gegenüber“",
+      "teaser": "Fühlen wir wirklich, was andere fühlen, oder lesen wir nur ihre Codes? Wir haben die Neurowissenschaftlerin Olga Klimecki nach den Grenzen der Empathie befragt und erfahren, worauf es ankommt, wenn jemand unsere Zuwendung und Hilfe braucht.",
+      "url": "https://www.welt.de/kultur/plus6b25360c8046f03a1d38c4e1/psychologie-mitgefuehl-ist-dafuer-da-dass-wir-nicht-ausbrennen-am-leid-der-anderen.html",
+      "image_url": "https://images.welt.de/6b25360c8046f03a1d38c4e1/d629382887e7bebf6400c9b380833be0/ci23x11-w200/olga-klimecki-foto-maria-noi-web-jpg",
+      "image_title": "Neurowissenschaftlerin Olga Klimecki Bilder via Olga Klimecki Olga.Klimecki-Lenz@uibk.ac.at",
+      "topic": "Neuronen und Nächstenliebe",
+      "author": "Jamin Schneider"
+    },
+    {
       "title": "Harry Potter hat endlich eine Persönlichkeit",
       "teaser": "Es gab viele Gründe, warum die Neuverfilmung von „Harry Potter“ eine schlechte Idee ist. Nach den ersten beiden Folgen muss man jedoch glücklich feststellen: Die Welt, in der eine ganze Generation aufgewachsen ist, war noch längst nicht auserzählt.",
       "url": "https://www.welt.de/kultur/",
@@ -592,15 +609,6 @@
       "image_title": "Dominic McLaughlin ist in den kommenden zehn Jahren Harry Potter",
       "topic": "Neue Serie auf HBO",
       "author": "Elmar Krekeler"
-    },
-    {
-      "title": "Marvel in der Midlife-Krise",
-      "teaser": "Wenn Superhelden eine Brandmauer bilden: „Avengers: Doomsday“ erzählt eine Geschichte des Scheiterns. Die Helden werden alt und depressiv. Wäre da nicht die bemerkenswerte letzte Szene.",
-      "url": "https://www.welt.de/kultur/kino/plus6b206a290a225cf940a81c7d/avengers-doomsday-die-beste-szene-ist-die-aller-allerletzte.html",
-      "image_url": "https://images.welt.de/6b206a290a225cf940a81c7d/0170b32ffea7d2cb0ce04a9848267aae-master/ci23x11-w200/dpa-com-261215-935-1810529-jpg",
-      "image_title": "Weltende mit Kapuze: Robert Downey Jr. als Victor von Doom",
-      "topic": "„Avengers: Doomsday“ im Kino",
-      "author": "Rüdiger Suchsland"
     }
   ]
 }

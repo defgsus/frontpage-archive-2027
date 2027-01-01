@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:10+00:00",
+  "timestamp": "2027-01-01T16:11:15+00:00",
   "url": "https://www.bild.de/politik/ausland/politik-ausland/home-15683414.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,81 @@
   ],
   "articles": [
     {
+      "title": "Silvester-Hochzeit des Brexit-Anführers überrascht alle Gäste: Farage heiratet Ferrari",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ueberraschungshochzeit-an-silvester-farage-heiratet-eine-ferrari-6b37baae5a25007e0a373f9b",
+      "image_url": "https://images.bild.de/6b37baae5a25007e0a373f9b/067ce7230c4df36d8665292b6316ea3d,6aacaec7?w=656",
+      "image_title": "Überraschungshochzeit an Silvester: Farage heiratet eine Ferrari"
+    },
+    {
+      "title": "Danach folgte der „Plan 110“: Chameneis Top-Berater soll ihn verraten haben!",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/er-kannte-geheimen-notfallplan-chameneis-top-berater-soll-ihn-verraten-haben-6b3788c25a25007e0a373af9",
+      "image_url": "https://images.bild.de/6b3788c25a25007e0a373af9/456d2e1d1c21321e588fd8b061ac7e8b,c2510353?w=320",
+      "image_title": "Er kannte geheimen Notfallplan: Chameneis Top-Berater soll ihn verraten haben"
+    },
+    {
+      "title": "Drohung gegen Regime: Trump schließt Bodentruppen auf Kuba nicht aus",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/donald-trump-schliesst-bodentruppen-auf-kuba-nicht-aus-6b374a011b31058e323d4395",
+      "image_url": "https://images.bild.de/6b374a011b31058e323d4395/ea090d02811783a334886a1990282856,62544c7a?w=320",
+      "image_title": "Donald Trump schließt Bodentruppen auf Kuba nicht aus"
+    },
+    {
+      "title": "Ukraine-Ex-Verteidigungsminister warnt: Wenn die Ukraine fällt, ist Deutschland dran",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/resnikow-warnt-bei-niederlage-der-ukraine-droht-deutschland-gefahr-6b2ceed6a11b8fcd31847dab",
+      "image_url": "https://images.bild.de/6b2ceed6a11b8fcd31847dac/a92367af931ccb61ad5b719daa1e459e,4329e60a?w=320",
+      "image_title": "Resnikow warnt: Bei Niederlage der Ukraine droht Deutschland Gefahr"
+    },
+    {
+      "title": "Belohnungssystem der Ukraine: Ein getöteter Russe bringt zwölf Punkte",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-armee-fuehrt-belohnungssystem-ein-ein-getoeteter-russe-bringt-zwoelf-punkte-6b2f98145a25007e0a36bcdc",
+      "image_url": "https://images.bild.de/6b2f98145a25007e0a36bcdd/7e36595d33fee37bc44976356533ccc7,d60a166?w=320",
+      "image_title": "Ukraine: Armee führt Belohnungssystem ein – Ein getöteter Russe bringt zwölf Punkte"
+    },
+    {
+      "title": "Premier Magyar bricht Urlaub ab: Brutaler Mord an Mädchen (9) schockt Ungarn",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/brutaler-mord-an-roma-maedchen-9-schockt-ungarn-premier-magyar-bricht-urlaub-ab-6b3648ebd56e026981ee8b2e",
+      "image_url": "https://images.bild.de/6b3648ebd56e026981ee8b30/d5270dea7da861b1ad885ba62b046e34,d96e3d6c?w=656",
+      "image_title": "Brutaler Mord an Roma-Mädchen (†9) schockt Ungarn: Premier Magyar bricht Urlaub ab"
+    },
+    {
       "title": "Überraschende Neujahrsansprache: Selenskyj verspottet Russland als „Huhn“",
+      "teaser": "Die Ukraine-Armee habe Gelände zurückerobert und an der Front die Initiative übernommen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-praesident-selenskyj-vergleicht-russland-mit-einem-huhn-6b373a87a11b8fcd31850ec9",
-      "image_url": "https://images.bild.de/6b373a87a11b8fcd31850ec9/2867f7c546e0a0a33baf0c91e4e7d512,a4e3d8e7?w=656",
+      "image_url": "https://images.bild.de/6b373a87a11b8fcd31850ec9/8313a9e10de190fcdc002254fa59f164,b09a67c8?w=320",
       "image_title": "Ukraine-Präsident Selenskyj vergleicht Russland mit einem Huhn"
     },
     {
-      "title": "Autozölle bei 35 Prozent: Trump eskaliert im Handelsstreit mit Kanada",
+      "title": "Autozölle steigen auf 35 Prozent!: Trump eskaliert im Handelsstreit mit Kanada",
+      "teaser": "Abgaben auf Fahrzeuge und Teile belasten Autobauer und Zulieferer in Nordamerika.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/usa-donald-trump-erhoeht-die-autozoelle-fuer-kanada-auf-35-prozent-6b3738ab5a25007e0a373543",
-      "image_url": "https://images.bild.de/6b3738ab5a25007e0a373543/46209467f838e2557d61d6016bee1fb2,dc2e9b7c?w=320",
+      "image_url": "https://images.bild.de/6b3738ab5a25007e0a373543/11da74db5198960294b7a180f5930dc6,e7e52a5d?w=320",
       "image_title": "USA: Donald Trump erhöht die Autozölle für Kanada auf 35 Prozent"
     },
     {
       "title": "Kriege, Skandale, Wahlniederlage: Trumps Jahr der bitteren Pleiten!",
+      "teaser": "Kriege, Energiekrise und Wahlschlappen schwächten den US-Präsidenten.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kriege-skandale-wahlniederlage-trumps-jahr-der-bitteren-pleiten-6b35415cc30273e51803ed56",
-      "image_url": "https://images.bild.de/6b35415cc30273e51803ed57/2b1af7c73dc63a2b2a47bff4691df47c,fa530f51?w=320",
+      "image_url": "https://images.bild.de/6b35415cc30273e51803ed56/68c2cf080d6ba611471b9be3273074c4-landscape,a0f3bd8d?w=320",
       "image_title": "Kriege, Skandale, Wahlniederlage: Trumps Jahr der bitteren Pleiten!"
     },
     {
-      "title": "Großeinsatz in Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen",
+      "title": "Großeinsatz der Polizei in Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen",
+      "teaser": "Die Polizei nahm zwei Männer fest; Ausrufe lösten am Straßburger Münster einen Einsatz aus.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/grosseinsatz-der-polizei-in-strassburg-panik-in-kirche-nach-allahu-akbar-rufen-6b368a4fa11b8fcd318507de",
-      "image_url": "https://images.bild.de/6b368a4fa11b8fcd318507de/6b1870e329df776ef31911975ac6ca56,5a7664ab?w=320",
+      "image_url": "https://images.bild.de/6b368a4fa11b8fcd318507de/7486fe4db8c9a4700f1fa6304395c7d4-landscape,1fe59a46?w=320",
       "image_title": "Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen"
     },
     {
       "title": "700 Ukrainer zurück aus Russen-Gefangenschaft: Ein Jahr des Leids endet in Freiheit",
+      "teaser": "700 ukrainische Kriegsgefangene sind aus russischer Haft zurückgekehrt.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/700-ukrainer-zurueck-aus-russen-gefangenschaft-ein-jahr-des-leids-endet-in-freiheit-6b36539ea11b8fcd31850495",
-      "image_url": "https://images.bild.de/6b36539ea11b8fcd31850496/41267962936ab59805b08a38f23934b7,74ddfd3e?w=320",
+      "image_url": "https://images.bild.de/6b36539ea11b8fcd31850495/261e65c4b0681d12f5acf5e601627985,85181b7b?w=320",
       "image_title": "700 Ukrainer zurück aus Russen-Gefangenschaft: Ein Jahr des Leids endet in Freiheit"
     },
     {
       "title": "Kongress nicht informiert: Wird der Kuba-Angriff für Trump zur Falle?",
+      "teaser": "Der US-Präsident soll den Kongress vor dem Luftschlag nicht ausreichend informiert haben.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
-      "image_url": "https://images.bild.de/6b33d84da11b8fcd3184de34/348c24e406b739ac6cd47b4583311ae1,cb5caef3?w=656",
+      "image_url": "https://images.bild.de/6b33d84da11b8fcd3184de34/ac8259deb456fa54c4e2c006c38060f2,d7133dd4?w=320",
       "image_title": "Kongress nicht informiert: Wird der Kuba-Angriff für Trump zur Falle?"
     },
     {
@@ -91,13 +133,6 @@
       "url": "https://www.bild.de/politik/ausland-und-internationales/eu-kommissar-brunner-jagd-auf-drogenbosse-ueber-grenzen-hinweg-6b36202a5a25007e0a372719",
       "image_url": "https://images.bild.de/6b36202a5a25007e0a372719/7db2dc39307dde5731bdfbbd85862ccc-landscape,488129c8?w=320",
       "image_title": "EU-Kommissar Brunner: Jagd auf Drogenbosse über Grenzen hinweg"
-    },
-    {
-      "title": "Premier Magyar bricht Urlaub ab: Brutaler Mord an Mädchen (†9) schockt Ungarn",
-      "teaser": "In Ungarn soll ein Nachbar ein Kind getötet haben. War es ein rassistischer Mord?",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/brutaler-mord-an-roma-maedchen-9-schockt-ungarn-premier-magyar-bricht-urlaub-ab-6b3648ebd56e026981ee8b2e",
-      "image_url": "https://images.bild.de/6b3648ebd56e026981ee8b2e/97beec551f068e94a1433eefe100b6fe,180e28b4?w=320",
-      "image_title": "Brutaler Mord an Roma-Mädchen (†9) schockt Ungarn: Premier Magyar bricht Urlaub ab"
     },
     {
       "title": "Verkaufsverbot bis 2042: Trump sperrt China-Autos aus!",
@@ -182,41 +217,6 @@
       "url": "https://www.bild.de/politik/ausland-und-internationales/meta-ki-chef-alexandr-wang-menschen-sind-so-dumm-6b34e616a11b8fcd3184ee05",
       "image_url": "https://images.bild.de/6b34e616a11b8fcd3184ee05/8e0c819c6fceeecedf41ef56f85233f4-landscape,3b9514c7?w=320",
       "image_title": "Meta-KI-Chef Alexandr Wang: „Menschen sind so dumm“"
-    },
-    {
-      "title": "Gruben-Drama in Ukraine: 223 Bergleute nach Russen-Angriff eingeschlossen",
-      "teaser": "Ein Blackout in Krywyj Rih macht eine Rettungsaktion in einem Bergwerk nötig.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-223-bergleute-nach-angriff-unter-tage-eingeschlossen-6b34a2710ee9a73c94b2cb7b",
-      "image_url": "https://images.bild.de/6b34a2710ee9a73c94b2cb7b/da79f054f8369e63c5c8ee3722357d22,8dab39b3?w=320",
-      "image_title": "Ukraine: 223 Bergleute nach Angriff unter Tage eingeschlossen"
-    },
-    {
-      "title": "Nach Klima und Hamas: Greta hat ein neues Thema gefunden",
-      "teaser": "Die schwedische Aktivistin wirbt für Hilfsreisen nach Kuba und protestiert gegen die US-Politik.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/jetzt-kuba-gaza-greta-hat-ein-neues-thema-gefunden-6b34baa85a25007e0a370e93",
-      "image_url": "https://images.bild.de/6b34baa85a25007e0a370e93/b293427106676f217c893910e38207de,d4b0f429?w=320",
-      "image_title": "Jetzt Kuba: Gaza-Greta hat ein neues Thema gefunden"
-    },
-    {
-      "title": "US-Präsident soll Andeutungen gemacht haben: Gibt Trump Taiwan zum Abschuss frei?",
-      "teaser": "Der US-Präsident zweifelt an Militärhilfe, während Chinas Armee für einen Angriff rüstet.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-und-taiwan-keine-us-hilfe-bei-angriff-durch-china-6b34bbcf5a25007e0a370eb8",
-      "image_url": "https://images.bild.de/6b34bbcf5a25007e0a370eb8/756b67c8b0b3b278d881fbf719f8cd22-landscape,c6d52570?w=320",
-      "image_title": "Trump und Taiwan: Keine US-Hilfe bei Angriff durch China?"
-    },
-    {
-      "title": "Dinner nach Kuba-Angriff: Trump zeigt Lateinamerika, wer der Boss ist",
-      "teaser": "Brasilien und Mexiko fehlen beim Treffen in Florida und verurteilen den Militärschlag.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-gipfel-nach-kuba-angriff-demonstriert-us-machtanspruch-6b34a791a11b8fcd3184e775",
-      "image_url": "https://images.bild.de/6b34a791a11b8fcd3184e775/6688ca0f65ac8a6807bdd4fd0956b76f-landscape,5722b902?w=320",
-      "image_title": "Trump: Gipfel nach Kuba-Angriff demonstriert US-Machtanspruch"
-    },
-    {
-      "title": "EZB rät zu Bargeld-Rücklage: Hacker-Bedrohung: Holland-Banken sperren Online-Dienste",
-      "teaser": "Drei Institute schließen Plattformen, um Kundendaten und Geld vor Cyberangriffen zu schützen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/niederlaendische-banken-sparplattformen-wegen-hackergefahr-gesperrt-6b34a9155a25007e0a370d77",
-      "image_url": "https://images.bild.de/6b34a9155a25007e0a370d77/e8c03459f03d23b50f422c9d64ba2229-landscape,e7a6d7c6?w=320",
-      "image_title": "Niederländische Banken: Sparplattformen wegen Hackergefahr gesperrt"
     },
     {
       "title": "Waltz rechtfertigt Kuba-Angriff: „Trump tat nur seine Pflicht“",

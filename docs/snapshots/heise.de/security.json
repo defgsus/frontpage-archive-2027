@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:58+00:00",
+  "timestamp": "2027-01-01T16:10:57+00:00",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -51,6 +51,17 @@
     {
       "title": "Aufzeichnungen im Shop verfügbarKI & Security im Webinar-Bundle",
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
+    },
+    {
+      "title": "Cyberangriff auf französische Ausweisbehörde",
+      "teaser": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
+      "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
+    },
+    {
+      "title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+      "teaser": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+      "image_title": "Anthropic Claude Logo auf Handy"
     },
     {
       "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
@@ -136,18 +147,6 @@
       "image_title": "Digitale ID abgezockt, Martin und Christopher"
     },
     {
-      "title": "c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
-      "teaser": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
-      "url": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html",
-      "image_title": "3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss"
-    },
-    {
-      "title": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
-      "teaser": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
-      "url": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html",
-      "image_title": "Logo des 40C3"
-    },
-    {
       "title": "Workshop | 14. – 15.01.2027Sichere Softwareentwicklung: Threat Modeling, Risiken, Schwachstellen",
       "teaser": "Im Workshop lernen Entwickler, Web-Sicherheitsrisiken aus Angreifersicht zu erkennen und mit Bedrohungsmodellierung den Entwicklungsprozess abzusichern.",
       "url": "https://heise-conferences.de/workshop/sichere-softwareentwicklung-threat-modeling-risiken-bewerten-schwachstellen-vermeiden-7KYolTWdowXOWD?wt_mc=intern.conf.ix.ws_sicheresoftwareentwicklung.security_buehne_2.teaser.teaser"
@@ -207,8 +206,8 @@
       "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
     },
     {
-      "title": "Hintertür in Debian und Ubuntu nach einen Jahr geschlossen",
-      "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+      "title": "„Hamburg verlassen!” stammt von einem Troll",
+      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html"
     }
   ]
 }

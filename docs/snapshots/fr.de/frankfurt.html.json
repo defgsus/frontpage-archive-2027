@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:54+00:00",
+  "timestamp": "2027-01-01T16:10:52+00:00",
   "url": "https://www.fr.de/frankfurt/",
   "response": {
     "status": 200
@@ -19,7 +19,7 @@
     },
     {
       "type": null,
-      "src": "https://drug.excitedcello.pro/v8ms/Bpz-e28/sf4jg/pzv8/-_ZE-EjF-f95a513f.js",
+      "src": "https://gown.amazingzebra.mobi/hn5/Ctx-3wj/zr49/txhn/bIhGO5__-e047c77f.js",
       "id": null,
       "text": null
     },
@@ -92,33 +92,75 @@
   ],
   "articles": [
     {
-      "title": "Silvesterbilanz der Polizei Frankfurt: Angriffe auf Feuerwehr – Waffe sorgt für größeren Einsatz am Bahnhof",
+      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
+      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-aus-frankfurt-und-hessen-94661272.html",
+      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-iaortokxbx5oczkxxfbkycb.webp",
+      "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
+    },
+    {
+      "title": "„Das Schlimmste ist, wenn jemand sagt: Erzähl mal was Witziges!“",
+      "url": "https://www.fr.de/frankfurt/das-schlimmste-ist-wenn-jemand-sagt-erzaehl-mal-was-witziges-94661354.html",
+      "image_url": "https://www.fr.de/asset/ich-habe-gemerkt-dass-ich-auch-abseits-der-buehne-leiser-geworden-bin-andy-ost-gm4yj3fgpkc0a5i6eo8mgon.webp",
+      "image_title": "„Ich habe gemerkt, dass ich auch abseits der Bühne leiser geworden bin.“ Andy Ost."
+    },
+    {
+      "title": "Silvester in Frankfurt: Angriffe auf Feuerwehr – Waffe sorgt für Aufregung am Hauptbahnhof – fast 500 Einsätze",
       "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-polizei-zieht-gemischte-bilanz-94660734.html",
-      "image_url": "https://www.fr.de/asset/feuerwerk-explodiert-in-der-silvesternacht-am-himmel-in-der-naehe-der-europaeischen-zentralbank-in-frankfurt-h2ju8yxwvv0pu3qv1rf5x1t.webp",
+      "image_url": "https://www.fr.de/asset/feuerwerk-explodiert-in-der-silvesternacht-am-himmel-in-der-naehe-der-europaeischen-zentralbank-in-frankfurt-8p0zery7oor5r4os1fidlrb.webp",
       "image_title": "Feuerwerk explodiert in der Silvesternacht am Himmel in der Nähe der Europäischen Zentralbank in Frankfurt."
     },
     {
+      "title": "Böllerverbot an Silvester: Hundehalter flüchten mit Tieren an den Frankfurter Flughafen",
+      "url": "https://www.fr.de/frankfurt/silvester-am-flughafen-frankfurt-zuflucht-fuer-hundehalter-zr-94661066.html",
+      "image_url": "https://www.fr.de/asset/zahlreiche-menschen-haben-mit-ihren-haustieren-den-silvesterabend-am-frankfurter-flughafen-verbracht-jl7g16kb8s1y06ji7yl0dxc.webp",
+      "image_title": "Zahlreiche Menschen haben mit ihren Haustieren den Silvesterabend am Frankfurter Flughafen verbracht."
+    },
+    {
+      "title": "Am Anfang war das Feuer",
+      "teaser": "Jahreswechsel in der Frankfurter Innenstadt: Die übliche Böllerei, aber diesmal mit zünftiger Polizeipräsenz.",
+      "url": "https://www.fr.de/frankfurt/boeller-rauch-und-polizeiphalanx-so-war-die-frankfurter-silvesternacht-94661282.html",
+      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-jahreswechsel-auf-der-alten-bruecke-und-auf-der-zeil-an-silvester-und-neujahr-trotz-boellerverbots-werden-in-den-fxd1pj5272cpnpwahpbqlfs.webp",
+      "image_title": "FOTO TAGESSATZFrankfurt: Jahreswechsel auf der Alten Brücke und auf der Zeil an Silvester und Neujahr. Trotz Böllerverbots werden in den Feuerwerksverbotszonen auf dem Mainufer immer wieder Feuerwerkskörper gezündet. Blick von der Alten Brücke nach Osten mit der Schönen Aussicht. Hier war am Mainufer privates Feuerwerk erlaubt.Foto aufgenommen am 31.12.2026Foto: Rolf Oeser"
+    },
+    {
+      "title": "Gesetz macht es möglich: Hunderte Hundehalter verbringen Silvester am Flughafen Frankfurt",
+      "teaser": "Ein ruhiger Ort ohne Knallerei: Zahlreiche Menschen haben mit ihren Haustieren den Silvesterabend am Frankfurter Flughafen verbracht.",
+      "url": "https://www.fr.de/frankfurt/gesetz-macht-es-moeglich-hunderte-hundehalter-verbringen-silvester-am-flughafen-frankfurt-zr-94661065.html",
+      "image_url": "https://www.fr.de/asset/zahlreiche-menschen-haben-mit-ihren-haustieren-den-silvesterabend-am-frankfurter-flughafen-verbracht-miyfxo4ebpr1vdakw4ai9us.webp",
+      "image_title": "Zahlreiche Menschen haben mit ihren Haustieren den Silvesterabend am Frankfurter Flughafen verbracht."
+    },
+    {
+      "title": "Silvester in der Frankfurter Innenstadt mit großem Polizeiaufgebot – die Fotos der Nacht",
+      "teaser": "Mit einem großen Polizeiaufgebot in der Frankfurter Innenstadt ist die Silvesternacht über die Bühne gegangen. Die Fotos der Nacht.",
+      "url": "https://www.fr.de/frankfurt/silvester-in-der-frankfurter-innenstadt-mit-grossem-polizeiaufgebot-die-fotos-der-nacht-zr-94660928.html",
+      "image_url": "https://www.fr.de/asset/mit-einem-grossen-polizeiaufgebot-in-der-frankfurter-innenstadt-ist-die-silvesternacht-ueber-die-buehne-gegangen-qhx9024ab960an9jyam9wjo.webp",
+      "image_title": "Mit einem großen Polizeiaufgebot in der Frankfurter Innenstadt ist die Silvesternacht über die Bühne gegangen."
+    },
+    {
       "title": "Fotostrecke: So feiert Frankfurt ins neue Jahr",
+      "teaser": "Die Menschen feiern in der Frankfurter Innenstadt mit viel Polizeibegleitung ins neue Jahr. Die Fotos der Silvesternacht.",
       "url": "https://www.fr.de/frankfurt/fotostrecke-so-feiert-frankfurt-ins-neue-jahr-zr-94660752.html",
-      "image_url": "https://www.fr.de/asset/frankfurt-startet-ins-jahr-2027-die-fotos-der-silvesternacht-qhx9024abmo0an9jxsmx8jo.webp",
+      "image_url": "https://www.fr.de/asset/frankfurt-startet-ins-jahr-2027-die-fotos-der-silvesternacht-skqk8boyukiqk8p6bx725xw.webp",
       "image_title": "Frankfurt startet ins Jahr 2027. Die Fotos der Silvesternacht."
     },
     {
       "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
+      "teaser": "Was war heute in Frankfurt und Hessen wichtig? Vom Aus einer Traditions-Feuerwerkerei über Lotto-Gewinne bis zu Bahn-Sperrungen: Die meistgelesenen Berichte im Überblick.",
       "url": "https://www.fr.de/frankfurt/die-meistgelesenen-nachrichten-des-tages-aus-frankfurt-94660599.html",
-      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-2tll38d7heew8vs64h7hqjk.webp",
+      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-vz2kxp1aqss0mgi4qx4s92g.webp",
       "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
     },
     {
       "title": "Dank Feuerwerksverbot: Hundebesitzer flüchten an Silvester an den Flughafen Frankfurt",
-      "url": "https://www.fr.de/frankfurt/flughafen-frankfurt-hunde-finden-schutz-vor-silvester-boellern-zr-94660436.html",
-      "image_url": "https://www.fr.de/asset/ein-hund-wartet-mit-seiner-besitzerin-in-einem-flughafenterminal-symbolbild-tqf7nf36qnaoljcuxprsjcu.webp",
+      "teaser": "Für viele Hunde bedeutet die Silvester-Böllerei extremen Stress. Am Flughafen Frankfurt finden Vierbeiner und ihre Halter in der Neujahrsnacht einen ruhigen Zufluchtsort.",
+      "url": "https://www.fr.de/frankfurt/boellern-flughafen-frankfurt-hunde-finden-schutz-vor-silvester-zr-94660436.html",
+      "image_url": "https://www.fr.de/asset/ein-hund-wartet-mit-seiner-besitzerin-in-einem-flughafenterminal-symbolbild-zst0ydqrzmowris8z9oeyg1.webp",
       "image_title": "Ein Hund wartet mit seiner Besitzerin in einem Flughafenterminal. (Symbolbild)"
     },
     {
       "title": "Frankfurter Traditionsgeschäft Lorey muss aus Ladenfläche im Einkaufszentrum My Zeil raus",
       "teaser": "Das älteste Frankfurter Fachgeschäft Lorey verliert seine 1.000-Quadratmeter-Filiale im My Zeil – der Mietvertrag endet Ende Februar 2027. Philipp Keller, Geschäftsführer in siebter Generation, kämpft jetzt um einen kleineren Laden im Einkaufszentrum, sonst könnte die Ära Lorey in Frankfurt enden.",
-      "url": "https://www.fr.de/frankfurt/das-frankfurter-traditionsgeschaeft-lorey-muss-aus-ladenflaeche-im-einkaufszentrum-my-zeil-ausziehen-94659876.html",
+      "url": "https://www.fr.de/frankfurt/ausziehen-das-frankfurter-traditionsgeschaeft-lorey-muss-aus-ladenflaeche-im-einkaufszentrum-my-zeil-94659876.html",
       "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-das-traditionsreiche-haushaltswaren-geschaeft-lorey-muss-seine-bisherige-ladenflaeche-im-myzeil-ende-februar-aufgeben-weil-der-56ug6p6snyrbgez95p3rc71.webp",
       "image_title": "FOTO TAGESSATZFrankfurt: Das traditionsreiche Haushaltswaren-Geschäft Lorey muss seine bisherige Ladenfläche im MyZeil Ende Februar aufgeben, weil der Mietvertrag nicht verlängert worden sei. Der Räumungsverkauf hat bereits begonnen. Inhaber P. Keller Foto aufgenommen am: 30.12.2026Foto: Rolf Oeser"
     },
@@ -158,43 +200,19 @@
       "image_title": "(Symbolbild) Eine Streife mit Bundespolizisten im Terminal des Frankfurter Flughafens."
     },
     {
-      "title": "Koffer Klein: Frankfurter Traditionsgeschäft schließt nach fast 90 Jahren Geschichte",
-      "teaser": "Das familiengeführte Geschäft Koffer Klein gibt Ende Februar seinen Laden am Roßmarkt auf. Der Ausverkauf läuft seit Wochen.",
-      "url": "https://www.fr.de/frankfurt/jahren-geschichte-koffer-klein-schliesst-frankfurter-traditionsgeschaeft-nach-88-94658091.html",
-      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-das-inhabergefuehrte-geschaeft-koffer-klein-am-rossmarkt-10-schliesst-nach-rund-85-jahren-im-februar-treffen-mit-chefin-14pso4rql3yv9wdiotb6y20.webp",
-      "image_title": "Annette Fuchs’ Großeltern hatten Koffer Klein vor dem Zweiten Weltkrieg zunächst in Berlin gegründet."
-    },
-    {
-      "title": "Entspanntes Shoppen auf der Frankfurter Zeil nach Weihnachten",
-      "teaser": "Der erste Einkaufstag nach Weihnachten auf der Frankfurter Zeil läuft bis zum Mittag meist ohne Gedränge ab. Der Einzelhandel in Hessen hofft nach einem in weiten Teilen verhaltenen Weihnachtsgeschäft auf einen Schub in den letzten Tagen des Jahres.",
-      "url": "https://www.fr.de/frankfurt/frankfurter-zeil-nach-weihnachten-adidas-trikot-fuer-40-statt-100-euro-94656747.html",
-      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-einkaufstrubel-in-der-frankfurter-city-am-ersten-geschaeftstag-nach-weihnachten-vielke-menschen-mit-einkaufstueten-bevoelkern-r9gua41jerc93jgdc5vzk67.webp",
-      "image_title": "FOTO TAGESSATZFrankfurt: Einkaufstrubel in der Frankfurter City am ersten Geschäftstag nach Weihnachten. Vielke Menschen mit Einkaufstüten bevölkern die Zeil und die anderen Einkaufsstraßen rund um die Hauptwache.Foto aufgenommen am: 28.12.2026Foto: Rolf Oeser"
-    },
-    {
-      "title": "Nach fast 50 Jahren Strandcafé: Im Nordend öffnet das Buttergelb – Inhaber sind keine Unbekannten",
-      "teaser": "Im Frankfurter Nordend hat das Café Buttergelb seinen Betrieb aufgenommen. Vorbild für das Konzept sind Weinbars in Barcelona.",
-      "url": "https://www.fr.de/frankfurt/buttergelb-eroeffnet-im-ehemaligen-strandcafe-nach-monatelanger-arbeit-94656702.html",
-      "image_url": "https://www.fr.de/asset/frankfurt-22-12-2026-fuer-gastro-rubrik-im-ehemaligen-strandcafe-hat-die-tagesbar-buttergelb-eroeffnet-koselstrasse-46-hier-inhaberin-hanane-aaraj-und-h2ju8yx0yqzpu3qv0nfjt1t.webp",
-      "image_title": "Frankfurt 22.12.2026 Für Gastro-Rubrik: im ehemaligen Strandcafé hat die Tagesbar „Buttergelb“ eröffnet, Koselstraße 46, HIER: Inhaber:in Hanane Aaraj und Ömer Zürlüer im vorderen Raum vor der Thekecopyright: Monika MüllerTagessatz"
-    },
-    {
       "title": "Silvester in Frankfurt: Fahrplan-Änderungen beim ÖPNV – Sperrung teilt Buslinie",
-      "teaser": "An Silvester sind Bahnen und Busse in Frankfurt weitgehend unterwegs. Während U-Bahnen mit mehr Wagen fahren, beenden manche Busse ihren Betrieb früher.",
       "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-fahrplan-fuer-bahn-und-busse-94657485.html",
       "image_url": "https://www.fr.de/asset/frankfurt-jahreswechsel-in-frankfurt-am-main-01-01-2025-feuerwerk-explodiert-in-der-silvesternacht-am-himmel-in-der-naehe-der-europaeischen-u3v2loxjz41p0jkoxnl7ut8.webp",
       "image_title": "Frankfurt Jahreswechsel in Frankfurt am Main, 01.01.2025. Feuerwerk explodiert in der Silvesternacht am Himmel in der Nähe der Europäischen Zentralbank."
     },
     {
       "title": "Frankfurt weitet Verbotszone aus: Neue Regeln an Feiertagen und Silvester in Alt-Sachsenhausen",
-      "teaser": "In Frankfurt gilt die Waffenverbotszone in Alt-Sachsenhausen ab sofort auch an Feiertagen. Damit greift das Messerverbot auch in der Silvesternacht.",
       "url": "https://www.fr.de/frankfurt/waffenverbotszone-frankfurt-neue-regeln-in-alt-sachsenhausen-94657544.html",
       "image_url": "https://www.fr.de/asset/silvesterbeschilderung-der-erweiterten-waffenverbotszone-im-stadtteil-alt-sachsenhausen-in-frankfurt-am-main-w7edabe2z7nr0bf3t6dbl1z.webp",
       "image_title": "Silvesterbeschilderung der erweiterten Waffenverbotszone im Stadtteil Alt-Sachsenhausen in Frankfurt am Main"
     },
     {
       "title": "Drei Todesfälle in Frankfurt: Experte sieht anhaltende Gefahr durch Flughafen-Malaria",
-      "teaser": "Im Sommer starben in Frankfurt drei Menschen an Flughafen-Malaria. Epidemiologe André Karch warnt: Die Gefahr durch die Tropenkrankheit kann auch 2027 bestehen bleiben.",
       "url": "https://www.fr.de/frankfurt/flughafen-malaria-in-frankfurt-experte-warnt-vor-gefahr-2027-94657676.html",
       "image_url": "https://www.fr.de/asset/infizierte-anopheles-muecken-haben-vermutlich-die-malariaerreger-nach-frankfurt-gebracht-eine-genomanalyse-deutet-auf-drei-unabhaengige-30zjolmxik7ovng4lera3cs.webp",
       "image_title": "Infizierte Anopheles-Mücken haben vermutlich die Malariaerreger nach Frankfurt gebracht. Eine Genomanalyse deutet auf drei unabhängige Einschleppungen hin."
@@ -218,6 +236,12 @@
       "image_title": "Filmkomponist Hans Zimmer verbrachte seine Kindheit im Taunus und lebt heute in Los Angeles."
     },
     {
+      "title": "Koffer Klein: Frankfurter Traditionsgeschäft schließt nach fast 90 Jahren Geschichte",
+      "url": "https://www.fr.de/frankfurt/jahren-geschichte-koffer-klein-schliesst-frankfurter-traditionsgeschaeft-nach-88-94658091.html",
+      "image_url": "https://www.fr.de/asset/foto-tagessatzfrankfurt-das-inhabergefuehrte-geschaeft-koffer-klein-am-rossmarkt-10-schliesst-nach-rund-85-jahren-im-februar-treffen-mit-chefin-14pso4rql3yv9wdiotb6y20.webp",
+      "image_title": "Annette Fuchs’ Großeltern hatten Koffer Klein vor dem Zweiten Weltkrieg zunächst in Berlin gegründet."
+    },
+    {
       "title": "3D-Drucker trifft Brennofen: HfG Offenbach forscht in der Porzellanmanufaktur Höchst",
       "url": "https://www.fr.de/frankfurt/3d-drucker-trifft-brennofen-hfg-offenbach-forscht-in-der-porzellanmanufaktur-94658082.html",
       "image_url": "https://www.fr.de/asset/frankfurt-09-12-2026-hochschule-fuer-gestaltung-hfg-hat-in-der-hoechster-porzellanmanufaktur-ihr-ceramic-art-lab-cal-und-das-institut-fuer-w7edabe24har0bf3t6dbl1z.webp",
@@ -228,30 +252,6 @@
       "url": "https://www.fr.de/frankfurt/unfall-auf-a66-am-nordwestkreuz-frankfurt-fahrbahn-gesperrt-94657254.html",
       "image_url": "https://www.fr.de/asset/verkehrsteilnehmer-muessen-am-dienstagmorgen-auf-der-a66-am-frankfurter-kreuz-mehr-zeit-einplanen-symbolbild-7crlua3gdhjvxuoxc2f41bd.webp",
       "image_title": "Verkehrsteilnehmer müssen am Dienstagmorgen auf der A66 am Frankfurter Kreuz mehr Zeit einplanen. (Symbolbild)"
-    },
-    {
-      "title": "Silvester in Frankfurt: Großaufgebot an Einsatzkräften, Böllerverbote und Vandalismus-Schutz",
-      "url": "https://www.fr.de/frankfurt/silvester-in-frankfurt-grossaufgebot-an-einsatzkraeften-boellerverbote-und-vandalismus-schutz-94656105.html",
-      "image_url": "https://www.fr.de/asset/das-silvester-feuerwerk-in-und-rund-um-frankfurt-am-main-im-vergangenen-jahr-4y5scihtki69hdf8pkm4l1s.webp",
-      "image_title": "Das Silvester-Feuerwerk in und rund um Frankfurt am Main im vergangenen Jahr."
-    },
-    {
-      "title": "Explosionen auf Bestellung, Reichsbürger und RAF: Die großen Prozesse 2027 in Frankfurt",
-      "url": "https://www.fr.de/frankfurt/gerichtsprozesse-2027-in-frankfurt-reuss-klette-und-anschlaege-94655749.html",
-      "image_url": "https://www.fr.de/asset/der-hauptangeklagte-heinrich-xiii-prinz-reuss-steht-bei-der-fortsetzung-des-prozesses-gegen-die-mutmassliche-reichsbuerger-gruppe-hinter-der-vz2kxp1auku0mgi4qx4s92g.webp",
-      "image_title": "Der Hauptangeklagte Heinrich XIII. Prinz Reuß steht bei der Fortsetzung des Prozesses gegen die mutmaßliche „Reichsbürger“-Gruppe hinter der Anklagebank neben seinem Anwalt Roman von Alvensleben."
-    },
-    {
-      "title": "Bahn-Bilanz mit 20-Milliarden-Rekord: Auf Hessen kommen noch mehr Baustellen zu",
-      "url": "https://www.fr.de/frankfurt/bahn-bilanz-mit-20-milliarden-rekord-auf-hessen-kommen-noch-mehr-baustellen-zu-zr-94656168.html",
-      "image_url": "https://www.fr.de/asset/vorbereitung-zur-generalsanierung-der-riedbahn-2tll38d737cw8vs6zs7xgjk.webp",
-      "image_title": "Vorbereitung zur Generalsanierung der Riedbahn"
-    },
-    {
-      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
-      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-das-wichtigste-aus-frankfurt-hessen-94656715.html",
-      "image_url": "https://www.fr.de/asset/der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-u3v2loxjtqgp0jkoxnl7ut8.webp",
-      "image_title": "Der tägliche Überblick: Das Wichtigste aus Frankfurt und der Region."
     }
   ]
 }

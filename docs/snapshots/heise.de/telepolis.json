@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:04+00:00",
+  "timestamp": "2027-01-01T16:11:05+00:00",
   "url": "https://www.heise.de/tp/",
   "response": {
     "status": 200
@@ -19,6 +19,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Kreative Kinder in Vor- und Frühgeschichte",
+      "teaser": "Vögel aus Ton, Eulen auf Schiefer und Handabdrücke: Spuren von Kinderhänden reichen erstaunlich weit in die Geschichte zurück.",
+      "url": "https://www.heise.de/article/Kreative-Kinder-in-Vor-und-Fruehgeschichte-11573639.html",
+      "image_title": "Gemälde aus der Renaissance (s. Bildbeschreibung unten)"
+    },
+    {
+      "title": "Altkleider-Sammlung: Warum Fast Fashion ab 2027 deutlich teurer wird",
+      "teaser": "Umweltminister Schneider plant ein neues Sammelsystem für Alttextilien. Die Modeindustrie protestiert – Verbraucher müssen sich auf höhere Preise einstellen.",
+      "url": "https://www.heise.de/article/Altkleider-Sammlung-Warum-Fast-Fashion-ab-2027-deutlich-teurer-wird-11574019.html",
+      "image_title": "Nahaufnahme einer Frau, die ein altes, außer Gebrauch befindliches Kinderspielzeug, Kleidung und Schuhe in einer Schachtel für wohltätige Zwecke sortiert oder ausrangierte Materialien umwandelt. Upcycling-Konzept."
+    },
+    {
+      "title": "Die Welt ist größer als das Silicon Valley",
+      "teaser": "Peter Thiel bemüht den Antichristen und die Apokalypse. Weshalb wir uns von den Zukunftsvisionen der Tech-Milliardäre nicht vereinnahmen lassen sollten.",
+      "url": "https://www.heise.de/article/Die-Welt-ist-groesser-als-das-Silicon-Valley-11574125.html",
+      "image_title": "Drohnenansicht des Silicon Valley in Kalifornien"
+    },
+    {
+      "title": "Meta-Brillen: Gericht stoppt Verkauf, Sehbehinderte bangen um Alltag",
+      "teaser": "Ein Amsterdamer Gericht untersagt Metas KI-Brillen wegen Datenschutz. Blindenverbände warnen: Für sie sind die Brillen ein unverzichtbares Hilfsmittel.",
+      "url": "https://www.heise.de/article/Meta-Brillen-Gericht-stoppt-Verkauf-Sehbehinderte-bangen-um-Alltag-11574009.html",
+      "image_title": "Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera am Brillenscharnier."
+    },
     {
       "title": "Science-Fiction in der DDR: Sterne über dem Sozialismus",
       "teaser": "Kooperation statt Kanonendonner, Kontakt statt Krieg der Welten: Wie die Defa friedliche Delegationen ins All sandte – und was man vom Ost-Sci-Fi lernen kann.",
@@ -107,30 +131,6 @@
       "teaser": "Laut „USA Today“ drängt Washington auf die Übergabe ganzer Wirtschaftszweige. Havanna lehnt ab – doch beim Nickelabbau in Moa ist ein Deal schon weit gediehen.",
       "url": "https://www.heise.de/article/USA-und-Kuba-Washington-will-Kontrolle-ueber-Haefen-Bergbau-und-Tourismus-11572808.html",
       "image_title": "Kuba-Flagge mit gebrochener Struktur als Symbol für nationale Krise und Konflikte"
-    },
-    {
-      "title": "Mesut Bayraktar gibt der Arbeiterklasse eine literarische Stimme",
-      "teaser": "Alle reden vom Aufstieg, doch wer von denen, die unten bleiben? Der Schriftsteller Mesut Bayraktar über Hegel, Herkunft und Hoffnung. Ein Telepolis-Interview.",
-      "url": "https://www.heise.de/article/Mesut-Bayraktar-gibt-der-Arbeiterklasse-eine-literarische-Stimme-11569387.html",
-      "image_title": "ein Mann mit brille"
-    },
-    {
-      "title": "Krankenhausreform: Durch die Prüfung gefallen und trotzdem dabei",
-      "teaser": "Eine Klinik verfehlt die Qualitätsvorgaben und macht womöglich trotzdem weiter. Wie häufig das passiert, erfasst der Bund nicht gesondert.",
-      "url": "https://www.heise.de/article/Krankenhausreform-Durch-die-Pruefung-gefallen-und-trotzdem-dabei-11572678.html",
-      "image_title": "Ärzte im Krankenhaus"
-    },
-    {
-      "title": "Raumfahrt 2026: Eingefangene Raketen, Proben von Asteroiden und ein Verlust",
-      "teaser": "2026 brachte mehrere bedeutende Premieren: Doch nicht alles lief nach Plan – ein Weltraumteleskop ging verloren. Die wichtigsten Missionen im Überblick.",
-      "url": "https://www.heise.de/article/Raumfahrt-2026-Eingefangene-Raketen-Proben-von-Asteroiden-und-ein-Verlust-11572227.html",
-      "image_title": "Senkrecht gestelltes Raketenmodell mit Ausstellungs-LKW vor einer Messehalle"
-    },
-    {
-      "title": "Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien",
-      "teaser": "Trump lässt Havanna bombardieren, und mancher findet das sinnvoll. Berlin hatte die Maßstäbe schon vorher verschoben. Ein Kommentar.",
-      "url": "https://www.heise.de/article/Angriff-auf-Kuba-Das-Voelkerrecht-gilt-auch-fuer-Demokratien-11572441.html",
-      "image_title": "Havanna, Kuba - 4. Mai 2026: Das pulsierende Herz der Innenstadt von Havanna, die einzigartige koloniale Architektur der Stadt und nationale Flaggen unter der hellen karibischen Sonne."
     },
     {
       "title": "Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien",

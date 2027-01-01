@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:03+00:00",
+  "timestamp": "2027-01-01T16:11:08+00:00",
   "url": "https://web.de/magazine/wissen/",
   "response": {
     "status": 200
@@ -50,16 +50,22 @@
       "image_url": "https://i0.web.de/image/800/43063800,pd=1,f=responsive169-w450/person-schatten-zeitung.jpg"
     },
     {
-      "title": "Raunächte: Zwischen Trend und Tradition",
-      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
-      "topic": "Video Geheimnisvolle Zeit",
-      "image_url": "https://i0.web.de/image/370/43100370,pd=2,f=responsive169-w450/vorproduktion-raunaechte-trend-tradition.jpg"
+      "title": "Jahrhundert-Sonnenfinsternis: So lange bleibt der Himmel dunkel",
+      "url": "https://web.de/magazine/wissen/videos/weltraum/jahrhundert-sonnenfinsternis-lange-bleibt-himmel-dunkel-43104862",
+      "topic": "Video Spektakel 2027",
+      "image_url": "https://i0.web.de/image/864/43104864,pd=3,f=responsive169-w450/jahrhundert-sonnenfinsternis-2027-lange-bleibt-him.jpg"
     },
     {
       "title": "Warum der 1. Januar Neujahr ist",
       "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
       "topic": "Video Ein Papst spielt eine Rolle",
       "image_url": "https://i0.web.de/image/678/43096678,pd=3,f=responsive169-w450/1-januar-neujahr.jpg"
+    },
+    {
+      "title": "Dieser 80-Kilo-Brocken überrascht Forscher",
+      "url": "https://web.de/magazine/wissen/geschichte/80-kilo-brocken-ueberrascht-forschende-43100464",
+      "topic": "Fund im Amazonasgebiet",
+      "image_url": "https://i0.web.de/image/466/43100466,pd=3,f=responsive169-w450/brot-indigener-voelker.jpg"
     },
     {
       "title": "Warum böllern wir an Silvester?",
@@ -72,12 +78,6 @@
       "url": "https://web.de/magazine/wissen/geschichte/silvesterbraeuche-43093042",
       "topic": "Traditionen zum Jahreswechsel",
       "image_url": "https://i0.web.de/image/044/43093044,pd=2,f=responsive169-w450/bleigiessen.jpg"
-    },
-    {
-      "title": "Forscher graben gigantische alte Brot-Kugeln aus",
-      "url": "https://web.de/magazine/wissen/geschichte/forscher-graben-gigantische-alte-brot-kugeln-43100464",
-      "topic": "Fund im Amazonasgebiet",
-      "image_url": "https://i0.web.de/image/466/43100466,pd=2,f=responsive169-w450/brot-indigener-voelker.jpg"
     },
     {
       "title": "Was es mit dem Brauch der Raunächte auf sich hat",
@@ -116,6 +116,12 @@
       "image_url": "https://i0.web.de/image/820/43086820,pd=1,f=responsive169-w450/iss-astronauten-ausseneinsatz-weihnachten.jpg"
     },
     {
+      "title": "Delhi testet künstlichen Regen gegen die Luftverschmutzung",
+      "url": "https://web.de/magazine/wissen/videos/natur-umwelt/delhi-testet-kuenstlichen-regen-luftverschmutzung-43104258",
+      "topic": "Video Pyrotechnische Patronen",
+      "image_url": "https://i0.web.de/image/260/43104260,pd=3,f=responsive169-w450/pyrotechnische-patronen-delhi-testet-kuenstlichen-.jpg"
+    },
+    {
       "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
       "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
       "topic": "Verborgen in einer Höhle",
@@ -140,16 +146,10 @@
       "image_url": "https://i0.web.de/image/642/43032642,pd=5,f=responsive169-w450/international-landscape-photographer-of-the-year-2.jpg"
     },
     {
-      "title": "Wann Weihnachtsbeleuchtung zur Gefahr wird",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/weihnachtsbeleuchtung-gefahr-43077340",
-      "topic": "Für Tiere und Pflanzen",
-      "image_url": "https://i0.web.de/image/342/43077342,pd=1,f=responsive169-w450/weihnachtsbeleuchtung-linden-eingeschaltet.jpg"
-    },
-    {
-      "title": "Schicksalsjahr für Orang-Utans: Wenn der Wald zur Falle wird",
+      "title": "Warum Orang-Utans auf Borneo und Sumatra weiter leiden",
       "url": "https://web.de/magazine/wissen/tiere/schicksalsjahr-orang-utans-wald-falle-43104008",
-      "topic": "Tiere",
-      "image_url": "https://i0.web.de/image/010/43104010,pd=1,f=responsive169-w450/orang-utan-weibchen-novita.jpg"
+      "topic": "Folgen einer Katastrophe",
+      "image_url": "https://i0.web.de/image/012/43104012,pd=2,f=responsive169-w450/gerettete-orang-utans-borneo.jpg"
     },
     {
       "title": "Seltenes Zwergflusspferd-Baby kommt in Virginia zur Welt",
@@ -176,6 +176,12 @@
       "image_url": "https://i0.web.de/image/410/43071410,pd=2,f=responsive169-w450/kegelrobben.jpg"
     },
     {
+      "title": "Zahl der Gewebespenden steigt erneut - nur bei einem Organ hakt es",
+      "url": "https://web.de/magazine/wissen/wissenschaft-technik/zahl-gewebespenden-43104650",
+      "topic": "Riesige Versorgungslücke",
+      "image_url": "https://i0.web.de/image/654/43104654,pd=3,f=responsive169-w450/organspendeausweis.jpg"
+    },
+    {
       "title": "Mers-Fälle in China: So ordnet Christian Drosten die Lage ein",
       "url": "https://web.de/magazine/wissen/wissenschaft-technik/christian-drosten-mers-stehen-moment-naechsten-pandemie-43095468",
       "topic": "Interview Corona-Experte erklärt",
@@ -198,12 +204,6 @@
       "url": "https://web.de/magazine/wissen/wissenschaft-technik/schlaganfaelle-demenz-forscher-oeffnen-schutzmauer-gehirns-43074448",
       "topic": "Vielversprechender Ansatz",
       "image_url": "https://i0.web.de/image/204/43078204,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Neue Forschung deckt Verhältnis von Dopamin und Zeitgefühl auf",
-      "url": "https://web.de/magazine/wissen/videos/wissenschaft-technik/forschung-deckt-verhaeltnis-dopamin-zeitgefuehl-43071132",
-      "topic": "Video Aktuelle Studie",
-      "image_url": "https://i0.web.de/image/134/43071134,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Klimawende: Ein Faktor wird von vielen unterschätzt",
@@ -236,6 +236,18 @@
       "image_url": "https://i0.web.de/image/638/43078638,pd=1,f=responsive169-w450/el-nino-steuert-hoehepunkt.jpg"
     },
     {
+      "title": "Dieses Gefühl überwiegt bei Deutschen mit Blick auf 2027",
+      "url": "https://web.de/magazine/wissen/psychologie/gefuehl-ueberwiegt-deutschen-blick-2027-43082738",
+      "topic": "Umfrage zum Jahreswechsel",
+      "image_url": "https://i0.web.de/image/374/43083374,pd=4,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Raunächte: Zwischen Trend und Tradition",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
+      "topic": "Video Geheimnisvolle Zeit",
+      "image_url": "https://i0.web.de/image/370/43100370,pd=2,f=responsive169-w450/vorproduktion-raunaechte-trend-tradition.jpg"
+    },
+    {
       "title": "Das sind die aktuell beliebtesten Vornamen in Deutschland",
       "url": "https://web.de/magazine/wissen/psychologie/beliebtesten-vornamen-jahr-2026-43094628",
       "topic": "Zwei Aufsteiger-Namen",
@@ -252,18 +264,6 @@
       "url": "https://web.de/magazine/wissen/videos/psychologie/vorsaetze-wuensche-43096460",
       "topic": "Video DAK-Gesundheit erklärt",
       "image_url": "https://i0.web.de/image/462/43096462,pd=2,f=responsive169-w450/vorsaetze-wuensche.jpg"
-    },
-    {
-      "title": "Neue Studie räumt mit verbreiteter Annahme über Neujahrsvorsätze auf",
-      "url": "https://web.de/magazine/wissen/psychologie/studie-raeumt-verbreiteter-annahme-neujahrsvorsaetze-43099096",
-      "topic": "Wie lange halten sie?",
-      "image_url": "https://i0.web.de/image/208/43099208,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Weltbevölkerung wächst auf 8,34 Milliarden Menschen",
-      "url": "https://web.de/magazine/wissen/psychologie/weltbevoelkerung-waechst-834-milliarden-menschen-43099444",
-      "topic": "Wo die meisten leben",
-      "image_url": "https://i0.web.de/image/624/43099624,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

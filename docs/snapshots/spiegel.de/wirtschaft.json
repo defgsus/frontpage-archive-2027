@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:04+00:00",
+  "timestamp": "2027-01-01T16:11:08+00:00",
   "url": "https://www.spiegel.de/wirtschaft/",
   "response": {
     "status": 200
@@ -37,6 +37,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Wegen technischer Mängel BMW und Mercedes rufen in China fast 800.000 Autos zurück",
+      "teaser": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d",
+      "image_title": "BMW und Mercedes rufen in China fast 800.000 Autos zurück - Pedro Pardo / AFP"
+    },
+    {
+      "title": "Ende des Tankrabatts Spritpreise schnellen in die Höhe",
+      "teaser": "Die Preise für Benzin und Diesel sind laut ADAC mit dem Jahreswechsel um etwa 17 Cent pro Liter gestiegen. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen »Abzocke« vor.",
+      "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8",
+      "image_title": "Spritpreise schnellen in die Höhe - Rene Traut / IMAGO"
+    },
+    {
+      "title": "Konflikt mit Washington China droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
+      "teaser": "Mit seiner Unterschrift hat US-Präsident Donald Trump dafür gesorgt, dass ab heute keine chinesischen Autos mehr in den USA verkauft werden dürfen. Aus Peking kommt Kritik, aber vorerst keine Vergeltung.",
+      "url": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289",
+      "image_title": "China droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt - CFOTO / IMAGO"
+    },
+    {
+      "title": "Kriselnde Wirtschaft in Deutschland Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
+      "teaser": "An gleich mehreren Großprojekten scheiterte die Bundesregierung im vergangenen Jahr, nun wächst der Druck: Mehrere Wirtschaftsverbände wollen Ergebnisse sehen, so schnell wie möglich.",
+      "url": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6",
+      "image_title": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung - Hannibal Hanschke / EPA"
+    },
     {
       "title": "Steuern, Energie, Krankenkasse Was 2027 teurer wird – und was günstiger Eine Kolumne von Hermann-Josef Tenhagen",
       "teaser": "Von Altersvorsorgedepot bis Tabaksteuer: Im kommenden Jahr ändert sich einiges für Ihren Geldbeutel. Mein Überblick zeigt Ihnen, wo Sie rasch handeln sollten und wo Sie cool bleiben können.",
@@ -137,32 +161,6 @@
       "url": "https://www.spiegel.de/wirtschaft/service/vorsorge-welche-dokumente-in-ihren-notfallordner-gehoeren-a-5cd83c97-7e06-4748-8e1f-0b0f4a78f315",
       "image_title": "Notfallordner – diese Dokumente sollten Sie immer parat haben - Anja Schieben / plainpicture",
       "author": "Matthias Kaufmann"
-    },
-    {
-      "title": "Benzin und Diesel im neuen Jahr Tankstellenverband rechnet mit Preissprung von 20 bis 25 Cent pro Liter",
-      "teaser": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte spätestens bis zum Mittag des 31. Dezember noch einmal volltanken, rät der Tankstellen-Interessenverband.",
-      "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1",
-      "image_title": "Tankstellenverband rechnet mit Preissprung von 20 bis 25 Cent pro Liter - Philip Dulian / dpa"
-    },
-    {
-      "title": "KI-Apokalypse Wie OpenAI und Anthropic mit der Angst vor dem Weltuntergang abkassieren wollen",
-      "teaser": "In der KI-Welt tobt eine Debatte. Die einen sagen das Ende der Menschheit voraus, die anderen die Befreiung von allen Übeln. Das wahre Motiv beider Lager gerät dabei aus dem Blick: wirtschaftliche Macht. Von Simon Book",
-      "url": "https://www.spiegel.de/wirtschaft/kuenstliche-intelligenz-wie-der-streit-um-ki-von-wirtschaftlicher-macht-gepraegt-ist-a-c0e89443-be9f-4a0c-a88c-658aa752ea2a",
-      "image_title": "Wie OpenAI und Anthropic mit der Angst vor dem Weltuntergang abkassieren wollen - Chiang Ying-ying / AP",
-      "author": "Simon Book"
-    },
-    {
-      "title": "Wunschzettel Weihnachtspostämter bekommen über eine halbe Million Briefe",
-      "teaser": "Jedes Jahr trudeln Hunderttausende Briefe in den deutschen Weihnachtspostämtern ein. So auch 2026. Die Post kam aus mindestens 84 verschiedenen Ländern. Auf den Wunschzetteln der Kinder: nicht nur Materielles.",
-      "url": "https://www.spiegel.de/wirtschaft/weihnachtspostaemter-menschen-schicken-ueber-eine-halbe-million-briefe-a-2da9dea6-852c-4d3a-a2d6-3e3f3e69b089",
-      "image_title": "Weihnachtspostämter bekommen über eine halbe Million Briefe - Karl-Josef Hildenbrand / dpa"
-    },
-    {
-      "title": "Rossmanns humanoide Maschine Der chinesische 200.000-Euro-Roboter ringt mit einer Packung Kekse",
-      "teaser": "Die Drogeriemarktkette Rossmann testet die Zukunft der Arbeit: Ein humanoider Roboter soll Menschen unangenehme Arbeiten abnehmen. Bislang stellt er sich dabei erstaunlich tollpatschig an. Von Kristina Gnirke",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81",
-      "image_title": "Der chinesische 200.000-Euro-Roboter ringt mit einer Packung Kekse - Jana Mai / DER SPIEGEL",
-      "author": "Kristina Gnirke"
     }
   ]
 }

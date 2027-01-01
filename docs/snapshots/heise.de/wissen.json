@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:56+00:00",
+  "timestamp": "2027-01-01T16:10:55+00:00",
   "url": "https://www.heise.de/newsticker/wissen/",
   "response": {
     "status": 200
@@ -20,6 +20,11 @@
   ],
   "articles": [
     {
+      "title": "Tesla zeigt Optimus 3: Bis Fußballbundesliga-Niveau ist's noch ein Stück",
+      "teaser": "Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fußball spielen. Die Bewegungen wirken recht geschmeidig.",
+      "url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html"
+    },
+    {
       "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
       "teaser": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
       "url": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html",
@@ -38,12 +43,6 @@
       "image_title": "Die Erde geht über der Mondoberfläche auf."
     },
     {
-      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
-      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
-      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
-      "image_title": "KI-Update-Logo"
-    },
-    {
       "title": "HintergrundRezension zu „Von Vibe Coding zu Agentic Engineering“ von Thomas Raffelsieper",
       "url": "https://www.heise.de/hintergrund/Rezension-zu-Von-Vibe-Coding-zu-Agentic-Engineering-von-Thomas-Raffelsieper-11562015.html",
       "image_title": "Buchcover \"Von Vibe Coding zu Agentic Engineering\" von Thomas Raffelsieper, dahinter ein blauer Raum"
@@ -56,6 +55,12 @@
       "title": "HintergrundGute Vorsätze und warum es so schwierig ist, sie einzuhalten",
       "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
       "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
+    },
+    {
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
+      "image_title": "KI-Update-Logo"
     },
     {
       "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
@@ -137,12 +142,6 @@
       "teaser": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.",
       "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html",
       "image_title": "Astronaut außen an ISS."
-    },
-    {
-      "title": "SpaceX gelingt erstmals das Auffangen beider Raketenstufen des Starship",
-      "teaser": "Beide Stufen der Starship-Riesenrakete sind unfallfrei zur Erde zurückgekehrt. Ein historischer Erfolg für SpaceX, denn bislang ging immer ein Teil verloren.",
-      "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html",
-      "image_title": "Starship beim Anflug auf den Startturm"
     },
     {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",

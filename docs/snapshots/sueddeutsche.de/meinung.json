@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:59+00:00",
+  "timestamp": "2027-01-01T16:10:59+00:00",
   "url": "https://www.sueddeutsche.de/meinung",
   "response": {
     "status": 200
@@ -32,13 +32,33 @@
   ],
   "articles": [
     {
-      "title": "MeinungUSA:Donald Trump hat sein Land im Namen der Stärke geschwächt",
-      "url": "https://www.sueddeutsche.de/meinung/usa-trump-kuba-voelkerrecht-kommentar-li.3596652",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/40c1ac81-0de1-442b-8573-e23939fd5a27.jpg?rect=0,119,4000,2250&width=1000&fm=jpeg&q=60"
+      "title": "MeinungDeutschland:Im besten Fall wird 2027 das Jahr des Streits",
+      "url": "https://www.sueddeutsche.de/meinung/afd-kommentar-streit-widerstand-sachsen-anhalt-li.3599686",
+      "image_url": "https://www.sueddeutsche.de/2026/03/23/06309928-a02e-41f5-b5b6-0dc3fd3e425a.jpg?rect=0,209,4000,2250&width=1000&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusMeinungUS-Angriff:Trump kann den Hafen von Havanna zerstören. Aber nicht das Völkerrecht",
-      "url": "https://www.sueddeutsche.de/meinung/kommentar-trump-kuba-voelkerrecht-usa-li.3602225"
+      "title": "MeinungAutofahren:Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt",
+      "url": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/a76bd9d0-ffa0-4a36-a92e-18026bce2463.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungLeverkusen:Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
+      "url": "https://www.sueddeutsche.de/meinung/gewalt-gegen-frauen-femizid-leverkusen-stefanie-hubig-kommentar-li.3603596",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/40068374-706b-4442-992f-2a00b79e13bb.jpg?rect=0,177,3376,1899&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungIsrael:Die Regierung Eisenkot wird Klarheit und Konsequenz brauchen",
+      "url": "https://www.sueddeutsche.de/meinung/israel-eisenkot-netanjahu-kommentar-2027-li.3602445",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/d9dc7490-a02f-4f90-a54e-9c0b22896f1e.jpg?rect=0,208,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungUSA:Donald Trump hat sein Land im Namen der Stärke geschwächt",
+      "url": "https://www.sueddeutsche.de/meinung/usa-trump-kuba-voelkerrecht-kommentar-li.3596652",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/40c1ac81-0de1-442b-8573-e23939fd5a27.jpg?rect=0,119,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusGeschichtsbild:Der Präsident spricht über Kuba",
+      "url": "https://www.sueddeutsche.de/meinung/kubakrise-john-f-kennedy-kuba-geschichtsbild-1962-li.3602447"
     },
     {
       "title": "Aktuelles Lexikon:Wer genau sind eigentlich die Exilkubaner?",
@@ -50,32 +70,14 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/30/59c96250-4bd5-41e2-9cbf-d9c4bde69381.jpg?rect=10,629,3990,2244&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "MeinungBundespräsidentenwahl:Ein Ex-General ist jetzt der Kandidat des BSW, warum nicht?",
-      "url": "https://www.sueddeutsche.de/meinung/bundespraesidentenwahl-harald-kujat-bsw-seda-basay-yildiz-kommentar-li.3602394",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/29793e68-2a25-4aa3-8a91-439b2ddf7d5b.jpg?rect=0,327,3376,1899&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungJapan:Endlich wieder Jahresvergessensfest",
-      "url": "https://www.sueddeutsche.de/meinung/bonenkai-japan-jahresvergessensfest-tokio-kommentar-li.3602839",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/a7cb1123-d4c2-4242-bfd9-7753a0344e5f.jpg?rect=0,278,4000,2250&width=465&fm=jpeg&q=60"
-    },
-    {
       "title": "MeinungFrankreich:Eine Präsidentin Marine Le Pen? Ist längst noch nicht ausgemacht",
       "url": "https://www.sueddeutsche.de/meinung/frankreich-praesidentschaftswahl-2027-marine-le-pen-kommentar-li.3600048",
       "image_url": "https://www.sueddeutsche.de/2026/12/29/dc8c8341-9923-4b74-9218-5a8baa38fa6a.jpg?rect=0,178,4000,2250&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "MeinungRückführung aus München:Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
-      "url": "https://www.sueddeutsche.de/meinung/flughafen-muenchen-rueckfuehrung-syrien-vierjaehrige-geisel-kommentar-li.3602217",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/0c01bf94-dc22-4c77-93c8-2947586a11e3.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusMeinungRückführung von syrischer Mutter und Tochter:Das ist an Zynismus kaum zu überbieten",
-      "url": "https://www.sueddeutsche.de/meinung/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-bundesregierung-zynismus-kommentar-li.3601303"
-    },
-    {
-      "title": "Aktuelles Lexikon:Was ist die Kinderrechtskonvention?",
-      "url": "https://www.sueddeutsche.de/meinung/kinderrechtskonvention-kinderrechte-vereinte-nationen-muenchen-flughafen-li.3601851"
+      "title": "MeinungHorsch:Die da oben",
+      "url": "https://www.sueddeutsche.de/meinung/horsch-die-da-oben-li.3602526",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/3fb5dcf5-22f5-4ebe-abc4-c0fc107440ca.jpg?rect=169,0,1012,759&width=217&fm=jpeg&q=60"
     },
     {
       "title": "MeinungPismestrovic:In der Feuerpause",
@@ -103,14 +105,9 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/23/67243475-959d-43ec-9b5b-fb4dba2f409a.jpg?rect=169,0,1012,759&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "MeinungWurster:Dieser Tage im Supermarkt",
-      "url": "https://www.sueddeutsche.de/meinung/supermarkt-vegetarier-fleisch-ernaehrung-gesundheit-li.3600023",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/fa591558-58e1-4a4f-b2cd-8651b4a8690f.jpg?rect=169,0,1012,759&width=217&fm=jpeg&q=60"
-    },
-    {
       "title": "2027:Es wird knallen!",
       "url": "https://www.sueddeutsche.de/meinung/2027-jahresvorschau-satire-siegmund-soeder-merz-kolumne-li.3600349",
-      "image_url": "https://www.sueddeutsche.de/2026/12/23/de824004-71de-4a09-aadc-a9fee1f1ba5f.jpg?rect=0,206,4000,2250&width=630&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/de824004-71de-4a09-aadc-a9fee1f1ba5f.jpg?rect=0,412,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
       "title": "Trauer:Da ist, trotz allem, so viel von dem, was bleibt",
@@ -176,6 +173,17 @@
       "image_url": "https://www.sueddeutsche.de/2026/11/25/0fe1ca64-8c09-4b3a-a0ed-758e8352171d.jpg?rect=231,668,3516,2637&width=217&fm=jpeg&q=60"
     },
     {
+      "title": "MeinungHorsch:Die da oben",
+      "url": "https://www.sueddeutsche.de/meinung/horsch-die-da-oben-li.3602526",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/3fb5dcf5-22f5-4ebe-abc4-c0fc107440ca.jpg?rect=169,0,1012,759&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Aktuelles Lexikon:Was ist Labskaus?",
+      "teaser": "Ein Gericht für Seemänner und für Helmut Schmidt, gerne serviert von einem in Hamburg weltberühmten Wirt, der nun mit 81 Jahren gestorben ist.",
+      "url": "https://www.sueddeutsche.de/meinung/labskaus-reinhard-rauch-hamburg-helmut-schmidt-essen-und-trinken-li.3602902",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/a96fa550-36f4-4aa3-9571-f36055d2ffeb.jpg?rect=515,53,3485,2614&width=240&fm=jpeg&q=60"
+    },
+    {
       "title": "MeinungJahreswechsel:Beim Joggen und beim Regieren: Die Ziele sollten realistisch sein",
       "teaser": "Wer Dinge ankündigt oder verspricht, sollte sie idealerweise auch einhalten können – und Erwartungen nicht nur an andere stellen. Womit man bei der Neujahrsansprache des Bundeskanzlers wäre.",
       "url": "https://www.sueddeutsche.de/meinung/friedrich-merz-neujahrsansprache-kommentar-bundesregierung-2027-li.3602631",
@@ -187,10 +195,10 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/30/c16790fd-e625-402e-8995-32e280d606da.jpg?rect=208,0,1012,759&width=240&fm=jpeg&q=60"
     },
     {
-      "title": "Geschichtsbild:Der Präsident spricht über Kuba",
-      "teaser": "Als die Vereinigten Staaten von Amerika einen Oberkommandierenden hatten, der in einer echten Krise verhandeln wollte, um den Angriff zu vermeiden.",
-      "url": "https://www.sueddeutsche.de/meinung/kubakrise-john-f-kennedy-kuba-geschichtsbild-1962-li.3602447",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/7588b9d2-e8fd-4628-8e9f-531c05736075.jpg?rect=0,25,1984,1488&width=240&fm=jpeg&q=60"
+      "title": "MeinungJapan:Endlich wieder Jahresvergessensfest",
+      "teaser": "Wie verabschiedet man sich von 2026? Eine Methode in Tokio lautet: sich betrinken, den Chef anpöbeln und dann ab zum Hatsuhinode. Schönes Land.",
+      "url": "https://www.sueddeutsche.de/meinung/bonenkai-japan-jahresvergessensfest-tokio-kommentar-li.3602839",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/a7cb1123-d4c2-4242-bfd9-7753a0344e5f.jpg?rect=129,0,3741,2806&width=240&fm=jpeg&q=60"
     },
     {
       "title": "MeinungHauck & Bauer:Heute vor 203 Jahren",
@@ -204,10 +212,34 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/29/ccacb709-64ad-423e-9aa0-19b2610fb6e6.jpg?rect=169,0,1012,759&width=240&fm=jpeg&q=60"
     },
     {
+      "title": "MeinungUS-Angriff:Trump kann den Hafen von Havanna zerstören. Aber nicht das Völkerrecht",
+      "teaser": "Der amerikanische Präsident attackiert Kuba, Putin überfällt die Ukraine – diese Herrscher pfeifen auf Normen und Verbote. Trotzdem, die Normen und Verbote bleiben. Sie erleben sogar eine gewisse Renaissance.",
+      "url": "https://www.sueddeutsche.de/meinung/kommentar-trump-kuba-voelkerrecht-usa-li.3602225",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/eab79475-3cf3-452d-8036-35479cf023ea.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
       "title": "MeinungSlowakei:Wladimir Putin, sein Helfer im Wahlkampf",
       "teaser": "Zu Hause läuft es für Ministerpräsident Robert Fico nicht so glatt. Da tut ein bisschen Unterstützung gut – und dafür ist ihm auch der Weg nach Moskau nicht zu weit.",
       "url": "https://www.sueddeutsche.de/meinung/slowakei-robert-fico-wladimir-putin-besuch-kommentar-li.3602396",
       "image_url": "https://www.sueddeutsche.de/2026/12/29/4d264fe5-e511-4bfc-9021-d8b0d6f6fb70.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungRückführung aus München:Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
+      "teaser": "Eine syrische Mutter und ihre vierjährige Tochter wurden über Weihnachten zurück nach Damaskus geflogen. Und die Empörung über die deutschen Behörden war groß. Aber es gibt für sie keinen Grund, so jemanden ins Land zu lassen.",
+      "url": "https://www.sueddeutsche.de/meinung/flughafen-muenchen-rueckfuehrung-syrien-vierjaehrige-geisel-kommentar-li.3602217",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/0c01bf94-dc22-4c77-93c8-2947586a11e3.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungBundespräsidentenwahl:Ein Ex-General ist jetzt der Kandidat des BSW, warum nicht?",
+      "teaser": "Harald Kujat, vor langer Zeit oberster Soldat der Bundeswehr, tritt nun für Sahra Wagenknechts Partei an. Neben der Anwältin Seda Basay-Yildiz, aufgestellt von der Linken, ist er eine respektable Alternative zu Ilse Aigner.",
+      "url": "https://www.sueddeutsche.de/meinung/bundespraesidentenwahl-harald-kujat-bsw-seda-basay-yildiz-kommentar-li.3602394",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/29793e68-2a25-4aa3-8a91-439b2ddf7d5b.jpg?rect=0,10,3376,2532&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Aktuelles Lexikon:Was ist die Kinderrechtskonvention?",
+      "teaser": "Sie soll die Unterzeichner dazu anhalten, die Rechte und Interessen der Jungen stets im Blick zu haben. Was nicht immer der Fall ist, wie ein Fall am Münchner Flughafen jüngst gezeigt hat.",
+      "url": "https://www.sueddeutsche.de/meinung/kinderrechtskonvention-kinderrechte-vereinte-nationen-muenchen-flughafen-li.3601851",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/4b2c07da-0788-4b5b-98d7-80f86a53c98c.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
     },
     {
       "title": "MeinungEuropa:Serbien steht nun auf der richtigen Seite? Von wegen",
@@ -278,6 +310,12 @@
       "teaser": "Die Tage zwischen Weihnachten und Dreikönigstag gelten als etwas Besonderes. Doch wer denkt, er könnte in dieser Zeit doch Wäsche waschen, sollte es sich gut überlegen.",
       "url": "https://www.sueddeutsche.de/meinung/raunaechte-brauchtum-geister-lexikon-li.3600711",
       "image_url": "https://www.sueddeutsche.de/2026/12/26/ae685e9a-d144-4667-97c9-70df377c91aa.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungRückführung von syrischer Mutter und Tochter:Das ist an Zynismus kaum zu überbieten",
+      "teaser": "Sechs Wochen lang hat die Bundesregierung einen inhumanen Wettkampf aufgeführt – jetzt hat sie ihn gewonnen. Dabei hätte es eine andere Möglichkeit gegeben, um gesichtswahrend aus der Angelegenheit herauszukommen.",
+      "url": "https://www.sueddeutsche.de/meinung/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-bundesregierung-zynismus-kommentar-li.3601303",
+      "image_url": "https://www.sueddeutsche.de/2026/12/26/2854f5a5-4065-4225-98a8-68ffc23ceacd.jpg?rect=242,0,3516,2637&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Podcast „In aller Ruhe“:„Everything is possible in Gaza. Possible in a good way“",
@@ -425,47 +463,6 @@
       "teaser": "Andy Burnham überschüttet sein Land mit Ideen und Visionen – etwa der Abschaffung des House of Lords. Will er seine guten Vorsätze umsetzen, sollte er einschlägige Ratgeber befolgen.",
       "url": "https://www.sueddeutsche.de/meinung/grossbritannien-andy-burnham-house-of-lords-kommentar-li.3598234",
       "image_url": "https://www.sueddeutsche.de/2026/12/20/c4a33674-13f1-411c-8b8f-3f9d7e177967.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Lateinamerika:Die Geschichte von „El Grande Americano“. Oder von Marcel aus Pinneberg",
-      "teaser": "Wrestling wird hierzulande vor allem belächelt, nicht aber in Mexiko. Dort ist das Schau-Ringen überaus populär. Und einer der Helden der Szene: ein Deutscher.",
-      "url": "https://www.sueddeutsche.de/meinung/wrestling-mexiko-marcel-barthel-el-grande-americano-wwe-li.3598969",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/e6a37c55-b44f-48f5-bdcc-61f9f59181df.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungUmgang mit der AfD:Leise rieselt die Union",
-      "teaser": "Markus Söder warnte unlängst, CDU und CSU könnten „ein Stück weit zerbröseln“. Recht hat er. Wobei, seit der AfD-Abstimmung im Bundesrat weiß die Republik: Die Christdemokraten sind schon weiter.",
-      "url": "https://www.sueddeutsche.de/meinung/union-afd-antrag-bundesrat-merz-soeder-kommentar-li.3599064",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/5b932a86-e21a-4189-a51e-c85b8640ac4c.jpg?rect=303,0,2192,1644&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungPrantls Blick:Ein AfD-Verbotsverfahren ist die Verwirklichung der Demokratie",
-      "teaser": "Es ist nicht zu spät dafür, aber allerhöchste Zeit. Und warum CSU-Chef Markus Söder so furchtbar falsch liegt mit seiner Ablehnung.",
-      "url": "https://www.sueddeutsche.de/meinung/prantls-blick-afd-verbotsverfahren-markus-soeder-li.3598856",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/f7f7a760-9e3e-4142-8e2e-dae14bfe5a23.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Aktuelles Lexikon:Was ist TNT?",
-      "teaser": "Ein deutscher Chemiker suchte 1863 nach einem gelben Farbstoff und entdeckte Trinitrotoluol – bis heute einer der wichtigsten Sprengstoffe der Welt.",
-      "url": "https://www.sueddeutsche.de/meinung/russland-us-geheimdienst-serbien-explosion-tnt-li.3598824",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/0a7782ad-2f11-449a-924b-52e21c6ef4c2.jpg?rect=356,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungVerteidigung:Wladimir Putin spielt Russisch Roulette mit der Nato",
-      "teaser": "Der Mann im Kreml provoziert und eskaliert, soll nun gar hinter den Explosionen in einer serbischen Waffenfabrik stecken. Und er wettet darauf, dass die, die er zum Mitspielen zwingt, früher aussteigen.",
-      "url": "https://www.sueddeutsche.de/meinung/russland-nato-serbien-explosion-us-geheimdienst-kommentar-li.3598967",
-      "image_url": "https://www.sueddeutsche.de/2026/12/19/130436a0-03e4-444a-abf0-4440a0ff1c23.jpg?rect=338,0,3548,2661&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungGreve:Weihnachtsbäckerei",
-      "url": "https://www.sueddeutsche.de/meinung/greve-weihnachtsbaeckerei-li.3598453",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/c37842b7-84d2-4a95-bf73-56f2804e7f2f.jpg?rect=169,0,1012,759&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungUrteil gegen Luigi Mangione:Ein Widerstandskämpfer? Nein, er ist nur ein Mörder",
-      "teaser": "Er wollte ein Zeichen gegen das kaputte US-Gesundheitssystem setzen, erschoss den Chef einer Krankenversicherung. Und viele jubelten ihm zu. Über ein Land, das sein Mitgefühl verliert.",
-      "url": "https://www.sueddeutsche.de/meinung/usa-luigi-mangione-urteil-us-krankenversicherung-kommentar-li.3598565",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/ff8e6c9d-b485-4b0f-a2e2-f16fdc3f819e.jpg?rect=445,0,3555,2666&width=240&fm=jpeg&q=60"
     }
   ]
 }

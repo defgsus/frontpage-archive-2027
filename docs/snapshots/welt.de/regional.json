@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:07+00:00",
+  "timestamp": "2027-01-01T16:11:15+00:00",
   "url": "https://www.welt.de/regionales/",
   "response": {
     "status": 200
@@ -25,6 +25,31 @@
     }
   ],
   "articles": [
+    {
+      "title": "„Da tut sich etwas an der AfD-Basis“",
+      "teaser": "NRW-Innenminister Reul (CDU) liest seinen Politiker-Kollegen die Leviten: Es gehe zu viel um „große Sprüche“. An der Basis der AfD stellt er eine fortschreitende Radikalisierung fest.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b338dd45a25007e0a36fa92/herbert-reul-da-tut-sich-etwas-an-der-afd-basis.html",
+      "image_url": "https://images.welt.de/6b338dd45a25007e0a36fa92/4ee43bce428592ae88e7b4bb7594c6fb-master/ci23x11-w200/611298740-jpg",
+      "image_title": "Herbert Reul (CDU)",
+      "topic": "Herbert Reul",
+      "author": "Kristian Frigelj"
+    },
+    {
+      "title": "„Energie ist heute der Schlüsselfaktor für Kommunen“",
+      "teaser": "Norderstedt bei Hamburg machte Glasfaser einst zum Standortvorteil und gewann dadurch Gewerbesteuereinnahmen, ohne den Steuersatz zu erhöhen. Ex-Oberbürgermeister Grote setzt nun auf sichere Energieversorgung.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b375bf3a11b8fcd318510d9/30f0b2e628c91d36481e86fe3cae39ef-master/ci23x11-w200/dpa-com-270101-935-1841209-jpg",
+      "image_title": "Hans-Joachim Grote (CDU), ehemaliger Innenminister von Schleswig-Holstein und Ex-Oberbürgermeister von Norderstedt",
+      "topic": "Beispiel Norderstedt"
+    },
+    {
+      "title": "Trinkwasser, Strom , Parken – für die Hamburger Haushalte wird 2027 vieles teurer",
+      "teaser": "Hamburg hebt 2027 zahlreiche Gebühren an: Strom, Trinkwasser und Müll werden teurer, ebenso Taxifahrten und Parken. Die Ummeldung kostet vor Ort künftig deutlich mehr; online bleibt sie kostenlos.",
+      "url": "https://www.welt.de/regionales/hamburg/",
+      "image_url": "https://images.welt.de/6b375aeb48556e273145813d/fd57d599fe768d4bfc0c4917b159a0cf-master/ci23x11-w200/dpa-com-270101-935-1841276-jpg",
+      "image_title": "Auch die Nutzung von Park&Ride-Anlagem wird teurer",
+      "topic": "Ausblick 2027"
+    },
     {
       "title": "Diese Stars kommen 2027 nach Hamburg",
       "teaser": "Vom Volksparkstadion bis zum Stadtpark: Hamburg empfängt 2027 Popstars, Rockbands und Klassikgrößen. In der Elbphilharmonie spielt Lang Lang alle fünf Beethoven-Konzerte.",
@@ -58,14 +83,6 @@
       "image_title": "Die AI-Sprachmodelle basieren auf einer Technik, die zur übertriebenen Höflichkeit neigt",
       "topic": "KI-Höflichkeit",
       "author": "Jörn Lauterbach"
-    },
-    {
-      "title": "Berliner Polizei schießt auf Bewaffneten – Mann stirbt in Krankenhaus",
-      "teaser": "Bei einem Einsatz zur Unterstützung des sozialpsychiatrischen Dienstes soll ein Mann mit einer Stichwaffe auf Polizisten zugegangen sein. Die Beamten schossen mehrfach, der Mann erlag später seinen Verletzungen.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b34bc6205caf6f0d912562f/ec1c265f8d33adc768b52f558be68c6b/ci23x11-w200/dpa-com-261228-935-1834332-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Mordkommission ermittelt"
     },
     {
       "title": "Sparprogramm für die Uni – von einem Kahlschlag will Tschentscher nichts wissen",
@@ -126,26 +143,17 @@
       "topic": "Hamburg"
     },
     {
-      "title": "„Gespaltene Gefühle“ – Die Deutschen und ihre Suche nach der Balance",
-      "teaser": "58 Prozent der Deutschen blicken skeptisch und mit gemischten Gefühlen auf 2027. Zugleich erwarten 55 Prozent das neue Jahr mit Optimismus – die Umfrage zeigt eine gespaltene Stimmung.",
-      "url": "https://www.welt.de/regionales/hamburg/",
-      "image_url": "https://images.welt.de/6b30cc93af4ae44d7fcffbf9/03ce639f9440b6843a7e96c7432a59cb-master/ci23x11-w200/dpa-com-20090101-251227-935-1042074-jpg",
-      "image_title": "Horst Opaschowski, Zukunftsforscher, untersucht seit Jahrzehnten die Stimmungslage der Bevölkerung",
-      "topic": "Umfrage zu 2027"
-    },
-    {
-      "title": "Konkurrenz aus China – Verband fordert mehr staatliche Hilfen",
-      "teaser": "Mehr als 98 Prozent der von deutschen Reedern bestellten Neubautonnage gehen nach China. Der Verband Schiffbau und Meerestechnik verlangt mehr Unterstützung für Werften und Zulieferer.",
-      "url": "https://www.welt.de/regionales/hamburg/",
-      "image_url": "https://images.welt.de/6b30cb5fdac3044da898789b/4d08a5d9524a17a078b8839eb0a5926a-master/ci23x11-w200/dpa-com-261212-936-172410-jpg",
-      "image_title": "Die Meyer Werft in Papenburg gehört zu den großen deutschen Schiffbauern und hat sich auf Kreuzfahrtschiffe spezialisiert",
-      "topic": "Deutsche Reeder"
+      "title": "Berliner Polizei schießt auf Bewaffneten – Mann stirbt in Krankenhaus",
+      "teaser": "Bei einem Einsatz zur Unterstützung des sozialpsychiatrischen Dienstes soll ein Mann mit einer Stichwaffe auf Polizisten zugegangen sein. Die Beamten schossen mehrfach, der Mann erlag später seinen Verletzungen.",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
+      "image_url": "https://images.welt.de/6b34bc6205caf6f0d912562f/ec1c265f8d33adc768b52f558be68c6b/ci16x9-w200/dpa-com-261228-935-1834332-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Mordkommission ermittelt"
     },
     {
       "title": "„Man versucht, uns zu reizen und aus der Reserve zu locken“",
-      "teaser": "Hundertschaftsführer Knop erzählt vom Ausmaß der Anfeindungen und Gewalt, denen die Polizei ausgesetzt ist. In der propalästinensischen Szene stellt er eine besondere Taktik fest. Und wie blickt er auf das geplante Linksbündnis?",
       "url": "https://www.welt.de/politik/deutschland/plus6b2a55f266f4895ef19b89b9/berliner-polizist-ueber-gewalt-man-versucht-uns-zu-reizen-und-aus-der-reserve-zu-locken.html",
-      "image_url": "https://images.welt.de/6b2a55f266f4895ef19b89b9/9d955dc9f1d9a051efa6644febd65577-master/ci16x9-w200/551347517-jpg",
+      "image_url": "https://images.welt.de/6b2a55f266f4895ef19b89b9/9d955dc9f1d9a051efa6644febd65577-master/ci102l-w200/551347517-jpg",
       "image_title": "Polizeibeamte stehen vor einer Namenslesung der Opfer vor dem Brandenburger Tor zum zweiten Jahrestag des Hamas-Angriffs auf Israel. Am 7. Oktober 2023 griffen Kämpfer der radikalislamischen Hamas Israel an, töteten zahlreiche Menschen und verschleppten Geiseln in den Gazastreifen.",
       "topic": "Polizist in Berlin",
       "author": "Johannes Wiedemann"
@@ -172,13 +180,6 @@
       "image_url": "https://images.welt.de/6b2ba05a756b1eb7ae8ac7ed/358ca8eeafc378e172d675ccbe7a6e0c/ci102l-w200/dpa-com-261223-935-1826734-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Brandenburg"
-    },
-    {
-      "title": "Clan-Chef Issa Remmo verteilt Geschenke an Obdachlose und spricht über eigene Partei",
-      "url": "https://www.welt.de/politik/deutschland/article6b2b95c2a11b8fcd3184697e/berlin-clan-chef-issa-remmo-verteilt-geschenke-an-obdachlose-und-spricht-ueber-eigene-partei.html",
-      "image_url": "https://images.welt.de/6b2b95c2a11b8fcd3184697e/a86b532e5dc3d2b8ff09e2296e7098ab/ci102l-w200/remmo4-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Berlin"
     },
     {
       "title": "Niederlage für Weidel im Machtkampf der NRW-AfD",
@@ -462,6 +463,16 @@
       "topic": "Frankfurt am Main"
     },
     {
+      "title": "„Gespaltene Gefühle“ – Die Deutschen und ihre Suche nach der Balance",
+      "url": "https://www.welt.de/regionales/hamburg/article6b30cc93af4ae44d7fcffbf9/umfrage-zu-2027-gespaltene-gefuehle-die-deutschen-und-ihre-suche-nach-der-balance.html",
+      "topic": "Umfrage zu 2027"
+    },
+    {
+      "title": "Konkurrenz aus China – Verband fordert mehr staatliche Hilfen",
+      "url": "https://www.welt.de/regionales/hamburg/article6b30cb5fdac3044da898789b/deutsche-reeder-konkurrenz-aus-china-verband-fordert-mehr-staatliche-hilfen.html",
+      "topic": "Deutsche Reeder"
+    },
+    {
       "title": "Finanzierung für wichtige Autobahnverbindung steht",
       "url": "https://www.welt.de/regionales/hamburg/article6b2f7164e8ad9e4909224b20/a-26-ost-in-hamburg-finanzierung-fuer-wichtige-autobahnverbindung-steht.html",
       "topic": "A 26 Ost in Hamburg"
@@ -485,6 +496,11 @@
       "title": "„Zur Not würden wir auf Zetteln aufschreiben, Herr Müller hat 200 Euro bekommen“",
       "url": "https://www.welt.de/regionales/hamburg/article6b29268aaa1b70b3025aa5fc/cyberattacken-zur-not-wuerden-wir-auf-zetteln-aufschreiben-herr-mueller-hat-200-euro-bekommen.html",
       "topic": "Cyberattacken"
+    },
+    {
+      "title": "Clan-Chef Issa Remmo verteilt Geschenke an Obdachlose und spricht über eigene Partei",
+      "url": "https://www.welt.de/politik/deutschland/article6b2b95c2a11b8fcd3184697e/berlin-clan-chef-issa-remmo-verteilt-geschenke-an-obdachlose-und-spricht-ueber-eigene-partei.html",
+      "topic": "Berlin"
     },
     {
       "title": "Hamburg will schon bald Robotaxi-Flotten zulassen – auch von Tesla",
@@ -592,168 +608,153 @@
       "topic": "Block-Prozess"
     },
     {
-      "title": "Namen von drei U5-Haltestellen stehen fest",
-      "url": "https://www.welt.de/regionales/hamburg/article6b251d2227544939c2f0e10c/neue-u-bahn-linie-namen-von-drei-u5-haltestellen-stehen-fest.html",
-      "topic": "Neue U-Bahn-Linie"
-    },
-    {
-      "title": "Mutmaßliches Autorennen in Hamburg – Frau aus Wrack befreit, zwei junge Fahrer festgenommen",
-      "url": "https://www.welt.de/regionales/hamburg/article6b24df8a6c464769a4e83610/schwerer-unfall-mutmassliches-autorennen-in-hamburg-frau-aus-wrack-befreit-zwei-junge-fahrer-festgenommen.html",
-      "topic": "Schwerer Unfall"
-    },
-    {
-      "title": "Ein Stoß an Weihnachten endet für einen Küster tödlich – nun prüft der Bundesgerichtshof das Urteil",
-      "url": "https://www.welt.de/regionales/hamburg/article6b24dc69c696b5361dcb3517/toedlicher-kirchenstreit-ein-stoss-an-weihnachten-endet-fuer-einen-kuester-toedlich-nun-prueft-der-bundesgerichtshof-das-urteil.html",
-      "topic": "Tödlicher Kirchenstreit"
-    },
-    {
-      "title": "Vermummte zünden Sperrmüll an und bewerfen haltende Autos",
-      "url": "https://www.welt.de/regionales/nrw/article6b375a5a48556e273145812d/vermummte-zuenden-sperrmuell-an-und-bewerfen-haltende-autos.html",
+      "title": "Waffen und Messer in Silvesternacht an Berliner Bahnhöfen",
+      "url": "https://www.welt.de/regionales/berlin/article6b37cdaa276c1fdc4cfb019f/waffen-und-messer-in-silvesternacht-an-berliner-bahnhoefen.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Feuerwerk setzt zwei Autos und eine Hausfassade in Brand",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3759a65a25007e0a37372a/feuerwerk-setzt-zwei-autos-und-eine-hausfassade-in-brand.html",
+      "title": "Kitas im Saarland seit Neujahr kostenfrei",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b37cc7e5a25007e0a374120/kitas-im-saarland-seit-neujahr-kostenfrei.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Rund 20 Böllerverletzte im Berliner Unfallkrankenhaus",
-      "url": "https://www.welt.de/regionales/berlin/article6b37592d5a25007e0a37371b/rund-20-boellerverletzte-im-berliner-unfallkrankenhaus.html",
+      "title": "Schwesig fordert Übergewinnsteuer für günstigeren Sprit",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b37c972276c1fdc4cfb0156/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Nächtlicher Knall - Unbekannte sprengen Zigarettenautomaten",
-      "url": "https://www.welt.de/regionales/hessen/article6b3758f25a25007e0a373710/naechtlicher-knall-unbekannte-sprengen-zigarettenautomaten.html",
+      "title": "Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
+      "url": "https://www.welt.de/regionales/berlin/article6b37c53aa11b8fcd318519d4/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Brand in Mehrfamilienhaus - Nachbarn retten Bewusstlose",
-      "url": "https://www.welt.de/regionales/bayern/article6b37587a48556e273145810c/brand-in-mehrfamilienhaus-nachbarn-retten-bewusstlose.html",
+      "title": "Silvester in Baden-Württemberg: Elf Polizisten verletzt",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37c31e276c1fdc4cfb008a/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Wohnhaus brennt - Ursache zunächst unklar",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37583ef09c25706872dbf6/wohnhaus-brennt-ursache-zunaechst-unklar.html",
+      "title": "Feuerwerk in Unterkunft gezündet - Staatsschutz ermittelt",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37c26a276c1fdc4cfb0075/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Hunderte Einsätze an Silvester in Schleswig-Holstein",
-      "url": "https://www.welt.de/regionales/hamburg/article6b375802f09c25706872dbeb/hunderte-einsaetze-an-silvester-in-schleswig-holstein.html",
+      "title": "Hamburger überbringen Glückwünsche für das neue Jahr",
+      "url": "https://www.welt.de/regionales/hamburg/article6b37c1f20547fc4e3fd4c337/hamburger-ueberbringen-glueckwuensche-fuer-das-neue-jahr.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Feuerwehren im Süden mit positiver Bilanz zur Silvesternacht",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37574e48556e27314580e7/feuerwehren-im-sueden-mit-positiver-bilanz-zur-silvesternacht.html",
+      "title": "Steine auf Gleise der Döllnitzbahn gelegt",
+      "url": "https://www.welt.de/regionales/sachsen/article6b37bf22a11b8fcd3185195f/steine-auf-gleise-der-doellnitzbahn-gelegt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Feuerwerkskörper setzt Wohnung in Hattingen in Brand",
-      "url": "https://www.welt.de/regionales/nrw/article6b375712a11b8fcd31851094/feuerwerkskoerper-setzt-wohnung-in-hattingen-in-brand.html",
+      "title": "Arp kritisiert Umgang mit Fußballprofis und warnt vor Folgen",
+      "url": "https://www.welt.de/regionales/hamburg/article6b37bea9a11b8fcd3185194d/arp-kritisiert-umgang-mit-fussballprofis-und-warnt-vor-folgen.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Böller fliegt in Wohnung – Vater verhindert Schlimmeres",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b375442a11b8fcd3185104e/boeller-fliegt-in-wohnung-vater-verhindert-schlimmeres.html",
+      "title": "82-Jährige nach Wohnhausbrand vermisst",
+      "url": "https://www.welt.de/regionales/sachsen-anhalt/article6b37be6ea11b8fcd31851940/82-jaehrige-nach-wohnhausbrand-vermisst.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Tödlicher Feuerwerksunfall überschattet Silvesternacht",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b375316a11b8fcd31851024/toedlicher-feuerwerksunfall-ueberschattet-silvesternacht.html",
+      "title": "Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37be32a11b8fcd31851936/karlsruher-sc-testet-ex-hoffenheimer-ihlas-bebou.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Retreats für mehr Achtsamkeit: Klöster in Brandenburg",
-      "url": "https://www.welt.de/regionales/berlin/article6b374f92b79e0f786318260c/retreats-fuer-mehr-achtsamkeit-kloester-in-brandenburg.html",
+      "title": "Kalte Tradition - Neujahrsschwimmen in Niedersachsen",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b37bdba5a25007e0a373fd8/kalte-tradition-neujahrsschwimmen-in-niedersachsen.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Feuerwehr Gelsenkirchen bei Einsätzen mit Böllern beworfen",
-      "url": "https://www.welt.de/regionales/nrw/article6b374f1ab79e0f7863182600/feuerwehr-gelsenkirchen-bei-einsaetzen-mit-boellern-beworfen.html",
+      "title": "Kugelbombe tötet Mann - Silvester-Krawall in Potsdam",
+      "url": "https://www.welt.de/regionales/berlin/article6b37bbda276c1fdc4cfb0008/kugelbombe-toetet-mann-silvester-krawall-in-potsdam.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Kinderfeuerwerk im Kühlergrill - Auto brennt völlig aus",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b374b5a5a25007e0a373656/kinderfeuerwerk-im-kuehlergrill-auto-brennt-voellig-aus.html",
+      "title": "Mann rettet 49-Jährigen vor heranfahrender U-Bahn",
+      "url": "https://www.welt.de/regionales/bayern/article6b37baea5a25007e0a373fa1/mann-rettet-49-jaehrigen-vor-heranfahrender-u-bahn.html",
       "topic": "Newsticker"
     },
     {
-      "title": "100.000 Euro Schaden bei Dachstuhlbrand in Roßwein",
-      "url": "https://www.welt.de/regionales/sachsen/article6b374aa6a11b8fcd31850fa9/100-000-euro-schaden-bei-dachstuhlbrand-in-rosswein.html",
+      "title": "Höchste Feinstaubbelastung an Silvester in Duisburg",
+      "url": "https://www.welt.de/regionales/nrw/article6b37b90a276c1fdc4cfaffdb/hoechste-feinstaubbelastung-an-silvester-in-duisburg.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Berliner Feuerwehr zieht positive Silvesterbilanz",
-      "url": "https://www.welt.de/regionales/berlin/article6b37488aa11b8fcd31850f96/berliner-feuerwehr-zieht-positive-silvesterbilanz.html",
+      "title": "Unbekannter zündet Feuerwerk in fahrender U-Bahn",
+      "url": "https://www.welt.de/regionales/bayern/article6b37b6b2276c1fdc4cfaffa8/unbekannter-zuendet-feuerwerk-in-fahrender-u-bahn.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Hausfassade steht in der Silvesternacht in Flammen",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3748125a25007e0a37361c/hausfassade-steht-in-der-silvesternacht-in-flammen.html",
+      "title": "Geflügelpest in Bad Zwischenahn - Aufstallung angeordnet",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b37b4d20547fc4e3fd4c239/gefluegelpest-in-bad-zwischenahn-aufstallung-angeordnet.html",
       "topic": "Newsticker"
     },
     {
-      "title": "80.000 Euro Schaden bei Hausbrand in Kölleda",
-      "url": "https://www.welt.de/regionales/thueringen/article6b3745f6a11b8fcd31850f6a/80-000-euro-schaden-bei-hausbrand-in-koelleda.html",
+      "title": "Verdi fordert mehr Böller-Verbotszonen und besseren Schutz",
+      "url": "https://www.welt.de/regionales/nrw/article6b37b2b60547fc4e3fd4c21a/verdi-fordert-mehr-boeller-verbotszonen-und-besseren-schutz.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Todesopfer bei Brand in Mehrfamilienhaus in Flensburg",
-      "url": "https://www.welt.de/regionales/hamburg/article6b3745f6a11b8fcd31850f6c/todesopfer-bei-brand-in-mehrfamilienhaus-in-flensburg.html",
+      "title": "Polizeirevier mit Pyrotechnik beworfen: Jugendliche gestellt",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37b202a11b8fcd31851826/polizeirevier-mit-pyrotechnik-beworfen-jugendliche-gestellt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Böller landet in Kinderwagen - Zweijähriger leicht verletzt",
-      "url": "https://www.welt.de/regionales/thueringen/article6b374236a11b8fcd31850f43/boeller-landet-in-kinderwagen-zweijaehriger-leicht-verletzt.html",
+      "title": "Mann stirbt nach Schlag in der Silvesternacht",
+      "url": "https://www.welt.de/regionales/bayern/article6b37b1120547fc4e3fd4c1e1/mann-stirbt-nach-schlag-in-der-silvesternacht.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Aus den Wiesen steigt der Nebel - Düsterer Odenthal-«Tatort»",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b374146a11b8fcd31850f2f/aus-den-wiesen-steigt-der-nebel-duesterer-odenthal-tatort.html",
+      "title": "Betrunkener rast mit Auto in Solarpark - hoher Schaden",
+      "url": "https://www.welt.de/regionales/thueringen/article6b37afaa5a25007e0a373eb8/betrunkener-rast-mit-auto-in-solarpark-hoher-schaden.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Mann prallt gegen fahrende Tram und stirbt",
-      "url": "https://www.welt.de/regionales/berlin/article6b373fde5a25007e0a373570/mann-prallt-gegen-fahrende-tram-und-stirbt.html",
+      "title": "Wintersportsaison auf der Wasserkuppe startet",
+      "url": "https://www.welt.de/regionales/hessen/article6b37aef65a25007e0a373eab/wintersportsaison-auf-der-wasserkuppe-startet.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Mann nach Böllerexplosion an der Hand notoperiert",
-      "url": "https://www.welt.de/regionales/thueringen/article6b373ef0a11b8fcd31850f11/mann-nach-boellerexplosion-an-der-hand-notoperiert.html",
+      "title": "Müllabfuhr räumt tonnenweise Überbleibsel von Silvester weg",
+      "url": "https://www.welt.de/regionales/sachsen/article6b37ad165a25007e0a373e88/muellabfuhr-raeumt-tonnenweise-ueberbleibsel-von-silvester-weg.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Ungewöhnlicher Einsatz für die Feuerwehr: Reh befreit",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b373d4aa11b8fcd31850ee3/ungewoehnlicher-einsatz-fuer-die-feuerwehr-reh-befreit.html",
+      "title": "Junger Mann beschießt Ordnungsamt mit Silvesterrakete",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37ac620547fc4e3fd4c141/junger-mann-beschiesst-ordnungsamt-mit-silvesterrakete.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Streit um Feuerwerk - Mann bedroht Feiernde mit Schusswaffe",
-      "url": "https://www.welt.de/regionales/bayern/article6b373c1ea11b8fcd31850ed7/streit-um-feuerwerk-mann-bedroht-feiernde-mit-schusswaffe.html",
+      "title": "Wohnhaus in Flammen – durch Feuerwerkskörper?",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37aafa276c1fdc4cfafeee/wohnhaus-in-flammen-durch-feuerwerkskoerper.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Duisburg beklagt Angriffe auf Einsatzkräfte",
-      "url": "https://www.welt.de/regionales/nrw/article6b3738d6a11b8fcd31850ec1/duisburg-beklagt-angriffe-auf-einsatzkraefte.html",
+      "title": "Mehr Silvester-Einsätze der Polizei",
+      "url": "https://www.welt.de/regionales/berlin/article6b37aa0a276c1fdc4cfafed6/mehr-silvester-einsaetze-der-polizei.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Sturm und Schnee zum Jahresbeginn im Südwesten",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b373552a11b8fcd31850eb2/sturm-und-schnee-zum-jahresbeginn-im-suedwesten.html",
+      "title": "Hunderte starten in Jena mit Neujahrsschwimmen ins Jahr",
+      "url": "https://www.welt.de/regionales/thueringen/article6b37a9565a25007e0a373e27/hunderte-starten-in-jena-mit-neujahrsschwimmen-ins-jahr.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Neujahr in Bayern bringt Schnee, Regen und Sturm",
-      "url": "https://www.welt.de/regionales/bayern/article6b373246a11b8fcd31850e8e/neujahr-in-bayern-bringt-schnee-regen-und-sturm.html",
+      "title": "Einbruch: Tankstellentür in der Silvesternacht aufgesprengt",
+      "url": "https://www.welt.de/regionales/sachsen-anhalt/article6b37a8a10547fc4e3fd4c0fa/einbruch-tankstellentuer-in-der-silvesternacht-aufgesprengt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Im TV statt Klopp: Skisprung-Talent verzückt und weint",
-      "url": "https://www.welt.de/regionales/bayern/article6b373209a11b8fcd31850e88/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint.html",
+      "title": "Böllerverletzungen und Angriffe überschatten Silvesterfeiern",
+      "url": "https://www.welt.de/regionales/nrw/article6b37a6865a25007e0a373dbd/boellerverletzungen-und-angriffe-ueberschatten-silvesterfeiern.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Einsatzreiche Silvesternacht für Bonner Polizei",
-      "url": "https://www.welt.de/regionales/nrw/article6b372e86a11b8fcd31850e6c/einsatzreiche-silvesternacht-fuer-bonner-polizei.html",
+      "title": "Messerattacke bei Streit - zahlreiche Verletzungen",
+      "url": "https://www.welt.de/regionales/berlin/article6b37a60e276c1fdc4cfafe30/messerattacke-bei-streit-zahlreiche-verletzungen.html",
       "topic": "Newsticker"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:01+00:00",
+  "timestamp": "2027-01-01T16:11:03+00:00",
   "url": "https://www.sueddeutsche.de/sport",
   "response": {
     "status": 200
@@ -38,44 +38,61 @@
   ],
   "articles": [
     {
+      "title": "LiveVierschanzentournee live:Wer gewinnt das Neujahrsspringen? Das Wetter verzögert das Finale",
+      "teaser": "Es ist windig in Garmisch, daher wird es beim zweiten Springen der Tournee schwierig mit einem geordneten Wettkampf. Kann der zweite Durchgang überhaupt stattfinden?",
+      "url": "https://www.sueddeutsche.de/sport-liveticker/wintersport/skispringen/co841/vierschanzentournee/ma12106987/liveticker/",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/2f7c3bd2-9c5d-438c-8e9d-bd5ec64438bd.jpg?rect=0,42,4000,2250&width=1000&fm=jpeg&q=60"
+    },
+    {
+      "title": "Anna-Fay Scharfenberg:Sie schenkt den deutschen Skispringern neue Hoffnung",
+      "teaser": "In der Krise der DSV-Athleten gelingt Anna-Fay Scharfenberg bei der Vierschanzentournee ein verblüffend weiter Sprung auf den dritten Platz. Über eine 20-Jährige, die längst auch die Schattenseiten des Lebens kennengelernt hat.",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/12b8431a-e7c8-407b-99fd-d0beb99a2978.jpg?rect=0,0,2911,1637&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "FC Bayern:Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
+      "teaser": "Dass die Bayern-Bosse den Vertrag und die Erkrankung des Nationalspielers öffentlich diskutierten, brachte ihnen viel Kritik ein. Jetzt bekräftigt Ehrenpräsident Uli Hoeneß noch einmal seine Beweggründe.",
+      "url": "https://www.sueddeutsche.de/sport/hoeness-musiala-fc-bayern-li.3603690",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/8ff2c689-c372-48ed-8d53-c7d91c3ce385.jpg?rect=0,176,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "Victoria Carl bei der Tour de Ski:Sie versucht, dem Doping-Schatten zu entkommen",
+      "teaser": "Langläuferin Victoria Carl überzeugt beim Auftakt in die Tour de Ski – doch die Diskussionen um ihre abgelaufene Dopingsperre wird sie nicht los. Siegerin der ersten Etappe wird ausgerechnet ihre größte Kritikerin.",
+      "url": "https://www.sueddeutsche.de/sport/victoria-carl-skilanglauf-tour-de-ski-li.3603617",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/686f32a9-2340-4c92-b789-1717a1c0f6f9.jpg?rect=0,23,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungSportjahr:2027 wird über die Zukunft des Fußballs entschieden – aber nicht auf dem Platz",
+      "url": "https://www.sueddeutsche.de/sport/fifa-wahl-2027-infantino-li.3603282",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/ae5bc56e-76c6-4be7-8e12-522ca1dd55c7.jpg?rect=0,350,3550,1997&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusSportpolitik:Das Jahr, in dem Gianni Infantino beinahe den Fußball zerstörte",
+      "url": "https://www.sueddeutsche.de/sport/fifa-infantino-trump-korruption-affaeren-wiederwahl-ermittlungen-li.3600059"
+    },
+    {
+      "title": "Handball-WM:Knüppelhart, aber fair",
+      "teaser": "Worauf man sich im Sportjahr 2027 freuen kann? Zum Beispiel auf die Heim-WM der Handballer mit dem Eröffnungsspiel in München. Es soll das größte Fest der Sportart überhaupt werden.",
+      "url": "https://www.sueddeutsche.de/sport/handball-wm-deutsche-nationalmannschaft-juri-knorr-andreas-wolff-deutschland-daenemark-muenchen-li.3587963",
+      "image_url": "https://www.sueddeutsche.de/2026/12/04/9e75b02a-0a77-4a73-b32d-f51ee5c907e2.jpg?rect=16,129,3281,1846&width=630&fm=jpeg&q=60"
+    },
+    {
       "title": "Nick Woltemade im Interview:„Vielleicht bin ich ein Spieler für Liebe auf den zweiten Blick“",
       "teaser": "Ist Nick Woltemade vom Kurs abgekommen oder weiter auf dem Weg zum internationalen Topstürmer? Ein Gespräch über zwei turbulente Jahre, seinen Spielstil und einen verschossenen WM-Elfmeter, der vielleicht für etwas gut war.",
       "url": "https://www.sueddeutsche.de/sport/woltemade-interview-juventus-newcastle-li.3600088",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/12b4cc8e-77c7-466d-ab37-d645a64658ca.jpg?rect=0,0,3705,2084&width=1000&fm=jpeg&q=60"
-    },
-    {
-      "title": "Skispringen in Garmisch-Partenkirchen:Anna-Fay Scharfenberg springt sensationell aufs Podest",
-      "teaser": "Die 20-jährige Deutsche landet beim Silvesterspringen der Vierschanzentournee in Garmisch-Partenkirchen völlig überraschend auf dem dritten Platz.",
-      "url": "https://www.sueddeutsche.de/sport/wintersport-skispringen-frauen-garmisch-partenkirchen-scharfenberg-li.3603375",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/80c0753d-ef1b-4f1a-927d-c6511e80535a.jpg?rect=0,86,4000,2250&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "Sportpolitik:Das Jahr, in dem Gianni Infantino beinahe den Fußball zerstörte",
-      "teaser": "Der Fifa-Präsident verantwortete 2026 zahlreiche Skandale – dennoch könnte er 2027 wiedergewählt werden. Aber selbst wenn: In den USA hat Infantino im neuen Jahr ein massives Problem.",
-      "url": "https://www.sueddeutsche.de/sport/fifa-infantino-trump-korruption-affaeren-wiederwahl-ermittlungen-li.3600059",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/4ce2a50b-f705-4b15-bebf-d28ed185af7c.jpg?rect=0,252,3500,1969&width=630&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/12b4cc8e-77c7-466d-ab37-d645a64658ca.jpg?rect=0,0,3705,2084&width=465&fm=jpeg&q=60"
     },
     {
       "title": "Darts-WM:Die deutschen Fans sehnen sich nach einem Spitzenspieler",
       "teaser": "Martin Schindler scheidet als letzter Deutscher im Achtelfinale der Darts-WM aus. Er selbst ist enttäuscht – doch er hat sich nicht nur wegen seines historischen Neun-Darters in den Fokus gespielt.",
       "url": "https://www.sueddeutsche.de/sport/darts-schindler-deutscher-wm-li.3603309",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/28160a5c-25de-4478-9728-69fce8c35184.jpg?rect=144,353,3150,1772&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "Darts-WM:Martin Schindler scheitert am Angstgegner",
-      "url": "https://www.sueddeutsche.de/sport/darts-wm-schindler-gilding-li.3603103"
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/28160a5c-25de-4478-9728-69fce8c35184.jpg?rect=144,353,3150,1772&width=465&fm=jpeg&q=60"
     },
     {
       "title": "TSV 1860 München:Das Jahr des Befreiungskampfs der Löwen",
       "teaser": "Wie der TSV 1860 München sich von Hasan Ismaik lossagte und welche Konsequenzen der Investor ankündigt. Eine Rückschau auf ein historisches und hysterisches 2026.",
       "url": "https://www.sueddeutsche.de/sport/1860-muenchen-loewen-ismaik-streit-50-1-insolvenz-li.3599341",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/bed5c95d-267a-4fb0-9fcd-cf2e00645698.jpg?rect=0,417,4000,2250&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "Premier League:Liverpool macht aus einem 0:2 ein 5:2 – Leno überholt Hamann",
-      "teaser": "Nach einem Platzverweis glänzt unter anderem Florian Wirtz im Match gegen Aston Villa. Torhüter Bernd Leno rückt in der Rangliste der Deutschen mit den meisten Premier-League-Einsätzen auf Rang zwei vor.",
-      "url": "https://www.sueddeutsche.de/sport/premier-league-witz-liverpool-villa-ergebnisse-li.3603273",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/4f15c873-684c-4307-a783-77991b16e003.jpg?rect=321,196,2406,1353&width=465&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/bed5c95d-267a-4fb0-9fcd-cf2e00645698.jpg?rect=0,417,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
       "title": "Vierschanzentournee:Die Deutschen springen nur noch um die goldene Bockwurst",
@@ -90,27 +107,13 @@
     {
       "title": "MeinungSki alpin:Emma Aicher hat Probleme, die sich nicht mit Kantendruck beheben lassen",
       "url": "https://www.sueddeutsche.de/sport/emma-aicher-ausgeschieden-ski-krise-weltcup-li.3602877",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/9fd7a9f6-34f0-4b3c-8ec6-b6177760a664.jpg?rect=502,508,2393,1346&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "Ski alpin:Aicher scheidet erneut aus",
-      "url": "https://www.sueddeutsche.de/sport/ski-alpin-emma-aicher-gosau-slalom-ausfall-traenen-li.3602450"
-    },
-    {
-      "title": "Darts-WM:Das Favoritenbeben geht weiter",
-      "teaser": "Im Alexandra Palace purzeln die nominell besten Darter aus dem Turnierbaum wie die Nadeln vom Weihnachtsbaum. Nur vier Top-Ten-Spieler erreichten das Achtelfinale – allein Luke Littler zeigt kaum Schwächen.",
-      "url": "https://www.sueddeutsche.de/sport/darts-darts-wm-ally-pally-van-gerwen-aus-favoritensterben-li.3602908",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/4e327650-30b9-4f8f-86b3-4fe1af52a3cb.jpg?rect=0,0,4000,2250&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusDarts-WM:Der perfekte Wurf",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/sport/darts-wm-perfekter-wurf-anleitung-e585210/"
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/9fd7a9f6-34f0-4b3c-8ec6-b6177760a664.jpg?rect=502,508,2393,1346&width=465&fm=jpeg&q=60"
     },
     {
       "title": "Premier League:Klopps Erben",
       "teaser": "Rose, Farke, Jaissle, Hürzeler: Vier deutsche Trainer arbeiten mit Erfolg in der Premier League. Wie sie ihre Teams coachen, erinnert an ihren prominentesten Vorgänger – und prägt den englischen Fußball.",
       "url": "https://www.sueddeutsche.de/sport/premier-league-fussball-deutsche-trainer-klopp-farke-jaissle-huerzeler-rose-li.3602147",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/a15410b7-c0fb-491e-9f55-e5fd8cf117c4.jpg?rect=24,17,3513,1976&width=630&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/a15410b7-c0fb-491e-9f55-e5fd8cf117c4.jpg?rect=24,17,3513,1976&width=465&fm=jpeg&q=60"
     },
     {
       "title": "MeinungVierschanzentournee der Frauen:Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
@@ -118,52 +121,26 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/29/26075960-f55a-4078-ae27-b8dffb5f9dd8.jpg?rect=0,149,2855,1606&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "Vierschanzentournee der Frauen:Die nächsten Pionierinnen",
-      "teaser": "Selina Freitag und Agnes Reisch starten unterschiedlich erfolgreich in die erste Vierschanzentournee der Frauen. In die Rolle als Vorkämpferinnen für das Skispringen in Deutschland müssen sie noch hineinwachsen.",
-      "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-frauen-deutsche-freitag-reisch-li.3602254",
-      "image_url": "https://www.sueddeutsche.de/2026/12/28/1eaf9396-2fff-4431-a73e-30c61c280947.jpg?rect=0,80,3013,1695&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "Eishockey:Trauer um Otto Schneitberger",
-      "teaser": "Der gebürtige Oberbayer feierte mit dem EC Bad Tölz die erste Eishockey-Meisterschaft, bei der Düsseldorfer EG wurde er zur Klubikone. Nun ist der ehemalige Nationalspieler im Alter von 87 Jahren gestorben.",
-      "url": "https://www.sueddeutsche.de/sport/eishockey-otto-schneitberger-tot-deg-duesseldorfer-eg-ec-bad-toelz-li.3602882",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/24c73d92-ce6b-4d92-a665-e154ca27ab3b.jpg?rect=0,0,2731,1536&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "Handball in München:Hier könnte ein Bundesligist entstehen",
-      "teaser": "Die Münchner Panther, das Handball-Projekt der ehemaligen Nationalspieler Dominik Klein und Steffen Weinhold, führen ungeschlagen die Regionalliga an. Die nächsten Schritte in den Profisport sollen folgen.",
-      "url": "https://www.sueddeutsche.de/sport/handball-muenchen-panther-regionalliga-klein-weinhold-li.3600061",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/d655f4c2-050e-40e3-b248-5be91f49e932.jpg?rect=400,0,3350,1884&width=465&fm=jpeg&q=60"
+      "title": "Darts-WM:Der perfekte Wurf",
+      "teaser": "Was hilft beim Zielen? Wie wird man besser? Worauf sollte man achten? Eine analytische Annäherung an wichtige Fragen zur Darts-WM – samt zehn bierernster Gebote.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/sport/darts-wm-perfekter-wurf-anleitung-e585210/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/8772e213-8ac7-429c-ba5c-f080a74040d0.png?rect=1,0,2078,1169&width=630&fm=png&q=60"
     },
     {
       "title": "Weltmeistertrainer Luis de la Fuente:„Ich dachte: Wie gut wir das gemacht haben, verdammt!“",
       "teaser": "Der Welt- und Europameister Luis de la Fuente über das Jahr, in dem er Spanien zum WM-Titel führte, die Lehren aus achtzehnmonatiger Arbeitslosigkeit – und die Perspektiven von Jürgen Klopp als Bundestrainer.",
       "url": "https://www.sueddeutsche.de/sport/luis-de-la-fuente-spanische-nationalmannschaft-wm-wetmeister-interview-li.3592362",
-      "image_url": "https://www.sueddeutsche.de/2026/12/28/ae479ad7-2da7-4655-b3dd-e1b58be5fa19.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "Sport in Indien:Der gefährlichste Gegner: die Luft",
-      "teaser": "In Indiens Zukunftsplänen spielt der Sport eine große Rolle. Das Problem: In Städten wie Delhi macht die Luftverschmutzung schnelles Atmen zu einer giftigen Angelegenheit. Ein Besuch beim Fußballspiel im Smog.",
-      "url": "https://www.sueddeutsche.de/sport/indien-sport-smog-olympia-li.3590044",
-      "image_url": "https://www.sueddeutsche.de/2026/12/27/6dd26900-8432-4595-816e-885cb07de1a8.jpg?rect=0,472,3200,1800&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "BAP-Sänger Wolfgang Niedecken:„Ein Fußballverein bietet ein Heimatgefühl, das man überall dabeihat“",
-      "teaser": "Ist es ein Glück, Fußballfan zu sein? BAP-Frontmann Wolfgang Niedecken spricht über den verbindenden Charakter des Fußballs, die Parallelen zum Musikgeschäft – und erklärt, warum er mal stinksauer auf Florian Wirtz war.",
-      "url": "https://www.sueddeutsche.de/sport/niedecken-interview-bap-fussball-koeln-li.3590045",
-      "image_url": "https://www.sueddeutsche.de/2026/12/23/ad4050d3-cf46-41fc-abe1-6a7d486acea3.jpg?rect=135,238,3801,2138&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "Sportpolitik:Bunt kickt gut – jetzt auch in Syrien",
-      "teaser": "Zwei Jahre nach dem Sturz von Baschar al-Assad plagen Syrien große Sorgen. Engagierte Funktionäre und Helfer versuchen, ihr Land wieder aufzubauen – mithilfe des Fußballs und Inspiration aus Deutschland. Ein Besuch in Damaskus.",
-      "url": "https://www.sueddeutsche.de/sport/syrien-assad-fussball-wiederaufbau-li.3590043",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/fc55acef-f39a-4cb3-bbd0-7866dc4c65e2.jpg?rect=0,0,3993,2246&width=1000&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/ae479ad7-2da7-4655-b3dd-e1b58be5fa19.jpg?rect=0,209,4000,2250&width=1000&fm=jpeg&q=60"
     },
     {
       "title": "Sven Hannawald:„Burnout. Depressionen. Ich kannte das nur aus der Zeitung“",
       "teaser": "Vor 25 Jahren gewann Sven Hannawald als bisher letzter Deutscher die Vierschanzentournee. Ein Gespräch über Heimweh, den einstigen Hype ums Skispringen, sein Hungern für den Erfolg – und wie sein Weg ihn in die Klinik führte.",
       "url": "https://www.sueddeutsche.de/projekte/artikel/sport/sven-hannawald-interview-vierschanzentournee-bournout-essstoerungen-e946923/",
       "image_url": "https://www.sueddeutsche.de/2022/06/08/2b48c2e0-69fa-4636-a865-9f3aa4e08a40.jpeg?rect=347,127,1108,623&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "Vierschanzentournee der Frauen:Die nächsten Pionierinnen",
+      "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-frauen-deutsche-freitag-reisch-li.3602254"
     },
     {
       "title": "„Eddie the Eagle“ im Interview:„Eine Schande, dass mir die Flügel so früh gestutzt wurden“",
@@ -174,42 +151,42 @@
     {
       "title": "Skispringen:Vierschanzentournee 2026/27: Termine, TV-Übertragung und Zeitplan",
       "teaser": "Zum 75. Mal kämpfen die Skispringer um den goldenen Adler, und zum ersten Mal sind auch die Skispringerinnen an allen vier Orten dabei. Wann gesprungen wird und welcher Sender überträgt.",
-      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-2026-27-heute-live-tv-stream-li.3598447",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-heute-live-neujahrsspringen-vierschanzentournee-tv-stream-li.3598447",
       "image_url": "https://www.sueddeutsche.de/2026/12/18/c0325bd6-d0a7-451d-9ea3-c5f6708e0dcc.jpg?rect=0,105,2969,1670&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "BAP-Sänger Wolfgang Niedecken:„Ein Fußballverein bietet ein Heimatgefühl, das man überall dabeihat“",
+      "teaser": "Ist es ein Glück, Fußballfan zu sein? BAP-Frontmann Wolfgang Niedecken spricht über den verbindenden Charakter des Fußballs, die Parallelen zum Musikgeschäft – und erklärt, warum er mal stinksauer auf Florian Wirtz war.",
+      "url": "https://www.sueddeutsche.de/sport/niedecken-interview-bap-fussball-koeln-li.3590045",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/ad4050d3-cf46-41fc-abe1-6a7d486acea3.jpg?rect=135,238,3801,2138&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "Gianluigi Donnarumma bei Manchester City:Der nächste Fehler des 30-Millionen-Euro-Torwarts",
+      "teaser": "Gianluigi Donnarumma kommt in dieser Saison bereits auf sechs kapitale Fehler vor Gegentoren von Manchester City. Trainer Enzo Maresca denkt darüber nach, ihn aus dem Tor zu nehmen.",
+      "url": "https://www.sueddeutsche.de/sport/premier-league-gianluigi-donnarumma-manchester-city-fehler-li.3601514",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/be8e1fd6-cd88-4150-8dcc-e6f9c0ec999c.jpg?rect=0,193,3706,2085&width=465&fm=jpeg&q=60"
     },
     {
       "title": "MeinungBundestrainer und Nationalelf:Klopp erfüllt die Sehnsucht der Deutschen",
       "url": "https://www.sueddeutsche.de/sport/klopp-bundestrainer-nationalelf-kommentar-li.3599340",
-      "image_url": "https://www.sueddeutsche.de/2026/12/23/430e0e5f-03d6-434f-8058-d476e5d5b5b0.jpg?rect=0,349,3354,1887&width=630&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/430e0e5f-03d6-434f-8058-d476e5d5b5b0.jpg?rect=0,349,3354,1887&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "Bundesliga:Kick it like Elversberg",
-      "teaser": "Wo bei anderen Bundesligastadien der Spielertunnel ist, liegt bei der SV Elversberg eine Gummimatte. Und doch sind sie in nur fünf Jahren aus der vierten in die erste Liga gerauscht. Von einem Wunder, das wundersamerweise immer noch weitergeht.",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/politik/elversberg-bundesliga-fussball-hsv-e361255/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/16/ef6b3885-a4e7-455d-a6f7-41f735f06d35.jpg?rect=0,156,3000,1687&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "Trainer Diego Simeone:Seit 15 Jahren verkörpert er Atléticos raubeinige Seele",
-      "teaser": "An diesem Mittwoch feiert Diego Simeone bei den Madrilenen sein Dienstjubiläum. Er ist einer der vereinstreuesten Fußballtrainer Europas – doch wie lange hält die Beziehung mit Atlético noch?",
-      "url": "https://www.sueddeutsche.de/sport/simeone-15-jahre-atletico-madrid-trainer-li.3599804",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/64095edc-25d6-4071-b6ae-e8d20f417dd5.jpg?rect=0,319,3781,2127&width=465&fm=jpeg&q=60"
+      "title": "MeinungSkispringen und Darts:Gleichberechtigung auf dem Papier ist noch keine Gleichberechtigung in der Realität",
+      "url": "https://www.sueddeutsche.de/sport/kommentar-frauen-gleichberechtigung-beau-greaves-darts-wm-skispringen-li.3601870",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/4df0b509-2485-4848-8353-1270258e2d2a.jpg?rect=0,0,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
       "title": "Martin Schindler bei der Darts-WM:Ein Neun-Darter für die Ewigkeit",
       "teaser": "Als erstem deutschen Spieler gelingt Martin Schindler das perfekte Leg bei einer Darts-Weltmeisterschaft. Danach reagiert er euphorisch – und gibt einen Einblick in die Spielerseele der deutschen Werfer.",
       "url": "https://www.sueddeutsche.de/sport/darts-wm-martin-schindler-neun-darter-alexandra-palace-li.3601812",
-      "image_url": "https://www.sueddeutsche.de/2026/12/28/1fad234b-4704-4a05-86de-5c20495a9d74.jpg?rect=0,0,3679,2069&width=630&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/1fad234b-4704-4a05-86de-5c20495a9d74.jpg?rect=0,0,3679,2069&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "Thore Hammer-Hansen:Der Jockey-Champion, der mit der Queen über Pferde plauderte",
-      "teaser": "Thore Hammer-Hansen hat zum dritten Mal das deutsche Jockey-Championat gewonnen. Sein Karriereweg führte aus dem Kinderwagen gerade nach oben – mit einem prägenden Kapitel in England.",
-      "url": "https://www.sueddeutsche.de/sport/pferdesport-galopp-jockey-hammer-hansen-deutsches-derby-siege-li.3592099",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/43841ed5-2b4e-4073-8511-f236902f76ae.jpg?rect=730,410,1571,884&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungSix Kings Slam:Das sinn- und seelenloseste Tennisturnier der Welt",
-      "url": "https://www.sueddeutsche.de/sport/six-kings-slam-tennis-saudi-arabien-alexander-zverev-kommentar-li.3601537",
-      "image_url": "https://www.sueddeutsche.de/2026/12/27/edf87ee1-a15b-43e4-ac6b-750288c0744f.jpg?rect=0,0,4000,2250&width=465&fm=jpeg&q=60"
+      "title": "Ski-Alpin-Saison 2026/27:Von Slalom bis Abfahrt: der Weltcup-Kalender zu allen Rennen",
+      "teaser": "Mehr als 40 Rennen, rund 20 Weltcup-Stationen und eine WM: Die neue Ski-Alpin-Saison startet Ende Oktober in Sölden. Wir geben einen Überblick, wann wo welcher Wettbewerb stattfindet.",
+      "url": "https://www.sueddeutsche.de/sport/ski-alpin-kalender-saison-2026-27-rennen-weltcup-ueberblick-li.3557187",
+      "image_url": "https://www.sueddeutsche.de/2026/03/25/941a4a4c-1a2e-4e23-8b0b-df7088f4f308.jpg?rect=0,38,3470,1952&width=465&fm=jpeg&q=60"
     },
     {
       "title": "Skifahren:„Das Kreuzband reißt oft beim Abschwingen vor der Hütte“",
@@ -224,36 +201,72 @@
       "image_url": "https://www.sueddeutsche.de/2024/12/27/95df91da-63cb-4e89-bd49-4124f03c3e5d.jpeg?rect=0,159,3000,1687&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "American Football:Bengals sichern sich Playoff-Ticket nach Silvester-Thriller",
-      "url": "https://www.sueddeutsche.de/sport/american-football-bengals-sichern-sich-playoff-ticket-nach-silvester-thriller-dpa.urn-newsml-dpa-com-20090101-270101-930-226060"
+      "title": "2. Fußball-Bundesliga:Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou",
+      "url": "https://www.sueddeutsche.de/sport/2-fussball-bundesliga-karlsruher-sc-testet-ex-hoffenheimer-ihlas-bebou-dpa.urn-newsml-dpa-com-20090101-270101-930-228531"
     },
     {
-      "title": "Fußball:Bayern, BVB, Manchester: Das wird im Transferwinter spannend",
-      "url": "https://www.sueddeutsche.de/sport/fussball-bayern-bvb-manchester-das-wird-im-transferwinter-spannend-dpa.urn-newsml-dpa-com-20090101-270101-930-226052"
+      "title": "Früher Bundesliga-Spieler:Arp kritisiert Umgang mit Fußballprofis und warnt vor Folgen",
+      "url": "https://www.sueddeutsche.de/sport/frueher-bundesliga-spieler-arp-kritisiert-umgang-mit-fussballprofis-und-warnt-vor-folgen-dpa.urn-newsml-dpa-com-20090101-270101-930-228548"
     },
     {
-      "title": "Basketball:NBA-Superstar Wembanyama stoppt Schröders Hornets",
-      "url": "https://www.sueddeutsche.de/sport/basketball-nba-superstar-wembanyama-stoppt-schroeders-hornets-dpa.urn-newsml-dpa-com-20090101-270101-930-225782"
+      "title": "SZ PlusSchach-Historie:„Kasparow war unglaublich“",
+      "url": "https://www.sueddeutsche.de/sport/schach-legenden-buch-kasparow-carlsen-sindarov-li.3590042"
     },
     {
-      "title": "NBA:Berichte: Vertrag für Verkauf der LA Lakers abgeschlossen",
-      "url": "https://www.sueddeutsche.de/sport/nba-berichte-vertrag-fuer-verkauf-der-la-lakers-abgeschlossen-dpa.urn-newsml-dpa-com-20090101-261231-930-224862"
+      "title": "Victoria Carl bei der Tour de Ski:Sie versucht, dem Doping-Schatten zu entkommen",
+      "url": "https://www.sueddeutsche.de/sport/victoria-carl-skilanglauf-tour-de-ski-li.3603617"
     },
     {
-      "title": "Fußball:Supertalent JJ Gabriel wechselt von England nach Spanien",
-      "url": "https://www.sueddeutsche.de/sport/fussball-supertalent-jj-gabriel-wechselt-von-england-nach-spanien-dpa.urn-newsml-dpa-com-20090101-261231-930-224576"
+      "title": "Anna-Fay Scharfenberg:Sie schenkt den deutschen Skispringern neue Hoffnung",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401"
     },
     {
-      "title": "Skispringen:Vierschanzentournee 2026/27: Termine, TV-Übertragung und Zeitplan",
-      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-2026-27-heute-live-tv-stream-li.3598447"
+      "title": "Soziales Eishockey-Projekt:Eine deutsch-kanadische Luftbrücke für Helme, Schläger und Trikots",
+      "url": "https://www.sueddeutsche.de/sport/eishockey-kanada-idigene-jugendliche-projekt-li.3590456"
     },
     {
-      "title": "Vierschanzentournee:Skispringer auch in Garmisch-Quali deutlich abgehängt",
-      "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-skispringer-auch-in-garmisch-quali-deutlich-abgehaengt-dpa.urn-newsml-dpa-com-20090101-261231-930-224483"
+      "title": "Neuer Impuls:Tennisstar Sabalenka heuert Federers Ex-Trainer an",
+      "url": "https://www.sueddeutsche.de/sport/neuer-impuls-tennisstar-sabalenka-heuert-federers-ex-trainer-an-dpa.urn-newsml-dpa-com-20090101-270101-930-228156"
     },
     {
-      "title": "Wegen körperlicher Belastungen:Biathletin Grotian gibt vorzeitiges Saison-Aus bekannt",
-      "url": "https://www.sueddeutsche.de/sport/wegen-koerperlicher-belastungen-biathletin-grotian-gibt-vorzeitiges-saison-aus-bekannt-dpa.urn-newsml-dpa-com-20090101-261231-930-224340"
+      "title": "Nationalspielerin:Wie Basketball-Star Fiebich ihre Planänderung begründet",
+      "url": "https://www.sueddeutsche.de/sport/nationalspielerin-wie-basketball-star-fiebich-ihre-planaenderung-begruendet-dpa.urn-newsml-dpa-com-20090101-270101-930-227501"
+    },
+    {
+      "title": "Schach-Historie:„Kasparow war unglaublich“",
+      "teaser": "Der Großmeister Artur Jussupow hat ein Buch über 64 legendäre Schachspieler geschrieben. Im Gespräch erklärt er die Stärken des neuen Weltmeisters Sindarov – und seine Bewunderung für den größten Spieler der Geschichte.",
+      "url": "https://www.sueddeutsche.de/sport/schach-legenden-buch-kasparow-carlsen-sindarov-li.3590042",
+      "image_url": "https://www.sueddeutsche.de/2026/12/17/ae9e8c28-6a1c-40b7-b131-a124f6715bda.jpg?rect=837,410,2527,1895&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Soziales Eishockey-Projekt:Eine deutsch-kanadische Luftbrücke für Helme, Schläger und Trikots",
+      "teaser": "In Kanada ist Eishockey Volkssport, doch die teure Ausrüstung können sich dort viele nicht leisten. Hilfe kommt unter anderem von deutschen Eishockeyteams: Sie spenden ihr Equipment an indigene Jugendliche.",
+      "url": "https://www.sueddeutsche.de/sport/eishockey-kanada-idigene-jugendliche-projekt-li.3590456",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/9c4db857-f839-47ca-a178-3b09845b3b83.jpg?rect=0,0,800,600&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Skispringen in Garmisch-Partenkirchen:Anna-Fay Scharfenberg springt sensationell aufs Podest",
+      "teaser": "Die 20-jährige Deutsche landet beim Silvesterspringen der Vierschanzentournee in Garmisch-Partenkirchen völlig überraschend auf dem dritten Platz.",
+      "url": "https://www.sueddeutsche.de/sport/wintersport-skispringen-frauen-garmisch-partenkirchen-scharfenberg-li.3603375",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/80c0753d-ef1b-4f1a-927d-c6511e80535a.jpg?rect=219,0,3561,2671&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Premier League:Liverpool macht aus einem 0:2 ein 5:2 – Leno überholt Hamann",
+      "teaser": "Nach einem Platzverweis glänzt unter anderem Florian Wirtz im Match gegen Aston Villa. Torhüter Bernd Leno rückt in der Rangliste der Deutschen mit den meisten Premier-League-Einsätzen auf Rang zwei vor.",
+      "url": "https://www.sueddeutsche.de/sport/premier-league-witz-liverpool-villa-ergebnisse-li.3603273",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/4f15c873-684c-4307-a783-77991b16e003.jpg?rect=183,0,2933,2200&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Darts-WM:Martin Schindler scheitert am Angstgegner",
+      "teaser": "Der Brandenburger unterliegt bei der Darts-WM in einem Krimi 3:4 gegen den Briten Andrew Gilding und verpasst das Viertelfinale.",
+      "url": "https://www.sueddeutsche.de/sport/darts-wm-schindler-gilding-li.3603103",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/1dc6507c-c3ac-4321-a0b9-8fc168c9e237.jpg?rect=184,0,3632,2724&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Darts-WM:Das Favoritenbeben geht weiter",
+      "teaser": "Im Alexandra Palace purzeln die nominell besten Darter aus dem Turnierbaum wie die Nadeln vom Weihnachtsbaum. Nur vier Top-Ten-Spieler erreichten das Achtelfinale – allein Luke Littler zeigt kaum Schwächen.",
+      "url": "https://www.sueddeutsche.de/sport/darts-darts-wm-ally-pally-van-gerwen-aus-favoritensterben-li.3602908",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/4e327650-30b9-4f8f-86b3-4fe1af52a3cb.jpg?rect=89,0,3488,2616&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Darts-WM 2027:Neun Deutsche und zwei Lukes: der Spielplan zur Weltmeisterschaft",
@@ -262,10 +275,28 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/10/787436a8-e0ae-40eb-8b28-7b2a68612285.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
     },
     {
-      "title": "Ski-Alpin-Saison 2026/27:Von Slalom bis Abfahrt: der Weltcup-Kalender zu allen Rennen",
-      "teaser": "Mehr als 40 Rennen, rund 20 Weltcup-Stationen und eine WM: Die neue Ski-Alpin-Saison startet Ende Oktober in Sölden. Wir geben einen Überblick, wann wo welcher Wettbewerb stattfindet.",
-      "url": "https://www.sueddeutsche.de/sport/ski-alpin-kalender-saison-2026-27-rennen-weltcup-ueberblick-li.3557187",
-      "image_url": "https://www.sueddeutsche.de/2026/03/25/941a4a4c-1a2e-4e23-8b0b-df7088f4f308.jpg?rect=322,66,2804,2103&width=240&fm=jpeg&q=60"
+      "title": "Eishockey:Trauer um Otto Schneitberger",
+      "teaser": "Der gebürtige Oberbayer feierte mit dem EC Bad Tölz die erste Eishockey-Meisterschaft, bei der Düsseldorfer EG wurde er zur Klubikone. Nun ist der ehemalige Nationalspieler im Alter von 87 Jahren gestorben.",
+      "url": "https://www.sueddeutsche.de/sport/eishockey-otto-schneitberger-tot-deg-duesseldorfer-eg-ec-bad-toelz-li.3602882",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/24c73d92-ce6b-4d92-a665-e154ca27ab3b.jpg?rect=0,0,2644,1983&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Handball in München:Hier könnte ein Bundesligist entstehen",
+      "teaser": "Die Münchner Panther, das Handball-Projekt der ehemaligen Nationalspieler Dominik Klein und Steffen Weinhold, führen ungeschlagen die Regionalliga an. Die nächsten Schritte in den Profisport sollen folgen.",
+      "url": "https://www.sueddeutsche.de/sport/handball-muenchen-panther-regionalliga-klein-weinhold-li.3600061",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/d655f4c2-050e-40e3-b248-5be91f49e932.jpg?rect=520,3,3032,2274&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Ski alpin:Aicher scheidet erneut aus",
+      "teaser": "Deutschlands beste Skirennfahrerin und Sportlerin des Jahres erreicht beim Slalomweltcup in Gosau nicht das Ziel – zum vierten Mal in den vergangenen fünf Rennen. Ihr kommen die Tränen.",
+      "url": "https://www.sueddeutsche.de/sport/ski-alpin-emma-aicher-gosau-slalom-ausfall-traenen-li.3602450",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/9fd7a9f6-34f0-4b3c-8ec6-b6177760a664.jpg?rect=1179,623,1097,823&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Thore Hammer-Hansen:Der Jockey-Champion, der mit der Queen über Pferde plauderte",
+      "teaser": "Thore Hammer-Hansen hat zum dritten Mal das deutsche Jockey-Championat gewonnen. Sein Karriereweg führte aus dem Kinderwagen gerade nach oben – mit einem prägenden Kapitel in England.",
+      "url": "https://www.sueddeutsche.de/sport/pferdesport-galopp-jockey-hammer-hansen-deutsches-derby-siege-li.3592099",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/43841ed5-2b4e-4073-8511-f236902f76ae.jpg?rect=685,455,1717,1288&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Vierschanzentournee:Die Ersten ihrer Art",
@@ -278,12 +309,6 @@
       "teaser": "Die DSV-Skispringer stecken vor Beginn der Vierschanzentournee in einer Formkrise. Das hat mit dem Material zu tun, mit der Nachwuchsförderung im Verband - und mit einem „Teufelskreis“.",
       "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-oberstdorf-deutschland-krise-adler-li.3601702",
       "image_url": "https://www.sueddeutsche.de/2026/12/27/368986de-b73a-45ba-8019-210927037c41.jpg?rect=359,0,3557,2668&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungSkispringen und Darts:Gleichberechtigung auf dem Papier ist noch keine Gleichberechtigung in der Realität",
-      "teaser": "Die Vierschanzentournee der Skispringerinnen und der Erfolg von Beau Greaves bei der Darts-WM erinnern daran, dass Parität ein langer Prozess ist.",
-      "url": "https://www.sueddeutsche.de/sport/kommentar-frauen-gleichberechtigung-beau-greaves-darts-wm-skispringen-li.3601870",
-      "image_url": "https://www.sueddeutsche.de/2026/12/28/4df0b509-2485-4848-8353-1270258e2d2a.jpg?rect=445,0,3555,2666&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Vierschanzentournee:Format, Preisgeld, Favoriten: So startet die erste Tournee der Frauen",
@@ -304,10 +329,16 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/27/46707e09-8c3c-4cc1-a135-2ef7954467d7.jpg?rect=133,0,1969,1477&width=240&fm=jpeg&q=60"
     },
     {
-      "title": "Gianluigi Donnarumma bei Manchester City:Der nächste Fehler des 30-Millionen-Euro-Torwarts",
-      "teaser": "Gianluigi Donnarumma kommt in dieser Saison bereits auf sechs kapitale Fehler vor Gegentoren von Manchester City. Trainer Enzo Maresca denkt darüber nach, ihn aus dem Tor zu nehmen.",
-      "url": "https://www.sueddeutsche.de/sport/premier-league-gianluigi-donnarumma-manchester-city-fehler-li.3601514",
-      "image_url": "https://www.sueddeutsche.de/2026/12/27/be8e1fd6-cd88-4150-8dcc-e6f9c0ec999c.jpg?rect=206,0,3293,2470&width=240&fm=jpeg&q=60"
+      "title": "Sport in Indien:Der gefährlichste Gegner: die Luft",
+      "teaser": "In Indiens Zukunftsplänen spielt der Sport eine große Rolle. Das Problem: In Städten wie Delhi macht die Luftverschmutzung schnelles Atmen zu einer giftigen Angelegenheit. Ein Besuch beim Fußballspiel im Smog.",
+      "url": "https://www.sueddeutsche.de/sport/indien-sport-smog-olympia-li.3590044",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/6dd26900-8432-4595-816e-885cb07de1a8.jpg?rect=85,0,3029,2272&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "MeinungSix Kings Slam:Das sinn- und seelenloseste Tennisturnier der Welt",
+      "teaser": "Das Preisgeld ist obszön. Der Modus ein Witz. Die politische Lage eine Katastrophe. Und doch findet der Six Kings Slam in Riad statt. Man kann das erstaunlich finden. Oder verstörend.",
+      "url": "https://www.sueddeutsche.de/sport/six-kings-slam-tennis-saudi-arabien-alexander-zverev-kommentar-li.3601537",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/edf87ee1-a15b-43e4-ac6b-750288c0744f.jpg?rect=0,0,3555,2666&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Zum Tod von Harro Remmert:Der Galopptrainer im Rollstuhl",
@@ -340,6 +371,12 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/23/09c66fb8-e514-4f05-8a2f-d0568c83b0e9.jpg?rect=206,0,3364,2523&width=240&fm=jpeg&q=60"
     },
     {
+      "title": "Sportpolitik:Bunt kickt gut – jetzt auch in Syrien",
+      "teaser": "Zwei Jahre nach dem Sturz von Baschar al-Assad plagen Syrien große Sorgen. Engagierte Funktionäre und Helfer versuchen, ihr Land wieder aufzubauen – mithilfe des Fußballs und Inspiration aus Deutschland. Ein Besuch in Damaskus.",
+      "url": "https://www.sueddeutsche.de/sport/syrien-assad-fussball-wiederaufbau-li.3590043",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/fc55acef-f39a-4cb3-bbd0-7866dc4c65e2.jpg?rect=29,0,2995,2246&width=240&fm=jpeg&q=60"
+    },
+    {
       "title": "Basketballerin Gülich in Australien:Lebenslektion bei den Krokodilen",
       "teaser": "Was zählt in einem Athletenleben, wenn gar nichts mehr geht? Marie Gülich, Kapitänin der deutschen Basketballfrauen, hat in diesem Jahr geweint, gelitten und gelernt, worauf es wirklich ankommt.",
       "url": "https://www.sueddeutsche.de/sport/guelich-basketball-australien-verletzung-li.3599433",
@@ -362,6 +399,12 @@
       "teaser": "Der deutsche Profi zieht an Portugals Atlantikküste einen anderen Surfer aus dem tosenden Wasser. Dieser war in der Brandung in Not geraten.",
       "url": "https://www.sueddeutsche.de/sport/steudtner-surfer-rettung-nazare-li.3600597",
       "image_url": "https://www.sueddeutsche.de/2026/12/23/839baa26-9b63-4e12-ab20-274df2994b80.jpg?rect=115,131,3312,2484&width=240&fm=jpeg&q=60"
+    },
+    {
+      "title": "Trainer Diego Simeone:Seit 15 Jahren verkörpert er Atléticos raubeinige Seele",
+      "teaser": "An diesem Mittwoch feiert Diego Simeone bei den Madrilenen sein Dienstjubiläum. Er ist einer der vereinstreuesten Fußballtrainer Europas – doch wie lange hält die Beziehung mit Atlético noch?",
+      "url": "https://www.sueddeutsche.de/sport/simeone-15-jahre-atletico-madrid-trainer-li.3599804",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/64095edc-25d6-4071-b6ae-e8d20f417dd5.jpg?rect=116,0,3397,2548&width=240&fm=jpeg&q=60"
     },
     {
       "title": "MeinungMorddrohungen gegen Dartsprofis:Es ist wichtig, die Werte dieses Sports gegen Hass im Netz zu verteidigen",
@@ -488,72 +531,6 @@
       "teaser": "Die deutschen Handballerinnen erwischen im Endspiel der Handball-EM einen katastrophalen Start. Frankreich wird mit 28:18 souverän Europameister.",
       "url": "https://www.sueddeutsche.de/sport/handball-em-2026-frauen-finale-deutschland-frankreich-li.3599256",
       "image_url": "https://www.sueddeutsche.de/2026/12/20/258798e7-74f0-408e-a801-cf503a96e8b0.jpg?rect=269,5,3017,2263&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Emma Aicher:Ihr ist die Wurschtigkeit abhandengekommen",
-      "teaser": "Emma Aicher schafft es gerade nicht, ihre Stärken der vergangenen Saison zu zeigen. In St. Moritz fällt sie nach einem Fahrfehler aus. Es gibt aber auch positive Erkenntnisse.",
-      "url": "https://www.sueddeutsche.de/sport/ski-alpin-st-moritz-emma-aicher-sportlerin-des-jahres-li.3597721",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/8c91711c-2293-481d-aa91-410da0c2961e.jpg?rect=149,124,2317,1738&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungTabellenführer der Fußball-Bundesliga:Im Circus Maximus Leverkusen kämpft jetzt die nächste Generation Gladiatoren",
-      "teaser": "Drei Jahre nach dem Gewinn der deutschen Meisterschaft haben die Kaderplaner erneut das fußballerisch sehenswerteste Team der Bundesliga zusammengestellt.",
-      "url": "https://www.sueddeutsche.de/sport/leverkusen-tabellenfuehrer-kommentar-bayer-li.3599063",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/7a0e5eec-fd92-43fc-9d86-e71b46971c38.jpg?rect=408,39,3276,2457&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Skispringen:Russlands Rückkehr an die Schanzen",
-      "teaser": "Zum ersten Mal seit fast fünf Jahren dürfen russische Skispringer wieder im Weltcup starten – in Engelberg unter neutraler Flagge. Eine Rückkehr mit Misstönen.",
-      "url": "https://www.sueddeutsche.de/sport/skispringen-russland-sanktionen-rueckkehr-ioc-li.3598746",
-      "image_url": "https://www.sueddeutsche.de/2026/12/19/dcf6db30-049a-4d5f-80d9-e33ce67f77b5.jpg?rect=500,0,3000,2250&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Abschied von Jeffrey Gouweleeuw:25 000 Minuten für den FC Augsburg",
-      "teaser": "Als er vor knapp elf Jahren kam, konnte kaum einer seinen Namen aussprechen. Jetzt verabschiedet sich Jeffrey Gouweleeuw als Augsburger Rekordspieler – und verspricht, dem Verein erhalten zu bleiben.",
-      "url": "https://www.sueddeutsche.de/sport/fc-augsburg-fca-gouweleeuw-abschied-platz-sechs-europa-li.3599068",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/84704ccb-76d1-4f52-b879-b59c621a7ced.jpg?rect=411,93,3319,2489&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "RB Leipzig:Ein Sieg für den Betriebsfrieden",
-      "teaser": "Nach den Diskussionen um die Zukunft von Trainer Demichelis ist der Leipziger Sieg gegen Dortmund umso wichtiger. Der BVB gibt die Tabellenführung ab – und ärgert sich über den Videoschiedsrichter.",
-      "url": "https://www.sueddeutsche.de/sport/bvb-leipzig-bundesliga-rot-anton-var-nkunku-li.3599089",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/4e8b02ce-12e5-40ed-9995-371dc31508c6.jpg?rect=164,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "MeinungEU-Sanktionen gegen Russland:Der Sport hat sich den Eingriff in seine heilige Autonomie selbst zuzuschreiben",
-      "teaser": "Der organisierte Sportbetrieb hat sich im Fall von Russland nicht an seine eigenen Grundsätze gehalten. Dann ist er aber auch selbst schuld, wenn die EU nun massive Sanktionen beschließt.",
-      "url": "https://www.sueddeutsche.de/sport/russland-ioc-eu-autonomie-des-sports-kommentar-li.3598956",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/22274f4b-8bfa-4bbd-9528-fdf1e6a739bf.jpg?rect=357,0,1747,1310&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Phillip Tietz:Der unerwartete Topstürmer",
-      "teaser": "Der Mainzer Phillip Tietz trifft so oft wie nie zuvor. Außerdem scheint er ein hochanständiger Typ zu sein – und will unbedingt für Deutschland spielen. Ist das also einer für Jürgen Klopp?",
-      "url": "https://www.sueddeutsche.de/sport/tietz-mainz-05-nationalmannschaft-sportstudio-li.3599088",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/9d01f645-74fc-4a23-9d00-38dad0ff50e3.jpg?rect=331,0,3339,2504&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Florian Wirtz in Liverpool:With a little help from Jürgen Klopp",
-      "teaser": "Nach einer schwierigen ersten Saison nähert sich Florian Wirtz beim FC Liverpool seiner Topform. Er öffnet sich sogar den Fans – das hat auch mit dem Bundestrainer zu tun.",
-      "url": "https://www.sueddeutsche.de/sport/premier-league-liverpool-wirtz-sieg-tottenham-li.3599112",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/a54d886d-af2b-4e81-89e9-e0f8690b4dca.jpg?rect=364,48,3317,2488&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "NHL-Eishockey in Düsseldorf:Die offensive Eroberung eines Wachstumsmarkts",
-      "teaser": "Die Eishockey-Profiliga NHL ist auf PR-Tour in Deutschland. Die Zuschauer in Düsseldorf freut’s, Zugpferd Tim Stützle präsentiert den Teamkollegen aus Ottawa seine Heimat. Eins der beiden Spiele geht aber schief.",
-      "url": "https://www.sueddeutsche.de/sport/nhl-stuetzle-eishockey-duesseldorf-li.3598298",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/f6668a2e-fc55-42e2-bb38-d1c1b96db2cd.jpg?rect=443,0,3557,2668&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Geschichten aus dem Fußball:Klopp guckt Elversberg, Magdeburgs Fans protestieren gegen Siegmund",
-      "teaser": "Der Bundestrainer sieht einen erneut starken Francis Onyeka, Magdeburgs Fans haben eine Botschaft an den neuen Ministerpräsidenten. Und Italien feiert Nick Woltemade.",
-      "url": "https://www.sueddeutsche.de/sport/magdeburg-fans-klopp-elversberg-woltemade-li.3599085",
-      "image_url": "https://www.sueddeutsche.de/2026/12/20/b6b0cb5f-f800-4278-9c8e-d196673471f1.jpg?rect=195,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Leipzigs 2:0 gegen Dortmund:Und siehe da: ein Meisterschaftskampf wie lange nicht",
-      "teaser": "Zwei Tore von Leipzigs Christopher Nkunku stürzen Borussia Dortmund zum Jahresende noch von der Tabellenspitze – der BVB hadert mit dem Schiedsrichter, der gleich zwei Borussen vom Platz stellt.",
-      "url": "https://www.sueddeutsche.de/sport/bundesliga-leipzig-dortmund-li.3598957",
-      "image_url": "https://www.sueddeutsche.de/2026/12/19/e1a0c17e-1f7d-4e04-be36-2f4a02617194.jpg?rect=248,131,3330,2498&width=240&fm=jpeg&q=60"
     }
   ]
 }

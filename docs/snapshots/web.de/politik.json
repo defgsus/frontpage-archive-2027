@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:58+00:00",
+  "timestamp": "2027-01-01T16:11:02+00:00",
   "url": "https://web.de/magazine/politik/",
   "response": {
     "status": 200
@@ -38,22 +38,22 @@
   ],
   "articles": [
     {
-      "title": "Merz wendet sich an Bürger: \"Ich kenne Ihre Erwartungen\"",
-      "url": "https://web.de/magazine/politik/inland/merz-wendet-buerger-kenne-erwartungen-43100706",
-      "topic": "In seiner Neujahrsansprache",
-      "image_url": "https://i0.web.de/image/708/43100708,pd=3,f=responsive169-w950/neujahrsansprache-bundeskanzler-merz.jpg"
+      "title": "2027 wird wegweisendes Wahljahr für Europa",
+      "url": "https://web.de/magazine/politik/frankreich-italien-polen-2027-wegweisendes-wahljahr-europa-43104704",
+      "topic": "Frankreich, Italien und Polen",
+      "image_url": "https://i0.web.de/image/722/43104722,pd=1,f=responsive169-w950.jpg"
     },
     {
-      "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
-      "url": "https://web.de/magazine/politik/inland/tankrabatt-miersch-bezieht-stellung-43101768",
-      "topic": "Steigende Spritpreise",
-      "image_url": "https://i0.web.de/image/850/43101850,pd=2,f=responsive169-w450.jpg"
+      "title": "Wer ab 2009 geboren wurde, darf in Großbritannien nie wieder Tabak kaufen",
+      "url": "https://web.de/magazine/politik/2009-geboren-grossbritannien-tabak-kaufen-43105292",
+      "topic": "\"Historischer Meilenstein\"",
+      "image_url": "https://i0.web.de/image/304/43105304,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Warum Kriege heute deutlich länger dauern als früher",
-      "url": "https://web.de/magazine/politik/kriege-deutlich-laenger-dauern-frueher-43083174",
-      "topic": "Interview Friedensforschung analysiert",
-      "image_url": "https://i0.web.de/image/248/43083248,pd=1,f=responsive169-w450/krieg-symbolbild.jpg"
+      "title": "Mehrfach die gleiche Nachricht mit Merz-Kritik: Partei geht von Angriff aus",
+      "url": "https://web.de/magazine/politik/inland/mehrfach-gleiche-nachricht-merz-kritik-partei-angriff-43105164",
+      "topic": "Internes CDU-Portal offline",
+      "image_url": "https://i0.web.de/image/166/43105166,pd=1,f=responsive169-w450/parteizentrale-cdu.jpg"
     },
     {
       "title": "Ein Jahr neuer Wehrdienst: Die Bilanz nährt einige Zweifel",
@@ -65,13 +65,19 @@
       "title": "Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil",
       "url": "https://web.de/magazine/politik/inland/krankenkassen-zusatzbeitraege-insgesamt-stabil-43103702",
       "topic": "Inland",
-      "image_url": "https://i0.web.de/image/704/43103704,pd=1,f=responsive169-w450/krankenversicherungskarten.jpg"
+      "image_url": "https://i0.web.de/image/976/43104976,pd=1,f=responsive169-w450/krankenversicherungskarten.jpg"
     },
     {
       "title": "Großspenden an Parteien gehen stark zurück",
       "url": "https://web.de/magazine/politik/inland/grossspenden-parteien-stark-zurueck-43102552",
       "topic": "Inland",
       "image_url": "https://i0.web.de/image/554/43102554,pd=1,f=responsive169-w450/parteispenden.jpg"
+    },
+    {
+      "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
+      "url": "https://web.de/magazine/politik/inland/tankrabatt-miersch-bezieht-stellung-43101768",
+      "topic": "Steigende Spritpreise",
+      "image_url": "https://i0.web.de/image/850/43101850,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "In sie setzt die SPD riesige Hoffnung – doch ihr Erfolgsrezept birgt ein Dilemma",
@@ -86,16 +92,16 @@
       "image_url": "https://i0.web.de/image/436/43101436,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "SPD-Politiker attackiert Ministerin: \"Frau Reiche schützt die Ticket-Mafia\"",
-      "url": "https://web.de/magazine/politik/videos/inland/spd-politiker-attackiert-ministerin-reiche-schuetzt-ticket-mafia-43101538",
-      "topic": "Video Gesetz gegen Ticket-Wucher",
-      "image_url": "https://i0.web.de/image/540/43101540,pd=2,f=responsive169-w450.jpg"
+      "title": "Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/trotz-waffenruhe-kiew-meldet-getoetete-zivilisten-43104388",
+      "topic": "Mehrere Verletzte",
+      "image_url": "https://i0.web.de/image/956/43104956,pd=1,f=responsive169-w450/ukraine-krieg-orichiw.jpg"
     },
     {
-      "title": "Selenskyj: Ukraine bekommt im Februar erste Gripen-Kampfjets",
-      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-ukraine-bekommt-februar-gripen-kampfjets-43104388",
-      "topic": "Krieg in der Ukraine",
-      "image_url": "https://i0.web.de/image/390/43104390,pd=1,f=responsive169-w450/ukraine-krieg-orichiw.jpg"
+      "title": "Russland und Ukraine tauschen 700 Kriegsgefangene",
+      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/russland-ukraine-tauschen-700-kriegsgefangene-43104740",
+      "topic": "Video Neujahrs-Waffenruhe",
+      "image_url": "https://i0.web.de/image/742/43104742,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Selenskyj ruft Ukrainer in Neujahrsansprache zum weiteren Widerstand auf",
@@ -122,10 +128,16 @@
       "image_url": "https://i0.web.de/image/534/43101534,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Nach Telefonat mit Putin: Trump teilt Vermutung zum Ukraine-Krieg",
-      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/telefonat-putin-trump-teilt-vermutung-ukraine-krieg-43100846",
-      "topic": "Mehr als ein Gefühl?",
-      "image_url": "https://i0.web.de/image/852/43100852,pd=3,f=responsive169-w450.jpg"
+      "title": "Trump hält sich zu Kuba \"alle Optionen offen\"",
+      "url": "https://web.de/magazine/politik/us-politik/trump-haelt-kuba-optionen-offen-43105006",
+      "topic": "Wie weit würde er gehen?",
+      "image_url": "https://i0.web.de/image/008/43105008,pd=1,f=responsive169-w450/silvesterfeier-us-praesident-trump.jpg"
+    },
+    {
+      "title": "Plan für Todesstrafen scheitert vor Gericht",
+      "url": "https://web.de/magazine/politik/us-politik/kalifornien-plan-todesstrafen-scheitert-gericht-43104844",
+      "topic": "Vorhaben gestoppt",
+      "image_url": "https://i0.web.de/image/846/43104846,pd=2,f=responsive169-w450/gouverneur-kalifornien-gavin-newsom.jpg"
     },
     {
       "title": "Ex-Trump-Berater: \"Meine Frau hasst den Kerl\"",
@@ -152,16 +164,10 @@
       "image_url": "https://i0.web.de/image/300/43102300,pd=1,f=responsive169-w450/regierung-israel.jpg"
     },
     {
-      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
-      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
-      "topic": "Analyse \"Hinterhof Lateinamerika\"",
-      "image_url": "https://i0.web.de/image/372/43085372,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Türkei: Russisches Flugabwehrsystem außer Landes gebracht",
-      "url": "https://web.de/magazine/politik/us-politik/tuerkei-russisches-flugabwehrsystem-landes-43099840",
-      "topic": "US-Politik",
-      "image_url": "https://i0.web.de/image/842/43099842,pd=1,f=responsive169-w450/tuerkischer-praesident-recep-tayyip-erdogan.jpg"
+      "title": "SPD-Politiker attackiert Ministerin: \"Frau Reiche schützt die Ticket-Mafia\"",
+      "url": "https://web.de/magazine/politik/videos/inland/spd-politiker-attackiert-ministerin-reiche-schuetzt-ticket-mafia-43101538",
+      "topic": "Video Gesetz gegen Ticket-Wucher",
+      "image_url": "https://i0.web.de/image/540/43101540,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Kim Jong Un sichert Putin \"jede mögliche Unterstützung\" zu",
@@ -192,12 +198,6 @@
       "url": "https://web.de/magazine/politik/videos/inland/verbraucherschuetzer-kritisieren-hoehere-zuzahlungen-medikamente-43097974",
       "topic": "Video Sparpaket im Gesundheitswesen",
       "image_url": "https://i0.web.de/image/976/43097976,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Selenskyj rechnet vor Waffenruhe mit Großangriff",
-      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/selenskyj-rechnet-waffenruhe-grossangriff-43097796",
-      "topic": "Video \"Passt auf euch auf!\"",
-      "image_url": "https://i0.web.de/image/798/43097798,pd=3,f=responsive169-w450.jpg"
     }
   ]
 }

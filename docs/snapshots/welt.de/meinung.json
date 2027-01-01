@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:54:04+00:00",
+  "timestamp": "2027-01-01T16:11:11+00:00",
   "url": "https://www.welt.de/debatte/",
   "response": {
     "status": 200
@@ -25,6 +25,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Die Europäer wissen nicht, wie gut es ihnen geht",
+      "teaser": "Die meisten Europäer sind übellaunig und hadern zunehmend mit der europäischen Idee. Dabei zeigt ein Rückblick auf 1950, was die EU über die Jahrzehnte alles erreicht hat.",
+      "url": "https://www.welt.de/debatte/article6b3608e85a25007e0a372507/erfolge-der-eu-die-europaeer-wissen-nicht-wie-gut-es-ihnen-geht.html",
+      "image_url": "https://images.welt.de/6b3608e85a25007e0a372507/2423554c9b4e6a6eea35235d54676e92/ci23x11-w200/dwosb-jacques-schuster-blau",
+      "image_title": "WELT am Sonntag-Chefredakteur Jacques Schuster Autorenfoto BUNT blau",
+      "topic": "Erfolge der EU",
+      "author": "Jacques Schuster"
+    },
+    {
+      "title": "Eigentlich müsste die AfD eine Abschaffung der geheimen Kanzler-Wahl unterstützen",
+      "teaser": "Die SPD-Fraktion will die geheime Kanzler- und Ministerpräsidentenwahl abschaffen. Das wirkt wie eine rein parteitaktisch motivierte Eingebung, die sich gegen die AfD richtet. Trotzdem sollte man darüber nachdenken.",
+      "url": "https://www.welt.de/debatte/plus6b3511aec30273e51803e942/spd-vorstoss-eigentlich-muesste-die-afd-eine-abschaffung-der-geheimen-kanzler-wahl-unterstuetzen.html",
+      "image_url": "https://images.welt.de/6b3511aec30273e51803e942/e1a0397d5c0df2aa05689bc22fbd6426/ci23x11-w200/523342433-1-jpg",
+      "image_title": "WELT-Autor Alan Posener",
+      "topic": "SPD-Vorstoß",
+      "author": "Alan Posener"
+    },
     {
       "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
       "teaser": "Deutschland befindet sich in einem Abstiegsstrudel, den Angela Merkel und ihre Nachfolger zu verantworten haben. Und die Neujahrsansprache von Friedrich Merz macht wenig Hoffnung, dass sich dies ändert. Dabei wäre es so einfach.",
@@ -278,13 +296,13 @@
       "author": "Josef Joffe"
     },
     {
-      "title": "Der Kreml setzt darauf, dass Europa schneller der Atem ausgeht als Russland",
-      "teaser": "Russland ist in der Ukraine keineswegs auf der Siegerstraße. Die Verluste sind enorm und die Kosten hoch: Armee, Sicherheitsapparat und Rüstungsproduktion fressen rund die Hälfte des Staatshaushaltes.",
-      "url": "https://www.welt.de/debatte/plus6b2b9d3ea11b8fcd31846b4d/ukraine-krieg-der-kreml-setzt-darauf-dass-europa-schneller-der-atem-ausgeht-als-russland.html",
-      "image_url": "https://images.welt.de/6b2b9d3ea11b8fcd31846b4d/aafa123a551ba8f6f80313e95345c599/ci23x11-w200/o0a7235-jpg",
-      "image_title": "Ralf Fücks Ralf, geschäftsführender Gesellschafter des Zentrums Liberale Moderne",
-      "topic": "Ukraine-Krieg",
-      "author": "Ralf Fücks"
+      "title": "So lange, bis kein Mann mehr irgendwohin guckt",
+      "teaser": "Ein Fahrgast lässt seinen Blick schweifen, so wie es jeder gelegentlich in der U-Bahn tut. Und dann geschieht das Ungeheure. Wie eine BVG-Kampagne Mobbing gegen Männer verherrlicht.",
+      "url": "https://www.welt.de/debatte/plus6b28fb15d2f7b28c0d09f4bb/u-bahn-kampagne-so-lange-bis-kein-mann-mehr-irgendwohin-guckt.html",
+      "image_url": "https://images.welt.de/6b28fb15d2f7b28c0d09f4bb/037c32be0791021a295ce791940c05f0/ci23x11-w200/bvg-01-jpg",
+      "image_title": "Grundunzufriedenes Gesicht: aus der BVG-Kampagne „Danke, dass du für deine Mitfahrenden einstehst“",
+      "topic": "U-Bahn-Kampagne",
+      "author": "Michael Andrick"
     },
     {
       "title": "Mit 41 schon 4520 Euro Rente, ab 63 noch zusätzlich 2856 Euro? Wir müssen über das Beamtengesetz reden",
@@ -294,15 +312,6 @@
       "image_title": "Clara Herrmann (Grüne)",
       "topic": "Berliner Bezirksbürgermeister",
       "author": "Alan Posener"
-    },
-    {
-      "title": "So lange, bis kein Mann mehr irgendwohin guckt",
-      "teaser": "Ein Fahrgast lässt seinen Blick schweifen, so wie es jeder gelegentlich in der U-Bahn tut. Und dann geschieht das Ungeheure. Wie eine BVG-Kampagne Mobbing gegen Männer verherrlicht.",
-      "url": "https://www.welt.de/debatte/plus6b28fb15d2f7b28c0d09f4bb/u-bahn-kampagne-so-lange-bis-kein-mann-mehr-irgendwohin-guckt.html",
-      "image_url": "https://images.welt.de/6b28fb15d2f7b28c0d09f4bb/037c32be0791021a295ce791940c05f0/ci23x11-w200/bvg-01-jpg",
-      "image_title": "Grundunzufriedenes Gesicht: aus der BVG-Kampagne „Danke, dass du für deine Mitfahrenden einstehst“",
-      "topic": "U-Bahn-Kampagne",
-      "author": "Michael Andrick"
     },
     {
       "title": "Die neuen Euro-Scheine sind ein Zeichen der Schwäche",
@@ -339,15 +348,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Christentum",
       "author": "Richard Meusers von Wissmann"
-    },
-    {
-      "title": "Das raffinierteste Fest der Welt",
-      "teaser": "Kein Zuckerfest, kein Diwali, kein Pessach und kein Vesakh wird über den gesamten Globus gefeiert – Christi Geburt hingegen wird fast überall begangen. Was macht Weihnachten anders als alle anderen?",
-      "url": "https://www.welt.de/debatte/article6b227ea79d5e4c6ef35aaa57/weihnachten-warum-selbst-atheisten-und-nichtchristen-dieses-fest-lieben.html",
-      "image_url": "https://images.welt.de/6b227ea79d5e4c6ef35aaa57/1e5b678d7bbe64ea3140a687f02af267/ci23x11-w200/gettyimages-2239532624-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Weihnachten",
-      "author": "Gideon Böss"
     }
   ]
 }

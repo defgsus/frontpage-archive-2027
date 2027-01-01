@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:58+00:00",
+  "timestamp": "2027-01-01T16:11:01+00:00",
   "url": "https://www.welt.de/wirtschaft/",
   "response": {
     "status": 200
@@ -26,6 +26,24 @@
   ],
   "articles": [
     {
+      "title": "In Spanien leben, auf deutschem Niveau verdienen – der lange Weg zum Auswandererglück",
+      "teaser": "Mit 950 Euro netto im Monat scheiterte Laura Prats Prats beim ersten Versuch, nach Spanien auszuwandern. Heute lebt sie wieder in Barcelona. Wie ihr ein Remote-Job die Rückkehr ermöglichte – und wie sie in die Gehaltsverhandlung ging.",
+      "url": "https://www.welt.de/wirtschaft/plus6b116d3d5dd56e60f2c8ba63/auswandern-nach-spanien-wie-laura-mit-einem-remote-job-der-neustart-gelang.html",
+      "image_url": "https://images.welt.de/6b116d3d5dd56e60f2c8ba63/973eec5d95e12934d2900d84894ba753/ci23x11-w200/dwosb-auswanderer-barcelona-aw-jpg",
+      "image_title": "Collage",
+      "topic": "Auswandern nach Spanien",
+      "author": "Felix Pasternak"
+    },
+    {
+      "title": "Die alte Angst um den Euro – und die neue Dimension der Bedrohung",
+      "teaser": "Nach einem Vierteljahrhundert im Umlauf ist der Euro gefährdet wie selten zuvor. Diesmal steht Frankreich im Zentrum der Gefahr. Zwei Schlüsselfiguren der früheren Euro-Rettung im Zuge der Griechenland-Krise berichten von ihren geheimen Plänen – und was ihnen heute Sorgen bereitet.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2a61655d22e006c25decf2/25-jahre-euro-bargeld-warum-die-waehrung-2027-vor-einem-schicksalsjahr-steht.html",
+      "image_url": "https://images.welt.de/6b2a61655d22e006c25decf2/d87a4416df0f7eea17919cf0f55600fb-master/ci23x11-w200/dpa-com-261226-935-1829963-jpg",
+      "image_title": "ARCHIV - 25.07.2012, Nordrhein-Westfalen, Köln: Die Fahne der Europäischen Union (EU) spiegelt sich in einer Euro-Münze. (zu dpa: «Bundesbank-Vizepräsidentin: Wir sind größter Euro-Profiteur») Foto: Oliver Berg/dpa +++ dpa-Bildfunk +++",
+      "topic": "Währungskrise",
+      "author": "Jan Dams"
+    },
+    {
       "title": "Der große Satelliten-Rausch – Wie der Mensch den Himmel für immer verändert",
       "teaser": "Rund 17.000 Satelliten kreisen bereits um die Erde. Hunderttausende weitere sind geplant. Neue Technologien versprechen gigantische Geschäfte, doch der Boom birgt gewaltige Risiken.",
       "url": "https://www.welt.de/wirtschaft/plus6b2f4fe45a25007e0a36b8dc/raumfahrt-der-grosse-satelliten-rausch-wie-der-mensch-den-himmel-fuer-immer-veraendert.html",
@@ -36,7 +54,7 @@
     },
     {
       "title": "Tankstellen erhöhen pünktlich um Mitternacht – Spitpreise steigen zum Jahreswechsel drastisch an",
-      "teaser": "Kurz nach Mitternacht sind die Preise für Diesel und Benzin an deutschen Tankstellen gestiegen. Der Tankrabatt ist zum Jahreswechsel ausgelaufen. Die nächsten Tage könnten entscheidend für den weiteren Verlauf sein.",
+      "teaser": "Schon kurz nach Mitternacht und dem Wegfall des Tankrabatts stiegen die Preise für Diesel und Benzin an deutschen Tankstellen dramatisch an. Die nächsten Tage könnten entscheidend für den weiteren Verlauf sein.",
       "url": "https://www.welt.de/wirtschaft/",
       "image_url": "https://images.welt.de/6b36f7495a25007e0a3732eb/7926d7c9a182f701a186580b8fe136b5/ci23x11-w200/dpa-com-261231-936-184893-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
@@ -68,22 +86,6 @@
       "image_title": "Hans-Werner Sinn",
       "topic": "Ökonom Hans-Werner Sinn",
       "author": "Michael Höfling"
-    },
-    {
-      "title": "KI steht vor dem nächsten großen Sprung – 3 brisante Prognosen für 2027",
-      "teaser": "Künstliche Intelligenz entwickelt sich immer schneller. Drei führende Köpfe aus dem Silicon Valley erwarten für 2027 tiefgreifende Veränderungen. Eine Entwicklung könnte dabei alles verändern.",
-      "url": "https://www.welt.de/wirtschaft/businessinsider/",
-      "image_url": "https://images.welt.de/6b361996e383b776c4d3b764/0551f1ee8d716c58066a81538881f111/ci23x11-w200",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Technologie"
-    },
-    {
-      "title": "Fast 1600 Euro im Monat vom Staat – Südkorea bezahlt Unternehmen für neue KI-Jobs",
-      "teaser": "Immer mehr Unternehmen setzen auf KI statt auf Berufseinsteiger. Südkorea will diesem Trend entgegenwirken und zahlt Firmen dafür hohe Zuschüsse. Doch die Förderung hat eine entscheidende Bedingung.",
-      "url": "https://www.welt.de/wirtschaft/businessinsider/",
-      "image_url": "https://images.welt.de/6b3618a4a11b8fcd31850042/07cc8dc325075e58c2fc171cbf604ea9/ci23x11-w200",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Arbeitsmarkt"
     },
     {
       "title": "Ohne Sicherheit keine KI",
@@ -437,6 +439,21 @@
       "topic": "Öffentlicher Dienst"
     },
     {
+      "title": "EU und Indonesien bauen Zölle ab",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b37c4fe276c1fdc4cfb00cc/eu-und-indonesien-bauen-zoelle-ab.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Der Mindestlohn beträgt nun 14,60 Euro",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b379d9e0547fc4e3fd4c036/der-mindestlohn-betraegt-nun-14-60-euro.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "EU-Genehmigung fehlt: Bei Solaranlagen droht Förderlücke",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b37695a0547fc4e3fd4bc30/eu-genehmigung-fehlt-bei-solaranlagen-droht-foerderluecke.html",
+      "topic": "Newsticker"
+    },
+    {
       "title": "Bankrott und Zahlungsstopp in Chinas Immobilienbranche",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b373e3aa11b8fcd31850efc/bankrott-und-zahlungsstopp-in-chinas-immobilienbranche.html",
       "topic": "Newsticker"
@@ -462,13 +479,13 @@
       "topic": "Newsticker"
     },
     {
-      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36e03ea11b8fcd31850b6e/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an.html",
+      "title": "Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36e03ea11b8fcd31850b6e/trump-gegen-kanada-geht-der-zollkrieg-in-die-naechste-runde.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Spritpreise springen um Mitternacht",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36df4f5a25007e0a3731fa/spritpreise-springen-um-mitternacht.html",
+      "title": "Spritpreise ziehen zur Mittagszeit weiter an",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36df4f5a25007e0a3731fa/spritpreise-ziehen-zur-mittagszeit-weiter-an.html",
       "topic": "Newsticker"
     },
     {
@@ -569,21 +586,6 @@
     {
       "title": "Verbraucherzentralen: Keine Eile bei neuen Vorsorgedepots",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b346d0ea11b8fcd3184e4b3/verbraucherzentralen-keine-eile-bei-neuen-vorsorgedepots.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Keine neue Schokolade aus Kakao von gerodeten Flächen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3462bea11b8fcd3184e4a4/keine-neue-schokolade-aus-kakao-von-gerodeten-flaechen.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "China will mit Kaufprämien den Absatz von E-Autos ankurbeln",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34620a5a25007e0a370af5/china-will-mit-kaufpraemien-den-absatz-von-e-autos-ankurbeln.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Verband: Sprit könnte ab Neujahr 30 Cent teurer werden",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b33e15e2e7f6136c9ba8369/verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden.html",
       "topic": "Newsticker"
     },
     {

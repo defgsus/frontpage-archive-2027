@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:51+00:00",
+  "timestamp": "2027-01-01T16:10:48+00:00",
   "url": "https://www.sueddeutsche.de/",
   "response": {
     "status": 200
@@ -37,6 +37,12 @@
     },
     {
       "type": null,
+      "src": "https://gfx.sueddeutsche.de/apps/e918493/www/embed.js",
+      "id": "szer-script-e918493",
+      "text": null
+    },
+    {
+      "type": null,
       "src": "https://gfx.sueddeutsche.de/apps/e952585/www/embed.js",
       "id": "szer-script-e952585",
       "text": null
@@ -50,33 +56,14 @@
   ],
   "articles": [
     {
-      "title": "Wie man die Welt rettet",
-      "teaser": "Das Jahr 2027 ließe sich leicht mit Doomscrolling verbringen. Das Ende der Menschheit verhindert man so aber nicht. Deshalb: Zehn Regeln, wie sich alles wieder zum Guten wenden lässt. Garantiert.",
-      "url": "https://www.sueddeutsche.de/kultur/estis-weltuntergang-neujahrsvorsatz-klimawandel-ki-katastrophe-li.3603262",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/982b4681-729b-4749-8f7f-9453dc5a18db.jpg?rect=0,352,3376,1899&width=1000&fm=jpeg&q=60"
+      "title": "Wie normal ist mein Alkoholkonsum?",
+      "teaser": "Trinke ich mehr oder weniger als andere? War mein erster Rausch besonders früh? Und aus welchen Gründen greife ich zum Alkohol? Vergleichen Sie Ihre Trinkgewohnheiten in diesem Test.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/alkohol-konsum-trinkverhalten-dry-january-bier-wein-test-e849322/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/db92a1c5-b999-4afe-959b-6be1f3be03d8.webp?rect=0,0,1800,1012&width=1000&fm=jpeg&q=60"
     },
     {
-      "title": "27 Vorsätze der anderen Art",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/neujahr-vorsaetze-ideen-ungewoehnlich-e195551/"
-    },
-    {
-      "title": "SZ PlusMeinung:Es wird knallen!",
-      "url": "https://www.sueddeutsche.de/meinung/2027-jahresvorschau-satire-siegmund-soeder-merz-kolumne-li.3600349"
-    },
-    {
-      "title": "SZ PlusSZ Magazin:Wie war 2026?",
-      "url": "https://www.sueddeutsche.de/magazin/leben-und-gesellschaft/jahresquiz-jahresrueckblick-2026-quiz-li.3600390"
-    },
-    {
-      "title": "Ein Toter, mehrer Verletzte und zahlreiche Festnahmen",
-      "teaser": "Die Silvesterfeiern im Land verliefen weitgehend ohne Tumulte. Dennoch muss die Polizei vielfach einschreiten. In den Niederlanden stirbt ein Mensch, in Frankreich gibt es nach einer Explosion 20 Verletzte. Eine erste Bilanz.",
-      "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424"
-    },
-    {
-      "title": "So heißt die Welt 2027 willkommen",
-      "teaser": "In Berlin erstrahlt das Brandenburger Tor im Glanz des Feuerwerks, in Bangkok leuchtet der Fluss Chao Praya, Sydney feiert groß wie nie. Und in Dänemark gehen die Menschen baden. Die Bilder.",
-      "url": "https://www.sueddeutsche.de/panorama/silvester-2027-feuerwerk-bilder-sydney-li.3603387",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/6e4549d6-4847-4076-88ce-a8398875cd39.jpg?rect=0,208,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "SZ PlusSZ Jetzt:Was hilft dabei, auf Alkohol zu verzichten?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/jetzt/dry-january-alkoholverzicht-tipps-e673678/"
     },
     {
       "title": "Matthias Brandt:„Der Arschloch-Faktor in der 1. Klasse ist gewaltig“",
@@ -84,14 +71,14 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/30/0262e5ff-5bbb-4af1-9e0e-6f46e7df5411.jpg?rect=830,30,1629,2172&width=178&fm=jpeg&q=60"
     },
     {
-      "title": "Diebstahl:Hilfe, bei uns wurde eingebrochen",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/panorama/einbrueche-muenchen-polizei-praevention-wohnungseinbrueche-e597701/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/155467e8-c0f8-414b-b460-2547418677f0.jpg?width=178&ar=3:4&fit=crop&fm=jpeg&q=60"
+      "title": "Urlaubstipps:Coole Reiseziele für 2027",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/reise/urlaub-2027-sommer-europa-coolcation-reiseziele-ideen-e793056/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/b2205cf4-c39f-4df5-8f30-7994796ce779.jpg?rect=1849,323,1498,1997&width=178&fm=jpeg&q=60"
     },
     {
-      "title": "Liebe:Täglich Sex, einen Monat lang: die Challenge",
-      "url": "https://www.sueddeutsche.de/magazin/liebe-und-partnerschaft/sex-liebe-langzeitbeziehung-selbstversuch-szm.95769",
-      "image_url": "https://www.sueddeutsche.de/2025/12/18/18a446bc-e063-4eb7-bc9b-9b14b74a5b3d.jpg?rect=9,0,525,700&width=178&fm=jpeg&q=60"
+      "title": "Lebensretterin:„Für die menschliche Psyche fast zu groß, um es zu erfassen“",
+      "url": "https://www.sueddeutsche.de/bayern/badesee-trebgast-junge-leben-gerettet-retterin-li.3593096",
+      "image_url": "https://www.sueddeutsche.de/2026/12/23/791382bd-44b0-46c6-a338-813decd1b73e.png?rect=20,45,1032,1376&width=178&fm=png&q=60"
     },
     {
       "title": "Gesundheit:Die besten Tipps für den Neustart im Gym",
@@ -99,74 +86,89 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/09/e0f3a6af-ca46-461c-a1e8-b25878f1abaa.jpg?rect=1057,0,2187,2916&width=178&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusLawine in Kaschmir:Das verschüttete Dorf",
-      "url": "https://www.sueddeutsche.de/panorama/schnee-lawine-katastrophe-kaschmir-pakistan-armee-li.3603371",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/191080aa-2fcf-4f7f-94bb-617da80f9a03.jpg?rect=510,0,2667,2000&width=115&fm=jpeg&q=60"
+      "title": "LiveBundespolitik:Tankrabatt vorbei – Preissprung an den Zapfsäulen",
+      "url": "https://www.sueddeutsche.de/politik/bundesregierung-tankrabatt-spritpreise-preissprung-li.3600890",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/45df14ed-1964-4b3a-ad0e-83c586e7bdec.jpg?rect=921,633,2600,1950&width=115&fm=jpeg&q=60"
     },
     {
-      "title": "LiveUSA:USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-cia-angriff-kanada-li.3603183",
-      "image_url": "https://www.sueddeutsche.de/2027/01/01/c0c8001a-2e91-4788-88c2-18690ecbeb30.jpg?rect=251,213,1743,1307&width=115&fm=jpeg&q=60"
+      "title": "SZ PlusUkraine-Krieg:Trotz mindestens 700 000 Toten – Putin will weiterkämpfen",
+      "url": "https://www.sueddeutsche.de/politik/ukrainekrieg-russland-ukraine-wladimir-putin-selenskij-tote-soldaten-2027-li.3602997",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/12be8642-d175-4f94-91af-4d8d287b2ca4.jpg?rect=1258,538,2212,1659&width=115&fm=jpeg&q=60"
     },
     {
-      "title": "LiveKrieg in der Ukraine:Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/ab29ae3b-4d36-4d76-b3b7-095d4074df27.jpg?rect=222,0,3556,2667&width=115&fm=jpeg&q=60"
+      "title": "Gesundheit:Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein",
+      "url": "https://www.sueddeutsche.de/panorama/grossbritannien-tabakwaren-kaufverbot-generationen-li.3603676",
+      "image_url": "https://www.sueddeutsche.de/2022/06/22/b4d280a3-064d-4e97-a0a0-374671fc8080.jpeg?rect=48,0,764,573&width=115&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusVereinte Nationen:António Guterres: Abschied eines Weltbürgers",
-      "url": "https://www.sueddeutsche.de/politik/guterres-vereinte-nationen-bilanz-putin-trump-ukraine-li.3593102",
-      "image_url": "https://www.sueddeutsche.de/2026/12/24/35dd9d6a-b49f-40ee-8836-04a6db7ad040.jpg?rect=145,0,2319,1739&width=115&fm=jpeg&q=60"
+      "title": "Einsatzgeschehen an Silvester:31-Jähriger stirbt durch eigene Kugelbombe",
+      "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/63f52daa-7ef8-4b86-a9a6-49ffb0c1f2f8.jpg?rect=1525,941,1805,1354&width=115&fm=jpeg&q=60"
     },
     {
-      "title": "Skispringen in Garmisch-Partenkirchen:Anna-Fay Scharfenberg springt sensationell aufs Podest",
-      "url": "https://www.sueddeutsche.de/sport/wintersport-skispringen-frauen-garmisch-partenkirchen-scharfenberg-li.3603375",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/80c0753d-ef1b-4f1a-927d-c6511e80535a.jpg?rect=219,0,3561,2671&width=115&fm=jpeg&q=60"
+      "title": "LiveKrieg in Nahost:Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
+      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/83eb691e-8db2-4ec4-8e68-d5f5e7804a73.jpg?rect=222,0,3556,2667&width=115&fm=jpeg&q=60"
     },
     {
-      "title": "Israel:„Ihr könnt weinen, so viel ihr wollt. Ihr seid Kinder von Arabern“",
-      "teaser": "Eskalation der Gewalt: Seit Gadi Eisenkot Ministerpräsident ist, häufen sich in Israel Übergriffe auf Palästinenser. Die hemmungslose Hetze von Benjamin Netanjahu spielt dabei eine wichtige Rolle.",
-      "url": "https://www.sueddeutsche.de/politik/israel-gewalt-arabische-buerger-gadi-eisenkot-benjamin-netanjahu-li.3601652",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/08bccbad-d2b5-4944-a6b4-64e693a26477.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "Was die Bahn-Chefin 2027 verbessern will",
+      "teaser": "Rund 28 000 Baustellen im Jahr und eine notorische Unpünktlichkeit: Bahn-Chefin Evelyn Palla leitet ein Unternehmen in der Krise. In der SZ erklärt sie ihre Pläne.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-probleme-ziele-2027-li.3589867",
+      "image_url": "https://www.sueddeutsche.de/2026/12/27/44ba1d5c-fff2-4bb2-aaad-aa6e9538c960.jpg?rect=206,692,3072,1728&width=1000&fm=jpeg&q=60"
     },
     {
-      "title": "Urlaubstipps:Coolcation. Frische Ziele für 2027",
-      "teaser": "Ans Meer, über die Berge oder in Städte reisen – 15 Empfehlungen für Regionen in Europa, die auch im Sommer angenehm und nicht überlaufen sind.",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/reise/urlaub-2027-sommer-europa-coolcation-reiseziele-ideen-e793056/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/15/b2205cf4-c39f-4df5-8f30-7994796ce779.jpg?rect=0,73,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "Ein neues Zeitalter im deutschen Fernverkehr",
+      "teaser": "Die ICE der Deutschen Bahn bekommen Konkurrenz. Der italienische Anbieter Italo und Flix möchten eigene Züge losschicken. Was haben die Reisenden davon?",
+      "url": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-italo-flixtrain-fernverkehr-ice-li.3596045"
     },
     {
-      "title": "Lebensretterin aus Oberfranken:„Das ist für die menschliche Psyche fast zu groß, um es zu erfassen“",
-      "teaser": "Moni Einhellig war Ende Juni nur am Badesee, weil ihre Tochter sie überredete. Dann rettete sie einem fünfjährigen Jungen das Leben.",
-      "url": "https://www.sueddeutsche.de/bayern/badesee-trebgast-junge-leben-gerettet-retterin-li.3593096",
-      "image_url": "https://www.sueddeutsche.de/2026/12/23/791382bd-44b0-46c6-a338-813decd1b73e.png?rect=0,199,1086,611&width=630&fm=png&q=60"
+      "title": "Chronologie der BrandkatastropheDer letzte Abend in Crans-Montana",
+      "teaser": "Vor einem Jahr starben 41 Menschen durch einen Brand in einer Bar im schweizerischen Crans-Montana. Wer waren die Opfer, was waren ihre Freuden, ihre Sorgen, ihre Träume?",
+      "url": "https://www.sueddeutsche.de/magazin/leben-und-gesellschaft/crans-montana-opfer-brand-bar-silvesternacht-flashover-li.3600422",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/03bc8344-d616-448a-a44b-8dfc598e0584.jpg?rect=0,168,3000,3416&width=744&fm=jpeg&q=60"
     },
     {
-      "title": "Tugan Sokhiev und das Neujahrskonzert:„Wieso müssen Künstler Verantwortung tragen für das, was andere verbrechen?“",
-      "teaser": "Der aus Russland stammende Spitzendirigent hatte vier Jahre lang keinen Chefposten inne. Schuld daran war der Ukraine-Krieg. Am 1. Januar aber wird er den legendären Auftritt der Wiener Philharmoniker leiten.",
-      "url": "https://www.sueddeutsche.de/kultur/tugan-sokhiev-dirigent-neujahrskonzert-wiener-philharmoniker-russland-li.3599682",
-      "image_url": "https://www.sueddeutsche.de/2024/10/20/8628bd72-ba3d-4d02-beed-eb1aeb833bd5.jpeg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "MeinungLeverkusen:Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
+      "url": "https://www.sueddeutsche.de/meinung/gewalt-gegen-frauen-femizid-leverkusen-stefanie-hubig-kommentar-li.3603596",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/40068374-706b-4442-992f-2a00b79e13bb.jpg?rect=0,177,3376,1899&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "25 Jahre Euro„Die Europäische Union war ein Erfolgsmodell. Der Euro war es nicht“",
-      "teaser": "Der Ökonom Hans-Werner Sinn hat den Euro fast immer kritisch gesehen. Was sagt er jetzt, 25 Jahre nach der Einführung?",
-      "url": "https://www.sueddeutsche.de/wirtschaft/euro-hans-werner-sinn-ezb-eurozone-interview-2027-li.3594141",
-      "image_url": "https://www.sueddeutsche.de/2026/12/24/8d151178-e4de-4666-b7dd-6279d90f39b6.jpg?rect=69,0,2687,2661&width=744&fm=jpeg&q=60"
+      "title": "Explosion in Leverkusen:„Ein Wahnsinn, alles“",
+      "teaser": "Ein 56-Jähriger steht in Verdacht, für die Explosion in Leverkusen mit acht Toten verantwortlich zu sein. Die Anwohner sind fassungslos. Ein Besuch im Stadtteil Alkenrath.",
+      "url": "https://www.sueddeutsche.de/panorama/leverkusen-alkenrath-explosion-beziehungstat-ermittlungen-li.3603394"
     },
     {
-      "title": "Reden wir über Geld:„Ich muss so malen, auch wenn keiner meine Arbeiten kaufen würde“",
-      "teaser": "Der Leipziger Maler Michael Triegel über seinen altmeisterlichen Stil, die Mechanismen des Kunstmarkts und darüber, warum er gerne das Porträt von Angela Merkel für das Bundeskanzleramt gemalt hätte.",
-      "url": "https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010",
-      "image_url": "https://www.sueddeutsche.de/2026/12/14/abb672ba-55d0-462f-8506-936285308c3b.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "SZ MagazinGut getestet:„Für 35 Euro bekommt man heute eine solide Fitnessuhr“",
+      "teaser": "Welche günstige Fitnessuhr kann mit teuren Modellen mithalten? Ein Kardiologe und ein Ausdauersportler haben sieben Uhren im Training und im Alltag getestet.",
+      "url": "https://www.sueddeutsche.de/magazin/gut-getestet/guenstige-fitnesstracker-im-test-li.3596816",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/4cf6568b-5e3d-4c4f-aaf5-d1c1038ad38b.jpg?rect=0,438,2000,1125&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "SZ Magazin:»Wer sein Energielevel steigern will, kommt an den Mitochondrien nicht vorbei«",
-      "teaser": "Wie schlapp oder tatkräftig man sich fühlt, hängt stark von der Fitness der Mitochondrien ab. Der Mediziner Stephan Barth erklärt, wie man die Kraftwerke unserer Körperzellen trainieren kann – und warum das klassische Nachmittagstief ein Warnzeichen ist.",
-      "url": "https://www.sueddeutsche.de/magazin/gesundheit/mitochondrien-zellgesundheit-zellfitness-energie-longevity-fitness-li.3485670",
-      "image_url": "https://www.sueddeutsche.de/2026/05/19/89fbed47-58e3-4084-aa98-81e3920ea6c1.jpg?rect=0,170,1920,1080&width=630&fm=jpeg&q=60"
+      "title": "LiveVierschanzentournee live:Wer gewinnt das Neujahrsspringen? Das Wetter verzögert das Finale",
+      "teaser": "Es ist windig in Garmisch, daher wird es beim zweiten Springen der Tournee schwierig mit einem geordneten Wettkampf. Kann der zweite Durchgang überhaupt stattfinden?",
+      "url": "https://www.sueddeutsche.de/sport-liveticker/wintersport/skispringen/co841/vierschanzentournee/ma12106987/liveticker/",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/2f7c3bd2-9c5d-438c-8e9d-bd5ec64438bd.jpg?rect=0,42,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "Wie man sein Leben besser machen kann",
+      "title": "Anna-Fay Scharfenberg:Sie schenkt den deutschen Skispringern neue Hoffnung",
+      "teaser": "In der Krise der DSV-Athleten gelingt Anna-Fay Scharfenberg ein verblüffend weiter Sprung auf den dritten Platz. Über eine 20-Jährige, die längst auch die Schattenseiten des Lebens kennengelernt hat.",
+      "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/12b8431a-e7c8-407b-99fd-d0beb99a2978.jpg?rect=0,0,2911,1637&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Leute:So sieht Bill Kaulitz nun nicht mehr aus",
+      "teaser": "Der Sänger postet ein Foto nach seiner Schönheitsoperation, König Haakon erinnert an seinen Vater, und Susanne Holst verabschiedet sich von der Tagesschau.",
+      "url": "https://www.sueddeutsche.de/panorama/promis-bill-kaulitz-schoenheits-op-koenig-haakon-susanne-holst-tagesschau-li.3602968",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/dd2552c2-b081-44a9-a068-4a896ee6340c.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ Magazin:Weg damit!",
+      "teaser": "Der moderne Mensch hat die Angewohnheit, überflüssiges Zeug anzuhäufen, bis Schränke und Regale überquellen. Hier sind 49 Dinge, die Sie sofort wegschmeißen können.",
+      "url": "https://www.sueddeutsche.de/magazin/leben-und-gesellschaft/aufraeumen-entruempeln-wegschmeissen-ordnung-li.3548015",
+      "image_url": "https://www.sueddeutsche.de/2026/09/18/7b18b16b-bd3b-4e18-bb6e-180ae937c4ca.jpg?rect=0,1452,3071,1727&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "15 Tipps und Tricks, um besser zu leben",
       "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/jahresrueckblick-ratgeber-tipps-gesundheit-e482519/"
     },
     {
@@ -174,111 +176,103 @@
       "url": "https://www.sueddeutsche.de/projekte/artikel/verlag/sz-jahresrueckblick-2026-abonnement-themen-artikel-e689827/"
     },
     {
-      "title": "Pro und Contra:Wird 2027 besser?",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/2027-optimismus-weltlage-e614538/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/21/45c0fa6f-04d7-4411-b63a-4207241f30e9.jpg?rect=0,0,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "Ungleichheit:Wenige Reiche machen, was sie wollen. Klingt nach Mittelalter? Nein, das ist die Gegenwart",
+      "url": "https://www.sueddeutsche.de/wirtschaft/ungleichheit-milliardaere-demokratie-vermoegen-essay-li.3594314",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/127496fc-3018-4870-8d8c-faac3024541f.jpg?rect=121,383,3776,2124&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "Trauer:Da ist, trotz allem, so viel von dem, was bleibt",
-      "url": "https://www.sueddeutsche.de/meinung/trauer-abschied-nicht-mehr-da-kinder-erwachsene-neues-jahr-kolumne-li.3602028",
-      "image_url": "https://www.sueddeutsche.de/2025/06/12/8cd76a6a-e4e9-43ed-b2ab-f50aa5a8f369.png?width=45&ar=1:1&fit=crop&fm=png&q=60",
-      "image_title": "Portrait Kolumnist und Autor der Süddeutschen Zeitung Heribert Prantl"
+      "title": "KI-Beweise:Die Mathematik muss herausfinden, wozu sie eigentlich da ist",
+      "url": "https://www.sueddeutsche.de/wissen/mathematik-kuenstliche-intelligenz-millennium-probleme-kommentar-2027-li.3602485",
+      "image_url": "https://www.sueddeutsche.de/2024/07/18/15962e0d-b904-471e-8848-488f0756c414.png?width=45&ar=1:1&fit=crop&fm=png&q=60",
+      "image_title": "Portrait Ressortleiterin Wissen Marlene Weiß"
     },
     {
-      "title": "Jahreswechsel:Beim Joggen und beim Regieren: Die Ziele sollten realistisch sein",
-      "url": "https://www.sueddeutsche.de/meinung/friedrich-merz-neujahrsansprache-kommentar-bundesregierung-2027-li.3602631",
-      "image_url": "https://www.sueddeutsche.de/2024/07/15/027d8135-5342-4aea-b9a0-7b5facff45e8.png?width=45&ar=1:1&fit=crop&fm=png&q=60",
-      "image_title": "Portrait Ressortleiterin Politik Katharina Riehl"
+      "title": "Wirtschaftspolitik:Die Regierung muss die Deutschen zum Geldausgeben motivieren",
+      "url": "https://www.sueddeutsche.de/wirtschaft/wirtschaftspolitik-deutschland-kommentar-wirtschaftskrise-bundesregierung-inflation-china-trump-li.3594033",
+      "image_url": "https://www.sueddeutsche.de/2024/11/13/f8038e77-7512-4a56-9c9f-a525e638668b.png?width=45&ar=1:1&fit=crop&fm=png&q=60",
+      "image_title": "Portrait Leitender Redakteur Wirtschaftspolitik Alexander Hagelüken"
     },
     {
-      "title": "USA:Donald Trump hat sein Land im Namen der Stärke geschwächt",
-      "url": "https://www.sueddeutsche.de/meinung/usa-trump-kuba-voelkerrecht-kommentar-li.3596652",
-      "image_url": "https://www.sueddeutsche.de/2024/11/13/e789ef57-3758-419b-b549-3c0aa9ecac8a.png?width=45&ar=1:1&fit=crop&fm=png&q=60",
-      "image_title": "Portrait Redakteur, Politik Reymer Klüver"
+      "title": "Deutscher Alltag:Hallelujah, ein Dudeljahr",
+      "url": "https://www.sueddeutsche.de/leben/deutscher-alltag-silvester-hallelujah-leonard-cohen-dinner-for-one-li.3599656"
+    },
+    {
+      "title": "Jahresrückblick:Wie ein Oberbürgermeister seine Stadt durch die Finanzkrise steuert",
+      "teaser": "Die Kommunen müssen sparen, das ist 2026 auch dem letzten Bürger klar geworden. In Kaufbeuren verfolgt Oberbürgermeister Stefan Bosse das Thema schon länger – er hat gelernt, erfolgreich damit umzugehen.",
+      "url": "https://www.sueddeutsche.de/bayern/kaufbeuren-finanzkrise-stefan-bosse-kommunen-bayern-li.3598300",
+      "image_url": "https://www.sueddeutsche.de/2026/12/18/f471b998-e00c-4fa5-80e1-2d4506e2f573.jpg?rect=17,697,3115,1752&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Kaschmir:Lawine verschüttet ganzes Dorf",
+      "teaser": "Nach dem Unglück werden 31 Tote geborgen, viele sind noch vermisst. Es gab Warnungen – aber überhört werden die Menschen in den entlegenen Hochtälern des Himalajas oft.",
+      "url": "https://www.sueddeutsche.de/panorama/schnee-lawine-katastrophe-kaschmir-pakistan-armee-li.3603371",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/191080aa-2fcf-4f7f-94bb-617da80f9a03.jpg?rect=28,0,3558,2000&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Reden wir über Geld:„Ich muss so malen, auch wenn keiner meine Arbeiten kaufen würde“",
+      "teaser": "Der Leipziger Maler Michael Triegel über seinen altmeisterlichen Stil, die Mechanismen des Kunstmarkts und darüber, warum er gerne das Porträt von Angela Merkel für das Bundeskanzleramt gemalt hätte.",
+      "url": "https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010",
+      "image_url": "https://www.sueddeutsche.de/2026/12/14/abb672ba-55d0-462f-8506-936285308c3b.jpg?rect=0,209,4000,2250&width=465&fm=jpeg&q=60"
+    },
+    {
+      "title": "Tugan Sokhiev und das Neujahrskonzert:„Wieso müssen Künstler Verantwortung tragen für das, was andere verbrechen?“",
+      "teaser": "Der aus Russland stammende Spitzendirigent hatte vier Jahre lang keinen Chefposten inne. Schuld daran war der Ukraine-Krieg. Am 1. Januar aber wird er den legendären Auftritt der Wiener Philharmoniker leiten.",
+      "url": "https://www.sueddeutsche.de/kultur/tugan-sokhiev-dirigent-neujahrskonzert-wiener-philharmoniker-russland-li.3599682"
     },
     {
       "title": "Roberta Metsola:„Wer, um Himmels willen, ist diese Frau von der winzigen Insel?“",
       "teaser": "Sie ist wahrscheinlich das größte politische Talent, das bei der EU zu finden ist: Roberta Metsola wird bald ihre dritte Amtszeit als Präsidentin des Europaparlaments antreten. Das hat vor ihr noch niemand geschafft.",
-      "url": "https://www.sueddeutsche.de/politik/roberta-metsola-eu-parlament-praesidentin-portraet-li.3545394",
-      "image_url": "https://www.sueddeutsche.de/2026/10/26/3d2c6bbe-dad6-479d-b094-0759e028528e.jpg?rect=0,0,4000,2250&width=465&fm=jpeg&q=60"
+      "url": "https://www.sueddeutsche.de/politik/roberta-metsola-eu-parlament-praesidentin-portraet-li.3545394"
     },
     {
-      "title": "Bundesamt für Migration und Flüchtlinge:„Wir können die Welt hier nicht retten“",
-      "teaser": "Wenn irgendwo ein Krieg losbricht, bekommt Sebastian Wulf das mit. Sein Job: Asyl-Entscheider. Aber wie entscheidet man über ein Schicksal? Ein Tag im Bundesamt für Migration und Flüchtlinge.",
-      "url": "https://www.sueddeutsche.de/politik/bamf-asyl-entscheider-sebastian-wulf-bundesamt-fuer-migration-und-fluechtlinge-li.3594885",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/953f6621-1bf9-4e88-8859-32143fd5be8e.jpg?rect=0,0,4000,2250&width=465&fm=jpeg&q=60"
+      "title": "Neujahrstradition:Eiskalte Gaudi am Flaucher",
+      "teaser": "Zum traditionellen Isar-Anschwimmen steigen etwa 80 Unerschrockene in die Isar. Doch die Zahl derer, die sich im Winter immer wieder mal zum gemeinsamen Baden treffen, ist viel größer.",
+      "url": "https://www.sueddeutsche.de/muenchen/isar-anschwimmen-flaucher-eisschwimmen-muenchen-neujahr-li.3602927",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/ab314b73-af4c-4b25-9a8b-ca0ec5f35c28.jpg?rect=5,267,2996,1685&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "SZ MagazinNS-Verbrechen:»Ich weiß, warum du dein Leben gegeben hast«",
-      "teaser": "Im Gefängnis München-Stadelheim ermordeten die Nationalsozialisten mindestens 1188 Menschen. Einige von ihnen hinterließen Abschiedsbriefe, die erst jetzt zugestellt wurden – und hier von Nachfahren der Opfer beantwortet werden.",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/magazin/ns-verbrechen-stadelheim-abschiedsbriefe-e402433/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/d81dd528-0667-4127-af25-9660b5faf399.webp?rect=0,420,1920,1080&width=465&fm=jpeg&q=60"
+      "title": "Zu teuer für die Stadt:München verkauft Ticketservice an Eventim",
+      "url": "https://www.sueddeutsche.de/muenchen/muenchen-ticket-eventim-muenchen-ticketverkauf-kartenverkauf-li.3603107",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/8c0511b9-6bbc-4f5d-9362-16dbaa5cd4e6.jpg?rect=222,0,3556,2667&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Ausgegeben als die eigene Großmutter:Wie man Telefonbetrüger formvollendet hinters Licht führt",
-      "teaser": "Der Student Felix Haas ermöglichte mit einer filmreifen Oma-Imitation die Festnahme eines Telefonbetrügers. Doch das war erst der Anfang.",
-      "url": "https://www.sueddeutsche.de/bayern/ahorntal-telefonbetrug-enkeltrick-bayern-polizei-oberfranken-li.3593398"
+      "title": "SZ PlusPsychiatrie und Psychotherapie:„Ich schicke all meine Patienten zum Sport“",
+      "url": "https://www.sueddeutsche.de/muenchen/muenchen-lmu-psychiatrie-psychische-krankheit-peter-falkai-interview-li.3549435",
+      "image_url": "https://www.sueddeutsche.de/2026/10/02/96d051fa-d3a3-44fc-83b6-ce5ba0541f3c.jpg?rect=522,75,3049,2287&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Quiz zu den Kommunalwahlen in Bayern:Wer gewann mit nur einer Stimme Vorsprung?",
-      "teaser": "In diesem Jahr hat sich die kommunalpolitische Landkarte deutlich geändert. Können Sie sich noch an die kuriosesten Ereignisse erinnern? Machen Sie den Test!",
-      "url": "https://www.sueddeutsche.de/bayern/kommunalwahlen-bayern-csu-soeder-freie-waehler-aiwanger-quiz-2026-stichwahl-li.3603156"
+      "title": "FC Bayern:Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
+      "teaser": "Dass die Bayern-Bosse den Vertrag und die Erkrankung des Nationalspielers öffentlich diskutierten, brachte ihnen viel Kritik ein. Jetzt bekräftigt Ehrenpräsident Uli Hoeneß noch einmal seine Beweggründe.",
+      "url": "https://www.sueddeutsche.de/sport/hoeness-musiala-fc-bayern-li.3603690",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/8ff2c689-c372-48ed-8d53-c7d91c3ce385.jpg?rect=0,176,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "Wohnungsnot in München:Nach 47 Jahren wegen Eigenbedarfs gekündigt – und jetzt?",
-      "teaser": "Eileen Hoppe hat in der Wohnung ihre Kinder großgezogen, ihre große Liebe verloren – und hier wollte sie auch ihre letzten Jahre verbringen. Doch nun soll sie ausziehen. Über die Verzweiflung einer 78-Jährigen, für die es keinen Platz mehr zu geben scheint.",
-      "url": "https://www.sueddeutsche.de/muenchen/eigenbedarf-wohnungsnot-muenchen-moosach-kuendigung-li.3598333",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/08811931-732a-4c84-b4d6-d86efe37d74c.jpg?rect=0,264,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "Victoria Carl bei der Tour de Ski:Sie versucht, dem Doping-Schatten zu entkommen",
+      "url": "https://www.sueddeutsche.de/sport/victoria-carl-skilanglauf-tour-de-ski-li.3603617",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/686f32a9-2340-4c92-b789-1717a1c0f6f9.jpg?rect=321,15,3378,2534&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Freizeittipps:Winterspaziergänge im Münchner Umland, auch für Spätaufsteher",
-      "url": "https://www.sueddeutsche.de/muenchen/spaziergaenge-muenchner-umland-ferien-ausfluege-freizeit-li.3581544",
-      "image_url": "https://www.sueddeutsche.de/2026/03/09/50249755-a96a-490f-8614-95f5cca86953.jpg?rect=294,70,3358,2519&width=217&fm=jpeg&q=60"
+      "title": "SZ PlusMeinungSportjahr:2027 wird über die Zukunft des Fußballs entschieden – aber nicht auf dem Platz",
+      "url": "https://www.sueddeutsche.de/sport/fifa-wahl-2027-infantino-li.3603282",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/ae5bc56e-76c6-4be7-8e12-522ca1dd55c7.jpg?rect=143,0,3156,2367&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Kuriose Meldungen aus 2026:Arche Noah, verlorener Sohn und Weihnachtsduft",
-      "url": "https://www.sueddeutsche.de/muenchen/kurioses-polizei-feuerwehr-zoll-rueckblick-muenchen-li.3597412",
-      "image_url": "https://www.sueddeutsche.de/2026/12/23/b536d693-0380-42b5-8d2d-4947355c8cfe.jpg?rect=444,0,3556,2667&width=217&fm=jpeg&q=60"
+      "title": "Übernachten:Ein Blick in Deutschlands teuerste Hotel-Suite - und wo Taylor Swift schlief",
+      "teaser": "Wie übernachten Menschen, die alles haben, was man mit Geld kaufen kann? Vier Luxushotels in München haben ihre teuersten Zimmer geöffnet.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/muenchen/muenchen-luxushotels-taylor-swift-superreiche-milliardaere-vier-jahreszeiten-the-charles-koenigshof-mandarin-oriental-e742311/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/8753caf7-ec3a-4341-ba4c-b3b602327c20.jpg?rect=0,121,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "Nick Woltemade im Interview:„Vielleicht bin ich ein Spieler für Liebe auf den zweiten Blick“",
-      "teaser": "Ist Nick Woltemade vom Kurs abgekommen oder weiter auf dem Weg zum internationalen Topstürmer? Ein Gespräch über zwei turbulente Jahre, seinen Spielstil und einen verschossenen WM-Elfmeter, der vielleicht für etwas gut war.",
-      "url": "https://www.sueddeutsche.de/sport/woltemade-interview-juventus-newcastle-li.3600088",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/12b4cc8e-77c7-466d-ab37-d645a64658ca.jpg?rect=0,0,3705,2084&width=630&fm=jpeg&q=60"
+      "title": "Literatur:Kassensturz der Trauer",
+      "teaser": "Elfriede Jelinek veröffentlicht auf ihrer Homepage mit „Achtung, Abfahrt!“ ein Requiem zum Tod ihres Mannes: intim, weltumspannend, bewegend. Es soll, sagt die Dichterin, ihr letzter literarischer Text gewesen sein.",
+      "url": "https://www.sueddeutsche.de/kultur/elfriede-jelinek-letzter-text-achtung-abfahrt-homepage-li.3601879",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/90f022a3-8c99-40ca-bfcb-011c7565e8b8.jpg?rect=0,592,3000,1687&width=465&fm=jpeg&q=60"
     },
     {
-      "title": "Skispringen in Garmisch-Partenkirchen:Anna-Fay Scharfenberg springt sensationell aufs Podest",
-      "url": "https://www.sueddeutsche.de/sport/wintersport-skispringen-frauen-garmisch-partenkirchen-scharfenberg-li.3603375",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/80c0753d-ef1b-4f1a-927d-c6511e80535a.jpg?rect=219,0,3561,2671&width=217&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusSportpolitik:Das Jahr, in dem Gianni Infantino beinahe den Fußball zerstörte",
-      "url": "https://www.sueddeutsche.de/sport/fifa-infantino-trump-korruption-affaeren-wiederwahl-ermittlungen-li.3600059",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/4ce2a50b-f705-4b15-bebf-d28ed185af7c.jpg?rect=101,0,3297,2473&width=217&fm=jpeg&q=60"
-    },
-    {
-      "title": "Spielfilmtipps zum Jahreswechsel:Besser als die Buchvorlage",
-      "teaser": "„Little Women“, „Die Verurteilten“, „Er ist wieder da“ und „Forrest Gump“: die besten Filme im Fernsehen an Silvester und Neujahr.",
-      "url": "https://www.sueddeutsche.de/medien/tv-tipps-film-fernseh-programm-jahreswechsel-silvester-neujahr-li.3596233",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/7040345c-f50c-4f74-bbb6-0b3e5e13b34e.jpg?rect=0,71,4000,2250&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "Psychologie:Ist es am Ende besser, ein Pessimist zu sein?",
-      "teaser": "Wovon unsere Erinnerungen bestimmt werden und wie das Gehirn uns täuschen kann: Der Neurowissenschaftler Albert Moukheiber findet auf große Fragen überraschend einfache Antworten.",
-      "url": "https://www.sueddeutsche.de/leben/albert-moukheiber-neurowissenschaft-meditation-psychologie-interview-li.3566418",
-      "image_url": "https://www.sueddeutsche.de/2026/12/04/6e1cd5de-fb6c-4c9b-9b49-369d379c8e45.jpg?rect=0,297,3176,1786&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "Kunst:Das Bodybildungsbürgertum",
-      "teaser": "Zentraler Gegenstand des Ausstellungsjahres 2026 war der menschliche Körper. Er performte, machte Gymnastik oder stand sich die Beine in den Bauch. Ein letztes Aufbäumen des Humanismus?",
-      "url": "https://www.sueddeutsche.de/kultur/kunst-museen-fitness-biennale-venedig-li.3590920",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/9f82c05e-e4c3-476c-8ee4-bf4d39787697.jpg?rect=0,303,4000,2250&width=465&fm=jpeg&q=60"
-    },
-    {
-      "title": "Ideengeschichte:Ein konservativer Optimist",
-      "teaser": "Hermann Lübbe ist der Last Man Standing der skeptischen Generation der deutschen Philosophie. Heute feiert er seinen 100. Geburtstag. Sein nervenstarker Liberalismus verdient es, wiederentdeckt zu werden.",
-      "url": "https://www.sueddeutsche.de/kultur/hermann-luebbe-100-geburtstag-philosoph-li.3602202",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/6b6225db-48db-4e7c-ab3e-ff2538ea1433.jpg?rect=0,18,3235,1820&width=465&fm=jpeg&q=60"
+      "title": "Gesundheit:Warum Eisbaden dem Körper guttut",
+      "teaser": "Wachwerden im neuen Jahr: Über die belebende Wirkung des Eisbadens – und wo die besten Spots sind.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/stil/eisbaden-muenchen-fitness-gesundheit-e107902/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/e6c6f8db-c46a-46de-ba18-a884b7059d4b.jpg?rect=0,221,4000,2250&width=465&fm=jpeg&q=60"
     },
     {
       "title": "The AtlanticTexte aus „The Atlantic“ im Original:Trumps Jahr des Scheiterns. Die Aufsteigerin. Wie Musk sich selbst sieht. Und mehr",
@@ -461,36 +455,36 @@
       "image_url": "https://www.sueddeutsche.de/2025/03/12/da5a17a4-e5be-4b19-8d2a-436952bbd289.jpeg?rect=0,0,1600,1200&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Jahresrückblick 2026:Die Top-Themen aus der Bayern-Redaktion",
-      "teaser": "Die Kommunalwahlen, der unerwartete Tod von Hubert Aiwanger, das abgebrannte Kehlsteinhaus und mehr – diese Themen haben Sie besonders interessiert.",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/bayern/bayern-jahresrueckblick-aiwanger-soeder-kommunalwahlen-kehlsteinhaus-homoeopathie-benzinpreise-halemba-e420034/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/884b9859-a4fb-4a2e-8c22-003f534dc3b4.jpg?rect=0,208,4000,2249&width=630&fm=jpeg&q=60"
+      "title": "Kommunalpolitik:„Ich würde lieber die Kosten der Legasthenie-Therapie für einen Millionärssohn streichen“",
+      "teaser": "Bayerns Landkreis-Präsident Thomas Karmasin erklärt, warum er stattdessen den Ärmsten Zulagen wegnehmen muss, die Krise der Kommunen ein Problem für den Staat ist und er nicht enttäuscht ist vom Bundeskanzler.",
+      "url": "https://www.sueddeutsche.de/muenchen/fuerstenfeldbruck/thomas-karmasin-landrat-fuerstenfeldbruck-kommunalfinanzen-interview-li.3587446",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/9d5ba975-477e-45d3-9c7e-202cb10681b7.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusFreie Wähler:Die Aufsteigerin",
-      "url": "https://www.sueddeutsche.de/bayern/sonja-rahm-freie-waehler-hubert-aiwanger-landraetin-rhoen-grabfeld-li.3594707",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/eb50e4ce-e57f-4ef3-a12c-251275801bd3.jpg?rect=117,0,3663,2747&width=217&fm=jpeg&q=60"
+      "title": "SZ PlusResozialisierung:Wie gelingt ein neues Leben nach dem Gefängnis?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/bayern/justiz-haft-resozialisierung-veronika-fischer-neuanfang-e392272/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/41dc78ca-c2b7-4aa2-ba31-031d52540a72.jpg?rect=424,0,3548,2661&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusJahresrückblick:Wie ein Oberbürgermeister seine Stadt durch die Finanzkrise steuert",
-      "url": "https://www.sueddeutsche.de/bayern/kaufbeuren-finanzkrise-stefan-bosse-kommunen-bayern-li.3598300",
-      "image_url": "https://www.sueddeutsche.de/2026/12/18/f471b998-e00c-4fa5-80e1-2d4506e2f573.jpg?rect=404,534,2836,2127&width=217&fm=jpeg&q=60"
+      "title": "Silvester in Bayern:Verletzte und Brände durch Böller",
+      "url": "https://www.sueddeutsche.de/bayern/forchheim-zandt-straubing-passau-feuerwerk-silvester-streit-waffe-brand-li.3603576",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/7f2bc07d-6670-4cca-8dac-fbb7a2eca90d.jpg?rect=210,0,3359,2519&width=217&fm=jpeg&q=60"
+    },
+    {
+      "title": "US-Angriff auf Kuba:„Ich habe keine Ahnung, was das sollte“",
+      "teaser": "Dort, wo Trump seine Bomben hingeschickt hat, verkauft Señora Kenia ihren Kaffee. Sie und ihre Kunden verstehen bis heute nicht, zu welchem Zweck die USA Kuba angegriffen haben.",
+      "url": "https://www.sueddeutsche.de/politik/kuba-kaffee-senora-kenia-li.3603379",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/a698378b-545a-4abf-97d2-8feb26ba0d19.jpg?rect=406,186,2621,1474&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusUSA:Auffällig, wie laut J. D. Vance zu Kuba schweigt",
+      "url": "https://www.sueddeutsche.de/politik/j-d-vance-kuba-donald-trump-marco-rubio-pete-hegseth-li.3603089",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/e6610a97-7fa2-4404-b374-3bf9af8c5729.jpg?rect=801,71,2185,1639&width=217&fm=jpeg&q=60"
     },
     {
       "title": "US-Angriff auf Havanna:Für „little Marco“ könnte in Kuba ein Traum wahr werden",
-      "teaser": "Trumps Außenminister Marco Rubio wollte schon als Kind eine große Rolle auf der Heimatinsel seiner Eltern spielen. Nun entscheidet sich, ob er US-Präsident werden könnte – oder politisch abstürzt.",
       "url": "https://www.sueddeutsche.de/politik/usa-rubio-trump-kuba-li.3602468",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/df3233dd-877f-46f5-af1f-35990ca196f2.jpg?rect=116,443,3801,2138&width=630&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusKuba:„Bomben bringen keine Freiheit“",
-      "url": "https://www.sueddeutsche.de/politik/trump-angriff-havanna-kubaner-stimmen-li.3602205",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/8cf7debd-5bbb-49f6-ba7a-36a14d291338.jpg?rect=222,0,3556,2667&width=217&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusKuba:Der Präsident, der nur wenig zu befürchten hat",
-      "url": "https://www.sueddeutsche.de/politik/kuba-praesident-miguel-diaz-canel-raul-castro-li.3602209",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/3340e070-5c8f-473d-8eaa-7537321a7d12.jpg?rect=223,0,3555,2666&width=217&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/df3233dd-877f-46f5-af1f-35990ca196f2.jpg?rect=222,0,3556,2667&width=217&fm=jpeg&q=60"
     },
     {
       "title": "SZ Dossier Geoökonomie:Deutschlands verzerrtes Weltbild auf Weltkarten",
@@ -505,20 +499,20 @@
       "image_url": "https://www.sueddeutsche.de/2025/12/16/4fdf9d66-3fc1-4aea-852d-8f0dbc7702ed.png?rect=0,0,4000,2250&width=465&fm=png&q=60"
     },
     {
-      "title": "Verkehr:Jeder vierte Neuwagen war 2026 ein Elektroauto",
-      "teaser": "800 000 neue Elektroautos: Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord. Auch die Lade-Infrastruktur soll weiter wachsen.",
-      "url": "https://www.sueddeutsche.de/wirtschaft/zulassung-rekord-elektro-praemie-automarkt-li.3603226",
-      "image_url": "https://www.sueddeutsche.de/2026/12/31/1df3f613-7ed1-45cc-8115-3151efa262a1.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "Armut im Alter:„Sie müssen auf dem Amt die Hosen runterlassen“",
+      "teaser": "Auch mit 70 Jahren muss Inga Müller noch arbeiten, weil die Rente nicht reicht. Also doch besser Hilfe vom Staat? Auf gar keinen Fall, sagt Müller. Lieber betet sie.",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/wirtschaft/rente-alter-altersarmut-rentnerin-reformen-e270749/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/e22c4d8a-5d08-4272-adb0-2078bb2f3f80.jpg?rect=487,270,3095,1741&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusBiotechnologie:Das Comeback der Biontech-Gründer beginnt mit einem Zerwürfnis",
-      "url": "https://www.sueddeutsche.de/wirtschaft/oezlem-tuereci-ugur-sahin-biontech-gruendung-arife-li.3602511",
-      "image_url": "https://www.sueddeutsche.de/2022/07/08/a8e39a4b-4d7d-4a90-8cc1-45349fe05b88.jpeg?rect=77,0,1200,900&width=217&fm=jpeg&q=60"
+      "title": "SZ PlusKritische Rohstoffe:Der Stoff, aus dem die Panzer und Raketen sind",
+      "url": "https://www.sueddeutsche.de/wirtschaft/wolfram-china-ruestungsindustrie-kritische-rohstoffe-geopolitik-li.3596135",
+      "image_url": "https://www.sueddeutsche.de/2026/12/29/3d5b8b0b-35e3-4e1a-846f-32b86bca0753.jpg?rect=80,0,3556,2667&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Luxusmarke Gucci:Kunden beleidigen? Keine gute Idee",
-      "url": "https://www.sueddeutsche.de/wirtschaft/gucci-kering-chef-aeusserungen-li.3603054",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/17e796d5-a8f9-4893-a6b6-8e61a7d28141.jpg?rect=222,0,3556,2667&width=217&fm=jpeg&q=60"
+      "title": "SZ PlusComputerspiel Final Fantasy:Hier können auch Buchhalterinnen Prinzessinnen sein",
+      "url": "https://www.sueddeutsche.de/wirtschaft/final-fantasy-videospiel-fan-festival-tokio-rollenspiel-li.3557686",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/cda63b50-1005-411d-8c8e-9fce36fd42af.jpg?rect=1122,372,1921,1441&width=217&fm=jpeg&q=60"
     },
     {
       "title": "Streit um Gedenkstätte:Wie gedenkt man so vieler toter Jugendlicher?",
@@ -599,8 +593,13 @@
     {
       "title": "Momentaufnahmen im Dezember:Bilder des Tages",
       "teaser": "Schönes, Erschreckendes, Absurdes und ganz Alltägliches: Momentaufnahmen aus allen Ecken der Welt, laufend aktualisiert.",
-      "url": "https://www.sueddeutsche.de/leben/momentaufnahmen-im-dezember-bilder-des-tages-li.3602459",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/315e76af-c1c0-4c40-874c-93ccf23cf489.jpg?rect=198,464,2708,1523&width=630&fm=jpeg&q=60"
+      "url": "https://www.sueddeutsche.de/leben/momentaufnahmen-im-dezember-bilder-des-tages-li.3602889",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/a947bc1a-6717-4ee2-a7ee-778e87b83f29.jpg?rect=0,209,4000,2250&width=630&fm=jpeg&q=60"
+    },
+    {
+      "title": "SZ PlusMoment mal:Bilder der Woche",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/bilder-der-woche-fotografie-e434956/",
+      "image_url": "https://www.sueddeutsche.de/2026/12/28/bbea1b3f-8ef1-4ab1-8702-816f99447101.jpg?rect=220,0,3560,2670&width=217&fm=jpeg&q=60"
     },
     {
       "title": "SZ PlusEinmal im Leben:Silvester in Sydney feiern",
@@ -608,25 +607,20 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/23/2ed2e001-b424-4cff-8b3d-a1c7b137eafd.jpg?rect=222,0,3556,2667&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusMoment mal:Bilder der Woche",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/gesellschaft/bilder-der-woche-fotografie-e981704/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/22/4e048e47-0e8f-4173-b634-b1be081b24e6.jpg?rect=226,0,3556,2667&width=217&fm=jpeg&q=60"
+      "title": "Künstliche Intelligenz:Ist da drin jemand?",
+      "teaser": "Das KI-Labor Anthropic bereitet sich darauf vor, dass sein Modell Claude Bewusstsein erlangen könnte. Mit der Forschung an künstlicher Subjektivität hat eine gefährliche, aber philosophisch hochinteressante Epoche begonnen.",
+      "url": "https://www.sueddeutsche.de/kultur/bewusstsein-risiken-david-chalmers-daniel-dennett-openai-claude-li.3593207",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/568d8dd8-5fce-4864-aa46-62e7f75b7ddf.jpg?rect=0,1587,3240,1822&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "Literatur:Kassensturz der Trauer",
-      "teaser": "Elfriede Jelinek veröffentlicht auf ihrer Homepage mit „Achtung, Abfahrt!“ ein Requiem zum Tod ihres Mannes: intim, weltumspannend, bewegend. Es soll, sagt die Dichterin, ihr letzter literarischer Text gewesen sein.",
-      "url": "https://www.sueddeutsche.de/kultur/elfriede-jelinek-letzter-text-achtung-abfahrt-homepage-li.3601879",
-      "image_url": "https://www.sueddeutsche.de/2026/12/29/90f022a3-8c99-40ca-bfcb-011c7565e8b8.jpg?rect=0,592,3000,1687&width=630&fm=jpeg&q=60"
+      "title": "SZ PlusAfghanistan:„Ich hoffe, dass alle Frauen eines Tages einen sicheren Ort finden“",
+      "url": "https://www.sueddeutsche.de/kultur/afghanistan-shida-bazyar-benafsha-frauenrechte-taliban-li.3590416",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/283435f1-e890-46e8-a911-1d341fc60f26.jpg?rect=363,0,3556,2667&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusChow-Chow im Vatikan:Der Hund Gottes",
-      "url": "https://www.sueddeutsche.de/kultur/papst-leo-haustier-der-hund-gottes-max-chow-chow-li.3602878",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/b504136f-931e-4d07-b2f3-8714a7c263b0.jpg?rect=0,0,4000,3000&width=217&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusUS-Angriff:„Kuba war nie eine Gefahr für die USA und kann auch keine sein“",
-      "url": "https://www.sueddeutsche.de/kultur/kuba-interview-rainer-schultz-trump-li.3602117",
-      "image_url": "https://www.sueddeutsche.de/2026/12/28/1ef5bd1c-da92-4b8e-aa3f-566395c2bec3.jpg?rect=185,0,3555,2666&width=217&fm=jpeg&q=60"
+      "title": "SZ PlusInterview:„Der Rassismus spielt mit mir“",
+      "url": "https://www.sueddeutsche.de/kultur/kida-ramadan-berlin-buergermeister-nader-saeivar-film-homosexualitaet-migranten-li.3602123",
+      "image_url": "https://www.sueddeutsche.de/2026/12/31/b9da8c7a-68d3-47d3-8c30-2a17074e42b2.jpg?rect=17,82,2400,1800&width=217&fm=jpeg&q=60"
     },
     {
       "title": "Journalismus:Probier's mal mit Zuversicht",
@@ -635,19 +629,25 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/29/19c3e114-f6e0-4f79-8ee2-5248090b0247.jpg?rect=0,87,3750,2109&width=630&fm=jpeg&q=60"
     },
     {
+      "title": "SZ PlusZeitgeschichte:Als das Fernsehen noch andere Skandale lieferte",
+      "url": "https://www.sueddeutsche.de/medien/panorama-spiegel-npd-springer-apo-li.3602410",
+      "image_url": "https://www.sueddeutsche.de/2026/12/30/b36875bc-160c-4916-a334-7ad1704e7edf.jpg?rect=440,0,3208,2406&width=217&fm=jpeg&q=60"
+    },
+    {
       "title": "ARD und ZDF:Diese Programme fallen jetzt weg",
       "url": "https://www.sueddeutsche.de/medien/jahreswechsel-diese-programme-fallen-weg-bei-ard-zdf-li.3602906",
       "image_url": "https://www.sueddeutsche.de/2026/12/31/08935574-bffd-41e5-959a-e91aa11b5145.jpg?rect=237,0,3527,2645&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "SZ PlusSerie „The Audacity“:Hier sterben alle Ideale",
-      "url": "https://www.sueddeutsche.de/medien/silicon-valley-satire-drama-the-audactiy-li.3598315",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/9e1adfc1-fd5b-415c-a1d9-d217f4a57b28.jpg?rect=295,128,1678,1259&width=217&fm=jpeg&q=60"
+      "title": "Psychologie:Wie sich Horrorliebhaber und Romantikfans unterscheiden",
+      "teaser": "Kino statt Diagnosebogen: Psychologen haben ermittelt, was der Filmgeschmack über die Persönlichkeit eines Menschen aussagt.",
+      "url": "https://www.sueddeutsche.de/wissen/psychologie-filmgeschmack-persoenlichkeit-big-five-kino-li.3600123",
+      "image_url": "https://www.sueddeutsche.de/2022/06/15/d7e9648c-33c9-43f6-a906-a7a0ad8b9ed9.jpeg?rect=0,51,1419,798&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "MeinungKI-Beweise:Die Mathematik muss herausfinden, wozu sie eigentlich da ist",
-      "url": "https://www.sueddeutsche.de/wissen/mathematik-kuenstliche-intelligenz-millennium-probleme-kommentar-2027-li.3602485",
-      "image_url": "https://www.sueddeutsche.de/2026/12/30/5292725c-19f1-4cff-8126-215671a37cad.jpg?rect=0,199,4000,2250&width=630&fm=jpeg&q=60"
+      "title": "Psychologie:Wir sollten uns alle schämen",
+      "url": "https://www.sueddeutsche.de/wissen/scham-psychologie-emotionen-evolutionspsychologie-gesellschaft-li.3492877",
+      "image_url": "https://www.sueddeutsche.de/2026/12/22/524a7fed-85c3-457d-8b99-7c83e82e56d8.jpg?rect=0,106,1920,1440&width=217&fm=jpeg&q=60"
     },
     {
       "title": "SZ PlusRegionale Lebenserwartung:Warum Männer in Bayern länger leben als in Sachsen-Anhalt",
@@ -655,25 +655,20 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/30/68ec48e7-417b-4680-a9ae-2f1f5b57545e.png?rect=260,0,1558,1169&width=217&fm=png&q=60"
     },
     {
-      "title": "SZ PlusPsychologie:Ohne Mühe wird es fad",
-      "url": "https://www.sueddeutsche.de/wissen/psychologie-gute-vorsaetze-anstrengung-sinn-gewissenhaftigkeit-li.3602457",
-      "image_url": "https://www.sueddeutsche.de/2026/04/28/ff7fd099-22f1-40aa-9512-a1f5f03af5b8.jpg?rect=222,0,3556,2667&width=217&fm=jpeg&q=60"
+      "title": "SZ-Kolumne:Wie gesund ist...Schlanksein?",
+      "teaser": "Wer dünn ist, gilt als schöner und disziplinierter. Doch wo das gesunde Gewicht liegt, ist umstritten - und manchmal sind ein paar Pfunde mehr sogar besser.",
+      "url": "https://www.sueddeutsche.de/gesundheit/bmi-normalgewicht-uebergewicht-li.3596184",
+      "image_url": "https://www.sueddeutsche.de/2026/12/15/937f8b0b-9eab-47bd-bc3b-a27d9519a412.jpg?rect=0,306,4000,2250&width=630&fm=jpeg&q=60"
     },
     {
-      "title": "SZ MagazinGesundheit:Die besten Tipps für den Neustart im Gym",
-      "teaser": "Fitnessstudios sind für viele einschüchternd. Womit starten? Wie eine Routine finden, die man durchhält? Und was hilft gegen die Sorge, sich vor den Stammgästen zu blamieren? Eine Trainerin und ein Sportwissenschaftler geben Starthilfe.",
+      "title": "SZ PlusSZ MagazinGesundheit:Die besten Tipps für den Neustart im Gym",
       "url": "https://www.sueddeutsche.de/magazin/gesundheit/krafttraining-fitnessstudio-gesundheit-muskelaufbau-li.3593608",
-      "image_url": "https://www.sueddeutsche.de/2026/12/09/e0f3a6af-ca46-461c-a1e8-b25878f1abaa.jpg?rect=0,333,4000,2250&width=630&fm=jpeg&q=60"
+      "image_url": "https://www.sueddeutsche.de/2026/12/09/e0f3a6af-ca46-461c-a1e8-b25878f1abaa.jpg?rect=56,0,3888,2916&width=217&fm=jpeg&q=60"
     },
     {
       "title": "SZ PlusFeuerwerk:Brandwunden, verletzte Augen, abgesprengte Finger",
       "url": "https://www.sueddeutsche.de/gesundheit/boeller-verletzungen-verbot-aerzte-kliniken-li.3598256",
       "image_url": "https://www.sueddeutsche.de/2026/12/22/96d2b848-c366-4661-8b45-ad31e103babf.jpg?rect=233,0,3535,2651&width=217&fm=jpeg&q=60"
-    },
-    {
-      "title": "SZ PlusSZ MagazinGesundheit:»Hörgeräte halten das Hirn jung«",
-      "url": "https://www.sueddeutsche.de/magazin/gesundheit/hoerverlust-schwerhoerigkeit-hoergeraete-demenz-li.3588409",
-      "image_url": "https://www.sueddeutsche.de/2026/12/04/86de19b1-89e1-4274-8f66-b5307908514c.jpg?rect=199,0,3181,2386&width=217&fm=jpeg&q=60"
     },
     {
       "title": "Weltreise:„Die Welt ist so viel schöner, als wir dachten!“",
@@ -730,46 +725,46 @@
       "image_url": "https://www.sueddeutsche.de/2026/12/16/8dfd5c32-49af-462f-87af-659e84e3fb02.png?rect=0,0,2343,1318&width=630&fm=png&q=60"
     },
     {
-      "title": "SZ PlusGesundheit:Warum Eisbaden dem Körper guttut",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/stil/eisbaden-muenchen-fitness-gesundheit-e107902/",
-      "image_url": "https://www.sueddeutsche.de/2026/12/28/e6c6f8db-c46a-46de-ba18-a884b7059d4b.jpg?rect=204,0,3592,2694&width=217&fm=jpeg&q=60"
-    },
-    {
       "title": "SZ PlusBio-Produkte im Test:„Ein rundum gelungener Porridge“",
       "url": "https://www.sueddeutsche.de/projekte/artikel/stil/porridge-bio-test-fruehstueck-e562987/",
       "image_url": "https://www.sueddeutsche.de/2026/12/23/f314faee-abba-4021-8358-b33923a5919f.jpg?rect=155,0,2489,1867&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Jahreswechsel:Vermummte zünden Sperrmüll an und bewerfen haltende Autos",
-      "url": "https://www.sueddeutsche.de/panorama/jahreswechsel-vermummte-zuenden-sperrmuell-an-und-bewerfen-haltende-autos-dpa.urn-newsml-dpa-com-20090101-270101-930-226605"
+      "title": "Rechtskolumne:Wo ist der beste Platz für die Wärmepumpe?",
+      "url": "https://www.sueddeutsche.de/stil/waermepumpe-laerm-standort-nachbarn-hauseigentuemer-abstandsregeln-li.3573851",
+      "image_url": "https://www.sueddeutsche.de/2026/11/24/259aa7d5-da7c-412f-b034-b598e0fe1d38.jpg?rect=281,0,3439,2579&width=217&fm=jpeg&q=60"
     },
     {
-      "title": "Fußball-Nationalmannschaft:„Bock“ auf mehr: Darum geht's im ersten ganzen Klopp-Jahr",
-      "url": "https://www.sueddeutsche.de/panorama/fussball-nationalmannschaft-bock-auf-mehr-darum-geht-s-im-ersten-ganzen-klopp-jahr-dpa.urn-newsml-dpa-com-20090101-270101-930-226588"
+      "title": "Bundespolizei:Waffen und Messer in Silvesternacht an Berliner Bahnhöfen",
+      "url": "https://www.sueddeutsche.de/panorama/bundespolizei-waffen-und-messer-in-silvesternacht-an-berliner-bahnhoefen-dpa.urn-newsml-dpa-com-20090101-270101-930-228684"
     },
     {
-      "title": "Silvesternacht:Feuerwerk setzt zwei Autos und eine Hausfassade in Brand",
-      "url": "https://www.sueddeutsche.de/panorama/silvesternacht-feuerwerk-setzt-zwei-autos-und-eine-hausfassade-in-brand-dpa.urn-newsml-dpa-com-20090101-270101-930-226581"
+      "title": "Kita-Gebühren:Kitas im Saarland seit Neujahr kostenfrei",
+      "url": "https://www.sueddeutsche.de/leben/kita-gebuehren-kitas-im-saarland-seit-neujahr-kostenfrei-dpa.urn-newsml-dpa-com-20090101-270101-930-228676"
     },
     {
-      "title": "Bilanz der Silvesternacht:Rund 20 Böllerverletzte im Berliner Unfallkrankenhaus",
-      "url": "https://www.sueddeutsche.de/panorama/bilanz-der-silvesternacht-rund-20-boellerverletzte-im-berliner-unfallkrankenhaus-dpa.urn-newsml-dpa-com-20090101-270101-930-226573"
+      "title": "Silvesternacht:So verlief der Jahreswechsel in Thüringen",
+      "url": "https://www.sueddeutsche.de/panorama/silvesternacht-so-verlief-der-jahreswechsel-in-thueringen-dpa.urn-newsml-dpa-com-20090101-270101-930-226121"
     },
     {
-      "title": "Kriminalität:Nächtlicher Knall - Unbekannte sprengen Zigarettenautomaten",
-      "url": "https://www.sueddeutsche.de/panorama/kriminalitaet-naechtlicher-knall-unbekannte-sprengen-zigarettenautomaten-dpa.urn-newsml-dpa-com-20090101-270101-930-226564"
+      "title": "Nach US-Angriff:Jahrestag der Revolution: Kubas Führung zeigt Zuversicht",
+      "url": "https://www.sueddeutsche.de/politik/nach-us-angriff-jahrestag-der-revolution-kubas-fuehrung-zeigt-zuversicht-dpa.urn-newsml-dpa-com-20090101-270101-930-227604"
     },
     {
-      "title": "Jahreswechsel:2027 startet meist friedlich - Wieder tödliche Böllerunfälle",
-      "url": "https://www.sueddeutsche.de/panorama/jahreswechsel-2027-startet-meist-friedlich-wieder-toedliche-boellerunfaelle-dpa.urn-newsml-dpa-com-20090101-261231-930-225139"
+      "title": "Preise:Schwesig fordert Übergewinnsteuer für günstigeren Sprit",
+      "url": "https://www.sueddeutsche.de/auto/preise-schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit-dpa.urn-newsml-dpa-com-20090101-270101-930-228660"
     },
     {
-      "title": "Feuer in Silvesternacht:Brand in Mehrfamilienhaus - Nachbarn retten Bewusstlose",
-      "url": "https://www.sueddeutsche.de/bayern/feuer-in-silvesternacht-brand-in-mehrfamilienhaus-nachbarn-retten-bewusstlose-dpa.urn-newsml-dpa-com-20090101-270101-930-226539"
+      "title": "Schwerer Verkehrsunfall:Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
+      "url": "https://www.sueddeutsche.de/panorama/schwerer-verkehrsunfall-auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt-dpa.urn-newsml-dpa-com-20090101-270101-930-228646"
     },
     {
-      "title": "Brand:Wohnhaus brennt - Ursache zunächst unklar",
-      "url": "https://www.sueddeutsche.de/panorama/brand-wohnhaus-brennt-ursache-zunaechst-unklar-dpa.urn-newsml-dpa-com-20090101-270101-930-226530"
+      "title": "Welthandel:EU und Indonesien bauen Zölle ab",
+      "url": "https://www.sueddeutsche.de/wirtschaft/welthandel-eu-und-indonesien-bauen-zoelle-ab-dpa.urn-newsml-dpa-com-20090101-270101-930-228637"
+    },
+    {
+      "title": "Einsatz:Silvester in Baden-Württemberg: Elf Polizisten verletzt",
+      "url": "https://www.sueddeutsche.de/panorama/einsatz-silvester-in-baden-wuerttemberg-elf-polizisten-verletzt-dpa.urn-newsml-dpa-com-20090101-270101-930-228618"
     },
     {
       "title": "Adventskalender:Alle Jahre wieder – das große Gewinnspiel",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:59+00:00",
+  "timestamp": "2027-01-01T16:10:59+00:00",
   "url": "https://www.heise.de/newsticker/entertainment/",
   "response": {
     "status": 200
@@ -20,6 +20,11 @@
   ],
   "articles": [
     {
+      "title": "VideoreportageDIY-Wärmepumpe: Wie man als Hobby-Handwerker 10.000 Euro spart",
+      "teaser": "Wie ein Hausbesitzer seine Wärmepumpe selbst einbaute, 10.000 Euro sparte und welche Hürden er dabei meistern musste – ein Videobeitrag.",
+      "url": "https://www.heise.de/hintergrund/DIY-Waermepumpe-Wie-man-als-Hobby-Handwerker-10-000-Euro-spart-11199114.html"
+    },
+    {
       "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
       "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
       "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
@@ -36,12 +41,6 @@
       "teaser": "Es müssen nicht immer teure AirPods sein. Mit den EarPods bietet Apple kostengünstige Ohrhörer mit Strippe an. Diese Modelle gibt es.",
       "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
       "image_title": "EarPods von Apple"
-    },
-    {
-      "title": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5",
-      "teaser": "Ein Open-Source-Projekt soll PS-VR2-Spiele mit Meta Quest spielbar machen. Die PS5 streamt sie drahtlos auf Metas VR-Brille. Dafür ist ein Jailbreak nötig.",
-      "url": "https://www.heise.de/news/Meta-Quest-statt-PS-VR2-Open-Source-Projekt-streamt-VR-Spiele-drahtlos-von-PS5-11572935.html",
-      "image_title": "Meta Quest 2 mit Touch-Controllern und Playstation VR2 mit Sense-Controllern vor weißem Hintergrund."
     },
     {
       "title": "TestsTatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
@@ -62,6 +61,12 @@
       "title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
       "teaser": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5",
+      "teaser": "Ein Open-Source-Projekt soll PS-VR2-Spiele mit Meta Quest spielbar machen. Die PS5 streamt sie drahtlos auf Metas VR-Brille. Dafür ist ein Jailbreak nötig.",
+      "url": "https://www.heise.de/news/Meta-Quest-statt-PS-VR2-Open-Source-Projekt-streamt-VR-Spiele-drahtlos-von-PS5-11572935.html",
+      "image_title": "Meta Quest 2 mit Touch-Controllern und Playstation VR2 mit Sense-Controllern vor weißem Hintergrund."
     },
     {
       "title": "Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem",
@@ -138,11 +143,6 @@
       "title": "USB-Handwärmer Gaiatop HW-16 im Test: Hunden und Avocados wärmen die Hände",
       "teaser": "Die Akku-Handwärmer von Gaiatop sehen aus wie fröhliche Hunde. Hinter dem verspielten Design steckt ausgewachsene Technik. Wir haben sie getestet.",
       "url": "https://www.heise.de/bestenlisten/testbericht/usb-handwaermer-gaiatop-hw-16-im-test-hunden-und-avocados-waermen-die-haende/52ts8ng?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
-    },
-    {
-      "title": "Hell, günstig & mit Netflix: 36 Full-HD-Beamer im Test – das sind die 10 besten",
-      "teaser": "Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen, welcher hell, scharf und leise genug ist.",
-      "url": "https://www.heise.de/bestenlisten/testsieger/hell-guenstig-und-mit-netflix-36-full-hd-beamer-im-test-das-sind-die-10-besten/qpx0dvs?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
     },
     {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",

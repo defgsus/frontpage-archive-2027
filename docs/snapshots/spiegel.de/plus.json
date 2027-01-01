@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:53:58+00:00",
+  "timestamp": "2027-01-01T16:10:59+00:00",
   "url": "https://www.spiegel.de/plus/",
   "response": {
     "status": 200
@@ -38,10 +38,43 @@
   ],
   "articles": [
     {
+      "title": "Krise des transatlantischen Bündnisses Der Zerstörer Trump – und die vergeudeten Jahre von Merkel und Scholz",
+      "teaser": "Die zweite Präsidentschaft von Donald Trump trifft Deutschland mit solcher Härte, weil Angela Merkel und Olaf Scholz es versäumt haben, Europa auf die neue Zeit vorzubereiten. Rekonstruktion eines politischen Versagens. Von René Pfister, Berlin",
+      "url": "https://www.spiegel.de/politik/deutschland/wie-angela-merkel-und-olaf-scholz-beim-umgang-mit-dem-problem-donald-trump-versagten-a-5bf98553-e454-44d0-93e5-c2e01398b173",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/89c09473-8565-451d-976a-d916ba546caa_w488_r1.5_fpx33.33_fpy50.jpg",
+      "image_title": "Der Zerstörer Trump – und die vergeudeten Jahre von Merkel und Scholz - Jonathan Ernst / REUTERS",
+      "author": "René Pfister, Berlin"
+    },
+    {
+      "title": "GENUSS Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten",
+      "teaser": "Sie möchten im neuen Jahr kulinarisch die Welt erkunden und sich neue Rezepte erkochen? Dann haben wir die passende Lektüre für Sie: auf nach Taiwan, nach Südafrika und Brasilien!",
+      "url": "https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278",
+      "image_title": "Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten - Pepino De Mar Studio / Stocksy"
+    },
+    {
+      "title": "Der Schnellcheck zum Lindholm-»Tatort« Kinder an die Waffen, heut feiern wir Schützenfest!",
+      "teaser": "Schießstand im Hobbykeller, Alphamännchen mit kurzer Lunte: Kommissarin Lindholm ermittelt unter Sportschützen. Ein Aufreger-»Tatort«, der am stärksten wirkt, wenn er am leisesten ist. Von Christian Buß",
+      "url": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-charlotte-lindholm-schuetzenfest-im-schnellcheck-a-c58f16cf-2ddf-4bd8-92d5-114a5d41e9e1",
+      "image_title": "Kinder an die Waffen, heut feiern wir Schützenfest! - Frizzi Kurkhaus / NDR",
+      "author": "Christian Buß"
+    },
+    {
+      "title": "Adenauers Liebesbriefe »Du gefielst mir als unreifes, junges Ding«",
+      "teaser": "Deutschlands Gründungskanzler Konrad Adenauer war fast 50 Jahre älter als die Nachbarstochter – aber schwer in sie verliebt. Nun erscheinen seine Briefe. Von Klaus Wiegrefe",
+      "url": "https://www.spiegel.de/panorama/konrad-adenauer-liebesbriefe-aufgetaucht-sie-war-knapp-50-jahre-juenger-a-0f68a148-d3b9-45e1-bf40-471b338fd46d",
+      "image_title": "»Du gefielst mir als unreifes, junges Ding« - Privat",
+      "author": "Klaus Wiegrefe"
+    },
+    {
+      "title": "Neues Jahr, neues Glück Diese Vorsätze sind Wirklichkeit geworden. Also, nicht ganz alle. Aber manche (fast)",
+      "teaser": "Mehr Sport, gesünder essen, einmal mit Freundinnen auf der Dachterrasse schlafen: Vorgenommen hatten wir uns für 2026 viel. Geschafft haben wir … nun ja. Lesen Sie selbst.",
+      "url": "https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8",
+      "image_title": "Diese Vorsätze sind Wirklichkeit geworden. Also, nicht ganz alle. Aber manche (fast) - Mengwen Cao / Moment / Getty Images"
+    },
+    {
       "title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«?",
       "teaser": "Von Elisa von Hof",
       "url": "https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/a00e1f2f-9b8b-4092-9491-32606c6e3fa7_w488_r1.5_fpx51_fpy33.jpg",
       "image_title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«? - Dirk Bartling / ZDF",
       "author": "Elisa von Hof"
     },
@@ -51,12 +84,6 @@
       "url": "https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0",
       "image_title": "Was koche ich schnell aus den Zutaten, die ich schon im Haus habe? - DER SPIEGEL; Fotos: Maximilian Probst / DER SPIEGEL, Cavan Images / Getty Images",
       "author": "Mohamed Amjahid, Stefanie Hiekmann und Johann Lafer"
-    },
-    {
-      "title": "GENUSS Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten",
-      "teaser": "Sie möchten im neuen Jahr kulinarisch die Welt erkunden und sich neue Rezepte erkochen? Dann haben wir die passende Lektüre für Sie: auf nach Taiwan, nach Südafrika und Brasilien!",
-      "url": "https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278",
-      "image_title": "Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten - Pepino De Mar Studio / Stocksy"
     },
     {
       "title": "Kriege, Krisen, Wahlen Sieben Fragen, die 2027 über unsere Welt entscheiden",
@@ -140,31 +167,6 @@
       "url": "https://www.spiegel.de/politik/spiegel-debatte-diese-zehn-themen-haben-sie-2026-am-meisten-beschaeftigt-a-696beaaf-6655-4d51-9904-1fa060477ea4",
       "image_title": "Über diese zehn Themen haben Sie 2026 am meisten diskutiert - [M] Mara Teichmann / DER SPIEGEL",
       "author": "Tom Franke, Patrick Stotz und Rina Wilkin"
-    },
-    {
-      "title": "Sportquiz 2026 Wer gewann sechsmal Winter-Olympiagold, welche deutschen Fußballer scheiterten vom Punkt?",
-      "teaser": "Man kann nicht alles wissen, oder? Bei diesen 13 Fragen zeigt sich, ob Sie das abgelaufene Sportjahr aufmerksam verfolgt haben. Von Marco Fuchs",
-      "url": "https://www.spiegel.de/sport/fussball/sport-quiz-2026-wer-gewann-sechsmal-olympiagold-welche-deutschen-fussballer-scheiterten-vom-punkt-a-1ea41cee-4224-4f01-a0e6-cc130c7519cc",
-      "image_title": "Wer gewann sechsmal Winter-Olympiagold, welche deutschen Fußballer scheiterten vom Punkt? - Alexander Hassenstein / Getty Images",
-      "author": "Marco Fuchs"
-    },
-    {
-      "title": "Mehr Selbstbestimmung im Job Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft",
-      "teaser": "Unvereinbar mit dem Leben, schlecht planbar: Wir brauchen keine längeren, sondern bessere Arbeitszeiten, sagt Autor Stefan Boes. Warum wir dafür auf verschiedene Chronotypen achten müssen – und wie Zeitwohlstand gelingt. Ein Essay von Stefan Boes",
-      "url": "https://www.spiegel.de/karriere/arbeitszeit-debatte-warum-uns-die-zeit-im-alltag-nie-zu-reichen-scheint-a-2c111259-fa66-46fc-9dde-369750b41657",
-      "image_title": "Die Zeit für all Ihre Arbeit reicht vorn und hinten nicht – was jetzt hilft - Juan Moyano / Westend61 / IMAGO"
-    },
-    {
-      "title": "Rüstungs-Start-up Uforce »Wir wollen die militärische Erfahrung der Ukraine mit der industriellen Stärke Deutschlands verbinden«",
-      "teaser": "Das ukrainisch-britische Unternehmen Uforce gehört zu den wertvollsten Rüstungs-Start-ups Europas. Firmenchef Oleg Rogynskyy sucht Partner – und richtet dafür den Blick auf die deutsche Autoindustrie. Ein Interview von Martin Hesse",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a",
-      "image_title": "»Wir wollen die militärische Erfahrung der Ukraine mit der industriellen Stärke Deutschlands verbinden« - Efrem Lukatsky / AP"
-    },
-    {
-      "title": "Zuflucht für Hunde in der Böllernacht »Wer an Silvester zu uns kommt, sucht Stille«",
-      "teaser": "Für viele Hunde ist der Jahreswechsel schrecklich. In Paderborn verbringen deshalb Hunderte Vierbeiner und ihre Besitzer Silvester in einem Flughafenterminal, ohne Lärm und Chaos, verspricht der Organisator. Wie bleibt es bei so vielen Tieren friedlich? Ein Interview von Miriam Olbrisch",
-      "url": "https://www.spiegel.de/panorama/gesellschaft/flughafen-paderborn-silvester-fuer-350-hunde-ohne-feuerwerk-und-boeller-a-29ac9882-8ba5-4790-86c8-ec5b3a6b03a9",
-      "image_title": "»Wer an Silvester zu uns kommt, sucht Stille« - Markus Mainka / CHROMORANGE / IMAGO"
     }
   ]
 }
