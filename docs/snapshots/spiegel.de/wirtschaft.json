@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:11+00:00",
+  "timestamp": "2027-01-01T07:54:04+00:00",
   "url": "https://www.spiegel.de/wirtschaft/",
   "response": {
     "status": 200
@@ -37,6 +37,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Steuern, Energie, Krankenkasse Was 2027 teurer wird – und was günstiger Eine Kolumne von Hermann-Josef Tenhagen",
+      "teaser": "Von Altersvorsorgedepot bis Tabaksteuer: Im kommenden Jahr ändert sich einiges für Ihren Geldbeutel. Mein Überblick zeigt Ihnen, wo Sie rasch handeln sollten und wo Sie cool bleiben können.",
+      "url": "https://www.spiegel.de/wirtschaft/service/steuern-energie-krankenkasse-was-2027-teurer-wird-und-was-guenstiger-a-4e804adf-fa29-4e64-8d5b-f227539fd88c",
+      "image_title": "Was 2027 teurer wird – und was günstiger - Klaus Ohlenschläger / plainpicture",
+      "author": "Altersvorsorgedepot bis Tabaksteuer: Im kommenden Jahr ändert sich einiges für Ihren Geldbeutel. Mein Überblick zeigt Ihnen, wo Sie rasch handeln sollten und wo Sie cool bleiben können."
+    },
     {
       "title": "Charkiw Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
       "teaser": "Die Waffenruhe zum Jahreswechsel zwischen Angreifer Russland und der Ukraine hat weitgehend gehalten. Doch ein mutmaßlicher Verstoß endete besonders tragisch.",
@@ -156,12 +163,6 @@
       "url": "https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81",
       "image_title": "Der chinesische 200.000-Euro-Roboter ringt mit einer Packung Kekse - Jana Mai / DER SPIEGEL",
       "author": "Kristina Gnirke"
-    },
-    {
-      "title": "Schwächelnde Exporte Deutschlands Handelsbilanz mit China erreicht 2026 ein Rekorddefizit",
-      "teaser": "Das Handelsbilanzdefizit mit China hat sich binnen zehn Jahren fast verdoppelt. Der chinesische Exportrekord ist allerdings nicht nur ein Zeichen der Stärke.",
-      "url": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899",
-      "image_title": "Deutschlands Handelsbilanz mit China erreicht 2026 ein Rekorddefizit - Cheng Xin / Getty Images"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:03+00:00",
+  "timestamp": "2027-01-01T07:53:58+00:00",
   "url": "https://www.bild.de/sport/fussball/fussball/home-15769054.bild.html",
   "response": {
     "status": 200
@@ -50,9 +50,27 @@
   ],
   "articles": [
     {
-      "title": "Magische Marke soll bald fallen: Traditionsklub strebt 2027 nach Mitgliederrekord",
+      "title": "Tscheche im Anflug: Diese Baustelle soll Vitik beseitigen",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-diese-gladbach-baustelle-soll-vitik-beseitigen-6b365f22a11b8fcd3185054d",
+      "image_url": "https://images.bild.de/6b365f22a11b8fcd3185054d/b1505af8e8f6bd9e6e7aff46ee669388,e87e7de4?w=656",
+      "image_title": "Borussia Mönchengladbach: Diese Gladbach-Baustelle soll Vitik beseitigen"
+    },
+    {
+      "title": "Verkäufe wichtig wie nie: Das ist Fortunas lange Winter-Streichliste",
+      "url": "https://www.bild.de/sport/fussball/fortuna-duesseldorf-die-lange-winter-streichliste-von-arabi-und-fabian-6b368388a11b8fcd31850760",
+      "image_url": "https://images.bild.de/6b368388a11b8fcd31850760/449664680f48c1656bf77f758c3cd54c,c23836a7?w=320",
+      "image_title": "Fortuna Düsseldorf: Die lange Winter-Streichliste von Arabi und Fabian"
+    },
+    {
+      "title": "Ergebnis der BILD‑Umfrage: Gladbach-Fans glauben noch an die Rettung",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-viele-gladbach-fans-glauben-an-die-rettung-6b3646bbd56e026981ee8b0d",
+      "image_url": "https://images.bild.de/6b3646bbd56e026981ee8b0d/b07ef614aef399d51dbf6f516b758adc-miniSquare,e3dbc24c?w=320",
+      "image_title": "Borussia Mönchengladbach: Viele Gladbach-Fans glauben an die Rettung"
+    },
+    {
+      "title": "Magische Marke soll fallen: Traditionsklub strebt 2027 nach Mitgliederrekord",
       "url": "https://www.bild.de/sport/fussball/magische-marke-soll-bei-rwe-fallen-traditionsklub-bastelt-an-einem-mitgliederrekord-6b3573e7a11b8fcd3184fad2",
-      "image_url": "https://images.bild.de/6b3573e7a11b8fcd3184fad2/05bd65bfc45e0ff470a48d3f8c81cf66,3640c049?w=656",
+      "image_url": "https://images.bild.de/6b3573e7a11b8fcd3184fad2/e98b82803e4b4ac1005da87db56b343e-miniSquare,fbaff5e4?w=320",
       "image_title": "Magische Marke soll bei RWE fallen: Traditionsklub bastelt an einem Mitgliederrekord"
     },
     {
@@ -75,33 +93,15 @@
     },
     {
       "title": "Transfer im Winter?: Hertha-Profi verhandelt mit Zweitligist",
-      "url": "https://www.bild.de/sport/fussball/hertha-droht-talentverlust-profi-will-wechseln-6b3671ccda48cc54ae65bbbd",
-      "image_url": "https://images.bild.de/6b3671ccda48cc54ae65bbbd/5076bb166c3989d08aa6db95de03b310-miniSquare,ab90cfec?w=320",
-      "image_title": "Hertha droht Talentverlust - Profi will wechseln"
+      "url": "https://www.bild.de/sport/fussball/hertha-droht-talentverlust-profi-will-wechseln-6b3671ccda48cc54ae65bbbd"
     },
     {
       "title": "„Ich flehte ihn an...“: Witwe von Brasilien-Torwart (†25) spricht über Bootsunglück",
-      "url": "https://www.bild.de/sport/fussball/brasilien-torwart-diogenes-witwe-schildert-bootsunglueck-ich-flehte-ihn-an-6b3624485a25007e0a372769",
-      "image_url": "https://images.bild.de/6b3624485a25007e0a372769/eaa730e941a92357c7edd1ee2829b2db,a3a780f4?w=320",
-      "image_title": "Brasilien-Torwart Diógenes: Witwe schildert Bootsunglück: „Ich flehte ihn an“"
+      "url": "https://www.bild.de/sport/fussball/brasilien-torwart-diogenes-witwe-schildert-bootsunglueck-ich-flehte-ihn-an-6b3624485a25007e0a372769"
     },
     {
       "title": "Drama um Schweden-Legende: Nach Rattenbiss im Schlaf musste Bein amputiert werden",
-      "url": "https://www.bild.de/sport/fussball/drama-um-schweden-legende-nach-rattenbiss-im-schlaf-musste-bein-amputiert-werden-6b3665785a25007e0a372bcf",
-      "image_url": "https://images.bild.de/6b3665785a25007e0a372bcf/89351af63b2a9b8f7a325babcaed2339-miniSquare,d8195d0?w=320",
-      "image_title": "Drama um Schweden-Legende: Nach Rattenbiss im Schlaf musste Bein amputiert werden"
-    },
-    {
-      "title": "Erstes Kind auf dem Weg: Anika Neuer kommentiert Baby-News von Leipzig-Star",
-      "url": "https://www.bild.de/sport/fussball/rb-leipzig-mit-instagram-post-bundesliga-star-christoph-baumgartner-verkuendet-baby-news-6b35852f5a25007e0a37217b"
-    },
-    {
-      "title": "Schon zum zweiten Mal in einem Jahr: Nächste Horror-Verletzung bei Bundesliga-Stürmer",
-      "url": "https://www.bild.de/sport/fussball/zum-2-mal-in-einem-jahr-wieder-horror-verletzung-bei-mainz-05-star-6b364d89a11b8fcd31850434"
-    },
-    {
-      "title": "„Ich hasse es, dass es passiert ist“: Dresden-Star mit bewegenden Worten nach Hirnblutung",
-      "url": "https://www.bild.de/sport/fussball/lars-buenning-dynamo-profi-joggt-sieben-monate-nach-hirnblutung-wieder-6b360a8ea11b8fcd3184ff70"
+      "url": "https://www.bild.de/sport/fussball/drama-um-schweden-legende-nach-rattenbiss-im-schlaf-musste-bein-amputiert-werden-6b3665785a25007e0a372bcf"
     },
     {
       "title": "Lockerer Urlaubs-Kick: Fieser Güler-Trick gegen eigene Freundin",
@@ -146,9 +146,23 @@
       "image_title": "Best of Sport-Videos 2026: 5 Jahre Sperre für diese Spielerin!"
     },
     {
+      "title": "Erstes Kind auf dem Weg: Anika Neuer kommentiert Baby-News von Leipzig-Star",
+      "url": "https://www.bild.de/sport/fussball/rb-leipzig-mit-instagram-post-bundesliga-star-christoph-baumgartner-verkuendet-baby-news-6b35852f5a25007e0a37217b",
+      "image_url": "https://images.bild.de/6b35852f5a25007e0a37217c/3f5d8f1862e6ebd29a336023f1e73535,31c55360?w=656",
+      "image_title": "RB Leipzig: Mit Instagram-Post! Bundesliga-Star Christoph Baumgartner verkündet Baby-News"
+    },
+    {
+      "title": "Schon zum zweiten Mal in einem Jahr: Nächste Horror-Verletzung bei Bundesliga-Stürmer",
+      "teaser": "Schlimmer kann ein Jahr nicht enden: Nächste Horro-Verletzung bei Star von Mainz 05!",
+      "url": "https://www.bild.de/sport/fussball/zum-2-mal-in-einem-jahr-wieder-horror-verletzung-bei-mainz-05-star-6b364d89a11b8fcd31850434",
+      "image_url": "https://images.bild.de/6b364d89a11b8fcd31850434/73711872192c3d2df659704c37673620-landscape,109f0abe?w=320",
+      "image_title": "Zum 2. Mal in einem Jahr: Wieder Horror-Verletzung bei Mainz 05-Star"
+    },
+    {
       "title": "18 Geheimnisse vorm 18. Geburtstag: BILD erklärt unser größtes Fußball-Talent",
+      "teaser": "Wael Mohya feiert Silvester seinen 18. Geburtstag. 18 Mohya-Geheimnisse zu seinem Ehrentag",
       "url": "https://www.bild.de/sport/fussball/borussia-moenechengladbach-18-interessante-fakten-zu-wael-mohya-6b33d3942e7f6136c9ba81d6",
-      "image_url": "https://images.bild.de/6b33d3942e7f6136c9ba81d6/1d4d2fb9fc255931bba0ac1ad9ce7ada,e734eafb?w=656",
+      "image_url": "https://images.bild.de/6b33d3942e7f6136c9ba81d6/b85ed9b28b9b9c861118ef59fb8f8f55-landscape,a0ed91b5?w=320",
       "image_title": "Borussia Mönchengladbach: 18 Geheimnisse zu Wael Mohya!"
     },
     {
@@ -164,20 +178,6 @@
       "url": "https://www.bild.de/sport/fussball/hsv-wechselangebote-fuer-polzin-10-steile-thesen-von-kult-fan-helm-peter-6b3501a4a11b8fcd3184f1c6",
       "image_url": "https://images.bild.de/6b3501a4a11b8fcd3184f1c6/98a6205c218c4926f6d64e6b9318e5a0-landscape,62a4a010?w=320",
       "image_title": "HSV: Wechselangebote für Polzin? 10 steile Thesen von Kult-Fan Helm-Peter"
-    },
-    {
-      "title": "Nach Bundesliga-Aus: Gefeuerter Trainer urlaubt in der Südsee",
-      "teaser": "Nach dem Union-Aus verbringt Mauro Lustrinelli Ferien mit seiner Familie auf den Malediven.",
-      "url": "https://www.bild.de/sport/fussball/union-berlin-so-gehts-lustrinelli-einen-monat-nach-seinem-union-aus-6b3269795a25007e0a36e8d6",
-      "image_url": "https://images.bild.de/6b3269795a25007e0a36e8d6/7b7cb464ac078f7a0c2c52168b36efcf-landscape,293a5f86?w=320",
-      "image_title": "Union Berlin: So geht's Lustrinelli einen Monat nach seinem Union-Aus"
-    },
-    {
-      "title": "„Wir sind bequem geworden“: Kind-Klartext über Putin, AfD und Wirtschaft",
-      "teaser": "In Teil 2 des Interviews spricht Martin Kind über Hannover 96, Weltpolitik und die AfD.",
-      "url": "https://www.bild.de/sport/fussball/hannover-96-martin-kind-spricht-klartext-ueber-putin-afd-und-wirtschaftliche-probleme-6b33b65a6f599241500feed2",
-      "image_url": "https://images.bild.de/6b33b65a6f599241500feed2/e5a4b717f7daac38fe45230c9603dba6-landscape,a79f6f4f?w=320",
-      "image_title": "Hannover 96: Martin Kind spricht Klartext über Putin, AfD und wirtschaftliche Probleme"
     },
     {
       "title": "Sie kommt aus England: Deutsche Nationalspielerin wechselt nach Frankfurt",
@@ -241,6 +241,13 @@
       "image_title": "Fußball: Wahnsinn! So viel DFB-Strafe musste Dynamo Dresden zahlen"
     },
     {
+      "title": "„Wir sind bequem geworden“: Kind-Klartext über Putin, AfD und Wirtschaft",
+      "teaser": "In Teil 2 des Interviews spricht Martin Kind über Hannover 96, Weltpolitik und die AfD.",
+      "url": "https://www.bild.de/sport/fussball/hannover-96-martin-kind-spricht-klartext-ueber-putin-afd-und-wirtschaftliche-probleme-6b33b65a6f599241500feed2",
+      "image_url": "https://images.bild.de/6b33b65a6f599241500feed2/e5a4b717f7daac38fe45230c9603dba6-landscape,a79f6f4f?w=320",
+      "image_title": "Hannover 96: Martin Kind spricht Klartext über Putin, AfD und wirtschaftliche Probleme"
+    },
+    {
       "title": "Er wäre vor 19 Monaten fast gestorben: Talente-Boss nach Unfall zurück",
       "teaser": "Gute News zum Jahreswechsel! Achim Sarstedt ist nach seinem schweren Unfall zurück.",
       "url": "https://www.bild.de/sport/fussball/hannover-96-horror-unfall-nachwuchschef-achim-sarstedt-ist-zurueck-6b33dc5aa11b8fcd3184deb7",
@@ -253,13 +260,6 @@
       "url": "https://www.bild.de/sport/fussball/so-laeufts-bei-den-7-fcn-leihen-nuernbergs-flop-stuermer-treffen-wieder-6b34ea395a25007e0a37143b",
       "image_url": "https://images.bild.de/6b34ea395a25007e0a37143b/142b75bbe373d4b1ed36f7c0e9a65e23-landscape,ea85463c?w=320",
       "image_title": "So läuft's bei den 7 FCN-Leihen: Nürnbergs Flop-Stürmer treffen wieder"
-    },
-    {
-      "title": "Klub-Legende Naldo: Wolfsburg hat das HSV-Problem",
-      "teaser": "Wolfsburgs Klub-Legende Naldo warnt seinen Ex-Klub. Und lobt Werder Bremen.",
-      "url": "https://www.bild.de/sport/fussball/klub-legende-naldo-vfl-wolfsburg-hat-das-hsv-problem-6b351083a11b8fcd3184f33c",
-      "image_url": "https://images.bild.de/6b351083a11b8fcd3184f33c/86152c0dfa79c96d548ad527dbf82c5d,c1147827?w=320",
-      "image_title": "Klub-Legende Naldo: VfL Wolfsburg hat das HSV-Problem"
     },
     {
       "title": "Wechselwunsch hinterlegt: Fortuna-Flop vor dem Winter-Abflug!",

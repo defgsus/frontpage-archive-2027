@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T00:59:56+00:00",
+  "timestamp": "2027-01-01T07:53:51+00:00",
   "url": "https://web.de/magazine/gesundheit/",
   "response": {
     "status": 200
@@ -37,6 +37,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues",
+      "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
+    },
+    {
+      "title": "Rauchstopp: Diese Tricks erleichtern die ersten Tage",
+      "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w300/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
+    },
     {
       "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
       "url": "https://web.de/magazine/gesundheit/2027-sportliche-ziele-erreichen-haeltst-neujahrsvorsaetze-43101956",
@@ -152,12 +164,6 @@
       "image_url": "https://i0.web.de/image/962/43091962,pd=1,f=responsive169-w300/aerztin-erklaert-modell-maennlichen-geschlechtstei.jpg"
     },
     {
-      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
-      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
-      "topic": "Video Neujahrsblues",
-      "image_url": "https://i0.web.de/image/918/43091918,pd=1,f=responsive169-w300/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
-    },
-    {
       "title": "Mehr als ein Sattmacher: Ballaststoffe",
       "url": "https://web.de/magazine/gesundheit/sattmacher-ballaststoffe-43091840",
       "topic": "Runner’s World",
@@ -216,12 +222,6 @@
       "url": "https://web.de/magazine/gesundheit/videos/hausaerzte-beklagen-telefondruck-krankengeldbezieher-43086526",
       "topic": "Video Anrufe von der Krankenkasse",
       "image_url": "https://i0.web.de/image/528/43086528,pd=2,f=responsive169-w300/hausaerzte-beklagen-telefondruck-krankengeldbezieh.jpg"
-    },
-    {
-      "title": "Draußen dunkel, drinnen müde: Schlafen wir im Winter länger?",
-      "url": "https://web.de/magazine/gesundheit/draussen-dunkel-drinnen-muede-schlafen-winter-laenger-43085750",
-      "topic": "Einfluss des Lichts",
-      "image_url": "https://i0.web.de/image/576/43086576,pd=2,f=responsive169-w300.jpg"
     },
     {
       "title": "So schadet der Winter Ihrem Hörgerät nicht",

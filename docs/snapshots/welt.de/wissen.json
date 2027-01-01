@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:11+00:00",
+  "timestamp": "2027-01-01T07:54:02+00:00",
   "url": "https://www.welt.de/wissenschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Wie Sie mit diesen guten Vorsätzen Ihr Gehirn dauerhaft entlasten",
+      "teaser": "Ständige Ablenkung, Informationsflut, zu wenig Erholung: Unser Gehirn wird im Alltag oft unnötig belastet. Neurowissenschaftler erklären, welche fünf einfachen Veränderungen helfen und warum die Chancen gut stehen, dass wir sie dauerhaft beibehalten.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b338ac95a25007e0a36f9de/08e4b09664de13a530455961f0af8a8d-master/ci23x11-w200/gettyimages-2280818962-jpg",
+      "image_title": "Vorsätze umsetzen und das Gehirn entlasten – wie gelingt das?",
+      "topic": "Gesunde Gewohnheiten",
+      "author": "Lynn Pinders"
+    },
+    {
+      "title": "„Fünf Tage Scheinfasten, das ist der ideale Reiz für die Gesundheit im Januar oder Februar“",
+      "teaser": "Ernährung, Fasten, Bewegung, gesunde Reize für den Körper. Ernährungsmediziner Andreas Michalsen zeigt, welche einfachen Veränderungen das Fundament für ein gesünderes Jahr legen. Sein erster Rat hat weder mit Sport noch mit Essen zu tun.",
+      "url": "https://www.welt.de/gesundheit/plus6b25308034f03482bf1dabf3/ernaehrung-fuer-menschen-mit-einem-echten-jahresvorsatz-halte-ich-fasten-fuer-den-optimalen-einstieg.html",
+      "image_url": "https://images.welt.de/6b25308034f03482bf1dabf3/5a641601fbf811aae2dc476c585dd56a-master/ci23x11-w200/73df40f5-0302-48c8-952f-af876948e3d1-987aad1f-1079-4cb2-b1f3-8fd8b817ad69-jpg",
+      "image_title": "Prof. Andreas Michalsen",
+      "topic": "Gesünder leben",
+      "author": "Rouven Chlebna"
+    },
     {
       "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
       "teaser": "Resilient ist man oder nicht. Dieser weitverbreiteten Annahme widerspricht Resilienzforscher Klaus Lieb. Warum viele Menschen widerstandsfähiger sind, als sie denken, und wie sich mentale Kraft trainieren lässt.",
@@ -71,23 +89,6 @@
       "author": "Claudia Ehrenstein"
     },
     {
-      "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
-      "teaser": "Die moderne westliche Ernährung schadet unserem Darm. Der weltweit anerkannte Epidemiologe und Ernährungsexperte Tim Spector nennt sieben Getränke, die Ihr Mikrobiom unbemerkt zerstören – und die gesunden Alternativen.",
-      "url": "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/hafermilch-am-ende-hat-man-eine-furchtbare-kombination-aus-zucker-und-fett.html",
-      "image_url": "https://images.welt.de/6b05946aaabf9675c80f360f/99736fc3c82d92b948b60d869eef5267-master/ci23x11-w200/gettyimages-2267448913-jpg",
-      "image_title": "Der Brite Tim Spector gilt als einer der führenden Ernährungsmediziner",
-      "topic": "Darmgesundheit",
-      "author": "Damon Syson"
-    },
-    {
-      "title": "Schlechte Ernährung hängt mit Millionen Todesfällen zusammen. Das sind die drei Hauptfaktoren",
-      "teaser": "Eine schlechte Ernährung hängt mit fast 14 Prozent aller weltweiten Todesfälle zusammen. Drei Essgewohnheiten fallen dabei besonders stark ins Gewicht. Deutschland sticht in einem Punkt heraus.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b336cdba11b8fcd3184d0ba/6d703a98ddd8787e24ab7d8ff8077bf1/ci23x11-w200/gettyimages-1352706643-jpg",
-      "image_title": "Es heißt, ein Apfel am Tag sei gut für die Gesundheit",
-      "topic": "Stoffwechsel"
-    },
-    {
       "title": "Was ein Monat ohne Alkohol wirklich im Körper verändert",
       "teaser": "Alkohol schadet, aber wie sehr wirklich? Wie verändern sich Schlaf, Herz-Kreislauf, Leberfett, Haut, Stoffwechsel und Psyche, wenn man einen Monat konsequent nüchtern bleibt? Das erstaunliche Ergebnis.",
       "url": "https://www.welt.de/gesundheit/plus6ae345eb17b020aa62e90322/nuechtern-fuer-einen-monat-nach-drei-wochen-kann-der-blutdruck-sinken.html",
@@ -131,6 +132,23 @@
       "topic": "Früherkennung"
     },
     {
+      "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
+      "teaser": "Die moderne westliche Ernährung schadet unserem Darm. Der weltweit anerkannte Epidemiologe und Ernährungsexperte Tim Spector nennt sieben Getränke, die Ihr Mikrobiom unbemerkt zerstören – und die gesunden Alternativen.",
+      "url": "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/hafermilch-am-ende-hat-man-eine-furchtbare-kombination-aus-zucker-und-fett.html",
+      "image_url": "https://images.welt.de/6b05946aaabf9675c80f360f/99736fc3c82d92b948b60d869eef5267-master/ci23x11-w200/gettyimages-2267448913-jpg",
+      "image_title": "Der Brite Tim Spector gilt als einer der führenden Ernährungsmediziner",
+      "topic": "Darmgesundheit",
+      "author": "Damon Syson"
+    },
+    {
+      "title": "Schlechte Ernährung hängt mit Millionen Todesfällen zusammen. Das sind die drei Hauptfaktoren",
+      "teaser": "Eine schlechte Ernährung hängt mit fast 14 Prozent aller weltweiten Todesfälle zusammen. Drei Essgewohnheiten fallen dabei besonders stark ins Gewicht. Deutschland sticht in einem Punkt heraus.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b336cdba11b8fcd3184d0ba/6d703a98ddd8787e24ab7d8ff8077bf1/ci23x11-w200/gettyimages-1352706643-jpg",
+      "image_title": "Es heißt, ein Apfel am Tag sei gut für die Gesundheit",
+      "topic": "Stoffwechsel"
+    },
+    {
       "title": "Naturschutzbund verleiht „Dinosaurier des Jahres“ an Bundesregierung",
       "teaser": "Der Nabu kürt die Energiepolitik der Bundesregierung zum „Dinosaurier des Jahres“. Wirtschaftsministerin Katherina Reiche erhält den Negativpreis stellvertretend.",
       "url": "https://www.welt.de/wissenschaft/",
@@ -154,23 +172,6 @@
       "image_url": "https://images.welt.de/6b321dfb5a25007e0a36df7b/8289ed52a1805dd2f3ada7d47fe8bdd3-master/ci23x11-w200/1797322169517-afp-d8hu7kk-jpg",
       "image_title": "Astronauten der Mission „Artemis II“ schossen im April 2026 dieses Foto von dem Mond. Im Hintergrund ist die Erde zu sehen",
       "topic": "Mondmissionen 2027"
-    },
-    {
-      "title": "„Folgen Sie meinem Plan, bringen Sie Ihren Blutzucker binnen sieben Tagen in den Normalbereich“",
-      "teaser": "Sport senkt das Diabetes-Risiko nicht, und Übergewicht erhöht es auch nicht zwangsläufig. Der führende Experte Professor Roy Taylor erklärt den relevanten Mechanismus im Körper und welche Schritte den Prozess sicher umkehren.",
-      "url": "https://www.welt.de/gesundheit/plus6acb8fea61b3d4c01d3e33c1/diabetes-risiko-folgen-sie-meinem-plan-bringen-sie-ihren-blutzucker-binnen-7-tagen-in-den-normalbereich.html",
-      "image_url": "https://images.welt.de/6acb8fea61b3d4c01d3e33c1/e965aa7cc4d28dc7a6b53927be0a3841/ci23x11-w200/417895957-guzelian-jpg",
-      "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
-      "topic": "Stoffwechsel-Experte",
-      "author": "Roy Taylor"
-    },
-    {
-      "title": "Erstmals bei einem Schimpansen – Herzschrittmacher rettet Roger das Leben",
-      "teaser": "Was tun, wenn ein Affe an Herzproblemen leidet? Beim Schimpansen Roger gelang Tierärzten in den USA ein weltweit einzigartiger Eingriff – dank einer besonderen Technik. Vom Ausgang der OP hing auch das Schicksal seiner Artgenossen im Schutzgebiet ab.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b2b8c77e9cfd9da2668e65c/ab2a10a7fa778a1487390d2eb03fc60b-master/ci23x11-w200/apdpa-ce637540e33f44379decc01f9bf29ee1-jpg",
-      "image_title": "Schimpanse Roger während seiner Operation am Herzen",
-      "topic": "Kardiologie"
     },
     {
       "title": "Mit zehn Minuten pro Tag zum Experten für Künstliche Intelligenz",
@@ -263,6 +264,23 @@
       "topic": "Psychische Gesundheit"
     },
     {
+      "title": "„Folgen Sie meinem Plan, bringen Sie Ihren Blutzucker binnen sieben Tagen in den Normalbereich“",
+      "teaser": "Sport senkt das Diabetes-Risiko nicht, und Übergewicht erhöht es auch nicht zwangsläufig. Der führende Experte Professor Roy Taylor erklärt den relevanten Mechanismus im Körper und welche Schritte den Prozess sicher umkehren.",
+      "url": "https://www.welt.de/gesundheit/plus6acb8fea61b3d4c01d3e33c1/diabetes-risiko-folgen-sie-meinem-plan-bringen-sie-ihren-blutzucker-binnen-7-tagen-in-den-normalbereich.html",
+      "image_url": "https://images.welt.de/6acb8fea61b3d4c01d3e33c1/e965aa7cc4d28dc7a6b53927be0a3841/ci23x11-w200/417895957-guzelian-jpg",
+      "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
+      "topic": "Stoffwechsel-Experte",
+      "author": "Roy Taylor"
+    },
+    {
+      "title": "Erstmals bei einem Schimpansen – Herzschrittmacher rettet Roger das Leben",
+      "teaser": "Was tun, wenn ein Affe an Herzproblemen leidet? Beim Schimpansen Roger gelang Tierärzten in den USA ein weltweit einzigartiger Eingriff – dank einer besonderen Technik. Vom Ausgang der OP hing auch das Schicksal seiner Artgenossen im Schutzgebiet ab.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b2b8c77e9cfd9da2668e65c/ab2a10a7fa778a1487390d2eb03fc60b-master/ci23x11-w200/apdpa-ce637540e33f44379decc01f9bf29ee1-jpg",
+      "image_title": "Schimpanse Roger während seiner Operation am Herzen",
+      "topic": "Kardiologie"
+    },
+    {
       "title": "„Wir beeinflussen über Lebensstil und Gefäßgesundheit, wie stark das Gehirn geschädigt wird“",
       "teaser": "Peter Vajkoczy ist einer der besten Gehirnchirurgen der Welt. Kaum jemand versteht das Gehirn so gut wie er. Der Charité-Arzt erklärt, welche Gewohnheiten das Organ langfristig gesund halten.",
       "url": "https://www.welt.de/wissenschaft/plus6ac39b0eb463632216aa953a/charite-arzt-diese-gewohnheiten-halten-das-gehirn-langfristig-gesund.html",
@@ -286,23 +304,6 @@
       "image_url": "https://images.welt.de/6b3151d5a11b8fcd3184adbb/d93bc08b2e4b3451c1af87053bbaa1cf-master/ci23x11-w200/dpa-com-261001-935-1648720-jpg",
       "image_title": "Die Krankenhausreform sollte die medizinische Versorgung grundlegend verbessern. Doch die Krankenkassen kommen zu einem alarmierenden Ergebnis",
       "topic": "Gesundheitspolitik"
-    },
-    {
-      "title": "Warum nur wenige Schlucke genügen, um den Durst zu stillen",
-      "teaser": "Wasser erreicht das Blut erst nach Minuten. Doch der Durst vergeht schon nach Sekunden: Forscher haben nun eine Erklärung gefunden, welcher Reflex dahinterstecken könnte. Überraschend ist, worauf es dabei ankommt.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b30dcccaf4ae44d7fcffcfa/7002f618f17be5247d59afa2361596f8/ci23x11-w200/gettyimages-1365138325-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Schutzreflex"
-    },
-    {
-      "title": "Ich bin Paketzusteller, 48, und flüchte in meine Wohnung, wenn ich jemanden im Treppenhaus höre",
-      "teaser": "Drei Minuten – länger hält Gerrit Jaffe ein Gespräch kaum aus. Der 48-Jährige hat Angst vor fremden Menschen. Alltägliche Dinge werden für Jaffe zu unüberwindbaren Herausforderungen. Eine Leidensgeschichte, die schon als Kind begann.",
-      "url": "https://www.welt.de/gesundheit/plus6b00442439a3e8110f0e407e/sozialphobie-paketzusteller-48-und-fluechte-in-meine-wohnung-wenn-ich-jemanden-im-treppenhaus-hoere.html",
-      "image_url": "https://images.welt.de/6b00442439a3e8110f0e407e/8814fc8006e638150b768dee2adaa050/ci23x11-w200/dscf9433-jpeg",
-      "image_title": "Gerrit Jaffe, 48, leidet an einer Sozialphobie",
-      "topic": "Leben mit Sozialphobie",
-      "author": "Lynn Pinders"
     },
     {
       "title": "Paracetamol hat mögliche negative Auswirkungen auf spätere Fruchtbarkeit",
@@ -381,6 +382,15 @@
       "image_url": "https://images.welt.de/6b30fc04af4ae44d7fcfff9a/ceeb70c9457d3fbe5b1cf1b17cb06535/ci23x11-w200/gettyimages-1267317680-jpg",
       "image_title": "Hier wird Wolle gerade mit Absicht verfilzt",
       "topic": "Naturmaterial"
+    },
+    {
+      "title": "Ich bin Paketzusteller, 48, und flüchte in meine Wohnung, wenn ich jemanden im Treppenhaus höre",
+      "teaser": "Drei Minuten – länger hält Gerrit Jaffe ein Gespräch kaum aus. Der 48-Jährige hat Angst vor fremden Menschen. Alltägliche Dinge werden für Jaffe zu unüberwindbaren Herausforderungen. Eine Leidensgeschichte, die schon als Kind begann.",
+      "url": "https://www.welt.de/gesundheit/plus6b00442439a3e8110f0e407e/sozialphobie-paketzusteller-48-und-fluechte-in-meine-wohnung-wenn-ich-jemanden-im-treppenhaus-hoere.html",
+      "image_url": "https://images.welt.de/6b00442439a3e8110f0e407e/8814fc8006e638150b768dee2adaa050/ci23x11-w200/dscf9433-jpeg",
+      "image_title": "Gerrit Jaffe, 48, leidet an einer Sozialphobie",
+      "topic": "Leben mit Sozialphobie",
+      "author": "Lynn Pinders"
     },
     {
       "title": "„Pooooooooah!“ – Das sind die lustigsten Tierfotos des Jahres",
@@ -574,15 +584,6 @@
       "topic": "Mathematik"
     },
     {
-      "title": "Diese Tierchen könnten wohl mehr als 1000 Jahre auf dem Mars überstehen",
-      "teaser": "Sie trotzen Kälte, Strahlung und dem Vakuum des Alls: Die winzigen Tiere sind extrem widerstandsfähig. Auf dem Mond befinden sich möglicherweise bereits Tausende von ihnen. Der Mars könnte folgen.",
-      "url": "https://www.welt.de/wissenschaft/",
-      "image_url": "https://images.welt.de/6b23d63c551c32674851f34c/2082a0e835e284dfb1cfe4a9a9e99d59/ci23x11-w200/gettyimages-2179693917-jpg",
-      "image_title": "Water bear. Coloured scanning electron micrograph (SEM) of a water bear, or tardigrade (phylum Tardigrada). Water bears are small, water-dwelling, segmented micro-animals with eight legs that live in damp habitats such as moss or lichen. They are classed as extremophiles as they can survive dry conditions by changing into a desiccated state, in which they can remain for many years. Whilst in this form (known as a tun) they can withstand the most extreme environments and can tolerate radiation levels as high as x1000 more than other animals, including humans. They have even been brought back alive after spending 10 days in the vacuum of space. Magnification: x1000, when printed at 10 centimetres wide.",
-      "topic": "Überlebenskünstler",
-      "author": "Olivier Leu"
-    },
-    {
       "title": "„Das alles sind Zeichen für das späte Stadium einer Erkrankung der Niere“",
       "teaser": "Eine erkrankte Niere wird oft erst bemerkt, wenn die Schädigung fortgeschritten ist. Ein Nierenexperte räumt mit Irrtümern über das lebenswichtige Organ auf und erklärt die Warnzeichen.",
       "url": "https://www.welt.de/gesundheit/",
@@ -634,6 +635,11 @@
       "image_title": "Chaos im Kopf: Psychiater Andreas Bechdolf ist Experte für Psychosen und deren Prävention",
       "topic": "Psychosen",
       "author": "Julian Aé"
+    },
+    {
+      "title": "Diese Tierchen könnten wohl mehr als 1000 Jahre auf dem Mars überstehen",
+      "url": "https://www.welt.de/wissenschaft/article6b23d63c551c32674851f34c/diese-winzigen-tierchen-koennten-mehr-als-1000-jahre-auf-dem-mars-ueberleben.html",
+      "topic": "Überlebenskünstler"
     },
     {
       "title": "Peptide, Parasitenkuren, Rindertalg – Forscher prüfen kuriose Gesundheitstrends auf Risiken",
@@ -781,9 +787,14 @@
       "topic": "Beziehung oder Trennung"
     },
     {
-      "title": "„Ich bin seit vierzig Jahren Archäologe und habe so etwas noch nie gesehen“",
-      "url": "https://www.welt.de/wissenschaft/article6b16d351b7d040826c9239cb/archaeologie-das-ist-riesig-in-europa-gibt-es-keine-fundstelle-dieses-ausmasses.html",
-      "topic": "100.000 Feuersteine"
+      "title": "Schicksalsjahr für Orang-Utans: Wenn der Wald zur Falle wird",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b373372a11b8fcd31850e95/schicksalsjahr-fuer-orang-utans-wenn-der-wald-zur-falle-wird.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Sternschnuppen-Strom der Quadrantiden zum Start ins Jahr",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b37187f5a25007e0a37343a/sternschnuppen-strom-der-quadrantiden-zum-start-ins-jahr.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Kann der «Dry January» weg? Wie sich Alkoholkonsum wandelt",
@@ -923,16 +934,6 @@
     {
       "title": "Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b289e178046f03a1d38f461/kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Fangversuch bei Starship-Testflug gelungen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b284bd28046f03a1d38f290/fangversuch-bei-starship-testflug-gelungen.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "WHO-Chef in Ebola-Region: Frieden ist die beste Medizin",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b2793d68046f03a1d38e34a/who-chef-in-ebola-region-frieden-ist-die-beste-medizin.html",
       "topic": "Newsticker"
     },
     {

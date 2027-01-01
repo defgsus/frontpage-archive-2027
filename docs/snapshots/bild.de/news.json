@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T00:59:57+00:00",
+  "timestamp": "2027-01-01T07:53:53+00:00",
   "url": "https://www.bild.de/news/startseite/news/news-16804530.bild.html",
   "response": {
     "status": 200
@@ -50,69 +50,83 @@
   ],
   "articles": [
     {
-      "title": "Live-Ticker: Gewalt und Randale in der Silvesternacht",
+      "title": "Silvester-Sause in Berlin: Fröhliche Mega-Party!",
+      "url": "https://www.bild.de/news/inland/silvester-sause-in-berlin-froehliche-mega-party-6b3749611b31058e323d438b",
+      "image_url": "https://images.bild.de/6b3749611b31058e323d438c/3f07ffbd7d2d5fce3c408ae297db9bea,b7de9e5b?w=656",
+      "image_title": "Silvester-Sause in Berlin: Fröhliche Mega-Party!"
+    },
+    {
+      "title": "BILD-Report aus ganz Deutschland: Böller, Barrikaden, zwei Tote! So lief die Silvesternacht",
+      "url": "https://www.bild.de/regional/berlin/silvester-2027-boeller-attacken-auf-polizei-barrikaden-brennen-6b36c5dba11b8fcd31850a82",
+      "image_url": "https://images.bild.de/6b36c5dba11b8fcd31850a83/213dad7eb3c8d2796cddc66d08459d9d,176a8e91?w=320",
+      "image_title": "Silvester 2027: Böller-Attacken auf Polizei, Barrikaden brennen"
+    },
+    {
+      "title": "Live-Ticker: Krawalle, Explosionen und zwei Tote in der Silvesternacht",
       "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/14160ada5dd0b9785168b6f13a0a3629,dee33611?w=656",
-      "image_title": "Live-Ticker: Gewalt und Randale in der Silvesternacht"
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/507c90d164a6fb2a22d2262eb42e8042,5bd06f93?w=320",
+      "image_title": "Live-Ticker: Krawalle, Explosionen und 2 Tote in der Silvesternacht"
     },
     {
-      "title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/grosses-fell-feuerwerk-zum-neuen-jahr-bezosfrau-lauren-kuschelt-mit-pelz-clique-durch-aspen-6b3654715a25007e0a372ac9",
-      "image_url": "https://images.bild.de/6b3654715a25007e0a372ac9/0ae826a02c11a6fbf2cba448d76a8d79,c636090e?w=320",
-      "image_title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen"
+      "title": "Mob plündert Supermarkt: Suff-Beute bei Silvester-Randale",
+      "url": "https://www.bild.de/news/mob-pluendert-supermarkt-suff-beute-bei-silvester-randale-6b3755bc48556e27314580ca"
     },
     {
-      "title": "Mehrere Unfälle in Niedersachsen: 1 Toter! Hagel-Chaos auf der Autobahn",
-      "url": "https://www.bild.de/news/mehrere-unfaelle-in-niedersachsen-1-toter-hagel-chaos-auf-der-autobahn-6b368277a11b8fcd31850750",
-      "image_url": "https://images.bild.de/6b368277a11b8fcd31850751/89511c945d13ee4d51c8a55ad16e6a04,7daffbb6?w=320",
-      "image_title": "A31 im Emsland (Niedersachsen): Hagel löst schwere Unfälle mit Todesopfer aus"
+      "title": "Gefährliche Spritztour in Recklinghausen: 15-Jähriger rast gegen Baum",
+      "url": "https://www.bild.de/news/gefaehrliche-spritztour-in-recklinghausen-15-jaehriger-rast-gegen-baum-6b374ef6a11b8fcd31850fd7"
+    },
+    {
+      "title": "Helfer auf Autobahn überfahren: Tödlicher Unfall am Silvesterabend",
+      "url": "https://www.bild.de/news/ausland/helfer-auf-autobahn-ueberfahren-toedlicher-unfall-am-silvesterabend-6b374bfb1b31058e323d43b9"
+    },
+    {
+      "title": "Brennpunkt Neukölln: „Jugendliche beschießen sich gegenseitig mit Böllern“",
+      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
+      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4b/fceb454c26010a4425639151911bf9ad,9fa23734?w=992",
+      "image_title": "Brennpunkt Neukölln: „Jugendliche beschießen sich gegenseitig mit Böllern“"
+    },
+    {
+      "title": "BILD-Reporter in der Silvesternacht von Deutschland: Brennende Barrikaden, explodierte Wohnung, Schreckschusspistolen",
+      "url": "https://www.bild.de/news/bild-reporter-in-der-silvesternacht-von-deutschland-brennende-barrikaden-explodierte-wohnung-schreckschusspistolen-6b3707b65a25007e0a373394",
+      "image_url": "https://images.bild.de/6b3707b65a25007e0a373394/5c18d4b398d60e7c902bc54d6e37f3fc-landscape,ecc4913d?w=304",
+      "image_title": "BILD-Reporter in der Silvesternacht von Deutschland: Brennende Barrikaden, explodierte Wohnung, Schreckschusspistolen"
     },
     {
       "title": "Explosion in Berlin-Neukölln: „Diese ganze Wohnung ist komplett zerstört“",
-      "url": "https://www.bild.de/news/explosion-in-berlin-neukoelln-diese-ganze-wohnung-ist-komplett-zerstoert-6b36f2175a25007e0a3732ab"
+      "url": "https://www.bild.de/news/explosion-in-berlin-neukoelln-diese-ganze-wohnung-ist-komplett-zerstoert-6b36f2175a25007e0a3732ab",
+      "image_url": "https://images.bild.de/6b36f2175a25007e0a3732ab/f6c5a66ec18c579d2d809ece351118db-landscape,82dc124b?w=304",
+      "image_title": "Explosion in Berlin-Neukölln: „Diese ganze Wohnung ist komplett zerstört“"
     },
     {
       "title": "Brennende Barrikaden in Leipzig: „Polizei hat Randalierern das Feld überlassen“",
-      "url": "https://www.bild.de/news/brennende-barrikaden-in-leipzig-polizei-hat-randalierern-das-feld-ueberlassen-6b36e9405a25007e0a373253"
+      "url": "https://www.bild.de/news/brennende-barrikaden-in-leipzig-polizei-hat-randalierern-das-feld-ueberlassen-6b36e9405a25007e0a373253",
+      "image_url": "https://images.bild.de/6b36e9405a25007e0a373253/a1027c9434970cf56113b9d9d454ea35-landscape,6720273b?w=304",
+      "image_title": "Brennende Barrikaden in Leipzig: „Polizei hat Randalierern das Feld überlassen“"
     },
     {
       "title": "Silvester in Berlin: Frau feuert Schreckschusspistole ab",
-      "url": "https://www.bild.de/news/silvester-in-berlin-frau-feuert-schreckschusspistole-ab-6b36e5dda11b8fcd31850b99"
+      "url": "https://www.bild.de/news/silvester-in-berlin-frau-feuert-schreckschusspistole-ab-6b36e5dda11b8fcd31850b99",
+      "image_url": "https://images.bild.de/6b36e5dda11b8fcd31850b99/2a958c68948c916f02f497599e3b9964-landscape,d40920c7?w=304",
+      "image_title": "Silvester in Berlin: Frau feuert Schreckschusspistole ab"
     },
     {
-      "title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“",
-      "url": "https://www.bild.de/news/inland/pyro-chaos-in-hamburg-feuerwerkskoerper-werden-in-menschenmengen-geschossen-6b36dc515a25007e0a3731d2",
-      "image_url": "https://images.bild.de/6b36dc515a25007e0a3731d2/4d108a6811b5958b378b048c7e6538c1-landscape,ad956f16?w=992",
-      "image_title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“"
+      "title": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!",
+      "url": "https://www.bild.de/news/wetter/orkanboeen-bis-130-km-h-neujahrs-sturm-fegt-ueber-deutschland-6b364ec0ef53c0d3c695f3fa",
+      "image_url": "https://images.bild.de/6b364ec0ef53c0d3c695f3fa/9bfc2b13ea6e0bdf19a0c06aa36b3e85,c4f0fe5?w=656",
+      "image_title": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!"
     },
     {
-      "title": "Großaufgebot auf Berliner Sonnenallee: „Die Rädelsführer muss man sofort festnehmen“",
-      "url": "https://www.bild.de/news/grossaufgebot-auf-berliner-sonnenallee-die-redelsfuehrer-muss-man-sofort-festnehmen-6b36ca045a25007e0a37313b",
-      "image_url": "https://images.bild.de/6b36ca045a25007e0a37313b/52bd9b15878ed111eb0098ed1c2b5d50-landscape,8bf9221e?w=304",
-      "image_title": "Großaufgebot auf Berliner Sonnenallee: „Die Rädelsführer muss man sofort festnehmen“"
+      "title": "Weil sie Silvester Geburtstag hat: Enkel lässt es für Oma (89) krachen",
+      "teaser": "Ein Feuerwerk gehört für eine Großmutter seit zwölf Jahren zum Geburtstag an Silvester.",
+      "url": "https://www.bild.de/regional/baden-wuerttemberg/weil-sie-silvester-geburtstag-hat-enkel-laesst-es-fuer-oma-89-krachen-6b3520aac30273e51803eab3",
+      "image_url": "https://images.bild.de/6b3520aac30273e51803eab3/d17b35207af9ec80aa95888f5ec440d5-landscape,81f3eeae?w=320",
+      "image_title": "Weil sie Silvester Geburtstag hat: Enkel lässt es für Oma (89) krachen"
     },
     {
-      "title": "Pyro-Krawall und Rangelei: Polizei geht gegen linksextreme Demonstranten vor",
-      "url": "https://www.bild.de/news/pyro-krawall-und-rangelei-polizei-geht-gegen-linksextreme-demonstranten-vor-6b36d4d3a11b8fcd31850b0d",
-      "image_url": "https://images.bild.de/6b36d4d3a11b8fcd31850b0d/5718d990d4401a60e1912918aa0577f0-landscape,2ab55792?w=304",
-      "image_title": "Pyro-Krawall und Rangelei: Polizei geht gegen linksextreme Demonstranten vor"
-    },
-    {
-      "title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt",
-      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
-      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4a/403bd70486327a8e10a0db097225ccf9-landscape,f1e452ff?w=304",
-      "image_title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt"
-    },
-    {
-      "title": "Täter überraschten junge Frau und flüchten: BILD-Reporter auf Einbrecher-Jagd mit Polizei in Hamburg",
-      "url": "https://www.bild.de/news/taeter-ueberraschten-junge-frau-und-fluechten-bild-reporter-auf-einbrecher-jagd-mit-polizei-in-hamburg-6b36be7a5a25007e0a3730da",
-      "image_url": "https://images.bild.de/6b36be7a5a25007e0a3730da/845cacf68577eab81b5f7a12e8da9cf0-landscape,87973f31?w=304",
-      "image_title": "Täter überraschten junge Frau und flüchten: BILD-Reporter auf Einbrecher-Jagd mit Polizei in Hamburg"
-    },
-    {
-      "title": "Seit Weihnachten in Polizei-Gewahrsam: Hamburger Terror-Verdächtiger (23) wohnt noch bei Mutti",
+      "title": "Seit Weihnachten in Hamburg in Gewahrsam: Hamburger Terror-Verdächtiger wohnt noch bei Mutti",
+      "teaser": "Verhafteter soll den IS unterstützt haben. BILD sprach mit seiner Mutter.",
       "url": "https://www.bild.de/regional/hamburg/hamburg-terror-verdaechtiger-23-wohnt-noch-bei-mutti-6b326e4ca11b8fcd3184c2c7",
-      "image_url": "https://images.bild.de/6b326e4ca11b8fcd3184c2c8/f2eb655c9c3bfa35d71d04475d47e6d3,e943558c?w=656",
+      "image_url": "https://images.bild.de/6b326e4ca11b8fcd3184c2c7/4845832c7c704d158401e4a7f54e8fd2,e33539a3?w=320",
       "image_title": "Hamburg: Terror-Verdächtiger (23) wohnt noch bei Mutti"
     },
     {
@@ -137,23 +151,16 @@
       "image_title": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte"
     },
     {
-      "title": "So viele Jobs fallen weg: Ladenbauer für Bäckereien nach Pleite verkauft",
-      "teaser": "Das Unternehmen für Bäckerei-Design wird übernommen. Doch nicht alle Mitarbeiter bleiben.",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/deutscher-ladenbauer-fuer-baeckereien-verkauft-so-viele-jobs-fallen-weg-6b34e0bb05caf6f0d9125a3f",
-      "image_url": "https://images.bild.de/6b34e0bb05caf6f0d9125a3f/fd568982f7695c74671a5740c9a5ab78,ce0f808c?w=320",
-      "image_title": "Deutscher Ladenbauer für Bäckereien verkauft: So viele Jobs fallen weg"
-    },
-    {
-      "title": "15 Deutsche verraten: Guten Vorsätze für 2026 – und was daraus wurde",
-      "teaser": "15 Menschen berichten von Erfolgen, Rückschlägen sowie ihren Plänen für 2027.",
-      "url": "https://www.bild.de/news/inland/15-deutsche-verraten-was-aus-unseren-guten-vorsaetzen-fuer-2026-wurde-6b300315a11b8fcd31849d59",
-      "image_url": "https://images.bild.de/6b300315a11b8fcd31849d59/61bfb3634b1bb8d7f582a74c0d83beaa,f514b8ce?w=320",
-      "image_title": "15 Deutsche verraten: Was aus unseren guten Vorsätzen für 2026 wurde"
+      "title": "Großes Fell-Feuerwerk zum neuen Jahr: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/grosses-fell-feuerwerk-zum-neuen-jahr-bezosfrau-lauren-kuschelt-mit-pelz-clique-durch-aspen-6b3654715a25007e0a372ac9",
+      "image_url": "https://images.bild.de/6b3654715a25007e0a372ac9/67c1710d3436b4fed80b32fa32d086ea,345c56a0?w=656",
+      "image_title": "Großes Fell-Feuerwerk zum neuen Jahr: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen"
     },
     {
       "title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer",
+      "teaser": "Das 1897 erbaute Jagdschloss steht trotz seiner enormen Größe erstaunlich günstig zum Verkauf.",
       "url": "https://www.bild.de/news/ausland/unter-1-million-euro-keiner-will-dieses-riesige-schloss-am-meer-6b338c23a4f50cb842f6bd60",
-      "image_url": "https://images.bild.de/6b338c23a4f50cb842f6bd61/843b16f4ac952f71b78566a15bfcff0a,b6f59055?w=656",
+      "image_url": "https://images.bild.de/6b338c23a4f50cb842f6bd60/7589c0876a771cdc16cae8bc2dd8859b,4c2391d1?w=320",
       "image_title": "Unter 1 Million Euro: Keiner will dieses riesige Schloss am Meer"
     },
     {
@@ -176,13 +183,6 @@
       "url": "https://www.bild.de/leben-wissen/reisen/beliebte-urlaubsinsel-erhoeht-touristensteuer-um-567-prozent-6b34d7bfc30273e51803e169",
       "image_url": "https://images.bild.de/6b34d7bfc30273e51803e169/5a8389fd10bfeee7633f3d69c6faf491,f374adf9?w=320",
       "image_title": "Beliebte Urlaubsinsel erhöht Touristensteuer um 567 Prozent"
-    },
-    {
-      "title": "In der Schweiz: Katze wartet täglich 9 Stunden auf Frauchen",
-      "teaser": "Jeden Tag wartet eine Katze an einer Schweizer Bushaltestelle auf ihre Besitzerin.",
-      "url": "https://www.bild.de/news/ausland/katze-cleo-wartet-taeglich-an-der-bushaltestelle-auf-ihr-frauchen-6b3611b25a25007e0a3725de",
-      "image_url": "https://images.bild.de/6b3611b25a25007e0a3725de/4352cb8e96b62906eb1e9a724dad390b,22f76944?w=320",
-      "image_title": "Katze Cleo wartet täglich an der Bushaltestelle auf ihr Frauchen"
     },
     {
       "title": "Ein Jahr nach dem Silvester-Inferno: Unsere Liebe hat das Feuer von Crans-Montana überlebt",

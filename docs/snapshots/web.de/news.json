@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:00+00:00",
+  "timestamp": "2027-01-01T07:53:56+00:00",
   "url": "https://web.de/magazine/news/",
   "response": {
     "status": 200
@@ -38,6 +38,219 @@
   ],
   "articles": [
     {
+      "title": "Deutschland feiert ins neue Jahr - zwischen friedlich und Eskalation",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/deutschland-feiert-jahr-friedlich-eskalation-43103526",
+      "topic": "Erste Silvester-Bilanz",
+      "image_url": "https://i0.web.de/image/952/43103952,pd=1,f=responsive169-w300/silvester-berlin.jpg"
+    },
+    {
+      "title": "Mutmaßlicher Angriff auf Uber-Fahrer: Kiefer Sutherland angeklagt",
+      "url": "https://web.de/magazine/unterhaltung/stars/mutmasslicher-angriff-uber-fahrer-kiefer-sutherland-angeklagt-43104408",
+      "topic": "Drei Vergehen",
+      "image_url": "https://i0.web.de/image/410/43104410,pd=1,f=responsive169-w300/kiefer-sutherland-uber-fahrt-los-angeles-strafrech.jpg"
+    },
+    {
+      "title": "Fans lassen Katy Karrenbauer hochleben",
+      "url": "https://web.de/magazine/unterhaltung/stars/nebenbei-64-fans-katy-karrenbauer-hochleben-43104376",
+      "topic": "Ganz nebenbei 64 geworden",
+      "image_url": "https://i0.web.de/image/378/43104378,pd=1,f=responsive169-w300/katy-karrenbauer-haare-alten-jahr-gelassen.jpg"
+    },
+    {
+      "title": "39-Jähriger stirbt bei Unfall mit Feuerwerk",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/39-jaehriger-stirbt-unfall-feuerwerk-43103652",
+      "topic": "In Niedersachsen"
+    },
+    {
+      "title": "Mann hechtet auf Kajakfahrer und wirft ihn aus seinem Boot",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/hechtet-kajakfahrer-wirft-boot-43104312",
+      "topic": "Video Streit eskaliert"
+    },
+    {
+      "title": "Mit diesen Wünschen und Vorsätzen starten die Stars ins Jahr 2027",
+      "url": "https://web.de/magazine/unterhaltung/stars/wuenschen-vorsaetzen-starten-stars-jahr-2027-43104342",
+      "topic": "Stars"
+    },
+    {
+      "title": "Büffel sorgt in chinesischer Großstadt für Panik",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/bueffel-sorgt-chinesischer-grossstadt-panik-43104306",
+      "topic": "Video Schlachter entkommen"
+    },
+    {
+      "title": "Ministerpräsident Wüst nimmt an Gedenkfeier in Leverkusen teil",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/ministerpraesident-wuest-gedenkfeier-leverkusen-teil-43102314",
+      "topic": "Nach Hauseinsturz"
+    },
+    {
+      "title": "Doku \"Being Sven Hannawald\" im TV: Triumph, Sturz, Neuanfang",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/doku-being-sven-hannawald-tv-triumph-sturz-neuanfang-43104298",
+      "topic": "Filme und Serien"
+    },
+    {
+      "title": "Neues Münchner \"Tatort\"-Team: Erstes Treffen an ungewöhnlichem Ort",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/muenchner-tatort-team-erstes-treffen-ungewoehnlichem-ort-43100196",
+      "topic": "\"Ein kleines Wagnis\""
+    },
+    {
+      "title": "Silvesterrakete explodiert während Gottesdienst in Kirche",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/silvesterrakete-explodiert-waehrend-gottesdienst-kirche-43102924",
+      "topic": "150 Gläubige anwesend"
+    },
+    {
+      "title": "Dreiste Foto-Anfrage an Christina Hänni auf Intensivstation",
+      "url": "https://web.de/magazine/unterhaltung/stars/dreiste-foto-anfrage-christina-haenni-intensivstation-43102760",
+      "topic": "\"Sag mal, hackt's?\""
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-schlechte-idee-41910716",
+      "topic": "Recycling"
+    },
+    {
+      "title": "Bundespräsident: \"Heute hält die ganze Schweiz im Gedenken an die Opfer inne\"",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/bundespraesident-haelt-schweiz-gedenken-opfer-inne-43103672",
+      "topic": "Brandkatastrophe Crans-Montana"
+    },
+    {
+      "title": "Spritpreise: Tankrabatt und 12-Uhr-Regel enden",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/spritpreise-tankrabatt-12-uhr-regel-enden-43104194",
+      "topic": "Video Preissprung zu Neujahr"
+    },
+    {
+      "title": "Urlaubsinsel erhöht Touristenabgabe um mehr als 400 Prozent",
+      "url": "https://web.de/magazine/reise/videos/urlaubsinsel-erhoeht-touristenabgabe-400-prozent-43104128",
+      "topic": "Video Steigende Kosten für Reisende"
+    },
+    {
+      "title": "Österreich verschärft Strafen für Temposünder und Drängler",
+      "url": "https://web.de/magazine/auto/oesterreich-verschaerft-strafen-temposuender-draengler-43104206",
+      "topic": "Neue Bußgelder"
+    },
+    {
+      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einer schönen Überraschung",
+      "url": "https://web.de/magazine/unterhaltung/sternzeichen/sternzeichen-erleben-2027-schoene-ueberraschung-43068138",
+      "topic": "Astrologie"
+    },
+    {
+      "title": "Trump kündigt höhere Autozölle gegen Kanada an",
+      "url": "https://web.de/magazine/politik/videos/us-politik/trump-kuendigt-hoehere-autozoelle-kanada-43104134",
+      "topic": "Video Handelskonflikt"
+    },
+    {
+      "title": "Neunjährigem Mädchen im eigenen Haus in den Kopf geschossen",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/neunjaehrigem-maedchen-haus-kopf-geschossen-43104110",
+      "topic": "Entsetzen in Ungarn"
+    },
+    {
+      "title": "Raunächte: Zwischen Trend und Tradition",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
+      "topic": "Video Geheimnisvolle Zeit"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues"
+    },
+    {
+      "title": "20 Verletzte bei Explosion an Silvesterfeuer in Frankreich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/20-verletzte-explosion-silvesterfeuer-frankreich-43104062",
+      "topic": "Sechs Schwerverletzte"
+    },
+    {
+      "title": "Warum der 1. Januar Neujahr ist",
+      "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
+      "topic": "Video Ein Papst spielt eine Rolle"
+    },
+    {
+      "title": "Auto fährt in der Silvesternacht auf Marktplatz in Berlin - Passanten erfasst",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auto-faehrt-silvesternacht-marktplatz-berlin-43103558",
+      "topic": "Drei Verletzte"
+    },
+    {
+      "title": "Das alles wird 2027 teurer",
+      "url": "https://web.de/magazine/wirtschaft/videos/2027-teurer-43104106",
+      "topic": "Video Wirtschaft"
+    },
+    {
+      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "url": "https://web.de/magazine/wirtschaft/usa-kuendigen-35-prozent-zoll-autos-kanada-43103040",
+      "topic": "Handelskonflikt"
+    },
+    {
+      "title": "Selenskyj ruft Ukrainer in Neujahrsansprache zum weiteren Widerstand auf",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-ruft-ukrainer-neujahrsansprache-widerstand-43104080",
+      "topic": "Verstöße gegen Waffenruhe"
+    },
+    {
+      "title": "Ex-Trump-Berater: \"Meine Frau hasst den Kerl\"",
+      "url": "https://web.de/magazine/politik/videos/us-politik/ex-trump-berater-hasst-kerl-43103772",
+      "topic": "Video Von Trump distanziert"
+    },
+    {
+      "title": "Mehr Urlaub: Brückentage 2027 clever nutzen",
+      "url": "https://web.de/magazine/reise/brueckentage-2027-feiertage-urlaub-42384646",
+      "topic": "Auszeiten maximieren"
+    },
+    {
+      "title": "Tanken, Medikamente und Nahverkehr: Das wird 2027 alles teurer",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/tanken-medikamente-nahverkehr-2027-teurer-43103766",
+      "topic": "Video Preissteigerungen"
+    },
+    {
+      "title": "Heizen mit Wärmepumpe wird 2027 günstiger",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/heizen-waermepumpen-2027-guenstiger-43096346",
+      "topic": "Energiekosten"
+    },
+    {
+      "title": "Malta: Touristenabgabe steigt massiv",
+      "url": "https://web.de/magazine/reise/videos/malta-touristenabgabe-massiv-43104000",
+      "topic": "Video Urlaub & Reise"
+    },
+    {
+      "title": "Darts-WM 2027: Wann und wo läuft das Turnier im TV oder Stream?",
+      "url": "https://web.de/magazine/sport/darts/darts-wm-live-tv-viertelfinale-43027242",
+      "topic": "Fernsehprogramm"
+    },
+    {
+      "title": "Kassenärzte gegen Aus für Telefon-Krankschreibung",
+      "url": "https://web.de/magazine/gesundheit/videos/kassenaerzte-telefon-krankschreibung-43103948",
+      "topic": "Video Gesundheit"
+    },
+    {
+      "title": "Bekannte Sehenswürdigkeiten, die man 2027 nicht (mehr) besuchen kann",
+      "url": "https://web.de/magazine/reise/sehenswuerdigkeiten-2027-besucht-42920918",
+      "topic": "Galerie Für die Reiseplanung"
+    },
+    {
+      "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-202627-tv-43028352",
+      "topic": "Wintersport"
+    },
+    {
+      "title": "Diese Änderungen treten ab Januar in Kraft",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-verbraucher-43042990",
+      "topic": "Wichtig für Verbraucher"
+    },
+    {
+      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/drahtbuegel-sektflasche-nennt-40388322",
+      "topic": "Haben Sie es gewusst?"
+    },
+    {
+      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einem Knall",
+      "url": "https://web.de/magazine/unterhaltung/sternzeichen/2027-sternzeichen-knall-43067926",
+      "topic": "Astrologie"
+    },
+    {
+      "title": "Kann Eierlikör schlecht werden?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/haltbarkeit-eierlikoer-schlecht-43067032",
+      "topic": "Offen und verschlossen"
+    },
+    {
+      "title": "Dein Auto hat nach Silvester Schäden: Was Du dann tun solltest",
+      "url": "https://web.de/magazine/auto/schaeden-auto-silvester-kosten-43093202",
+      "topic": "Brandflecken durch Böller"
+    },
+    {
       "title": "\"Babylon Berlin\" verabschiedet sich mit Millionen-Erfolg",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/erfolgreich-endet-babylon-berlin-43100814",
       "topic": "Finale nach fünf Staffeln",
@@ -54,11 +267,6 @@
       "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/schweiz-gleis-geworfen-deutsche-verdaechtige-43102974",
       "topic": "In letzter Minute gerettet",
       "image_url": "https://i0.web.de/image/976/43102976,pd=2,f=responsive169-w300/deutsche-angriff-bahnhof-schweiz-festgenommen.jpg"
-    },
-    {
-      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einer schönen Überraschung",
-      "url": "https://web.de/magazine/unterhaltung/sternzeichen/sternzeichen-erleben-januar-2027-ueberraschung-43068138",
-      "topic": "Astrologie"
     },
     {
       "title": "Spritprobleme bei Feuerwehr – Engpässe an Tankstellen",
@@ -84,11 +292,6 @@
       "title": "Neue Gesichter für altbekannte Formate: Die Moderationswechsel 2026",
       "url": "https://web.de/magazine/unterhaltung/tv-shows/moderationswechsel-2026-gesichter-altbekannte-tv-formate-43100990",
       "topic": "TV-Shows"
-    },
-    {
-      "title": "Diese Änderungen treten ab Januar in Kraft",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-43042990",
-      "topic": "Wichtig für Verbraucher"
     },
     {
       "title": "Tokio Hotel und mehr: Diese deutschen Musikstars prägten 2026",
@@ -161,11 +364,6 @@
       "topic": "Hans Sigl über seine Ehe"
     },
     {
-      "title": "Dreiste Foto-Anfrage an Christina Hänni auf Intensivstation",
-      "url": "https://web.de/magazine/unterhaltung/stars/dreiste-foto-anfrage-christina-haenni-intensivstation-43102760",
-      "topic": "Stars"
-    },
-    {
       "title": "Bella Lesnik feierte Weihnachten allein",
       "url": "https://web.de/magazine/unterhaltung/stars/bella-lesnik-weihnachtsfest-bewusst-feierte-43097638",
       "topic": "\"Hat sich schön angefühlt\""
@@ -189,11 +387,6 @@
       "title": "So empfängst du den neuen Fernsehsender Sat.2",
       "url": "https://web.de/magazine/digital/empfaengst-free-tv-sender-sat2-43099690",
       "topic": "Satellit, Kabel, Internet"
-    },
-    {
-      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
-      "topic": "Recycling"
     },
     {
       "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
@@ -431,11 +624,6 @@
       "topic": "Porträt Manuela Schwesig"
     },
     {
-      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
-      "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
-      "topic": "Haben Sie es gewusst?"
-    },
-    {
       "title": "\"Euphoria\" und mehr Serien-Enttäuschungen des Jahres",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/euphoria-serien-enttaeuschungen-jahres-43100714",
       "topic": "Frustration bei Fans"
@@ -494,11 +682,6 @@
       "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
       "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
       "topic": "Analyse \"Hinterhof Lateinamerika\""
-    },
-    {
-      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einem Knall",
-      "url": "https://web.de/magazine/unterhaltung/sternzeichen/sternzeichen-2027-turbulent-43067926",
-      "topic": "Astrologie"
     },
     {
       "title": "\"Same procedure\" an Silvester: Hier siehst du \"Dinner for One\" im TV und Stream",
@@ -666,11 +849,6 @@
       "topic": "Lärm an Silvester"
     },
     {
-      "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-tv-sendezeiten-termine-43028352",
-      "topic": "Wintersport"
-    },
-    {
       "title": "Tokio-Hotel-Star Gustav Schäfer feiert zwölften Hochzeitstag",
       "url": "https://web.de/magazine/unterhaltung/stars/zwoelfter-hochzeitstag-tokio-hotel-drummer-gustav-schaefer-43099676",
       "topic": "Öffentliche Liebeserklärung"
@@ -679,6 +857,34 @@
       "title": "Was unser Gehirn wirklich braucht, um lange fit zu bleiben",
       "url": "https://web.de/magazine/gesundheit/kognitive-ergonomie-bleibt-gehirn-langfristig-fit-43096494",
       "topic": "Kognitive Ergonomie"
+    },
+    {
+      "title": "Schauspieler Walter Sittler macht AfD Vorwürfe",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/walter-sittler-abschied-figur-afd-verbotsverfahren-43099160",
+      "topic": "Interview ZDF-Krimireihe",
+      "image_url": "https://i0.web.de/image/752/43100752,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Roland Kaiser tritt nicht im Erzgebirge auf – das steckt dahinter",
+      "url": "https://web.de/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-waldbuehne-43095140",
+      "topic": "Konzertabsage",
+      "image_url": "https://i0.web.de/image/304/43095304,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
+      "topic": "Verborgen in einer Höhle",
+      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w300/blick-see.jpg"
+    },
+    {
+      "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
+      "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
+      "topic": "Hans Sigl über seine Ehe"
+    },
+    {
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-schlechte-idee-41910716",
+      "topic": "Recycling"
     },
     {
       "title": "Janni Hönscheid trennt sich von Peer Kusmagk",
@@ -694,7 +900,7 @@
     },
     {
       "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-schlechte-idee-41910716",
       "topic": "Recycling",
       "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w300/kronkorken.jpg"
     },
@@ -704,9 +910,27 @@
       "topic": "Konzertabsage"
     },
     {
-      "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
-      "url": "https://web.de/magazine/sport/wintersport/biathlon/biathlet-philipp-horn-eroeffnet-hotel-weltcup-ausgebucht-43101680",
-      "topic": "Abseits der Loipe"
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
+      "topic": "Verborgen in einer Höhle"
+    },
+    {
+      "title": "Trump kündigt höhere Autozölle gegen Kanada an",
+      "url": "https://web.de/magazine/politik/videos/us-politik/trump-kuendigt-hoehere-autozoelle-kanada-43104134",
+      "topic": "Video Handelskonflikt",
+      "image_url": "https://i0.web.de/image/136/43104136,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Selenskyj ruft Ukrainer in Neujahrsansprache zum weiteren Widerstand auf",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-ruft-ukrainer-neujahrsansprache-widerstand-43104080",
+      "topic": "Verstöße gegen Waffenruhe",
+      "image_url": "https://i0.web.de/image/096/43104096,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Ex-Trump-Berater: \"Meine Frau hasst den Kerl\"",
+      "url": "https://web.de/magazine/politik/videos/us-politik/ex-trump-berater-hasst-kerl-43103772",
+      "topic": "Video Von Trump distanziert",
+      "image_url": "https://i0.web.de/image/774/43103774,pd=2,f=responsive169-w300.jpg"
     },
     {
       "title": "Den Krieg erwähnt Selenskyj in seiner Neujahrsbotschaft mit keiner Silbe",
@@ -832,6 +1056,18 @@
       "topic": "Video Politik"
     },
     {
+      "title": "Das alles wird 2027 teurer",
+      "url": "https://web.de/magazine/wirtschaft/videos/2027-teurer-43104106",
+      "topic": "Video Wirtschaft",
+      "image_url": "https://i0.web.de/image/108/43104108,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "url": "https://web.de/magazine/wirtschaft/usa-kuendigen-35-prozent-zoll-autos-kanada-43103040",
+      "topic": "Handelskonflikt",
+      "image_url": "https://i0.web.de/image/042/43103042,pd=1,f=responsive169-w300/usa-kanada.jpg"
+    },
+    {
       "title": "Es drohen teilweise Leerstände: Chaos an Tankstellen",
       "url": "https://web.de/magazine/wirtschaft/tankrabatts-chaos-tankstellen-drohen-leerstaende-43102494",
       "topic": "Tankrabatt endet",
@@ -842,6 +1078,59 @@
       "url": "https://web.de/magazine/wirtschaft/videos/andrang-preissprung-tankrabatt-endet-neujahr-43102468",
       "topic": "Video Lange Schlangen an Tankstellen",
       "image_url": "https://i0.web.de/image/466/43102466,pd=1,f=responsive169-w300/andrang-preissprung-tankrabatt-endet-neujahr.jpg"
+    },
+    {
+      "title": "Deutschland feiert ins neue Jahr - zwischen friedlich und Eskalation",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/deutschland-feiert-jahr-friedlich-eskalation-43103526",
+      "topic": "Erste Silvester-Bilanz",
+      "image_url": "https://i0.web.de/image/952/43103952,pd=1,f=responsive169-w300/silvester-berlin.jpg"
+    },
+    {
+      "title": "39-Jähriger stirbt bei Unfall mit Feuerwerk",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/39-jaehriger-stirbt-unfall-feuerwerk-43103652",
+      "topic": "In Niedersachsen",
+      "image_url": "https://i0.web.de/image/358/43104358,pd=1,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Mann hechtet auf Kajakfahrer und wirft ihn aus seinem Boot",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/hechtet-kajakfahrer-wirft-boot-43104312",
+      "topic": "Video Streit eskaliert",
+      "image_url": "https://i0.web.de/image/314/43104314,pd=3,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Büffel sorgt in chinesischer Großstadt für Panik",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/bueffel-sorgt-chinesischer-grossstadt-panik-43104306",
+      "topic": "Video Schlachter entkommen"
+    },
+    {
+      "title": "Ministerpräsident Wüst nimmt an Gedenkfeier in Leverkusen teil",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/ministerpraesident-wuest-gedenkfeier-leverkusen-teil-43102314",
+      "topic": "Nach Hauseinsturz"
+    },
+    {
+      "title": "Silvesterrakete explodiert während Gottesdienst in Kirche",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/silvesterrakete-explodiert-waehrend-gottesdienst-kirche-43102924",
+      "topic": "150 Gläubige anwesend"
+    },
+    {
+      "title": "Bundespräsident: \"Heute hält die ganze Schweiz im Gedenken an die Opfer inne\"",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/bundespraesident-haelt-schweiz-gedenken-opfer-inne-43103672",
+      "topic": "Brandkatastrophe Crans-Montana"
+    },
+    {
+      "title": "Neunjährigem Mädchen im eigenen Haus in den Kopf geschossen",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/neunjaehrigem-maedchen-haus-kopf-geschossen-43104110",
+      "topic": "Entsetzen in Ungarn"
+    },
+    {
+      "title": "20 Verletzte bei Explosion an Silvesterfeuer in Frankreich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/20-verletzte-explosion-silvesterfeuer-frankreich-43104062",
+      "topic": "Sechs Schwerverletzte"
+    },
+    {
+      "title": "Auto fährt in der Silvesternacht auf Marktplatz in Berlin - Passanten erfasst",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auto-faehrt-silvesternacht-marktplatz-berlin-43103558",
+      "topic": "Drei Verletzte"
     },
     {
       "title": "Mann in der Schweiz auf Gleis geworfen – zwei deutsche Verdächtige",
@@ -932,16 +1221,53 @@
       "topic": "Angriffe auf Beamte"
     },
     {
+      "title": "Mutmaßlicher Angriff auf Uber-Fahrer: Kiefer Sutherland angeklagt",
+      "url": "https://web.de/magazine/unterhaltung/stars/mutmasslicher-angriff-uber-fahrer-kiefer-sutherland-angeklagt-43104408",
+      "topic": "Drei Vergehen",
+      "image_url": "https://i0.web.de/image/410/43104410,pd=1,f=responsive169-w300/kiefer-sutherland-uber-fahrt-los-angeles-strafrech.jpg"
+    },
+    {
+      "title": "Fans lassen Katy Karrenbauer hochleben",
+      "url": "https://web.de/magazine/unterhaltung/stars/nebenbei-64-fans-katy-karrenbauer-hochleben-43104376",
+      "topic": "Ganz nebenbei 64 geworden",
+      "image_url": "https://i0.web.de/image/378/43104378,pd=1,f=responsive169-w300/katy-karrenbauer-haare-alten-jahr-gelassen.jpg"
+    },
+    {
+      "title": "Mit diesen Wünschen und Vorsätzen starten die Stars ins Jahr 2027",
+      "url": "https://web.de/magazine/unterhaltung/stars/wuenschen-vorsaetzen-starten-stars-jahr-2027-43104342",
+      "topic": "Stars",
+      "image_url": "https://i0.web.de/image/344/43104344,pd=1,f=responsive169-w300/jana-ina-zarrella-blickt-voller-dankbarkeit-leben-.jpg"
+    },
+    {
+      "title": "Doku \"Being Sven Hannawald\" im TV: Triumph, Sturz, Neuanfang",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/doku-being-sven-hannawald-tv-triumph-sturz-neuanfang-43104298",
+      "topic": "Filme und Serien"
+    },
+    {
+      "title": "Neues Münchner \"Tatort\"-Team: Erstes Treffen an ungewöhnlichem Ort",
+      "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/muenchner-tatort-team-erstes-treffen-ungewoehnlichem-ort-43100196",
+      "topic": "\"Ein kleines Wagnis\""
+    },
+    {
+      "title": "Dreiste Foto-Anfrage an Christina Hänni auf Intensivstation",
+      "url": "https://web.de/magazine/unterhaltung/stars/dreiste-foto-anfrage-christina-haenni-intensivstation-43102760",
+      "topic": "\"Sag mal, hackt's?\""
+    },
+    {
+      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einer schönen Überraschung",
+      "url": "https://web.de/magazine/unterhaltung/sternzeichen/sternzeichen-erleben-2027-schoene-ueberraschung-43068138",
+      "topic": "Astrologie"
+    },
+    {
+      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einem Knall",
+      "url": "https://web.de/magazine/unterhaltung/sternzeichen/2027-sternzeichen-knall-43067926",
+      "topic": "Astrologie"
+    },
+    {
       "title": "\"Babylon Berlin\" verabschiedet sich mit Millionen-Erfolg",
       "url": "https://web.de/magazine/unterhaltung/filme-serien-kino/erfolgreich-endet-babylon-berlin-43100814",
       "topic": "Finale nach fünf Staffeln",
       "image_url": "https://i0.web.de/image/816/43100816,pd=1,f=responsive169-w300/charlotte-ritter-liv-lisa-fries-gereon-rath-volker.jpg"
-    },
-    {
-      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einer schönen Überraschung",
-      "url": "https://web.de/magazine/unterhaltung/sternzeichen/sternzeichen-erleben-januar-2027-ueberraschung-43068138",
-      "topic": "Astrologie",
-      "image_url": "https://i0.web.de/image/152/43068152,pd=1,f=responsive169-w300/glueckliche-winter.jpg"
     },
     {
       "title": "Heidi Klum schickt freizügigen Urlaubsgruß",
@@ -952,7 +1278,8 @@
     {
       "title": "Neue Gesichter für altbekannte Formate: Die Moderationswechsel 2026",
       "url": "https://web.de/magazine/unterhaltung/tv-shows/moderationswechsel-2026-gesichter-altbekannte-tv-formate-43100990",
-      "topic": "TV-Shows"
+      "topic": "TV-Shows",
+      "image_url": "https://i0.web.de/image/992/43100992,pd=1,f=responsive169-w300/matthias-killing-fuehrt-the-voice-of-germany-bill-.jpg"
     },
     {
       "title": "Tokio Hotel und mehr: Diese deutschen Musikstars prägten 2026",
@@ -993,11 +1320,6 @@
       "title": "\"Wir sind immer auf Augenhöhe geblieben\"",
       "url": "https://web.de/magazine/unterhaltung/stars/hans-sigl-seltene-einblicke-43099116",
       "topic": "Hans Sigl über seine Ehe"
-    },
-    {
-      "title": "Dreiste Foto-Anfrage an Christina Hänni auf Intensivstation",
-      "url": "https://web.de/magazine/unterhaltung/stars/dreiste-foto-anfrage-christina-haenni-intensivstation-43102760",
-      "topic": "Stars"
     },
     {
       "title": "Bella Lesnik feierte Weihnachten allein",
@@ -1140,11 +1462,6 @@
       "topic": "Filme und Serien"
     },
     {
-      "title": "Für diese Sternzeichen beginnt das Jahr 2027 mit einem Knall",
-      "url": "https://web.de/magazine/unterhaltung/sternzeichen/sternzeichen-2027-turbulent-43067926",
-      "topic": "Astrologie"
-    },
-    {
       "title": "\"Same procedure\" an Silvester: Hier siehst du \"Dinner for One\" im TV und Stream",
       "url": "https://web.de/magazine/unterhaltung/tv-shows/dinner-one-tv-stream-32089534",
       "topic": "TV-Programm"
@@ -1200,6 +1517,18 @@
       "topic": "Öffentliche Liebeserklärung"
     },
     {
+      "title": "Darts-WM 2027: Wann und wo läuft das Turnier im TV oder Stream?",
+      "url": "https://web.de/magazine/sport/darts/darts-wm-live-tv-viertelfinale-43027242",
+      "topic": "Fernsehprogramm",
+      "image_url": "https://i0.web.de/image/890/43028890,pd=2,f=responsive169-w300/luke-littler-feiert-weltmeistertitel-2026.jpg"
+    },
+    {
+      "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-202627-tv-43028352",
+      "topic": "Wintersport",
+      "image_url": "https://i0.web.de/image/450/43028450,pd=2,f=responsive169-w300/vierschanzentournee.jpg"
+    },
+    {
       "title": "Deutscher Biathlet eröffnet Hotel – für Ereignis schon ausgebucht",
       "url": "https://web.de/magazine/sport/wintersport/biathlon/biathlet-philipp-horn-eroeffnet-hotel-weltcup-ausgebucht-43101680",
       "topic": "Abseits der Loipe",
@@ -1243,9 +1572,82 @@
       "topic": "Droht eine Gehaltsobergrenze?"
     },
     {
-      "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-tv-sendezeiten-termine-43028352",
-      "topic": "Wintersport"
+      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-schlechte-idee-41910716",
+      "topic": "Recycling",
+      "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w300/kronkorken.jpg"
+    },
+    {
+      "title": "Spritpreise: Tankrabatt und 12-Uhr-Regel enden",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/spritpreise-tankrabatt-12-uhr-regel-enden-43104194",
+      "topic": "Video Preissprung zu Neujahr",
+      "image_url": "https://i0.web.de/image/196/43104196,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Urlaubsinsel erhöht Touristenabgabe um mehr als 400 Prozent",
+      "url": "https://web.de/magazine/reise/videos/urlaubsinsel-erhoeht-touristenabgabe-400-prozent-43104128",
+      "topic": "Video Steigende Kosten für Reisende",
+      "image_url": "https://i0.web.de/image/130/43104130,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Österreich verschärft Strafen für Temposünder und Drängler",
+      "url": "https://web.de/magazine/auto/oesterreich-verschaerft-strafen-temposuender-draengler-43104206",
+      "topic": "Neue Bußgelder"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues"
+    },
+    {
+      "title": "Mehr Urlaub: Brückentage 2027 clever nutzen",
+      "url": "https://web.de/magazine/reise/brueckentage-2027-feiertage-urlaub-42384646",
+      "topic": "Auszeiten maximieren"
+    },
+    {
+      "title": "Tanken, Medikamente und Nahverkehr: Das wird 2027 alles teurer",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/tanken-medikamente-nahverkehr-2027-teurer-43103766",
+      "topic": "Video Preissteigerungen"
+    },
+    {
+      "title": "Heizen mit Wärmepumpe wird 2027 günstiger",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/heizen-waermepumpen-2027-guenstiger-43096346",
+      "topic": "Energiekosten"
+    },
+    {
+      "title": "Malta: Touristenabgabe steigt massiv",
+      "url": "https://web.de/magazine/reise/videos/malta-touristenabgabe-massiv-43104000",
+      "topic": "Video Urlaub & Reise"
+    },
+    {
+      "title": "Kassenärzte gegen Aus für Telefon-Krankschreibung",
+      "url": "https://web.de/magazine/gesundheit/videos/kassenaerzte-telefon-krankschreibung-43103948",
+      "topic": "Video Gesundheit"
+    },
+    {
+      "title": "Bekannte Sehenswürdigkeiten, die man 2027 nicht (mehr) besuchen kann",
+      "url": "https://web.de/magazine/reise/sehenswuerdigkeiten-2027-besucht-42920918",
+      "topic": "Galerie Für die Reiseplanung"
+    },
+    {
+      "title": "Diese Änderungen treten ab Januar in Kraft",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-verbraucher-43042990",
+      "topic": "Wichtig für Verbraucher"
+    },
+    {
+      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/drahtbuegel-sektflasche-nennt-40388322",
+      "topic": "Haben Sie es gewusst?"
+    },
+    {
+      "title": "Kann Eierlikör schlecht werden?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/haltbarkeit-eierlikoer-schlecht-43067032",
+      "topic": "Offen und verschlossen"
+    },
+    {
+      "title": "Dein Auto hat nach Silvester Schäden: Was Du dann tun solltest",
+      "url": "https://web.de/magazine/auto/schaeden-auto-silvester-kosten-43093202",
+      "topic": "Brandflecken durch Böller"
     },
     {
       "title": "Zinn- & Wachsgießen: Was bedeuten die Figuren?",
@@ -1254,26 +1656,16 @@
       "image_url": "https://i0.web.de/image/406/43100406,pd=3,f=responsive169-w300/zinn-wachsgiessen.jpg"
     },
     {
-      "title": "Diese Änderungen treten ab Januar in Kraft",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-43042990",
-      "topic": "Wichtig für Verbraucher",
-      "image_url": "https://i0.web.de/image/438/43045438,pd=2,f=responsive169-w300.jpg"
-    },
-    {
       "title": "So empfängst du den neuen Fernsehsender Sat.2",
       "url": "https://web.de/magazine/digital/empfaengst-free-tv-sender-sat2-43099690",
       "topic": "Satellit, Kabel, Internet",
       "image_url": "https://i0.web.de/image/764/43099764,pd=3,f=responsive169-w300/paar-sitzt-sofa-zeigt-fernbedienung-fernseher.jpg"
     },
     {
-      "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
-      "topic": "Recycling"
-    },
-    {
       "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?",
       "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/unterscheidet-prosecco-sekt-champagner-co-43093140",
-      "topic": "Video Es gibt deutliche Unterschiede"
+      "topic": "Video Es gibt deutliche Unterschiede",
+      "image_url": "https://i0.web.de/image/142/43093142,pd=1,f=responsive169-w300/vorproduktion-unterscheidet-prosecco-sekt-champagn.jpg"
     },
     {
       "title": "Snapchat stellt neue Richtlinien auf",
@@ -1284,11 +1676,6 @@
       "title": "Diese Orte feiern Silvester zuerst und zuletzt",
       "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
       "topic": "Video Neues Jahr"
-    },
-    {
-      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
-      "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
-      "topic": "Haben Sie es gewusst?"
     },
     {
       "title": "So ungewöhnlich begrüßen verschiedene Länder der Welt das neue Jahr",
@@ -1331,6 +1718,18 @@
       "topic": "Kognitive Ergonomie"
     },
     {
+      "title": "Raunächte: Zwischen Trend und Tradition",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
+      "topic": "Video Geheimnisvolle Zeit",
+      "image_url": "https://i0.web.de/image/370/43100370,pd=2,f=responsive169-w300/vorproduktion-raunaechte-trend-tradition.jpg"
+    },
+    {
+      "title": "Warum der 1. Januar Neujahr ist",
+      "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
+      "topic": "Video Ein Papst spielt eine Rolle",
+      "image_url": "https://i0.web.de/image/678/43096678,pd=3,f=responsive169-w300/1-januar-neujahr.jpg"
+    },
+    {
       "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
       "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
       "topic": "Verborgen in einer Höhle",
@@ -1367,6 +1766,74 @@
       "title": "Woher kommen eigentlich unsere Silvesterbräuche?",
       "url": "https://web.de/magazine/wissen/geschichte/silvesterbraeuche-43093042",
       "topic": "Traditionen zum Jahreswechsel"
+    },
+    {
+      "title": "Mann hechtet auf Kajakfahrer und wirft ihn aus seinem Boot",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/hechtet-kajakfahrer-wirft-boot-43104312",
+      "topic": "Video Streit eskaliert",
+      "image_url": "https://i0.web.de/image/314/43104314,pd=3,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Büffel sorgt in chinesischer Großstadt für Panik",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/bueffel-sorgt-chinesischer-grossstadt-panik-43104306",
+      "topic": "Video Schlachter entkommen",
+      "image_url": "https://i0.web.de/image/308/43104308,pd=3,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Spritpreise: Tankrabatt und 12-Uhr-Regel enden",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/spritpreise-tankrabatt-12-uhr-regel-enden-43104194",
+      "topic": "Video Preissprung zu Neujahr",
+      "image_url": "https://i0.web.de/image/196/43104196,pd=2,f=responsive169-w300.jpg"
+    },
+    {
+      "title": "Urlaubsinsel erhöht Touristenabgabe um mehr als 400 Prozent",
+      "url": "https://web.de/magazine/reise/videos/urlaubsinsel-erhoeht-touristenabgabe-400-prozent-43104128",
+      "topic": "Video Steigende Kosten für Reisende"
+    },
+    {
+      "title": "Trump kündigt höhere Autozölle gegen Kanada an",
+      "url": "https://web.de/magazine/politik/videos/us-politik/trump-kuendigt-hoehere-autozoelle-kanada-43104134",
+      "topic": "Video Handelskonflikt"
+    },
+    {
+      "title": "Raunächte: Zwischen Trend und Tradition",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
+      "topic": "Video Geheimnisvolle Zeit"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues"
+    },
+    {
+      "title": "Warum der 1. Januar Neujahr ist",
+      "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
+      "topic": "Video Ein Papst spielt eine Rolle"
+    },
+    {
+      "title": "Das alles wird 2027 teurer",
+      "url": "https://web.de/magazine/wirtschaft/videos/2027-teurer-43104106",
+      "topic": "Video Wirtschaft"
+    },
+    {
+      "title": "Ex-Trump-Berater: \"Meine Frau hasst den Kerl\"",
+      "url": "https://web.de/magazine/politik/videos/us-politik/ex-trump-berater-hasst-kerl-43103772",
+      "topic": "Video Von Trump distanziert"
+    },
+    {
+      "title": "Tanken, Medikamente und Nahverkehr: Das wird 2027 alles teurer",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/tanken-medikamente-nahverkehr-2027-teurer-43103766",
+      "topic": "Video Preissteigerungen"
+    },
+    {
+      "title": "Malta: Touristenabgabe steigt massiv",
+      "url": "https://web.de/magazine/reise/videos/malta-touristenabgabe-massiv-43104000",
+      "topic": "Video Urlaub & Reise"
+    },
+    {
+      "title": "Kassenärzte gegen Aus für Telefon-Krankschreibung",
+      "url": "https://web.de/magazine/gesundheit/videos/kassenaerzte-telefon-krankschreibung-43103948",
+      "topic": "Video Gesundheit"
     },
     {
       "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",

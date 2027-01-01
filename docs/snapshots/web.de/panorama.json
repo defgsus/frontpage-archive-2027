@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:02+00:00",
+  "timestamp": "2027-01-01T07:53:57+00:00",
   "url": "https://web.de/magazine/panorama/",
   "response": {
     "status": 200
@@ -38,16 +38,28 @@
   ],
   "articles": [
     {
-      "title": "Heftige Unwetter in Kalifornien - Neujahrsparade abgesagt",
-      "url": "https://web.de/magazine/panorama/naturkatastrophen/heftige-unwetter-kalifornien-neujahrsparade-abgesagt-43103526",
-      "topic": "Naturkatastrophen",
-      "image_url": "https://i0.web.de/image/528/43103528,pd=1,f=responsive169-w950/wetter-kalifornien.jpg"
+      "title": "Deutschland feiert ins neue Jahr - zwischen friedlich und Eskalation",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/deutschland-feiert-jahr-friedlich-eskalation-43103526",
+      "topic": "Erste Silvester-Bilanz",
+      "image_url": "https://i0.web.de/image/952/43103952,pd=1,f=responsive169-w950/silvester-berlin.jpg"
     },
     {
-      "title": "Mann in der Schweiz auf Gleis geworfen – zwei deutsche Verdächtige",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/schweiz-gleis-geworfen-deutsche-verdaechtige-43102974",
-      "topic": "In letzter Minute gerettet",
-      "image_url": "https://i0.web.de/image/976/43102976,pd=2,f=responsive169-w450/deutsche-angriff-bahnhof-schweiz-festgenommen.jpg"
+      "title": "39-Jähriger stirbt bei Unfall mit Feuerwerk",
+      "url": "https://web.de/magazine/panorama/aus-aller-welt/deutschland/39-jaehriger-stirbt-unfall-feuerwerk-43103652",
+      "topic": "In Niedersachsen",
+      "image_url": "https://i0.web.de/image/358/43104358,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Mann hechtet auf Kajakfahrer und wirft ihn aus seinem Boot",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/hechtet-kajakfahrer-wirft-boot-43104312",
+      "topic": "Video Streit eskaliert",
+      "image_url": "https://i0.web.de/image/314/43104314,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Büffel sorgt in chinesischer Großstadt für Panik",
+      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/bueffel-sorgt-chinesischer-grossstadt-panik-43104306",
+      "topic": "Video Schlachter entkommen",
+      "image_url": "https://i0.web.de/image/308/43104308,pd=3,f=responsive169-w450.jpg"
     },
     {
       "title": "Spritprobleme bei Feuerwehr – Engpässe an Tankstellen",
@@ -78,18 +90,6 @@
       "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/italiens-polizei-sprengt-tonnen-illegale-pyrotechnik-43102232",
       "topic": "Video Feuerwerk mal anders",
       "image_url": "https://i0.web.de/image/234/43102234,pd=3,f=responsive169-w450/feuerwerk-italiens-polizei-sprengt-tonnen-illegale.jpg"
-    },
-    {
-      "title": "Elfjähriger Junge zum höchsten buddhistischen Religionsoberhaupt gekrönt",
-      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/mongolei-elfjaehriger-buddhistischen-religionsoberhaupt-gekroent-43101742",
-      "topic": "Video In der Mongolei",
-      "image_url": "https://i0.web.de/image/744/43101744,pd=3,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Passagiermaschine in New York nach Landung evakuiert",
-      "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/passagiermaschine-new-york-landung-evakuiert-43101926",
-      "topic": "Video Bombendrohung beim Anflug",
-      "image_url": "https://i0.web.de/image/928/43101928,pd=4,f=responsive169-w450/bombendrohung-waehrend-anflug-passagiermaschine-ne.jpg"
     },
     {
       "title": "Der Tag, an dem die Kinderschönheitskönigin starb",
@@ -128,6 +128,18 @@
       "image_url": "https://i0.web.de/image/098/43073098,pd=2,f=responsive169-w450/mutmassliche-leichenteile-hamburg.jpg"
     },
     {
+      "title": "Silvesterrakete explodiert während Gottesdienst in Kirche",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/silvesterrakete-explodiert-waehrend-gottesdienst-kirche-43102924",
+      "topic": "150 Gläubige anwesend",
+      "image_url": "https://i0.web.de/image/926/43102926,pd=1,f=responsive169-w450/silvesterrakete.jpg"
+    },
+    {
+      "title": "Neunjährigem Mädchen im eigenen Haus in den Kopf geschossen",
+      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/neunjaehrigem-maedchen-haus-kopf-geschossen-43104110",
+      "topic": "Entsetzen in Ungarn",
+      "image_url": "https://i0.web.de/image/188/43104188,pd=1,f=responsive169-w450.jpg"
+    },
+    {
       "title": "\"Das Gewaltpotenzial ist hoch\": Polizeigewerkschaft warnt vor Silvester",
       "url": "https://web.de/magazine/panorama/verbrechen-vermisste/gewaltpotenzial-polizeigewerkschaft-warnt-silvester-43101450",
       "topic": "Angriffe auf Beamte",
@@ -152,16 +164,10 @@
       "image_url": "https://i0.web.de/image/768/43100768,pd=1,f=responsive169-w450/polizeieinsatz-forstbergschule-muehlhausen.jpg"
     },
     {
-      "title": "Molotowcocktails und Rauchgranaten: Mutmaßlicher Anschlagsplan im Schwarzwald",
-      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/molotowcocktails-rauchgranaten-mutmasslicher-anschlagsplan-schwarzwald-43099082",
-      "topic": "Bundesanwaltschaft übernimmt",
-      "image_url": "https://i0.web.de/image/158/43099158,pd=1,f=responsive169-w450/bundesanwaltschaft.jpg"
-    },
-    {
-      "title": "Staatsanwalt will nicht mit Hendrik Holt verhandeln",
-      "url": "https://web.de/magazine/panorama/verbrechen-vermisste/staatsanwalt-hendrik-holt-verhandeln-43098200",
-      "topic": "Verbrechen und Prozesse",
-      "image_url": "https://i0.web.de/image/202/43098202,pd=1,f=responsive169-w450/oberstaatsanwalt-nils-leimbrock.jpg"
+      "title": "Ministerpräsident Wüst nimmt an Gedenkfeier in Leverkusen teil",
+      "url": "https://web.de/magazine/panorama/menschen-schicksale/ministerpraesident-wuest-gedenkfeier-leverkusen-teil-43102314",
+      "topic": "Nach Hauseinsturz",
+      "image_url": "https://i0.web.de/image/316/43102316,pd=1,f=responsive169-w450/einsturz-wohnhauses-leverkusen.jpg"
     },
     {
       "title": "Strafzettel trotz medizinischen Notfalls? OB weist Vorwürfe zurück",
@@ -194,10 +200,28 @@
       "image_url": "https://i0.web.de/image/574/43085574,pd=1,f=responsive169-w450/bundespolizei.jpg"
     },
     {
-      "title": "Sie fiel vom Himmel und überlebte: Wie Juliane Koepcke elf Tage dem Tod trotzte",
-      "url": "https://web.de/magazine/panorama/menschen-schicksale/fiel-himmel-ueberlebte-juliane-koepcke-trotzte-tage-tod-43074260",
-      "topic": "Vor 55 Jahren",
-      "image_url": "https://i0.web.de/image/322/43074322,pd=1,f=responsive169-w450.jpg"
+      "title": "Bundespräsident: \"Heute hält die ganze Schweiz im Gedenken an die Opfer inne\"",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/bundespraesident-haelt-schweiz-gedenken-opfer-inne-43103672",
+      "topic": "Brandkatastrophe Crans-Montana",
+      "image_url": "https://i0.web.de/image/674/43103674,pd=1,f=responsive169-w450/gedenken-jahr-brand-crans-montana.jpg"
+    },
+    {
+      "title": "20 Verletzte bei Explosion an Silvesterfeuer in Frankreich",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/20-verletzte-explosion-silvesterfeuer-frankreich-43104062",
+      "topic": "Sechs Schwerverletzte",
+      "image_url": "https://i0.web.de/image/292/43104292,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Auto fährt in der Silvesternacht auf Marktplatz in Berlin - Passanten erfasst",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auto-faehrt-silvesternacht-marktplatz-berlin-43103558",
+      "topic": "Drei Verletzte",
+      "image_url": "https://i0.web.de/image/644/43103644,pd=1,f=responsive169-w450/auto-faehrt-berlin-adlershof-marktplatz.jpg"
+    },
+    {
+      "title": "Mann in der Schweiz auf Gleis geworfen – zwei deutsche Verdächtige",
+      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/schweiz-gleis-geworfen-deutsche-verdaechtige-43102974",
+      "topic": "In letzter Minute gerettet",
+      "image_url": "https://i0.web.de/image/976/43102976,pd=2,f=responsive169-w450/deutsche-angriff-bahnhof-schweiz-festgenommen.jpg"
     },
     {
       "title": "Hagel führt zu Unfällen auf A31 – Mindestens ein Toter",
@@ -212,28 +236,10 @@
       "image_url": "https://i0.web.de/image/018/43102018,pd=2,f=responsive169-w450/tote-busunglueck-osten-tuerkei.jpg"
     },
     {
-      "title": "Auswärtiges Amt: Keine Deutschen bei Busunfall in der Türkei",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/auswaertiges-amt-deutschen-busunfall-tuerkei-43102376",
-      "topic": "Unfälle und Unglücke",
-      "image_url": "https://i0.web.de/image/378/43102378,pd=1,f=responsive169-w450/tote-busunglueck-osten-tuerkei.jpg"
-    },
-    {
-      "title": "Lawine verschüttet Dorf in Indien – mindestens 28 Tote",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/lawine-verschuettet-dorf-indien-28-tote-43102012",
-      "topic": "Tagelange Schneefälle",
-      "image_url": "https://i0.web.de/image/266/43102266,pd=1,f=responsive169-w450/starken-schneefaellen-indien.jpg"
-    },
-    {
-      "title": "\"Ein Haus kann man wieder aufbauen – aber die Menschen kommen nicht zurück\"",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/haus-aufbauen-menschen-zurueck-43099866",
-      "topic": "Leverkusen in Trauer",
-      "image_url": "https://i0.web.de/image/274/43100274,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Verdacht der Ermittler erhärtet sich",
-      "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/verdacht-ermittler-erhaertet-43099668",
-      "topic": "Hauseinsturz in Leverkusen",
-      "image_url": "https://i0.web.de/image/616/43100616,pd=1,f=responsive169-w450.jpg"
+      "title": "Stürmisch, teils weiß und glatt - so startet das Wetterjahr",
+      "url": "https://web.de/magazine/panorama/wetter/stuermisch-teils-weiss-glatt-wetterjahr-43104226",
+      "topic": "Panorama",
+      "image_url": "https://i0.web.de/image/228/43104228,pd=1,f=responsive169-w450/wetter-baden-wuerttemberg.jpg"
     },
     {
       "title": "Warum beim Feuerwerk in diesem Jahr besondere Vorsicht gilt",
@@ -264,12 +270,6 @@
       "url": "https://web.de/magazine/panorama/wetter/dwd-2026-top-10-waermsten-jahren-1881-43098024",
       "topic": "Panorama",
       "image_url": "https://i0.web.de/image/894/43099894,pd=1,f=responsive169-w450/hitze-deutschland-baden-wuerttemberg.jpg"
-    },
-    {
-      "title": "Regen, Wind und Graupel: So wird das Wetter in der Silvesternacht",
-      "url": "https://web.de/magazine/panorama/wetter/regen-wind-graupel-wetter-silvesternacht-43095828",
-      "topic": "Vorsicht beim Feuerwerk",
-      "image_url": "https://i0.web.de/image/860/43095860,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Erdrutsch sperrt den Pacific Coast Highway",

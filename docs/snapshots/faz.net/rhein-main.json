@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:14+00:00",
+  "timestamp": "2027-01-01T07:54:05+00:00",
   "url": "https://www.faz.net/aktuell/rhein-main/",
   "response": {
     "status": 200
@@ -44,30 +44,44 @@
   ],
   "articles": [
     {
+      "title": "Bilanz der Polizei: Frankfurter Silvesternacht verläuft weitgehend friedlich",
+      "teaser": "Die Silvesternacht in Frankfurt ist diesmal ruhiger als in den Vorjahren verlaufen. Dennoch kam es zu etlichen Verstößen gegen das Böllerverbot in der Innenstadt. Und auch Rettungskräfte wurden angegriffen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/bilanz-der-polizei-so-feierte-frankfurt-in-das-jahr-2027-accg-201818352.html"
+    },
+    {
+      "title": "Anerkennung für Helfer: Rabatt auf Konzertkarten und Brötchen für Ehrenamtler",
+      "teaser": "Hessen will sozialem Engagement mehr Anerkennung entgegenbringen. Deshalb gibt es die Ehrenamtskarte künftig auch digital. Das könnte attraktive Angebote bekannter machen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-will-engagement-mit-ehrenamtskarte-besser-belohnen-accg-201812490.html",
+      "image_url": "https://media0.faz.net/image/w1200/d8d586510b1f/w2869h1614x3384y2786/202412/43601.0.734022004/selbst-der-fussball-lebt-noch.webp",
+      "image_title": "Selbst der Fußball lebt noch vom Ehrenamt: Die Bundesliga würdigt Engagement einmal im Jahr mit dem Ehrenamtsspieltag."
+    },
+    {
       "title": "Westerwald: Hessin stirbt an Silvester bei Autounfall",
       "teaser": "Auf einer Bundesstraße stoßen zwei Autos zusammen. Ein Wagen überschlägt sich, eine 37 Jahre alte Frau kommt ums Leben. In ihrem Fahrzeug sitzen auch zwei Kinder.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html"
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html",
+      "image_url": "https://media0.faz.net/image/w1200/041d4ea41398/w5353h3011x0y279/202612/c1891328-01b0-4ae9-926e-ebddd2b4af79/die-beiden-kinder-wurden-mit.webp",
+      "image_title": "Die beiden Kinder wurden mit leichten Verletzungen in ein Krankenhaus transportiert."
+    },
+    {
+      "title": "Rhein-Main-Liveblog: Dutzende Brände in der Silvesternacht",
+      "teaser": "Böller und Raketen trotz Feuerwerkverbots am Main +++ Leichtes Hochwasser an Neujahr erwartet +++ Gen-Z-Proteste in Frankfurt bleiben friedlich +++ Ermittlungen nach Dachstuhlbrand in Lampertheim +++ Liveblog zu Rhein-Main und Hessen",
+      "url": "https://www.faz.net/aktuell/rhein-main/feuerwehren-in-der-silvesternacht-ueber-50-einsaetze-allein-in-offenbach-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "image_url": "https://media0.faz.net/image/w1200/55e1f534c6fa/w6144h3456x0y320/202701/10c9fad8-1b41-433d-89e0-ed17fff46867/einsatzkraefte-der-feuerwehr.webp",
+      "image_title": "Einsatzkräfte der Feuerwehr löschen einen Wohnungsbrand im Stadtteil Sachsenhausen in Frankfurt."
     },
     {
       "title": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
       "teaser": "Aus Sorge vor möglichen Ausschreitungen warnte die Bundesinitiative von „Gen Z regelt“ vor den Silvesterprotesten in Frankfurt. Doch die Demonstration bleibt friedlich – mit weit weniger Teilnehmern als erwartet.",
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-100-teilnehmer-bei-silvester-protest-in-frankfurt-201813512.html",
-      "image_url": "https://media0.faz.net/image/w1200/6c58b5cd508d/w7818h4398x0y407/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
+      "image_url": "https://media0.faz.net/image/w1100/6c58b5cd508d/w7818h4398x0y407/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
       "image_title": "Der Demonstrationszug begann am Willy-Brandt-Platz. Gegen 16 Uhr versammelten sich die Demonstranten zu einer Kundgebung."
     },
     {
       "title": "Euro-Einführung: Um Mitternacht eine neue Währung",
       "teaser": "Vor einem Vierteljahrhundert wurde der Euro als Bargeld eingeführt und löste die Deutsche Mark ab. In Frankfurt wurde das groß gefeiert.",
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/25-jahre-euro-bargeld-als-millionaere-ploetzlich-keine-mehr-waren-201812830.html",
-      "image_url": "https://media0.faz.net/image/w1200/2e25a3f93432/w3000h1687x0y0/202112/1.7709780/kopf-und-zahl-silvesterparty.webp",
+      "image_url": "https://media0.faz.net/image/w1100/2e25a3f93432/w3000h1687x0y0/202112/1.7709780/kopf-und-zahl-silvesterparty.webp",
       "image_title": "Kopf und Zahl: Silvesterparty auf der Baustelle des Gallileo-Turms"
-    },
-    {
-      "title": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
-      "teaser": "Gen-Z-Proteste in Frankfurt bleiben friedlich +++ Ermittlungen nach Dachstuhlbrand in Lampertheim +++ Raubüberfall mit Messer in Frankfurter U-Bahn +++ Liveblog zu Rhein-Main und Hessen",
-      "url": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "image_url": "https://media0.faz.net/image/w1200/9b5998c5ceb5/w8101h4557x0y422/69758620-c21c-44d6-b4be-df0e8594f294-_1VL8326.jpg/polizeibeamte-sichern-eine.webp",
-      "image_title": "Polizeibeamte sichern eine Demonstration von „Gen Z regelt“ in der Frankfurter Innenstadt ab."
     },
     {
       "title": "Wiesbaden: Fahrer streamt mutmaßliches illegales Autorennen",
@@ -75,20 +89,6 @@
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiesbaden-fahrer-streamt-mutmassliches-illegales-autorennen-201818063.html",
       "image_url": "https://media0.faz.net/image/w1100/fbf3fdc79c7b/w6000h3375x0y366/202612/a39356cb-7d13-4b40-846a-fa02ce5ef431/die-polizei-beschlagnahmte-den.webp",
       "image_title": "Die Polizei beschlagnahmte den Führerschein, das Auto und das Mobiltelefon des Fahrers."
-    },
-    {
-      "title": "Hitze und Trockenheit: Für die Winzer war es ein denkwürdiges Jahr",
-      "teaser": "Hinter den Rheingauer Winzern liegen zwölf Monate der Extreme und Rekorde. Die Reben haben den Stress aber erstaunlich gut verkraftet. Der Jahrgang ist verheißungsvoll.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/rheingauer-riesling-2026-jahrgang-der-extreme-mit-vielversprechender-qualitaet-accg-201767047.html",
-      "image_url": "https://media0.faz.net/image/w1100/05abf48a0d0c/w8256h4644x0y430/202606/43601.0.2261959081/der-sonne-zugewandt-rebstoecke.webp",
-      "image_title": "Der Sonne zugewandt: Rebstöcke am Schloss Johannisberg"
-    },
-    {
-      "title": "Neujahrsvorsätze: Yoga für den Kopf",
-      "teaser": "Noch nie wollen so viele Menschen zum Jahreswechsel Stress abbauen wie dieses Mal. Das klappt, wenn die Unruhe im Geist neuer Frische weicht. Zum Beispiel mit gemieteten Hühnern oder einem Ehrenamt.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/neujahrsvorsatz-wie-sich-stress-reduzieren-laesst-201814637.html",
-      "image_url": "https://media0.faz.net/image/w1100/faa305de60a2/w2129h1198x0y162/202610/d710554d-9755-4642-8846-41687ff2c13e/frische-fuers-gehirn-einfach.webp",
-      "image_title": "Frische fürs Gehirn: einfach mal was Ungewohntes probieren"
     },
     {
       "title": "Spitzensportler: Wenn der Applaus verhallt",
@@ -120,6 +120,13 @@
       "title": "Köpfe des Jahres: Sie haben die hessische Wirtschaft 2026 geprägt",
       "teaser": "Das letzte Jahr mit EZB-Präsidentin Christine Lagarde, die neuen Energiewelten von Thomas Forner und der Umzug von Andreas Widl: Diese Köpfe der Wirtschaft der Rhein-Main-Region sind uns besonders aufgefallen.",
       "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/hessische-wirtschaft-2026-diese-koepfe-haben-das-jahr-gepraegt-accg-201795796.html"
+    },
+    {
+      "title": "Neujahrsvorsätze: Yoga für den Kopf",
+      "teaser": "Noch nie wollen so viele Menschen zum Jahreswechsel Stress abbauen wie dieses Mal. Das klappt, wenn die Unruhe im Geist neuer Frische weicht. Zum Beispiel mit gemieteten Hühnern oder einem Ehrenamt.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/neujahrsvorsatz-wie-sich-stress-reduzieren-laesst-201814637.html",
+      "image_url": "https://media0.faz.net/image/w100/216382bb4397/w417h417x294y86/201311/1.2906551/florentine-fritzen.webp",
+      "image_title": "Florentine Fritzen"
     },
     {
       "title": "Wünsche für 2027: Die AfD einstellig und nirgendwo neue Schulden",
@@ -185,11 +192,11 @@
       "image_title": "Eva-Maria Magel"
     },
     {
-      "title": "FAZ+Streit um Feuerwerk: Natürlich böllere ich gern",
-      "teaser": "Bumm, bumm, bumm, was für ein Spaß: Böller und Silvester gehören für unseren Autor einfach zusammen. Natürlich spricht vieles gegen den krachenden Exzess – ein Verbot wäre trotzdem falsch.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/boeller-zu-silvester-warum-ein-verbot-falsch-ist-201799090.html",
-      "image_url": "https://media0.faz.net/image/w100/599bc619661e/w451h451x285y105/201907/1.6280005/alexander-juergs.webp",
-      "image_title": "Alexander Jürgs"
+      "title": "Hitze und Trockenheit: Für die Winzer war es ein denkwürdiges Jahr",
+      "teaser": "Hinter den Rheingauer Winzern liegen zwölf Monate der Extreme und Rekorde. Die Reben haben den Stress aber erstaunlich gut verkraftet. Der Jahrgang ist verheißungsvoll.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/rheingauer-riesling-2026-jahrgang-der-extreme-mit-vielversprechender-qualitaet-accg-201767047.html",
+      "image_url": "https://media0.faz.net/image/w880/05abf48a0d0c/w8256h4644x0y430/202606/43601.0.2261959081/der-sonne-zugewandt-rebstoecke.webp",
+      "image_title": "Der Sonne zugewandt: Rebstöcke am Schloss Johannisberg"
     },
     {
       "title": "Rückblick auf 2026: Gute Nachrichten gab es auch",
@@ -197,12 +204,6 @@
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-war-nicht-alles-schlecht-gute-nachrichten-aus-hessen-und-frankfurt-accg-201781567.html",
       "image_url": "https://media0.faz.net/image/w880/aa0ba15cd6d6/w3780h2126x0y0/202612/2dfd4bd9-dbdc-42d0-b298-d97d73a4b951/neue-wohnungen-gute-bildung.webp",
       "image_title": "Neue Wohnungen, gute Bildung, zufriedene Lehrlinge: 2026 hatte durchaus gute Seiten."
-    },
-    {
-      "title": "FAZ+Jahresrückblick: Das war 2026 in Rhein-Main in Bildern",
-      "teaser": "Öffnen",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-in-frankfurt-und-rhein-main-ein-rueckblick-in-bildern-201790232.html",
-      "image_url": "https://media0.faz.net/image/w880/e4bd4dde05d6/w3301h1857x0y168/bf00dc67-0a71-4747-b39e-9539ee1eb573-01_20260106_600.0.572484419_Schnee_LUBA.jpg/ake9fitwvgqz.webp"
     },
     {
       "title": "FAZ+Das Elternhaus räumen: „Kauft nichts für später. Keine Münzen. Keine Sammelteller“",
@@ -254,10 +255,16 @@
       "image_title": "Stadt der guten Drinks: Frankfurt ist noch immer die heimliche Bar-Hauptstadt der Republik"
     },
     {
+      "title": "FAZ+Jahresrückblick: Das war 2026 in Rhein-Main in Bildern",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/2026-in-frankfurt-und-rhein-main-ein-rueckblick-in-bildern-201790232.html",
+      "image_url": "https://media0.faz.net/image/w920/2c11321a899d/w3301h1414x0y392/bf00dc67-0a71-4747-b39e-9539ee1eb573-01_20260106_600.0.572484419_Schnee_LUBA.jpg/ake9fitwvgqz.webp"
+    },
+    {
       "title": "Der Wandertipp: Gute Aussichten in den Spessart",
       "teaser": "Eines der ­beeindruckendsten Panoramen im Rhein-Main-Gebiet eröffnet sich vom Berg Stengerts am Spessartrand. Er besitzt nicht nur ein weites Sichtfeld, er überragt auch spektakuläre Steinbrüche.",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wandertipps/der-wandertipp-fuehrt-in-den-spessart-zum-stengert-und-durch-die-wilde-weide-accg-201816469.html",
-      "image_url": "https://media0.faz.net/image/w920/b27ac7b72a6a/w1984h850x0y70/202612/90383d75-aee3-41c4-9b74-411f17f937e4/gute-aussicht-der-22-meter.webp",
+      "image_url": "https://media0.faz.net/image/w1100/59f8c284c928/w1984h1116x0y116/202612/90383d75-aee3-41c4-9b74-411f17f937e4/gute-aussicht-der-22-meter.webp",
       "image_title": "Gute Aussicht: Der 22 Meter hohe, frei zugängliche Turm steht auf dem 347 Meter hohen Berg Stengerts."
     },
     {
@@ -266,13 +273,6 @@
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/f-a-z-verlost-spiele-grizzy-und-die-lemminge-crazy-coconuts-beast-selfie-snackaroo-und-bo-bo-bon-accg-201755367.html",
       "image_url": "https://media0.faz.net/image/w1100/9c030473e1f1/w5631h3167x0y29/202612/c4a56e2c-61cd-4b8e-aa8d-f901edcce9e7/spassig-das-spiel-crazy.webp",
       "image_title": "Spaßig: das Spiel „Crazy Coconuts“."
-    },
-    {
-      "title": "Aufgeweckte Phagen: Wofür „Zombie-Bakterien“ gut sein können",
-      "teaser": "Bakterien erst abtöten und sie dann DNA produzieren lassen: Wie das geht, haben Forscher der Uni Gießen gezeigt. Die Methode könnte beim Herstellen neuer Biomaterialien helfen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wofuer-zombie-bakterien-gut-sein-koennen-accg-201778351.html",
-      "image_url": "https://media0.faz.net/image/w1100/09ccc54cb789/w3480h1957x0y591/202606/43601.0.2276796652/virus-das-bakterien-befaellt.webp",
-      "image_title": "Virus, das Bakterien befällt: ein Bakteriophage"
     },
     {
       "title": "An Silvester: Feuerwerkerei schließt nach fast 100 Jahren",

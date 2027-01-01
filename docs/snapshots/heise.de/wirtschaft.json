@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:05+00:00",
+  "timestamp": "2027-01-01T07:54:01+00:00",
   "url": "https://www.heise.de/newsticker/wirtschaft/",
   "response": {
     "status": 200
@@ -20,6 +20,12 @@
   ],
   "articles": [
     {
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
+      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
+      "image_title": "Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab."
+    },
+    {
       "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
       "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
       "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
@@ -38,12 +44,6 @@
       "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
     },
     {
-      "title": "Audio-LeakMetas KI-Chef hält Menschen für „so dumm“, warnt vor Jobverlust",
-      "teaser": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild. Der 29-Jährige hat sich jetzt entschuldigt.",
-      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html",
-      "image_title": "Porträt von Alexandr Wang"
-    },
-    {
       "title": "HintergrundSpeicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
       "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
       "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
@@ -56,6 +56,12 @@
     {
       "title": "HintergrundKommentar: Selftracking und die Macht der Zahlen",
       "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
+    },
+    {
+      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+      "teaser": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
+      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html",
+      "image_title": "Porträt von Alexandr Wang"
     },
     {
       "title": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
@@ -142,25 +148,9 @@
       "image_title": "Competition,In,Advanced,Technology,Between,Us,And,China.,Semiconductor,Chips"
     },
     {
-      "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
-      "teaser": "E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
-      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
-      "image_title": "XPeng G9"
-    },
-    {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
       "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
       "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
-    },
-    {
-      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
-      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
-      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
-    },
-    {
-      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
-      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
-      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
     },
     {
       "title": "NewsClaude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
@@ -168,19 +158,29 @@
       "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
     },
     {
+      "title": "UpdateNewsBMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
+      "image_title": "Ein Samsung Galaxy S23 Ultra in den Händen einer Person"
+    },
+    {
+      "title": "UpdateNewsCyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "image_title": "Ein stilisierter Bildschirm auf dem ein Fenster angibt \"Exploit successfull\"."
+    },
+    {
       "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
       "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
       "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
     },
     {
-      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
-      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
-      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
-    },
-    {
       "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
       "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
       "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "MeinungKlimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
+      "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
+      "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
     },
     {
       "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",

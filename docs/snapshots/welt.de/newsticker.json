@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:03+00:00",
+  "timestamp": "2027-01-01T07:53:55+00:00",
   "url": "https://www.welt.de/newsticker/",
   "response": {
     "status": 200
@@ -26,9 +26,104 @@
   ],
   "articles": [
     {
+      "title": "Diese Stars kommen 2027 nach Hamburg",
+      "url": "https://www.welt.de/regionales/hamburg/article6b3759ad5a25007e0a373730/konzerte-diese-stars-kommen-2027-nach-hamburg.html",
+      "topic": "Konzerte"
+    },
+    {
+      "title": "Neunjährige vor Augen ihrer Eltern erschossen – Magyar droht Polizei bei Fehlern mit schweren Folgen",
+      "url": "https://www.welt.de/politik/ausland/article6b37568ef09c25706872dbd4/ungarn-neunjaehrige-vor-augen-ihrer-eltern-erschossen-magyar-droht-polizei-bei-fehlern-mit-schweren-folgen.html",
+      "topic": "Entsetzen in Ungarn"
+    },
+    {
+      "title": "Hotel kündigt kurz vor Jahreswechsel allen Mitarbeitern – ihre Weihnachtsfeier zahlten sie selbst",
+      "url": "https://www.welt.de/vermischtes/article6b37512ca11b8fcd3185100d/total-krank-hotel-kuendigt-kurz-vor-jahreswechsel-allen-mitarbeitern-ihre-weihnachtsfeier-zahlten-sie-selbst.html",
+      "topic": "„Total krank“"
+    },
+    {
+      "title": "Gesünder leben – Handbuch und Kurzanleitung zum Ausdrucken",
+      "url": "https://www.welt.de/premium/plus6b1bebf868370b80b0981c42/nur-fuer-premium-abonnenten-gesuender-leben-handbuch-und-kurzanleitung-zum-ausdrucken.html",
+      "topic": "Nur für Premium-Abonnenten"
+    },
+    {
+      "title": "Gewinnen Sie eine persönliche Gesundheitsberatung",
+      "url": "https://www.welt.de/premium/plus6b193ec5c5abb272d628ec50/gesuender-leben-pass-gewinnen-sie-eine-stunde-mit-zwei-experten.html",
+      "topic": "Nur für Premium-Abonnenten"
+    },
+    {
+      "title": "Gesünder leben – warum Motivation überschätzt wird",
+      "url": "https://www.welt.de/premium/plus6b1bd6e6cb5b5040a94f5ccc/nur-fuer-premium-abonnenten-gesuender-leben-warum-motivation-ueberschaetzt-wird.html",
+      "topic": "Nur für Premium-Abonnenten"
+    },
+    {
+      "title": "Feuerwehr im Einsatz mit Raketen beschossen – Feuerwerkskörper löst Brand in Asylunterkunft aus",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feuerwehr-im-einsatz-mit-raketen-beschossen-feuerwerk-loest-brand-in-asylunterkunft-aus-liveticker.html",
+      "topic": "Silvester"
+    },
+    {
+      "title": "Schneller und härter – Wenn Terroristinnen Terroristen überstimmen",
+      "url": "https://www.welt.de/geschichte/article6b1f9a605cf6962b07dc45b7/raf-treffen-an-der-kueste-schneller-und-haerter-wenn-terroristinnen-terroristen-ueberstimmen.html",
+      "topic": "RAF-Treffen an der Küste"
+    },
+    {
+      "title": "Wie Sie mit diesen guten Vorsätzen Ihr Gehirn dauerhaft entlasten",
+      "url": "https://www.welt.de/gesundheit/article6b338ac95a25007e0a36f9de/gesuender-leben-wie-sie-mit-diesen-guten-vorsaetzen-ihr-gehirn-dauerhaft-entlasten.html",
+      "topic": "Gesunde Gewohnheiten"
+    },
+    {
+      "title": "„Fünf Tage Scheinfasten, das ist der ideale Reiz für die Gesundheit im Januar oder Februar“",
+      "url": "https://www.welt.de/gesundheit/plus6b25308034f03482bf1dabf3/ernaehrung-fuer-menschen-mit-einem-echten-jahresvorsatz-halte-ich-fasten-fuer-den-optimalen-einstieg.html",
+      "topic": "Gesünder leben"
+    },
+    {
+      "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
+      "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
+      "topic": "Tourneen 2027"
+    },
+    {
+      "title": "Löwen brauchen Fingerspitzengefühl, Skorpione dürfen provozieren",
+      "url": "https://www.welt.de/iconist/service/article6b365a0b5a25007e0a372b2b/horoskop-fuers-wochenende-auf-widder-wartet-eine-innere-revolution-jungfrauen-koennen-aufatmen.html",
+      "topic": "Wochenendhoroskop"
+    },
+    {
+      "title": "Der große Satelliten-Rausch – Wie der Mensch den Himmel für immer verändert",
+      "url": "https://www.welt.de/wirtschaft/plus6b2f4fe45a25007e0a36b8dc/raumfahrt-der-grosse-satelliten-rausch-wie-der-mensch-den-himmel-fuer-immer-veraendert.html",
+      "topic": "Raumfahrt"
+    },
+    {
+      "title": "„Dann meldet euch doch, wenn ihr wieder trinkt“",
+      "url": "https://www.welt.de/iconist/gesellschaft/plus6b23fccd2864999b0c26ac8f/alkoholverzicht-dann-meldet-euch-doch-wenn-ihr-wieder-trinkt.html",
+      "topic": "Alkoholverzicht"
+    },
+    {
+      "title": "Wie gesund bin ich wirklich?",
+      "url": "https://www.welt.de/podcasts/aha-zehn-minuten-alltags-wissen/article6b23a39b551c32674851ea23/wie-gesund-bin-ich-wirklich.html",
+      "topic": "Wissenschafts-Podcast"
+    },
+    {
+      "title": "Toter durch Feuerwerk, brennende Barrikaden, Kugelbomben vom Dach geschossen – So lief Silvester",
+      "url": "https://www.welt.de/vermischtes/article6b371bea5a25007e0a373471/silvester-toter-durch-feuerwerk-brennende-barrikaden-kugelbomben-vom-dach-geschossen-alle-ereignisse-im-ueberblick.html",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "„Die ganze Schweiz hält inne“ – Trauer in Crans-Montana ein Jahr nach der Brandtragödie",
+      "url": "https://www.welt.de/vermischtes/article6b370eb55a25007e0a3733ab/silvesternacht-die-ganze-schweiz-haelt-inne-trauer-in-crans-montana-ein-jahr-nach-der-brandtragoedie.html",
+      "topic": "Silvesternacht"
+    },
+    {
+      "title": "Verletzte Polizisten, Böllerwürfe, Brände – so verlief die Silvesternacht in Hamburg",
+      "url": "https://www.welt.de/regionales/hamburg/article6b37093ba11b8fcd31850d12/feuerwehr-und-polizei-verletzte-polizisten-boellerwuerfe-braende-so-verlief-die-silvesternacht-in-hamburg.html",
+      "topic": "Feuerwehr und Polizei"
+    },
+    {
       "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
       "url": "https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
       "topic": "Donald Trump"
+    },
+    {
+      "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
+      "url": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html",
+      "topic": "Silvesternacht"
     },
     {
       "title": "Gewinnen Sie Ihren TUI-Reisegutschein",
@@ -36,9 +131,14 @@
       "topic": "Reiseträume für WELT-ABONNENTEN"
     },
     {
-      "title": "Gewalt und Krawalle in mehreren Städten – erster Lotto-Millionär in Niedersachsen",
-      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
-      "topic": "Silvester"
+      "title": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
+      "url": "https://www.welt.de/vermischtes/article6b36ccee5a25007e0a373161/schweiz-mann-angegriffen-und-aufs-gleis-geworfen-zwei-deutsche-festgenommen.html",
+      "topic": "Schweiz"
+    },
+    {
+      "title": "Israel setzt Trumps Friedensrat Frist, um Hamas zu entwaffnen – und beansprucht danach „freie Hand“",
+      "url": "https://www.welt.de/politik/ausland/article6b36c5cf5a25007e0a373114/gaza-streifen-israel-setzt-trumps-friedensrat-frist-um-hamas-zu-entwaffnen-und-beansprucht-danach-freie-hand.html",
+      "topic": "Gaza-Streifen"
     },
     {
       "title": "Nach Halloween-Randalen in Frankfurt – 48 Aufenthaltsverbote für Silvester verhängt",
@@ -61,6 +161,11 @@
       "topic": "Niedersachsen"
     },
     {
+      "title": "„Allahu akbar“-Rufe lösen Panik aus – zwei Männer festgenommen",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b367ba15a25007e0a372d32/strassburger-muenster-allahu-akbar-rufe-loesen-panik-aus-zwei-maenner-festgenommen.html",
+      "topic": "Straßburger Münster"
+    },
+    {
       "title": "Straßenschlägerei nach Schutzgelderpressung – Mann verwüstet Restaurant mit Beil und bedroht Gäste",
       "url": "https://www.welt.de/vermischtes/article6b3675eada48cc54ae65bbea/berlin-neukoelln-strassenschlaegerei-nach-schutzgelderpressung-mann-verwuestet-restaurant-mit-beil-und-bedroht-gaeste.html",
       "topic": "Berlin-Neukölln"
@@ -71,271 +176,166 @@
       "topic": "Tankrabatt endet"
     },
     {
-      "title": "„Weiß gar nicht, ob das echt ist“ – 20-jährige Deutsche springt sensationell auf das Podest",
-      "url": "https://www.welt.de/sport/wintersport/article6b366faf5a25007e0a372c5d/vierschanzentournee-weiss-gar-nicht-ob-das-echt-ist-anna-fay-scharfenberg-sensationell-dritte.html",
-      "topic": "Vierschanzentournee"
-    },
-    {
-      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
-      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
-      "topic": "Gegenseitige Drohungen"
-    },
-    {
-      "title": "„Hier ist eure Heimat“ – Bovenschulte sichert Zuwanderern Solidarität zu",
-      "url": "https://www.welt.de/politik/deutschland/article6b365ac24c0bb151399da25f/bremens-buergermeister-hier-ist-eure-heimat-bovenschulte-sichert-zuwanderern-solidaritaet-zu.html",
-      "topic": "Bremens Bürgermeister"
-    },
-    {
-      "title": "Trump erwägt neue Angriffe auf Iran – Teheran warnt: „Wir sind bereit für Krieg“",
-      "url": "https://www.welt.de/politik/ausland/article6b3655bd4c0bb151399da1fa/krisentreffen-trump-erwaegt-neue-angriffe-auf-iran-teheran-warnt-wir-sind-bereit-fuer-krieg.html",
-      "topic": "Krisentreffen"
-    },
-    {
-      "title": "Hamburger Kaufleute warnen vor Verlust der wirtschaftlichen Freiheit",
-      "url": "https://www.welt.de/regionales/hamburg/article6b361b1ee383b776c4d3b770/ehrbarer-kaufmann-hamburger-kaufleute-warnen-vor-verlust-der-wirtschaftlichen-freiheit.html",
-      "topic": "„Ehrbarer Kaufmann“"
-    },
-    {
-      "title": "22-Jähriger in Dresden niedergeschossen – Polizei prüft Zusammenhang mit Totem vor Döner-Imbiss",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b3644ec5a25007e0a3729c8/sachsen-22-jaehriger-in-dresden-niedergeschossen-polizei-prueft-zusammenhang-mit-totem-vor-doener-imbiss.html",
-      "topic": "Sachsen"
-    },
-    {
-      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
-      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
-      "topic": "Ex-Präsidentenberater"
-    },
-    {
-      "title": "Weltbevölkerung steigt auf 8,34 Milliarden – starkes Wachstum in Afrika bis 2050",
-      "url": "https://www.welt.de/vermischtes/article6b363f92e383b776c4d3b9ff/jaehrlich-0-9-prozent-mehr-weltbevoelkerung-steigt-auf-8-34-milliarden-starkes-wachstum-in-afrika-bis-2050.html",
-      "topic": "Jährlich 0,9 Prozent mehr"
-    },
-    {
-      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
-      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
-      "topic": "Karriere"
-    },
-    {
-      "title": "Von der Bezirksliga in die Bundesliga – der unfassbare Aufstieg des Ralf Kettemann",
-      "url": "https://www.welt.de/sport/fussball/article6b33a2e85a25007e0a36fd9d/sc-paderborn-von-der-bezirksliga-in-die-bundesliga-der-unfassbare-aufstieg-des-ralf-kettemann.html",
-      "topic": "Trainer-Karriere"
-    },
-    {
-      "title": "„Eine stilistische Kapitulation“ – und eine Machtdemonstration",
-      "url": "https://www.welt.de/iconist/mode/article6b36286db4dce2e65c89e007/kim-jong-uns-tochter-auf-der-skipiste-eine-stilistische-kapitulation-und-eine-machtdemonstration.html",
-      "topic": "Kim Jong-uns Tochter auf Skipiste"
-    },
-    {
-      "title": "Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
-      "url": "https://www.welt.de/politik/ausland/article6b363669b4dce2e65c89e129/krieg-russland-wirft-ukraine-420-verstoesse-gegen-waffenruhe-vor.html",
-      "topic": "Krieg"
-    },
-    {
-      "title": "„El Mala? Wir hatten unser klares Preislimit“",
-      "url": "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b338c0d5d6457bfe9640c3f/bvb-lars-ricken-el-mala-wir-hatten-unser-klares-preislimit.html",
-      "topic": "Lars Ricken"
-    },
-    {
-      "title": "„Beste Entscheidung meines Lebens“ – wie ein Ex-Fußballprofi sein Glück in Afrika fand",
-      "url": "https://www.welt.de/sport/fussball/article6b34ca525a25007e0a37100c/auswanderer-im-fussball-beste-entscheidung-wie-ein-ex-profi-sein-glueck-in-afrika-fand.html",
-      "topic": "Fußball-Auswanderer"
-    },
-    {
-      "title": "65 Tote, mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
-      "url": "https://www.welt.de/vermischtes/article6b363510e383b776c4d3b934/skigebiet-in-kaschmir-65-tote-mehr-als-1000-touristen-in-sicherheit-gebracht-lawine-verschuettet-dorf-in-indien.html",
-      "topic": "Skigebiet in Kaschmir"
-    },
-    {
-      "title": "Dieser Satz ist im Vorstellungsgespräch ein absolutes No-Go",
-      "url": "https://www.welt.de/wirtschaft/plus6b211e7e0a225cf940a827b6/karriere-experte-dieser-satz-ist-im-vorstellungsgespraech-ein-absolutes-no-go.html",
-      "topic": "Karriere-Experte"
-    },
-    {
-      "title": "Auf diese Jubilare freuen wir uns 2027",
-      "url": "https://www.welt.de/kultur/literarischewelt/article6b1d57898324fcf23b741b9d/dichter-denker-musiker-auf-diese-jubilare-freuen-wir-uns-2027.html",
-      "topic": "Dichter, Denker, Musiker"
-    },
-    {
-      "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen – Magyar bricht Urlaub ab",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b362fdeb4dce2e65c89e0ca/nach-rassistischen-drohbotschaften-neunjaehriges-roma-maedchen-in-ungarn-erschossen-magyar-bricht-urlaub-ab.html",
-      "topic": "Nach rassistischen Drohbotschaften"
-    },
-    {
-      "title": "Iran meldet 13 Schiffe, die auf Seeminen gelaufen sind – sieben sollen in Flammen stehen",
-      "url": "https://www.welt.de/politik/ausland/article6b362fcfe383b776c4d3b8de/strasse-von-hormus-iran-meldet-13-schiffe-die-auf-seeminen-gelaufen-sind-sieben-sollen-in-flammen-stehen.html",
-      "topic": "Straße von Hormus"
-    },
-    {
-      "title": "Alter Kirschbaum verhindert jahrelang Neubau einer Turnhalle – jetzt sägt Unbekannter Stamm an",
-      "url": "https://www.welt.de/vermischtes/article6b361ed0e383b776c4d3b79e/kassel-alter-kirschbaum-verhindert-jahrelang-neubau-einer-turnhalle-jetzt-saegt-unbekannter-stamm-an.html",
-      "topic": "Kassel"
-    },
-    {
-      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
-      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
-      "topic": "Ökonom Hans-Werner Sinn"
-    },
-    {
-      "title": "Nach Hauseinsturz: Ruhiger Jahreswechsel in Leverkusen",
-      "url": "https://www.welt.de/regionales/nrw/article6b36f8db5a25007e0a3732ff/nach-hauseinsturz-ruhiger-jahreswechsel-in-leverkusen.html",
+      "title": "Vermummte zünden Sperrmüll an und bewerfen haltende Autos",
+      "url": "https://www.welt.de/regionales/nrw/article6b375a5a48556e273145812d/vermummte-zuenden-sperrmuell-an-und-bewerfen-haltende-autos.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Vereinzelt kleinere Brände in Hamburg in Silvesternacht",
-      "url": "https://www.welt.de/regionales/hamburg/article6b36f7e9a11b8fcd31850c57/vereinzelt-kleinere-braende-in-hamburg-in-silvesternacht.html",
+      "title": "Feuerwerk setzt zwei Autos und eine Hausfassade in Brand",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3759a65a25007e0a37372a/feuerwerk-setzt-zwei-autos-und-eine-hausfassade-in-brand.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Böller in Düsseldorf in Menschenmenge geworfen",
-      "url": "https://www.welt.de/regionales/nrw/article6b36f772a11b8fcd31850c4c/boeller-in-duesseldorf-in-menschenmenge-geworfen.html",
+      "title": "Rund 20 Böllerverletzte im Berliner Unfallkrankenhaus",
+      "url": "https://www.welt.de/regionales/berlin/article6b37592d5a25007e0a37371b/rund-20-boellerverletzte-im-berliner-unfallkrankenhaus.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Wohnung in Neukölln brennt - Auch Kleinkind gerettet",
-      "url": "https://www.welt.de/regionales/berlin/article6b36f4dea11b8fcd31850c33/wohnung-in-neukoelln-brennt-auch-kleinkind-gerettet.html",
+      "title": "Nächtlicher Knall - Unbekannte sprengen Zigarettenautomaten",
+      "url": "https://www.welt.de/regionales/hessen/article6b3758f25a25007e0a373710/naechtlicher-knall-unbekannte-sprengen-zigarettenautomaten.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Berliner Feuerwehr: Früherer Supermarkt in Brand",
-      "url": "https://www.welt.de/regionales/berlin/article6b36f286a11b8fcd31850c18/berliner-feuerwehr-frueherer-supermarkt-in-brand.html",
+      "title": "Brand in Mehrfamilienhaus - Nachbarn retten Bewusstlose",
+      "url": "https://www.welt.de/regionales/bayern/article6b37587a48556e273145810c/brand-in-mehrfamilienhaus-nachbarn-retten-bewusstlose.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Essen: Böller explodiert in Hand von 18-Jährigem",
-      "url": "https://www.welt.de/regionales/nrw/article6b36f02e5a25007e0a37329d/essen-boeller-explodiert-in-hand-von-18-jaehrigem.html",
+      "title": "Wohnhaus brennt - Ursache zunächst unklar",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37583ef09c25706872dbf6/wohnhaus-brennt-ursache-zunaechst-unklar.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Mann verletzt 14 Reisende in Regionalzug mit Pfefferspray",
-      "url": "https://www.welt.de/regionales/hamburg/article6b36ef3e5a25007e0a373297/mann-verletzt-14-reisende-in-regionalzug-mit-pfefferspray.html",
+      "title": "Hunderte Einsätze an Silvester in Schleswig-Holstein",
+      "url": "https://www.welt.de/regionales/hamburg/article6b375802f09c25706872dbeb/hunderte-einsaetze-an-silvester-in-schleswig-holstein.html",
       "topic": "Newsticker"
     },
     {
-      "title": "15-Jähriger am Steuer: Auto prallt gegen Baum",
-      "url": "https://www.welt.de/regionales/nrw/article6b36ee12a11b8fcd31850bf5/15-jaehriger-am-steuer-auto-prallt-gegen-baum.html",
+      "title": "Feuerwehren im Süden mit positiver Bilanz zur Silvesternacht",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37574e48556e27314580e7/feuerwehren-im-sueden-mit-positiver-bilanz-zur-silvesternacht.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Auto fährt in Adlershof auf Marktplatz - drei Verletzte",
-      "url": "https://www.welt.de/regionales/berlin/article6b36ed22a11b8fcd31850bdc/auto-faehrt-in-adlershof-auf-marktplatz-drei-verletzte.html",
+      "title": "Feuerwerkskörper setzt Wohnung in Hattingen in Brand",
+      "url": "https://www.welt.de/regionales/nrw/article6b375712a11b8fcd31851094/feuerwerkskoerper-setzt-wohnung-in-hattingen-in-brand.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b36e99e5a25007e0a37325d/trump-macht-lee-zeldin-zum-amtierenden-un-botschafter.html",
+      "title": "Selenskyj: Ukraine bekommt im Februar erste Gripen-Kampfjets",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b3756d6a11b8fcd31851087/selenskyj-ukraine-bekommt-im-februar-erste-gripen-kampfjets.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Deutschland feiert ins neue Jahr - Mehrere Festnahmen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/afxline/topthemen/article6b36e8eaa11b8fcd31850bae/deutschland-feiert-ins-neue-jahr-mehrere-festnahmen.html",
+      "title": "Böller fliegt in Wohnung – Vater verhindert Schlimmeres",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b375442a11b8fcd3185104e/boeller-fliegt-in-wohnung-vater-verhindert-schlimmeres.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Der Norden feiert ins neue Jahr 2027",
-      "url": "https://www.welt.de/regionales/hamburg/article6b36e7825a25007e0a37323a/der-norden-feiert-ins-neue-jahr-2027.html",
+      "title": "Toter bei Böllerunfall in der Prignitz",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b375406a11b8fcd3185103c/toter-bei-boellerunfall-in-der-prignitz.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Panik durch Böller: Pferd stirbt auf Landstraße",
-      "url": "https://www.welt.de/regionales/nrw/article6b36e745a3f662840fb5acdc/panik-durch-boeller-pferd-stirbt-auf-landstrasse.html",
+      "title": "Tödlicher Feuerwerksunfall überschattet Silvesternacht",
+      "url": "https://www.welt.de/regionales/niedersachsen/article6b375316a11b8fcd31851024/toedlicher-feuerwerksunfall-ueberschattet-silvesternacht.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Firmenhalle steht in Flammen - Ursache unklar",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b36e5de5a25007e0a373230/firmenhalle-steht-in-flammen-ursache-unklar.html",
+      "title": "Retreats für mehr Achtsamkeit: Klöster in Brandenburg",
+      "url": "https://www.welt.de/regionales/berlin/article6b374f92b79e0f786318260c/retreats-fuer-mehr-achtsamkeit-kloester-in-brandenburg.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Verstöße gegen Böllerverbotszone: Verletzungsgefahr",
-      "url": "https://www.welt.de/regionales/hessen/article6b36e3865a25007e0a37321e/verstoesse-gegen-boellerverbotszone-verletzungsgefahr.html",
+      "title": "Feuerwehr Gelsenkirchen bei Einsätzen mit Böllern beworfen",
+      "url": "https://www.welt.de/regionales/nrw/article6b374f1ab79e0f7863182600/feuerwehr-gelsenkirchen-bei-einsaetzen-mit-boellern-beworfen.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Menschen begrüßen das neue Jahr 2027 im Nordosten",
-      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b36e25a5a25007e0a373212/menschen-begruessen-das-neue-jahr-2027-im-nordosten.html",
+      "title": "Kinderfeuerwerk im Kühlergrill - Auto brennt völlig aus",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b374b5a5a25007e0a373656/kinderfeuerwerk-im-kuehlergrill-auto-brennt-voellig-aus.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Berlin feiert ins neue Jahr 2027",
-      "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html",
+      "title": "100.000 Euro Schaden bei Dachstuhlbrand in Roßwein",
+      "url": "https://www.welt.de/regionales/sachsen/article6b374aa6a11b8fcd31850fa9/100-000-euro-schaden-bei-dachstuhlbrand-in-rosswein.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Hamburg begrüßt 2027 - Tausende feiern ins neue Jahr",
-      "url": "https://www.welt.de/regionales/hamburg/article6b36e07ca11b8fcd31850b76/hamburg-begruesst-2027-tausende-feiern-ins-neue-jahr.html",
+      "title": "Stürmisch, teils weiß und glatt - so startet das Wetterjahr",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b37493d5a25007e0a37363b/stuermisch-teils-weiss-und-glatt-so-startet-das-wetterjahr.html",
       "topic": "Newsticker"
     },
     {
-      "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36e03ea11b8fcd31850b6e/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an.html",
+      "title": "Berliner Feuerwehr zieht positive Silvesterbilanz",
+      "url": "https://www.welt.de/regionales/berlin/article6b37488aa11b8fcd31850f96/berliner-feuerwehr-zieht-positive-silvesterbilanz.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b36dfc5a11b8fcd31850b68/russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen.html",
+      "title": "Hausfassade steht in der Silvesternacht in Flammen",
+      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b3748125a25007e0a37361c/hausfassade-steht-in-der-silvesternacht-in-flammen.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Silvesterlotterie: Erster Millionär 2027 steht fest",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b36df8ba11b8fcd31850b60/silvesterlotterie-erster-millionaer-2027-steht-fest.html",
+      "title": "80.000 Euro Schaden bei Hausbrand in Kölleda",
+      "url": "https://www.welt.de/regionales/thueringen/article6b3745f6a11b8fcd31850f6a/80-000-euro-schaden-bei-hausbrand-in-koelleda.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Spritpreise springen um Mitternacht",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b36df4f5a25007e0a3731fa/spritpreise-springen-um-mitternacht.html",
+      "title": "Todesopfer bei Brand in Mehrfamilienhaus in Flensburg",
+      "url": "https://www.welt.de/regionales/hamburg/article6b3745f6a11b8fcd31850f6c/todesopfer-bei-brand-in-mehrfamilienhaus-in-flensburg.html",
       "topic": "Newsticker"
     },
     {
-      "title": "CSU fordert automatischen Ausgleich der kalten Progression",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/Politik__Inland_/article6b36df125a25007e0a3731f4/csu-fordert-automatischen-ausgleich-der-kalten-progression.html",
+      "title": "Böller landet in Kinderwagen - Zweijähriger leicht verletzt",
+      "url": "https://www.welt.de/regionales/thueringen/article6b374236a11b8fcd31850f43/boeller-landet-in-kinderwagen-zweijaehriger-leicht-verletzt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Trotz Böllerverbot knallt es in den Niederlanden - Ein Toter",
-      "url": "https://www.welt.de/regionales/niedersachsen/article6b36dde75a25007e0a3731e2/trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter.html",
+      "title": "Queeres Kinojahr 2027: Werden es auch die schwulsten Oscars?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b374182a11b8fcd31850f38/queeres-kinojahr-2027-werden-es-auch-die-schwulsten-oscars.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Was geschah am 1. Januar?",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/kalenderblatt/article6b36dda95a25007e0a3731d8/was-geschah-am-1-januar.html",
+      "title": "Social-Media-Verbot für unter 15-Jährige in Griechenland",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b3741825a25007e0a373588/social-media-verbot-fuer-unter-15-jaehrige-in-griechenland.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Bewaffneter Überfall auf Spielsalon",
-      "url": "https://www.welt.de/regionales/nrw/article6b36d9ae5a25007e0a3731c5/bewaffneter-ueberfall-auf-spielsalon.html",
+      "title": "Aus den Wiesen steigt der Nebel - Düsterer Odenthal-«Tatort»",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b374146a11b8fcd31850f2f/aus-den-wiesen-steigt-der-nebel-duesterer-odenthal-tatort.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Tödlicher Unfall auf A 44 - Mann wird von Auto erfasst",
-      "url": "https://www.welt.de/regionales/nrw/article6b36d846a11b8fcd31850b38/toedlicher-unfall-auf-a-44-mann-wird-von-auto-erfasst.html",
+      "title": "Mann prallt gegen fahrende Tram und stirbt",
+      "url": "https://www.welt.de/regionales/berlin/article6b373fde5a25007e0a373570/mann-prallt-gegen-fahrende-tram-und-stirbt.html",
       "topic": "Newsticker"
     },
     {
-      "title": "IT-Probleme bei Hamburger Feuerwehr - Notruf nicht betroffen",
-      "url": "https://www.welt.de/regionales/hamburg/article6b36d53aa11b8fcd31850b16/it-probleme-bei-hamburger-feuerwehr-notruf-nicht-betroffen.html",
+      "title": "Böller explodiert in Hand: Mann verliert mehrere Finger",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b373f66a11b8fcd31850f19/boeller-explodiert-in-hand-mann-verliert-mehrere-finger.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Frankfurt verstärkt Polizeipräsenz zum Jahreswechsel",
-      "url": "https://www.welt.de/regionales/hessen/article6b36d4c2a11b8fcd31850b07/frankfurt-verstaerkt-polizeipraesenz-zum-jahreswechsel.html",
+      "title": "Mann nach Böllerexplosion an der Hand notoperiert",
+      "url": "https://www.welt.de/regionales/thueringen/article6b373ef0a11b8fcd31850f11/mann-nach-boellerexplosion-an-der-hand-notoperiert.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Aufgeheizte Stimmung bei Demonstration an Rigaer Straße",
-      "url": "https://www.welt.de/regionales/berlin/article6b36d3d2a11b8fcd31850afe/aufgeheizte-stimmung-bei-demonstration-an-rigaer-strasse.html",
+      "title": "Bankrott und Zahlungsstopp in Chinas Immobilienbranche",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b373e3aa11b8fcd31850efc/bankrott-und-zahlungsstopp-in-chinas-immobilienbranche.html",
       "topic": "Newsticker"
     },
     {
-      "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
-      "teaser": "Brände und Angriffe auf Polizisten. In den Niederlanden ist es in der Silvesternacht zu Krawallen gekommen. Ein 40-Jähriger verlor sein Leben. Dabei waren erstmals nur noch Knallerbsen und Wunderkerzen erlaubt.",
-      "url": "https://www.welt.de/vermischtes/",
-      "topic": "Silvesternacht"
+      "title": "Tankstellen erhöhen pünktlich um Mitternacht – Spitpreise steigen zum Jahreswechsel drastisch an",
+      "teaser": "Kurz nach Mitternacht sind die Preise für Diesel und Benzin an deutschen Tankstellen gestiegen. Der Tankrabatt ist zum Jahreswechsel ausgelaufen. Die nächsten Tage könnten entscheidend für den weiteren Verlauf sein.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "topic": "Ende des Tankrabatts"
     },
     {
-      "title": "Großspenden an Parteien brechen um 75 Prozent ein – Sieger liegt weit vor allen anderen",
-      "teaser": "Kamen CDU, CSU, SPD, Grüne, Linke, FDP, AfD und das BSW im Bundestagswahljahr 2025 zusammen noch auf Einnahmen von rund 22 Millionen Euro, waren es nun nur noch rund 5,5 Millionen Euro. Die mit Abstand größte Einzelspende ging erneut an das BSW.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "topic": "Summen ab 35.000 Euro"
+      "title": "Russlands Geländegewinne in der Ukraine brechen laut Analyse um mehr als 98 Prozent ein",
+      "teaser": "Russlands Vormarsch in der Ukraine kommt laut Analyse praktisch zum Erliegen. Seit September holt sich die ukrainische Armee sogar Gelände zurück.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "topic": "Institute for the Study of War"
     },
     {
       "title": "Hunderte mutmaßliche Straftäter, keine Abschiebung – kriminelle Großfamilien beschäftigen Köln",
@@ -344,22 +344,22 @@
       "topic": "Raub, Drogenhandel, Gewalt"
     },
     {
-      "title": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
-      "teaser": "Das Brüderpaar steht unter Verdacht, den Mann in einem Bahnhof in der Schweiz mit Fäusten und Tritten schwer verletzt und anschließend auf die Schienen geworfen zu haben. Zeugen halfen dem Opfer rechtzeitig, kurz bevor ein Zug einfuhr.",
-      "url": "https://www.welt.de/vermischtes/",
-      "topic": "Schweiz"
-    },
-    {
-      "title": "„Allahu akbar“-Rufe lösen Panik aus – zwei Männer festgenommen",
-      "teaser": "Das Straßburger Münster wird geräumt, Sprengstoffexperten untersuchen ein verdächtiges Fahrzeug. Auch in einer zweiten Kirche kommt es zu einem Polizeieinsatz. Verletzt wird niemand.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "topic": "Straßburger Münster"
-    },
-    {
-      "title": "Israel setzt Trumps Friedensrat Frist, um Hamas zu entwaffnen – und beansprucht danach „freie Hand“",
-      "teaser": "Israels neuer Verteidigungsminister Avigdor Liberman fordert das Gremium von US-Präsident Donald Trump auf, die Hamas im Gaza-Streifen zu entwaffnen. Ab Mitte April habe Israel „das Recht, auf jede Art zu handeln, die es für notwendig hält“.",
+      "title": "„Die Löwin ist verwundet, aber sie beißt zurück“ – Selenskyj ruft zu Widerstand gegen Russland auf",
+      "teaser": "In einer Neujahrsansprache spricht der ukrainische Präsident seinen Landsleuten Mut zu. Das von Russland überfallene Land werde sich wehren und den Krieg gegen das „russische Huhn“ gewinnen.",
       "url": "https://www.welt.de/politik/ausland/",
-      "topic": "Gaza-Streifen"
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "„Kleine Entlastung für die Praxen“ – Kassenärzte wollen telefonische Krankschreibung erhalten",
+      "teaser": "Wenn Patienten von Krankheitssymptomen berichten, müssten Ärzte ihnen häufig glauben, sagt Andreas Gassen. Das geplante Aus der telefonischen Krankschreibung hätte kaum Auswirkungen auf Fehlzeiten.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "topic": "Schwarz-rote Reformpläne"
+    },
+    {
+      "title": "Großspenden an Parteien brechen um 75 Prozent ein – Sieger liegt weit vor allen anderen",
+      "teaser": "Kamen CDU, CSU, SPD, Grüne, Linke, FDP, AfD und das BSW im Bundestagswahljahr 2025 zusammen noch auf Einnahmen von rund 22 Millionen Euro, waren es nun nur noch rund 5,5 Millionen Euro. Die mit Abstand größte Einzelspende ging erneut an das BSW.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "topic": "Summen ab 35.000 Euro"
     }
   ]
 }

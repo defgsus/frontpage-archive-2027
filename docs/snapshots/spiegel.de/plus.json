@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:04+00:00",
+  "timestamp": "2027-01-01T07:53:58+00:00",
   "url": "https://www.spiegel.de/plus/",
   "response": {
     "status": 200
@@ -38,10 +38,30 @@
   ],
   "articles": [
     {
+      "title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«?",
+      "teaser": "Von Elisa von Hof",
+      "url": "https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/a00e1f2f-9b8b-4092-9491-32606c6e3fa7_w488_r1.5_fpx51_fpy33.jpg",
+      "image_title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«? - Dirk Bartling / ZDF",
+      "author": "Elisa von Hof"
+    },
+    {
+      "title": "Frage ans SPIEGEL-Küchenkabinett Was koche ich schnell aus den Zutaten, die ich schon im Haus habe?",
+      "teaser": "Am Neujahrstag ohne großen Aufwand etwas Leckeres zubereiten: Wie wär’s mit einer der Empfehlungen unseres Küchenkabinetts? Wir versprechen: Sie haben dafür bereits alles Notwendige eingekauft. Von Mohamed Amjahid, Stefanie Hiekmann und Johann Lafer",
+      "url": "https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0",
+      "image_title": "Was koche ich schnell aus den Zutaten, die ich schon im Haus habe? - DER SPIEGEL; Fotos: Maximilian Probst / DER SPIEGEL, Cavan Images / Getty Images",
+      "author": "Mohamed Amjahid, Stefanie Hiekmann und Johann Lafer"
+    },
+    {
+      "title": "GENUSS Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten",
+      "teaser": "Sie möchten im neuen Jahr kulinarisch die Welt erkunden und sich neue Rezepte erkochen? Dann haben wir die passende Lektüre für Sie: auf nach Taiwan, nach Südafrika und Brasilien!",
+      "url": "https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278",
+      "image_title": "Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten - Pepino De Mar Studio / Stocksy"
+    },
+    {
       "title": "Kriege, Krisen, Wahlen Sieben Fragen, die 2027 über unsere Welt entscheiden",
       "teaser": "Die EU bangt vor der Wahl in Frankreich, dem Kreml fällt der Krieg immer schwerer, und die Republikaner suchen einen Weg aus Trumps Schatten: Wo sich 2027 die Weltlage entscheidet – und was sich schon jetzt abzeichnet.",
       "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/7e3172ec-5f1b-4223-b786-3300d4f1a40a_w488_r1.5_fpx59_fpy44.jpg",
       "image_title": "Sieben Fragen, die 2027 über unsere Welt entscheiden - Antonin UTZ / SIPA / picture alliance"
     },
     {
@@ -145,27 +165,6 @@
       "teaser": "Für viele Hunde ist der Jahreswechsel schrecklich. In Paderborn verbringen deshalb Hunderte Vierbeiner und ihre Besitzer Silvester in einem Flughafenterminal, ohne Lärm und Chaos, verspricht der Organisator. Wie bleibt es bei so vielen Tieren friedlich? Ein Interview von Miriam Olbrisch",
       "url": "https://www.spiegel.de/panorama/gesellschaft/flughafen-paderborn-silvester-fuer-350-hunde-ohne-feuerwerk-und-boeller-a-29ac9882-8ba5-4790-86c8-ec5b3a6b03a9",
       "image_title": "»Wer an Silvester zu uns kommt, sucht Stille« - Markus Mainka / CHROMORANGE / IMAGO"
-    },
-    {
-      "title": "Schlafstörungen Wie kann ich es schaffen, endlich besser einzuschlafen?",
-      "teaser": "Wer schlecht in die Nacht findet, kann sich tagsüber schlecht konzentrieren, wird häufiger krank, nimmt leichter zu. Unsere Autorin möchte eine gute Schläferin werden – und setzt ihre Hoffnung auf ein Schlafretreat an der Ostsee. Von Mandoline Rutkowski",
-      "url": "https://www.spiegel.de/gesundheit/schlafstoerung-kann-ich-meine-einschlafprobleme-im-schlafretreat-loesen-a-8c6b8adc-b1e1-4fb6-9b8d-2ea1e2923185",
-      "image_title": "Wie kann ich es schaffen, endlich besser einzuschlafen? - Malte Mueller / fStop / Getty Images",
-      "author": "Mandoline Rutkowski"
-    },
-    {
-      "title": "War die Windelhose für Frauen der seltsamste Modetrend des Jahres? Oder doch die Kittelschürze für 1800 Euro?",
-      "teaser": "Von Miriam Amro",
-      "url": "https://www.spiegel.de/stil/mode-trends-warum-windelhose-und-kittelschuerze-die-gemueter-spalteten-a-fd1cd41b-7bf6-49b7-a6e2-61800d43e053",
-      "image_title": "War die Windelhose für Frauen der seltsamste Modetrend des Jahres? Oder doch die Kittelschürze für 1800 Euro? - Victor Boyko / Getty Images",
-      "author": "Miriam Amro"
-    },
-    {
-      "title": "US-Angriff auf Havanna Marco Rubio soll schon als Kind geprahlt haben, das Castro-Regime eines Tages zu stürzen. Jetzt wird es ernst",
-      "teaser": "Für Marco Rubio ist ein freies Kuba ein Lebenstraum. Als Außenminister ist er der Architekt der Druckkampagne gegen Kuba. Von Britta Kollenbroich, Washington",
-      "url": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6",
-      "image_title": "Marco Rubio soll schon als Kind geprahlt haben, das Castro-Regime eines Tages zu stürzen. Jetzt wird es ernst - Oliver Contreras / AFP",
-      "author": "Britta Kollenbroich, Washington"
     }
   ]
 }

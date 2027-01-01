@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:10+00:00",
+  "timestamp": "2027-01-01T07:54:01+00:00",
   "url": "https://www.welt.de/vermischtes/",
   "response": {
     "status": 200
@@ -26,21 +26,45 @@
   ],
   "articles": [
     {
+      "title": "Hotel kündigt kurz vor Jahreswechsel allen Mitarbeitern – ihre Weihnachtsfeier zahlten sie selbst",
+      "teaser": "Im schweizerischen Thun verlieren 13 Hotelangestellte Ende Januar ihren Job. Wer bleiben will, soll sich neu bewerben. Für den arabischen Investor könnte das Vorgehen rechtliche Folgen haben.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b37512ca11b8fcd3185100d/0871071aab02d557c0822946cd01f4b3-master/ci23x11-w200/638702377-jpg",
+      "image_title": "Trübe Winterkulisse in Thun in der Schweiz",
+      "topic": "„Total krank“"
+    },
+    {
+      "title": "Feuerwehr im Einsatz mit Raketen beschossen – Feuerwerkskörper löst Brand in Asylunterkunft aus",
+      "teaser": "Ein Unbekannter in Erfurt warf einen Böller auf eine Menschengruppe und traf einen Kinderwagen. In Berlin wurden Menschen aus einem fahrenden Auto mit Feuerwerk beschossen – der Fahrer stand unter Drogen. Mehr zu Silvester im Live-Ticker.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feuerwehr-im-einsatz-mit-raketen-beschossen-feuerwerk-loest-brand-in-asylunterkunft-aus-liveticker.html",
+      "image_url": "https://images.welt.de/6b351b735a25007e0a371a4c/8ee722f3b3aa984827e97cd407262c6b/ci23x11-w200/dpa-com-270101-936-185002-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester",
+      "author": "Anna Kröning"
+    },
+    {
+      "title": "Toter durch Feuerwerk, brennende Barrikaden, Kugelbomben vom Dach geschossen – So lief Silvester",
+      "teaser": "Millionen Menschen haben den Jahreswechsel gefeiert. Doch es kam auch zu Wohnungsbränden, Angriffen auf die Polizei und sogar einem schrecklichen Unfall. WELT gibt einen ersten Überblick über die Vorfälle der Nacht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b371bea5a25007e0a373471/9c004661515f3e93748988fa7c41a5c3/ci23x11-w200/dpa-com-270101-936-184963-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Jahreswechsel"
+    },
+    {
+      "title": "„Die ganze Schweiz hält inne“ – Trauer in Crans-Montana ein Jahr nach der Brandtragödie",
+      "teaser": "41 Menschen starben bei einem Brand in einer Bar vor einem Jahr. Sie feierten die Silvesternacht im Ferienort Crans-Montana. Ein Jahr danach trauern ihre Angehörigen am Ort des Schreckens.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b370eb55a25007e0a3733ab/ba0870cb1dc110d42fe461020c7d4959-master/ci23x11-w200/gyi-2312446876-jpg",
+      "image_title": "Trauernde am 1. Januar 2027 in Crans-Montana",
+      "topic": "Silvesternacht"
+    },
+    {
       "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
       "teaser": "Brände und Angriffe auf Polizisten. In den Niederlanden ist es in der Silvesternacht zu Krawallen gekommen. Ein 40-Jähriger verlor sein Leben. Dabei waren erstmals nur noch Knallerbsen und Wunderkerzen erlaubt.",
       "url": "https://www.welt.de/vermischtes/",
       "image_url": "https://images.welt.de/6b36de965a25007e0a3731e8/babb883c0c2946a3c938c29b1220904a-master/ci23x11-w200/dpa-com-261231-99-706781-jpg",
       "image_title": "Oldenzaal in der Silvesternacht: Ein Mann kam durch Feuerwerkskörper ums Leben",
       "topic": "Silvesternacht"
-    },
-    {
-      "title": "Gewalt und Krawalle in mehreren Städten – erster Lotto-Millionär in Niedersachsen",
-      "teaser": "Das neue Jahr beginnt für einen Unbekannten mit einem Millionen-Gewinn. In Berlin werden acht Männer nach Böller-Angriffen in Neukölln festgenommen. Mehr zu Silvester im Live-Ticker.",
-      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
-      "image_url": "https://images.welt.de/6b351b735a25007e0a371a4c/5e16019f32c0d067dc236e0275e1f610/ci23x11-w200/dpa-com-261231-936-184805-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Silvester",
-      "author": "Anna Kröning"
     },
     {
       "title": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
@@ -57,6 +81,46 @@
       "image_url": "https://images.welt.de/6b3696e85a25007e0a372ed1/09875e3ddb534591e514dee8ee0a367d-master/ci23x11-w200/641591029-jpg",
       "image_title": "Santos-Torwart Diógenes wurde nur 25 Jahre alt",
       "topic": "Santos-Torwart (†25)"
+    },
+    {
+      "title": "Was sich 2027 für Verbraucher ändert",
+      "url": "https://www.welt.de/vermischtes/video6b3745025a25007e0a3735ce/jahreswechsel-was-sich-2027-fuer-verbraucher-aendert.html",
+      "image_url": "https://images.welt.de/6b3745025a25007e0a3735ce/3b201ecb6f235437c87145c0e1dce53e-master/ci16x9-w200/dpa-com-20090101-251205-935-1000599-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Jahreswechsel",
+      "author": "2 Min"
+    },
+    {
+      "title": "Ein Jahr nach Crans-Montana – „Ich vermisse sie, ich denke ständig an sie“",
+      "url": "https://www.welt.de/vermischtes/video6b3745305a25007e0a3735dd/silvestertragoedie-in-crans-montana-ein-jahr-danach-kaempft-ein-ueberlebender-mit-schweren-verbrennungen.html",
+      "image_url": "https://images.welt.de/6b3745305a25007e0a3735dd/c84ec4243b12df9d4871fedda8341fc8-master/ci16x9-w200/1798770098067-afp-e3rd6we-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvestertragödie",
+      "author": "1 Min"
+    },
+    {
+      "title": "Mit spektakulären Feuerwerken begrüßt die Welt das neue Jahr",
+      "url": "https://www.welt.de/vermischtes/video6b3744b75a25007e0a3735c3/silvester-mit-spektakulaeren-feuerwerken-begruesst-die-welt-das-neue-jahr.html",
+      "image_url": "https://images.welt.de/6b3744b75a25007e0a3735c3/0152d20c2e98f73c423059d8c6c3c301-master/ci16x9-w200/dpa-com-261231-99-704135-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester",
+      "author": "34 Sek"
+    },
+    {
+      "title": "Silvesternacht mit Ausschreitungen in mehreren deutschen Großstädten",
+      "url": "https://www.welt.de/vermischtes/video6b3742605a25007e0a373592/silvester-2026-brennende-autos-und-boellerattacken-auf-polizisten-in-berlin-und-hamburg.html",
+      "image_url": "https://images.welt.de/6b3742605a25007e0a373592/26c3643f9ed6415ccfa2c590d6c68614-master/ci16x9-w200/dpa-com-270101-936-184961-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Jahreswechsel 2027",
+      "author": "4 Min"
+    },
+    {
+      "title": "Reisebus stürzt 50 Meter in die Tiefe – 23 Menschen sterben",
+      "url": "https://www.welt.de/vermischtes/video6b362ccbb4dce2e65c89e086/unglueck-in-der-tuerkei-reisebus-stuerzt-50-meter-in-die-tiefe-23-menschen-sterben.html",
+      "image_url": "https://images.welt.de/6b362ccbb4dce2e65c89e086/3d68f33add7b5b1faf7c08077f1dfd41/ci16x9-w200/dpa-com-261231-99-702686-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Unglück in der Türkei",
+      "author": "26 Sek"
     },
     {
       "title": "Hagel verursacht sieben schwere Unfälle auf Autobahn – mindestens ein Toter",
@@ -81,44 +145,6 @@
       "image_url": "https://images.welt.de/6b3675eada48cc54ae65bbea/772af7e40c84d279c41e2ee017631039-master/ci23x11-w200/dpa-com-261230-936-184201-jpg",
       "image_title": "Auf der Sonnenallee in Berlin-Neukölln kam es zu einer wilden Schlägerei",
       "topic": "Berlin-Neukölln"
-    },
-    {
-      "title": "Reisebus stürzt 50 Meter in die Tiefe – 23 Menschen sterben",
-      "url": "https://www.welt.de/vermischtes/video6b362ccbb4dce2e65c89e086/unglueck-in-der-tuerkei-reisebus-stuerzt-50-meter-in-die-tiefe-23-menschen-sterben.html",
-      "image_url": "https://images.welt.de/6b362ccbb4dce2e65c89e086/3d68f33add7b5b1faf7c08077f1dfd41/ci16x9-w200/dpa-com-261231-99-702686-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Unglück in der Türkei",
-      "author": "26 Sek"
-    },
-    {
-      "title": "Noch vor Silvester fliegen Raketen auf Passanten und Autos",
-      "url": "https://www.welt.de/vermischtes/video6b360db75a25007e0a37259d/berlin-noch-vor-silvester-fliegen-raketen-auf-passanten-und-autos.html",
-      "topic": "Berlin",
-      "author": "4 Min"
-    },
-    {
-      "title": "Haftbefehl gegen Bewohner wegen achtfachen Mordes erlassen",
-      "url": "https://www.welt.de/vermischtes/video6b360193a11b8fcd3184fefc/hauseinsturz-in-leverkusen-haftbefehl-gegen-bewohner-wegen-achtfachen-mordes-erlassen.html",
-      "image_url": "https://images.welt.de/6b360193a11b8fcd3184fefc/6d68f11f9ae623528edc069df6ad4b3b-master/ci16x9-w200/dpa-com-261230-936-183892-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Hauseinsturz in Leverkusen",
-      "author": "25 Sek"
-    },
-    {
-      "title": "„Das erscheint auf den ersten Blick fast unglaublich“",
-      "url": "https://www.welt.de/vermischtes/video6b35310fc30273e51803ec2d/nach-hauseinsturz-in-leverkusen-mit-acht-toten-haftbefehl-gegen-56-jaehrigen-wegen-mordverdachts.html",
-      "image_url": "https://images.welt.de/6b35310fc30273e51803ec2d/b31024546eb32d16487f2ae71ec3ca80-master/ci16x9-w200/dpa-com-261230-936-183982-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Hauseinsturz in Leverkusen",
-      "author": "6 Min"
-    },
-    {
-      "title": "„Man hat im Keller mindestens eine Gasflasche gefunden“",
-      "url": "https://www.welt.de/vermischtes/video6b34e714c30273e51803e3db/hauseinsturz-in-leverkusen-man-hat-im-keller-mindestens-eine-gasflasche-gefunden.html",
-      "image_url": "https://images.welt.de/6b34e714c30273e51803e3db/b019dca101c97917dca852c1d232807c/ci16x9-w200/dpa-com-261230-935-1838182-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Hauseinsturz in Leverkusen",
-      "author": "5 Min"
     },
     {
       "title": "22-Jähriger in Dresden niedergeschossen – Polizei prüft Zusammenhang mit Totem vor Döner-Imbiss",
@@ -289,30 +315,6 @@
       "topic": "Böllerverletzungen"
     },
     {
-      "title": "Fast 16.000 Angehörige wollten nachkommen – Bundesregierung erteilt 81 Migranten Härtefall-Visa",
-      "teaser": "Der reguläre Familiennachzug für subsidiär Schutzberechtigte ist seit Juli 2025 ausgesetzt. Bis Anfang Dezember erhielten 81 Angehörige ein Härtefall-Visum – bei rund 5800 Härtefallanzeigen.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b334db948a23b6fed35b686/e4597580259fd3c37b0ae197751a750a-master/ci23x11-w200/528827990-jpg",
-      "image_title": "Muslimische Familie unterwegs in der Karl-Marx-Allee",
-      "topic": "Linke spricht von „Verhöhnung“"
-    },
-    {
-      "title": "Hauseinsturz in Leverkusen – Polizei veröffentlicht Details zu zwei Toten",
-      "teaser": "Mehr als 200 Rettungskräfte tragen in Leverkusen Trümmer Schicht für Schicht ab. Sechs Personen werden noch vermisst, die beiden Leichen wurden identifiziert.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b334cb25a25007e0a36f392/47c2eec5b85ab8f75afbc1cde5b4f732/ci23x11-w200/dpa-com-261229-936-183408-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Explosion in NRW"
-    },
-    {
-      "title": "Harry-Potter-Serie bricht Zuschauerrekord",
-      "teaser": "Mit rund 46,8 Millionen Zuschauern an den ersten drei Tagen überholt die HBO-Serie einen Rekord aus dem Jahr 2022. Die Fernsehserie über den Zauberer Harry Potter startete an Weihnachten.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b32e5fda11b8fcd3184cb9b/7d9a7b0b2f17f34f62f42c04222a8db5/ci23x11-w200/639450859-jpg",
-      "image_title": "Ron, Harry und Hermine in der neuen Serie",
-      "topic": "HBO-Fernsehserie"
-    },
-    {
       "title": "„Kontaktabbrüche durch erwachsene Kinder haben meistens zwei Gründe“",
       "teaser": "Wenn sich erwachsene Kinder distanzieren, versetzt das Eltern einen Schock. Dann folgen oft Wut und Verzweiflung. „Warum?“, fragen sich verlassene Eltern. Die Therapeutin Claudia Haarmann hilft Betroffenen – und erklärt, was geschehen muss für eine Annäherung.",
       "url": "https://www.welt.de/vermischtes/plus253967382/Eltern-Kontaktabbrueche-durch-erwachsene-Kinder-haben-meistens-zwei-Gruende.html",
@@ -421,6 +423,16 @@
       "author": "41 Min"
     },
     {
+      "title": "Löwen brauchen Fingerspitzengefühl, Skorpione dürfen provozieren",
+      "url": "https://www.welt.de/iconist/service/article6b365a0b5a25007e0a372b2b/horoskop-fuers-wochenende-auf-widder-wartet-eine-innere-revolution-jungfrauen-koennen-aufatmen.html",
+      "topic": "Wochenendhoroskop"
+    },
+    {
+      "title": "„Dann meldet euch doch, wenn ihr wieder trinkt“",
+      "url": "https://www.welt.de/iconist/gesellschaft/plus6b23fccd2864999b0c26ac8f/alkoholverzicht-dann-meldet-euch-doch-wenn-ihr-wieder-trinkt.html",
+      "topic": "Alkoholverzicht"
+    },
+    {
       "title": "„Eine stilistische Kapitulation“ – und eine Machtdemonstration",
       "url": "https://www.welt.de/iconist/mode/article6b36286db4dce2e65c89e007/kim-jong-uns-tochter-auf-der-skipiste-eine-stilistische-kapitulation-und-eine-machtdemonstration.html",
       "topic": "Kim Jong-uns Tochter auf Skipiste"
@@ -466,6 +478,16 @@
       "topic": "Fingerfood für Silvester"
     },
     {
+      "title": "Fast 16.000 Angehörige wollten nachkommen – Bundesregierung erteilt 81 Migranten Härtefall-Visa",
+      "url": "https://www.welt.de/vermischtes/article6b334db948a23b6fed35b686/migration-rund-5800-angehoerige-wollten-nachkommen-bund-erteilt-81-migranten-haertefall-visa.html",
+      "topic": "Linke spricht von „Verhöhnung“"
+    },
+    {
+      "title": "Hauseinsturz in Leverkusen – Polizei veröffentlicht Details zu zwei Toten",
+      "url": "https://www.welt.de/vermischtes/article6b334cb25a25007e0a36f392/leverkusen-nach-hauseinsturz-polizei-veroeffentlicht-details-zu-zwei-toten.html",
+      "topic": "Explosion in NRW"
+    },
+    {
       "title": "„Schlafmangel über Jahre hinweg ist eine Katastrophe. Für praktisch alle Körpersysteme“",
       "url": "https://www.welt.de/iconist/fitness/plus6a7c52e0ce20c44e1d3aa3c7/wechseljahre-viele-frauen-denken-das-ist-bestimmt-der-stress-was-wirklich-dahintersteckt.html",
       "topic": "(Peri-)Menopause"
@@ -479,6 +501,11 @@
       "title": "„Wollen Sie etwa die ‚Alle drei Wochen habe ich vielleicht Zeit für dich’-Frau sein?“",
       "url": "https://www.welt.de/iconist/partnerschaft/plus6b326262d4ca574e749cc4fc/dating-bei-mir-hat-sich-noch-kein-kribbeln-eingestellt-lohnt-sich-ein-weiteres-treffen.html",
       "topic": "Hingehalten"
+    },
+    {
+      "title": "Harry-Potter-Serie bricht Zuschauerrekord",
+      "url": "https://www.welt.de/vermischtes/article6b32e5fda11b8fcd3184cb9b/hbo-fernsehserie-harry-potter-serie-bricht-zuschauerrekord.html",
+      "topic": "HBO-Fernsehserie"
     },
     {
       "title": "„Grausamkeit, Lügen und Ungerechtigkeit“ – Inhaftierter Deutscher und Mitgefangene bitten um Hilfe",
@@ -546,29 +573,9 @@
       "topic": "Schauspielerin Laura Osswald"
     },
     {
-      "title": "ARD stellt drei Fernsehsender ein – diese Änderungen kommen ab Januar 2027 auf Zuschauer zu",
-      "url": "https://www.welt.de/vermischtes/article6b315789986b620c933eb7b7/oeffentlich-rechtliches-tv-ard-stellt-drei-fernsehsender-ein-diese-aenderungen-kommen-ab-januar-2027-auf-zuschauer-zu.html",
-      "topic": "Öffentlich-rechtliches TV"
-    },
-    {
-      "title": "Nach Partynacht bei fremder Seniorin gelandet – 20-Jähriger schläft auf Couch ein",
-      "url": "https://www.welt.de/vermischtes/article6b31593c5a25007e0a36d5ed/sachsen-nach-partynacht-bei-fremder-seniorin-gelandet-20-jaehriger-schlaeft-auf-couch-ein.html",
-      "topic": "Sachsen"
-    },
-    {
-      "title": "„Meine Gesundheit ist für mich im Moment nicht das Wichtigste“ – Johann Lafer über Geldsorgen",
-      "url": "https://www.welt.de/vermischtes/article6b313a0ca11b8fcd3184aca6/johann-lafer-ueber-krebs-und-geldsorgen-meine-gesundheit-ist-fuer-mich-im-moment-nicht-das-wichtigste.html",
-      "topic": "Trotz Krebserkrankung"
-    },
-    {
-      "title": "„Ich habe nur noch wenige Asse im Ärmel“ – Patrice Aminati berichtet von neuen Krebsmetastasen",
-      "url": "https://www.welt.de/vermischtes/article6b311b9ca11b8fcd3184aaaa/lunge-gehirn-herz-ich-habe-nur-noch-wenige-asse-im-aermel-patrice-aminati-berichtet-von-neuen-krebsmetastasen.html",
-      "topic": "Lunge, Gehirn, Herz"
-    },
-    {
-      "title": "„Für amerikanische Tech-Unternehmen gehört die EU zu den feindseligsten Orten“, sagt Michael Moritz",
-      "url": "https://www.welt.de/vermischtes/article6b30e76ca11b8fcd3184a644/podcast-md-meets-fuer-amerikanische-tech-unternehmen-gehoert-die-eu-zu-den-feindseligsten-orten-sagt-michael-moritz.html",
-      "topic": "Podcast „MD MEETS“"
+      "title": "Queeres Kinojahr 2027: Werden es auch die schwulsten Oscars?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b374182a11b8fcd31850f38/queeres-kinojahr-2027-werden-es-auch-die-schwulsten-oscars.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Diese Hype-Serien gehen 2027 weiter",
@@ -716,9 +723,12 @@
       "topic": "Newsticker"
     },
     {
-      "title": "Wie und wo die Royals Weihnachten verbringen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b2b485b690a1123deaaaac1/wie-und-wo-die-royals-weihnachten-verbringen.html",
-      "topic": "Newsticker"
+      "title": "„Meine Gesundheit ist für mich im Moment nicht das Wichtigste“ – Johann Lafer über Geldsorgen",
+      "teaser": "Der Fernsehkoch Johann Lafer arbeitet trotz seiner Krebserkrankung weiter. Zugleich belasten ihn Schulden aus einer früheren Steueraffäre. In einem „Spiegel“-Porträt spricht er über seine Ängste und seine Zukunft.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b313a0ca11b8fcd3184aca6/465a1c0ed4906fe442431a81f5ad2307-master/ci23x11-w200/dpa-com-261225-935-1829715-jpg",
+      "image_title": "Johann Lafer: Der Fernsehkoch spricht über seine Krebserkrankung, finanzielle Verpflichtungen und die Sorge um seine Kinder",
+      "topic": "Trotz Krebserkrankung"
     },
     {
       "title": "Wo oder was ist Gott?",
@@ -761,14 +771,6 @@
       "image_url": "https://images.welt.de/6b2bb1dd756b1eb7ae8aca99/c54091cbb50f27f98109318a1d2c4a0f-master/ci23x11-w200/dpa-com-261223-936-181780-jpg",
       "image_title": "Ein Ermittler der Polizei fotografiert die ausgebrannten Fahrzeuge",
       "topic": "Landkreis München"
-    },
-    {
-      "title": "Linksextremisten zündeten mutmaßlich Strommast an – Gericht erklärt Durchsuchungen für rechtswidrig",
-      "teaser": "Mutmaßliche Linksextremisten hatten im vergangenen Jahr einen Strommast in Brand gesetzt – 50.000 Kunden waren betroffen. Nun erklärt das Berliner Landgericht Durchsuchungen bei vier Verdächtigen für rechtswidrig.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b2a99e985328b2dcf4eb10d/ebff58bbd7991fe849a2c81442bff561-master/ci23x11-w200/546088802-jpg",
-      "image_title": "Ein Lautsprecherwagen der Polizei kurz nach dem Brandanschlag im vergangenen Jahr",
-      "topic": "Berlin"
     }
   ]
 }

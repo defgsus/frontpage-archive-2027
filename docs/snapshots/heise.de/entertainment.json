@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:04+00:00",
+  "timestamp": "2027-01-01T07:53:59+00:00",
   "url": "https://www.heise.de/newsticker/entertainment/",
   "response": {
     "status": 200
@@ -20,16 +20,16 @@
   ],
   "articles": [
     {
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
+      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
+      "image_title": "Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab."
+    },
+    {
       "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
       "teaser": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!",
       "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",
       "image_title": "Auf einem blauen Hintergrund liegen vier Holzwürfel mit den Ziffern 2, 0, 2 und 7, darüber der Text LOADING..."
-    },
-    {
-      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
-      "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
-      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
-      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
     },
     {
       "title": "Tipp: Kabelgebundene EarPods nutzen",
@@ -145,24 +145,24 @@
       "url": "https://www.heise.de/bestenlisten/testsieger/hell-guenstig-und-mit-netflix-36-full-hd-beamer-im-test-das-sind-die-10-besten/qpx0dvs?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
     },
     {
+      "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",
+      "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
+      "image_title": "Ein wasserstoffbetriebener Müllwagen des Herstellers Faun"
+    },
+    {
       "title": "NewsRoot-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
       "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
       "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
     },
     {
-      "title": "UpdateNews40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
-      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
-      "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+      "title": "NewsAudio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+      "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html",
+      "image_title": "Porträt von Alexandr Wang"
     },
     {
-      "title": "MeinungElektroautos: Warum Schnellladen unausweichlich ist",
-      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html",
-      "image_title": "XPeng G9"
-    },
-    {
-      "title": "UpdateNewsCyberangriff auf Adesso: Kundendaten betroffen",
-      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
-      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+      "title": "NewsClaude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+      "image_title": "Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm."
     },
     {
       "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
@@ -170,14 +170,14 @@
       "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
     },
     {
-      "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
-      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
-      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
-    },
-    {
       "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
       "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html",
       "image_title": "Roboterkoepfe brechen aus einem Rechenzentrum aus"
+    },
+    {
+      "title": "MeinungKlimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
+      "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
+      "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
     },
     {
       "title": "HintergrundSpeichern im eigenen Netzwerk: So wählen Sie das richtige NAS",

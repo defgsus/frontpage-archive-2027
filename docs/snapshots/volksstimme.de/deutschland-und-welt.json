@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T00:59:57+00:00",
+  "timestamp": "2027-01-01T07:53:53+00:00",
   "url": "https://www.volksstimme.de/deutschland-und-welt",
   "response": {
     "status": 200
@@ -44,6 +44,62 @@
   ],
   "articles": [
     {
+      "title": "Selenskyj: Ukraine bekommt im Februar erste Gripen-Kampfjets",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/selenskyj-ukraine-bekommt-im-februar-erste-gripen-kampfjets-4382428",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/86ac41b0-1a56-4137-941a-26fe09a67292.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Ungewisse Aussichten für die Ukraine im neuen Jahr.",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Bankrott und Zahlungsstopp in Chinas Immobilienbranche",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/bankrott-und-zahlungsstopp-in-chinas-immobilienbranche-4382392",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/546dc1ca-8b86-4658-97b9-8cea95e9f592.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Zusammenbruch von Evergrande gilt als Sinnbild der Immobilienkrise in China. (Archivbild)",
+      "topic": "Wohnungsmarkt"
+    },
+    {
+      "title": "China will „zu gegebener Zeit“ auf US-Autoverbot reagieren",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-4382375",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/02c52794-3df3-45a4-a0bb-37bcf63df312.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "China kündigt als Reaktion auf das neue US-Autogesetz Gegenmaßnahmen an. (Archivbild)",
+      "topic": "Handelsstreit"
+    },
+    {
+      "title": "Ein Jahr neuer Wehrdienst: Die Bilanz nährt einige Zweifel",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/ein-jahr-neuer-wehrdienst-die-bilanz-nahrt-einige-zweifel-4382389",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/ebf5dc02-65cf-4334-80ab-e4da8cf22253.jpeg?rect=0%2C163%2C2048%2C1152&width=100",
+      "image_title": "André Wüstner verfolgt eine Debatte im Bundestag",
+      "topic": "Stärkung der Bundeswehr"
+    },
+    {
+      "title": "Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/flussigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen-4382346",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/49d7c2f5-0626-487a-8dc9-6c1d4316c5b5.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Hintergrund für das Einfuhrverbot für LNG aus Russland ist Moskaus Angriffskrieg gegen die Ukraine. (Archivfoto)",
+      "topic": "Energie"
+    },
+    {
+      "title": "Chinesischer Immobilienriese setzt erneut Zahlungen aus",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/chinesischer-immobilienriese-setzt-erneut-zahlungen-aus-4382335",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/8a2909da-7ca1-45c1-b2a6-0b8c181f7342.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der chinesische Immobilienkonzern Country Garden hat erneut Zahlungen auf seine Auslandsschulden ausgesetzt. (Archivbild)",
+      "topic": "Krise am Wohnungsmarkt"
+    },
+    {
+      "title": "Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/krankenkassen-zusatzbeitrage-bleiben-insgesamt-stabil-4382332",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/abad6731-7bb8-4e3a-a9bc-30915e4df646.jpeg?rect=0%2C73%2C2048%2C1152&width=100",
+      "image_title": "Die Zusatzbeiträge der gesetzlichen Krankenkassen bleiben insgesamt stabil.",
+      "topic": "Krankenkassen"
+    },
+    {
+      "title": "Bundesbank-Vizepräsidentin: Wir sind größter Euro-Profiteur",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/bundesbank-vizeprasidentin-wir-sind-grosster-euro-profiteur-4382329",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5bdca6e3-d694-44c6-a542-f4aaee0fe654.jpeg?rect=0%2C132%2C2048%2C1152&width=100",
+      "image_title": "Vor 25 Jahren wurde das Euro-Bargeld eingeführt. (Archivbild)",
+      "topic": "Gemeinschaftswährung"
+    },
+    {
       "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
       "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/usa-kundigen-35-prozent-zoll-auf-autos-aus-kanada-an-4382306",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/75424f37-ecbd-44d9-8bd8-7b3e376f3c85.jpeg?rect=0%2C83%2C2048%2C1152&width=100",
@@ -56,62 +112,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/54f2cde0-9d1f-488d-8db1-f7b7bd779554.jpeg?rect=0%2C109%2C2048%2C1152&width=100",
       "image_title": "Zeldin soll USA bei UN vertreten. (Archivbild)",
       "topic": "Weißes Haus"
-    },
-    {
-      "title": "Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/russlands-nachbar-litauen-hat-eu-ratsvorsitz-ubernommen-4382304",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/09ab4f56-0bd9-4231-b71f-72205f1b7eaa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Litauens Ministerpräsident Sinkevicius will in der EU-Ratspräsidentschaft seines Landes für eine gemeinsame Stärkung der Ostflanke werben. (Archivbild)",
-      "topic": "Stabwechsel in Brüssel"
-    },
-    {
-      "title": "CSU fordert automatischen Ausgleich der kalten Progression",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/csu-fordert-automatischen-ausgleich-der-kalten-progression-4382303",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/25785d60-b909-494b-978e-0885103d9f4d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Am 6. Januar startet die Klausur der CSU-Bundestagsabgeordneten um Landesgruppenchef Alexander Hoffmann in Kloster Seeon. (Archivbild)",
-      "topic": "Winterklausur in Kloster Seeon"
-    },
-    {
-      "title": "Tankrabatt vorbei - Preissprung an den Zapfsäulen erwartet",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/tankrabatt-vorbei-preissprung-an-den-zapfsaulen-erwartet-4382301",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/ec949c1a-a3ef-4214-8d2c-3d0076e7f6e3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Der Tankrabatt ist nun Geschichte.",
-      "topic": "Neues Jahr, neuer Spritpreis"
-    },
-    {
-      "title": "Großspenden an Parteien gehen stark zurück",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grossspenden-an-parteien-gehen-stark-zuruck-4382219",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b303ab14-76cb-4d9e-88c8-a2167ad1fc88.jpeg?rect=0%2C10%2C2048%2C1152&width=100",
-      "image_title": "Die Einnahmen der Parteien aus Großspenden sind im zu Ende gehenden Jahr deutlich gesunken",
-      "topic": "Parteifinanzen"
-    },
-    {
-      "title": "Tankrabatt endet - „Chaos“ an Tankstellen",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/tankrabatt-endet-chaos-an-tankstellen-4382209",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/006d147a-8aab-42d0-b9e9-b54bde5ec527.jpeg?rect=0%2C151%2C2048%2C1152&width=100",
-      "image_title": "Morgen wird mit Preissprüngen gerechnet.",
-      "topic": "Benzin und Diesel"
-    },
-    {
-      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-rassistischen-drohungen-roma-madchen-in-ungarn-getotet-4382156",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/8c1b06c7-3b02-431a-a34c-d9c8e77e781b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Nachbarn trösten einen Angehörigen des mutmaßlich aus rassistischen Motiven getöteten Roma-Mädchens.",
-      "topic": "Minderheiten"
-    },
-    {
-      "title": "Schüsse am Flughafen von Tel Aviv – Fahrer verletzt",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/schusse-am-flughafen-von-tel-aviv-fahrer-verletzt-4382226",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1bcabb51-94a4-4f22-9a5e-cb9defc69bb6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Am internationalen Flughafen bei Tel Aviv sind Schüsse gefallen. (Archivbild)",
-      "topic": "Sicherheitsvorfall in Israel"
-    },
-    {
-      "title": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kiew-und-moskau-tauschen-gefangene-aus-waffenruhe-in-kraft-4382053",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/6cba06d4-c31f-47f7-b0be-99586436f12b.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
-      "image_title": "Die Ukraine und Russland haben jeweils noch einmal 350 Kriegsgefangene freigelassen und der Gegenseite übergeben. (Archivbild)",
-      "topic": "Ukraine-Krieg"
     },
     {
       "title": "Angriff auf Bus im Libanon - Israel: Waffenlieferung",
@@ -129,9 +129,23 @@
       "topic": "Sachsen-Anhalt"
     },
     {
-      "title": "Wartet Andy Burnham auf den Tod von Kater Larry?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/wartet-andy-burnham-auf-den-tod-von-kater-larry-4382115",
-      "topic": "Tiere im Regierungssitz"
+      "title": "Erste Regierungserklärung: Siegmund wirbt um Zusammenarbeit",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/erste-regierungserklarung-siegmund-wirbt-um-zusammenarbeit-4374244",
+      "topic": "Landtag"
+    },
+    {
+      "title": "CSU fordert automatischen Ausgleich der kalten Progression",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/csu-fordert-automatischen-ausgleich-der-kalten-progression-4382303",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/25785d60-b909-494b-978e-0885103d9f4d.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Am 6. Januar startet die Klausur der CSU-Bundestagsabgeordneten um Landesgruppenchef Alexander Hoffmann in Kloster Seeon. (Archivbild)",
+      "topic": "Winterklausur in Kloster Seeon"
+    },
+    {
+      "title": "Großspenden an Parteien gehen stark zurück",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grossspenden-an-parteien-gehen-stark-zuruck-4382219",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/b303ab14-76cb-4d9e-88c8-a2167ad1fc88.jpeg?rect=0%2C10%2C2048%2C1152&width=100",
+      "image_title": "Die Einnahmen der Parteien aus Großspenden sind im zu Ende gehenden Jahr deutlich gesunken",
+      "topic": "Parteifinanzen"
     },
     {
       "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
@@ -190,18 +204,32 @@
       "topic": "Bundesverfassungsgericht"
     },
     {
-      "title": "Umfrage: Große Mehrheit erwartet 2027 keine AfD-Trendwende",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/umfrage-grosse-mehrheit-erwartet-2027-keine-afd-trendwende-4381447",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/0483c4ac-749c-4472-a4f1-caa3044b3b9b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Im Frühjahr 2026 hatte die AfD die Union auf Platz eins der bundesweiten Umfragen abgelöst. (Symbolbild)",
-      "topic": "Vor Wahljahr 2027"
+      "title": "Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/russlands-nachbar-litauen-hat-eu-ratsvorsitz-ubernommen-4382304",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/09ab4f56-0bd9-4231-b71f-72205f1b7eaa.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Litauens Ministerpräsident Sinkevicius will in der EU-Ratspräsidentschaft seines Landes für eine gemeinsame Stärkung der Ostflanke werben. (Archivbild)",
+      "topic": "Stabwechsel in Brüssel"
     },
     {
-      "title": "Was ist der Preis für stabile Krankenkassenbeiträge?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/was-ist-der-preis-fur-stabile-krankenkassenbeitrage-4381403",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/68751260-125d-4a12-9f41-faf37dea58b6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Die Krankenkassenbeiträge bleiben 2027 insgesamt stabil - aber es wird woanders teurer. (Archivbild)",
-      "topic": "Versorgung"
+      "title": "Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/nach-rassistischen-drohungen-roma-madchen-in-ungarn-getotet-4382156",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/8c1b06c7-3b02-431a-a34c-d9c8e77e781b.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nachbarn trösten einen Angehörigen des mutmaßlich aus rassistischen Motiven getöteten Roma-Mädchens.",
+      "topic": "Minderheiten"
+    },
+    {
+      "title": "Schüsse am Flughafen von Tel Aviv – Fahrer verletzt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/schusse-am-flughafen-von-tel-aviv-fahrer-verletzt-4382226",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/1bcabb51-94a4-4f22-9a5e-cb9defc69bb6.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Am internationalen Flughafen bei Tel Aviv sind Schüsse gefallen. (Archivbild)",
+      "topic": "Sicherheitsvorfall in Israel"
+    },
+    {
+      "title": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/kiew-und-moskau-tauschen-gefangene-aus-waffenruhe-in-kraft-4382053",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/6cba06d4-c31f-47f7-b0be-99586436f12b.jpeg?rect=0%2C0%2C2048%2C1152&width=100",
+      "image_title": "Die Ukraine und Russland haben jeweils noch einmal 350 Kriegsgefangene freigelassen und der Gegenseite übergeben. (Archivbild)",
+      "topic": "Ukraine-Krieg"
     },
     {
       "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
@@ -246,32 +274,18 @@
       "topic": "Wettrüsten im Orbit"
     },
     {
-      "title": "Türkei: Russisches Flugabwehrsystem außer Landes gebracht",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/turkei-russisches-flugabwehrsystem-ausser-landes-gebracht-4381668",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/602ec4b1-ca75-4f3d-988c-8c153c3134ad.jpeg?rect=0%2C104%2C2048%2C1152&width=100",
-      "image_title": "Der türkische Präsident Recep Tayyip Erdogan. (Archivbild)",
-      "topic": "Rüstung"
+      "title": "Tankrabatt vorbei - Preissprung an den Zapfsäulen erwartet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/tankrabatt-vorbei-preissprung-an-den-zapfsaulen-erwartet-4382301",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/ec949c1a-a3ef-4214-8d2c-3d0076e7f6e3.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Tankrabatt ist nun Geschichte.",
+      "topic": "Neues Jahr, neuer Spritpreis"
     },
     {
-      "title": "Trump: USA führen nach Militärschlag Gespräche mit Kuba",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/trump-usa-fuhren-nach-militarschlag-gesprache-mit-kuba-4381340",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ecb5cf5a-c4d8-4e9a-8a06-2e81577e5425.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Kuba könnte nach Einschätzung von Trump einen Teil seiner Waffentechnologie aus dem Iran bezogen haben.",
-      "topic": "Konflikt in der Karibik"
-    },
-    {
-      "title": "Richter: Extra-Zugang zu Trump-Posts vermutlich rechtswidrig",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/richter-extra-zugang-zu-trump-posts-vermutlich-rechtswidrig-4381413",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/d92dc99c-108a-48f0-8225-e76ea4a5c34c.jpeg?rect=0%2C109%2C2048%2C1152&width=100",
-      "image_title": "Zwei Medienorganisationen reichten Klage gegen den Premium-Dienst für Trumps Truth Social ein. (Archivbild)",
-      "topic": "Justiz"
-    },
-    {
-      "title": "Berichte: Netanjahu räumt Residenz vorerst nicht",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/berichte-netanjahu-raumt-residenz-vorerst-nicht-4381342",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/74c3dcad-d3ea-4e5a-b1ab-e7c73e95e591.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
-      "image_title": "Israels Ex-.Regierungschef Netanjahu räumt die Staatsresidenz laut Medien vorerst nicht für seinen Nachfolger Eisenkot. (Archivbild)",
-      "topic": "Staatsresidenz"
+      "title": "Tankrabatt endet - „Chaos“ an Tankstellen",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/tankrabatt-endet-chaos-an-tankstellen-4382209",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/006d147a-8aab-42d0-b9e9-b54bde5ec527.jpeg?rect=0%2C151%2C2048%2C1152&width=100",
+      "image_title": "Morgen wird mit Preissprüngen gerechnet.",
+      "topic": "Benzin und Diesel"
     },
     {
       "title": "China protestiert gegen neues US-Autogesetz",
@@ -328,20 +342,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/f0f52189-5eb8-4b59-a0bd-601ca7c5ad41.jpeg?rect=0%2C79%2C2048%2C1152&width=100",
       "image_title": "BDA-Präsident Dulger (l) und Bundeskanzler Merz (Archivbild). Die Unternehmer hatten von der Bundesregierung viel erwartet.",
       "topic": "Umfrage"
-    },
-    {
-      "title": "Regierung: Kuba-Krise bisher ohne Folgen für Gasversorgung",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/regierung-kuba-krise-bisher-ohne-folgen-fur-gasversorgung-4381729",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/9a66bfbf-5ad2-4195-8d44-f4eb8e15367e.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Deutschland bezieht viel LNG-Flüssiggas aus den USA. (Symbolbild)",
-      "topic": "Energie"
-    },
-    {
-      "title": "Verbraucherzentralen: Keine Eile bei neuen Vorsorgedepots",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/verbraucherzentralen-keine-eile-bei-neuen-vorsorgedepots-4381349",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/c7f71134-edac-42a4-87dc-1f9f19f9a5c9.jpeg?rect=0%2C88%2C2048%2C1152&width=100",
-      "image_title": "Pop fordert ein öffentliches Standardprodukt für die Vorsorge. (Archivbild)",
-      "topic": "Kapitalmarkt"
     }
   ]
 }

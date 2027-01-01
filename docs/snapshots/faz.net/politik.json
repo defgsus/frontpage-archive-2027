@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:01+00:00",
+  "timestamp": "2027-01-01T07:53:52+00:00",
   "url": "https://www.faz.net/aktuell/politik/",
   "response": {
     "status": 200
@@ -38,9 +38,9 @@
   ],
   "articles": [
     {
-      "title": "Landflucht in Spanien: Ein Bäcker auf Rädern, sonst nichts",
-      "teaser": "Sogar Lappland ist dichter besiedelt als das bergige Zentrum Spaniens. Findige Bürgermeister versuchen, ihre Dörfer vor dem Aussterben zu bewahren.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/spanien-wie-buergermeister-ihre-sterbenden-doerfer-retten-201781054.html"
+      "title": "Das Terrorjahr 1977: Wenn ein Zerrbild vom Staat zu Gewalt führt",
+      "teaser": "Gastbeitrag Das Jahr 1977 begann für Hanns-Eberhard Schleyer glücklich. Dann ermordete die RAF Buback und Ponto. Und Schleyers Vater bat den Sohn zu einem ernsten Gespräch.",
+      "url": "https://www.faz.net/aktuell/politik/geschichte/raf-terror-1977-wie-buback-ponto-und-schleyer-das-schicksalsjahr-praegten-accg-201006750.html"
     },
     {
       "title": "Deutschland Liveblog: Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
@@ -50,40 +50,54 @@
       "image_title": "Das Landtagsgebäude in Potsdam"
     },
     {
-      "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
-      "teaser": "Beide Seiten haben jeweils 350 weitere Gefangene übergeben +++ Russischer Drohnenangriff auf Charkiw inmitten von Waffenruhe +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html",
-      "image_url": "https://media0.faz.net/image/w1200/07ae75851ba4/w5000h2813x0y34/202612/cdf5eca8-0d05-4a1a-81cd-eef1e268832e/am-mittwoch-gab-es-den-ersten.webp",
-      "image_title": "Am Mittwoch gab es den ersten Gefangenenaustausch: ukrainische Kriegsgefangene nach ihrer Freilassung am 30. Dezember in der Ukraine"
+      "title": "Liveblog Ukrainekrieg: Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“",
+      "teaser": "Russland und Ukraine tauschen 350 Gefangene aus +++ Russischer Drohnenangriff auf Charkiw inmitten von Waffenruhe +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-vergleicht-ukraine-mit-verwundeter-loewin-faz-110683325.html",
+      "image_url": "https://media0.faz.net/image/w1200/34d2f00dcf8a/w6000h3375x0y146/202612/30185dd3-b2f8-4a11-953d-488e39046c75/der-ukrainische-praesident.webp",
+      "image_title": "Der ukrainische Präsident Wolodymyr Selenskyj hat seine Landsleute in seiner Neujahrsansprache zum weiteren Widerstand gegen Russland aufgerufen und sein Land mit einer „verwundeten Löwin“ verglichen."
     },
     {
-      "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
-      "teaser": "Beide Seiten haben jeweils 350 weitere Gefangene übergeben +++ Russischer Drohnenangriff auf Charkiw inmitten von Waffenruhe +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html"
+      "title": "Liveblog Ukrainekrieg: Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“",
+      "teaser": "Russland und Ukraine tauschen 350 Gefangene aus +++ Russischer Drohnenangriff auf Charkiw inmitten von Waffenruhe +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-vergleicht-ukraine-mit-verwundeter-loewin-faz-110683325.html"
     },
     {
-      "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada",
-      "teaser": "Zölle werden von 25 auf 35 Prozent erhöht +++ US-Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht +++ Kuba: Es gibt keinen formellen Dialog mit Washington +++ alle Neuigkeiten im Liveblog",
+      "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada – Ottawa spricht von Bruch des Handelsabkommens",
+      "teaser": "Zölle werden von 25 auf 35 Prozent erhöht +++ Trump will Antikommunismus-Gesetz aus Kaltem Krieg gegen Anhänger Kubas nutzen +++ Trump ernennt US-Umweltbehördenchef Zeldin zum UN-Botschafter +++ alle Neuigkeiten im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-erhoeht-zoelle-auf-autos-aus-kanada-faz-19444916.html",
       "image_url": "https://media0.faz.net/image/w1200/85bb13cf34c8/w2610h1468x0y136/202612/96c59f77-b892-455b-a84d-8304c6d2387e/us-praesident-donald-trump.webp",
       "image_title": "US-Präsident Donald Trump winkt am Silvestertag aus seiner Limousine, als er in West Palm Beach, Florida, von seinem Trump International Golf Club wegfährt."
     },
     {
-      "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada",
-      "teaser": "Zölle werden von 25 auf 35 Prozent erhöht +++ US-Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht +++ Kuba: Es gibt keinen formellen Dialog mit Washington +++ alle Neuigkeiten im Liveblog",
+      "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada – Ottawa spricht von Bruch des Handelsabkommens",
+      "teaser": "Zölle werden von 25 auf 35 Prozent erhöht +++ Trump will Antikommunismus-Gesetz aus Kaltem Krieg gegen Anhänger Kubas nutzen +++ Trump ernennt US-Umweltbehördenchef Zeldin zum UN-Botschafter +++ alle Neuigkeiten im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-erhoeht-zoelle-auf-autos-aus-kanada-faz-19444916.html"
     },
     {
       "title": "Liveblog Nahost: Zusammenstöße in Libanon – mehrere verletzte Soldaten",
-      "teaser": "Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ Trump erwägt laut US-Medien neue Angriffe gegen Iran +++ alle Entwicklungen im Liveblog",
+      "teaser": "Trump: Keine neuen Angriffe auf Iran unmittelbar geplant +++ Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ alle Entwicklungen im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html",
       "image_url": "https://media0.faz.net/image/w1200/620af9c86ca1/w5838h3284x0y304/202701/54eb902d-c4f9-49da-9ae8-7c33f07ffc7b/soldaten-der-libanesischen.webp",
       "image_title": "Soldaten der libanesischen Armee setzen in der Silvesternacht Tränengas gegen Anhänger der Hizbullah ein."
     },
     {
       "title": "Liveblog Nahost: Zusammenstöße in Libanon – mehrere verletzte Soldaten",
-      "teaser": "Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ Trump erwägt laut US-Medien neue Angriffe gegen Iran +++ alle Entwicklungen im Liveblog",
+      "teaser": "Trump: Keine neuen Angriffe auf Iran unmittelbar geplant +++ Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ alle Entwicklungen im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html"
+    },
+    {
+      "title": "Grenze zu Afghanistan: Mindestens 18 Soldaten bei Angriff in Pakistan getötet",
+      "teaser": "Die Gewalt in Pakistan nimmt zu, besonders in den Grenzprovinzen zu Afghanistan. Nun meldet das Militär schwere Verluste bei mehreren Einsätzen – was hinter der Eskalation steckt.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/mindestens-18-soldaten-bei-angriff-in-pakistan-getoetet-accg-201818638.html",
+      "image_url": "https://media0.faz.net/image/w1200/e46ad06758bc/w5447h3064x4y0/202612/3b7df7b5-d92e-4333-8fea-a111f31d5b29/begraebnis-eines-bei-einem.webp",
+      "image_title": "Begräbnis eines bei einem Angriff umgekommenen pakistanischen Soldaten: In den vergangenen Monaten hat die Gewalt in Pakistan zugenommen."
+    },
+    {
+      "title": "Landflucht in Spanien: Ein Bäcker auf Rädern, sonst nichts",
+      "teaser": "Sogar Lappland ist dichter besiedelt als das bergige Zentrum Spaniens. Findige Bürgermeister versuchen, ihre Dörfer vor dem Aussterben zu bewahren.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/spanien-wie-buergermeister-ihre-sterbenden-doerfer-retten-201781054.html",
+      "image_url": "https://media0.faz.net/image/w1200/ddf9f268518c/w1024h576x0y148/202612/5898a722-6856-45bc-b014-b7727ec8c05c/fast-ausgestorben-blick-ueber.webp",
+      "image_title": "Fast ausgestorben: Blick über La Cierva."
     },
     {
       "title": "Westsahara: 30 Jahre UN-Einsatz und keine Lösung",
@@ -96,14 +110,14 @@
       "title": "Weimar-Vergleich: Babylon ante portas?",
       "teaser": "Berlin ist nicht Weimar, aber es gibt durchaus Ähnlichkeiten, meint der Freiburger Historiker Jörn Leonhard. Und warum er die Serie „Babylon Berlin“ für wichtig hält.",
       "url": "https://www.faz.net/aktuell/politik/inland/weimar-vergleich-babylon-ante-portas-accg-201814665.html",
-      "image_url": "https://media0.faz.net/image/w1200/4df06da3db58/w5183h2915x0y395/201709/431.0.23193796/geschichtskrimi.webp",
+      "image_url": "https://media0.faz.net/image/w1100/4df06da3db58/w5183h2915x0y395/201709/431.0.23193796/geschichtskrimi.webp",
       "image_title": "Geschichtskrimi: Kriminalkommissar Gereon Rath (Volker Bruch) umgeben von Demonstranten während der Unruhen am 1. Mai 1929 in der Serie „Babylon Berlin“"
     },
     {
       "title": "Kuba-Experte: „Castros Enkel scheint für die Amerikaner der einfachste Zugang zu sein“",
       "teaser": "Wer hat Einfluss in Kuba? Und warum spricht Washington offenbar mit einem Enkel Castros? Ein Interview mit Johannes Hügel von der Konrad Adenauer Stiftung.",
       "url": "https://www.faz.net/aktuell/politik/ausland/wer-hat-einfluss-in-kuba-warum-die-usa-offenbar-mit-castros-enkel-sprechen-accg-201817307.html",
-      "image_url": "https://media0.faz.net/image/w1200/673510c5a8b9/w2526h1421x0y146/202612/0a6bcb4d-d678-431c-882f-79b44e3c0c1e/kubas-frueherer-praesident-ra.webp",
+      "image_url": "https://media0.faz.net/image/w1100/673510c5a8b9/w2526h1421x0y146/202612/0a6bcb4d-d678-431c-882f-79b44e3c0c1e/kubas-frueherer-praesident-ra.webp",
       "image_title": "Kubas früherer Präsident Raúl Castro (Mitte) und sein Enkel Raúl Guillermo Rodríguez Castro (rechts) im Mai in Havanna"
     },
     {
@@ -114,18 +128,11 @@
       "image_title": "Ein Festtagsbraten? Das kann Zerwürfnisse zur Folge haben!"
     },
     {
-      "title": "Nach Debakel: Schwedens Sozialdemokraten hadern mit sich selbst",
-      "teaser": "Eigentlich schien der Regierungswechsel in Stockholm sicher. Doch es kam anders. Nun streiten die Sozialdemokraten über die Konsequenzen – und über die Zusammenarbeit mit rechtsaußen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/nach-debakel-schwedens-sozialdemokraten-hadern-mit-sich-selbst-accg-201796470.html",
-      "image_url": "https://media0.faz.net/image/w1100/389acd70120c/w4346h2445x0y0/202610/43601.0.2699306758/beim-miteinander-hakt-s.webp",
-      "image_title": "Beim Miteinander hakt’s: Schwedens sozialdemokratische Parteichefin Magdalena Andersson (links) und die Vorsitzende der Linkspartei, Nooshi Dadgostar, im Reichstag in Stockholm"
-    },
-    {
       "title": "Wahljahr 2027: Dem Kanzler bleiben vier Monate",
       "teaser": "Die Wahlen im Osten waren eine Katastrophe für die CDU. Bis zur Entscheidung in Nordrhein-Westfalen muss Merz seine Lage und die der Partei stabilisieren.",
       "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-und-die-cdu-vier-monate-bis-zur-bewaehrungsprobe-in-nrw-201812371.html",
-      "image_url": "https://media0.faz.net/image/w1100/44f7cccf7ce9/w5508h3098x658y556/202612/89761097-75a6-4996-a4ec-60d3cee7e4b9/sekt-oder-selters-merz.webp",
-      "image_title": "Sekt oder Selters? Merz während der Aufzeichnung seiner Neujahrsansprache"
+      "image_url": "https://media0.faz.net/image/w100/aced68081939/w484h484x280y90/201907/1.6281632/eckart-lohse.webp",
+      "image_title": "Eckart Lohse"
     },
     {
       "title": "Luftabwehrsystem S-400: Überflüssiges NATO-Theater",
@@ -191,11 +198,11 @@
       "image_title": "Nikolas Busse"
     },
     {
-      "title": "Verbotsdebatte: Mehr Föderalismus für Böller",
-      "teaser": "Wer kein bundesweites Böllerverbot will, sollte offen für regionale Lösungen sein. Diese Chance haben die Innenminister der Länder leider vorerst vertan.",
-      "url": "https://www.faz.net/aktuell/politik/inland/mehr-foederalismus-im-umgang-mit-boellern-wagen-201810193.html",
-      "image_url": "https://media0.faz.net/image/w100/66e1069ad8de/w466h466x272y61/201812/1.5934605/thomas-jansen.webp",
-      "image_title": "Thomas Jansen"
+      "title": "Nach Debakel: Schwedens Sozialdemokraten hadern mit sich selbst",
+      "teaser": "Eigentlich schien der Regierungswechsel in Stockholm sicher. Doch es kam anders. Nun streiten die Sozialdemokraten über die Konsequenzen – und über die Zusammenarbeit mit rechtsaußen.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/nach-debakel-schwedens-sozialdemokraten-hadern-mit-sich-selbst-accg-201796470.html",
+      "image_url": "https://media0.faz.net/image/w880/389acd70120c/w4346h2445x0y0/202610/43601.0.2699306758/beim-miteinander-hakt-s.webp",
+      "image_title": "Beim Miteinander hakt’s: Schwedens sozialdemokratische Parteichefin Magdalena Andersson (links) und die Vorsitzende der Linkspartei, Nooshi Dadgostar, im Reichstag in Stockholm"
     },
     {
       "title": "80 Jahre „Fringsen“: Stehlen mit dem Segen des Kardinals?",
@@ -205,13 +212,6 @@
       "image_title": "Unwissentlicher Pate eines neuen Worts: Kardinal Josef Frings (1887 bis 1978, Foto 1960)"
     },
     {
-      "title": "Honigfalle: Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
-      "teaser": "Eine chinesische Anwältin soll ihren Job bei einer renommierten US-Kanzlei zur Spionage genutzt haben. Das US-Justizministerium ermittelt Medienberichten zufolge.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/spionage-verdacht-anwaeltin-soll-fuer-chinas-geheimdienst-us-diplomaten-ausgespaeht-haben-accg-201817183.html",
-      "image_url": "https://media0.faz.net/image/w880/8da8d85d1b2c/w6144h3456x0y320/202612/07571eb4-45e0-4b38-bba7-583d07925b03/ein-sicherheitsbeamter-haelt.webp",
-      "image_title": "Ein Sicherheitsbeamter hält vor der Botschaft der Vereinigten Staaten in Peking Wache."
-    },
-    {
       "title": "Marschflugkörper: „Putin hat sich nicht entschuldigt, er hat eine Drohung ausgesprochen“",
       "teaser": "Kam der russische Marschflugkörper wegen eines Fehlers nach Finnland? Kaum zu glauben, sagt der frühere Leiter des finnischen Militärgeheimdiensts Pekka Toveri.",
       "url": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-in-finnland-war-es-ein-technischer-fehler-accg-201811873.html",
@@ -219,18 +219,18 @@
       "image_title": "Alles nur ein „technischer Fehler“? Russlands Präsident Wladimir Putin am Montag in Moskau"
     },
     {
-      "title": "Finnland: Ist der Marschflugkörper eine weitere Eskalation in Russlands hybridem Krieg?",
-      "teaser": "Finnland hat einen russischen Marschflugkörper abgeschossen, der in Richtung Militärdepots flog. Fachleute bezweifeln, dass er versehentlich eingesetzt wurde.",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html",
-      "image_url": "https://media0.faz.net/image/w1100/af4349947fe2/w2599h1462x0y137/202612/e31546c7-2000-48b6-b227-c335a3d5d781/von-f-18-kampfflugzeugen.webp",
-      "image_title": "Von F-18-Kampfflugzeugen verfolgt: Der abgeschossene Marschflugkörper brennt am Boden in Mittelfinnland"
-    },
-    {
       "title": "FAZ+Fragen und Antworten: Wie belastbar ist Trumps Begründung für den Angriff?",
       "teaser": "Erstmals seit Jahrzehnten greifen die USA Kuba direkt an. Trump erklärt das mit einer angeblichen Bedrohung durch kubanische Drohnen. Was steckt dahinter?",
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/was-steckt-hinter-donald-trumps-angriff-auf-kuba-accg-201809182.html",
       "image_url": "https://media0.faz.net/image/w1100/195f44cf2b9f/w8256h4644x0y627/202612/3d58aeb5-4651-4680-a967-6bbcd122fbfe/kubanische-soldaten.webp",
       "image_title": "Kubanische Soldaten untersuchen die Trümmer im Hafen von Havanna."
+    },
+    {
+      "title": "Finnland: Ist der Marschflugkörper eine weitere Eskalation in Russlands hybridem Krieg?",
+      "teaser": "Finnland hat einen russischen Marschflugkörper abgeschossen, der in Richtung Militärdepots flog. Fachleute bezweifeln, dass er versehentlich eingesetzt wurde.",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html",
+      "image_url": "https://media0.faz.net/image/w1100/af4349947fe2/w2599h1462x0y137/202612/e31546c7-2000-48b6-b227-c335a3d5d781/von-f-18-kampfflugzeugen.webp",
+      "image_title": "Von F-18-Kampfflugzeugen verfolgt: Der abgeschossene Marschflugkörper brennt am Boden in Mittelfinnland"
     },
     {
       "title": "„Ein freies Kuba“: 32 amerikanische Bomben auf Kuba – und jetzt?",
@@ -275,18 +275,18 @@
       "image_title": "Ein Militärangehöriger patrouilliert an Silvester während eines Polizeieinsatzes in der Kathedrale Notre-Dame-de-Strasbourg."
     },
     {
+      "title": "Honigfalle: Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
+      "teaser": "Eine chinesische Anwältin soll ihren Job bei einer renommierten US-Kanzlei zur Spionage genutzt haben. Das US-Justizministerium ermittelt Medienberichten zufolge.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/spionage-verdacht-anwaeltin-soll-fuer-chinas-geheimdienst-us-diplomaten-ausgespaeht-haben-accg-201817183.html",
+      "image_url": "https://media0.faz.net/image/w1100/8da8d85d1b2c/w6144h3456x0y320/202612/07571eb4-45e0-4b38-bba7-583d07925b03/ein-sicherheitsbeamter-haelt.webp",
+      "image_title": "Ein Sicherheitsbeamter hält vor der Botschaft der Vereinigten Staaten in Peking Wache."
+    },
+    {
       "title": "Kleidermüll in Chile: Wo die Mode zum Himmel stinkt",
       "teaser": "Die ausrangierten Kleider Europas sind im Norden Chiles ein gutes Geschäft. Doch ein großer Teil landet auf Müllhalden in der Atacamawüste.",
       "url": "https://www.faz.net/aktuell/politik/ausland/kleiderberge-in-der-atacamawueste-wo-europas-mode-endet-201759523.html",
       "image_url": "https://media0.faz.net/image/w1100/ee002a5cb2e0/w4032h2268x0y364/202612/6f99e8a1-1535-45fb-acb2-d868e619083d/bolivianische-frauen-suchen.webp",
       "image_title": "Bolivianische Frauen suchen zusammen mit Kindern auf einer illegalen Müllhalde bei Alto Hospicio nach brauchbaren Kleidungsstücken."
-    },
-    {
-      "title": "Streit um Thronfolge: Protestzug für eine Prinzessin",
-      "teaser": "Viele Japaner wünschen sich die Tochter des Kaisers Naruhito als seine Nachfolgerin. Doch die konservativen Eliten haben andere Pläne.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/prinzessin-aiko-und-der-kampf-um-den-japanischen-kaiserthron-201785265.html",
-      "image_url": "https://media0.faz.net/image/w1100/48d7698ebeb4/w6144h3456x0y263/202612/8c86c964-1a8d-4183-9af1-4e3405ae6b87/demonstranten-protestieren-in.webp",
-      "image_title": "Demonstranten protestieren in Tokio für Prinzessin Aiko als Thronfolgerin."
     },
     {
       "title": "Rodríguez Castro: Der Gesprächspartner sagt viel aus über Kubas Machtsystem",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:14+00:00",
+  "timestamp": "2027-01-01T07:54:05+00:00",
   "url": "https://www.welt.de/geschichte/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Schneller und härter – Wenn Terroristinnen Terroristen überstimmen",
+      "teaser": "Das Terrorjahr 1977 begann um den Jahreswechsel mit einem Treffen des RAF-„Kollektivs“ am Meer. Wortführer dabei waren eindeutig Frauen, vor allem Verena Becker. Es ging um Mord und andere Schwerstverbrechen.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6b1f9a605cf6962b07dc45b7/d391df9249d845f09b59f678341867c3/ci23x11-w200/dwosb-4er-kombo-raf-rot-jpg",
+      "image_title": "Won Kombo RAF Bild 1: Bei der Fahndung nach mutmasslichen RAF-Terroristen konzentriert sich die Suche der Polizei im Januar 1977 auf den aus Freiburg stammenden Christian Klar (l) und einen bislang nicht identifizierten Mann (r). [dpabilderarchiv] Bild 2: Porträt der RAF-Terroristin Sieglinde Hofmann von 1977. Bild 3: 1977  Generalbundesanwalt der Bundesrepublik Deutschland ermordet: Am 7. April 1977 wurde der Generalbundesanwalt der Bundesrepublik Deutschland, Siegfried Buback, von Terroristen ermordet. Der Anschlag ereignete sich, als Buback mit dem Auto auf dem Weg zu seinem Büro war. Auch der Fahrer, Wolfgang Goebel, wurde dabei ermordet; der dritte Mann im Wagen, Justizhauptfeldwebel Georg Wurster, starb am 13.4., sechs Tage nach dem Anschlag, im Krankenhaus. Im Zusammenhang mit dem Anschlag wird nun zunächst nach den drei mutmaßlichen deutschen Terroristen Gunter Sonnenberg (GUNTER SONNENBERG), Christian Clar (CHRISTIAN CLAR) und Knut Folkerts (KNUT FOLKERTS)  hier von links nach rechts  gesucht. (Diese von der Justiz ausgestellten Fotos von Sonnenberg und Clar wurden Anfang des Jahres nach einer Schießerei an der Schweizer Grenze in einem gefälschten Reisepass gefunden.) Bild 4: 1977 - Entführungsaffäre Schleyer: Im Zusammenhang mit der Entführung von Hanns-Martin Schleyer stellen wir Ihnen dieses Foto zur Verfügung. Es zeigt zwei der elf festgenommenen Terroristen, von denen die Entführer unmittelbar nach der Entführung im Austausch gegen den entführten Arbeitgeberpräsidenten Hanns-Martin Schleyer die Freilassung forderten. Schleyer befindet sich seit 40 Tagen in der Haft der Attentäter. Er war am 5. September 1977 nach einem Überfall auf seinen Autokonvoi in Köln (BRD) entführt worden, bei dem vier seiner Begleiter getötet wurden. Mit der Entführung der Boeing 737 der Lufthansa am 13. Oktober wollten die Terroristen ihren Forderungen in der Schleyer-Affäre Nachdruck verleihen. Das Foto zeigt die beiden Terroristen Günter Sonnenberg (.) und Verena Becker.",
+      "topic": "RAF-Treffen an der Küste",
+      "author": "Sven-Felix Kellerhoff"
+    },
     {
       "title": "„Manchmal will dich einer aus dem Publikum treten, da musst du schnell sein“",
       "teaser": "Am 31. Dezember 1973 hatte die Band AC/DC ihren ersten offiziellen Auftritt im Club „Chequers“ in Sydney. Dass sie damals nie geglaubt hätten, übergroß zu werden, haben die Gebrüder Young stets zugegeben. Doch genauso kam es.",
@@ -80,15 +89,6 @@
       "author": "Berthold Seewald"
     },
     {
-      "title": "„Das Spiel ist fast vorbei“ – Mit dem Rücken zur Wand gelang Washington der Befreiungsschlag",
-      "teaser": "Mit dem Mut der Verzweiflung griff die Kontinentalarmee unter George Washington in der Nacht vom 25. auf den 26. Dezember 1776 hessische Söldner im Dienst der Briten an. Das gewagte Manöver gelang, und der Sieg in der Schlacht von Trenton markierte die Kriegswende.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6ad8a63a199dc15f1abdbd09/a37a1afb6de3d6d4a98bb28bb466e207-master/ci23x11-w200/588151-jpg",
-      "image_title": "Washington ueberquert Delaware/Leutze1851 Washington, George; Feldherr u. 1.Praesi- dent der USA; 1732-1799. - \"Washington ueberquert den Delaware\". - (Amerik.Unabhaengigkeitskrieg 1775-83; am Vortag der Schlacht von Trenton, 26.Dez. 1776). Gemaelde, 1851, von Emanuel Gottlieb Leutze (1816-68). Oel auf Leinwand. New York, Metropolitan Museum of Art.",
-      "topic": "US-Unabhängigkeitskrieg",
-      "author": "Martin Klemrath"
-    },
-    {
       "title": "„Mehr Wissen ist besser als weniger Wissen“",
       "url": "https://www.welt.de/geschichte/video6b290132fdec6cc8c450d85e/nsdap-mitgliederkartei-mehr-wissen-ist-besser-als-weniger-wissen.html",
       "image_url": "https://images.welt.de/6b290132fdec6cc8c450d85e/72dff451e0cb7d27e891303e2fcfa8f3/ci16x9-w200/sven-jpg",
@@ -127,6 +127,15 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Holocaust-Überlebender",
       "author": "3 Min"
+    },
+    {
+      "title": "„Das Spiel ist fast vorbei“ – Mit dem Rücken zur Wand gelang Washington der Befreiungsschlag",
+      "teaser": "Mit dem Mut der Verzweiflung griff die Kontinentalarmee unter George Washington in der Nacht vom 25. auf den 26. Dezember 1776 hessische Söldner im Dienst der Briten an. Das gewagte Manöver gelang, und der Sieg in der Schlacht von Trenton markierte die Kriegswende.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6ad8a63a199dc15f1abdbd09/a37a1afb6de3d6d4a98bb28bb466e207-master/ci23x11-w200/588151-jpg",
+      "image_title": "Washington ueberquert Delaware/Leutze1851 Washington, George; Feldherr u. 1.Praesi- dent der USA; 1732-1799. - \"Washington ueberquert den Delaware\". - (Amerik.Unabhaengigkeitskrieg 1775-83; am Vortag der Schlacht von Trenton, 26.Dez. 1776). Gemaelde, 1851, von Emanuel Gottlieb Leutze (1816-68). Oel auf Leinwand. New York, Metropolitan Museum of Art.",
+      "topic": "US-Unabhängigkeitskrieg",
+      "author": "Martin Klemrath"
     },
     {
       "title": "Die legendenumrankte „Havanna-Konferenz“ der US-Mafiabosse",
@@ -198,15 +207,6 @@
       "image_title": "Der Leichte Träger USS „Langley“ (CVL-27) rollt stark während des Taifuns (18. Dezember 1944)",
       "topic": "Taifun trifft US-Flotte",
       "author": "Berthold Seewald"
-    },
-    {
-      "title": "Die Kult-Dekade der „Generation X“ – ein ABC der Achtziger",
-      "teaser": "Kaum eine Ära ist heute so sehr „Kult“ wie die 1980er. Viele schwärmen noch immer vom Lebensgefühl oder den typischen Produkten jener Zeit. Ein nostalgischer Rückblick auf Protagonisten, Ereignisse und Phänomene der Dekade.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6b11758cda8687562b84fe11/06a20c83b36b16a72754f2c02a8fe107-master/ci23x11-w200/459546652-jpg",
-      "image_title": "MAGNUM, P.I., (aka MAGNUM P.I.), Tom Selleck, 1980-88 (ca. 1980 photo). ph: Gene Trindl / TV Guide / ©CBS / courtesy Everett Collection",
-      "topic": "Von Aerobic bis Zauberwürfel",
-      "author": "Martin Klemrath"
     },
     {
       "title": "Der Renault FT war der Durchbruch des modernen Panzers",
@@ -286,6 +286,15 @@
       "image_title": "Chindits 1943 in Burma",
       "topic": "Kommando-Truppen",
       "author": "Berthold Seewald"
+    },
+    {
+      "title": "Die Kult-Dekade der „Generation X“ – ein ABC der Achtziger",
+      "teaser": "Kaum eine Ära ist heute so sehr „Kult“ wie die 1980er. Viele schwärmen noch immer vom Lebensgefühl oder den typischen Produkten jener Zeit. Ein nostalgischer Rückblick auf Protagonisten, Ereignisse und Phänomene der Dekade.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6b11758cda8687562b84fe11/06a20c83b36b16a72754f2c02a8fe107-master/ci23x11-w200/459546652-jpg",
+      "image_title": "MAGNUM, P.I., (aka MAGNUM P.I.), Tom Selleck, 1980-88 (ca. 1980 photo). ph: Gene Trindl / TV Guide / ©CBS / courtesy Everett Collection",
+      "topic": "Von Aerobic bis Zauberwürfel",
+      "author": "Martin Klemrath"
     },
     {
       "title": "„Man sah nicht nur die Leichen von Menschen, sondern auch zerstückelte Hunde“",
@@ -492,15 +501,6 @@
       "image_title": "Gustave Boulanger: \"Sklavenmarkt\" (1886)",
       "topic": "Schmutziges Rom",
       "author": "Berthold Seewald"
-    },
-    {
-      "title": "„Geiz ist geil“ – Diese Werbespot-Klassiker sind bis heute unvergessen",
-      "teaser": "Oft ist sie nur nervig, aber manchmal amüsiert sie auch und geht in die Popkultur ein: TV‑Werbung. Ihr Debüt in Deutschland hatte sie im November 1956. Seither entstanden zahlreiche Klassiker-Spots.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6ae872a6b3f0fa60211d605a/899109622a101c32a83215f0dbb6efd4/ci23x11-w200/517910627-jpg",
-      "image_title": "Feature: Werbeaufkleber der 1970er Jahre 12/15 teu Aufkleber der 1970/80er Jahre: HB Männchen - Wer wird denn gleich in die Luft gehen British American Tobacco (BAT) Haus Bergmann Symbol Werbung Reklame Aufkleber Sticker Logo Emblem Zigarettenwerbung Zigarettenmarke Marke Zigaretten rauchen Raucher advertising commercial promotion sticker quer",
-      "topic": "TV-Reklame",
-      "author": "Martin Klemrath"
     },
     {
       "title": "„Die russische Armee ist noch weniger gut, als man meinte“",

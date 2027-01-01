@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:12+00:00",
+  "timestamp": "2027-01-01T07:54:03+00:00",
   "url": "https://www.faz.net/aktuell/gesellschaft/",
   "response": {
     "status": 200
@@ -38,29 +38,43 @@
   ],
   "articles": [
     {
-      "title": "NEujahr: Die Welt begrüßt das Jahr 2027",
-      "teaser": "Mit Feuerwerk und Hoffnung auf Frieden haben die Länder in Asien als erste das Jahr 2027 begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen dem neuen Jahr mit Sorge entgegen.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html"
+      "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html"
     },
     {
-      "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
-      "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Auf der Sonnenallee in Berlin-Neukölln kommt es noch vor Mitternacht zu Festnahmen. Zu einem ungewöhnlichen Vorfall kommt es in Gelsenkirchen.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
-      "image_url": "https://media0.faz.net/image/w1200/a2074ca97ac1/w4453h2505x0y0/202612/d94ef049-611a-47cf-a00f-92cea71b4c94/feuerwerk-wird-in-der.webp",
-      "image_title": "Feuerwerk wird in der Sonnenallee in Berlin-Neukölln gezündet. Polizisten beobachten das Geschehen."
+      "title": "Jahrestag: Die Schweiz gedenkt der Brandkatastrophe von Crans-Montana",
+      "teaser": "In Crans-Montana wird es nachts still: Dutzende Menschen versammeln sich vor der Bar, in der vergangenes Jahr mehr als 40 Menschen starben. Der Bundespräsident findet tröstende Worte.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/die-schweiz-gedenkt-der-brandkatastrophe-von-crans-montana-accg-201818394.html",
+      "image_url": "https://media0.faz.net/image/w1200/c926e8bba5f0/w5228h2941x0y271/202701/2552c428-bc18-4e1c-9636-84bb5a611ee8/mitglieder-der-opferfamilien.webp",
+      "image_title": "Mitglieder der Opferfamilien gedachten in der Silvesternacht am Unglücksort den Toten und Verletzten."
+    },
+    {
+      "title": "Bilder der Feierlichkeiten: Die Welt begrüßt das Jahr 2027",
+      "teaser": "Mit Feuerwerk und Hoffnung auf Frieden wird das neue Jahr begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen jedoch mit Sorge in die Zukunft. Die Bilder zum Jahreswechsel.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
+      "image_url": "https://media0.faz.net/image/w1200/71e7a961203d/w9428h5303x0y491/202612/5b2f30cc-ebce-4cde-9030-18e916baf863/sydney-war-eine-der-ersten.webp",
+      "image_title": "Sydney war eine der ersten Großstädte, in denen das neue Jahr mit Feuerwerk begrüßt wurde."
+    },
+    {
+      "title": "Ein Toter: Trotz Böllerverbot knallt es in den Niederlanden",
+      "teaser": "Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/trotz-boellerverbot-knallt-es-in-den-niederlanden-accg-201818338.html",
+      "image_url": "https://media0.faz.net/image/w1200/fda79717eda3/w6144h3456x0y321/202612/196126f7-b8a7-430d-bf2e-efbc8ddaf2e4/niederlaender-zuendeten-am.webp",
+      "image_title": "Niederländer zündeten am Silvesterabend Feuerwerkskörper der noch erlaubten Kategorie F1. Feuerwerkskörper der Kategorien F2, F3 und F4 sind neuerdings verboten."
     },
     {
       "title": "Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter",
       "teaser": "Binnen Minuten kommt es auf einer Autobahn in Niedersachsen inmitten heftiger Hagelschauer zu mehreren Unfällen. Die Polizei spricht von einer chaotischen Lage.",
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hagelschauer-auf-a31-mindestens-ein-toter-und-sieben-unfallstellen-in-niedersachsen-accg-201818035.html",
-      "image_url": "https://media0.faz.net/image/w1200/4d78cc0c7d45/w6000h3375x0y168/202611/a9b08743-efb0-4eb1-964c-1baa87e3e34e/einsatzkraefte-von-feuerwehr.webp",
+      "image_url": "https://media0.faz.net/image/w1100/4d78cc0c7d45/w6000h3375x0y168/202611/a9b08743-efb0-4eb1-964c-1baa87e3e34e/einsatzkraefte-von-feuerwehr.webp",
       "image_title": "Einsatzkräfte von Feuerwehr und Polizei auf der Autobahn (Symbolbild)"
     },
     {
       "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 31 Tote",
       "teaser": "Die Region Kaschmir kämpft mit einem heftigen Wintereinbruch. Ein Dorf wurde offenbar komplett unter Schneemassen begraben. Etwa 25 Menschen könnten noch verschüttet sein.",
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
-      "image_url": "https://media0.faz.net/image/w1200/4afe5390473c/w960h540x0y0/202612/54a8fd68-da88-44c6-a84e-d6463ba41ff7/indische-einsatzkraefte-suchen.webp",
+      "image_url": "https://media0.faz.net/image/w1100/4afe5390473c/w960h540x0y0/202612/54a8fd68-da88-44c6-a84e-d6463ba41ff7/indische-einsatzkraefte-suchen.webp",
       "image_title": "Indische Einsatzkräfte suchen mit langen Stäben nach Lawinenverschütteten."
     },
     {
@@ -69,20 +83,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegale-pyrotechnik-in-stade-polizei-beschlagnahmt-50-kilogramm-sprengstoff-accg-201817869.html",
       "image_url": "https://media0.faz.net/image/w1100/13d33b66e1d8/w5033h2831x0y37/202612/cf243af2-4f84-4b7c-8032-329d9d308b6c/ein-ermittler-zeigt.webp",
       "image_title": "Ein Ermittler zeigt Pressevertreter eine Kugelbombe (Symbolbild)."
-    },
-    {
-      "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",
-      "teaser": "Lukas Irmler und Antonia Rüede-Passul begehen Slacklines in schwindelerregender Höhe. Wie sie ihre Angst überwinden. Und was sie tun, wenn etwas schiefläuft – und eine Helikopterrettung unmöglich ist.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
-      "image_url": "https://media0.faz.net/image/w1100/296da925330b/w4160h2340x0y1968/202610/a68345ed-8cdb-474e-aadb-3caafaf4da97/ueber-den-abgrund-lukas-irmler.webp",
-      "image_title": "Über den Abgrund: Lukas Irmler auf der Highline an den Angel Falls in Venezuela"
-    },
-    {
-      "title": "England: Sie hielten 84 Hunde in ihrem Haus – Ehepaar zu Bewährungsstrafen verurteilt",
-      "teaser": "Die Tiere lebten in Räumen, deren Wände zentimeterdick mit Kot und anderem Schmutz bedeckt waren. Weil nur ein Hund kastriert war, vermehrten sie sich rasant.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/84-hunde-in-verdrecktem-haus-ehepaar-aus-doncaster-zu-bewaehrungsstrafen-verurteilt-accg-201817510.html",
-      "image_url": "https://media0.faz.net/image/w1100/2512e27ef6c4/w3072h1728x0y1251/202604/43601.0.1966754053/ein-foto-der.webp",
-      "image_title": "Ein Foto der Tierschutzorganisation RSPCA zeigt eine Szene aus dem verdreckten Inneren des Hauses in Doncaster mit den völlig verwahrlosten Hunden."
     },
     {
       "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
@@ -109,18 +109,18 @@
       "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html"
     },
     {
-      "title": "Nach Brandkatastrophe: „Das war ein Vergehen an der Jugend – und ihrer Zukunft“",
-      "teaser": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
-      "image_url": "https://media0.faz.net/image/w880/15bae94dbd69/w1920h1080x0y456/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp",
-      "image_title": "Antonis Kallergis mit seiner verstorbenen Tochter Alice im Jahr 2025"
+      "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",
+      "teaser": "Lukas Irmler und Antonia Rüede-Passul begehen Slacklines in schwindelerregender Höhe. Wie sie ihre Angst überwinden. Und was sie tun, wenn etwas schiefläuft – und eine Helikopterrettung unmöglich ist.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
+      "image_url": "https://media0.faz.net/image/w880/296da925330b/w4160h2340x0y1968/202610/a68345ed-8cdb-474e-aadb-3caafaf4da97/ueber-den-abgrund-lukas-irmler.webp",
+      "image_title": "Über den Abgrund: Lukas Irmler auf der Highline an den Angel Falls in Venezuela"
     },
     {
-      "title": "Bis zu 55 Grad: 37 Tote durch Hitzewelle in Argentinien",
-      "teaser": "Im Nordwesten des Landes herrschten rund um Weihnachten bis zu 55 Grad. Der stärkste El Niño seit Beginn der Aufzeichnungen verstärkt die Folgen des Klimawandels.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/hitzewelle-in-argentinien-37-tote-durch-extreme-temperaturen-accg-201817511.html",
-      "image_url": "https://media0.faz.net/image/w880/4a75535dab52/w5500h3094x0y83/202605/43601.0.2161903887/erinnert-streckenweise-an-eine.webp",
-      "image_title": "Erinnert streckenweise an eine Wüste: die argentinische Provinz Jujuy"
+      "title": "England: Sie hielten 84 Hunde in ihrem Haus – Ehepaar zu Bewährungsstrafen verurteilt",
+      "teaser": "Die Tiere lebten in Räumen, deren Wände zentimeterdick mit Kot und anderem Schmutz bedeckt waren. Weil nur ein Hund kastriert war, vermehrten sie sich rasant.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/84-hunde-in-verdrecktem-haus-ehepaar-aus-doncaster-zu-bewaehrungsstrafen-verurteilt-accg-201817510.html",
+      "image_url": "https://media0.faz.net/image/w880/2512e27ef6c4/w3072h1728x0y1251/202604/43601.0.1966754053/ein-foto-der.webp",
+      "image_title": "Ein Foto der Tierschutzorganisation RSPCA zeigt eine Szene aus dem verdreckten Inneren des Hauses in Doncaster mit den völlig verwahrlosten Hunden."
     },
     {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
@@ -128,6 +128,13 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bernadine-bluntly-war-mal-tradwife-wie-sieht-sie-konservative-heute-accg-201777194.html",
       "image_url": "https://media0.faz.net/image/w1200/1cdcff2e1aa6/w5471h3077x0y230/202612/870ab0b1-2368-4c3e-b2f3-9378203e6c1d/heute-kann-ich-endlich-ich.webp",
       "image_title": "„Heute kann ich endlich ich selbst sein“: die frühere Tradwife Bernadine Bluntly"
+    },
+    {
+      "title": "Nach Brandkatastrophe: „Das war ein Vergehen an der Jugend – und ihrer Zukunft“",
+      "teaser": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
+      "image_url": "https://media0.faz.net/image/w1100/15bae94dbd69/w1920h1080x0y456/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp",
+      "image_title": "Antonis Kallergis mit seiner verstorbenen Tochter Alice im Jahr 2025"
     },
     {
       "title": "Skandal bei Gucci: „Diese Kunden sind Verrückte“",
@@ -142,13 +149,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/menschen/weihnachten-und-der-muell-wie-das-fest-der-liebe-zur-verschwendung-wurde-201801896.html",
       "image_url": "https://media0.faz.net/image/w1100/f357d7911a54/w6144h3456x0y586/202612/741d0919-4817-49a6-8909-42ee17c3996c/in-den-tagen-danach.webp",
       "image_title": "In den Tagen danach: Städtische Mitarbeiter beseitigen den Müll des Weihnachtsmarkts auf dem Römerberg in Frankfurt."
-    },
-    {
-      "title": "Anna Wintour: Im Sommer beging sie den vielleicht größten Fehler",
-      "teaser": "Nie wurde die ehemalige Chefin der amerikanischen „Vogue“ so stark kritisiert wie in diesem Jahr. Kein Wunder: Schon im Januar zeigte sie sich mit der geschmacksbefreiten Lauren Sánchez Bezos. Und es wurde nicht besser.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/besiegelt-2026-anna-wintours-karriereende-accg-201813268.html",
-      "image_url": "https://media0.faz.net/image/w1100/beaae603ab97/w6144h3456x0y320/202612/a46017fa-a1e7-4da0-a545-73f300704689/beim-met-ball-im-mai-anna.webp",
-      "image_title": "Beim Met Ball im Mai: Anna Wintour eröffnet die Modeausstellung im Metropolitan Museum in New York."
     },
     {
       "title": "Königliche Ehre: „Wallace & Gromit“-Schöpfer Nick Park wird zum Ritter geschlagen",
@@ -193,10 +193,17 @@
       "image_title": "Opfer eines Einbruchs: Im Haus von Liz Mohn soll Schmuck im zweistelligen Millionenwert gestohlen worden sein."
     },
     {
+      "title": "Nach Brandkatastrophe: „Das war ein Vergehen an der Jugend – und ihrer Zukunft“",
+      "teaser": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
+      "image_url": "https://media0.faz.net/image/w920/ae00ebfdb752/w1920h822x0y489/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp",
+      "image_title": "Antonis Kallergis mit seiner verstorbenen Tochter Alice im Jahr 2025"
+    },
+    {
       "title": "50 Meter Abgestürzt: 23 Tote bei Busunglück im Osten der Türkei",
       "teaser": "Ein Reisebus in der Türkei stürzt eine Böschung hinab, zahlreiche Menschen sterben. Was ist über den Unfallhergang bekannt?",
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/busunglueck-in-der-tuerkei-mindestens-23-tote-nach-absturz-in-erzurum-accg-201817329.html",
-      "image_url": "https://media0.faz.net/image/w920/0539ce8614f8/w6144h2633x0y732/202612/c6e445bb-17e4-417f-b2d8-96b071cbcff2/ein-tuerkischer-krankenwagen.webp",
+      "image_url": "https://media0.faz.net/image/w1100/84ab509eb8ac/w6144h3456x0y320/202612/c6e445bb-17e4-417f-b2d8-96b071cbcff2/ein-tuerkischer-krankenwagen.webp",
       "image_title": "Ein türkischer Krankenwagen (Symbolbild)"
     },
     {
@@ -205,13 +212,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosion-in-serbien-zahl-der-todesopfer-steigt-auf-21-accg-201817055.html",
       "image_url": "https://media0.faz.net/image/w1100/d7cb9f1587de/w4024h2263x0y210/202612/2b4941a2-1097-4c49-85a1-7f6e6ab1d642/in-den-schwelenden-truemmern.webp",
       "image_title": "In den schwelenden Trümmern der Sprengstofffabrik „Prva Iskra Baric\" lodern Feuer."
-    },
-    {
-      "title": "Leverkusen: Haftbefehl gegen Beschuldigten nach Hauseinsturz erlassen",
-      "teaser": "Der 56 Jahre alte Mann soll den Tod der Hausbewohner zumindest „billigend in Kauf genommen haben“. Er ist derzeit nicht vernehmungsfähig.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-haftbefehl-gegen-hausbewohner-erlassen-accg-201811803.html",
-      "image_url": "https://media0.faz.net/image/w1100/1006c8588f19/w5497h3092x0y374/202612/f7448c1d-0320-4185-9c12-476e89a02d7e/helfer-stehen-bei-der-bergung.webp",
-      "image_title": "Helfer stehen bei der Bergung einer weiteren Person aus den Trümmern des eingestürzten Hauses in Leverkusen."
     },
     {
       "title": "FAZ+Arzt über Feuerwerk: „Nach jedem Jahreswechsel zählen wir, wie viele Menschen Finger verloren haben“",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:13+00:00",
+  "timestamp": "2027-01-01T07:54:07+00:00",
   "url": "https://www.bild.de/news/inland/news-inland/home-15665814.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,67 @@
   ],
   "articles": [
     {
-      "title": "Live-Ticker: Gewalt und Randale in der Silvesternacht",
+      "title": "Silvester-Sause in Berlin: Fröhliche Mega-Party!",
+      "url": "https://www.bild.de/news/inland/silvester-sause-in-berlin-froehliche-mega-party-6b3749611b31058e323d438b",
+      "image_url": "https://images.bild.de/6b3749611b31058e323d438c/3f07ffbd7d2d5fce3c408ae297db9bea,b7de9e5b?w=656",
+      "image_title": "Silvester-Sause in Berlin: Fröhliche Mega-Party!"
+    },
+    {
+      "title": "BILD-Report aus ganz Deutschland: Böller, Barrikaden, zwei Tote! So lief die Silvesternacht",
+      "url": "https://www.bild.de/regional/berlin/silvester-2027-boeller-attacken-auf-polizei-barrikaden-brennen-6b36c5dba11b8fcd31850a82",
+      "image_url": "https://images.bild.de/6b36c5dba11b8fcd31850a83/213dad7eb3c8d2796cddc66d08459d9d,176a8e91?w=320",
+      "image_title": "Silvester 2027: Böller-Attacken auf Polizei, Barrikaden brennen"
+    },
+    {
+      "title": "Live-Ticker: Krawalle, Explosionen und zwei Tote in der Silvesternacht",
       "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/93b5305c74ad4dd08e3217199ceb5a41,b1782ae1?w=656",
-      "image_title": "Live-Ticker: Gewalt und Randale in der Silvesternacht"
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/507c90d164a6fb2a22d2262eb42e8042,5bd06f93?w=320",
+      "image_title": "Live-Ticker: Krawalle, Explosionen und 2 Tote in der Silvesternacht"
+    },
+    {
+      "title": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!",
+      "url": "https://www.bild.de/news/wetter/orkanboeen-bis-130-km-h-neujahrs-sturm-fegt-ueber-deutschland-6b364ec0ef53c0d3c695f3fa",
+      "image_url": "https://images.bild.de/6b364ec0ef53c0d3c695f3fa/249236353011773aa1fd9f5619b8188f,c4f0fe5?w=320",
+      "image_title": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!"
+    },
+    {
+      "title": "Sie hat Silvester Geburtstag: Enkel lässt es für Oma (89) krachen",
+      "url": "https://www.bild.de/regional/baden-wuerttemberg/weil-sie-silvester-geburtstag-hat-enkel-laesst-es-fuer-oma-89-krachen-6b3520aac30273e51803eab3",
+      "image_url": "https://images.bild.de/6b3520aac30273e51803eab3/d17b35207af9ec80aa95888f5ec440d5-miniSquare,81f3eeae?w=320",
+      "image_title": "Weil sie Silvester Geburtstag hat: Enkel lässt es für Oma (89) krachen"
     },
     {
       "title": "Seit Weihnachten in Polizei-Gewahrsam: Hamburger Terror-Verdächtiger (23) wohnt noch bei Mutti",
       "url": "https://www.bild.de/regional/hamburg/hamburg-terror-verdaechtiger-23-wohnt-noch-bei-mutti-6b326e4ca11b8fcd3184c2c7",
-      "image_url": "https://images.bild.de/6b326e4ca11b8fcd3184c2c8/f2eb655c9c3bfa35d71d04475d47e6d3,e943558c?w=320",
+      "image_url": "https://images.bild.de/6b326e4ca11b8fcd3184c2c8/f2eb655c9c3bfa35d71d04475d47e6d3,e943558c?w=656",
       "image_title": "Hamburg: Terror-Verdächtiger (23) wohnt noch bei Mutti"
     },
     {
-      "title": "Imbiss mit Beil verwüstet: Schutzgeld-Schlägerei auf Berliner Sonnenallee",
+      "title": "Erpresser verwüstet Restaurant mit Beil: Schutzgeld-Schlägerei auf Berliner Sonnenallee",
+      "teaser": "Die Polizei nahm den mutmaßlichen Erpresser fest und fand ein Schnellfeuergewehr.",
       "url": "https://www.bild.de/regional/berlin/schutzgeld-schlaegerei-in-berlin-erpresser-verwuestete-imbiss-mit-beil-6b368671a11b8fcd31850799",
-      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/ed3f90a18728a9eeb8eefdf34c247d67-miniSquare,80b92826?w=320",
+      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/ed3f90a18728a9eeb8eefdf34c247d67-landscape,80b92826?w=320",
       "image_title": "Schutzgeld-Schlägerei in Berlin: Erpresser verwüstete Imbiss mit Beil"
     },
     {
       "title": "13 Cent Unterschied!: Wir sind Glückspilz und Pechvogel von der Tanke",
+      "teaser": "Ansturm an der Tanke: BILD traf Glückspilze, die vor 12 Uhr Sprit bekamen – und Pechvögel.",
       "url": "https://www.bild.de/regional/muenchen/angst-vor-teuer-sprit-wer-glueck-und-pech-hat-an-der-tankstelle-6b3643bca11b8fcd31850358",
-      "image_url": "https://images.bild.de/6b3643bca11b8fcd31850358/737ee197213524f312899de4b2d0fdcc,b2233037?w=320",
+      "image_url": "https://images.bild.de/6b3643bca11b8fcd31850358/12cde1dfc23dce7c267be962d88f0463,7c693777?w=320",
       "image_title": "Angst vor Teuer-Sprit: Wer Glück und Pech hat an der Tankstelle"
     },
     {
-      "title": "Randale-Gefahr in deutschen Großstädten: Die gefährlichsten Silvester-Brennpunkte",
+      "title": "Worauf sich die Polizei heute einstellt: Die gefährlichsten Silvester-Brennpunkte",
+      "teaser": "Deutschland zwischen Feuerwerk und Krawall! Wo die Polizei Ausschreitungen befürchtet.",
       "url": "https://www.bild.de/news/inland/polizei-erwartet-das-sind-die-gefaehrlichsten-silvester-brennpunkte-6b2a46bb66f4895ef19b8716",
-      "image_url": "https://images.bild.de/6b2a46bb66f4895ef19b8717/a594bcddbbe9d8c84c665bc6dd7105bf,14e9a618?w=320",
+      "image_url": "https://images.bild.de/6b2a46bb66f4895ef19b8716/7279db9a53f017c90c572e178041dc13,e8777564?w=320",
       "image_title": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte"
     },
     {
       "title": "So viele Jobs fallen weg: Ladenbauer für Bäckereien nach Pleite verkauft",
+      "teaser": "Das Unternehmen für Bäckerei-Design wird übernommen. Doch nicht alle Mitarbeiter bleiben.",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/deutscher-ladenbauer-fuer-baeckereien-verkauft-so-viele-jobs-fallen-weg-6b34e0bb05caf6f0d9125a3f",
-      "image_url": "https://images.bild.de/6b34e0bb05caf6f0d9125a3f/7b224c3c14a554b5c812596e0957f2cd,c258f1ab?w=656",
+      "image_url": "https://images.bild.de/6b34e0bb05caf6f0d9125a3f/fd568982f7695c74671a5740c9a5ab78,ce0f808c?w=320",
       "image_title": "Deutscher Ladenbauer für Bäckereien verkauft: So viele Jobs fallen weg"
     },
     {
@@ -191,44 +219,16 @@
       "image_title": "Amoktat in Mühlhausen: 14-Jährige soll Täter angestiftet haben"
     },
     {
-      "title": "Haftbefehl nach Hausexplosion: Verdächtiger soll nach Sprengstoff gesucht haben",
-      "teaser": "In Leverkusen prüfen Ermittler, ob ein Mieter die Explosion absichtlich ausgelöst hat.",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/hausexplosion-in-leverkusen-verdaechtiger-soll-im-internet-nach-sprengstoff-gesucht-haben-6b34ca3b05caf6f0d912573a",
-      "image_url": "https://images.bild.de/6b34ca3b05caf6f0d912573a/59d5b9ccc46696ca5bb89e8ea296a6ca,f8fb027c?w=320",
-      "image_title": "Haftbefehl nach Hausexplosion: Verdächtiger soll nach Sprengstoff gesucht haben"
-    },
-    {
-      "title": "Acht Menschen starben in Leverkusen: Die Trümmer erzählen vom Leben der Toten",
-      "teaser": "Zwischen den Trümmern liegen Überreste des ganz normalen Alltags",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/hauseinsturz-in-leverkusen-so-abrupt-endete-der-alltag-6b34f84ba11b8fcd3184f094",
-      "image_url": "https://images.bild.de/6b34f84ba11b8fcd3184f094/f1e136d62a6522f39402ca309a94764d,aad41e95?w=320",
-      "image_title": "Hauseinsturz in Leverkusen: So abrupt endete der Alltag"
-    },
-    {
-      "title": "Explosion in Leverkusen: Haftbefehl gegen 56-Jährigen",
-      "teaser": "Nach dem Einsturz eines Wohnhauses wird ein Mann des achtfachen Mordes verdächtigt.",
-      "url": "https://www.bild.de/regional/nordrhein-westfalen/leverkusen-haftbefehl-nach-hauseinsturz-mit-acht-toten-6b352a4405caf6f0d91262b0",
-      "image_url": "https://images.bild.de/6b352a4405caf6f0d91262b0/afae09c87b73326f67103e80fb96fa9f,bedd9855?w=320",
-      "image_title": "Leverkusen: Haftbefehl nach Hauseinsturz mit acht Toten"
-    },
-    {
-      "title": "Ansturm auf Tankstellen: Sprit jetzt schon 25 Cent teurer!",
-      "teaser": "Ab Januar könnte Sprit wegen des Rabattendes um bis zu 30 Cent je Liter teurer werden.",
-      "url": "https://www.bild.de/news/inland/tank-rabatt-laeuft-aus-autofahrer-stuermen-die-zapfsaeulen-vor-silvester-6b34a5a5a11b8fcd3184e757",
-      "image_url": "https://images.bild.de/6b34a5a5a11b8fcd3184e757/24ec2a701683cf1ccddafde9052e9f7d,6ba7a7bd?w=320",
-      "image_title": "Tank-Rabatt läuft aus: Autofahrer stürmen die Zapfsäulen vor Silvester"
+      "title": "Brennpunkt Neukölln: „Jugendliche beschießen sich gegenseitig mit Böllern“",
+      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
+      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4a/f44d4c7e3b0af38b5072e5a3185d5368-miniSquare,7b4ad60a?w=320",
+      "image_title": "Brennpunkt Neukölln: „Jugendliche beschießen sich gegenseitig mit Böllern“"
     },
     {
       "title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“",
       "url": "https://www.bild.de/news/inland/pyro-chaos-in-hamburg-feuerwerkskoerper-werden-in-menschenmengen-geschossen-6b36dc515a25007e0a3731d2",
       "image_url": "https://images.bild.de/6b36dc515a25007e0a3731d2/4d108a6811b5958b378b048c7e6538c1-miniSquare,ad956f16?w=320",
       "image_title": "Pyro-Chaos in Hamburg: „Feuerwerkskörper werden in Menschenmengen geschossen“"
-    },
-    {
-      "title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt",
-      "url": "https://www.bild.de/news/inland/silvester-chaos-in-berlin-polizei-mit-boellern-beschossen-festsetzungen-im-minutentakt-6b36c203a11b8fcd31850a4a",
-      "image_url": "https://images.bild.de/6b36c203a11b8fcd31850a4a/403bd70486327a8e10a0db097225ccf9-miniSquare,f1e452ff?w=320",
-      "image_title": "Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt"
     },
     {
       "title": "Berlins Feuerwehr kämpft mit Sprit-Engpass: „Wir haben Notmaßnahmen ergriffen“",

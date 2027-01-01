@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:02+00:00",
+  "timestamp": "2027-01-01T07:53:57+00:00",
   "url": "https://www.volksstimme.de/kultur",
   "response": {
     "status": 200
@@ -43,6 +43,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "„Hope“ bei Mubi: 2027 beginnt südkoreanisch und monströs",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/hope-bei-mubi-2027-beginnt-sudkoreanisch-und-monstros-4382418",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/cb630d3b-bcbe-4cd7-90c6-48016de3ea09.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Regisseur Na Hong-jin ist mit „Hope“ ein unterhaltsamer Genremix gelungen. (Archivbild)",
+      "topic": "Science-Fiction-Actionfilm"
+    },
     {
       "title": "Tausende Tickets verkauft: Pergamonmuseum kehrt 2027 zurück",
       "url": "https://www.volksstimme.de/kultur/tausende-tickets-verkauft-pergamonmuseum-kehrt-2027-zuruck-4382123",
@@ -93,13 +100,6 @@
       "topic": "Kinderbuch-Verfilmung"
     },
     {
-      "title": "Zärtliche Soldaten im Weltkrieg: „Coward“",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zartliche-soldaten-im-weltkrieg-coward-4381483",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/dc7f71c1-10da-4af3-a5a4-171f2850c6ee.jpeg?rect=0%2C41%2C2048%2C1152&width=100",
-      "image_title": "Der Kinofilm „Coward“ (auf Deutsch „Feigling“) ist ein Loblied auf Zärtlichkeit und echten Mut.",
-      "topic": "Neu im Kino"
-    },
-    {
       "title": "50 Jahre Ekel Alfred: Serie „Ein Herz und eine Seele“",
       "url": "https://www.volksstimme.de/kultur/tv-und-streaming/50-jahre-ekel-alfred-serie-ein-herz-und-eine-seele-3515062",
       "topic": "Jubiläum"
@@ -115,9 +115,9 @@
       "topic": "Krimiroman"
     },
     {
-      "title": "ZDF-„heute-show“-Reporter Köster bekommt Morddrohungen",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zdf-heute-show-reporter-koster-bekommt-morddrohungen-4381228",
-      "topic": "Medien"
+      "title": "Ein Berliner für das Schauspielhaus",
+      "url": "https://www.volksstimme.de/kultur/ein-berliner-fur-das-schauspielhaus-997887",
+      "topic": "Theater"
     },
     {
       "title": "Harry Potter: Rowling verteidigt Essiedu gegen Rassismus",
@@ -260,6 +260,13 @@
       "topic": "Konzert von US-Sänger"
     },
     {
+      "title": "Zärtliche Soldaten im Weltkrieg: „Coward“",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zartliche-soldaten-im-weltkrieg-coward-4381483",
+      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/dc7f71c1-10da-4af3-a5a4-171f2850c6ee.jpeg?rect=0%2C41%2C2048%2C1152&width=100",
+      "image_title": "Der Kinofilm „Coward“ (auf Deutsch „Feigling“) ist ein Loblied auf Zärtlichkeit und echten Mut.",
+      "topic": "Neu im Kino"
+    },
+    {
       "title": "Barbara Sukowa brilliert in Tragikomödie „Eurotrash“",
       "url": "https://www.volksstimme.de/kultur/tv-und-streaming/barbara-sukowa-brilliert-in-tragikomodie-eurotrash-4381481",
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3cf9b35e-58f0-4eb8-a8b5-45735ef0ebf0.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
@@ -307,13 +314,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/f77ffc41-1f21-4f09-a1a8-7e4fdc3ba460.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
       "image_title": "TV mit Tannenbaum im Zimmer ist auch am sogenannten dritten Feiertag - Sonntag, 27. Dezember - möglich. (Symbolbild)",
       "topic": "Sonntag, 27. Dezember"
-    },
-    {
-      "title": "„The Trust“: Wie Charles jungen Menschen Hoffnung gibt",
-      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/the-trust-wie-charles-jungen-menschen-hoffnung-gibt-4379847",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/26/8e79293f-923e-46eb-8bbf-875023955e7f.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "König Charles und Schauspieler Idris Elba machen für eine Netflix-Doku gemeinsame Sache.",
-      "topic": "Herzensprojekt des Königs"
     }
   ]
 }

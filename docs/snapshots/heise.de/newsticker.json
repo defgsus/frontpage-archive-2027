@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:07+00:00",
+  "timestamp": "2027-01-01T07:54:03+00:00",
   "url": "https://www.heise.de/newsticker/",
   "response": {
     "status": 200
@@ -25,6 +25,11 @@
     }
   ],
   "articles": [
+    {
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
     {
       "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
       "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",

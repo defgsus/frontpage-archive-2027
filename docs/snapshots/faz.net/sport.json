@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:11+00:00",
+  "timestamp": "2027-01-01T07:54:02+00:00",
   "url": "https://www.faz.net/aktuell/sport/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
+      "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html"
+    },
+    {
       "title": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
       "teaser": "Anna-Fay Scharfenberg beschert Deutschland den ersten Podestplatz der Vierschanzentournee. Schon vorher wird sie emotional. Die Favoritin landet auf Platz zwei. Die deutschen Männer springen weiter hinterher.",
-      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html"
+      "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html",
+      "image_url": "https://media0.faz.net/image/w1200/bc4117bce4ac/w2320h1305x552y794/202612/1314b8c3-3adf-4321-b008-0fc3245d54b4/ich-kann-meine-emotionen-nicht.webp",
+      "image_title": "„Ich kann meine Emotionen nicht ganz kontrollieren“: Anna-Fay Scharfenberg"
     },
     {
       "title": "Transferticker: Supertalent JJ Gabriel wechselt von England nach Spanien",
@@ -60,7 +67,7 @@
       "title": "Ausblick auf 2027: Die Eintracht spielt wieder im Europapokal",
       "teaser": "Nur in welchem Wettbewerb? Das Bleigießen ergibt verschiedene Prognosen. Der neue Sportvorstand hebt derweil die Spielerschätze. Und Hoffenheim gewinnt im Waldstadion die Europa League.",
       "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/silvester-bleigiessen-bei-eintracht-frankfurt-zurueck-nach-europa-accg-201775571.html",
-      "image_url": "https://media0.faz.net/image/w1200/1fc2270b2cd0/w6203h3489x1361y381/202210/43600.0.1202241466/2022-gewinnt-die-eintracht-die.webp",
+      "image_url": "https://media0.faz.net/image/w1100/1fc2270b2cd0/w6203h3489x1361y381/202210/43600.0.1202241466/2022-gewinnt-die-eintracht-die.webp",
       "image_title": "2022 gewinnt die Eintracht die Europa League. Spielt sie in der kommenden Saison wieder im Europapokal?"
     },
     {
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/sport/mehr-sport/radsport-star-remco-evenepoel-im-interview-ueber-sich-und-tadej-pogaar-accg-201796803.html",
       "image_url": "https://media0.faz.net/image/w1100/8ec07f1fab19/w5416h3047x0y564/hotfolder/picture-alliance/81fb9f1d-ed12-409e-9c6e-361db1ae34d4-609467357.jpg/fuehlt-sich-in-belgien-nicht.webp",
       "image_title": "Fühlt sich in Belgien nicht genug wertgeschätzt: Remco Evenepoel"
-    },
-    {
-      "title": "Lars Bünning: „Ich hasse es, dass es passierte“: Dresden-Profi nach Hirnblutung",
-      "teaser": "Fußballspieler Lars Bünning erleidet eine Hirnblutung. Kurz vor dem Ende des Jahres gibt er mit eindrücklichen Worten Einblick in den Weg zur Genesung. Auf die „typischen Floskeln“ verzichtet er.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/lars-buenning-von-sg-dynamo-dresden-mit-instagram-post-nach-hirnblutung-accg-201817602.html",
-      "image_url": "https://media0.faz.net/image/w1100/666f77eee7c0/w1651h929x1831y265/202612/b0f06d72-fb75-47c8-8e83-eb0f704ab961/heute-habe-ich-einen-neuen.webp",
-      "image_title": "„Heute habe ich einen neuen Traum: wieder auf dem Platz zu stehen. Und dafür werde ich weiter alles geben“: Lars Bünning"
     },
     {
       "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
@@ -153,18 +153,18 @@
       "image_title": "Konrad Ringleb"
     },
     {
+      "title": "Lars Bünning: „Ich hasse es, dass es passierte“: Dresden-Profi nach Hirnblutung",
+      "teaser": "Fußballspieler Lars Bünning erleidet eine Hirnblutung. Kurz vor dem Ende des Jahres gibt er mit eindrücklichen Worten Einblick in den Weg zur Genesung. Auf die „typischen Floskeln“ verzichtet er.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/lars-buenning-von-sg-dynamo-dresden-mit-instagram-post-nach-hirnblutung-accg-201817602.html",
+      "image_url": "https://media0.faz.net/image/w880/666f77eee7c0/w1651h929x1831y265/202612/b0f06d72-fb75-47c8-8e83-eb0f704ab961/heute-habe-ich-einen-neuen.webp",
+      "image_title": "„Heute habe ich einen neuen Traum: wieder auf dem Platz zu stehen. Und dafür werde ich weiter alles geben“: Lars Bünning"
+    },
+    {
       "title": "Basketball-WM 2027: Der Längste sorgt sich um seine Gegner",
       "teaser": "Vor der Basketball-WM richten sich alle Augen auf das Duell Victor Wembanyama gegen Team USA. Und was ist mit dem Weltmeister? Die Deutschen könnten eine bessere Mannschaft haben als vor vier Jahren.",
       "url": "https://www.faz.net/aktuell/sport/basketball-wm/basketball-wm-2027-mit-deutschland-ist-isaiah-hartenstein-dabei-accg-201801584.html",
       "image_url": "https://media0.faz.net/image/w880/2f99dd718ff1/w4021h2262x88y548/202407/43601.0.446043681/er-ist-2-24-meter-gross-und.webp",
       "image_title": "Er ist 2,24 Meter groß – und hat noch Größeres vor: Victor Wembanyama will mit der französischen Basketball-Nationalmannschaft Gold gewinnen."
-    },
-    {
-      "title": "Buch über Showmaster: Hans Rosenthal und sein Leben mit dem Fußball",
-      "teaser": "Hans Rosenthal war einer der beliebtesten TV-Moderatoren. Weniger bekannt ist sein Engagement im Fußball, etwa als Präsident von Tennis Borussia Berlin. Ein Buch widmet sich nun dieser Leidenschaft.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/hans-rosenthal-und-der-fussball-buch-ueber-eine-deutsch-juedische-geschichte-accg-201677540.html",
-      "image_url": "https://media0.faz.net/image/w880/57de779c7181/w2131h1199x131y505/202512/43601.0.1548290229/hans-rosenthal-im-jahr-1978-in.webp",
-      "image_title": "Hans Rosenthal im Jahr 1978 in der populären Sendung „Dalli Dalli“. Weniger bekannt war sein lebenslanges Engagement im Fußball."
     },
     {
       "title": "FAZ+Boklöv im Interview: „Ich bin der wahrscheinlich teuerste Athlet der Geschichte“",
@@ -195,10 +195,17 @@
       "image_title": "Ein Stück Kuchen auf dem Weg zum Triathlon? Auch das ist nicht verboten!"
     },
     {
+      "title": "Buch über Showmaster: Hans Rosenthal und sein Leben mit dem Fußball",
+      "teaser": "Hans Rosenthal war einer der beliebtesten TV-Moderatoren. Weniger bekannt ist sein Engagement im Fußball, etwa als Präsident von Tennis Borussia Berlin. Ein Buch widmet sich nun dieser Leidenschaft.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/hans-rosenthal-und-der-fussball-buch-ueber-eine-deutsch-juedische-geschichte-accg-201677540.html",
+      "image_url": "https://media0.faz.net/image/w1200/57de779c7181/w2131h1199x131y505/202512/43601.0.1548290229/hans-rosenthal-im-jahr-1978-in.webp",
+      "image_title": "Hans Rosenthal im Jahr 1978 in der populären Sendung „Dalli Dalli“. Weniger bekannt war sein lebenslanges Engagement im Fußball."
+    },
+    {
       "title": "2:1 gegen Fulham: Tabellenführer Arsenal bleibt in der Premier League souverän",
       "teaser": "Der FC Arsenal dreht gegen Fulham einen frühen Rückstand. Der frühere deutsche Nationaltorhüter Bernd Leno zieht mit seinem 269. Einsatz in der Premier-League an Dietmar Hamann vorbei.",
       "url": "https://www.faz.net/aktuell/sport/fussball/tabellenfuehrer-arsenal-bleibt-in-der-premier-league-souveraen-201816922.html",
-      "image_url": "https://media0.faz.net/image/w1200/d1797c461f0a/w3607h2029x0y97/202612/2f0801f6-5c3d-48b2-b1b7-d89987cb87e9/kai-havertz-mit-der-vorlage.webp",
+      "image_url": "https://media0.faz.net/image/w1100/d1797c461f0a/w3607h2029x0y97/202612/2f0801f6-5c3d-48b2-b1b7-d89987cb87e9/kai-havertz-mit-der-vorlage.webp",
       "image_title": "Kai Havertz mit der Vorlage zum Siegtreffer vorbei an Bernd Leno"
     },
     {
@@ -214,13 +221,6 @@
       "url": "https://www.faz.net/aktuell/sport/fussball/diogenes-vinicius-da-silva-torwart-stirbt-bei-bootsunglueck-in-brasilien-accg-201815986.html",
       "image_url": "https://media0.faz.net/image/w1100/1fe48161161b/w1842h1036x290y189/202612/b7a26843-1d78-4954-9429-67ec43e7b7d6/di-genes-vinicius-da-silva.webp",
       "image_title": "Diógenes Vinicius da Silva"
-    },
-    {
-      "title": "DFB-Spieler bei Juve: „Wow, du bist ja riesig“: Hut und Brille helfen Woltemade nicht",
-      "teaser": "Nach seinem Wechsel aus Stuttgart nach Newcastle läuft es nicht rund für Nick Woltemade. Das ist in Turin ganz anders. Nun kontert er seine Kritiker und berichtet über kuriose Begegnungen mit Fans.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/nick-woltemade-will-bei-juventus-turin-in-serie-a-in-italien-bleiben-accg-201815388.html",
-      "image_url": "https://media0.faz.net/image/w1100/f72dba8ecd73/w2901h1632x88y120/202612/aa535e24-fa36-491a-831c-a1678a018adb/ich-bin-gluecklich-in-turin.webp",
-      "image_title": "„Ich bin glücklich in Turin, sehr glücklich. Und ich möchte gerne bleiben“: Nick Woltemade"
     },
     {
       "title": "Ärger bei Darts-WM: „Stellt euch vor, Littler macht das“: Seitenhieb gegen Schindler",

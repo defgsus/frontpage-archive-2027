@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:05+00:00",
+  "timestamp": "2027-01-01T07:53:56+00:00",
   "url": "https://www.welt.de/politik/",
   "response": {
     "status": 200
@@ -25,6 +25,37 @@
     }
   ],
   "articles": [
+    {
+      "title": "Neunjährige vor Augen ihrer Eltern erschossen – Magyar droht Polizei bei Fehlern mit schweren Folgen",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b37568ef09c25706872dbd4/644873cf564e7988adc5d39bf7fd022c-master/ci23x11-w200/dpa-com-261231-936-184654-jpg",
+      "image_title": "Menschen halten eine Mahnwache vor dem Haus der Familie der getöteten Neunjährigen ab",
+      "topic": "Entsetzen in Ungarn"
+    },
+    {
+      "title": "Russlands Geländegewinne in der Ukraine brechen laut Analyse um mehr als 98 Prozent ein",
+      "teaser": "Russlands Vormarsch in der Ukraine kommt laut Analyse praktisch zum Erliegen. Seit September holt sich die ukrainische Armee sogar Gelände zurück.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3742f7a11b8fcd31850f50/29e6bb7a26a03bbf214755af41340fd4/ci23x11-w200/2025-12-01t210722z-1719206279-rc2x7ia9fup4-rtrmadp-3-ukraine-crisis-putin-towns-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Institute for the Study of War"
+    },
+    {
+      "title": "„Die Löwin ist verwundet, aber sie beißt zurück“ – Selenskyj ruft zu Widerstand gegen Russland auf",
+      "teaser": "In einer Neujahrsansprache spricht der ukrainische Präsident seinen Landsleuten Mut zu. Das von Russland überfallene Land werde sich wehren und den Krieg gegen das „russische Huhn“ gewinnen.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3731295a25007e0a373517/9df2d84ef8c683101bb5d1ee6980233a-master/ci23x11-w200/dpa-com-261224-935-1828370-jpg",
+      "image_title": "Wolodymyr Selenskyj bei einer Pressekonferenz in Berlin im November",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "„Kleine Entlastung für die Praxen“ – Kassenärzte wollen telefonische Krankschreibung erhalten",
+      "teaser": "Wenn Patienten von Krankheitssymptomen berichten, müssten Ärzte ihnen häufig glauben, sagt Andreas Gassen. Das geplante Aus der telefonischen Krankschreibung hätte kaum Auswirkungen auf Fehlzeiten.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b37124ea11b8fcd31850d65/c4d7db6929822542d6be04e1a0487a80/ci23x11-w200/dpa-com-261221-935-1822083-jpg",
+      "image_title": "Andreas Gassen",
+      "topic": "Schwarz-rote Reformpläne"
+    },
     {
       "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
       "teaser": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
@@ -98,40 +129,6 @@
       "topic": "Erbschaftssteuer-Reform"
     },
     {
-      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
-      "teaser": "Der katholische Bischof Michael Gerber warnt mit Blick auf die erste AfD-geführte Regierung: Ein „Wert wie der Schutz der Heimat“ dürfe nicht absolut werden. Er wirbt für einen stärkeren Dialog mit der Partei – zieht aber eine klare Grenze.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
-      "image_url": "https://images.welt.de/6b23cd852f70ce7336a317a8/00d0bc9eeee537dce2ef0b57fa4b9001-master/ci23x11-w200/2020bischofmichaelgerberfotojuliasteinbrecht-54-jpg",
-      "image_title": "Michael Gerber ist Bischof von Fulda",
-      "topic": "Katholische Kirche und AfD",
-      "author": "Sabine Menkens"
-    },
-    {
-      "title": "„Was früher als Hardcore wahrgenommen wurde, gilt heute als Blümchen-Sex“",
-      "teaser": "In der Sexualität stellt Therapeutin Heike Melzer eine „Verrohung“ fest – mit fatalen Folgen für das Beziehungsleben. Männer und Frauen treffe diese Entwicklung auf unterschiedliche Weise. Inzwischen behandele sie auffällig viele Sexualstraftäter.",
-      "url": "https://www.welt.de/politik/deutschland/plus695d261d8dd8bd1bb409883f/beziehung-und-sex-was-frueher-als-hardcore-wahrgenommen-wurde-gilt-heute-als-bluemchen-sex.html",
-      "image_url": "https://images.welt.de/695d261d8dd8bd1bb409883f/6aee21f7955263b5050891321572ef14/ci23x11-w200/dr-med-heike-melzer-gross-jpg",
-      "image_title": "Heike Melzer, Sexualtherapeutin",
-      "topic": "Sexuelle Verrohung",
-      "author": "Uma Sostmann"
-    },
-    {
-      "title": "„Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt",
-      "teaser": "Sachsen-Anhalts neuer Ministerpräsident bezeichnet die Finanzlage des Bundeslandes als desaströs – und fordert eine Kehrtwende. Seine Regierung muss sich erst beweisen.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b35ceb9a11b8fcd3184fd0a/aea03c2f734a71e7f60b108f8d993c1e/ci23x11-w200/dpa-com-261222-936-181634-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Erste Neujahrsansprache"
-    },
-    {
-      "title": "Fratzscher warnt vor Mehrwertsteuererhöhung – Steuerzahlerbund sieht 8000 Euro Schulden pro Sekunde",
-      "teaser": "Kanzler Merz schließt eine Erhöhung der Mehrwertsteuer nicht aus. DIW-Chef Fratzscher warnt vor diesem Schritt. Auch der Steuerzahlerpräsident sieht eine besorgniserregende Entwicklung bei der Finanzpolitik.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b3533aea11b8fcd3184f698/266884852d4c65647d6cc0ad735e5eb4/ci23x11-w200/dpa-com-261225-935-1829033-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Haushalt"
-    },
-    {
       "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
       "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
       "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
@@ -183,6 +180,30 @@
       "author": "Florian Sädler"
     },
     {
+      "title": "Selenskyjs Kritik an Trump – „Das Ganze kann für die Ukraine nach hinten losgehen“",
+      "url": "https://www.welt.de/politik/ausland/video6b37561b48556e27314580d2/ukraine-krieg-selenskyjs-kritik-an-trump-das-ganze-kann-fuer-die-ukraine-nach-hinten-losgehen.html",
+      "image_url": "https://images.welt.de/6b37561b48556e27314580d2/c7c62dd636c0e860f891104230274441/ci16x9-w200/dpa-com-261216-99-597166-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Ukraine-Krieg",
+      "author": "6 Min"
+    },
+    {
+      "title": "Selenskyjs Kritik an Trump – „Das Ganze kann für die Ukraine nach hinten losgehen“",
+      "url": "https://www.welt.de/politik/ausland/video6b375415a11b8fcd31851047/ukraine-krieg-selenskyjs-kritik-an-trump-das-ganze-kann-fuer-die-ukraine-nach-hinten-losgehen.html",
+      "image_url": "https://images.welt.de/6b375415a11b8fcd31851047/c7c62dd636c0e860f891104230274441/ci16x9-w200/dpa-com-261216-99-597166-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Ukraine-Krieg",
+      "author": "6 Min"
+    },
+    {
+      "title": "Spritpreise steigen zum Jahresstart um rund 15 Cent",
+      "url": "https://www.welt.de/politik/deutschland/video6b37458c5a25007e0a3735eb/tanken-wird-teurer-spritpreise-steigen-zum-jahresstart-um-rund-15-cent.html",
+      "image_url": "https://images.welt.de/6b37458c5a25007e0a3735eb/ea00fc9c076d3871b500bef40735ab66-master/ci16x9-w200/dpa-com-270101-935-1840874-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Tanken wird teurer",
+      "author": "28 Sek"
+    },
+    {
       "title": "„Das ist nicht mehr der Kanzler des Aufbruchs, das ist jetzt der Kanzler der kleinen Schritte“",
       "url": "https://www.welt.de/politik/deutschland/video6b3657d44c0bb151399da225/friedrich-merz-als-kanzler-der-kleinen-schritte-oliver-lembcke-analysiert-die-neujahrsansprache.html",
       "image_url": "https://images.welt.de/6b3657d44c0bb151399da225/53d41084b0208400a916b3fae8e4673c/ci16x9-w200/gyi-2311256786-jpg",
@@ -197,30 +218,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Silvester",
       "author": "4 Min"
-    },
-    {
-      "title": "„Davon ist in diesem CIA-Bericht überhaupt nicht die Rede“",
-      "url": "https://www.welt.de/politik/ausland/video6b364a195a25007e0a372a40/donald-trump-unter-druck-cia-bericht-zu-kuba-widerspricht-seiner-begruendung-fuer-us-angriffe.html",
-      "image_url": "https://images.welt.de/6b364a195a25007e0a372a40/ef6aa52e94f1715e6804012df268eb6b-master/ci16x9-w200/dpa-com-261230-99-695662-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "US-Angriff auf Kuba",
-      "author": "5 Min"
-    },
-    {
-      "title": "„Auf einen Hauptpunkt geht er nicht ein“",
-      "url": "https://www.welt.de/politik/deutschland/video6b3647d1ef53c0d3c695f395/friedrich-merz-und-seine-neujahrsansprache-nikolaus-doll-ueber-die-fehlenden-antworten-des-kanzlers.html",
-      "image_url": "https://images.welt.de/6b3647d1ef53c0d3c695f395/2257e5295058205b8b38d6c638128ea7-master/ci16x9-w200/gyi-2311256935-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Merz' Neujahrsansprache",
-      "author": "5 Min"
-    },
-    {
-      "title": "Berliner Feuerwehr erwartet „die heißeste Nacht des Jahres“",
-      "url": "https://www.welt.de/politik/deutschland/video6b363af9b4dce2e65c89e179/silvester-berliner-feuerwehr-erwartet-die-heisseste-nacht-des-jahres.html",
-      "image_url": "https://images.welt.de/6b363af9b4dce2e65c89e179/bf529a5e5b1207db725a6ce7ef4202e7-master/ci16x9-w200/dpa-com-20090101-260101-911-005737-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Silvester",
-      "author": "3 Min"
     },
     {
       "title": "„Das ist knallharter Haifisch-Imperialismus“",
@@ -240,12 +237,38 @@
       "topic": "Provinz Erzurum"
     },
     {
+      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
+      "teaser": "Der katholische Bischof Michael Gerber warnt mit Blick auf die erste AfD-geführte Regierung: Ein „Wert wie der Schutz der Heimat“ dürfe nicht absolut werden. Er wirbt für einen stärkeren Dialog mit der Partei – zieht aber eine klare Grenze.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
+      "image_url": "https://images.welt.de/6b23cd852f70ce7336a317a8/00d0bc9eeee537dce2ef0b57fa4b9001-master/ci23x11-w200/2020bischofmichaelgerberfotojuliasteinbrecht-54-jpg",
+      "image_title": "Michael Gerber ist Bischof von Fulda",
+      "topic": "Katholische Kirche und AfD",
+      "author": "Sabine Menkens"
+    },
+    {
       "title": "Mindestens eine Affäre – Anwältin soll für China US-Diplomaten umgarnt haben",
       "teaser": "Der Fall erinnert an die Affäre um Nvidia-Chef Jensen Huang: US-Regierungsvertreter werfen einer chinesischen Anwältin Verbindungen zum Geheimdienst vor. Peking weist die Vorwürfe zurück.",
       "url": "https://www.welt.de/politik/ausland/",
       "image_url": "https://images.welt.de/6b35d9d75a25007e0a37231f/78dc14284f66b29f182a915029378c8c-master/ci23x11-w200/dpa-com-261231-935-1839594-jpg",
       "image_title": "Ein Sicherheitsbeamter hält vor der Botschaft der Vereinigten Staaten in Peking Wache",
       "topic": "Medienberichte"
+    },
+    {
+      "title": "„Was früher als Hardcore wahrgenommen wurde, gilt heute als Blümchen-Sex“",
+      "teaser": "In der Sexualität stellt Therapeutin Heike Melzer eine „Verrohung“ fest – mit fatalen Folgen für das Beziehungsleben. Männer und Frauen treffe diese Entwicklung auf unterschiedliche Weise. Inzwischen behandele sie auffällig viele Sexualstraftäter.",
+      "url": "https://www.welt.de/politik/deutschland/plus695d261d8dd8bd1bb409883f/beziehung-und-sex-was-frueher-als-hardcore-wahrgenommen-wurde-gilt-heute-als-bluemchen-sex.html",
+      "image_url": "https://images.welt.de/695d261d8dd8bd1bb409883f/6aee21f7955263b5050891321572ef14/ci23x11-w200/dr-med-heike-melzer-gross-jpg",
+      "image_title": "Heike Melzer, Sexualtherapeutin",
+      "topic": "Sexuelle Verrohung",
+      "author": "Uma Sostmann"
+    },
+    {
+      "title": "„Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt",
+      "teaser": "Sachsen-Anhalts neuer Ministerpräsident bezeichnet die Finanzlage des Bundeslandes als desaströs – und fordert eine Kehrtwende. Seine Regierung muss sich erst beweisen.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b35ceb9a11b8fcd3184fd0a/aea03c2f734a71e7f60b108f8d993c1e/ci23x11-w200/dpa-com-261222-936-181634-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Erste Neujahrsansprache"
     },
     {
       "title": "„Die Tür für eine Rückkehr bleibt offen“ – Austritt der USA aus Unesco wird wirksam",
@@ -278,6 +301,14 @@
       "image_url": "https://images.welt.de/6b35922ea11b8fcd3184fbf7/4adc8815b117e7843ca0c2716ef5b729-master/ci23x11-w200/dpa-com-261228-935-1832550-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Silvester-Waffenruhe"
+    },
+    {
+      "title": "Fratzscher warnt vor Mehrwertsteuererhöhung – Steuerzahlerbund sieht 8000 Euro Schulden pro Sekunde",
+      "teaser": "Kanzler Merz schließt eine Erhöhung der Mehrwertsteuer nicht aus. DIW-Chef Fratzscher warnt vor diesem Schritt. Auch der Steuerzahlerpräsident sieht eine besorgniserregende Entwicklung bei der Finanzpolitik.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3533aea11b8fcd3184f698/266884852d4c65647d6cc0ad735e5eb4/ci23x11-w200/dpa-com-261225-935-1829033-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Haushalt"
     },
     {
       "title": "Putin sendet Neujahrsgrüße an den Papst, Trump, Schröder – und nur einen EU-Regierungschef",
@@ -390,39 +421,6 @@
       "topic": "Berlin"
     },
     {
-      "title": "„Wenn diese Reform scheitert, ist die Koalition erledigt“, warnt Ifo-Chef Fuest",
-      "teaser": "Für Ifo-Präsident Clemens Fuest ist ein Regierungsvorhaben „zum Symbol der Reformfähigkeit“ geworden – ihr Scheitern gefährdet die Koalition.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b349ef3a11b8fcd3184e6d7/2f6de9f798becd1979dab042bedea9e6/ci23x11-w200/dpa-com-20090101-251211-935-1012766-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "„Showdown“ Anfang 2027"
-    },
-    {
-      "title": "Das nächste „Venezuela“-Szenario? Das sind die entscheidenden Unterschiede zu Kuba",
-      "teaser": "Ein Jahr nach dem Angriff auf Venezuela lässt ein Durchbruch weiter auf sich warten. Beobachter spekulieren bereits, ob Havanna nun das gleiche Schicksal bevorsteht. Doch in Kuba warten besondere Fallstricke.",
-      "url": "https://www.welt.de/politik/ausland/plus6b3369d85d6457bfe96408ce/usa-droht-kuba-das-naechste-venezuela-szenario-die-entscheidenden-unterschiede.html",
-      "image_url": "https://images.welt.de/6b3369d85d6457bfe96408ce/435eb37242df7f9d893178901b36ba65/ci23x11-w200/dpa-com-261229-99-693181-jpg",
-      "image_title": "Kubas Machthaber Miguel Díaz-Canel (M.) mit der kubanischen und der venezolanische Flagge am Tag des US-Angriffs auf Venezuela im Januar",
-      "topic": "US-Angriff",
-      "author": "Tobias Käufer"
-    },
-    {
-      "title": "Fast zwei Drittel der Deutschen erwarten weiteren Aufstieg der AfD",
-      "teaser": "Die AfD führt in Umfragen vor der Union. Die Werte der Rechtsaußenpartei dürften auch im neuen Jahr wachsen, glaubt eine Mehrheit der Bevölkerung. Auch zu Ulrich Siegmunds Amtszeit gibt es ein klares Bild.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b347bf3a11b8fcd3184e54e/cb9e3aa72bdd087e6e846e9167814403/ci23x11-w200/gyi-2308960800-jpg",
-      "image_title": "AfD-Chefin Alice Weidel",
-      "topic": "Umfrage"
-    },
-    {
-      "title": "„Immer einen Schritt voraus bleiben“ – Nato rüstet sich gegen russische Atomwaffen im Weltraum",
-      "teaser": "Man werde auch im Weltraum tun, was nötig ist, sagt Nato-Generalsekretär Rutte zu möglichen russischen Plänen, Atomwaffen im Weltraum zu stationieren. Russland weist die Vorwürfe zurück.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b347514a11b8fcd3184e4d4/a8d7323166d13b0ece788529b0a6fce0/ci23x11-w200/2026-12-02t161758z-856702976-rc2szoakrvet-rtrmadp-3-nato-diplomacy-jpg",
-      "image_title": "NATO Secretary General Mark Rutte gestures as he speaks during a press conference on the day of a NATO foreign ministers' meeting at the Alliance headquarters in Brussels, Belgium December 2, 2026. REUTERS/Yves Herman",
-      "topic": "Mark Rutte"
-    },
-    {
       "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",
       "teaser": "Eine Woche linear fernsehen: Dafür muss man hart im Nehmen sein – zumal beim Programm von ARD und ZDF. Unsere Autoren wagen es. Und gelangen zu Erkenntnissen wie: Am Ende ist immer Israel schuld. Und man kann auch über Abgründe des Islam berichten, ohne diesen je zu erwähnen.",
       "url": "https://www.welt.de/politik/deutschland/plus256311628/ard-und-zdf-eine-woche-mit-den-oeffentlich-rechtlichen-der-selbstversuch.html",
@@ -439,6 +437,15 @@
       "image_title": "Die Verhandlungen liefen in Istanbul unter Vermittlung des türkischen Präsidenten Recep Tayyip Erdogan",
       "topic": "„Permanente Neutralität“",
       "author": "Gregor Schwung"
+    },
+    {
+      "title": "Das nächste „Venezuela“-Szenario? Das sind die entscheidenden Unterschiede zu Kuba",
+      "teaser": "Ein Jahr nach dem Angriff auf Venezuela lässt ein Durchbruch weiter auf sich warten. Beobachter spekulieren bereits, ob Havanna nun das gleiche Schicksal bevorsteht. Doch in Kuba warten besondere Fallstricke.",
+      "url": "https://www.welt.de/politik/ausland/plus6b3369d85d6457bfe96408ce/usa-droht-kuba-das-naechste-venezuela-szenario-die-entscheidenden-unterschiede.html",
+      "image_url": "https://images.welt.de/6b3369d85d6457bfe96408ce/435eb37242df7f9d893178901b36ba65/ci23x11-w200/dpa-com-261229-99-693181-jpg",
+      "image_title": "Kubas Machthaber Miguel Díaz-Canel (M.) mit der kubanischen und der venezolanische Flagge am Tag des US-Angriffs auf Venezuela im Januar",
+      "topic": "US-Angriff",
+      "author": "Tobias Käufer"
     },
     {
       "title": "Hier ist Mohammed der beliebteste Vorname – und hier Felix",
@@ -468,29 +475,20 @@
       "author": "Harald Martenstein"
     },
     {
+      "title": "„Wenn diese Reform scheitert, ist die Koalition erledigt“, warnt Ifo-Chef Fuest",
+      "teaser": "Für Ifo-Präsident Clemens Fuest ist ein Regierungsvorhaben „zum Symbol der Reformfähigkeit“ geworden – ihr Scheitern gefährdet die Koalition.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b349ef3a11b8fcd3184e6d7/2f6de9f798becd1979dab042bedea9e6/ci23x11-w200/dpa-com-20090101-251211-935-1012766-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "„Showdown“ Anfang 2027"
+    },
+    {
       "title": "Kretschmer will wieder Öl und Gas aus Russland beziehen – und stellt Sanktionen infrage",
       "teaser": "CDU-Vize Michael Kretschmer hält den Ukraine-Krieg militärisch für nicht gewinnbar und fordert Verhandlungen mit Moskau. Deutschland dürfe sich in seiner Russlandpolitik nicht allein von moralischen Erwägungen leiten lassen, mahnt er.",
       "url": "https://www.welt.de/politik/deutschland/",
       "image_url": "https://images.welt.de/6b3224e85a25007e0a36e00e/c21e7a920286d6026e9295e3df3c2f4e-master/ci23x11-w200/dpa-com-261221-936-180995-jpg",
       "image_title": "Michael Kretschmer (CDU), Ministerpräsident von Sachsen, spricht sich gegen moralische Erwägungen in der Russlandpolitik aus",
       "topic": "CDU-Ministerpräsident"
-    },
-    {
-      "title": "CDU in NRW nur noch fünf Punkte vor AfD – Wüst-Koalition erreicht hauchdünne Mehrheit",
-      "teaser": "In Nordrhein-Westfalen bleibt die CDU laut einer Forsa-Umfrage stärkste Kraft, doch die AfD rückt näher. Die schwarz-grüne Regierung von Ministerpräsident Hendrik Wüst hat darin nur noch eine knappe Mehrheit.",
-      "url": "https://www.welt.de/politik/",
-      "image_url": "https://images.welt.de/6b33e9f42e7f6136c9ba8414/aa6b561161351e17bd3e31265106a0b8-master/ci23x11-w200/627003136-jpg",
-      "image_title": "NRW-Ministerpräsident Hendrik Wüst",
-      "topic": "Forsa-Umfrage"
-    },
-    {
-      "title": "„Abschreckung durch Absorption“? Wie die Nato um Antworten auf die russischen Angriffe ringt",
-      "teaser": "Nach dem Abschuss eines russischen Marschflugkörpers warnt Helsinki vor einer Eskalation. An der Nato-Ostflanke nehmen die Auswirkungen des Ukraine-Kriegs immer bedrohlichere Ausmaße an. Doch bei der Frage der Gegenwehr sind die Verbündeten uneins.",
-      "url": "https://www.welt.de/politik/ausland/plus6b254c814a81c74d09009d85/nato-abschreckung-durch-absorption-wie-die-ostflanke-auf-russlands-angriffe-reagiert.html",
-      "image_url": "https://images.welt.de/6b254c814a81c74d09009d85/5fe2d432d724bbdd5f0b4620f0e78a11-master/ci23x11-w200/641273761-jpg",
-      "image_title": "Soldaten des finnischen Heeres bewachen eine Straßensperre in Havukkamäki, wo ein russischer Marschflugkörper abgeschossen wurde",
-      "topic": "Ostflanke",
-      "author": "Carolina Drüten"
     }
   ]
 }

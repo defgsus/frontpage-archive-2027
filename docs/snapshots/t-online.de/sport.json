@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:00+00:00",
+  "timestamp": "2027-01-01T07:53:56+00:00",
   "url": "https://www.t-online.de/sport/",
   "response": {
     "status": 200
@@ -170,9 +170,21 @@
   ],
   "articles": [
     {
-      "title": "Witwe von totem Fußballer schildert dramatischen Unfall",
+      "title": "Real-Star fällt monatelang aus – platzt ein Klubwechsel?",
+      "url": "https://www.t-online.de/sport/fussball/international/id_101598776/endrick-real-star-faellt-monatelang-aus-platzt-sein-wechsel-.html",
+      "image_url": "https://images.t-online.de/2026/12/1sHXIQxV2mW3/574x185:1234x694/fit-in/1234x0/endrick-er-bekommt-bei-real-madrid-aktuell-nicht-viel-spielzeit.jpg",
+      "image_title": "Endrick: Er bekommt bei Real Madrid aktuell nicht viel Spielzeit."
+    },
+    {
+      "title": "Für 12,5 Milliarden US-Dollar: Top-Sportklub vor Verkauf",
+      "url": "https://www.t-online.de/sport/mehr-sport/basketball/id_101599046/los-angeles-lakers-nba-team-vor-verkauf-fuer-12-5-milliarden-us-dollar.html",
+      "image_url": "https://images.t-online.de/2027/01/6wZhm44t1tBl/79x126:2761x1841/fit-in/1920x0/lakers-star-luka-doncic-li-der-slowene-ist-vorzeigespieler-des-klubs.jpg",
+      "image_title": "Lakers-Star Luka Dončić (li.): Der Slowene ist Vorzeigespieler des Klubs."
+    },
+    {
+      "title": "\"Wir drifteten immer weiter voneinander weg\"",
       "url": "https://www.t-online.de/sport/fussball/international/id_101598740/santos-torwart-stirbt-bei-bootsunglueck-witwe-erhebt-vorwuerfe-gegen-kapitaen.html",
-      "image_url": "https://images.t-online.de/2026/12/Ov3uVC1DoHPW/543x178:1698x955/fit-in/1698x0/diogenes-vinicius-da-silva-er-spielte-beim-fc-santos-mit-superstar-neymar-zusammen.jpg",
+      "image_url": "https://images.t-online.de/2026/12/Ov3uVC1DoHPW/722x162:1519x1013/fit-in/1519x0/diogenes-vinicius-da-silva-er-spielte-beim-fc-santos-mit-superstar-neymar-zusammen.jpg",
       "image_title": "Diógenes Vinicius da Silva: Er spielte beim FC Santos mit Superstar Neymar zusammen."
     },
     {
@@ -192,12 +204,6 @@
       "url": "https://www.t-online.de/sport/fussball/international/id_101598764/jj-gabriel-supertalent-wechselt-von-manchester-united-zu-real-madrid.html",
       "image_url": "https://images.t-online.de/2026/12/2lUHjmrDCUHj/1228x83:3936x2624/fit-in/1920x0/jj-gabriel-er-war-international-sehr-begehrt.jpg",
       "image_title": "JJ Gabriel: Er war international sehr begehrt."
-    },
-    {
-      "title": "Bundesliga-Profi wird Vater",
-      "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101598728/christoph-baumgartner-leipzig-profi-wird-vater.html",
-      "image_url": "https://images.t-online.de/2026/12/DQcRln028vmC/648x0:4068x2712/fit-in/1920x0/christoph-baumgartner-er-verpasste-die-weltmeisterschaft-im-sommer-verletzt.jpg",
-      "image_title": "Christoph Baumgartner: Er verpasste die Weltmeisterschaft im Sommer verletzt."
     },
     {
       "title": "Toni Kroos steigt bei eigener Fußballliga aus",
@@ -222,12 +228,6 @@
       "url": "https://www.t-online.de/sport/fussball/id_101598320/gianluigi-buffon-torwart-legende-drueckt-wieder-die-schulbank.html",
       "image_url": "https://images.t-online.de/2026/04/swO4Va7wGFGM/654x138:2985x1990/fit-in/1920x0/gianluigi-buffon-italiens-torwartdenkmal-war-zuletzt-delegationsleiter-der-nationalmannschaft-seines-landes.jpg",
       "image_title": "Gianluigi Buffon: Italiens Torwartdenkmal war zuletzt Delegationsleiter der Nationalmannschaft seines Landes."
-    },
-    {
-      "title": "Bayerns Liebling, der nie auf dem Platz steht",
-      "url": "https://www.t-online.de/sport/fussball/id_101583082/rodyse-munienge-so-wichtig-ist-kompanys-schattenmann-beim-fc-bayern.html",
-      "image_url": "https://images.t-online.de/2026/12/NcRrQvRFnM8-/0x0:3300x2200/fit-in/1920x0/trainer-vincent-kompany-bayern-muenchen-kommt-nach-der-halbzeit-in-den-innenraum-zurueck-li-rodyse-munienge-fussball-1-bundesliga-saison-2026-2027-6-spieltag-spieltag06-fc-bayern-muenchen-rb-leipzig-am-17-102026-a-l-l-i-a-n-z-a-r-e-n-a-coach-vincent-kompany-of-bayern-munich-returns-to-the-field-after-halftime-photo-by-rodyse-munienge-soccer-bundesliga-2026-2027-season-matchday-6-matchday-06-fc-bayern-munich-vs-rb-leipzig-on-october-17-2026-allianz-arena.jpg",
-      "image_title": "imago images 1084664970"
     },
     {
       "title": "Mehr Fußball bei t-online",

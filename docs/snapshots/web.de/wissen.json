@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:09+00:00",
+  "timestamp": "2027-01-01T07:54:03+00:00",
   "url": "https://web.de/magazine/wissen/",
   "response": {
     "status": 200
@@ -50,10 +50,16 @@
       "image_url": "https://i0.web.de/image/800/43063800,pd=1,f=responsive169-w450/person-schatten-zeitung.jpg"
     },
     {
-      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
-      "topic": "Verborgen in einer Höhle",
-      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w450/blick-see.jpg"
+      "title": "Raunächte: Zwischen Trend und Tradition",
+      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
+      "topic": "Video Geheimnisvolle Zeit",
+      "image_url": "https://i0.web.de/image/370/43100370,pd=2,f=responsive169-w450/vorproduktion-raunaechte-trend-tradition.jpg"
+    },
+    {
+      "title": "Warum der 1. Januar Neujahr ist",
+      "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
+      "topic": "Video Ein Papst spielt eine Rolle",
+      "image_url": "https://i0.web.de/image/678/43096678,pd=3,f=responsive169-w450/1-januar-neujahr.jpg"
     },
     {
       "title": "Warum böllern wir an Silvester?",
@@ -78,12 +84,6 @@
       "url": "https://web.de/magazine/wissen/geschichte/raunaechte-alten-braeuchen-43078836",
       "topic": "Brauchtum",
       "image_url": "https://i0.web.de/image/460/43079460,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Warum der 1. Januar Neujahr ist",
-      "url": "https://web.de/magazine/wissen/videos/geschichte/1-januar-neujahr-43096676",
-      "topic": "Video Ein Papst spielt eine Rolle",
-      "image_url": "https://i0.web.de/image/678/43096678,pd=2,f=responsive169-w450/1-januar-neujahr.jpg"
     },
     {
       "title": "NASA-Astronaut filmt Polarlicht von der ISS",
@@ -116,6 +116,12 @@
       "image_url": "https://i0.web.de/image/820/43086820,pd=1,f=responsive169-w450/iss-astronauten-ausseneinsatz-weihnachten.jpg"
     },
     {
+      "title": "Größter unterirdischer Thermalsee der Welt liegt mitten in Europa",
+      "url": "https://web.de/magazine/wissen/natur-umwelt/groesster-unterirdischer-thermalsee-welt-europa-entdeckt-43096318",
+      "topic": "Verborgen in einer Höhle",
+      "image_url": "https://i0.web.de/image/326/43096326,pd=4,f=responsive169-w450/blick-see.jpg"
+    },
+    {
       "title": "Böllern sorgt für Feinstaub-Rekorde",
       "url": "https://web.de/magazine/wissen/videos/natur-umwelt/boellern-sorgt-feinstaub-rekorde-43098644",
       "topic": "Video Dicke Luft zu Neujahr",
@@ -140,10 +146,10 @@
       "image_url": "https://i0.web.de/image/342/43077342,pd=1,f=responsive169-w450/weihnachtsbeleuchtung-linden-eingeschaltet.jpg"
     },
     {
-      "title": "Naturschauspiel der Extraklasse: Die schönsten Polarlichtaufnahmen des Jahres",
-      "url": "https://web.de/magazine/wissen/natur-umwelt/spektakulaere-natur-schoensten-polarlichtaufnahmen-2026-43032180",
-      "topic": "Galerie Fotowettbewerb",
-      "image_url": "https://i0.web.de/image/154/43032154,pd=4,f=responsive169-w450/northern-lights-photographer-of-the-year-nordlicht.jpg"
+      "title": "Schicksalsjahr für Orang-Utans: Wenn der Wald zur Falle wird",
+      "url": "https://web.de/magazine/wissen/tiere/schicksalsjahr-orang-utans-wald-falle-43104008",
+      "topic": "Tiere",
+      "image_url": "https://i0.web.de/image/010/43104010,pd=1,f=responsive169-w450/orang-utan-weibchen-novita.jpg"
     },
     {
       "title": "Seltenes Zwergflusspferd-Baby kommt in Virginia zur Welt",
@@ -168,12 +174,6 @@
       "url": "https://web.de/magazine/wissen/tiere/kegelrobben-baby-internetstar-43071408",
       "topic": "\"Herr Töpfer\"",
       "image_url": "https://i0.web.de/image/410/43071410,pd=2,f=responsive169-w450/kegelrobben.jpg"
-    },
-    {
-      "title": "Warum Eisbären auf Island grundsätzlich getötet werden",
-      "url": "https://web.de/magazine/wissen/tiere/eisbaeren-island-grundsaetzlich-getoetet-43072948",
-      "topic": "Aktueller Fall",
-      "image_url": "https://i0.web.de/image/734/43074734,pd=4,f=responsive169-w450.jpg"
     },
     {
       "title": "Mers-Fälle in China: So ordnet Christian Drosten die Lage ein",
@@ -260,10 +260,10 @@
       "image_url": "https://i0.web.de/image/208/43099208,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Raunächte: Zwischen Trend und Tradition",
-      "url": "https://web.de/magazine/wissen/videos/psychologie/raunaechte-trend-tradition-43100368",
-      "topic": "Video Geheimnisvolle Zeit",
-      "image_url": "https://i0.web.de/image/370/43100370,pd=1,f=responsive169-w450/vorproduktion-raunaechte-trend-tradition.jpg"
+      "title": "Weltbevölkerung wächst auf 8,34 Milliarden Menschen",
+      "url": "https://web.de/magazine/wissen/psychologie/weltbevoelkerung-waechst-834-milliarden-menschen-43099444",
+      "topic": "Wo die meisten leben",
+      "image_url": "https://i0.web.de/image/624/43099624,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

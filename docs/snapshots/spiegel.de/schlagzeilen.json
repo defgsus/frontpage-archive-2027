@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:01+00:00",
+  "timestamp": "2027-01-01T07:53:56+00:00",
   "url": "https://www.spiegel.de/schlagzeilen/",
   "response": {
     "status": 200
@@ -37,6 +37,43 @@
     }
   ],
   "articles": [
+    {
+      "title": "Neujahrsansprache des ukrainischen Präsidenten Selenskyj verspricht Erfolge und EU-Mitgliedschaft für die Ukraine",
+      "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3"
+    },
+    {
+      "title": "Steuern, Energie, Krankenkasse Was 2027 teurer wird – und was günstiger Von Hermann-Josef Tenhagen 06.43 Uhr • Wirtschaft • 6 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/wirtschaft/service/steuern-energie-krankenkasse-was-2027-teurer-wird-und-was-guenstiger-a-4e804adf-fa29-4e64-8d5b-f227539fd88c",
+      "image_title": "Hermann-Josef Tenhagen"
+    },
+    {
+      "title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«? Von Elisa von Hof",
+      "url": "https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd"
+    },
+    {
+      "title": "Frage ans SPIEGEL-Küchenkabinett Was koche ich schnell aus den Zutaten, die ich schon im Haus habe? Von Mohamed Amjahid, Stefanie Hiekmann und Johann Lafer",
+      "url": "https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0"
+    },
+    {
+      "title": "GENUSS Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten",
+      "url": "https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278"
+    },
+    {
+      "title": "Mögliche Eskalation im Nahen Osten Trump schimpft über Teheran und vertagt den nächsten Schlag",
+      "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770"
+    },
+    {
+      "title": "Brandkatastrophe in Skiort Angehörige und Überlebende gedenken in Silvesternacht der Opfer von Crans-Montana",
+      "url": "https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b"
+    },
+    {
+      "title": "Erste Bilanz der Silvesternacht Zwei Tote bei Böllerunfällen, Hunderte Festnahmen in Berlin",
+      "url": "https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10"
+    },
+    {
+      "title": "Silvester 2027 Trotz Böllerverbot knallt es in den Niederlanden – ein Mann stirbt",
+      "url": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33"
+    },
     {
       "title": "Kriege, Krisen, Wahlen Sieben Fragen, die 2027 über unsere Welt entscheiden",
       "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1"
@@ -302,12 +339,12 @@
       "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e"
     },
     {
-      "title": "Brandkatastrophe Crans-Montana »Ich sehe wieder ein wenig Licht« Von Birgit Großekathöfer",
-      "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6"
-    },
-    {
       "title": "Ein Jahr nach der Katastrophe von Crans-Montana Arthur schrieb »Ich habe dich lieb«. Dann ging er nicht mehr ans Telefon Von Zoé Kammermann",
       "url": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486"
+    },
+    {
+      "title": "Brandkatastrophe Crans-Montana »Ich sehe wieder ein wenig Licht« Von Birgit Großekathöfer",
+      "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6"
     },
     {
       "title": "Neuer Jahresbericht Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
@@ -346,12 +383,12 @@
       "url": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261"
     },
     {
-      "title": "Im Nordlibanon Israel greift mutmaßliche Hisbollah-Schmuggler einen Tag vor Ende der Blauhelmmission Unifil an",
-      "url": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070"
-    },
-    {
       "title": "Massive Stromausfälle In Rio schwitzen sie bei 40 Grad an Silvester",
       "url": "https://www.spiegel.de/ausland/rio-de-janeiro-massive-stromausfaelle-nach-temperaturen-bis-zu-40-grad-a-1a7add94-98b3-44ce-b575-b4eb40e40eeb"
+    },
+    {
+      "title": "Im Nordlibanon Israel greift mutmaßliche Hisbollah-Schmuggler einen Tag vor Ende der Blauhelmmission Unifil an",
+      "url": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070"
     },
     {
       "title": "Wegen Brandgefahr Stadt Leverkusen erlässt Feuerwerksverbot rund um eingestürztes Haus",
@@ -974,67 +1011,6 @@
     {
       "title": "Eskalation in der Karibik Menschen in Kuba fragen sich, warum ihre Regierung nach dem Angriff der Amerikaner so lange schwieg Von Jens Glüsing",
       "url": "https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1"
-    },
-    {
-      "title": "Krieg in der Ukraine Russland plant laut Selenskyj weitere Großangriffe – Ischinger hält Lage für »gefährlicher denn je«",
-      "url": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793"
-    },
-    {
-      "title": "Trotz hoher Zinsen Wohnungen und Häuser sind überwiegend günstiger",
-      "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a"
-    },
-    {
-      "title": "Jenseits von Sophia und Noah Beliebteste Vornamen in Deutschland – das sind die Newcomer unter den Top Ten",
-      "url": "https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten-a-c11a7185-e084-4426-96c6-1c5f917ef4a0"
-    },
-    {
-      "title": "Reform des Gesundheitswesens Ärztechef warnt vor Terminknappheiten",
-      "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a"
-    },
-    {
-      "title": "Spritpreisdeckel, digitaler Führerschein, Abgasnorm Euro 7 Kommt zu Neujahr der nächste Tankschock? Das ändert sich 2027 für Autofahrer Von Jürgen Pander",
-      "url": "https://www.spiegel.de/mobilitaet/auto/spritpreise-fuehrerschein-euro-7-das-aendert-sich-2027-fuer-autofahrer-a-a136a6c1-1788-4f47-b055-b83f179bb707"
-    },
-    {
-      "title": "Wolftötung im Schwarzwald Jagd auf »Grindi« Von Kristin Haug",
-      "url": "https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten-a-ab07a6e1-c5f5-4c43-a03e-ab31e9ef69ce"
-    },
-    {
-      "title": "Internationales Börsenranking Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
-      "url": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5"
-    },
-    {
-      "title": "Rettungsarbeiten in Nordrhein-Westfalen Hauseinsturz in Leverkusen – in den Trümmern sollen sich noch sechs Vermisste befinden",
-      "url": "https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185"
-    },
-    {
-      "title": "US-Angriff auf Kuba Donald Trump geht es um sein Vermächtnis. Der Kongress könnte es ihm vermasseln Von Britta Kollenbroich",
-      "url": "https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54"
-    },
-    {
-      "title": "Diese Joachim-Fest-Biografie erzählt meisterhaft vom Wesen des Konservatismus. Ist es das Sachbuch des Jahres? Von Tobias Rapp",
-      "url": "https://www.spiegel.de/kultur/joachim-fest-biografie-von-franz-walter-ist-dies-das-sachbuch-des-jahres-a-50dbaa76-0068-42d0-bbb8-aff36a7c8d5f"
-    },
-    {
-      "title": "Die Lage am Morgen Die amerikanische Bomben-und-reden-Taktik Von Jonas Leppin 29. Dezember, 05.47 Uhr • Politik • 7 Min Zur Merkliste hinzufügen",
-      "url": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474",
-      "image_title": "Jonas Leppin"
-    },
-    {
-      "title": "FITNESS Ein Muskelfaserriss kommt schnell, er geht langsam – was Sie jetzt tun können Von Victoria Kunzmann",
-      "url": "https://www.spiegel.de/fitness/sportverletzungen-was-gegen-einen-muskelfaserriss-hilft-wie-man-vorbeugt-a-358229cd-b3db-43c3-a05c-9173546eaed1"
-    },
-    {
-      "title": "Eingestürztes Haus Katze aus Trümmern in Leverkusen gerettet",
-      "url": "https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555"
-    },
-    {
-      "title": "Vorstoß von Dirk Wiese SPD-Politiker will geheime Kanzlerwahl abschaffen",
-      "url": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816"
-    },
-    {
-      "title": "Stürme, Fluten, Hitzewellen Klimakatastrophen sollen 2026 mindestens 136 Milliarden Dollar gekostet haben",
-      "url": "https://www.spiegel.de/wissenschaft/klimakatastrophen-sollen-2026-mindestens-136-milliarden-dollar-gekostet-haben-a-4a64d158-2143-47ab-9c00-fb0304d309e9"
     }
   ]
 }

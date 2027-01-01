@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:13+00:00",
+  "timestamp": "2027-01-01T07:54:05+00:00",
   "url": "https://www.spiegel.de/thema/leben/",
   "response": {
     "status": 200
@@ -37,6 +37,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "Frage ans SPIEGEL-Küchenkabinett Was koche ich schnell aus den Zutaten, die ich schon im Haus habe?",
+      "teaser": "Am Neujahrstag ohne großen Aufwand etwas Leckeres zubereiten: Wie wär’s mit einer der Empfehlungen unseres Küchenkabinetts? Wir versprechen: Sie haben dafür bereits alles Notwendige eingekauft. Von Mohamed Amjahid, Stefanie Hiekmann und Johann Lafer",
+      "url": "https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0",
+      "image_title": "Was koche ich schnell aus den Zutaten, die ich schon im Haus habe? - DER SPIEGEL; Fotos: Maximilian Probst / DER SPIEGEL, Cavan Images / Getty Images",
+      "author": "Mohamed Amjahid, Stefanie Hiekmann und Johann Lafer"
+    },
+    {
+      "title": "GENUSS Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten",
+      "teaser": "Sie möchten im neuen Jahr kulinarisch die Welt erkunden und sich neue Rezepte erkochen? Dann haben wir die passende Lektüre für Sie: auf nach Taiwan, nach Südafrika und Brasilien!",
+      "url": "https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278",
+      "image_title": "Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten - Pepino De Mar Studio / Stocksy"
+    },
     {
       "title": "Lebenszufriedenheit Sind Sie glücklicher als andere Deutsche?",
       "teaser": "Forscher haben die Lebenszufriedenheit der Deutschen vermessen. Finden Sie hier heraus, wie Sie selbst dabei abschneiden und was Sie von glücklichen Menschen lernen können. Von Theresa Eingartner und Tom Kern",
@@ -150,19 +163,6 @@
       "teaser": "Ausbrechen und alles hinter sich lassen: Davon träumen viele. Philosoph Frieder Bögner zweifelt, ob das wirklich der richtige Weg ist – und zeigt, was stattdessen hilft. Ein Interview von Sandra Schulz",
       "url": "https://www.spiegel.de/psychologie/alltag-vielleicht-ist-das-hamsterrad-gar-nichts-schlechtes-a-fcdcf0be-a7c0-4562-8b8f-894c74ff8208",
       "image_title": "»Vielleicht ist das Hamsterrad gar nichts Schlechtes« - Illustration: Max Baitinger / DER SPIEGEL"
-    },
-    {
-      "title": "Übrig gebliebene Süßigkeiten So machen Sie das Beste aus den Resten",
-      "teaser": "Zehn Schokoweihnachtsmänner und diverse trockene Plätzchen übrig? Konditorin Theresa Knipschild verrät, wie Sie den Teilchen auf dem Adventsteller ein zweites Leben einhauchen. Von Maren Keller",
-      "url": "https://www.spiegel.de/effilee/weihnachten-was-sie-aus-uebrig-gebliebenen-suessigkeiten-machen-koennen-a-262982df-4bbe-4c10-b2f7-b3bfbbe3f929",
-      "image_title": "So machen Sie das Beste aus den Resten - Connect Images / Getty Images",
-      "author": "Maren Keller"
-    },
-    {
-      "title": "Umgang mit der Dauerkrise Die Welt ist schlecht. Na und?",
-      "teaser": "Falls Sie sich fragen, wie man angesichts der Lage zuversichtlich bleiben kann: Ich habe dafür eine Formel erfunden – Scheiße plus X. Es lohnt sich, nach dem X zu suchen. Ein Gastbeitrag von Ronja von Wurmb-Seibel",
-      "url": "https://www.spiegel.de/psychologie/zuversicht-in-krisenzeiten-die-welt-ist-schlecht-na-und-a-c3e102c0-550d-45a1-ad1b-72ab6683f62f",
-      "image_title": "Die Welt ist schlecht. Na und? - Theresa Bear / Stocksy"
     }
   ]
 }

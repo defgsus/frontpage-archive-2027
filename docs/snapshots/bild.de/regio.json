@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:11+00:00",
+  "timestamp": "2027-01-01T07:54:06+00:00",
   "url": "https://www.bild.de/regional/startseite/regional/regio-15799990.bild.html",
   "response": {
     "status": 200
@@ -50,42 +50,42 @@
   ],
   "articles": [
     {
+      "title": "BILD-Report aus ganz Deutschland: Böller, Barrikaden, zwei Tote! So lief die Silvesternacht",
+      "url": "https://www.bild.de/regional/berlin/silvester-2027-boeller-attacken-auf-polizei-barrikaden-brennen-6b36c5dba11b8fcd31850a82",
+      "image_url": "https://images.bild.de/6b36c5dba11b8fcd31850a83/213dad7eb3c8d2796cddc66d08459d9d,176a8e91?w=656",
+      "image_title": "Silvester 2027: Böller-Attacken auf Polizei, Barrikaden brennen"
+    },
+    {
       "title": "Jahreswechsel in Miami: Cathy Hummels ist Silvester entspannt am Strand",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/cathy-hummels-so-feiert-sie-silvester-mit-sohn-ludwig-in-miami-6b369b5f5a25007e0a372eff",
-      "image_url": "https://images.bild.de/6b369b5f5a25007e0a372f00/ca73321eb8501678e727232f7b68112f,aff07b8c?w=656",
+      "image_url": "https://images.bild.de/6b369b5f5a25007e0a372f00/ca73321eb8501678e727232f7b68112f,aff07b8c?w=320",
       "image_title": "Cathy Hummels: So feiert sie Silvester mit Sohn Ludwig in Miami"
     },
     {
+      "title": "Tragödie auf A44: Mann will nach Porsche-Crash helfen und wird überfahren",
+      "url": "https://www.bild.de/regional/nordrhein-westfalen/unfall-auf-a44-mann-will-nach-porsche-crash-helfen-und-wird-ueberfahren-6b3741215a25007e0a37357b",
+      "image_url": "https://images.bild.de/6b3741215a25007e0a37357c/efdb4b36b7309fa1cc33c52662c2cd25,ba3c9635?w=320",
+      "image_title": "Unfall auf A44: Mann will nach Porsche-Crash helfen und wird überfahren"
+    },
+    {
+      "title": "Liebes-Chaos und Traumhochzeit: Die geheimen Pläne für GZSZ 2027",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-2027-bild-verraet-exklusiv-die-plaene-zum-jubilaeum-6b36841aa11b8fcd31850770",
+      "image_url": "https://images.bild.de/6b36841aa11b8fcd31850771/8951580f725b749486bc978b09e49157,1100cb61?w=656",
+      "image_title": "GZSZ 2027: BILD verrät exklusiv die Pläne zum Jubiläum"
+    },
+    {
       "title": "Sie ist die Nachfolgerin von Kiwi: Silvester-Premiere für ZDF-Moderatorin",
+      "teaser": "Nach der ZDF-Silvester-Premiere wartet auf Lena Kesting woieder die Vierschanzentournee.",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/lena-kesting-vom-skispringen-zur-silvestershow-am-brandenburger-tor-6b27c4288046f03a1d38e7fc",
-      "image_url": "https://images.bild.de/6b27c4288046f03a1d38e7fd/3d498ffbb65fa855865c4b94b80f1ff5,1350b00f?w=320",
+      "image_url": "https://images.bild.de/6b27c4288046f03a1d38e7fc/538b2c73ef0af0b8def9fc940928023f,89741c97?w=320",
       "image_title": "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor"
     },
     {
-      "title": "Nachbarn alarmieren Polizei: Einbrecher dringen in Haus von Horst Lichter ein",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/horst-lichter-einbrecher-dringen-in-sein-haus-ein-6b3696a6a11b8fcd31850877",
-      "image_url": "https://images.bild.de/6b3696a6a11b8fcd31850878/7fd559e1c67596cc34f29353b43f0692,56016a34?w=320",
-      "image_title": "Horst Lichter: Einbrecher dringen in sein Haus ein"
-    },
-    {
-      "title": "Erpresser verwüstet Restaurant mit Beil: Schutzgeld-Schlägerei mitten in Berlin",
+      "title": "Erpresser verwüstet Restaurant mit Beil: Schutzgeld-Schlägerei auf Berliner Sonnenallee",
+      "teaser": "Die Polizei nahm den mutmaßlichen Erpresser fest und fand ein Schnellfeuergewehr.",
       "url": "https://www.bild.de/regional/berlin/schutzgeld-schlaegerei-in-berlin-erpresser-verwuestete-imbiss-mit-beil-6b368671a11b8fcd31850799",
-      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/5d505688e3c7629d0c8a5035b08f8dbc,af9363aa?w=656",
+      "image_url": "https://images.bild.de/6b368671a11b8fcd31850799/ed3f90a18728a9eeb8eefdf34c247d67-landscape,80b92826?w=320",
       "image_title": "Schutzgeld-Schlägerei in Berlin: Erpresser verwüstete Imbiss mit Beil"
-    },
-    {
-      "title": "Transfer im Winter?: Hertha-Profi verhandelt mit Zweitligist",
-      "teaser": "Ein Hertha-Profi soll im Winter innerhalb der 2. Liga wechseln",
-      "url": "https://www.bild.de/sport/fussball/hertha-droht-talentverlust-profi-will-wechseln-6b3671ccda48cc54ae65bbbd",
-      "image_url": "https://images.bild.de/6b3671ccda48cc54ae65bbbd/5076bb166c3989d08aa6db95de03b310-landscape,ab90cfec?w=320",
-      "image_title": "Hertha droht Talentverlust - Profi will wechseln"
-    },
-    {
-      "title": "Sicherheitsbehörden warnen: Falsche Notrufe sollen Retter in Silvester-Falle locken",
-      "teaser": "Sicherheitsbehörden warnen vor Angriffen in der Silvesternacht. Neueste Masche: fingierte Notrufe!",
-      "url": "https://www.bild.de/politik/inland/hinterhalt-falle-locken-chaoten-retter-mit-fake-notrufen-in-den-boeller-hagel-6b3628045a25007e0a3727ae",
-      "image_url": "https://images.bild.de/6b3628045a25007e0a3727ae/55ab2ce7ca3de6a068dfa5e41ea9590d-landscape,6ded3e3e?w=320",
-      "image_title": "Hinterhalt-Falle!: Locken Chaoten Retter mit Fake-Notrufen in den Böller-Hagel?"
     },
     {
       "title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an",
@@ -168,9 +168,16 @@
       "image_title": "Autohaus-Kette mit 9 Standorten meldet Insolvenz an"
     },
     {
+      "title": "Transfer im Winter?: Hertha-Profi verhandelt mit Zweitligist",
+      "url": "https://www.bild.de/sport/fussball/hertha-droht-talentverlust-profi-will-wechseln-6b3671ccda48cc54ae65bbbd",
+      "image_url": "https://images.bild.de/6b3671ccda48cc54ae65bbbd/5076bb166c3989d08aa6db95de03b310-square,ab90cfec?w=656",
+      "image_title": "Hertha droht Talentverlust - Profi will wechseln"
+    },
+    {
       "title": "Schütze flüchtig: Schüsse in Dresden! Mann (22) schwer verletzt",
+      "teaser": "Die Polizei prüft, ob die beiden bewaffneten Angriffe zusammenhängen.",
       "url": "https://www.bild.de/regional/dresden/schuetze-fluechtig-schuesse-in-dresden-mann-22-schwer-verletzt-6b36298ce383b776c4d3b844",
-      "image_url": "https://images.bild.de/6b36298ce383b776c4d3b845/627b1d1d2aff2329890bffed265bb8d9,ea826d47?w=656",
+      "image_url": "https://images.bild.de/6b36298ce383b776c4d3b844/bc9dd59e912cadb052817fb4136f3dc4-landscape,6d31f010?w=320",
       "image_title": "Schütze flüchtig: Schüsse in Dresden! Mann (22) schwer verletzt"
     },
     {
@@ -181,31 +188,24 @@
       "image_title": "Fußball: Wahnsinn! So viel DFB-Strafe musste Dynamo Dresden zahlen"
     },
     {
-      "title": "Er hielt schon in der NHL: Dresden holt diesen Finnen-Keeper",
-      "teaser": "Die Dresdner Eislöwen haben auf dem Transfermarkt zugeschlagen und einen Torwart mit NHL-Erfahrung verpflichtet.",
-      "url": "https://www.bild.de/sport/mehr-sport/eishockey-er-spielte-schon-nhl-dresden-holt-diesen-finnen-keeper-6b357a0a5a25007e0a3720f3",
-      "image_url": "https://images.bild.de/6b357a0a5a25007e0a3720f3/505600136a74f2123ff7d28504b9cadb-landscape,b643f947?w=320",
-      "image_title": "Eishockey: Er spielte schon NHL! Dresden holt diesen Finnen-Keeper"
+      "title": "Tscheche im Anflug: Diese Baustelle soll Vitik beseitigen",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-diese-gladbach-baustelle-soll-vitik-beseitigen-6b365f22a11b8fcd3185054d",
+      "image_url": "https://images.bild.de/6b365f22a11b8fcd3185054d/b1505af8e8f6bd9e6e7aff46ee669388,e87e7de4?w=656",
+      "image_title": "Borussia Mönchengladbach: Diese Gladbach-Baustelle soll Vitik beseitigen"
     },
     {
-      "title": "18 Geheimnisse vorm 18. Geburtstag: BILD erklärt unser größtes Fußball-Talent",
-      "url": "https://www.bild.de/sport/fussball/borussia-moenechengladbach-18-interessante-fakten-zu-wael-mohya-6b33d3942e7f6136c9ba81d6",
-      "image_url": "https://images.bild.de/6b33d3942e7f6136c9ba81d6/1d4d2fb9fc255931bba0ac1ad9ce7ada,e734eafb?w=656",
-      "image_title": "Borussia Mönchengladbach: 18 Geheimnisse zu Wael Mohya!"
+      "title": "Verkäufe wichtig wie nie: Das ist Fortunas lange Winter-Streichliste",
+      "teaser": "Samir Arabi und Patrick Fabian wollen mehrere Spieler abgeben, um sich selbst zu helfen.",
+      "url": "https://www.bild.de/sport/fussball/fortuna-duesseldorf-die-lange-winter-streichliste-von-arabi-und-fabian-6b368388a11b8fcd31850760",
+      "image_url": "https://images.bild.de/6b368388a11b8fcd31850760/ef83ea92e7a97c7dea69812c0ad72d76-landscape,935dfb23?w=320",
+      "image_title": "Fortuna Düsseldorf: Die lange Winter-Streichliste von Arabi und Fabian"
     },
     {
-      "title": "Wechselwunsch hinterlegt: Fortuna-Flop vor dem Winter-Abflug!",
-      "teaser": "Nach nur einem Jahr könnte Jordi Paulina Fortuna schon wieder verlassen. So ist der Stand.",
-      "url": "https://www.bild.de/sport/fussball/fortuna-duesseldorf-stuermer-flop-vor-dem-winter-abflug-6b356a813e5bc0fdf5bf9a78",
-      "image_url": "https://images.bild.de/6b356a813e5bc0fdf5bf9a78/95ebd0b2802a6a8dfc2ba11fe6319c6d-landscape,a83f8002?w=320",
-      "image_title": "Fortuna Düsseldorf: Stürmer-Flop vor dem Winter-Abflug"
-    },
-    {
-      "title": "Eigene Sonderausstellung: Gladbach bringt Legende Vogts ins Museum",
-      "teaser": "Gladbach-Legende Berti Vogts (80) erhält eine Sonderausstellung im Fohlen-Museum",
-      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-gladbach-bringt-berti-vogts-ins-museum-6b351e1c05caf6f0d912618a",
-      "image_url": "https://images.bild.de/6b351e1c05caf6f0d912618a/8c1af587953849b5a23b527ccf01d978-landscape,df4fb32d?w=320",
-      "image_title": "Borussia Mönchengladbach: Gladbach bringt Berti Vogts ins Museum"
+      "title": "Ergebnis der großen BILD‑Umfrage: Gladbach-Fans glauben noch an die Rettung",
+      "teaser": "Über 28.000 Leser nahmen an der BILD-Umfrage teil: Wie ist die Stimmung der Gladbach-Fans?",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-viele-gladbach-fans-glauben-an-die-rettung-6b3646bbd56e026981ee8b0d",
+      "image_url": "https://images.bild.de/6b3646bbd56e026981ee8b0d/b07ef614aef399d51dbf6f516b758adc-landscape,e3dbc24c?w=320",
+      "image_title": "Borussia Mönchengladbach: Viele Gladbach-Fans glauben an die Rettung"
     },
     {
       "title": "Muslic ++ Aufstieg ++ Paderborn: So geil war Schalkes Aufstiegs-Jahr!",
@@ -228,9 +228,16 @@
       "image_title": "Verrückte Nummer!: Schalke-Torwart Faaris Yusufu jetzt als Stürmer gelistet"
     },
     {
+      "title": "Sicherheitsbehörden warnen: Falsche Notrufe sollen Retter in Silvester-Falle locken",
+      "url": "https://www.bild.de/politik/inland/hinterhalt-falle-locken-chaoten-retter-mit-fake-notrufen-in-den-boeller-hagel-6b3628045a25007e0a3727ae",
+      "image_url": "https://images.bild.de/6b3628045a25007e0a3727af/aa54e3343f7ce3497c208c22ccca7ac4,d4767e3d?w=656",
+      "image_title": "Hinterhalt-Falle!: Locken Chaoten Retter mit Fake-Notrufen in den Böller-Hagel?"
+    },
+    {
       "title": "Welche Stars wann spielen: Diese Konzerte sollten Sie 2027 nicht verpassen",
+      "teaser": "Ein Musikjahr voller Superstars, großer Gefühle und besonderer Abschiede steht an.",
       "url": "https://www.bild.de/unterhaltung/musik/konzerte-2027-die-groessten-stars-tourneen-und-festivals-6b32569ed4ca574e749cc35c",
-      "image_url": "https://images.bild.de/6b32569ed4ca574e749cc35c/b55bd66c95411432568f7cb8ada1c0f4,c1a59900?w=656",
+      "image_url": "https://images.bild.de/6b32569ed4ca574e749cc35c/33707fc5678f43505085acff6b7f71e8,c1a59900?w=320",
       "image_title": "Konzerte 2027: Die größten Stars, Tourneen und Festivals"
     },
     {
@@ -239,13 +246,6 @@
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/johann-lafer-trotz-krebs-will-er-kindern-keine-schulden-vererben-6b30bd6ea11b8fcd3184a3d3",
       "image_url": "https://images.bild.de/6b30bd6ea11b8fcd3184a3d3/4370d79a66a1b83472a7eee0df2238a7,1b2022e3?w=320",
       "image_title": "Johann Lafer: Trotz Krebs will er Kindern keine Schulden vererben"
-    },
-    {
-      "title": "Unabhängiges Gremium statt Kommission: AfD-Verbot: Hessen unterstützt Dobrindt-Vorstoß",
-      "teaser": "Die ersten Länderchefs unterstützen ein Richtergremium zur Prüfung der Verfassungstreue.",
-      "url": "https://www.bild.de/politik/inland/unabhaengiges-gremium-statt-kommission-hessen-unterstuetzt-dobrindts-vorschlag-zum-afd-verbot-6b2807c9b95cbfb855acd9e3",
-      "image_url": "https://images.bild.de/6b2807c9b95cbfb855acd9e3/cdcfe7ba32fe0f195883d83799b957fc-landscape,dac365b7?w=320",
-      "image_title": "Unabhängiges Gremium statt Kommission: Hessen unterstützt Dobrindts Vorschlag zum AfD-Verbot"
     },
     {
       "title": "Mehrfach verurteilter Politiker: Ex-Porno-Darsteller sitzt jetzt für die AfD im Bundestag",

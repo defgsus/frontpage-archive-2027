@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:10+00:00",
+  "timestamp": "2027-01-01T07:54:04+00:00",
   "url": "https://www.t-online.de/mobilitaet/",
   "response": {
     "status": 200
@@ -170,9 +170,21 @@
   ],
   "articles": [
     {
+      "title": "Stau am Brenner 2027: Diese Termine sollten Urlauber meiden",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101567228/brennerautobahn-2027-an-diesen-tagen-wird-es-besonders-voll.html",
+      "image_url": "https://images.t-online.de/2024/11/mIbA8PEeakD0/0x0:3500x1969/fit-in/1920x0/luegbruecke-im-tiroler-wipptal-ab-2025-wird-das-wichtige-bauwerk-auf-der-brenner-autobahn-umfassend-saniert.jpg",
+      "image_title": "Luegbrücke im Tiroler Wipptal: Ab 2025 wird das wichtige Bauwerk auf der Brenner Autobahn umfassend saniert."
+    },
+    {
+      "title": "Spritpreise springen um Mitternacht nach oben",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101599008/tankrabatt-faellt-weg-spritpreise-springen-um-mitternacht-nach-oben.html",
+      "image_url": "https://images.t-online.de/2027/01/RtpgCsQEEQeB/0x0:2048x1365/fit-in/1920x0/die-preise-fuer-diesel-super-e10-und-super-sind-nach-mitternacht-an-einer-tankstelle-zu-sehen-waehrend-fahrzeuge-vorbeifahren-langzeitbelichtung-zum-jahreswechsel-endeten-der-tankrabatt-und-die-12-uhr-regel-beim-tanken-zu-dpa-spritpreise-springen-um-mitternacht.jpg",
+      "image_title": "Tankrabatt und 12-Uhr-Regel beim Tanken enden"
+    },
+    {
       "title": "ADAC beobachtet vorgezogene Preiserhöhungen an Zapfsäulen",
       "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101598552/tankrabatt-aus-spritpreise-steigen-adac-sieht-vorgezogene-preiserhoehung.html",
-      "image_url": "https://images.t-online.de/2026/12/B3ypM-dEOuI2/0x151:2048x1152/fit-in/1920x0/morgen-wird-mit-preisspruengen-gerechnet.jpg",
+      "image_url": "https://images.t-online.de/2026/12/B3ypM-dEOuI2/0x44:2048x1365/fit-in/1920x0/morgen-wird-mit-preisspruengen-gerechnet.jpg",
       "image_title": "Aktuelle Entwicklung der Spritpreise - Leverkusen"
     },
     {
@@ -206,34 +218,22 @@
       "image_title": "imago 78517470"
     },
     {
-      "title": "VW bringt beliebten Modellnamen zurück",
-      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101596540/volkswagen-vw-benennt-kleinst-elektroauto-um-id-up-kommt-2027.html",
-      "image_url": "https://images.t-online.de/2026/12/0Sot2iQY8Crr/717x1239:1373x915/fit-in/1373x0/neuer-name-fuer-das-kleinste-elektroauto-nach-id-polo-id-cross-und-id-tiguan-uebertraegt-volkswagen-eine-weitere-bekannte-bezeichnung-auf-seine-kuenftige-modellpalette.jpg",
-      "image_title": "Neuer Name für das kleinste Elektroauto: Nach ID. Polo, ID. Cross und ID. Tiguan überträgt Volkswagen eine weitere bekannte Bezeichnung auf seine künftige Modellpalette."
-    },
-    {
-      "title": "Hier kommen die Auto-Neuheiten für 2027",
-      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101566750/auto-neuheiten-2027-alle-news-von-vw-ueber-audi-mercedes-bmw-bis-skoda.html",
-      "image_url": "https://images.t-online.de/2026/12/2Q7LP9RLUGQ3/438x242:1287x858/fit-in/1287x0/breiter-moderner-und-kuenftig-europaeisch-der-dacia-spring-rollt-aus-slowenien-zu-den-haendlern.jpg",
-      "image_title": "Breiter, moderner und künftig europäisch: Der Dacia Spring rollt aus Slowenien zu den Händlern."
-    },
-    {
       "title": "Wann zahlt die Versicherung für Böllerschäden am Auto?",
       "url": "https://www.t-online.de/mobilitaet/autos/id_82971630/nach-silvester-boellerschaeden-am-auto-wann-zahlt-die-versicherung-.html",
       "image_url": "https://images.t-online.de/2021/05/82971674v3/150x99:1620x1080/fit-in/1620x0/boeller-im-auspuff-uebermuetige-silvesterfans-koennen-autofahrern-den-jahreswechsel-gehoerig-vermiesen.jpg",
       "image_title": "Böller im Auspuff: Übermütige Silvesterfans können Autofahrern den Jahreswechsel gehörig vermiesen."
     },
     {
+      "title": "Wer haftet, wenn das Auto brennt?",
+      "url": "https://www.t-online.de/mobilitaet/autos/id_84997430/silvester-feuerwerk-zahlt-die-versicherung-wenn-das-auto-brennt-.html",
+      "image_url": "https://images.t-online.de/2021/05/84997432v2/50x0:540x360/fit-in/540x0/silvester-in-der-innenstadt-funkenflug-und-boellerreste-koennen-spuren-hinterlassen-am-sichersten-steht-das-fahrzeug-in-der-silvesternacht-deshalb-in-einer-garage-oder-unter-baeumen.jpg",
+      "image_title": "Silvester in der Innenstadt: Funkenflug und Böllerreste können Spuren hinterlassen. Am sichersten steht das Fahrzeug in der Silvesternacht deshalb in einer Garage oder unter Bäumen."
+    },
+    {
       "title": "Allrad, Front oder Heck: Welcher Antrieb passt zu wem?",
       "url": "https://www.t-online.de/mobilitaet/autos/id_100179542/allrad-front-oder-heck-welcher-antrieb-passt-zu-wem-.html",
       "image_url": "https://images.t-online.de/2021/09/79764404v4/178x198:1620x1080/fit-in/1620x0/nissan-x-trail-neuer-motor-kommt-mit-allrad-und-automatik.jpg",
       "image_title": "Nissan X-Trail: Neuer Motor kommt mit Allrad und Automatik."
-    },
-    {
-      "title": "Garage: Was Sie im Winter unbedingt tun sollten",
-      "url": "https://www.t-online.de/mobilitaet/autos/id_100084082/garage-was-sie-nach-schneefall-dringend-tun-sollten-teure-schaeden-drohen.html",
-      "image_url": "https://images.t-online.de/2021/11/91088862v2/568x529:672x448/fit-in/672x0/hier-steht-das-auto-sicher-wenn-es-aber-dennoch-zu-einem-schadenfall-kommt-sollten-ihre-angaben-der-versicherung-gegenueber-stimmen.jpg",
-      "image_title": "Hier steht das Auto sicher: Wenn es aber dennoch zu einem Schadenfall kommt, sollten Ihre Angaben der Versicherung gegenüber stimmen."
     },
     {
       "title": "E10-Mythen aufgedeckt: Verträgt mein Auto den Biosprit?",
@@ -314,16 +314,16 @@
       "image_title": "Wechseln und Geld sparen: Auch nach dem Stichtag 30. November können Sie häufig einen neuen Versicherer wählen."
     },
     {
+      "title": "Mittelspur-Schleicher: Wann das Bußgeld fällig wird",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84218846/vorsicht-diese-saftige-strafe-droht-mittelspur-nervern.html",
+      "image_url": "https://images.t-online.de/2024/06/GYDnmXIJyvOE/0x242:2112x1408/fit-in/1920x0/verkehr-auf-der-autobahn-eine-panne-auf-dem-linken-fahrstreifen-ist-fuer-alle-verkehrsteilnehmer-besonders-gefaehrlich.jpg",
+      "image_title": "Verkehr auf der Autobahn: Eine Panne auf dem linken Fahrstreifen ist für alle Verkehrsteilnehmer besonders gefährlich."
+    },
+    {
       "title": "Diese Verkehrsregel haben Sie vielleicht falsch gelernt",
       "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84811818/stvo-diese-verkehrsregel-haben-sie-sicher-falsch-gelernt.html",
       "image_url": "https://images.t-online.de/2025/01/CVrFA4Zf4YyT/0x0:4000x2667/fit-in/1920x0/links-abbiegen-vor-oder-hinter-dem-entgegenkommenden-linksabbieger.jpg",
       "image_title": "Links abbiegen: vor oder hinter dem entgegenkommenden Linksabbieger?"
-    },
-    {
-      "title": "Reservekanister: Hier ist er tabu",
-      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84349232/reservekanister-fuer-benzin-und-diesel-im-auto-hier-ist-er-verboten.html",
-      "image_url": "https://images.t-online.de/2024/08/pf-Mot18U1DS/699x114:2980x1986/fit-in/1920x0/mit-kanister-ins-ausland-erkundigen-sie-sich-vor-ihrer-abreise-nach-den-jeweiligen-bestimmungen.jpg",
-      "image_title": "Mit Kanister ins Ausland: Erkundigen Sie sich vor Ihrer Abreise nach den jeweiligen Bestimmungen."
     },
     {
       "title": "Diese Nummernschilder sind verboten",

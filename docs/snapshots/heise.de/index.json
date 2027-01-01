@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T00:59:56+00:00",
+  "timestamp": "2027-01-01T07:53:51+00:00",
   "url": "https://www.heise.de/",
   "response": {
     "status": 200
@@ -19,6 +19,10 @@
     }
   ],
   "articles": [
+    {
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html"
+    },
     {
       "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
       "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html"
@@ -58,10 +62,6 @@
       "url": "https://www.heise.de/hintergrund/Biocomputing-Lebende-Neuronen-auf-Chips-in-CL1-Systemen-11556476.html",
       "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
       "image_title": "heise Plus"
-    },
-    {
-      "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
-      "url": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html"
     },
     {
       "title": "Berlin, Leipzig, HeidelbergWasserstoff-Müllwagen massenhaft außer Betrieb",
@@ -211,20 +211,26 @@
       "image_title": "Mehrere Dokumente mit dem BaFin-Logo"
     },
     {
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "teaser": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
+      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
+      "image_title": "Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab."
+    },
+    {
       "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
       "teaser": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!",
       "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",
       "image_title": "Auf einem blauen Hintergrund liegen vier Holzwürfel mit den Ziffern 2, 0, 2 und 7, darüber der Text LOADING..."
     },
     {
+      "title": "Wer heute ein ERP wählt, entscheidet über seine KI-Zukunft",
+      "teaser": "KI-Agenten übernehmen erste Aufgaben im Tagesgeschäft, von der Vertragsverlängerung bis zur Wartungsplanung. Das Fundament dafür ist das ERP-System – und deswegen ist seine Auswahl so entscheidend.",
+      "url": "https://pubads.g.doubleclick.net/gampad/clk?id=7490348580&iu=%2F6514%2FClicktracking"
+    },
+    {
       "title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
       "teaser": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=intern.red.bestenlisten.newsticker.anrissliste.teaser.teaser"
-    },
-    {
-      "title": "Warum Unternehmen ihre KI-Infrastruktur neu denken müssen",
-      "teaser": "Mittlerweile geht es nicht mehr darum, KI einzuführen. Die Herausforderung besteht jetzt, sie wirtschaftlich, sicher und skalierbar zu betreiben. Genau dafür braucht es ein Hybrid KI Modell.",
-      "url": "https://pubads.g.doubleclick.net/gampad/clk?id=7513896220&iu=%2F6514%2FClicktracking"
     },
     {
       "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
@@ -257,12 +263,6 @@
       "image_title": "Repairman,Is,Repairing,A,Washing,Machine,On,The,White,Background."
     },
     {
-      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
-      "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
-      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
-      "image_title": "Bahn-Chefin Evelyn Palla"
-    },
-    {
       "title": "Raus aus Öl und Gas?Die Energiewende 2026 im Realitätscheck",
       "teaser": "Erneuerbare liefern 2026 so viel Strom wie nie. Doch das Rekordjahr zeigte auch alte und neue Schwächen beim Umbau des deutschen Energiesystems auf.",
       "url": "https://www.heise.de/hintergrund/Raus-aus-Oel-und-Gas-Die-Energiewende-2026-im-Realitaetscheck-11543726.html",
@@ -285,12 +285,12 @@
       "image_title": "Eine Lupe liegt auf ausgedruckten Finanzdaten und Diagrammen."
     },
     {
-      "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
-      "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html"
-    },
-    {
       "title": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
       "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html"
+    },
+    {
+      "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
+      "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html"
     },
     {
       "title": "KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
@@ -341,6 +341,12 @@
       "title": "Hell, günstig & mit Netflix36 Full-HD-Beamer im Test – das sind die 10 besten",
       "teaser": "Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen die besten.",
       "url": "https://www.heise.de/bestenlisten/testsieger/hell-guenstig-und-mit-netflix-36-full-hd-beamer-im-test-das-sind-die-10-besten/qpx0dvs?wt_mc=intern.red.bestenlisten.bestenlisten_buehne.startseite.buehne.buehne"
+    },
+    {
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "teaser": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+      "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
+      "image_title": "Bahn-Chefin Evelyn Palla"
     },
     {
       "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
@@ -414,15 +420,15 @@
       "image_title": "Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen."
     },
     {
+      "title": "Schlankes KI-Notebook fürs Büro und unterwegs",
+      "teaser": "16-Zoll-Bildschirm, rund zwei Kilo schwer und ein Prozessor, der KI-Aufgaben direkt auf dem Gerät erledigt: Wir haben GIGABYTE Aero X16 eine Woche lang im Arbeitsalltag eingesetzt.",
+      "url": "https://pubads.g.doubleclick.net/gampad/clk?id=7472719156&iu=%2F6514%2FClicktracking"
+    },
+    {
       "title": "China streicht Kaufprämien für Verbrenner",
       "teaser": "Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von E-Autos aus und streicht sie für ausschließliche Verbrenner.",
       "url": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html",
       "image_title": "BYD Atto"
-    },
-    {
-      "title": "Schlankes KI-Notebook fürs Büro und unterwegs",
-      "teaser": "16-Zoll-Bildschirm, rund zwei Kilo schwer und ein Prozessor, der KI-Aufgaben direkt auf dem Gerät erledigt: Wir haben GIGABYTE Aero X16 eine Woche lang im Arbeitsalltag eingesetzt.",
-      "url": "https://pubads.g.doubleclick.net/gampad/clk?id=7472719156&iu=%2F6514%2FClicktracking"
     },
     {
       "title": "iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
@@ -478,11 +484,6 @@
       "image_title": "Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde"
     },
     {
-      "title": "Android: Bildschirmzeit verringern per NFC",
-      "teaser": "Die kostenlose Lock-App und ein NFC-Tag können helfen, die Bildschirmzeit am Android-Handy zu reduzieren – und bei der Arbeit weniger abgelenkt zu sein.",
-      "url": "https://www.heise.de/ratgeber/Android-Bildschirmzeit-verringern-per-NFC-11550291.html"
-    },
-    {
       "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
       "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
       "image_title": "Das Symbol der Google-Gemini-App auf einem Smartphone."
@@ -511,6 +512,11 @@
       "url": "https://www.heise.de/hintergrund/Kommentar-Selftracking-und-die-Macht-der-Zahlen-11532531.html"
     },
     {
+      "title": "Tipp: Kabelgebundene EarPods nutzen",
+      "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
+      "image_title": "EarPods von Apple"
+    },
+    {
       "title": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
       "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html",
       "image_title": "Claude-App mit Widget-Generator"
@@ -521,14 +527,9 @@
       "image_title": "John Ternus bei der iPhone-Keynote im September 2026"
     },
     {
-      "title": "iOS-27-Leak: Apple wollte Homescreen-Editieren leichter machen",
-      "url": "https://www.heise.de/news/iOS-27-Leak-Apple-wollte-Homescreen-Editieren-leichter-machen-11572979.html",
-      "image_title": "Die „Reflow“-Funktion beließ Icons an ihrer aktuellen Stelle"
-    },
-    {
-      "title": "Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem",
-      "url": "https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html",
-      "image_title": "Eine Grafik zeigt die neue Hifi-Anlage Moonshot 27 in einem Wohnzimmer."
+      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
+      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
+      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
     },
     {
       "title": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5",
@@ -536,9 +537,9 @@
       "image_title": "Meta Quest 2 mit Touch-Controllern und Playstation VR2 mit Sense-Controllern vor weißem Hintergrund."
     },
     {
-      "title": "Tipp: Kabelgebundene EarPods nutzen",
-      "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
-      "image_title": "EarPods von Apple"
+      "title": "Die besten Indie-Spiele des Jahres 2026: Spannende Geschichten und gute Ideen",
+      "url": "https://www.heise.de/tests/Die-besten-Indie-Spiele-des-Jahres-2026-Spannende-Geschichten-und-gute-Ideen-11509723.html",
+      "image_title": "Eine pyramidenartige Anordnung von Videospiel-Verpackungen und Kartons mit der Aufschrift 2026"
     },
     {
       "title": "Rückblick auf das Motorrad-Jahr: Die Gewinner und Verlierer von 2026",
@@ -551,14 +552,14 @@
       "image_title": "Photovoltaikpanel an einem Balkongeländer"
     },
     {
-      "title": "Spritpreisdeckel greift erstmals am 6. Januar",
-      "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html",
-      "image_title": "Eine Tankstelle in der Dunkelheit mit beleuchteten Zapfsäulen"
+      "title": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
+      "url": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html",
+      "image_title": "Frau schaut zu Riesenroboter auf."
     },
     {
-      "title": "Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act",
-      "url": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html",
-      "image_title": "Eine Frau steht an einem Rednerpult vor einer Leinwand mit Text"
+      "title": "Sogar Chatverläufe: KI-Anbieter geben Daten ihrer Nutzer weiter",
+      "url": "https://www.heise.de/news/Diese-Daten-geben-ChatGPT-Gemini-Claude-und-Co-ueber-uns-an-Dritte-11476698.html",
+      "image_title": "Ein Schreibtisch mit Dokumenten, Stiften und einem Smartphone, überlagert von Börsenkursgrafiken."
     },
     {
       "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
@@ -566,24 +567,24 @@
       "image_title": "Digitale ID abgezockt, Martin und Christopher"
     },
     {
-      "title": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
-      "url": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html",
-      "image_title": "We value your heartbeat: This street & its trusted third parties use sensing to improve experience."
+      "title": "Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine",
+      "url": "https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html",
+      "image_title": "Ukrainische Flagge, im Vordergrund ein Smartphone mit Starlink-Logo"
     },
     {
-      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
-      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
-      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+      "title": "Vom Morsefunk zum Remote-Betrieb: So krempelt Digitaltechnik den Amateurfunk um",
+      "url": "https://www.heise.de/hintergrund/Vom-Morsefunk-zum-Remote-Betrieb-So-krempelt-Digitaltechnik-den-Amateurfunk-um-11507930.html",
+      "image_title": "Konzentrische Kreise aus digitalen Ziffern auf blauem Hintergrund"
+    },
+    {
+      "title": "Gute Vorsätze 2027: Diese Apps und Gadgets haben uns geholfen",
+      "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
+      "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
     },
     {
       "title": "Klimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
       "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
       "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
-    },
-    {
-      "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
-      "url": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html",
-      "image_title": "Unser \"Festplattenspieler\" in voller Pracht mit verschneiten Laufwerken, Modem, Mailbox und Spektrumgruß"
     },
     {
       "title": "GehaltsreportWas IT-Profis und KI-Spezialisten verdienen",
@@ -630,32 +631,33 @@
       "url": "https://www.heise.de/multimediadatei/Der-optimale-Selbstbau-PC-trotz-Speicherkrise-c-t-uplink-11564410.html"
     },
     {
-      "title": "Claude: Anthropic pulls surveillance feature after spyware allegations",
-      "url": "https://www.heise.de/en/news/Claude-Anthropic-pulls-surveillance-feature-after-spyware-allegations-11573196.html",
-      "image_title": "Anthropic’s Claude logo on a smartphone screen."
-    },
-    {
       "title": "OnePlus 15 becomes a radio lab: Qualcomm modem adds LoRa and DECT",
       "url": "https://www.heise.de/en/news/OnePlus-15-becomes-a-radio-lab-Qualcomm-modem-adds-LoRa-and-DECT-11573588.html",
       "image_title": "Präsentationsfolie mit Netzwerkgrafik und Person an einem Pult daneben"
     },
     {
-      "title": "Nature.com down since Christmas Eve as publisher reports security incident",
-      "url": "https://www.heise.de/en/news/Nature-com-down-since-Christmas-Eve-as-publisher-reports-security-incident-11572260.html"
+      "title": "Claude: Anthropic pulls surveillance feature after spyware allegations",
+      "url": "https://www.heise.de/en/news/Claude-Anthropic-pulls-surveillance-feature-after-spyware-allegations-11573196.html",
+      "image_title": "Anthropic’s Claude logo on a smartphone screen."
     },
     {
-      "title": "40C3: Researcher shows identity sharing and theft in d-you",
-      "url": "https://www.heise.de/en/news/40C3-Researcher-shows-identity-sharing-and-theft-in-d-you-11572370.html"
+      "title": "heise wishes you a happy New Year and good health in 2027!",
+      "url": "https://www.heise.de/en/news/heise-wishes-you-a-happy-New-Year-and-good-health-in-2027-11563384.html"
     },
     {
-      "title": "40C3: Apprentices’ Day, live gaming performance about the Capitol attack",
-      "url": "https://www.heise.de/en/news/40C3-Apprentices-Day-live-gaming-performance-about-the-Capitol-attack-11573516.html"
+      "title": "Agibot’s “Hyper-Humanoid” Nora: An AI idol with model proportions",
+      "url": "https://www.heise.de/en/news/Agibot-s-Hyper-Humanoid-Nora-An-AI-idol-with-model-proportions-11573748.html",
+      "image_url": "https://www.heise.de/icons/svg/icons/svg/video_outline_grey_light.svg"
     },
     {
-      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
-      "teaser": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
-      "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html",
-      "image_title": "EU Kids Act vs. freies Internet"
+      "title": "Hydrogen Garbage Trucks: Costly Flop, Not a Climate-Friendly Future",
+      "url": "https://www.heise.de/en/news/Hydrogen-Garbage-Trucks-Costly-Flop-Not-a-Climate-Friendly-Future-11573816.html"
+    },
+    {
+      "title": "c’t-Webinar: Photovoltaik für Einsteiger",
+      "teaser": "Module, Wechselrichter, Speicher: Im Webinar lernen Einsteiger, wie sie ihre Photovoltaikanlage richtig planen und wirtschaftlich bewerten.",
+      "url": "https://www.heise.de/news/c-t-Webinar-Photovoltaik-fuer-Einsteiger-11559652.html",
+      "image_title": "Glühbirne mit einem kleinen Hausdach und Solarpanel als Symbol für Solarenergie, daneben das Logo 'c't webinar"
     },
     {
       "title": "InterviewWarum Arne Semsrott weiter fürs IFG kämpft",
@@ -664,10 +666,10 @@
       "image_title": "Gefahr für Informationsfreiheit, 40C3 Logo, Foto von Özgür Uludaǧ und Arne Semsrott"
     },
     {
-      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
-      "teaser": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
-      "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html",
-      "image_title": "Logo von Bit-Rauschen - der Prozessor-Podcast von c’t"
+      "title": "c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
+      "teaser": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
+      "url": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html",
+      "image_title": "3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss"
     },
     {
       "title": "USB-CWarum Sie immer das falsche Kabel anschließen",
@@ -699,10 +701,10 @@
       "image_title": "Abstrakte Digitalgrafik mit einem Weihnachtsbaum und leuchtenden Kugeln auf dunklem Grund."
     },
     {
-      "title": "Schall und Rauch: Mit welchen Geräten man besondere Filmeffekte erzielt",
-      "teaser": "Mit Rauch-, Licht- und Soundeffekten erwachen Requisiten und Kostüme erst richtig zum Leben. Für manche Effekte muss man dabei ein wenig um die Ecke denken.",
-      "url": "https://www.heise.de/ratgeber/Schall-und-Rauch-Mit-welchen-Geraeten-man-besondere-Filmeffekte-erzielt-11536336.html",
-      "image_title": "Din.grondu"
+      "title": "Festplattenspieler INT 13hRattern und Modempfeifen gegen Feiertagsstress",
+      "teaser": "Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Ein Browser-Tool simuliert Retro-Sounds mit Headcrash.",
+      "url": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html",
+      "image_title": "Unser \"Festplattenspieler\" in voller Pracht mit verschneiten Laufwerken, Modem, Mailbox und Spektrumgruß"
     },
     {
       "title": "Fotonews des Jahres 2026APS-C, KI und das echte Bild",
@@ -717,15 +719,15 @@
       "image_title": "Schneebedeckte Nadelbäume in Lappland vor goldorangenem Sonnenuntergang, blaue Schatten im Schnee."
     },
     {
-      "title": "Ein Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
-      "teaser": "Von APS-C oder DSLR auf spiegelloses Vollformat – ohne Kilo-Gehäuse? Die EOS R8 Mark II wiegt nur 546 Gramm. Wir testen sie mit drei passenden Objektiven.",
-      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
-      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
-    },
-    {
       "title": "Familienfotos: Tipps für stimmungsvolle Winter- und Weihnachtsbilder",
       "teaser": "Ob mit Kamera oder Smartphone: Mit einfachen Kniffen und der richtigen Deko lassen sich stimmungsvolle Winter- und Weihnachtsfotos mit Kindern gestalten.",
       "url": "https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html"
+    },
+    {
+      "title": "UpdateBearbeitet ist nicht gefälscht: Click Boom Flash Finale: Zukunft der Fotografie",
+      "teaser": "„Ich kann mir vorstellen, dass der Wunsch, selbst Dinge auf Kameras zu installieren, Hersteller zu einem offenen System ermutigt“, sagt Christine Bruns.",
+      "url": "https://www.heise.de/news/Bearbeitet-ist-nicht-gefaelscht-Click-Boom-Flash-Finale-Zukunft-der-Fotografie-11564778.html",
+      "image_title": "Blick auf das Okular eines Fernrohrs vor unscharfem Hintergrund"
     },
     {
       "title": "Die Authentifizierungsmethode Trusted Publishing bei npm, PyPI und crates.io",
@@ -746,6 +748,12 @@
       "image_title": ","
     },
     {
+      "title": "Spritpreisdeckel greift erstmals am 6. Januar",
+      "teaser": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel. Doch schon zum Jahreswechsel rechnet das Bundeskartellamt mit steigenden Spritpreisen.",
+      "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html",
+      "image_title": "Eine Tankstelle in der Dunkelheit mit beleuchteten Zapfsäulen"
+    },
+    {
       "title": "Rückblick auf das Auto-Jahr 2026Ölkrise, E-Auto-Boom und die eindrücklichsten Tests",
       "teaser": "Unser Jahresrückblick auf die E-Mobilität 2026 zwischen Weltpolitik, Spritpreisen und der Krise der Autoindustrie – und Testwagen.",
       "url": "https://www.heise.de/meinung/Oelkrise-E-Auto-Boom-und-die-eindruecklichsten-Tests-Ein-Rueckblick-auf-2026-11570292.html",
@@ -762,12 +770,6 @@
       "teaser": "China exportiert Rekordmengen an Autos, doch auf dem Heimatmarkt steckt die Branche in der Krise. Das hinterlässt Spuren in den Bilanzen.",
       "url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html",
       "image_title": "Ein Elektroauto XPeng P7 steht an einer Ladesäule."
-    },
-    {
-      "title": "Auf gefragte E-Autos gibt es weniger Rabatt",
-      "teaser": "Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen – und manche Modelle haben lange Lieferzeiten.",
-      "url": "https://www.heise.de/news/Auf-gefragte-E-Autos-gibt-es-weniger-Rabatt-11571893.html",
-      "image_title": "Rücklicht eines Elekroautos, in der geöffneten Ladebuchse steckt ein Ladekabel. Im Hintergrund eine Person an einer Haustür."
     },
     {
       "title": "CCS unter der Nordsee: Warum Deutschlands CO2-Speicherpläne scheitern könnten",

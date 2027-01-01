@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:13+00:00",
+  "timestamp": "2027-01-01T07:54:05+00:00",
   "url": "https://www.spiegel.de/kultur/",
   "response": {
     "status": 200
@@ -37,6 +37,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«?",
+      "teaser": "Von Elisa von Hof",
+      "url": "https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd",
+      "image_title": "Im Ersten terrorisieren Alphamänner, im Zweiten leisten Väter liebevoll die Care-Arbeit. Ist das neue »Traumschiff« der bessere »Tatort«? - Dirk Bartling / ZDF",
+      "author": "Elisa von Hof"
+    },
     {
       "title": "Ende von Popkolumne »Abgehört« Das sind die 25 wichtigsten Alben der vergangenen 25 Jahre",
       "teaser": "Die Popkritik ist tot! Es lebe die Popkritik! Ein Vierteljahrhundert lang haben wir in unserer »Abgehört«-Kolumne den neuesten Pop rezensiert. Jetzt stellen wir das Format ein – und nehmen Abschied mit den besten Platten seit 2001. Von Andreas Borcholte",
@@ -154,12 +161,6 @@
       "teaser": "Unsere SPIEGEL-Jury hat die 100 besten Serien gekürt. Wie finden Sie die Auswahl und welche Serien fehlen Ihnen? Schreiben Sie uns Ihre Meinung in unserer Live-Debatte!",
       "url": "https://www.spiegel.de/debatten/debatte/spiegel-serienkanon-haben-wir-die-richtigen-serien-ausgezeichnet-diskutieren-sie-mit-kulturautor-mi",
       "image_title": "Haben wir die richtigen Serien ausgezeichnet? Diskutieren Sie hier mit Kulturautor Michail Hengstenberg"
-    },
-    {
-      "title": "Topp, die Wette gilt Fortsetzung von »Wetten, dass..?« könnte schon 2027 kommen",
-      "teaser": "Knapp zehn Millionen Menschen sahen die Show mit Tom und Bill Kaulitz. Intendant Norbert Himmler will im kommenden Jahr möglicherweise nachlegen. Wer »Wetten, dass..?« dann moderieren soll, ist noch offen.",
-      "url": "https://www.spiegel.de/kultur/tv/wetten-dass-fortsetzung-koennte-laut-zdf-intendant-norbert-himmler-schon-2027-kommen-a-30b51857-ed6e-4c60-a1db-f6df92ffe13f",
-      "image_title": "Fortsetzung von »Wetten, dass..?« könnte schon 2027 kommen - Hendrik Schmidt / dpa"
     }
   ]
 }

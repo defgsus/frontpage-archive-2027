@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:21+00:00",
+  "timestamp": "2027-01-01T07:54:14+00:00",
   "url": "https://www.bild.de/lifestyle/startseite/lifestyle/lifestyle-15478526.bild.html",
   "response": {
     "status": 200
@@ -50,21 +50,25 @@
   ],
   "articles": [
     {
-      "title": "5 Regeln für einen starken Body: „Ich baute erst mit 40 sichtbar Muskeln auf – so schaffen Sie es auch“",
-      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-muskelaufbau-das-sind-meine-wichtigsten-regeln-6a268db08d84dbd8a4ed8b7d",
-      "image_url": "https://images.bild.de/6a268db08d84dbd8a4ed8b7e/b5eedeacd712e8920c2a83b49ca653c5,a9845c86?w=656",
-      "image_title": "Muskelaufbau: Das sind meine 5 wichtigsten Regeln"
+      "title": "Gesellschaftshoroskop: 2027 stehen die Sterne auf Umbruch",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/jahreshoroskop-2027-was-die-sterne-fuer-die-gesellschaft-bereithalten-6a79d23e35268e50270247f5",
+      "image_url": "https://images.bild.de/6a79d23e35268e50270247f6/bbeca4b1eeef7626004406ef962886e3,740892cf?w=656",
+      "image_title": "Jahreshoroskop 2027: Was die Sterne für die Gesellschaft bereithalten"
     },
     {
-      "title": "Silvester 2026: Welches Land feiert zuerst Neujahr 2027?",
-      "url": "https://www.bild.de/leben-wissen/lifestyle/waehrend-deutschland-wartet-hier-wird-silvester-schon-seit-11-uhr-gefeiert-677282865d60421cc7503095",
-      "image_url": "https://images.bild.de/677282865d60421cc7503095/f7d8b522187f7d54981d0766c7cd4219,aa37225e?w=320",
-      "image_title": "Während Deutschland wartet: Hier wird Silvester schon seit 11 Uhr gefeiert"
+      "title": "5 Regeln für einen starken Body: „Ich baute erst mit 40 sichtbar Muskeln auf – so schaffen Sie es auch“",
+      "url": "https://www.bild.de/leben-wissen/fitness/nuno-alves-muskelaufbau-das-sind-meine-wichtigsten-regeln-6a268db08d84dbd8a4ed8b7d",
+      "image_url": "https://images.bild.de/6a268db08d84dbd8a4ed8b7e/b5eedeacd712e8920c2a83b49ca653c5,a9845c86?w=320",
+      "image_title": "Muskelaufbau: Das sind meine 5 wichtigsten Regeln"
     },
     {
       "title": "Smartphone ins Klo geplumpst: So können Sie Ihr Handy (vielleicht) noch retten",
       "url": "https://hey.bild.de/x/handy-nass-was-tun-e35104a4",
       "image_url": "https://images.bild.de/689d91c80872952345bf738a/fbceeea2dc3f2f0a6d26362093fd9052,d70277f2?w=320"
+    },
+    {
+      "title": "Silvester 2026: Hier wird Silvester schon seit 11 Uhr gefeiert",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/waehrend-deutschland-wartet-hier-wird-silvester-schon-seit-11-uhr-gefeiert-677282865d60421cc7503095"
     },
     {
       "title": "„Goethe? Ist das der mit der Faust?“: Was soll nur aus dir werden, mein Kind?",
@@ -73,10 +77,6 @@
     {
       "title": "Das große Geld-Horoskop: Für diese Sternzeichen klingelt 2027 die Kasse",
       "url": "https://www.bild.de/leben-wissen/lifestyle/horoskop-2027-diese-sternzeichen-starten-im-job-richtig-durch-6acf9b2b77d7df6c69d6c3ba"
-    },
-    {
-      "title": "Das große Gesundheits-Horoskop: Für wen 2027 zum absoluten Power-Jahr wird",
-      "url": "https://www.bild.de/leben-wissen/lifestyle/gesundheitshoroskop-2027-wann-ihr-sternzeichen-erholung-braucht-6acf9b8b8793815072940b36"
     },
     {
       "title": "Rentenexperte klärt auf:: Soll ich meinen Riester-Vertrag behalten oder wechseln?",
@@ -146,7 +146,7 @@
     {
       "title": "Er lästerte über die eigenen Kunden: Gucci-Konzernchef kriecht zu Kreuze",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/gucci-skandal-luca-de-meo-entschuldigt-sich-fuer-melkkuh-spruch-6b351d8d05caf6f0d9126179",
-      "image_url": "https://images.bild.de/6b351d8d05caf6f0d9126179/ccca879ab9665838fe0e2770011e890f,1ac132fa?w=656",
+      "image_url": "https://images.bild.de/6b351d8d05caf6f0d9126179/ccca879ab9665838fe0e2770011e890f,c67f13c1?w=656",
       "image_title": "Gucci-Skandal: Luca de Meo entschuldigt sich für Melkkuh-Spruch"
     },
     {
@@ -178,9 +178,16 @@
       "image_title": "Florian Wirtz: Mit pinker Louis-Vuitton-Handtasche beim DFB"
     },
     {
+      "title": "Das große Gesundheits-Horoskop: Für wen 2027 zum absoluten Power-Jahr wird",
+      "url": "https://www.bild.de/leben-wissen/lifestyle/gesundheitshoroskop-2027-wann-ihr-sternzeichen-erholung-braucht-6acf9b8b8793815072940b36",
+      "image_url": "https://images.bild.de/6acf9b8b8793815072940b36/ceabf5d4ec82244d088b45bcf1b16a92,8ed13577?w=656",
+      "image_title": "Gesundheitshoroskop 2027: Wann Ihr Sternzeichen Erholung braucht"
+    },
+    {
       "title": "Das große Jahres-Horoskop: 5 Sternzeichen knacken 2027 den Liebes-Jackpot",
+      "teaser": "Venus, Mars und Jupiter bringen Singles und Paaren romantische Höhepunkte.",
       "url": "https://www.bild.de/leben-wissen/lifestyle/liebeshoroskop-2027-diese-monate-bringen-herzklopfen-6acf9b5efd6239b19ad418a7",
-      "image_url": "https://images.bild.de/6acf9b5efd6239b19ad418a7/b0636e735923a01023cfbb2977842fed,9ab95529?w=656",
+      "image_url": "https://images.bild.de/6acf9b5efd6239b19ad418a7/cde77efa1cd40dd8e89dc33f6894f36d,9ab95529?w=320",
       "image_title": "Liebeshoroskop 2027: Diese Monate bringen Herzklopfen"
     },
     {
@@ -210,13 +217,6 @@
       "url": "https://www.bild.de/leben-wissen/lifestyle/weihnachtsfeier-8-warnzeichen-dass-sie-betrogen-wurden-6b210a67f68742fe093efe11",
       "image_url": "https://images.bild.de/6b210a67f68742fe093efe11/eb8b785985d12cc4bd6d9d2f42e24cf0,835b5154?w=320",
       "image_title": "Weihnachtsfeier: 8 Warnzeichen, dass Sie betrogen wurden"
-    },
-    {
-      "title": "Longevity-Guru: Ich bin der deutsche Bryan Johnson",
-      "teaser": "Wie ein Zahnarzt aus Herne mit einfachen Routinen länger gesund leben will.",
-      "url": "https://www.bild.de/leben-wissen/medizin/der-deutsche-bryan-johnson-ist-zahnarzt-aus-nrw-6a8d8708c3692834ff6dc32e",
-      "image_url": "https://images.bild.de/6a8d8708c3692834ff6dc32e/c4b0f6450ce855e8784472e35aa448c0,21e5becd?w=320",
-      "image_title": "Der deutsche Bryan Johnson ist Zahnarzt aus NRW"
     },
     {
       "title": "Forscher entdeckt „neues“ Geburtsdatum: Ups! Feiern wir Rubens im falschen Jahr?",
@@ -253,9 +253,16 @@
       "image_title": "Dino statt da Vinci: Dinosaurier sind das neue Statussymbol"
     },
     {
+      "title": "Trend-Vorschau: So verändert sich unser Wohnzimmer 2027",
+      "url": "https://www.bild.de/leben-wissen/wohnen-living/wohnzimmer-2027-mehr-platz-fuer-lesen-hobbys-und-persoenlichkeit-6b23b5d913d9c2a4b2c3f457",
+      "image_url": "https://images.bild.de/6b23b5d913d9c2a4b2c3f457/caa7174a3144893ac212b9696b812aa2-square,6469721e?w=656",
+      "image_title": "Wohnzimmer 2027: Mehr Platz für Lesen, Hobbys und Persönlichkeit"
+    },
+    {
       "title": "Kurz vor Silvester: Zwei Strom-Anbieter kündigen Kunden über Nacht",
+      "teaser": "Plan-B Net Zero stellt kurzfristig die Belieferung von 50.000 Haushalten ein.",
       "url": "https://www.bild.de/leben-wissen/sparfochs/so-dreist-war-zuletzt-kein-versorger-zwei-stromanbieter-lassen-kunden-zu-silvester-sitzen-6b35036dc30273e51803e7e8",
-      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e9/40856949570ba64ff1b212228d8da328,3e2ee61c?w=656",
+      "image_url": "https://images.bild.de/6b35036dc30273e51803e7e8/6642293ded0b84d0f80e246ba9207166-landscape,b8d7254e?w=320",
       "image_title": "So dreist war zuletzt kein Versorger: Zwei Stromanbieter lassen Kunden zu Silvester sitzen"
     },
     {
@@ -285,13 +292,6 @@
       "url": "https://www.bild.de/leben-wissen/wohnen-living/osoji-das-japanische-ritual-fuer-einen-gruendlichen-jahresputz-6b1ba461cb5b5040a94f55da",
       "image_url": "https://images.bild.de/6b1ba461cb5b5040a94f55da/95f6e1ea141e6232a368657badd4f6b5-landscape,3f41462?w=320",
       "image_title": "Ōsōji: Das japanische Ritual für einen gründlichen Jahresputz"
-    },
-    {
-      "title": "Heizkosten sparen: Wie heizt man im Winter am effektivsten?",
-      "teaser": "Erfahren Sie Tipps und Tricks, was Sie beim Heizen beachten können, um Geld zu sparen.",
-      "url": "https://www.bild.de/leben-wissen/wohnen-living/muss-die-heizung-beim-stosslueften-aus-oder-kann-sie-an-bleiben-677bd0d5a68e5554d05ad56d",
-      "image_url": "https://images.bild.de/677bd0d5a68e5554d05ad56d/e5bc02f73d353c7adb89f464c4a94c08,461de06a?w=320",
-      "image_title": "Muss die Heizung beim Stoßlüften aus oder kann sie an bleiben?"
     },
     {
       "title": "Zwei einfache Zutaten: Dieser Trick macht Rotkohl besonders saftig",

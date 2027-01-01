@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:00+00:00",
+  "timestamp": "2027-01-01T07:53:53+00:00",
   "url": "https://www.welt.de/weltplus/",
   "response": {
     "status": 200
@@ -26,57 +26,63 @@
   ],
   "articles": [
     {
+      "title": "Gesünder leben – Handbuch und Kurzanleitung zum Ausdrucken",
+      "teaser": "Ergänzend zum Gesünder-leben-Pass stellen die Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger ein ausführliches Handbuch und eine Kurzanleitung zum Herunterladen und Ausdrucken bereit.",
+      "url": "https://www.welt.de/premium/plus6b1bebf868370b80b0981c42/nur-fuer-premium-abonnenten-gesuender-leben-handbuch-und-kurzanleitung-zum-ausdrucken.html",
+      "image_url": "https://images.welt.de/6b1bebf868370b80b0981c42/90bbae8f78f80b10d548146a7e24d430/ci23x11-w200/dwosb-schnittbogen-gesuenderleben-handout-jpg",
+      "image_title": "WELT Rhetorik Pass Teil 1: Grundlagen",
+      "topic": "Nur für Premium-Abonnenten"
+    },
+    {
+      "title": "Gewinnen Sie eine persönliche Gesundheitsberatung",
+      "teaser": "Starten Sie nicht nur mit guten Vorsätzen ins neue Jahr, sondern packen Sie diese auch an. Als Teil des Gesünder-leben-Passes verlosen wir drei exklusive Online-Beratungsgespräche mit den Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger.",
+      "url": "https://www.welt.de/premium/plus6b193ec5c5abb272d628ec50/gesuender-leben-pass-gewinnen-sie-eine-stunde-mit-zwei-experten.html",
+      "image_url": "https://images.welt.de/6b193ec5c5abb272d628ec50/7aaed8f18fdbb412ea2ec14efa0e5d47/ci23x11-w200/gewinnspiel-zum-gesuender-leben-pass",
+      "image_title": "GESÜNDER-LEBEN-PASS",
+      "topic": "Nur für Premium-Abonnenten"
+    },
+    {
+      "title": "Gesünder leben – warum Motivation überschätzt wird",
+      "teaser": "Neues Jahr, neue Vorsätze: Die Gesundheitsexperten Daniel Schoon und Daniel Schwarzenberger erklären, wie Sie mit ihrer Methode langfristig gesund werden, ohne sich zu quälen. Der Gesünder-leben-Pass mit Handbuch zum Ausdrucken.",
+      "url": "https://www.welt.de/premium/plus6b1bd6e6cb5b5040a94f5ccc/nur-fuer-premium-abonnenten-gesuender-leben-warum-motivation-ueberschaetzt-wird.html",
+      "image_url": "https://images.welt.de/6b1bd6e6cb5b5040a94f5ccc/16d57a2b517c4541b77fbb1debfafcbe/ci23x11-w200/dwosb-gesuenderleben-schnittbogen-jpg",
+      "image_title": "WELT Rhetorik Pass Teil 1: Grundlagen",
+      "topic": "Nur für Premium-Abonnenten"
+    },
+    {
+      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
+      "teaser": "Silvester ist der höchste Feiertag der Low-Trust-Society: Kein Wunder, dass die verängstigte Beuteklasse nach Verboten für feierfreudige Regelbrecher und neue Sitten ruft.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
+      "image_url": "https://images.welt.de/6b353ad8fe4745e33048ffb2/520bd2aadb37fc8989444eae55e0ea36/ci23x11-w200/dwosb-don-alphonso-bol201226-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Silvester mit Polenböller",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "„Das Böllerverbot ist zum Synonym für alles geworden“",
+      "teaser": "Familienväter, Feuerwerksfans und Stammkunden pilgern in das Industriegebiet in Eitorf, um beim Marktführer Weco Silvesterfeuerwerk direkt aus der Werkhalle abzuholen. Der Besuch zeigt ein anderes Land, als die Verbotsdebatte es zeichnet.",
+      "url": "https://www.welt.de/wirtschaft/plus6b33cc855a25007e0a37029d/feuerwerk-zu-silvester-das-boellerverbot-ist-zum-synonym-fuer-alles-geworden.html",
+      "image_url": "https://images.welt.de/6b33cc855a25007e0a37029d/d895cbd098d1ab04b7118e9bb7b02027/ci23x11-w200/gettyimages-664296420-jpg",
+      "image_title": "Raketen von Weco",
+      "topic": "Feuerwerk",
+      "author": "Benedikt Fuest"
+    },
+    {
+      "title": "Die Wärmepumpen-Rechnung geht für viele nicht auf – selbst die Befürworter wissen das",
+      "teaser": "Wie rechnet sich eine Wärmepumpe im Vergleich zu einer neuen Gastherme? Eine aktuelle Studie liefert ernüchternde Beispiele. Besonders in Mehrfamilienhäusern droht die Rechnung nicht aufzugehen. Und neue Förderregeln könnten das Problem verschärfen.",
+      "url": "https://www.welt.de/finanzen/plus6b2a727d5d22e006c25def18/strom-die-waermepumpen-rechnung-geht-fuer-viele-nicht-auf-selbst-die-befuerworter-wissen-das.html",
+      "image_url": "https://images.welt.de/6b2a727d5d22e006c25def18/3400c047e9c0527bf940900028e00900/ci23x11-w200/1557d8a6-9e39-4995-9915-e6338d74e579-srgb-kopie-jpg",
+      "image_title": "Wärmepumpe an einem alten Mehrfamilienhaus in Bayern: Die Rechnung geht oft nicht auf",
+      "topic": "Hohe Stromkosten",
+      "author": "Michael Fabricius"
+    },
+    {
       "title": "Gewinnen Sie Ihren TUI-Reisegutschein",
       "teaser": "Packen Sie die Koffer, denn mit dem monatlichen exklusiven Reisegewinnspiel und etwas Glück könnte es für Sie als WELT-Abonnent bald in den nächsten Urlaub gehen!",
       "url": "https://www.welt.de/weltplus/gewinnspiele/plus6a83fb64a87e8142c31d37ba/reise-gewinnspiel-im-september-einen-1000-reisegutschein-sichern.html",
       "image_url": "https://images.welt.de/6a83fb64a87e8142c31d37ba/46f0089954360fbc6ad39245d7471029/ci23x11-w200/dwosb-gewinnspiele-reise-schnittbogen-neu-jpg",
       "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
       "topic": "Reiseträume für WELT-ABONNENTEN"
-    },
-    {
-      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
-      "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
-      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
-      "image_url": "https://images.welt.de/6b365d78a11b8fcd31850537/065403000a6bb53bee39b4f8b2302073-master/ci23x11-w200/1798706155177-afp-e3pk6qe-jpg",
-      "image_title": "Iran's Foreign Minsiter Abbas Araghchi speaks during a visit to the destroyed Shajareh Taybeh primary school in Minab, in Iran's Hormozgan province on Decemer 31, 2026. In the early hours of the US and Israel's war with Iran in late February, the school in southern Iran was hit, killing at least 73 boys and 47 girls among more than 150 fatalities, Iranian officials had said. (Photo by ATTA KENARE / AFP)",
-      "topic": "Gegenseitige Drohungen",
-      "author": "Daniel-Dylan Böhmer"
-    },
-    {
-      "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
-      "teaser": "Deutschland befindet sich in einem Abstiegsstrudel, den Angela Merkel und ihre Nachfolger zu verantworten haben. Und die Neujahrsansprache von Friedrich Merz macht wenig Hoffnung, dass sich dies ändert. Dabei wäre es so einfach.",
-      "url": "https://www.welt.de/debatte/plus6b363152e383b776c4d3b90a/neujahrsansprache-glaubt-merz-eigentlich-noch-selbst-das-alles-was-er-da-sagt.html",
-      "image_url": "https://images.welt.de/6b363152e383b776c4d3b90a/db971651e59a4aebca30cbb88f04d626/ci23x11-w200/dwosb-ulf-poschardt-orange",
-      "image_title": "WELT-Autor Ulf Poschardt",
-      "topic": "Neujahrsansprache",
-      "author": "Ulf Poschardt"
-    },
-    {
-      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
-      "teaser": "Die negative Seite des Schweigens ist ein entscheidender Faktor bei vielen Trennungen, sagt der Psychologe Reinhard Haller. Er hat einen Tipp, wie man auf alltägliches Ghosting reagieren sollte.",
-      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
-      "image_url": "https://images.welt.de/69807d4afa531953d5218e94/1c94b74bdad2ff5e68fd44ccbc12f668-master/ci23x11-w200/gettyimages-159955152-jpg",
-      "image_title": "Serious brunette woman and man on the beach",
-      "topic": "Kommunikation",
-      "author": "Marie-Luise Goldmann"
-    },
-    {
-      "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
-      "teaser": "Deutschland befindet sich in einem Abstiegsstrudel, den Angela Merkel und ihre Nachfolger zu verantworten haben. Und die Neujahrsansprache von Friedrich Merz macht wenig Hoffnung, dass sich dies ändert. Dabei wäre es so einfach.",
-      "url": "https://www.welt.de/debatte/plus6b363152e383b776c4d3b90a/neujahrsansprache-glaubt-merz-eigentlich-noch-selbst-das-alles-was-er-da-sagt.html",
-      "image_url": "https://images.welt.de/6b363152e383b776c4d3b90a/db971651e59a4aebca30cbb88f04d626/ci23x11-w200/dwosb-ulf-poschardt-orange",
-      "image_title": "WELT-Autor Ulf Poschardt",
-      "topic": "Neujahrsansprache",
-      "author": "Ulf Poschardt"
-    },
-    {
-      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
-      "teaser": "Der Lateinamerika-Experte Elliott Abrams sieht gute Gründe für den US-Angriff auf Kuba. Sogar für ein weiteres Land hielte er diese Politik für sinnvoll. Aber die Herausforderungen und Risiken für Trump sind enorm.",
-      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
-      "image_url": "https://images.welt.de/6b360a0fa11b8fcd3184ff58/c00cbd9ecd7186f7640f69bf92d0d1a1-master/ci23x11-w200/456253033-jpg",
-      "image_title": "Arbeitete schon unter Ronald Reagan: Elliott Abrams",
-      "topic": "Ex-Präsidentenberater",
-      "author": "Annett Meiritz"
     },
     {
       "title": "Gewinnen Sie ein Apple MacBook Air",
@@ -93,14 +99,6 @@
       "image_url": "https://images.welt.de/6b2102fb21942aee3d5349bf/b0f0eaeb8aea5707ef7a9584f4b181e3/ci23x11-w200/dwosb-gewinnspiele-kreuzwort-schnittbogen-jpg",
       "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
       "topic": "Gewinnspiele exklusiv für Abonnenten"
-    },
-    {
-      "title": "So entstehen Ihre Gewinnspiel-Aktionen",
-      "teaser": "Wer hinter den Gewinnspielen von WELT steht – und wie sie funktionieren, das erfahren Sie hier!",
-      "url": "https://www.welt.de/weltplus/gewinnspiele/",
-      "image_url": "https://images.welt.de/698484c482b7e6e05f51b404/d25734faaa5eeac5bd5de678e8059dd1/ci23x11-w200/dwosb-erklaertext-gewinnspiel-schnittbogen-jpg",
-      "image_title": "Gewinnen Sie einen Mega-Eurojackpot-Systemschein im Wert von 924 Euro – noch wurde der Jackpot nicht geknackt.",
-      "topic": "Gewinnspiele: Ein Blick hinter die Kulissen"
     },
     {
       "title": "Alltag smarter, gesünder und effizienter gestalten – das erwartet Sie beim KI-Pass",
@@ -126,6 +124,24 @@
       "image_title": "Entscheidungen rund um die Pflege müssen gründlich abgewogen werden. Denn früher oder später sind in alle betroffen. Es geht nicht nur um viel Geld, sondern auch das Wohlergehen",
       "topic": "WELT Pflege-Pass",
       "author": "Daniel Eckert"
+    },
+    {
+      "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
+      "teaser": "Die USA sind kriegsmüde, der Iran liegt wirtschaftlich am Boden und Israel ist mit dem Regierungswechsel beschäftigt. Experten sehen kaum Erfolgschancen für eine neue Offensive gegen Teheran. Und dennoch mehren sich die Anzeichen für eine Eskalation.",
+      "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
+      "image_url": "https://images.welt.de/6b365d78a11b8fcd31850537/065403000a6bb53bee39b4f8b2302073-master/ci23x11-w200/1798706155177-afp-e3pk6qe-jpg",
+      "image_title": "Iran's Foreign Minsiter Abbas Araghchi speaks during a visit to the destroyed Shajareh Taybeh primary school in Minab, in Iran's Hormozgan province on Decemer 31, 2026. In the early hours of the US and Israel's war with Iran in late February, the school in southern Iran was hit, killing at least 73 boys and 47 girls among more than 150 fatalities, Iranian officials had said. (Photo by ATTA KENARE / AFP)",
+      "topic": "Gegenseitige Drohungen",
+      "author": "Daniel-Dylan Böhmer"
+    },
+    {
+      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
+      "teaser": "Der Lateinamerika-Experte Elliott Abrams sieht gute Gründe für den US-Angriff auf Kuba. Sogar für ein weiteres Land hielte er diese Politik für sinnvoll. Aber die Herausforderungen und Risiken für Trump sind enorm.",
+      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
+      "image_url": "https://images.welt.de/6b360a0fa11b8fcd3184ff58/c00cbd9ecd7186f7640f69bf92d0d1a1-master/ci23x11-w200/456253033-jpg",
+      "image_title": "Arbeitete schon unter Ronald Reagan: Elliott Abrams",
+      "topic": "Ex-Präsidentenberater",
+      "author": "Annett Meiritz"
     },
     {
       "title": "„Habe nicht realisiert, dass mir alle Gliedmaßen fehlten“ – Wie der Krieg in die Westukraine kommt",
@@ -155,22 +171,13 @@
       "author": "Sabine Menkens"
     },
     {
-      "title": "„Was früher als Hardcore wahrgenommen wurde, gilt heute als Blümchen-Sex“",
-      "teaser": "In der Sexualität stellt Therapeutin Heike Melzer eine „Verrohung“ fest – mit fatalen Folgen für das Beziehungsleben. Männer und Frauen treffe diese Entwicklung auf unterschiedliche Weise. Inzwischen behandele sie auffällig viele Sexualstraftäter.",
-      "url": "https://www.welt.de/politik/deutschland/plus695d261d8dd8bd1bb409883f/beziehung-und-sex-was-frueher-als-hardcore-wahrgenommen-wurde-gilt-heute-als-bluemchen-sex.html",
-      "image_url": "https://images.welt.de/695d261d8dd8bd1bb409883f/6aee21f7955263b5050891321572ef14/ci23x11-w200/dr-med-heike-melzer-gross-jpg",
-      "image_title": "Heike Melzer, Sexualtherapeutin",
-      "topic": "Sexuelle Verrohung",
-      "author": "Uma Sostmann"
-    },
-    {
-      "title": "„Maximal ungerecht und nicht zu erklären“, sagen die Grünen",
-      "teaser": "„Wirtschaftsweiser“ Truger erklärt eine Erhöhung der Mehrwertsteuer für kaum vermeidbar. Damit löst er Entrüstung in der Opposition im Bundestag aus. Die SPD erklärt, wofür sie jetzt bei der Union werben will.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-maximal-ungerecht-und-nicht-zu-erklaeren-sagen-die-gruenen.html",
-      "image_url": "https://images.welt.de/6b34ddc4c30273e51803e288/e98beaa1d24abea1ea527882af304465-master/ci23x11-w200/592776302-jpg",
-      "image_title": "Finanzminister Lars Klingbeil (SPD, l.) und Bundeskanzler Friedrich Merz (CDU)",
-      "topic": "Erhöhung der Mehrwertsteuer?",
-      "author": "Janne Thomsen"
+      "title": "Der große Satelliten-Rausch – Wie der Mensch den Himmel für immer verändert",
+      "teaser": "Rund 17.000 Satelliten kreisen bereits um die Erde. Hunderttausende weitere sind geplant. Neue Technologien versprechen gigantische Geschäfte, doch der Boom birgt gewaltige Risiken.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2f4fe45a25007e0a36b8dc/raumfahrt-der-grosse-satelliten-rausch-wie-der-mensch-den-himmel-fuer-immer-veraendert.html",
+      "image_url": "https://images.welt.de/6b2f4fe45a25007e0a36b8dc/95e0963e93a61d25196369d3b50978c4-master/ci23x11-w200/dpa-com-261205-936-165646-jpg",
+      "image_title": "Lichtspuren von dutzenden Satelliten über der Atacama-Wüste in Nordchile: „Sternbilder kann man dann nicht mehr erkennen.“",
+      "topic": "Raumfahrt",
+      "author": "Benedikt Fuest"
     },
     {
       "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
@@ -207,15 +214,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Nächste Auto-Generation",
       "author": "Christoph Kapalschinski"
-    },
-    {
-      "title": "„Das Böllerverbot ist zum Synonym für alles geworden“",
-      "teaser": "Familienväter, Feuerwerksfans und Stammkunden pilgern in das Industriegebiet in Eitorf, um beim Marktführer Weco Silvesterfeuerwerk direkt aus der Werkhalle abzuholen. Der Besuch zeigt ein anderes Land, als die Verbotsdebatte es zeichnet.",
-      "url": "https://www.welt.de/wirtschaft/plus6b33cc855a25007e0a37029d/feuerwerk-zu-silvester-das-boellerverbot-ist-zum-synonym-fuer-alles-geworden.html",
-      "image_url": "https://images.welt.de/6b33cc855a25007e0a37029d/d895cbd098d1ab04b7118e9bb7b02027/ci23x11-w200/gettyimages-664296420-jpg",
-      "image_title": "Raketen von Weco",
-      "topic": "Feuerwerk",
-      "author": "Benedikt Fuest"
     },
     {
       "title": "Bis zu 217 Prozent staatliche Förderung – für wen die neue Rente jetzt ein Muss ist",
@@ -353,13 +351,22 @@
       "author": "Elke Naters"
     },
     {
-      "title": "Des gemeyn-grünen Volcks Geschrey ob dero osmanischen Hochherrschaften Feuer-Werck zu Neukölln",
-      "teaser": "Silvester ist der höchste Feiertag der Low-Trust-Society: Kein Wunder, dass die verängstigte Beuteklasse nach Verboten für feierfreudige Regelbrecher und neue Sitten ruft.",
-      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b353ad8fe4745e33048ffb2/silvester-mit-polenboeller-des-gemeyn-gruenen-volcks-geschrey-ob-dero-osmanischen-hochherrschaften-feuer-werck-zu-neukoelln.html",
-      "image_url": "https://images.welt.de/6b353ad8fe4745e33048ffb2/520bd2aadb37fc8989444eae55e0ea36/ci23x11-w200/dwosb-don-alphonso-bol201226-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Silvester mit Polenböller",
-      "author": "Don Alphonso"
+      "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
+      "teaser": "Man kennt das: Das Konzert des Jahres soll im Sommer sein, doch schon im Winter sind die Karten weg. Wenn Sie eins oder einige der wichtigsten Konzerte nicht verpassen wollen: Hier sind die Spielorte, Termine und Ticketchancen.",
+      "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
+      "image_url": "https://images.welt.de/6b2bdd27e9cfd9da2668f397/74a04a87527ddf596e96b074e40e3df6/ci23x11-w200/gettyimages-1228533089-jpg",
+      "image_title": "Nick Cave kommt ohne die Bad Seeds",
+      "topic": "Tourneen 2027",
+      "author": "Michael Pilz"
+    },
+    {
+      "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
+      "teaser": "Die negative Seite des Schweigens ist ein entscheidender Faktor bei vielen Trennungen, sagt der Psychologe Reinhard Haller. Er hat einen Tipp, wie man auf alltägliches Ghosting reagieren sollte.",
+      "url": "https://www.welt.de/kultur/plus69807d4afa531953d5218e94/kommunikation-beim-narzissmus-hat-das-schweigen-die-funktion-eines-doppelten-schwertes.html",
+      "image_url": "https://images.welt.de/69807d4afa531953d5218e94/1c94b74bdad2ff5e68fd44ccbc12f668-master/ci23x11-w200/gettyimages-159955152-jpg",
+      "image_title": "Serious brunette woman and man on the beach",
+      "topic": "Kommunikation",
+      "author": "Marie-Luise Goldmann"
     },
     {
       "title": "Leben wir in einer Computersimulation?",
@@ -389,13 +396,13 @@
       "author": "Jakob Hayner"
     },
     {
-      "title": "7 Indizien, dass wir 2026 endgültig verblödet sind",
-      "teaser": "„Timmy“, die „Superintelligenz“ oder die Generation Schieß-mich-tot: Auch jenseits der Politik war 2026 ein alarmierendes Jahr. Auf dem Prüfstand: unsere geistige Gesundheit.",
-      "url": "https://www.welt.de/kultur/plus6b323cfba11b8fcd3184bd00/jahresrueckblick-von-ki-wahnsinn-bis-protein-hype-sieben-indizien-dass-wir-2026-verbloedet-sind.html",
-      "image_url": "https://images.welt.de/6b323cfba11b8fcd3184bd00/e0c78014d051bca0323d782bc34102fd-master/ci23x11-w200/dpa-com-261223-935-1826446-jpg",
-      "image_title": "Timmys Schuld war es nicht, dass die Deutschen den Verstand verloren",
-      "topic": "Von „Timmy“ bis „Protein“",
-      "author": "Marcus Woeller"
+      "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
+      "teaser": "Deutschland befindet sich in einem Abstiegsstrudel, den Angela Merkel und ihre Nachfolger zu verantworten haben. Und die Neujahrsansprache von Friedrich Merz macht wenig Hoffnung, dass sich dies ändert. Dabei wäre es so einfach.",
+      "url": "https://www.welt.de/debatte/plus6b363152e383b776c4d3b90a/neujahrsansprache-glaubt-merz-eigentlich-noch-selbst-das-alles-was-er-da-sagt.html",
+      "image_url": "https://images.welt.de/6b363152e383b776c4d3b90a/db971651e59a4aebca30cbb88f04d626/ci23x11-w200/dwosb-ulf-poschardt-orange",
+      "image_title": "WELT-Autor Ulf Poschardt",
+      "topic": "Neujahrsansprache",
+      "author": "Ulf Poschardt"
     },
     {
       "title": "Die Tücken des Erinnerns",
@@ -434,13 +441,13 @@
       "author": "Rebecca Brodsky"
     },
     {
-      "title": "Das Kalkül hinter Donald Trumps Angriff",
-      "teaser": "Eine Militäraktion zur Befreiung Kubas wäre nicht nur illegal, sondern kontraproduktiv. Es reicht ein Warnschuss der USA. Schon jetzt hat der US-Präsident in der Karibik viel erreicht.",
-      "url": "https://www.welt.de/debatte/plus6b322635a11b8fcd3184b995/kuba-das-kalkuel-hinter-donald-trumps-angriff.html",
-      "image_url": "https://images.welt.de/6b322635a11b8fcd3184b995/292101b5debea2389ce13b6455b280aa/ci23x11-w200/dpa-com-261228-99-683258-jpg",
-      "image_title": "Little Havana (Florida): Exilkubaner feiern Donald Trump",
-      "topic": "Kuba",
-      "author": "Alan Posener"
+      "title": "„Fünf Tage Scheinfasten, das ist der ideale Reiz für die Gesundheit im Januar oder Februar“",
+      "teaser": "Ernährung, Fasten, Bewegung, gesunde Reize für den Körper. Ernährungsmediziner Andreas Michalsen zeigt, welche einfachen Veränderungen das Fundament für ein gesünderes Jahr legen. Sein erster Rat hat weder mit Sport noch mit Essen zu tun.",
+      "url": "https://www.welt.de/gesundheit/plus6b25308034f03482bf1dabf3/ernaehrung-fuer-menschen-mit-einem-echten-jahresvorsatz-halte-ich-fasten-fuer-den-optimalen-einstieg.html",
+      "image_url": "https://images.welt.de/6b25308034f03482bf1dabf3/5a641601fbf811aae2dc476c585dd56a-master/ci23x11-w200/73df40f5-0302-48c8-952f-af876948e3d1-987aad1f-1079-4cb2-b1f3-8fd8b817ad69-jpg",
+      "image_title": "Prof. Andreas Michalsen",
+      "topic": "Gesünder leben",
+      "author": "Rouven Chlebna"
     },
     {
       "title": "„Diese Faktoren stabilisieren die Psyche stärker, als viele denken“",
@@ -522,15 +529,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Schon wieder ein Jahr vorbei",
       "author": "Louis Polczynski"
-    },
-    {
-      "title": "„Ich habe sehr viele Kontaktabbrüche begleitet. Und rate Eltern zu dieser letzten Nachricht“",
-      "teaser": "Die Familie gilt als lebenslange Verbindung – und doch brechen manche Kinder den Kontakt zu ihren Eltern ab. Dabei kündigt sich dieser drastische Schritt oft lange vorher an. Expertin Claudia Haarmann vermittelt seit 20 Jahren in solchen Fällen.",
-      "url": "https://www.welt.de/gesundheit/plus6b12a083ddca4313c1253037/familie-viele-kinder-sagen-mir-in-der-therapie-meine-eltern-wissen-gar-nicht-wer-ich-wirklich-bin.html",
-      "image_url": "https://images.welt.de/6b12a083ddca4313c1253037/565eca9a28ab8708061c651f96ffe545-master/ci23x11-w200/r-thekla-ehling-4389-jpg",
-      "image_title": "Die Psychotherapeutin Claudia Haarmann",
-      "topic": "Zerstrittene Familie",
-      "author": "Lynn Pinders"
     },
     {
       "title": "Was die NSDAP-Mitgliederkartei über die Vergangenheit unserer Vorfahren verrät",
@@ -740,13 +738,13 @@
       "author": "Lynn Pinders"
     },
     {
-      "title": "Durchsuchen Sie hier die NSDAP-Kartei",
-      "teaser": "Wer war Mitglied in der NSDAP? Als WELT-Abonnent können Sie jetzt 12,7 Millionen Dokumente der Hitler-Partei schnell und einfach durchsuchen.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b114cb05dd56e60f2c8b523/nsdap-mitgliederkartei-so-durchsuchen-sie-12-7-millionen-karteikarten-der-nazi-partei.html",
-      "image_url": "https://images.welt.de/6b114cb05dd56e60f2c8b523/208acba30da3ff6a4f237f69ac170233/ci23x11-w200/dwosb-nsdap-akten-02-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Mitglieder-Suche",
-      "author": "Sven-Felix Kellerhoff"
+      "title": "Die Wärmepumpen-Rechnung geht für viele nicht auf – selbst die Befürworter wissen das",
+      "teaser": "Wie rechnet sich eine Wärmepumpe im Vergleich zu einer neuen Gastherme? Eine aktuelle Studie liefert ernüchternde Beispiele. Besonders in Mehrfamilienhäusern droht die Rechnung nicht aufzugehen. Und neue Förderregeln könnten das Problem verschärfen.",
+      "url": "https://www.welt.de/finanzen/plus6b2a727d5d22e006c25def18/strom-die-waermepumpen-rechnung-geht-fuer-viele-nicht-auf-selbst-die-befuerworter-wissen-das.html",
+      "image_url": "https://images.welt.de/6b2a727d5d22e006c25def18/3400c047e9c0527bf940900028e00900/ci23x11-w200/1557d8a6-9e39-4995-9915-e6338d74e579-srgb-kopie-jpg",
+      "image_title": "Wärmepumpe an einem alten Mehrfamilienhaus in Bayern: Die Rechnung geht oft nicht auf",
+      "topic": "Hohe Stromkosten",
+      "author": "Michael Fabricius"
     },
     {
       "title": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",
@@ -758,13 +756,13 @@
       "author": "Christoph Lemmer"
     },
     {
-      "title": "„Folgen Sie meinem Plan, bringen Sie Ihren Blutzucker binnen sieben Tagen in den Normalbereich“",
-      "teaser": "Sport senkt das Diabetes-Risiko nicht, und Übergewicht erhöht es auch nicht zwangsläufig. Der führende Experte Professor Roy Taylor erklärt den relevanten Mechanismus im Körper und welche Schritte den Prozess sicher umkehren.",
-      "url": "https://www.welt.de/gesundheit/plus6acb8fea61b3d4c01d3e33c1/diabetes-risiko-folgen-sie-meinem-plan-bringen-sie-ihren-blutzucker-binnen-7-tagen-in-den-normalbereich.html",
-      "image_url": "https://images.welt.de/6acb8fea61b3d4c01d3e33c1/e965aa7cc4d28dc7a6b53927be0a3841/ci23x11-w200/417895957-guzelian-jpg",
-      "image_title": "Professor Roy Taylor der Newcastle University ist einer der führenden englischen Diabetes-Experten",
-      "topic": "Stoffwechsel-Experte",
-      "author": "Roy Taylor"
+      "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
+      "teaser": "Deutschland verliert seine wirtschaftliche Stärke, während Kosten für Rente, Soziales und Verteidigung steigen. Der Ökonom Hans-Werner Sinn erklärt, warum die Deutschen auf Wohlstand verzichten müssen und welche unbequemen Wahrheiten die Politik verschweigt.",
+      "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
+      "image_url": "https://images.welt.de/6b290c84cb4650fa248ac9c6/819dcb9c942385da63a7ee6dca665225-master/ci23x11-w200/641603710-jpg",
+      "image_title": "Hans-Werner Sinn",
+      "topic": "Ökonom Hans-Werner Sinn",
+      "author": "Michael Höfling"
     }
   ]
 }

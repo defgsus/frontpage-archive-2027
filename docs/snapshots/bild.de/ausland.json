@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:14+00:00",
+  "timestamp": "2027-01-01T07:54:07+00:00",
   "url": "https://www.bild.de/news/ausland/news-ausland/home-15681774.bild.html",
   "response": {
     "status": 200
@@ -50,10 +50,10 @@
   ],
   "articles": [
     {
-      "title": "Live-Ticker: Gewalt und Randale in der Silvesternacht",
+      "title": "Live-Ticker: Krawalle, Explosionen und zwei Tote in der Silvesternacht",
       "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/93b5305c74ad4dd08e3217199ceb5a41,fff48849?w=656",
-      "image_title": "Live-Ticker: Gewalt und Randale in der Silvesternacht"
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/507c90d164a6fb2a22d2262eb42e8042,5bd06f93?w=656",
+      "image_title": "Live-Ticker: Krawalle, Explosionen und 2 Tote in der Silvesternacht"
     },
     {
       "title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
@@ -70,7 +70,7 @@
     {
       "title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?",
       "url": "https://www.bild.de/leben-wissen/reisen/luxus-chalet-in-den-dolomiten-wuerden-sie-hierfuer-16-000-euro-pro-nacht-zahlen-6b2f97fa68d0740077b89940",
-      "image_url": "https://images.bild.de/6b2f97fa68d0740077b89940/0bfd0187977661c957b513c3573e9d75,981e87f1?w=320",
+      "image_url": "https://images.bild.de/6b2f97fa68d0740077b89941/7ffbd3e3f0e39acd95e3a4283aa48834,bb10a64e?w=320",
       "image_title": "Luxus-Chalet in den Dolomiten: Würden Sie hierfür 16.000 Euro pro Nacht zahlen?"
     },
     {
@@ -219,6 +219,12 @@
       "image_title": "Nach Unglück in den Bergen: Toter Vater rettet Sohn das Leben"
     },
     {
+      "title": "Helfer auf Autobahn überfahren: Tödlicher Unfall am Silvesterabend",
+      "url": "https://www.bild.de/news/ausland/helfer-auf-autobahn-ueberfahren-toedlicher-unfall-am-silvesterabend-6b374bfb1b31058e323d43b9",
+      "image_url": "https://images.bild.de/6b374bfb1b31058e323d43b9/d690b449d00b7d4174270c788a172a82-miniSquare,e7072705?w=320",
+      "image_title": "Helfer auf Autobahn überfahren: Tödlicher Unfall am Silvesterabend"
+    },
+    {
       "title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus",
       "url": "https://www.bild.de/news/ausland/panik-im-strassburger-muenster-mann-loest-mit-allahu-akbar-rufen-grosseinsatz-aus-6b3697d01d7a486efc5e7326",
       "image_url": "https://images.bild.de/6b3697d01d7a486efc5e7326/cf9b4185db1e1ec8b07e247b3b99d290,e62d80f8?w=320",
@@ -229,12 +235,6 @@
       "url": "https://www.bild.de/news/ausland/mutter-rettete-ihr-das-leben-schauspielerin-kriegt-stromschlag-unter-der-dusche-6b3672efa11b8fcd3185066f",
       "image_url": "https://images.bild.de/6b3672efa11b8fcd3185066f/2e7b80b65a750a407704039c2dc14f9d,f21914b6?w=320",
       "image_title": "Mutter rettete ihr das Leben: Schauspielerin kriegt Stromschlag unter der Dusche"
-    },
-    {
-      "title": "Überlebende schildern den Horror: „Mein Rücken brannte, ich krabbelte die Treppe hoch“",
-      "url": "https://www.bild.de/news/ausland/sie-fuerchteten-selbst-eine-katastrophe-whatsapp-chats-entlarven-die-todesbar-betreiber-6b3275f4d4ca574e749cc72d",
-      "image_url": "https://images.bild.de/6b3275f4d4ca574e749cc72d/2237fadc92db83dae8e1c50fe5e9128d,79ec60e0?w=320",
-      "image_title": "Überlebende schildern den Horror: „Mein Rücken brannte, ich krabbelte die Treppe hoch“"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:09+00:00",
+  "timestamp": "2027-01-01T07:54:04+00:00",
   "url": "https://www.heise.de/tp/",
   "response": {
     "status": 200
@@ -19,6 +19,12 @@
     }
   ],
   "articles": [
+    {
+      "title": "Science-Fiction in der DDR: Sterne über dem Sozialismus",
+      "teaser": "Kooperation statt Kanonendonner, Kontakt statt Krieg der Welten: Wie die Defa friedliche Delegationen ins All sandte – und was man vom Ost-Sci-Fi lernen kann.",
+      "url": "https://www.heise.de/article/Science-Fiction-in-der-DDR-Sterne-ueber-dem-Sozialismus-11570787.html",
+      "image_title": "Raumschiff im All"
+    },
     {
       "title": "KI und die deutsche Kunst, keine Fehler zu machen",
       "teaser": "Wer Fehler vermeiden will, muss manchmal welche machen dürfen. Die Forschung zur Fehlerkultur wirft ein interessantes Licht auf Deutschlands Umgang mit KI.",
@@ -127,12 +133,6 @@
       "image_title": "Havanna, Kuba - 4. Mai 2026: Das pulsierende Herz der Innenstadt von Havanna, die einzigartige koloniale Architektur der Stadt und nationale Flaggen unter der hellen karibischen Sonne."
     },
     {
-      "title": "Öffentlich-rechtlicher Rundfunk: Das Los ist unbestechlich",
-      "teaser": "Mehr Vielfalt durch Zufall? Teile des Programms auszulosen, würde das Selbstverständnis der Programmmacher herausfordern. Ein Debattenbeitrag.",
-      "url": "https://www.heise.de/article/Oeffentlich-rechtlicher-Rundfunk-Das-Los-ist-unbestechlich-11569775.html",
-      "image_title": "Lostrommel mit Kugeln, die verschiedene Rundfunkangebote symbolisieren."
-    },
-    {
       "title": "Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien",
       "url": "https://www.heise.de/article/Angriff-auf-Kuba-Das-Voelkerrecht-gilt-auch-fuer-Demokratien-11572441.html",
       "image_title": "Havanna, Kuba - 4. Mai 2026: Das pulsierende Herz der Innenstadt von Havanna, die einzigartige koloniale Architektur der Stadt und nationale Flaggen unter der hellen karibischen Sonne."
@@ -142,8 +142,8 @@
       "url": "https://www.heise.de/article/Boellerverbot-Wie-lange-will-Deutschland-noch-warten-11570797.html"
     },
     {
-      "title": "US-Botschafter drängt Belgien: Nehmt unser Gas – oder Risiko mit Russland!",
-      "url": "https://www.heise.de/article/US-Botschafter-draengt-Belgien-Nehmt-unser-Gas-oder-Risiko-mit-Russland-11571739.html"
+      "title": "Katherina Reiche bremst Erneuerbare – und ignoriert digitale Netzlösungen",
+      "url": "https://www.heise.de/article/Katherina-Reiche-bremst-Erneuerbare-und-ignoriert-digitale-Netzloesungen-11572985.html"
     },
     {
       "title": "Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien",

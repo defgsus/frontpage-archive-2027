@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:16+00:00",
+  "timestamp": "2027-01-01T07:54:10+00:00",
   "url": "https://www.bild.de/politik/ausland/politik-ausland/home-15683414.bild.html",
   "response": {
     "status": 200
@@ -50,9 +50,27 @@
   ],
   "articles": [
     {
-      "title": "Großeinsatz der Polizei in Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen",
+      "title": "Überraschende Neujahrsansprache: Selenskyj verspottet Russland als „Huhn“",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-praesident-selenskyj-vergleicht-russland-mit-einem-huhn-6b373a87a11b8fcd31850ec9",
+      "image_url": "https://images.bild.de/6b373a87a11b8fcd31850ec9/2867f7c546e0a0a33baf0c91e4e7d512,a4e3d8e7?w=656",
+      "image_title": "Ukraine-Präsident Selenskyj vergleicht Russland mit einem Huhn"
+    },
+    {
+      "title": "Autozölle bei 35 Prozent: Trump eskaliert im Handelsstreit mit Kanada",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/usa-donald-trump-erhoeht-die-autozoelle-fuer-kanada-auf-35-prozent-6b3738ab5a25007e0a373543",
+      "image_url": "https://images.bild.de/6b3738ab5a25007e0a373543/46209467f838e2557d61d6016bee1fb2,dc2e9b7c?w=320",
+      "image_title": "USA: Donald Trump erhöht die Autozölle für Kanada auf 35 Prozent"
+    },
+    {
+      "title": "Kriege, Skandale, Wahlniederlage: Trumps Jahr der bitteren Pleiten!",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/kriege-skandale-wahlniederlage-trumps-jahr-der-bitteren-pleiten-6b35415cc30273e51803ed56",
+      "image_url": "https://images.bild.de/6b35415cc30273e51803ed57/2b1af7c73dc63a2b2a47bff4691df47c,fa530f51?w=320",
+      "image_title": "Kriege, Skandale, Wahlniederlage: Trumps Jahr der bitteren Pleiten!"
+    },
+    {
+      "title": "Großeinsatz in Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen",
       "url": "https://www.bild.de/politik/ausland-und-internationales/grosseinsatz-der-polizei-in-strassburg-panik-in-kirche-nach-allahu-akbar-rufen-6b368a4fa11b8fcd318507de",
-      "image_url": "https://images.bild.de/6b368a4fa11b8fcd318507de/450cbe89a6005928b9e37e22e936a39f,5a7664ab?w=656",
+      "image_url": "https://images.bild.de/6b368a4fa11b8fcd318507de/6b1870e329df776ef31911975ac6ca56,5a7664ab?w=320",
       "image_title": "Straßburg: Panik in Kirche nach „Allahu Akbar“-Rufen"
     },
     {
@@ -64,25 +82,28 @@
     {
       "title": "Kongress nicht informiert: Wird der Kuba-Angriff für Trump zur Falle?",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
-      "image_url": "https://images.bild.de/6b33d84da11b8fcd3184de34/ef9d3fa60abf070c3f57d6ee27c3d710,d7133dd4?w=320",
+      "image_url": "https://images.bild.de/6b33d84da11b8fcd3184de34/348c24e406b739ac6cd47b4583311ae1,cb5caef3?w=656",
       "image_title": "Kongress nicht informiert: Wird der Kuba-Angriff für Trump zur Falle?"
     },
     {
-      "title": "Tausende Tote, Kokain-Boom: EU sagt Drogen-Kartellen für 2027 den Kampf an",
+      "title": "Tausende Tote, Kokain-Schwemme: EU sagt Drogen-Kartellen für 2027 den Kampf an",
+      "teaser": "Brüssel will Kartellbosse grenzübergreifend verfolgen und ihre Finanzströme austrocknen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/eu-kommissar-brunner-jagd-auf-drogenbosse-ueber-grenzen-hinweg-6b36202a5a25007e0a372719",
-      "image_url": "https://images.bild.de/6b36202a5a25007e0a372719/c52595fb6d6415c457ff1422d818fe11,b1ec2fb1?w=320",
+      "image_url": "https://images.bild.de/6b36202a5a25007e0a372719/7db2dc39307dde5731bdfbbd85862ccc-landscape,488129c8?w=320",
       "image_title": "EU-Kommissar Brunner: Jagd auf Drogenbosse über Grenzen hinweg"
     },
     {
       "title": "Premier Magyar bricht Urlaub ab: Brutaler Mord an Mädchen (†9) schockt Ungarn",
+      "teaser": "In Ungarn soll ein Nachbar ein Kind getötet haben. War es ein rassistischer Mord?",
       "url": "https://www.bild.de/politik/ausland-und-internationales/brutaler-mord-an-roma-maedchen-9-schockt-ungarn-premier-magyar-bricht-urlaub-ab-6b3648ebd56e026981ee8b2e",
-      "image_url": "https://images.bild.de/6b3648ebd56e026981ee8b30/d5270dea7da861b1ad885ba62b046e34,d96e3d6c?w=320",
+      "image_url": "https://images.bild.de/6b3648ebd56e026981ee8b2e/97beec551f068e94a1433eefe100b6fe,180e28b4?w=320",
       "image_title": "Brutaler Mord an Roma-Mädchen (†9) schockt Ungarn: Premier Magyar bricht Urlaub ab"
     },
     {
-      "title": "Neues Gesetz: Trump sperrt China-Autos aus!",
+      "title": "Verkaufsverbot bis 2042: Trump sperrt China-Autos aus!",
+      "teaser": "Ein US-Gesetz verbietet chinesische Autos bis mindestens 2042.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/trump-sperrt-chinesische-autos-bis-mindestens-2042-aus-6b3653cea11b8fcd318504a1",
-      "image_url": "https://images.bild.de/6b3653cea11b8fcd318504a2/57ec118297a3f58999d4a7fa4f8d953d,6c0f9d5d?w=656",
+      "image_url": "https://images.bild.de/6b3653cea11b8fcd318504a1/6d08189c1659efb709a7431c5b07ba1f-landscape,fc3c3249?w=320",
       "image_title": "Trump sperrt chinesische Autos bis mindestens 2042 aus"
     },
     {
@@ -196,27 +217,6 @@
       "url": "https://www.bild.de/politik/ausland-und-internationales/niederlaendische-banken-sparplattformen-wegen-hackergefahr-gesperrt-6b34a9155a25007e0a370d77",
       "image_url": "https://images.bild.de/6b34a9155a25007e0a370d77/e8c03459f03d23b50f422c9d64ba2229-landscape,e7a6d7c6?w=320",
       "image_title": "Niederländische Banken: Sparplattformen wegen Hackergefahr gesperrt"
-    },
-    {
-      "title": "Nach Angriff auf Kuba: Machen Putin und Xi jetzt Trump nach?",
-      "teaser": "Der Kuba-Angriff liefert Moskau sowie Peking eine Ausrede, doch keinen Kriegsgrund.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/nach-angriff-auf-kuba-machen-putin-und-xi-jetzt-trump-nach-6b33af4f6f599241500fedf2",
-      "image_url": "https://images.bild.de/6b33af4f6f599241500fedf2/939ab2f17c965cac0d54682e736e8cdf-landscape,190409a7?w=320",
-      "image_title": "Nach Angriff auf Kuba: Machen Putin und Xi jetzt Trump nach?"
-    },
-    {
-      "title": "Ukraine-Präsident im Exklusiv-Interview: Nach dem Krieg will Selenskyj mit der Familie ans Meer",
-      "teaser": "Ukraines Präsident spricht über verlorene Zeit als Vater.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/selenskyj-nach-dem-krieg-will-er-mit-seiner-familie-ans-meer-6b3373855a25007e0a36f6cc",
-      "image_url": "https://images.bild.de/6b3373855a25007e0a36f6cc/3a7a38f978861d775505cef26eaef627,f2d14097?w=320",
-      "image_title": "Selenskyj: Nach dem Krieg will er mit seiner Familie ans Meer"
-    },
-    {
-      "title": "Ihr Büro musste weichen: Trumps Ballsaal sorgt für Ärger mit Melania",
-      "teaser": "Der Abriss ihres Büros soll die First Lady verärgert haben.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ihr-buero-musste-weichen-trumps-ballsaal-sorgt-fuer-aerger-mit-melania-6b33eabd5cb2b33fceb1683d",
-      "image_url": "https://images.bild.de/6b33eabd5cb2b33fceb1683d/2bfc3a32cd2ab3b53d9a24da629ff25f,3a663a1c?w=320",
-      "image_title": "Ihr Büro musste weichen: Trumps Ballsaal sorgt für Ärger mit Melania"
     },
     {
       "title": "Waltz rechtfertigt Kuba-Angriff: „Trump tat nur seine Pflicht“",

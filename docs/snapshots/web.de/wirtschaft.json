@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:09+00:00",
+  "timestamp": "2027-01-01T07:54:02+00:00",
   "url": "https://web.de/magazine/wirtschaft/",
   "response": {
     "status": 200
@@ -38,22 +38,22 @@
   ],
   "articles": [
     {
+      "title": "Bankrott und Zahlungsstopp in Chinas Immobilienbranche",
+      "url": "https://web.de/magazine/wirtschaft/gericht-erklaert-evergrandes-immobilientochter-bankrott-43104112",
+      "topic": "Wirtschaft",
+      "image_url": "https://i0.web.de/image/324/43104324,pd=1,f=responsive169-w950/evergrande-logo-china.jpg"
+    },
+    {
       "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
       "url": "https://web.de/magazine/wirtschaft/usa-kuendigen-35-prozent-zoll-autos-kanada-43103040",
-      "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/042/43103042,pd=1,f=responsive169-w950/usa-kanada.jpg"
+      "topic": "Handelskonflikt",
+      "image_url": "https://i0.web.de/image/042/43103042,pd=1,f=responsive169-w450/usa-kanada.jpg"
     },
     {
-      "title": "Spritpreise springen um Mitternacht",
-      "url": "https://web.de/magazine/wirtschaft/tankrabatt-preissprung-zapfsaeulen-erwartet-43103018",
+      "title": "China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
+      "url": "https://web.de/magazine/wirtschaft/china-gegebener-zeit-us-autoverbot-43103984",
       "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/586/43103586,pd=1,f=responsive169-w450/tankrabatt-12-uhr-regel-tanken-enden.jpg"
-    },
-    {
-      "title": "Es drohen teilweise Leerstände: Chaos an Tankstellen",
-      "url": "https://web.de/magazine/wirtschaft/tankrabatts-chaos-tankstellen-drohen-leerstaende-43102494",
-      "topic": "Tankrabatt endet",
-      "image_url": "https://i0.web.de/image/590/43102590,pd=4,f=responsive169-w450/aktuelle-entwicklung-spritpreise-leverkusen.jpg"
+      "image_url": "https://i0.web.de/image/986/43103986,pd=1,f=responsive169-w450/auto-china-2026.jpg"
     },
     {
       "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:15+00:00",
+  "timestamp": "2027-01-01T07:54:09+00:00",
   "url": "https://www.bild.de/politik/inland/politik-inland/home-15682786.bild.html",
   "response": {
     "status": 200
@@ -50,9 +50,27 @@
   ],
   "articles": [
     {
+      "title": "Tankrabatt weg, Steuern rauf: Nach Mitternacht kam der Tank-Schock",
+      "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
+      "image_url": "https://images.bild.de/6b3612781dbc9f294681e27d/b31b838facd62bb3e721b5dac775162c,d1ed8436?w=656",
+      "image_title": "Tankrabatt weg, Steuern rauf: Nach Mitternacht kam der Tank-Schock"
+    },
+    {
+      "title": "„d-you“ startet Samstag: Wie sicher ist die neue Ausweis-App der Regierung?",
+      "url": "https://www.bild.de/politik/inland/so-sicher-ist-die-neue-app-fuer-ausweise-d-you-von-der-bundesregierung-6b3652bd4c0bb151399da1bf",
+      "image_url": "https://images.bild.de/6b3652bd4c0bb151399da1bf/ade01ae025669ef0af68cfefbe2d316e,52a20c9b?w=320",
+      "image_title": "So sicher ist die neue App für Ausweise d-you von der Bundesregierung"
+    },
+    {
+      "title": "BILD-Netto-Rechner: Wie viel teurer wird 2027 für meine Familie?",
+      "url": "https://www.bild.de/politik/inland/aenderungen-2027-wo-mehr-geld-bleibt-und-was-teurer-wird-6b3631c6a11b8fcd3185023c",
+      "image_url": "https://images.bild.de/6b3631c6a11b8fcd3185023d/d4edb00bbabec5fc0e7a9c60aa4495db,6a8e0a6a?w=320",
+      "image_title": "Änderungen 2027: Wo mehr Geld bleibt – und was teurer wird"
+    },
+    {
       "title": "Iran-Krieg, Siegmund-Wahl, WM-Blamage: Das Jahr 2026 in Eilmeldungen",
       "url": "https://www.bild.de/politik/inland/iran-krieg-siegmund-wahl-wm-blamage-das-jahr-2026-in-eilmeldungen-6b3672745a25007e0a372ca2",
-      "image_url": "https://images.bild.de/6b3672745a25007e0a372ca3/07fbf137e60665095bb9dbcfa57c8769,24250427?w=656",
+      "image_url": "https://images.bild.de/6b3672745a25007e0a372ca3/07fbf137e60665095bb9dbcfa57c8769,24250427?w=320",
       "image_title": "Iran-Krieg, Siegmund-Wahl, WM-Blamage: Das Jahr 2026 in Eilmeldungen"
     },
     {
@@ -64,25 +82,28 @@
     {
       "title": "Interne Fraktionsklausur: AfD plant Renten-Angriff auf Schwarz-Rot",
       "url": "https://www.bild.de/politik/inland/interne-fraktionsklausur-afd-plant-renten-angriff-auf-schwarz-rot-6b360ffb5a25007e0a3725c1",
-      "image_url": "https://images.bild.de/6b360ffb5a25007e0a3725c2/c8d0ebbe4462cf703eb5bb054f00bcb5,21ce3110?w=320",
+      "image_url": "https://images.bild.de/6b360ffb5a25007e0a3725c2/c8d0ebbe4462cf703eb5bb054f00bcb5,21ce3110?w=656",
       "image_title": "Interne Fraktionsklausur: AfD plant Renten-Angriff auf Schwarz-Rot"
     },
     {
       "title": "Das könnte Ihr Bildungsurlaub sein: Lamas streicheln, Bier brauen, Clown sein",
+      "teaser": "Sachsen führt 2027 drei bezahlte Weiterbildungstage für Beschäftigte ein.",
       "url": "https://www.bild.de/politik/inland/lamas-streicheln-bier-brauen-das-alles-kann-bildungsurlaub-sein-6b326595d4ca574e749cc558",
-      "image_url": "https://images.bild.de/6b326595d4ca574e749cc558/894417a8bee5be3aaf02de95ce8ad477,9e3bbd0a?w=320",
+      "image_url": "https://images.bild.de/6b326595d4ca574e749cc558/9ac3ec962722008b7ed217d1a11f3d64-landscape,e2d2cefa?w=320",
       "image_title": "Lamas streicheln, Bier brauen: Das alles kann Bildungsurlaub sein."
     },
     {
-      "title": "Teuer-Schock zum Jahreswechsel: Die bittere Spritpreis-Prognose für die Silvesternacht",
+      "title": "Das passiert ab 0 Uhr an der Tanke: Die bittere Spritpreis-Prognose für die Silvesternacht",
+      "teaser": "BILD erklärt, wie teuer der Sprit zum Jahreswechsel wirklich wird und wann sie am tanken.",
       "url": "https://www.bild.de/politik/inland/tankrabatt-endet-sprit-koennte-bis-zu-30-cent-teurer-werden-6b34fdd65a25007e0a371723",
-      "image_url": "https://images.bild.de/6b34fdd65a25007e0a371724/5ee51c0a20705429e4e25a0677f2a5fa,7bf52c51?w=320",
+      "image_url": "https://images.bild.de/6b34fdd65a25007e0a371723/ccce4c01448309c2deba0f53f4335ae7-landscape,9397b2d7?w=320",
       "image_title": "Tankrabatt endet: Sprit könnte bis zu 30 Cent teurer werden"
     },
     {
       "title": "Wer hat sie dort angebracht?: Wirbel um Palästina-Flagge im Büro von Eralp",
+      "teaser": "Die Frage ist: Wer hat die Flagge dort aufgehängt? Die Politikerin selbst schweigt bisher.",
       "url": "https://www.bild.de/politik/inland/elif-eralp-will-berlin-regieren-wirbel-um-palaestina-flagge-in-ihrem-buero-6b35df555a25007e0a37233f",
-      "image_url": "https://images.bild.de/6b35df555a25007e0a372340/b24ec622fcd7c5b654fcc2a48f312f1a,9dd4641a?w=656",
+      "image_url": "https://images.bild.de/6b35df555a25007e0a37233f/3e810fbf481d50286c871cd1a54f1117,67206a33?w=320",
       "image_title": "Elif Eralp: Wirbel um Palästina-Flagge in ihrem Büro"
     },
     {
@@ -196,27 +217,6 @@
       "url": "https://www.bild.de/politik/inland/bahn-chefin-palla-drei-service-plaene-fuer-2027-6b33affea11b8fcd3184d9f7",
       "image_url": "https://images.bild.de/6b33affea11b8fcd3184d9f7/b7d5fb9d687a15465bb249f02b0abd31,928f9c61?w=320",
       "image_title": "Bahn-Chefin Palla: Drei Service-Pläne für 2027"
-    },
-    {
-      "title": "Eine bessere Rente!: Was die neuen Vorsorgedepots bieten",
-      "teaser": "Ab 2027 fördert der Staat das Altersvorsorgedepot mit bis zu 540 Euro jährlich.",
-      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-2027-bis-zu-540-euro-foerderung-anbieter-im-check-6b325c49a11b8fcd3184c0a6",
-      "image_url": "https://images.bild.de/6b325c49a11b8fcd3184c0a6/2a627f536037e9980851f5e86b13a650,63afaf6f?w=320",
-      "image_title": "Altersvorsorgedepot 2027: Bis zu 540 Euro Förderung, Anbieter im Check"
-    },
-    {
-      "title": "Wie stehen Sie da? Was können Sie heute tun?: Machen Sie jetzt Ihren Renten-Check!",
-      "teaser": "Jeder hat jetzt eine echte Chance, die eigene Rente aufzubessern: mit Geld vom Staat. Checken Sie hier, wie gut Ihre Vorsorge bisher ist und was Sie jetzt verbessern können",
-      "url": "https://www.bild.de/politik/inland/bild-rentencheck-so-steht-es-um-ihre-rente-6b30e9f9af4ae44d7fcffe2b",
-      "image_url": "https://images.bild.de/6b30e9f9af4ae44d7fcffe2b/6c3c22ba44bb6d2269005e02c4e123e5,c1b05a34?w=320",
-      "image_title": "BILD-Rentencheck: So steht es um Ihre Rente"
-    },
-    {
-      "title": "BKA-Lagebild 2025 zu Gewalt gegen Einsatzkräfte: Jeden Tag 300 Angriffe auf Polizisten",
-      "teaser": "2025 wurden laut BKA 109.494 Beamte Opfer von Gewalt.",
-      "url": "https://www.bild.de/politik/inland/gewalt-gegen-polizisten-bka-zaehlt-109-494-betroffene-6b34f477a11b8fcd3184f02b",
-      "image_url": "https://images.bild.de/6b34f477a11b8fcd3184f02b/62edaa1fe306cd470df1f72b442b6b5b-landscape,42676db0?w=320",
-      "image_title": "Gewalt gegen Polizisten: BKA zählt 109.494 Betroffene"
     },
     {
       "title": "Neujahrsansprache des Bundeskanzlers: Merz fordert Arbeit „mit Herz und Hand“",

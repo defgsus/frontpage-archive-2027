@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:05+00:00",
+  "timestamp": "2027-01-01T07:54:00+00:00",
   "url": "https://www.bild.de/unterhaltung/startseite/unterhaltung/show-16804710.bild.html",
   "response": {
     "status": 200
@@ -50,39 +50,51 @@
   ],
   "articles": [
     {
+      "title": "Selfie nach Schönheits-OP: Neues Jahr, neues Gesicht für Bill Kaulitz",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/bill-kaulitz-zeigt-sich-nach-schoenheits-op-neues-jahr-neues-gesicht-6b3742e8a11b8fcd31850f4a",
+      "image_url": "https://images.bild.de/6b3742e8a11b8fcd31850f4b/3adde0e5a1e661785e2f5a374fb2731e,3d54d815?w=656",
+      "image_title": "Bill Kaulitz zeigt sich nach Schönheits-OP: Neues Jahr, neues Gesicht"
+    },
+    {
+      "title": "Ex-Google-Chef Schmidt ankert vor St. Barth: 153 Jachten! Tech-Milliardäre feiern teuerste Silvester-Party",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/silvester-auf-st-barth-150-luxus-jachten-und-google-milliardaere-6b34dc6905caf6f0d91259ae",
+      "image_url": "https://images.bild.de/6b34dc6905caf6f0d91259af/c2fb0ed04daf1c401ee676231c2e327a,eb952e2c?w=320",
+      "image_title": "Silvester auf St. Barth: 150 Luxus-Jachten und Google-Milliardäre"
+    },
+    {
+      "title": "Seit einem Jahr verheiratet und Dieter Bohlen findet es toll: „Ich kann quasi machen, worauf ich Lust habe“",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/dieter-bohlen-findet-ehe-mit-carina-toll-ich-kann-quasi-machen-worauf-ich-lust-habe-6b35f8bba11b8fcd3184fe60",
+      "image_url": "https://images.bild.de/6b35f8bba11b8fcd3184fe61/cd3e50e0a6536d1f9a7049d008230596,77a90b0e?w=320",
+      "image_title": "Dieter Bohlen findet Ehe mit Carina toll: „Ich kann quasi machen, worauf ich Lust habe“"
+    },
+    {
+      "title": "Liebes-Chaos und Traumhochzeit: Die geheimen Pläne für GZSZ 2027",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-2027-bild-verraet-exklusiv-die-plaene-zum-jubilaeum-6b36841aa11b8fcd31850770"
+    },
+    {
       "title": "Padre Guilherme lässt Pisa tanzen: Silvester mit Gottes Mann am DJ-Pult",
-      "url": "https://www.bild.de/unterhaltung/musik/padre-guilherme-ist-gottes-mann-am-dj-pult-6b3659934c0bb151399da247",
-      "image_url": "https://images.bild.de/6b3659934c0bb151399da247/1af1beaecbad8f24c9890fae37ddab3b,66be7b6b?w=656",
-      "image_title": "Padre Guilherme ist Gottes Mann am DJ-Pult"
+      "url": "https://www.bild.de/unterhaltung/musik/padre-guilherme-ist-gottes-mann-am-dj-pult-6b3659934c0bb151399da247"
     },
     {
-      "title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/grosses-fell-feuerwerk-zum-neuen-jahr-bezosfrau-lauren-kuschelt-mit-pelz-clique-durch-aspen-6b3654715a25007e0a372ac9",
-      "image_url": "https://images.bild.de/6b3654715a25007e0a372ac9/0ae826a02c11a6fbf2cba448d76a8d79,c636090e?w=320",
-      "image_title": "Mit Fell ins neue Jahr!: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen"
-    },
-    {
-      "title": "Sie ist die Nachfolgerin von Kiwi: Silvester-Premiere für ZDF-Moderatorin",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/lena-kesting-vom-skispringen-zur-silvestershow-am-brandenburger-tor-6b27c4288046f03a1d38e7fc",
-      "image_url": "https://images.bild.de/6b27c4288046f03a1d38e7fd/3d498ffbb65fa855865c4b94b80f1ff5,1350b00f?w=320",
-      "image_title": "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor"
+      "title": "Großes Fell-Feuerwerk zum neuen Jahr: Bezos’ Frau Lauren kuschelt mit Pelz-Clique durch Aspen",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/grosses-fell-feuerwerk-zum-neuen-jahr-bezosfrau-lauren-kuschelt-mit-pelz-clique-durch-aspen-6b3654715a25007e0a372ac9"
     },
     {
       "title": "Claudia Obert: Die Neujahrsansprache der Reality-Kanzlerin",
-      "url": "https://www.bild.de/unterhaltung/claudia-obert-die-neujahrsansprache-der-reality-kanzlerin-6b3527f105caf6f0d9126276"
-    },
-    {
-      "title": "Jahreswechsel in Miami: Cathy Hummels ist Silvester entspannt am Strand",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/cathy-hummels-so-feiert-sie-silvester-mit-sohn-ludwig-in-miami-6b369b5f5a25007e0a372eff"
+      "url": "https://www.bild.de/unterhaltung/claudia-obert-die-neujahrsansprache-der-reality-kanzlerin-6b3527f105caf6f0d9126276",
+      "image_url": "https://images.bild.de/6b3527f105caf6f0d9126277/8899f31e3cc6eef8b261e6d4922bc199,de73bc5b?w=992",
+      "image_title": "Claudia Obert: Die Neujahrsansprache der Reality-Kanzlerin"
     },
     {
       "title": "Trash Table Folge 19: Der Reality-Jahresrückblick beim „Trash Table“",
-      "url": "https://www.bild.de/unterhaltung/trash-table-folge-19-der-reality-jahresrueckblick-beim-trash-table-6b3519fc5a25007e0a371a28"
+      "url": "https://www.bild.de/unterhaltung/trash-table-folge-19-der-reality-jahresrueckblick-beim-trash-table-6b3519fc5a25007e0a371a28",
+      "image_url": "https://images.bild.de/6b3519fc5a25007e0a371a28/c98591d1a09cb65be932a993603003a5,33eee9e1?w=304",
+      "image_title": "Trash Table Folge 19: Der Reality-Jahresrückblick beim „Trash Table“"
     },
     {
       "title": "Dieb selbst gefilmt: Leyla Heiter am Strand von Mallorca beklaut",
       "url": "https://www.bild.de/unterhaltung/dieb-selbst-gefilmt-leyla-heiter-am-strand-von-mallorca-beklaut-6b363c8b5a25007e0a372933",
-      "image_url": "https://images.bild.de/6b363c8b5a25007e0a372934/06ec0a7dc50ba5ccb53112b82be53dbf,d831a546?w=992",
+      "image_url": "https://images.bild.de/6b363c8b5a25007e0a372933/26497798c9abaa21ad7fbd317df586a3-landscape,a96cbb58?w=304",
       "image_title": "Dieb selbst gefilmt: Leyla Heiter am Strand von Mallorca beklaut"
     },
     {
@@ -98,21 +110,16 @@
       "image_title": "BILD-Vize Tanja May exklusiv in der Garderobe: Dieses Geheimnis verrät Silbereisens vor seiner Show"
     },
     {
-      "title": "Schlange stehen in New York: Laura und Pietro stecken in Touri-Wahnsinn fest",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/schlange-stehen-in-new-york-laura-und-pietro-stecken-in-touri-wahnsinn-fest-6b34aba390300480bed20c4e",
-      "image_url": "https://images.bild.de/6b34aba390300480bed20c4e/a7ca95de0edee28d45743756bde93b2b-landscape,108d4263?w=304",
-      "image_title": "Schlange stehen in New York: Laura und Pietro stecken in Touri-Wahnsinn fest"
-    },
-    {
-      "title": "Poptitan zum Tod von Judith Lefeber: „Alles nur geliehen“",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/dieter-bohlen-zum-tod-von-judith-lefeber-alles-nur-geliehen-6b2f9d2f5a25007e0a36bd37",
-      "image_url": "https://images.bild.de/6b2f9d2f5a25007e0a36bd37/a3ce6c10828b1a283c8d235a088dc7f3-landscape,692988cc?w=304",
-      "image_title": "Dieter Bohlen zum Tod von Judith Lefeber: „Alles nur geliehen“"
+      "title": "Jahreswechsel in Miami: Cathy Hummels ist Silvester entspannt am Strand",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/cathy-hummels-so-feiert-sie-silvester-mit-sohn-ludwig-in-miami-6b369b5f5a25007e0a372eff",
+      "image_url": "https://images.bild.de/6b369b5f5a25007e0a372f00/ca73321eb8501678e727232f7b68112f,aff07b8c?w=656",
+      "image_title": "Cathy Hummels: So feiert sie Silvester mit Sohn Ludwig in Miami"
     },
     {
       "title": "Nachbarn alarmieren Polizei: Einbrecher dringen in Haus von Horst Lichter ein",
+      "teaser": "Horst Lichter spricht über ein Jahr voller Angst und Schrecken.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/horst-lichter-einbrecher-dringen-in-sein-haus-ein-6b3696a6a11b8fcd31850877",
-      "image_url": "https://images.bild.de/6b3696a6a11b8fcd31850878/7fd559e1c67596cc34f29353b43f0692,56016a34?w=656",
+      "image_url": "https://images.bild.de/6b3696a6a11b8fcd31850877/8d49c90cd28d7f1b87e7f1a287274177,650a0c44?w=320",
       "image_title": "Horst Lichter: Einbrecher dringen in sein Haus ein"
     },
     {
@@ -130,13 +137,6 @@
       "image_title": "Janni Hönscheid und Peer Kusmagk: Nachbarn riefen die Polizei! Neue Details zur Trennung"
     },
     {
-      "title": "„Ich kann machen, worauf ich Lust habe“: „Ich kann quasi machen, worauf ich Lust habe“",
-      "teaser": "Dieter Bohlen verrät BILD das Geheimnis seiner glücklichen Ehe mit Carina.",
-      "url": "https://www.bild.de/unterhaltung/stars-und-leute/dieter-bohlen-findet-ehe-mit-carina-toll-ich-kann-quasi-machen-worauf-ich-lust-habe-6b35f8bba11b8fcd3184fe60",
-      "image_url": "https://images.bild.de/6b35f8bba11b8fcd3184fe60/d3c6aa19b681e09379b160085dd0bfc9,7551a1d8?w=320",
-      "image_title": "Dieter Bohlen findet Ehe mit Carina toll: „Ich kann quasi machen, worauf ich Lust habe“"
-    },
-    {
       "title": "Von „Narnia“ bis „Star Wars“: Diese Newcomer werden die Show-Stars von 2027",
       "teaser": "2027 könnte für diese Schauspieler und Musiker das große Jahr werden.",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/stars-2027-von-narnia-bis-star-wars-diese-10-namen-sollten-sie-sich-merken-6b2a54e69418357c2b2fca40",
@@ -144,9 +144,16 @@
       "image_title": "Stars 2027: Von „Narnia“ bis „Star Wars“! Diese 10 Namen sollten Sie sich merken"
     },
     {
-      "title": "Vorschau GZSZ heute auf RTL+: Warnt Katrin Kaltenbach noch rechtzeitig?",
+      "title": "Sie ist die Nachfolgerin von Kiwi: Silvester-Premiere für ZDF-Moderatorin",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/lena-kesting-vom-skispringen-zur-silvestershow-am-brandenburger-tor-6b27c4288046f03a1d38e7fc",
+      "image_url": "https://images.bild.de/6b27c4288046f03a1d38e7fd/3d498ffbb65fa855865c4b94b80f1ff5,1350b00f?w=656",
+      "image_title": "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor"
+    },
+    {
+      "title": "Vorschau GZSZ heute auf RTL+: Warnt Katrin Kaltenbach vor dem drohenden Desaster?",
+      "teaser": "Bei GZSZ entdeckt Katrin Unstimmigkeiten und muss über eine Warnung entscheiden.",
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-heute-auf-rtl-kaltenbach-droht-ein-bitteres-erwachen-6b3628a4b4dce2e65c89e014",
-      "image_url": "https://images.bild.de/6b3628a4b4dce2e65c89e014/0916deb502ba878b4ff5e3578ac7fe7a,9673a4a9?w=656",
+      "image_url": "https://images.bild.de/6b3628a4b4dce2e65c89e014/fa74ff6c64a0ef3d3b79736929e71b47-landscape,7f0686e7?w=320",
       "image_title": "GZSZ heute auf RTL+: Kaltenbach droht ein bitteres Erwachen"
     },
     {
@@ -169,13 +176,6 @@
       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/dinner-for-one-2026-wann-und-wo-laeuft-der-silvester-klassiker-heute-676a7b9e826c293bcab81b5f",
       "image_url": "https://images.bild.de/676a7b9e826c293bcab81b5f/04568447e0d7a6714d167fff2c3a6592,d0f50e0e?w=320",
       "image_title": "Dinner for One 2026: Wann und wo läuft der Silvester-Klassiker heute?"
-    },
-    {
-      "title": "TV-Welt trauert: „Jerks“-Autor mit 43 Jahren gestorben",
-      "teaser": "Er schrieb einige der erfolgreichsten deutschen Comedy-Serien.",
-      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/johannes-boss-ist-tot-jerks-autor-mit-43-jahren-gestorben-6b364485a11b8fcd3185036f",
-      "image_url": "https://images.bild.de/6b364485a11b8fcd3185036f/6fb7779783fc2675a70f067fc99c485e,a7859aa1?w=320",
-      "image_title": "Johannes Boss ist tot: „Jerks“-Autor mit 43 Jahren gestorben"
     },
     {
       "title": "GZSZ-Star im Steckbrief: Was wissen Sie über Anna-Katharina Fecher?",

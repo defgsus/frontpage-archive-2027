@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:05+00:00",
+  "timestamp": "2027-01-01T07:53:59+00:00",
   "url": "https://web.de/magazine/ratgeber/",
   "response": {
     "status": 200
@@ -39,7 +39,7 @@
   "articles": [
     {
       "title": "Diese Änderungen treten ab Januar in Kraft",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-43042990",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-januar-2027-verbraucher-43042990",
       "topic": "Wichtig für Verbraucher",
       "image_url": "https://i0.web.de/image/438/43045438,pd=2,f=responsive169-w950.jpg"
     },
@@ -54,6 +54,18 @@
       "url": "https://web.de/magazine/reise/videos/besten-sommerurlaub-buchen-43099854",
       "topic": "Video Tourismusforscher erklärt",
       "image_url": "https://i0.web.de/image/588/43099588,pd=2,f=responsive169-w450/sommerurlaub-fruehes-buchen-lohnt.jpg"
+    },
+    {
+      "title": "Wenn der Jahreswechsel aufs Gemüt schlägt",
+      "url": "https://web.de/magazine/gesundheit/videos/jahreswechsel-aufs-gemuet-schlaegt-43091916",
+      "topic": "Video Neujahrsblues",
+      "image_url": "https://i0.web.de/image/918/43091918,pd=2,f=responsive169-w450/vorproduktion-neujahrsdepression-jahreswechsel-auf.jpg"
+    },
+    {
+      "title": "Rauchstopp: Diese Tricks erleichtern die ersten Tage",
+      "url": "https://web.de/magazine/gesundheit/rauchstopp-tricks-erleichtern-tage-43104072",
+      "topic": "Gesundheit",
+      "image_url": "https://i0.web.de/image/074/43104074,pd=1,f=responsive169-w450/zigaretten-liegen-uebereinandergestapelt-tisch.jpg"
     },
     {
       "title": "2027 sportliche Ziele erreichen: So hältst du deine Neujahrsvorsätze durch",
@@ -74,28 +86,22 @@
       "image_url": "https://i0.web.de/image/682/43096682,pd=2,f=responsive169-w450/neuronales-netzwerkkonzept-ki-cognitive-computing.jpg"
     },
     {
-      "title": "Silvesterläufe: Nationale Athleten im Fokus in Bozen und Trier",
-      "url": "https://web.de/magazine/gesundheit/silvesterlaeufe-nationale-athleten-fokus-bozen-trier-43100958",
-      "topic": "Runner’s World",
-      "image_url": "https://i0.web.de/image/960/43100960,pd=1,f=responsive169-w450.jpg"
+      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/drahtbuegel-sektflasche-nennt-40388322",
+      "topic": "Haben Sie es gewusst?",
+      "image_url": "https://i0.web.de/image/694/41660694,pd=3,f=responsive169-w450/sektkorken.jpg"
     },
     {
-      "title": "Fit ins neue Jahr?",
-      "url": "https://web.de/magazine/gesundheit/fit-jahr-anti-kater-mittel-43099296",
-      "topic": "Gesundheit",
-      "image_url": "https://i0.web.de/image/298/43099298,pd=1,f=responsive169-w450/haelt-kapseln-hand.jpg"
+      "title": "Kann Eierlikör schlecht werden?",
+      "url": "https://web.de/magazine/ratgeber/essen-trinken/haltbarkeit-eierlikoer-schlecht-43067032",
+      "topic": "Offen und verschlossen",
+      "image_url": "https://i0.web.de/image/272/43067272,pd=1,f=responsive169-w450/eierlikoer-glas-flasche.jpg"
     },
     {
       "title": "Was unterscheidet Prosecco, Sekt, Champagner & Co?",
       "url": "https://web.de/magazine/ratgeber/videos/essen-trinken/unterscheidet-prosecco-sekt-champagner-co-43093140",
       "topic": "Video Es gibt deutliche Unterschiede",
       "image_url": "https://i0.web.de/image/142/43093142,pd=1,f=responsive169-w450/vorproduktion-unterscheidet-prosecco-sekt-champagn.jpg"
-    },
-    {
-      "title": "Wie heißt eigentlich der Drahtbügel auf einer Sektflasche?",
-      "url": "https://web.de/magazine/ratgeber/essen-trinken/nennt-drahtbuegel-sektflasche-40388322",
-      "topic": "Haben Sie es gewusst?",
-      "image_url": "https://i0.web.de/image/694/41660694,pd=3,f=responsive169-w450/sektkorken.jpg"
     },
     {
       "title": "Schluss mit gewöhnlichem Raclette",
@@ -116,10 +122,28 @@
       "image_url": "https://i0.web.de/image/440/43100440,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Öko-Test findet Ewigkeitschemikalien in allen geprüften Weizenprodukten",
-      "url": "https://web.de/magazine/ratgeber/essen-trinken/oeko-test-ewigkeitschemikalien-geprueften-weizenprodukten-43098498",
-      "topic": "Worauf man achten kann",
-      "image_url": "https://i0.web.de/image/318/43099318,pd=2,f=responsive169-w450.jpg"
+      "title": "Aus alt mach neu: Ist zirkuläres Bauen etwas für mich?",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/alt-mach-zirkulaeres-bauen-43104328",
+      "topic": "Finanzen & Verbraucher",
+      "image_url": "https://i0.web.de/image/330/43104330,pd=1,f=responsive169-w450/sonne-scheint-geruest-neubau-hindurch.jpg"
+    },
+    {
+      "title": "Spritpreise: Tankrabatt und 12-Uhr-Regel enden",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/spritpreise-tankrabatt-12-uhr-regel-enden-43104194",
+      "topic": "Video Preissprung zu Neujahr",
+      "image_url": "https://i0.web.de/image/196/43104196,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Tanken, Medikamente und Nahverkehr: Das wird 2027 alles teurer",
+      "url": "https://web.de/magazine/ratgeber/videos/finanzen-verbraucher/tanken-medikamente-nahverkehr-2027-teurer-43103766",
+      "topic": "Video Preissteigerungen",
+      "image_url": "https://i0.web.de/image/768/43103768,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "So funktioniert die Vorabpauschale für Fondsparer",
+      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/funktioniert-vorabpauschale-fondsparer-43103898",
+      "topic": "Finanzen & Verbraucher",
+      "image_url": "https://i0.web.de/image/900/43103900,pd=1,f=responsive169-w450/smartphone-display-aktienkurse.jpg"
     },
     {
       "title": "Grüne Happen fürs Brot: So ziehen Sie Microgreens zu Hause",
@@ -128,34 +152,22 @@
       "image_url": "https://i0.web.de/image/788/43101788,pd=1,f=responsive169-w450/keimlinge-butterbrot.jpg"
     },
     {
-      "title": "Nachlassakte: Auch Nichtbeteiligte können Einblick erhalten",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/nachlassakte-nichtbeteiligte-einblick-43101754",
-      "topic": "Finanzen & Verbraucher",
-      "image_url": "https://i0.web.de/image/756/43101756,pd=1,f=responsive169-w450/justitia-statue-gegenlicht.jpg"
-    },
-    {
-      "title": "Warum man an Silvester noch mal den Stromzähler ablesen sollte",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/silvester-stromzaehler-abgelesen-43095768",
-      "topic": "Wichtiger Stichtag",
-      "image_url": "https://i0.web.de/image/858/43095858,pd=2,f=responsive169-w450/stromzaehler.jpg"
-    },
-    {
-      "title": "Achtung, Betrugsversuch: Extrem kurze Frist setzt Sparkassen-Kunden unter Druck",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/betrugsmasche-sparkassen-kunden-42893564",
-      "topic": "Aktuelle Betrugsmaschen",
-      "image_url": "https://i0.web.de/image/788/43095788,pd=2,f=responsive169-w450/logo-sparkassen-app-pushtan-display-smartphones.jpg"
-    },
-    {
-      "title": "So lange haben die Geschäfte an Silvester 2026 geöffnet",
-      "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/oeffnungszeiten-silvester-2026-supermaerkte-schliessen-43092594",
-      "topic": "Öffnungszeiten",
-      "image_url": "https://i0.web.de/image/300/43093300,pd=3,f=responsive169-w450/einkaufen-supermarkt.jpg"
-    },
-    {
       "title": "Warum man Kronkorken nicht in den Restmüll werfen sollte",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-richtig-entsorgen-restmuell-falsche-wahl-41910716",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/kronkorken-restmuell-schlechte-idee-41910716",
       "topic": "Recycling",
       "image_url": "https://i0.web.de/image/842/41910842,pd=3,f=responsive169-w450/kronkorken.jpg"
+    },
+    {
+      "title": "Heizen mit Wärmepumpe wird 2027 günstiger",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/heizen-waermepumpen-2027-guenstiger-43096346",
+      "topic": "Energiekosten",
+      "image_url": "https://i0.web.de/image/454/43096454,pd=1,f=responsive169-w450/waermepumpe.jpg"
+    },
+    {
+      "title": "Auch im Balkonkasten: Diese Pflanzen trotzen dem Winter",
+      "url": "https://web.de/magazine/ratgeber/haus-garten/balkonkasten-pflanzen-trotzen-winter-43103968",
+      "topic": "Haus & Garten",
+      "image_url": "https://i0.web.de/image/970/43103970,pd=1,f=responsive169-w450/bluehende-fetthenne-blumenbeet.jpg"
     },
     {
       "title": "Weihnachtsbaum: Nach dem Fest in den Garten?",
@@ -170,46 +182,34 @@
       "image_url": "https://i0.web.de/image/756/40857756,pd=2,f=responsive169-w450/verzwifelter.jpg"
     },
     {
-      "title": "Heizen mit Wärmepumpe wird 2027 günstiger",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/heizen-waermepumpe-2027-guenstiger-43096346",
-      "topic": "Energiekosten",
-      "image_url": "https://i0.web.de/image/454/43096454,pd=1,f=responsive169-w450/waermepumpe.jpg"
-    },
-    {
-      "title": "Weihnachtsstern düngen: Dieses einfache Hausmittel hilft",
-      "url": "https://web.de/magazine/ratgeber/haus-garten/weihnachtsstern-duengen-hausmittel-gelingt-besten-42950188",
-      "topic": "Beliebte Winterpflanze",
-      "image_url": "https://i0.web.de/image/250/42950250,pd=1,f=responsive169-w450/weihnachtsstern.jpg"
-    },
-    {
       "title": "1000 km Dauertest Chike E-Kids: Kann das Kindertaxi im Alltag überzeugen?",
       "url": "https://web.de/magazine/auto/1000-km-dauertest-chike-e-kids-kindertaxi-alltag-ueberzeugen-43087684",
       "topic": "Bike-X",
       "image_url": "https://i0.web.de/image/686/43087686,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Mercedes 240 D 3.0 und Audi 100 5E als Pioniere: Warum musste es ein 5-Zylinder-Motor sein?",
-      "url": "https://web.de/magazine/auto/mercedes-240-d-30-audi-100-5e-pioniere-5-zylinder-motor-43102718",
-      "topic": "auto motor und sport",
-      "image_url": "https://i0.web.de/image/720/43102720,pd=1,f=responsive169-w450.jpg"
+      "title": "E-Gravelbikes von Cube, Bulls, KTM & mehr im Test: Die besten E-Gravelbikes im Test!",
+      "url": "https://web.de/magazine/auto/e-gravelbikes-cube-bulls-ktm-test-besten-e-gravelbikes-test-43104354",
+      "topic": "Bike-X",
+      "image_url": "https://i0.web.de/image/356/43104356,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Opel Corsa A GSi im Fahrbericht: Hier hat der Fahrer noch alle Hände voll zu tun",
-      "url": "https://web.de/magazine/auto/opel-corsa-a-gsi-fahrbericht-fahrer-haende-voll-43102714",
-      "topic": "auto motor und sport",
-      "image_url": "https://i0.web.de/image/716/43102716,pd=1,f=responsive169-w450.jpg"
+      "title": "Ein Zweitakter namens Doppelbock: Preisgekrönter Zweitakt-Zweizylinder",
+      "url": "https://web.de/magazine/auto/zweitakter-namens-doppelbock-preisgekroenter-zweitakt-zweizylinder-43104350",
+      "topic": "Motorrad-Online",
+      "image_url": "https://i0.web.de/image/352/43104352,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "30 Jahre Mercedes SLK 230 Kompressor: Ein Roadster zwischen Fürstenhof und Paparazzi",
-      "url": "https://web.de/magazine/auto/30-jahre-mercedes-slk-230-kompressor-roadster-fuerstenhof-paparazzi-43102544",
-      "topic": "auto motor und sport",
-      "image_url": "https://i0.web.de/image/546/43102546,pd=1,f=responsive169-w450.jpg"
+      "title": "Österreich verschärft Strafen für Temposünder und Drängler",
+      "url": "https://web.de/magazine/auto/oesterreich-verschaerft-strafen-temposuender-draengler-43104206",
+      "topic": "Neue Bußgelder",
+      "image_url": "https://i0.web.de/image/208/43104208,pd=2,f=responsive169-w450/strafenkatalog-verkehrsdelikte-oesterreich.jpg"
     },
     {
-      "title": "Toyota, Mazda und VW im Garantie-Ratgeber: Wer hilft, wenn der Neuwagen Mängel hat?",
-      "url": "https://web.de/magazine/auto/toyota-mazda-vw-garantie-ratgeber-hilft-neuwagen-maengel-43102368",
-      "topic": "auto motor und sport",
-      "image_url": "https://i0.web.de/image/370/43102370,pd=1,f=responsive169-w450.jpg"
+      "title": "Unfall: Wie weit darf es bis zur günstigeren Werkstatt sein?",
+      "url": "https://web.de/magazine/auto/unfall-weit-guenstigeren-werkstatt-43103996",
+      "topic": "Auto & Mobilität",
+      "image_url": "https://i0.web.de/image/998/43103998,pd=1,f=responsive169-w450/auto-stehen-werkstatt.jpg"
     },
     {
       "title": "Mehr Ruhe, weniger Stress: So wird der Vorsatz Wirklichkeit",
@@ -272,6 +272,12 @@
       "image_url": "https://i0.web.de/image/488/42989488,pd=1,f=responsive169-w450/landschaftsschutzgebiet.jpg"
     },
     {
+      "title": "Jeder fünfte Windows-PC läuft mit veralteter Version",
+      "url": "https://web.de/magazine/digital/fuenfte-windows-pc-laeuft-veralteter-43103910",
+      "topic": "Digitales",
+      "image_url": "https://i0.web.de/image/912/43103912,pd=1,f=responsive169-w450/microsoft-windows-10.jpg"
+    },
+    {
       "title": "So empfängst du den neuen Fernsehsender Sat.2",
       "url": "https://web.de/magazine/digital/empfaengst-free-tv-sender-sat2-43099690",
       "topic": "Satellit, Kabel, Internet",
@@ -296,40 +302,34 @@
       "image_url": "https://i0.web.de/image/650/38967650,pd=3,f=responsive169-w450/junger-smartphone-silvester.jpg"
     },
     {
-      "title": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen",
-      "url": "https://web.de/magazine/digital/snapchat-zahlt-500-millionen-dollar-ermittlungen-43101024",
-      "topic": "Digitales",
-      "image_url": "https://i0.web.de/image/026/43101026,pd=1,f=responsive169-w450/app-snapchat.jpg"
+      "title": "Nuts RV Aletta Typ RE: Platz für sechs am Tisch auf 4,85 Metern",
+      "url": "https://web.de/magazine/reise/nuts-rv-aletta-typ-re-platz-tisch-485-metern-43104368",
+      "topic": "Promobil",
+      "image_url": "https://i0.web.de/image/370/43104370,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Urlaubsinsel erhöht Touristenabgabe um mehr als 400 Prozent",
+      "url": "https://web.de/magazine/reise/videos/urlaubsinsel-erhoeht-touristenabgabe-400-prozent-43104128",
+      "topic": "Video Steigende Kosten für Reisende",
+      "image_url": "https://i0.web.de/image/130/43104130,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Mehr Urlaub: Brückentage 2027 clever nutzen",
+      "url": "https://web.de/magazine/reise/brueckentage-2027-feiertage-urlaub-42384646",
+      "topic": "Auszeiten maximieren",
+      "image_url": "https://i0.web.de/image/680/42384680,pd=1,f=responsive169-w450/laeuft-blauen-koffer.jpg"
+    },
+    {
+      "title": "Bekannte Sehenswürdigkeiten, die man 2027 nicht (mehr) besuchen kann",
+      "url": "https://web.de/magazine/reise/sehenswuerdigkeiten-2027-besucht-42920918",
+      "topic": "Galerie Für die Reiseplanung",
+      "image_url": "https://i0.web.de/image/914/42920914,pd=2,f=responsive169-w450/arco-degli-innamorati.jpg"
     },
     {
       "title": "Camping-Ratgeber für die Saison 2027: 5 gute Vorsätze für mehr Sicherheit und Komfort",
       "url": "https://web.de/magazine/reise/camping-ratgeber-saison-2027-5-vorsaetze-sicherheit-komfort-43102818",
       "topic": "Promobil",
       "image_url": "https://i0.web.de/image/820/43102820,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Diese Orte feiern Silvester zuerst und zuletzt",
-      "url": "https://web.de/magazine/reise/videos/orte-feiern-silvester-43098864",
-      "topic": "Video Neues Jahr",
-      "image_url": "https://i0.web.de/image/866/43098866,pd=1,f=responsive169-w450/orte-feiern-silvester.jpg"
-    },
-    {
-      "title": "Vannon PopTop Roamer (USA): Vier Fahrräder, vier Schlafplätze, alle glücklich?",
-      "url": "https://web.de/magazine/reise/vannon-poptop-roamer-usa-fahrraeder-schlafplaetze-gluecklich-43102320",
-      "topic": "Promobil",
-      "image_url": "https://i0.web.de/image/322/43102322,pd=1,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Pikachu und Panoramablick: Schienenspaß auf Japanisch",
-      "url": "https://web.de/magazine/reise/pikachu-panoramablick-schienenspass-japanisch-43101948",
-      "topic": "Urlaub & Reise",
-      "image_url": "https://i0.web.de/image/950/43101950,pd=1,f=responsive169-w450/hochgeschwindigkeitszug-shinkansen-tokio.jpg"
-    },
-    {
-      "title": "Die angesagtesten Reiseziele 2027: 13 Camping-Trends für das neue Jahr",
-      "url": "https://web.de/magazine/reise/angesagtesten-reiseziele-2027-13-camping-trends-jahr-43101820",
-      "topic": "Promobil",
-      "image_url": "https://i0.web.de/image/822/43101822,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "So schützt du ängstliche Haustiere vor Stress bei Feuerwerk",

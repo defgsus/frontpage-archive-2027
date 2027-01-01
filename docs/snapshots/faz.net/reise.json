@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:16+00:00",
+  "timestamp": "2027-01-01T07:54:06+00:00",
   "url": "https://www.faz.net/aktuell/reise/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Unterwegs im Alentejo: Früher Witzfiguren, jetzt Vorbilder",
+      "teaser": "Die Bewohner des Alentejo und Évoras, der Europäischen Kulturhauptstadt 2027, erledigen alles mit Bedacht. Im Korkeichenwald, einer Knochenkapelle und auf den Spuren eines versunkenen Dorfes kann man ihre Philosophie der Langsamkeit lernen.",
+      "url": "https://www.faz.net/aktuell/reise/unterwegs-in-evora-der-europaeischen-kulturhauptstadt-2027-und-im-alentejo-accg-201717764.html"
+    },
+    {
       "title": "Was uns amüsiert: Kurioses aus der Reisewelt",
       "teaser": "Eislaufen in New York für 400.000 Dollar, ein Heldentod mit vielen Tatorten, faule Reiseleiter, ein gefaktes Amphitheater und Hummer über den Wolken: Verrückter geht’s nicht.",
-      "url": "https://www.faz.net/aktuell/reise/kurioses-aus-der-reisewelt-eislaufen-in-new-york-fuer-400-000-dollar-accg-201809861.html"
+      "url": "https://www.faz.net/aktuell/reise/kurioses-aus-der-reisewelt-eislaufen-in-new-york-fuer-400-000-dollar-accg-201809861.html",
+      "image_url": "https://media0.faz.net/image/w1200/96d40a03a763/w2000h1125x0y213/202612/4b8af25b-b32d-44e4-9d0c-dd286eef4acc/richtig-aufregend-und-teuer.webp",
+      "image_title": "Richtig aufregend und teuer wird es in der 16. Etage: Das The Mark Hotel in New York"
     },
     {
       "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
@@ -60,7 +67,7 @@
       "title": "Schlechte gewohnheiten: Der letzte Brummschädel",
       "teaser": "Ohne Sekt ins neue Jahr: Unsere Autorin trinkt seit zweieinhalb Jahren keinen Alkohol mehr und fühlt sich von einer Last befreit. Ein nüchterner Blick auf Sinn und Unsinn von Verzicht, Detox und Heilkuren.",
       "url": "https://www.faz.net/aktuell/reise/fasten-ist-der-neue-kater-nuechterne-gedanken-zum-alkohol-accg-201789589.html",
-      "image_url": "https://media0.faz.net/image/w1200/430262bb2d92/w4962h2791x0y299/202612/11491dff-7dd5-4cc7-8312-991f19a55c76/einfach-mal-lockermachen.webp",
+      "image_url": "https://media0.faz.net/image/w1100/430262bb2d92/w4962h2791x0y299/202612/11491dff-7dd5-4cc7-8312-991f19a55c76/einfach-mal-lockermachen.webp",
       "image_title": "Einfach mal lockermachen: deutsche Touristen im Jahr 1958 in einer Bodega auf Mallorca."
     },
     {
@@ -81,7 +88,7 @@
       "title": "Weihnachtsbeleuchtung: Wie Blachère Städte in aller Welt zum Leuchten bringt",
       "teaser": "Die Manufaktur Blachère Illumination aus der Provence lässt zu Weihnachten Tausende von Städten mit Millionen Lichtern und einer Partitur aus Farbe und Bewegung erstrahlen.",
       "url": "https://www.faz.net/aktuell/reise/blachere-illumination-eine-manufaktur-fuer-weihnachtsbeleuchtung-accg-201785872.html",
-      "image_url": "https://media0.faz.net/image/w1100/c969f29dcac6/w5741h3229x0y554/202612/3b636958-2a5b-44a8-aeff-5af15c09e709/nirgendwo-glitzert-weihnachten.webp",
+      "image_url": "https://media0.faz.net/image/w880/c969f29dcac6/w5741h3229x0y554/202612/3b636958-2a5b-44a8-aeff-5af15c09e709/nirgendwo-glitzert-weihnachten.webp",
       "image_title": "Nirgendwo glitzert Weihnachten schöner als hier: der Showroom der Lichtkunstfirma Blachère Illumination in der Provence."
     },
     {
@@ -95,7 +102,7 @@
       "title": "Weihnachtsstadt Wien: Vier Engel in dunkler Nacht",
       "teaser": "Von weit gereisten Fichten, goldenen Flügeln, einer roten Schleife auf Abwegen und seltsamen Tänzen rund um einen geschmückten Christbaum: Weihnachtsgeschichten aus Wien.",
       "url": "https://www.faz.net/aktuell/reise/weihnachten-in-wien-accg-201779233.html",
-      "image_url": "https://media0.faz.net/image/w880/bc02e9bcbc0d/w6739h3791x0y303/202612/2f043d26-0e9f-40e5-983f-93e3698742e0/ein-31-meter-hohes.webp",
+      "image_url": "https://media0.faz.net/image/w900/bc02e9bcbc0d/w6739h3791x0y303/202612/2f043d26-0e9f-40e5-983f-93e3698742e0/ein-31-meter-hohes.webp",
       "image_title": "Ein 31 Meter hohes Prachtstück: Die Fichte auf dem Christkindlmarkt vor dem Wiener Rathaus kommt in diesem Jahr aus dem Bundesland Vorarlberg."
     },
     {
@@ -265,13 +272,6 @@
       "url": "https://www.faz.net/aktuell/reise/beruehmtes-stadtmuseum-in-tokio-wiedereroeffnet-accg-200958233.html",
       "image_url": "https://media0.faz.net/image/w900/20d998c3d7c2/w8137h4577x0y1163/202606/43601.0.2260399067/gedaechtnis-der-stadt-das-edo.webp",
       "image_title": "Gedächtnis der Stadt: das Edo-Tokyo-Museum in Tokio nach seiner Renovierung."
-    },
-    {
-      "title": "Reisebücher 2026: Bücher, die uns weit weg führen",
-      "teaser": "Fantastische Geschichten, magische Karten, irrsinnige Radtouren und tiefgründige Meere: Fünf Bücher, die uns mitnehmen in die zauberhafte Welt des Reisens.",
-      "url": "https://www.faz.net/aktuell/reise/fuenf-reisebuecher-die-uns-ganz-weit-weg-fuehren-accg-201654960.html",
-      "image_url": "https://media0.faz.net/image/w900/4d37c07b8720/w1817h1022x52y0/202611/410dfda5-3b77-43e0-a9e7-863c71b919a7/in-die-weite-welt-wenigstens.webp",
-      "image_title": "In die weite Welt – wenigstens mit diesen neuen Büchern."
     }
   ]
 }

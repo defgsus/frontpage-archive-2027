@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:08+00:00",
+  "timestamp": "2027-01-01T07:53:58+00:00",
   "url": "https://www.faz.net/aktuell/finanzen/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Geldanlage: So wird das Börsenjahr 2027",
+      "teaser": "Welche Aktien kaufen und welche meiden? Was ist mit Gold, Anleihen und der Künstlichen Intelligenz? Sechs Experten verraten ihre Anlagetipps für das neue Jahr.",
+      "url": "https://www.faz.net/aktuell/finanzen/boersenjahr-2027-was-experten-bei-ki-gold-und-anleihen-empfehlen-accg-201810070.html"
+    },
+    {
       "title": "Geldpolitik: Der Euro steht vor seinem schwierigsten Test",
       "teaser": "Die Europäische Zentralbank bekommt 2027 eine neue Führung. Sie trifft auf eine hohe Inflation. Doch das wird nicht mal ihr größtes Problem.",
-      "url": "https://www.faz.net/aktuell/finanzen/ezb-vor-schwerem-jahr-fuehrungswechsel-inflation-und-frankreichs-schulden-201812419.html"
+      "url": "https://www.faz.net/aktuell/finanzen/ezb-vor-schwerem-jahr-fuehrungswechsel-inflation-und-frankreichs-schulden-201812419.html",
+      "image_url": "https://media0.faz.net/image/w1200/2afabb5bd9e3/w5921h3331x0y205/12e6d46a-3899-4a5e-9a6c-b94846036f04-201641114_Innenstadt_Nebel_041.jpg/die-euro-skulptur-in-frankfurt.webp",
+      "image_title": "Die Euro-Skulptur in Frankfurt am Main"
     },
     {
       "title": "Das Börsenjahr: Überraschender Gewinn mit Amerika",
@@ -60,7 +67,7 @@
       "title": "Investmentbanking: US-Banken enteilt",
       "teaser": "Dank Rekordbörsengängen von SpaceX und Anthropic und vielen Unternehmenskäufen war 2026 ein gutes Jahr für Investmentbanken. An der Deutschen Bank geht der Boom ein Stück weit vorbei.",
       "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/deutsche-bank-abgehaengt-wie-us-banken-das-investmentbanking-dominieren-201815148.html",
-      "image_url": "https://media0.faz.net/image/w1200/5bcc1ec0758f/w8115h4565x0y423/202611/b729e07e-ae80-43a9-810d-3aa77a12a4a5/die-deutsche-bank-hat-2026.webp",
+      "image_url": "https://media0.faz.net/image/w1100/5bcc1ec0758f/w8115h4565x0y423/202611/b729e07e-ae80-43a9-810d-3aa77a12a4a5/die-deutsche-bank-hat-2026.webp",
       "image_title": "Die Deutsche Bank hat 2026 Rekordquartalsergebnisse erzielt. Dennoch ist der Abstand für den Vorstandsvorsitzenden Christian Sewing zu den US-Banken groß."
     },
     {
@@ -81,8 +88,8 @@
       "title": "Vor dem neuen Börsenjahr: Breit streuen bewährt sich",
       "teaser": "Der DAX beendet das Börsenjahr im Plus. In den USA liegen die Gewinne deutlich höher – sind aber auch mit Risiken verbunden.",
       "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/dax-schliesst-2026-im-plus-warum-diversifikation-entscheidend-bleibt-201815648.html",
-      "image_url": "https://media0.faz.net/image/w1100/1d27815cf324/w4032h2268x0y304/202612/25767435-7358-478b-869d-cf908b27f261/der-handelssaal-der-boerse.webp",
-      "image_title": "Der Handelssaal der Börse"
+      "image_url": "https://media0.faz.net/image/w100/1ed7496617bb/w385h385x313y77/201911/1.6494630/inken-schoenauer.webp",
+      "image_title": "Inken Schönauer"
     },
     {
       "title": "Immobilien: Teures Wohnen",
@@ -146,13 +153,6 @@
       "url": "https://www.faz.net/aktuell/finanzen/bayernlb-andre-haag-folgt-auf-stephan-winkelmeier-als-chef-201787997.html",
       "image_url": "https://media0.faz.net/image/w100/26bff745b725/w431h431x308y68/202206/1.8104775/archibald-preuschat.webp",
       "image_title": "Archibald Preuschat"
-    },
-    {
-      "title": "Versicherungen: Der nächste Schritt für Trade Republic",
-      "teaser": "Trade Republic hat den Bankenmarkt aufgemischt, nun folgt die Versicherung. Die Banken haben längst reagiert. Die Kunden kann das freuen.",
-      "url": "https://www.faz.net/aktuell/finanzen/trade-republic-wird-versicherer-was-das-fuer-kunden-bedeutet-201777713.html",
-      "image_url": "https://media0.faz.net/image/w100/6be7c901c4f5/w484h484x280y67/2013/11/11/pp-1.2906485-886443960.jpeg/daniel-mohr.webp",
-      "image_title": "Daniel Mohr"
     },
     {
       "title": "Die Börse am Jahresende: Der DAX legt 2026 um 8,6 Prozent zu",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:00:06+00:00",
+  "timestamp": "2027-01-01T07:53:56+00:00",
   "url": "https://www.faz.net/aktuell/wirtschaft/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Hohe preise: „Mit diesen Lohnkosten kommt niemand gegen die spanische Tomate an“",
+      "teaser": "Viele Menschen empören sich über höhere Lebensmittelpreise. Zwei Professoren diskutieren, wer sich hier die Taschen füllt – und ob die Macht der Supermärkte zu groß ist.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wer-ist-schuld-an-den-hohen-preisen-fuer-lebensmittel-accg-201795875.html"
+    },
+    {
       "title": "Der große Überblick: Das ändert sich alles 2027",
       "teaser": "Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
+      "image_url": "https://media0.faz.net/image/w1200/a81560124d52/w6000h3375x0y313/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
+      "image_title": "Kindergeld ohne Antrag: Eltern sollen vom kommenden Jahr an mit etwas weniger Bürokratie konfrontiert sein."
     },
     {
       "title": "Lange Schlangen: Tankrabatt endet mit „Chaos“ an Tankstellen",
@@ -50,18 +57,18 @@
       "image_title": "Anstellen bitte: Viele Autofahrer wollen an der Zapfsäule vor dem Jahreswechsel nochmal vom Tankrabatt profitieren."
     },
     {
+      "title": "Business-Ticker: BMW und Mercedes rufen in China Hunderttausende Autos zurück",
+      "teaser": "China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ Trump verhängt Zölle auf Kupfer – Preise schnellen hoch +++ alle Neuigkeiten im Unternehmen-Liveblog",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html",
+      "image_url": "https://media0.faz.net/image/w1200/3d49e1af0082/w5472h3078x0y285/202611/f6599f2f-ae13-4893-907a-3c7f50322ba1/neue-autos-von-bmw-in-china.webp",
+      "image_title": "Neue Autos von BMW in China."
+    },
+    {
       "title": "Steuererhöhungen: Politik gegen die Mitte",
       "teaser": "In Berlin sollen Immobilienkäufer mehr zahlen, im Bund wird über eine höhere Einkommen- und Mehrwertsteuer diskutiert. Das ist vor allem eines: demotivierend.",
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/steuererhoehungen-politik-gegen-die-mitte-201814610.html",
-      "image_url": "https://media0.faz.net/image/w1200/8eba9a84015e/w6144h3456x0y570/202612/71e0b754-8a17-4b68-8fdf-5ee2f788f478/die-berliner-verhandler-werner.webp",
+      "image_url": "https://media0.faz.net/image/w1100/8eba9a84015e/w6144h3456x0y570/202612/71e0b754-8a17-4b68-8fdf-5ee2f788f478/die-berliner-verhandler-werner.webp",
       "image_title": "Die Berliner Verhandler Werner Graf (Grüne), Elif Eralp (Linke) und Steffen Krach (SPD)"
-    },
-    {
-      "title": "Business-Ticker: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
-      "teaser": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen +++ Arbeitgeber-Chef Dulger warnt vor Schwesig +++ China will mit Kaufprämien den Absatz von E-Autos ankurbeln +++ alle Neuigkeiten im Unternehmen-Liveblog",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch-faz-200452404.html",
-      "image_url": "https://media0.faz.net/image/w1200/fde622e2fca1/w5672h3190x0y281/202612/a898f78f-6131-4c85-8d99-809e4e8495cb/wertvolle-ware-kupferrohre-bei.webp",
-      "image_title": "Wertvolle Ware: Kupferrohre bei einem Schrotthändler in Dortmund"
     },
     {
       "title": "Des Rätsels Lösung: Das sind die Gewinner des F.A.S-Jahresquiz",
@@ -75,13 +82,6 @@
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
       "image_url": "https://media0.faz.net/image/w1100/b0eb8c262f20/w3968h2232x1064y1391/202611/3d809814-19a6-47f0-b57c-d647e524dec7/chinas-staatschef-xi-jinping.webp",
       "image_title": "Chinas Staatschef Xi Jinping mit seiner Frau Peng Liyuan bei einem Treffen mit US-Präsident Donald Trump und der First Lady Melania."
-    },
-    {
-      "title": "Immobilien vor Gericht: Wiederholtes Feuerwerk auf dem Balkon kann zur Kündigung führen",
-      "teaser": "Wer vom Balkon der Mietwohnung aus Feuerwerk zündet, droht den Hausfrieden zu stören. Ein Mieter böllerte trotz vorheriger Abmahnung erneut – und bekam eine fristlose Kündigung.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wiederholtes-feuerwerk-auf-dem-balkon-kann-zur-kuendigung-fuehren-accg-201811145.html",
-      "image_url": "https://media0.faz.net/image/w1100/f3e59b6f785e/w3000h1687x0y760/202601/43601.0.1623910524/boellern-auf-dem-balkon-als.webp",
-      "image_title": "Böllern auf dem Balkon: Als Mieter muss man Rücksicht auf die Nachbarn nehmen."
     },
     {
       "title": "Künstliche Intelligenz: Das Vertrauensdefizit der KI-Elite",
@@ -184,18 +184,18 @@
       "url": "https://www.faz.net/podcasts/vw-story/vw-story-als-sich-betriebsraete-luxusreisen-und-prostituierte-vom-konzern-bezahlen-liessen-faz-podcast-200852342.html"
     },
     {
+      "title": "Immobilien vor Gericht: Wiederholtes Feuerwerk auf dem Balkon kann zur Kündigung führen",
+      "teaser": "Wer vom Balkon der Mietwohnung aus Feuerwerk zündet, droht den Hausfrieden zu stören. Ein Mieter böllerte trotz vorheriger Abmahnung erneut – und bekam eine fristlose Kündigung.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wiederholtes-feuerwerk-auf-dem-balkon-kann-zur-kuendigung-fuehren-accg-201811145.html",
+      "image_url": "https://media0.faz.net/image/w880/f3e59b6f785e/w3000h1687x0y760/202601/43601.0.1623910524/boellern-auf-dem-balkon-als.webp",
+      "image_title": "Böllern auf dem Balkon: Als Mieter muss man Rücksicht auf die Nachbarn nehmen."
+    },
+    {
       "title": "„Artificial“: Eine Horrorgeschichte aus dem Silicon Valley",
       "teaser": "OpenAI ist Stoff für einen Kinofilm geworden. „Artificial“ zeichnet ein düsteres Bild von Künstlicher Intelligenz – und stellt Vorstandschef Sam Altman als Antihelden dar, dem nicht zu trauen ist.",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/artificial-eine-horrorgeschichte-aus-dem-silicon-valley-accg-201813076.html",
       "image_url": "https://media0.faz.net/image/w880/7184b680d89f/w6000h3375x0y182/202612/163246c5-c698-4a11-a28e-5f6acd950763/gegenpole-andrew-garfield.webp",
       "image_title": "Gegenpole: Andrew Garfield (links) als Sam Altman und Yura Borisov als Ilya Sutskever"
-    },
-    {
-      "title": "Krise: Offene Immobilienfonds brauchen echte Reformen",
-      "teaser": "Gastbeitrag Ein Bürohaus lässt sich nicht so schnell verkaufen wie eine Aktie. Offene Immobilienfonds wecken dennoch die Erwartung, dass das Geld täglich verfügbar ist.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/buero-gewerbe/offene-immobilienfonds-in-not-echte-reformen-sind-noetig-accg-201762318.html",
-      "image_url": "https://media0.faz.net/image/w880/3c4184c951fa/w7073h3979x0y365/202608/43601.0.2475272044/hochhaus-im-blick-fuer-offene.webp",
-      "image_title": "Hochhaus im Blick: Für offene Immobilienfonds stellt sich die Frage nach der Ehrlichkeit des Produktversprechens."
     },
     {
       "title": "FAZ+Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
@@ -289,10 +289,17 @@
       "image_title": "Alternative zu Nike und Adidas: Der französischen Sneakerhersteller Veja will sich durch eine faire, nachhaltige Produktion abgrenzen."
     },
     {
+      "title": "Krise: Offene Immobilienfonds brauchen echte Reformen",
+      "teaser": "Gastbeitrag Ein Bürohaus lässt sich nicht so schnell verkaufen wie eine Aktie. Offene Immobilienfonds wecken dennoch die Erwartung, dass das Geld täglich verfügbar ist.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/buero-gewerbe/offene-immobilienfonds-in-not-echte-reformen-sind-noetig-accg-201762318.html",
+      "image_url": "https://media0.faz.net/image/w920/a373dabcd744/w7073h3031x0y839/202608/43601.0.2475272044/hochhaus-im-blick-fuer-offene.webp",
+      "image_title": "Hochhaus im Blick: Für offene Immobilienfonds stellt sich die Frage nach der Ehrlichkeit des Produktversprechens."
+    },
+    {
       "title": "Immobilien vor Gericht: Alte Daten lassen Mietpreisbremse scheitern",
       "teaser": "Gastbeitrag Für die Mietpreisbremse müssen die Bundesländer angespannte Wohnungsmärkte nachweisen. In Hessen genügten die Daten jedoch nicht. Das hat noch ein Nachspiel.",
       "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/hessens-mietpreisbremse-fuer-unwirksam-erklaert-alte-daten-reichen-nicht-accg-201708197.html",
-      "image_url": "https://media0.faz.net/image/w920/61e34d0255b2/w3000h1285x0y337/202608/43601.0.2462381478/mietpreisbremse-in.webp",
+      "image_url": "https://media0.faz.net/image/w1100/5104e0c9d84c/w3000h1687x0y136/202608/43601.0.2462381478/mietpreisbremse-in.webp",
       "image_title": "Mietpreisbremse: In angespannten Wohnungsmärkten darf die Miete höchstens zehn Prozent oberhalb der Vergleichsmiete liegen."
     },
     {
@@ -301,13 +308,6 @@
       "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/immobilienmarkt-in-deutschland-kaufchancen-trotz-hoher-bauzinsen-201785675.html",
       "image_url": "https://media0.faz.net/image/w1100/905088dfc6d7/w5000h2812x0y179/202612/4dd9c613-f5b5-4ac7-a18c-c6729c754a46/kommt-der-wohnungsbau-2027-in.webp",
       "image_title": "Kommt der Wohnungsbau 2027 in Gang? Im zurückliegenden Jahr wurden voraussichtlich weniger als 200.000 neue Wohnungen gebaut."
-    },
-    {
-      "title": "FAZ+Miniaturhäuser: Zwischen Baulust und Wohnfrust",
-      "teaser": "Gartenzimmer und Küchen zum Zusammenkleben, viktorianische Wohnszenen in XXS – vor allem junge Erwachsene begeistern sich für Miniaturhäuser. Erfüllt sich da eine Generation mangels Alternativen ihren Wohntraum im Bücherregal?",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/book-nooks-warum-die-generation-miete-im-kleinen-baut-accg-201795065.html",
-      "image_url": "https://media0.faz.net/image/w1100/e2a24e9d2420/w5039h2834x0y271/b5c4ab87-b88a-4a46-8e8b-270ca6949f0b-06_20261215_201767723_kueche_LUBA.jpg/massstab-1-18-fuer-den-bau.webp",
-      "image_title": "Maßstab 1:18: Für den Bau dieses Book Nooks braucht man eine ruhige Hand."
     },
     {
       "title": "Bis mindestens 2042: USA verbieten offenbar chinesische Autos – übt Peking Vergeltung?",
