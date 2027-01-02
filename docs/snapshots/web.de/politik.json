@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:25+00:00",
+  "timestamp": "2027-01-02T02:58:40+00:00",
   "url": "https://web.de/magazine/politik/",
   "response": {
     "status": 200
@@ -38,22 +38,22 @@
   ],
   "articles": [
     {
+      "title": "US-Militär bestätigt Einsatz von \"Superbombe\" MOAB im Iran",
+      "url": "https://web.de/magazine/politik/us-politik/eisenkot-duerfen-bedrohungen-iran-hinnehmen-43105924",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/968/43105968,pd=1,f=responsive169-w950/us-praesident-donald-trump.jpg"
+    },
+    {
+      "title": "Israel und USA bestätigen Angriffe auf Ziele im Iran - Teheran reagiert",
+      "url": "https://web.de/magazine/politik/us-politik/israel-usa-bestaetigen-angriffe-ziele-iran-teheran-43105822",
+      "topic": "Explosionen in Israel",
+      "image_url": "https://i0.web.de/image/854/43105854,pd=4,f=responsive169-w450/teheran.jpg"
+    },
+    {
       "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
       "url": "https://web.de/magazine/politik/us-politik/medien-trump-regierung-iran-beraten-43105750",
       "topic": "US-Politik",
-      "image_url": "https://i0.web.de/image/752/43105752,pd=1,f=responsive169-w950/us-praesident-donald-trump.jpg"
-    },
-    {
-      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
-      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
-      "topic": "Analyse \"Hinterhof Lateinamerika\"",
-      "image_url": "https://i0.web.de/image/372/43085372,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Wer ab 2009 geboren wurde, darf in Großbritannien nie wieder Tabak kaufen",
-      "url": "https://web.de/magazine/politik/2009-geboren-grossbritannien-tabak-kaufen-43105292",
-      "topic": "\"Historischer Meilenstein\"",
-      "image_url": "https://i0.web.de/image/304/43105304,pd=2,f=responsive169-w450.jpg"
+      "image_url": "https://i0.web.de/image/752/43105752,pd=1,f=responsive169-w450/us-praesident-donald-trump.jpg"
     },
     {
       "title": "Mehrfach die gleiche Nachricht mit Merz-Kritik: Partei geht von Angriff aus",
@@ -128,6 +128,12 @@
       "image_url": "https://i0.web.de/image/534/43101534,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
+      "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
+      "topic": "Analyse \"Hinterhof Lateinamerika\"",
+      "image_url": "https://i0.web.de/image/372/43085372,pd=2,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Trump hält sich zu Kuba \"alle Optionen offen\"",
       "url": "https://web.de/magazine/politik/us-politik/trump-haelt-kuba-optionen-offen-43105006",
       "topic": "Wie weit würde er gehen?",
@@ -156,12 +162,6 @@
       "url": "https://web.de/magazine/politik/us-politik/trump-verbietet-import-chinesischer-autos-2042-43102638",
       "topic": "Neues Gesetz",
       "image_url": "https://i0.web.de/image/636/43102636,pd=2,f=responsive169-w450/us-praesident-trump.jpg"
-    },
-    {
-      "title": "Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
-      "url": "https://web.de/magazine/politik/us-politik/medien-erhoehte-bereitschaft-israel-iran-spannungen-43102298",
-      "topic": "US-Politik",
-      "image_url": "https://i0.web.de/image/300/43102300,pd=1,f=responsive169-w450/regierung-israel.jpg"
     },
     {
       "title": "CDU-Innenminister mit Vorschlag: Wohngeld soll Heimbewohner entlasten",

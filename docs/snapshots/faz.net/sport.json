@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:30+00:00",
+  "timestamp": "2027-01-02T02:58:44+00:00",
   "url": "https://www.faz.net/aktuell/sport/",
   "response": {
     "status": 200
@@ -32,12 +32,6 @@
     {
       "type": "module",
       "src": "https://www.faz.net/_nuxt/DrCgN88B.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://core.dpa-infocom.net/js/dpa.js",
       "id": null,
       "text": null
     }

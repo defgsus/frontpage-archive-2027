@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:16+00:00",
+  "timestamp": "2027-01-02T02:58:35+00:00",
   "url": "https://www.compact-online.de/compact-aktuell/",
   "response": {
     "status": 200
@@ -7,13 +7,13 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/1768934114.js?ver=a995ca48fc30c2ca61b93fff61e8935f",
+      "src": "https://www.compact-online.de/wp-content/uploads/387480b8b6/dist/1290837832.js?ver=a995ca48fc30c2ca61b93fff61e8935f",
       "id": null,
       "text": null
     },
     {
       "type": null,
-      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/469874833.js?ver=ff3b3ee306970d51fe002c1e54e37088",
+      "src": "https://www.compact-online.de/wp-content/uploads/387480b8b6/dist/257845995.js?ver=ff3b3ee306970d51fe002c1e54e37088",
       "id": null,
       "text": null
     },
@@ -49,7 +49,7 @@
     },
     {
       "type": null,
-      "src": "https://www.compact-online.de/wp-content/uploads/87c37a11a2/dist/247259403.js?ver=46079dcb5d4f8d1b78ebd9848b40b3d5",
+      "src": "https://www.compact-online.de/wp-content/uploads/387480b8b6/dist/116816369.js?ver=46079dcb5d4f8d1b78ebd9848b40b3d5",
       "id": null,
       "text": null
     },
@@ -145,6 +145,10 @@
     }
   ],
   "articles": [
+    {
+      "title": "EILMELDUNG: USrael greift Iran an. Eskalation!",
+      "teaser": "Die Epstein-Achse will den totalen Krieg. In der Nacht zu Samstag hat ein Großangriff auf…"
+    },
     {
       "title": "Dugin: «Deutsche, seid prodeutsch!»",
       "teaser": "Dieser Mann steht auf Sanktionslisten! Wir haben ihn auf die Buchmesse in Halle geschaltet. Dugin…"
@@ -260,10 +264,6 @@
     {
       "title": "Opium fürs Volk",
       "teaser": "Die Drogenkriege des Imperiums. Amerika wurde mit Geldern groß, die aus dem illegalen Handel mit…"
-    },
-    {
-      "title": "Aggression: Was der US-Imperialismus mit Kuba plant",
-      "teaser": "Er hat es wieder getan: US-Präsident Donald Trump ließ Kubas Hauptstadt Havanna bombardieren, droht mit…"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:34+00:00",
+  "timestamp": "2027-01-02T02:58:46+00:00",
   "url": "https://www.bild.de/regional/startseite/regional/regio-15799990.bild.html",
   "response": {
     "status": 200
@@ -50,22 +50,22 @@
   ],
   "articles": [
     {
-      "title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn",
-      "url": "https://www.bild.de/regional/berlin/polizei-ermittelt-maenner-protzen-mit-waffen-in-berliner-u-bahn-6b37bf69a11b8fcd3185196c",
-      "image_url": "https://images.bild.de/6b37bf69a11b8fcd3185196d/588616f63dfa6c8b9694b206b20cf1d7,91c34544?w=656",
-      "image_title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn"
-    },
-    {
-      "title": "Teenie-Täter auf der Flucht: Mann in der Silvesternacht totgeprügelt",
-      "url": "https://www.bild.de/regional/nuernberg/in-der-nuernberger-altstadt-mann-in-silvesternacht-togepruegelt-6b37c3e3276c1fdc4cfb00a6",
-      "image_url": "https://images.bild.de/6b37c3e3276c1fdc4cfb00a7/120eef2401a13d3b03640877c164e977,57e4749c?w=320",
-      "image_title": "In der Nürnberger Altstadt: Mann in Silvesternacht togeprügelt"
+      "title": "Familienstreit in München: Sohn soll Vater erwürgt haben",
+      "url": "https://www.bild.de/regional/muenchen/muenchen-26-jaehriger-soll-eigenen-vater-getoetet-haben-6b3826e0a11b8fcd31851f0f",
+      "image_url": "https://images.bild.de/6b3826e0a11b8fcd31851f0f/359e62e50e60ebbf4420d3f4545e855a,e2dd17cb?w=656",
+      "image_title": "München: 26-Jähriger soll eigenen Vater getötet haben"
     },
     {
       "title": "In Wiehl (NRW): Mann (47) böllert sich beide Hände ab",
       "url": "https://www.bild.de/regional/nordrhein-westfalen/wiehl-mann-sprengt-sich-bei-boeller-unfall-an-silvester-beide-haende-ab-6b37b0890547fc4e3fd4c1b9",
       "image_url": "https://images.bild.de/6b37b0890547fc4e3fd4c1ba/2576abcae94e108f1635442df869e75c,9f81d429?w=320",
       "image_title": "Wiehl: Mann sprengt sich bei Böller-Unfall an Silvester beide Hände ab"
+    },
+    {
+      "title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn",
+      "url": "https://www.bild.de/regional/berlin/polizei-ermittelt-maenner-protzen-mit-waffen-in-berliner-u-bahn-6b37bf69a11b8fcd3185196c",
+      "image_url": "https://images.bild.de/6b37bf69a11b8fcd3185196d/588616f63dfa6c8b9694b206b20cf1d7,91c34544?w=320",
+      "image_title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn"
     },
     {
       "title": "Nächstes Top-Talent geht: Leihgeschäft fast klar! Preetz will Hertha-Profi",
@@ -468,9 +468,16 @@
       "image_title": "MSC Cruises ordert vier neue Kreuzfahrtschiffe: Milliardenauftrag für Meyer Werft!"
     },
     {
+      "title": "Teenie-Täter auf der Flucht: Mann in der Silvesternacht totgeprügelt",
+      "url": "https://www.bild.de/regional/nuernberg/in-der-nuernberger-altstadt-mann-in-silvesternacht-togepruegelt-6b37c3e3276c1fdc4cfb00a6",
+      "image_url": "https://images.bild.de/6b37c3e3276c1fdc4cfb00a7/120eef2401a13d3b03640877c164e977,57e4749c?w=656",
+      "image_title": "In der Nürnberger Altstadt: Mann in Silvesternacht togeprügelt"
+    },
+    {
       "title": "Trotz Negativ-Lauf: Nürnberg will sich zum Aufstieg pushen",
+      "teaser": "Finn Ole Becker fordert nach dem Negativlauf mehr Zusammenhalt und Vertrauen im Team.",
       "url": "https://www.bild.de/sport/fussball/fcn-trotz-negativ-lauf-nuernberg-will-sich-zum-aufstieg-pushen-6b2a711a85328b2dcf4eaba4",
-      "image_url": "https://images.bild.de/6b2a711a85328b2dcf4eaba4/b81c74a1da5036e280c2892017e5db50,cd1ca85b?w=656",
+      "image_url": "https://images.bild.de/6b2a711a85328b2dcf4eaba4/5ef2f14852249819f9f97d2db4ee8f4f-landscape,3a7cf463?w=320",
       "image_title": "FCN: Trotz Negativ-Lauf: Nürnberg will sich zum Aufstieg pushen"
     },
     {
@@ -479,13 +486,6 @@
       "url": "https://www.bild.de/sport/fussball/fcn-trainingslager-zoma-koennte-ins-mannschaftstraining-zurueckkehren-6b376f710547fc4e3fd4bc8a",
       "image_url": "https://images.bild.de/6b376f710547fc4e3fd4bc8a/1bd6acf4c0942b35a389d3cf75d62601,e25edd91?w=320",
       "image_title": "FCN-Trainingslager: Zoma könnte ins Mannschaftstraining zurückkehren"
-    },
-    {
-      "title": "So läuft's bei den sieben Leihen: Nürnberger Flop-Stürmer treffen wieder",
-      "teaser": "Biron und Telalovic sammeln bei ihren Leihklubs Tore, doch Telalovic fällt verletzt aus.",
-      "url": "https://www.bild.de/sport/fussball/so-laeufts-bei-den-7-fcn-leihen-nuernbergs-flop-stuermer-treffen-wieder-6b34ea395a25007e0a37143b",
-      "image_url": "https://images.bild.de/6b34ea395a25007e0a37143b/142b75bbe373d4b1ed36f7c0e9a65e23-landscape,ea85463c?w=320",
-      "image_title": "So läuft's bei den 7 FCN-Leihen: Nürnbergs Flop-Stürmer treffen wieder"
     },
     {
       "title": "An der Ostsee: DDR-Feriendorf für 1,5 Millionen Euro nicht versteigert",

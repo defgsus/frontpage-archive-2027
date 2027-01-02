@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:13+00:00",
+  "timestamp": "2027-01-02T02:58:33+00:00",
   "url": "https://www.faz.net/aktuell/",
   "response": {
     "status": 200
@@ -36,12 +36,6 @@
       "text": null
     },
     {
-      "type": "text/javascript",
-      "src": "https://core.dpa-infocom.net/js/dpa.js",
-      "id": null,
-      "text": null
-    },
-    {
       "type": null,
       "src": "https://www.faz.net/suche/widget/widget.wc.js",
       "id": null,
@@ -56,16 +50,16 @@
   ],
   "articles": [
     {
-      "title": "Deutsche Inschriften: Unter dem Putz kommt das alte Breslau zum Vorschein",
-      "teaser": "1945 sollten in Polen alle deutschen Spuren verschwinden. Nun werden sie wieder ans Tageslicht geholt. Der jungen Generation geht es auch darum, die Wurzeln ihrer Heimat zu entdecken.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/inschriften-polen-entdeckt-die-spuren-deutscher-vergangenheit-201787889.html"
+      "title": "Liveblog Nahost: USA und Israel greifen Iran an",
+      "teaser": "Trump: Haben Iran mit Raketen und Drohnenangriffen getroffen, Angriffe dauern an +++ Iran: Vergeltungsangriffe mit Raketen begonnen +++ Israelische Armee meldet Angriffe aus Iran +++ Kuwait, Dubai, Irak und Saudi-Arabien melden Raketenangriffe +++ Iranische Staatsmedien melden erste Tote, Explosionen in Städten +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html"
     },
     {
-      "title": "Liveblog Nahost: USA beraten laut Medienbericht über neue Angriffe auf Iran",
-      "teaser": "Angriff auf unterirdische Atomeinrichtung „Pickaxe Mountain“ als mögliche Option +++ Briten ziehen Botschaftspersonal aus Iran ab +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-usa-unter-trump-usa-beraten-laut-medienbericht-ueber-neue-angriffe-auf-iran-faz-200583539.html",
-      "image_url": "https://media0.faz.net/image/w1200/01933df91d11/w5500h3094x0y296/202607/43601.0.2360057826/ein-satellitenbild-von-pickaxe.webp",
-      "image_title": "Ein Satellitenbild von Pickaxe Mountain, wo die USA eine Atomeinrichtung Irans vermuten."
+      "title": "Deutsche Inschriften: Unter dem Putz kommt das alte Breslau zum Vorschein",
+      "teaser": "1945 sollten in Polen alle deutschen Spuren verschwinden. Nun werden sie wieder ans Tageslicht geholt. Der jungen Generation geht es auch darum, die Wurzeln ihrer Heimat zu entdecken.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/inschriften-polen-entdeckt-die-spuren-deutscher-vergangenheit-201787889.html",
+      "image_url": "https://media0.faz.net/image/w1200/82f65c5f7b4b/w4844h2725x0y306/0e7479eb-3f50-48ec-8808-49cb9b0d8ecd-261204_PIL_Breslau_24.jpg/blick-auf-eine.webp",
+      "image_title": "Blick auf eine Fassadenbeschriftung in deutscher Sprache in Breslau im Dezember"
     },
     {
       "title": "USA unter Trump: US-Geheimdienste: Kuba hat Drohnenkapazitäten ausgebaut",

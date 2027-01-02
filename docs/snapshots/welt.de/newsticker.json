@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:20+00:00",
+  "timestamp": "2027-01-02T02:58:38+00:00",
   "url": "https://www.welt.de/newsticker/",
   "response": {
     "status": 200
@@ -26,14 +26,34 @@
   ],
   "articles": [
     {
+      "title": "Littler übersteht echten Härtetest – jetzt bekommt die WM ihr Traumduell",
+      "url": "https://www.welt.de/sport/darts/article6b3813365118494813acbf83/darts-wm-luke-littler-uebersteht-echten-haertetest-jetzt-steht-das-traumduell-an.html",
+      "topic": "Halbfinale komplett"
+    },
+    {
+      "title": "Die Deutschen sind mit sich zufrieden, aber nicht mit ihrem Land",
+      "url": "https://www.welt.de/wirtschaft/article6b351bd25a25007e0a371a54/exklusive-umfrage-die-deutschen-sind-mit-sich-zufrieden-aber-nicht-mit-ihrem-land.html",
+      "topic": "Exklusive Umfrage"
+    },
+    {
+      "title": "Die Angst vor der großen Jobvernichtung – diese Studie kommt zu einem anderen Ergebnis",
+      "url": "https://www.welt.de/wirtschaft/article6b2b9c4d5a25007e0a368ced/kuenstliche-intelligenz-angst-vor-der-grossen-jobvernichtung-diese-studie-kommt-zu-einem-anderen-ergebnis.html",
+      "topic": "Künstliche Intelligenz"
+    },
+    {
+      "title": "USA und Israel greifen Iran an – Ziel sei „Terrorregime“ in Teheran – Explosionen in Dubai",
+      "url": "https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-usa-und-israel-greifen-iran-an-ziel-sei-terrorregime-in-teheran-explosionen-in-dubai.html",
+      "topic": "Iran-Krieg"
+    },
+    {
+      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
+      "url": "https://www.welt.de/politik/ausland/article6b3820ec5a25007e0a374593/krieg-in-nahost-trump-beraet-ueber-iran-us-medien-spekulieren-ueber-aggressive-luftangriffe.html",
+      "topic": "Krieg in Nahost"
+    },
+    {
       "title": "Deutschlands Darts-Star durchbricht die nächste Schallmauer",
       "url": "https://www.welt.de/sport/darts/article6b38154ea11b8fcd31851e37/darts-wm-erster-deutscher-in-den-top-10-martin-schindler-durchbricht-schallmauer.html",
       "topic": "Martin Schindler"
-    },
-    {
-      "title": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
-      "url": "https://www.welt.de/politik/deutschland/article6b37f8b9a11b8fcd31851cf9/sachsen-anhalt-wann-gab-es-so-etwas-schon-einmal-mdr-laesst-siegmunds-neujahrsansprache-von-experten-einordnen.html",
-      "topic": "Sachsen-Anhalt"
     },
     {
       "title": "Davie Selke kehrt in die Bundesliga zurück",
@@ -59,6 +79,11 @@
       "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
       "url": "https://www.welt.de/sport/wintersport/article6b37a351a11b8fcd318516e2/vierschanzentournee-mich-freut-das-unheimlich-fuer-ihn-wellinger-beim-neujahrsspringen-in-den-top-ten.html",
       "topic": "Vierschanzentournee"
+    },
+    {
+      "title": "Ostsee-Fähre mit 290 Menschen vor dänischer Küste auf Grund gelaufen",
+      "url": "https://www.welt.de/vermischtes/article6b37cfa40547fc4e3fd4c459/faehre-berlin-ostsee-faehre-mit-290-menschen-vor-daenischer-kueste-auf-grund-gelaufen.html",
+      "topic": "Fähre „Berlin“"
     },
     {
       "title": "Anderson trinkt aus der Flasche seines Gegners, wenig später fliegt er aus der WM",
@@ -151,29 +176,89 @@
       "topic": "Verunglückter Torwart"
     },
     {
-      "title": "„Ich kann nicht richtig lachen“ – Bill Kaulitz zeigt sich nach mehreren Schönheits-OPs",
-      "url": "https://www.welt.de/vermischtes/article6b378438a11b8fcd31851456/tokio-hotel-ich-kann-nicht-richtig-lachen-bill-kaulitz-zeigt-sich-nach-mehreren-schoenheits-ops.html",
-      "topic": "Tokio-Hotel-Musiker"
+      "title": "BYD wächst trotz Auslandsbooms kaum noch",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b38645e5a25007e0a374746/byd-waechst-trotz-auslandsbooms-kaum-noch.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "Besser wird’s im Kinderfilmjahr nicht mehr werden",
-      "url": "https://www.welt.de/kultur/article6b3192a9a11b8fcd3184b179/marc-uwe-klings-neinhorn-im-kino-besser-wirds-im-kinderfilmjahr-nicht-mehr-werden.html",
-      "topic": "Marc-Uwe Klings „NEINhorn“ im Kino"
+      "title": "Landkreistag: Verwaltung braucht mehr Entscheidungsfreiheit",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b3862ba5a25007e0a374740/landkreistag-verwaltung-braucht-mehr-entscheidungsfreiheit.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "„Wer Deutschland retten will, muss die SPD retten“",
-      "url": "https://www.welt.de/politik/deutschland/plus6b34beea05caf6f0d9125661/hakan-koc-wer-deutschland-retten-will-muss-die-spd-retten.html",
-      "topic": "Hakan Koç"
+      "title": "Weinkönigin: Immer eine Kopfschmerztablette in der Tasche",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b38618ea11b8fcd31852086/weinkoenigin-immer-eine-kopfschmerztablette-in-der-tasche.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "Neues Jahr, neues Leseglück – mit Buddhas vier edlen Wahrheiten",
-      "url": "https://www.welt.de/kultur/literarischewelt/article6b2bcabda11b8fcd318470da/welt-bestenliste-im-januar-2027-neues-jahr-neues-leseglueck-mit-buddhas-weisheiten.html",
-      "topic": "WELT-Bestenliste"
+      "title": "Medien: USA haben im Iran «Superbombe» MOAB eingesetzt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b3857b65a25007e0a37470c/medien-usa-haben-im-iran-superbombe-moab-eingesetzt.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "„Ein Heimzimmer ist die neue Wohnung“ – Laumann will Steuerzahler in die Pflicht nehmen",
-      "url": "https://www.welt.de/politik/deutschland/article6b3780c3276c1fdc4cfafaef/pflege-ein-heimzimmer-ist-die-neue-wohnung-laumann-will-steuerzahler-in-die-pflicht-nehmen.html",
-      "topic": "Hohe Pflegekosten"
+      "title": "Medien: USA haben «Superbombe» MOAB im Iran eingesetzt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/afxline/topthemen/article6b384a96a11b8fcd31852018/medien-usa-haben-superbombe-moab-im-iran-eingesetzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "US-Medien: Israelischer Angriff galt Irans oberstem Führer",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b383f195a25007e0a3746a7/us-medien-israelischer-angriff-galt-irans-oberstem-fuehrer.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Israel und USA bestätigen Angriffe auf Ziele im Iran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b383811a11b8fcd31851f87/israel-und-usa-bestaetigen-angriffe-auf-ziele-im-iran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Iran: Vergeltungsangriffe mit Raketen begonnen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b38375d5a25007e0a37466b/iran-vergeltungsangriffe-mit-raketen-begonnen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Medien: USA und Israel greifen Iran an",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b3832ad5a25007e0a37464e/medien-usa-und-israel-greifen-iran-an.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "CSU will härtere Strafen für Plünderer und Kopftuchverbot",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/Politik__Inland_/article6b3830ce5a25007e0a37463e/csu-will-haertere-strafen-fuer-pluenderer-und-kopftuchverbot.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "56-Jähriger tot in München gefunden - Sohn unter Tatverdacht",
+      "url": "https://www.welt.de/regionales/bayern/article6b382f655a25007e0a374633/56-jaehriger-tot-in-muenchen-gefunden-sohn-unter-tatverdacht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Was geschah am 2. Januar?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/kalenderblatt/article6b382f295a25007e0a37462b/was-geschah-am-2-januar.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Berichte: Explosionen in Maschhad und Teheran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b382e75a11b8fcd31851f48/berichte-explosionen-in-maschhad-und-teheran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Berichte: Explosionen in Maschhad und Teheran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b382d495a25007e0a374616/berichte-explosionen-in-maschhad-und-teheran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "USA und Israel greifen Iran an",
+      "url": "https://www.welt.de/newsticker/dpa_nt/afxline/topthemen/article6b382d0ea11b8fcd31851f41/usa-und-israel-greifen-iran-an.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Schneefall führt zu Unfällen - Hochwassergefahr an Flüssen",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b382b2e5a25007e0a374603/schneefall-fuehrt-zu-unfaellen-hochwassergefahr-an-fluessen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Darts-Halbfinale der Lukes: Littler gegen Humphries",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3828225a25007e0a3745e0/darts-halbfinale-der-lukes-littler-gegen-humphries.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Baum trifft Regionalbahn - Zugführer leicht verletzt",
@@ -241,89 +326,16 @@
       "topic": "Newsticker"
     },
     {
-      "title": "Fähre läuft auf dem Weg von Dänemark nach Rostock auf Grund",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b37de8a276c1fdc4cfb029d/faehre-laeuft-auf-dem-weg-von-daenemark-nach-rostock-auf-grund.html",
-      "topic": "Newsticker"
+      "title": "Adidas-Chef kritisiert DFB-Vorgehen beim Wechsel zu Nike",
+      "teaser": "Der Deutsche Fußball-Bund wechselt vom Ausrüster Adidas zum US-Konkurrenten Nike. Nun äußert der Adidas-Chef Björn Gulden erhebliche Zweifel am Vorgehen des DFB. Das Vorgehen sei „seltsam“ gewesen.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "topic": "Fußball-Ausstatter"
     },
     {
-      "title": "Mit Waffen in Berlins U-Bahn hantiert - Festnahme",
-      "url": "https://www.welt.de/regionales/berlin/article6b37dcaaa11b8fcd31851b8b/mit-waffen-in-berlins-u-bahn-hantiert-festnahme.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Zahl der Böller-Verletzten steigt - zahlreiche Kinder",
-      "url": "https://www.welt.de/regionales/berlin/article6b37dc6d5a25007e0a37425c/zahl-der-boeller-verletzten-steigt-zahlreiche-kinder.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Sturm in Frankreich: 550.000 Haushalte ohne Strom",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b37d836276c1fdc4cfb0257/sturm-in-frankreich-550-000-haushalte-ohne-strom.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "«Silvester-Heckenschützen» greifen Einsatzkräfte an",
-      "url": "https://www.welt.de/regionales/nrw/article6b37d746a11b8fcd31851b31/silvester-heckenschuetzen-greifen-einsatzkraefte-an.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Kopfüber im Motorraum: Feuerwehr rettet Katze aus Auto",
-      "url": "https://www.welt.de/regionales/bayern/article6b37d70ae6e7b037119a4068/kopfueber-im-motorraum-feuerwehr-rettet-katze-aus-auto.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Große Suche: Vermisster 14-Jähriger wohlbehalten gefunden",
-      "url": "https://www.welt.de/regionales/bayern/article6b37d43a276c1fdc4cfb0215/grosse-suche-vermisster-14-jaehriger-wohlbehalten-gefunden.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Zweistündiger Einsatz der Feuerwehr: Meise in Not befreit",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b37d25a5a25007e0a374190/zweistuendiger-einsatz-der-feuerwehr-meise-in-not-befreit.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "«Tut gut»: Wellingers kleiner Jubel im großen Wind-Chaos",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b37d0f2276c1fdc4cfb01d0/tut-gut-wellingers-kleiner-jubel-im-grossen-wind-chaos.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Waffen und Messer in Silvesternacht an Berliner Bahnhöfen",
-      "url": "https://www.welt.de/regionales/berlin/article6b37cdaa276c1fdc4cfb019f/waffen-und-messer-in-silvesternacht-an-berliner-bahnhoefen.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Kitas im Saarland seit Neujahr kostenfrei",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b37cc7e5a25007e0a374120/kitas-im-saarland-seit-neujahr-kostenfrei.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Schwesig fordert Übergewinnsteuer für günstigeren Sprit",
-      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b37c972276c1fdc4cfb0156/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
-      "url": "https://www.welt.de/regionales/berlin/article6b37c53aa11b8fcd318519d4/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "EU und Indonesien bauen Zölle ab",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b37c4fe276c1fdc4cfb00cc/eu-und-indonesien-bauen-zoelle-ab.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Silvester in Baden-Württemberg: Elf Polizisten verletzt",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37c31e276c1fdc4cfb008a/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Feuerwerk in Unterkunft gezündet - Staatsschutz ermittelt",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37c26a276c1fdc4cfb0075/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Hamburger überbringen Glückwünsche für das neue Jahr",
-      "url": "https://www.welt.de/regionales/hamburg/article6b37c1f20547fc4e3fd4c337/hamburger-ueberbringen-glueckwuensche-fuer-das-neue-jahr.html",
-      "topic": "Newsticker"
+      "title": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
+      "teaser": "Der MDR sendet die Neujahrsreden der Ministerpräsidenten aus Sachsen, Thüringen und Sachsen-Anhalt. Doch nur den Auftritt von AfD-Politiker Siegmund begleiten ein Politikwissenschaftler und der Direktor des Senders kritisch.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "topic": "Sachsen-Anhalt"
     },
     {
       "title": "48-Jähriger wird in Silvesternacht von Männergruppe totgeprügelt – Polizei fahndet nach Tätern",
@@ -338,22 +350,10 @@
       "topic": "Silvester-Bilanz"
     },
     {
-      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
-      "teaser": "Donald Trump berät laut US-Medien über neue Angriffe gegen den Iran. Es werde erwartet, dass der Präsident neue aggressive Luftschläge anordnet. Dazu soll er sich auch mit Israels neuem Ministerpräsidenten Gadi Eisenkot abgestimmt haben.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "topic": "Krieg in Nahost"
-    },
-    {
       "title": "„Orkanartige Böen“ ziehen über Deutschland – Frau in Freiburg unter umgestürztem Baum eingeklemmt",
       "teaser": "Der DWD warnt für Süddeutschland vor „schweren Sturmböen“ sowie „Unwetter durch orkanartige Böen“. Der Höhepunkt wird in der Nacht auf Samstag erwartet. Rund um Freiburg blockieren umgestürzte Bäume mehrere Straßen und Gleise. Es gibt erste Verletzte.",
       "url": "https://www.welt.de/wirtschaft/",
       "topic": "Tief „Lotta“"
-    },
-    {
-      "title": "Ostsee-Fähre mit 290 Menschen vor dänischer Küste auf Grund gelaufen",
-      "teaser": "Während eines Wendemanövers verlor die Fähre „Berlin“ plötzlich ihre Maschinenleistung. Die Passagiere mussten stundenlang ausharren. Die Ursache ist noch unklar.",
-      "url": "https://www.welt.de/vermischtes/",
-      "topic": "Fähre „Berlin“"
     },
     {
       "title": "„Haben gesehen, was passiert, wenn Integration scheitert“ – Rhein fordert „klare Regeln“ für alle",

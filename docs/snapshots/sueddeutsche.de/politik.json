@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:20+00:00",
+  "timestamp": "2027-01-02T02:58:37+00:00",
   "url": "https://www.sueddeutsche.de/politik",
   "response": {
     "status": 200
@@ -102,7 +102,7 @@
       "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-israel-demos-eisenkot-netanjahu-siedler-li.3602848"
     },
     {
-      "title": "LiveKrieg in Nahost:Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
+      "title": "LiveKrieg in Nahost:Eisenkot rechtfertigt Angriffe mit Irans Militär- und Nuklearprogramm",
       "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447"
     },
     {
@@ -254,6 +254,12 @@
       "title": "Familienforschung in Polen:Erzählen von hellen und dunklen Zeiten",
       "teaser": "Andreas Kossert schreibt über seine Großmutter, die aus der Vielvölkerstadt Lodz stammt. Gelungen ist ihm nicht nur ein Buch über Polen und Deutsche, Naziterror und Vertreibung, sondern auch eine Mahnung gegen das Vergessen.",
       "url": "https://www.sueddeutsche.de/politik/lodz-andreas-kossert-polen-zweiter-weltkrieg-vertreibung-elsas-welt-li.3586702"
+    },
+    {
+      "title": "Gemeinsamer Militäreinsatz:USA und Israel greifen Iran an",
+      "teaser": "US-Präsident Donald Trump bestätigte die Luftangriffe. Der Rundfunk in Teheran berichtet von Explosionen in mehreren Landesteilen. Irans Streitkräfte starten Vergeltungsangriffe auf Israel.",
+      "url": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
+      "image_url": "https://www.sueddeutsche.de/2027/01/01/d968dbed-78a7-4c27-aae8-f78e8097f2d6.jpg?rect=667,0,2667,2000&width=240&fm=jpeg&q=60"
     },
     {
       "title": "Leo XIV.:Papst kritisiert „Kult der Macht“",
@@ -536,12 +542,6 @@
       "teaser": "SZ am Abend.",
       "url": "https://www.sueddeutsche.de/politik/news-us-angriff-auf-kuba-hauseinsturz-in-leverkusen-bauarbeiten-bei-der-bahn-li.3602235",
       "image_url": "https://www.sueddeutsche.de/2026/12/28/0816b009-4cbf-444d-b81d-b694694e17eb.jpg?rect=222,0,3556,2667&width=240&fm=jpeg&q=60"
-    },
-    {
-      "title": "Glosse:Das Streiflicht",
-      "teaser": "Das Porträt der Kanzlerin wird demnächst im Kanzleramt versteckt, und das Goethehaus in Weimar ist bereits geschlossen. Ausgerechnet jetzt müssen wir wieder das Warten lernen.",
-      "url": "https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3601675",
-      "image_url": "https://www.sueddeutsche.de/2026/11/20/0f88dc5a-6dc6-49f0-add7-63f11cff9556.png?rect=0,375,3000,2250&width=240&fm=png&q=60"
     }
   ]
 }

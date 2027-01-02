@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:39+00:00",
+  "timestamp": "2027-01-02T02:58:51+00:00",
   "url": "https://www.bild.de/politik/ausland/politik-ausland/home-15683414.bild.html",
   "response": {
     "status": 200
@@ -50,40 +50,61 @@
   ],
   "articles": [
     {
-      "title": "Silvester-Hochzeit des Brexit-Anführers überrascht alle Gäste: Farage heiratet Ferrari",
+      "title": "Angriffsbefehl kurz vor Machtwechsel: Warum Trump jetzt wieder auf Bomben setzt",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/vor-machtwechsel-im-kongress-warum-trump-im-iran-auf-bomben-setzt-6b385397d13160b543dc0bdc",
+      "image_url": "https://images.bild.de/6b385397d13160b543dc0bdc/5b3c4f2a96019967cf0fcd917de4dfad,6bba56ee?w=656",
+      "image_title": "Vor Machtwechsel im Kongress: Warum Trump im Iran auf Bomben setzt"
+    },
+    {
+      "title": "Modschtaba Chamenei: Irans Ober-Mullah bei Angriffen getötet",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/modschtaba-chamenei-diesen-mann-wollen-die-usa-und-israel-toeten-6b3840a25a25007e0a3746ba",
+      "image_url": "https://images.bild.de/6b3840a25a25007e0a3746ba/ef218dc27f78595c42cb09cae16d0af5-miniSquare,dccbe9e7?w=320",
+      "image_title": "Modschtaba Chamenei: Diesen Mann wollen die USA und Israel töten"
+    },
+    {
+      "title": "Belohnungssystem der Ukraine: Ein getöteter Russe bringt zwölf Punkte",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-armee-fuehrt-belohnungssystem-ein-ein-getoeteter-russe-bringt-zwoelf-punkte-6b2f98145a25007e0a36bcdc",
+      "image_url": "https://images.bild.de/6b2f98145a25007e0a36bcdd/7e36595d33fee37bc44976356533ccc7,d60a166?w=320",
+      "image_title": "Ukraine: Armee arbeitet mit Belohnungssystem – Ein getöteter Russe bringt zwölf Punkte"
+    },
+    {
+      "title": "Hinweise verdichten sich auf neue Angriffe: Schlägt Trump heute Nacht gegen den Iran zu?",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/schlaegt-trump-heute-nacht-gegen-den-iran-zu-hinweise-verdichten-sich-6b3820b55a25007e0a37458b",
+      "image_url": "https://images.bild.de/6b3820b55a25007e0a37458b/6bc04ec37376cfe5147c6cc2eee3ee24,b3702036?w=320",
+      "image_title": "Schlägt Trump heute Nacht gegen den Iran zu? Hinweise verdichten sich"
+    },
+    {
+      "title": "Hochzeit überrascht Gäste: Farage heiratet Ferrari",
       "url": "https://www.bild.de/politik/ausland-und-internationales/ueberraschungshochzeit-an-silvester-farage-heiratet-eine-ferrari-6b37baae5a25007e0a373f9b",
-      "image_url": "https://images.bild.de/6b37baae5a25007e0a373f9b/067ce7230c4df36d8665292b6316ea3d,6aacaec7?w=656",
+      "image_url": "https://images.bild.de/6b37baae5a25007e0a373f9b/d12d23105536420f4e8446b643cab1b5,6aacaec7?w=320",
       "image_title": "Überraschungshochzeit an Silvester: Farage heiratet eine Ferrari"
     },
     {
       "title": "BILD exklusiv: Enthüllt: Der ganze Irrsinn mit den Palästinenserhilfen",
       "url": "https://www.bild.de/politik/ausland-und-internationales/eu-hilfen-fuer-palaestinenser-fast-30-milliarden-euro-seit-1994-6b1a638806dc7895683bb2bf",
-      "image_url": "https://images.bild.de/6b1a638806dc7895683bb2c0/cc52ffb6a08b3279247480836340f824,c5d24dcf?w=320",
+      "image_url": "https://images.bild.de/6b1a638806dc7895683bb2c0/cc52ffb6a08b3279247480836340f824,c5d24dcf?w=656",
       "image_title": "EU-Hilfen für Palästinenser: Fast 30 Milliarden Euro seit 1994"
     },
     {
-      "title": "Danach folgte der „Plan 110“: Chameneis Top-Berater soll ihn verraten haben!",
+      "title": "Tödlicher Angriff! Danach kam „Plan 110“: Chameneis Top-Berater soll ihn verraten haben",
+      "teaser": "Der Tod von Ali Chamenei schockte das iranische Regime. Jetzt jagt es mutmaßliche Verräter.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/er-kannte-geheimen-notfallplan-chameneis-top-berater-soll-ihn-verraten-haben-6b3788c25a25007e0a373af9",
-      "image_url": "https://images.bild.de/6b3788c25a25007e0a373af9/456d2e1d1c21321e588fd8b061ac7e8b,c2510353?w=320",
+      "image_url": "https://images.bild.de/6b3788c25a25007e0a373af9/2c7094abc4f3e79a8b466ae520196fc1,c2510353?w=320",
       "image_title": "Er kannte geheimen Notfallplan: Chameneis Top-Berater soll ihn verraten haben"
     },
     {
-      "title": "Drohung gegen Regime: Trump schließt Bodentruppen auf Kuba nicht aus",
+      "title": "Drohung gegen Regime in Havanna: Trump schließt Bodentruppen auf Kuba nicht aus",
+      "teaser": "Geheimdienste erwarten keinen baldigen Zusammenbruch des Regimes in Havanna.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/donald-trump-schliesst-bodentruppen-auf-kuba-nicht-aus-6b374a011b31058e323d4395",
-      "image_url": "https://images.bild.de/6b374a011b31058e323d4395/ea090d02811783a334886a1990282856,62544c7a?w=320",
+      "image_url": "https://images.bild.de/6b374a011b31058e323d4395/0c4042cb92f8a05c2a4f93eca9daf787,62544c7a?w=320",
       "image_title": "Donald Trump schließt Bodentruppen auf Kuba nicht aus"
     },
     {
       "title": "Ukraine-Ex-Verteidigungsminister warnt: Wenn die Ukraine fällt, ist Deutschland dran",
+      "teaser": "Resnikow warnt vor Gefahr für Deutschland, falls die Ukraine fällt.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/resnikow-warnt-bei-niederlage-der-ukraine-droht-deutschland-gefahr-6b2ceed6a11b8fcd31847dab",
-      "image_url": "https://images.bild.de/6b2ceed6a11b8fcd31847dac/a92367af931ccb61ad5b719daa1e459e,4329e60a?w=320",
+      "image_url": "https://images.bild.de/6b2ceed6a11b8fcd31847dab/0bec45fcdb6d9918fbc0814c8d94cfd8-landscape,56ac5034?w=320",
       "image_title": "Resnikow warnt: Bei Niederlage der Ukraine droht Deutschland Gefahr"
-    },
-    {
-      "title": "Belohnungssystem der Ukraine: Ein getöteter Russe bringt zwölf Punkte",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-armee-fuehrt-belohnungssystem-ein-ein-getoeteter-russe-bringt-zwoelf-punkte-6b2f98145a25007e0a36bcdc",
-      "image_url": "https://images.bild.de/6b2f98145a25007e0a36bcdd/7e36595d33fee37bc44976356533ccc7,d60a166?w=656",
-      "image_title": "Ukraine: Armee führt Belohnungssystem ein – Ein getöteter Russe bringt zwölf Punkte"
     },
     {
       "title": "Premier Magyar bricht Urlaub ab: Brutaler Mord an Mädchen (9) schockt Ungarn",
@@ -196,27 +217,6 @@
       "url": "https://www.bild.de/politik/ausland-und-internationales/mustafa-suleyman-ki-koennte-menschen-schon-2027-uebertreffen-6b34ea8b05caf6f0d9125bb2",
       "image_url": "https://images.bild.de/6b34ea8b05caf6f0d9125bb2/bf4bed194b787218c5c1dd2432893fb5-landscape,50caf39b?w=320",
       "image_title": "Mustafa Suleyman: KI könnte Menschen schon 2027 übertreffen"
-    },
-    {
-      "title": "Internet-Rebellion in Russland: Hinter diesem Kaffee steckt Putin-Kritik",
-      "teaser": "Clips aus Wohnvierteln zeigen Müll, marode Häuser und fehlende Infrastruktur.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/russlands-kaffeevideos-der-bittere-blick-hinter-den-becher-6b350448a11b8fcd3184f217",
-      "image_url": "https://images.bild.de/6b350448a11b8fcd3184f217/6e67bfca74a9b0f490cc607dba93972c-landscape,46983c5b?w=320",
-      "image_title": "Russlands Kaffeevideos: Der bittere Blick hinter den Becher"
-    },
-    {
-      "title": "Wegen deutscher Radar-Anlagen?: Diese Nato-Länder würde Putin zuerst angreifen",
-      "teaser": "Russland kündigt Gegenschläge auf geplante Radar-Anlagen in Polen und Rumänien an.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/russland-droht-nato-staaten-mit-angriffen-wegen-deutscher-radaranlagen-6b34e7e8c30273e51803e3fb",
-      "image_url": "https://images.bild.de/6b34e7e8c30273e51803e3fb/648f4df9403d1277edab256e1cb11591,8d0dc7bc?w=320",
-      "image_title": "Russland droht Nato-Staaten mit Angriffen – wegen deutscher Radar-Anlagen?"
-    },
-    {
-      "title": "Nach US-Angriff: Papst funkt in Trumps Kuba-Krise!",
-      "teaser": "Leo XIV. fordert nach dem US-Angriff direkte Gespräche zwischen Washington und Havanna.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/papst-leo-xiv-fordert-nach-us-angriff-dialog-mit-kuba-6b34dbc005caf6f0d912599b",
-      "image_url": "https://images.bild.de/6b34dbc005caf6f0d912599b/f7f0211212cac7ae1d35c5d077179cf0-landscape,e5a517d5?w=320",
-      "image_title": "Papst Leo XIV. fordert nach US-Angriff Dialog mit Kuba"
     },
     {
       "title": "Waltz rechtfertigt Kuba-Angriff: „Trump tat nur seine Pflicht“",

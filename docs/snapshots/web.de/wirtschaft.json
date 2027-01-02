@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:32+00:00",
+  "timestamp": "2027-01-02T02:58:45+00:00",
   "url": "https://web.de/magazine/wirtschaft/",
   "response": {
     "status": 200
@@ -38,22 +38,22 @@
   ],
   "articles": [
     {
+      "title": "BYD wächst trotz Auslandsbooms kaum noch",
+      "url": "https://web.de/magazine/wirtschaft/byd-waechst-trotz-auslandsbooms-43105964",
+      "topic": "Wirtschaft",
+      "image_url": "https://i0.web.de/image/966/43105966,pd=1,f=responsive169-w950/thailand-exportiert-byd-elektroautos-europa.jpg"
+    },
+    {
       "title": "2027 beginnt mit zwei Preissprüngen",
       "url": "https://web.de/magazine/wirtschaft/tanken-teurer-2027-beginnt-preisspruengen-43105364",
       "topic": "Überraschung zur Mittagsstunde",
-      "image_url": "https://i0.web.de/image/372/43105372,pd=4,f=responsive169-w950/aktuelle-entwicklung-spritpreise-hamburg.jpg"
+      "image_url": "https://i0.web.de/image/372/43105372,pd=4,f=responsive169-w450/aktuelle-entwicklung-spritpreise-hamburg.jpg"
     },
     {
       "title": "Spritpreise springen um Mitternacht - Reaktion an den Tankstellen",
       "url": "https://web.de/magazine/wirtschaft/videos/spritpreise-springen-mitternacht-reaktion-tankstellen-43104666",
       "topic": "Video Tankrabatt endete",
       "image_url": "https://i0.web.de/image/664/43104664,pd=1,f=responsive169-w450/spritpreise-springen-mitternacht.jpg"
-    },
-    {
-      "title": "EU und Indonesien bauen Zölle ab",
-      "url": "https://web.de/magazine/wirtschaft/eu-indonesien-bauen-zoelle-43105464",
-      "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/466/43105466,pd=1,f=responsive169-w450/handelsabkommen-indonesien.jpg"
     },
     {
       "title": "Andrang vor Preissprung – Tankrabatt endet zum Neujahr",

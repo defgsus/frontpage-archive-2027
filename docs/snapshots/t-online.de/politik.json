@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:17+00:00",
+  "timestamp": "2027-01-02T02:58:33+00:00",
   "url": "https://www.t-online.de/nachrichten/",
   "response": {
     "status": 200
@@ -170,28 +170,45 @@
   ],
   "articles": [
     {
+      "title": "USA und Israel greifen Iran an – Trump äußert sich",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599690/usa-greifen-iran-an-donald-trump-bestaetigt-angriffe-mehrere-explosionen.html",
+      "image_url": "https://images.t-online.de/2027/01/8e3xX76Cc8e0/0x49:2048x1152/fit-in/1920x0/flugabwehr-ueber-tel-aviv-der-iran-reagierte-mit-vergeltungsschlaegen-auf-die-neuen-angriffe-der-usa-und-israels.jpg",
+      "image_title": "urn:newsml:dpa.com:20090101:270102-99-713495"
+    },
+    {
+      "title": "Iran droht mit harter Reaktion",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599714/usa-und-israel-greifen-iran-teheran-droht-stephen-miller-nennt-gruende.html",
+      "image_url": "https://images.t-online.de/2026/06/w-wbdbjEsjgY/162x196:494x329/fit-in/494x0/mohammed-bagher-ghalibaf-irans-parlamentspraesident-in-einer-sitzung-des-parlaments.jpg",
+      "image_title": "Mohammed Bagher Ghalibaf, Irans Parlamentspräsident, in einer Sitzung des Parlaments."
+    },
+    {
+      "title": "Demokraten wollen Trump stoppen",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101599708/trumps-angriffe-auf-den-iran-demokraten-wollen-desaster-stoppen.html",
+      "image_url": "https://images.t-online.de/2027/01/uNIEbQlZQf46/0x0:6490x4327/fit-in/1920x0/new-senators-orientation-and-votes-washington-dc-november-9-senator-elect-abdul-el-sayed-d-mi-talks-with-reporters-following-orientation-for-new-senators-at-the-u-s-capitol-in-washington-dc-on-november-9-2026-nathan-posner-anadolu-washington-united-states-editorial-use-only-please-get-in-touch-for-any-other-usage-publicationxnotxinxturxusaxcanxukxjpnxitaxfraxausxespxbelxkorxrsaxhkgxnzl-copyright-x2026xanadoluxnathanxposnerx.jpg",
+      "image_title": "imago images 0880257541"
+    },
+    {
+      "title": "\"Energie reicht nur für 30 Minuten\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599672/schlug-scholz-warnung-vor-bidens-gesundheit-aus-.html",
+      "image_url": "https://images.t-online.de/2027/01/XwaUHlGAOMqN/736x141:1951x1301/fit-in/1920x0/der-ehemalige-us-praesident-joe-biden-und-der-damalige-bundeskanzler-olaf-scholz-bei-einem-treffen-in-berlin-im-jahr-2024-archivbild.jpg",
+      "image_title": "Der ehemalige US-Präsident Joe Biden und der damalige Bundeskanzler Olaf Scholz bei einem Treffen in Berlin im Jahr 2024. (Archivbild)"
+    },
+    {
       "title": "Schon zwei Milligramm bringen den Tod",
       "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101259558/fentanyl-krise-in-den-usa-die-kriminelle-version-von-amazon-.html",
-      "image_url": "https://images.t-online.de/2026/05/nU1mra8MaiNw/663x636:1798x1011/fit-in/1798x0/donald-trump-der-us-praesident-spricht-haeufig-vom-kampf-gegen-fentanyl-archivfoto.jpg",
+      "image_url": "https://images.t-online.de/2026/05/nU1mra8MaiNw/608x418:1844x1229/fit-in/1844x0/donald-trump-der-us-praesident-spricht-haeufig-vom-kampf-gegen-fentanyl-archivfoto.jpg",
       "image_title": "imago images 102417779"
     },
     {
-      "title": "\"Sicherheitslage\": Großbritannien zieht Personal aus Iran ab",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-sicherheitslage-grossbritannien-zieht-personal-aus-iran-ab.html",
-      "image_url": "https://images.t-online.de/2027/01/GdPixjNsHofS/256x0:1536x1024/fit-in/1536x0/blick-auf-teheran.jpg",
-      "image_title": "urn:newsml:dpa.com:20090101:261231-935-1839992"
+      "title": "Bericht: USA bereiten zweiten Angriff auf Kuba vor",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-bericht-usa-bereiten-zweiten-angriff-auf-kuba-vor.html",
+      "image_url": "https://images.t-online.de/2026/12/vDbJuRuOBimt/0x0:1776x1184/fit-in/1776x0/donald-trump-am-weissen-haus-er-soll-sich-fuer-weitere-angriffe-gegen-den-an-entscheiden-haben-archivbild.jpg",
+      "image_title": "Donald Trump am Weißen Haus: Er soll sich für weitere Angriffe gegen den Iran entscheiden haben. (Archivbild)"
     },
     {
       "title": "\"Wer gute Arbeit leistet, ist eine Bedrohung\"",
       "url": "https://www.t-online.de/nachrichten/deutschland/id_101582170/uwe-schneidewind-so-blickt-wuppertals-ex-ob-auf-seine-amtszeit-zurueck.html",
-      "image_url": "https://images.t-online.de/2026/12/cHzaMiReS9Vp/135x180:5730x3820/fit-in/1920x0/12-012026-duesseldorf-20-jahre-nach-seinem-tod-wuerdigen-die-johannes-rau-forschungsgemeinschaft-die-nordrhein-westfaelische-akademie-der-wissenschaften-und-der-kuenste-und-die-johannes-rau-gesellschaft-das-wirken-johannes-raus-mit-der-veranstaltung-nordrhein-westfalen-im-wandel-wissenschaft-als-motor-damals-und-heute-strukturwandel-forschung-und-das-erbe-johannes-raus-hier-prof-dr-uwe-schneidewind-wuppertaler-oberbuergermeister-a-d-duesseldorf-nordrhein-westfaelische-akademie-der-wissenschaften-und.jpg",
-      "image_title": "imago images 0845434648"
-    },
-    {
-      "title": "ISW: Putin könnte Kriegsziel erreichen – in 60 Jahren",
-      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-isw-kiew-zwingt-putin-zu-anpassung-seiner-kriegsziele.html",
-      "image_url": "https://images.t-online.de/2026/12/b4YXu32mC5tI/166x168:1557x1038/fit-in/1557x0/image.jpg",
-      "image_title": "Auf diesem von der französischen Agentur AFP via AP veröffentlichten Foto trifft der russische Präsident Wladimir Putin im Kreml in Moskau ein, um den Vorsitz bei einer Sitzung des Staatsrats zu führen."
+      "image_url": "https://images.t-online.de/authors/2024/05/Vz8lGb26UsRW/867x0:2131x2131/fit-in/1920x0/image.jpg"
     },
     {
       "title": "Kanzler liebte fast 50 Jahre Jüngere – und war eifersüchtig",
@@ -200,10 +217,10 @@
       "image_title": "515550096"
     },
     {
-      "title": "Jetzt wird es für Trump unangenehm",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599028/machtwechsel-in-den-usa-fuer-donald-trump-wird-es-unangenehm.html",
-      "image_url": "https://images.t-online.de/2027/01/ks0X05wlCMdb/0x0:1321x881/fit-in/1321x0/us-praesident-donald-trump-ab-sonntag-haben-die-us-demokraten-die-mehrheit-in-beiden-kammern-des-kapitols-inne.jpg",
-      "image_title": "US-Präsident Donald Trump: Ab Sonntag haben die US-Demokraten die Mehrheit in beiden Kammern des Kapitols inne."
+      "title": "\"Wir gehen von einem Angriff aus\"",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599378/an-silvester-cdu-plattform-wohl-gehackt.html",
+      "image_url": "https://images.t-online.de/2026/11/TOMugNYlDyDp/57x0:1934x1289/fit-in/1920x0/im-konrad-adenauer-haus-treffen-merz-und-die-parteibasis-aufeinander.jpg",
+      "image_title": "Klausur CDU Parteipräsidium"
     },
     {
       "title": "Bund droht Rüstungsfirmen: \"Reicht erfahrungsgemäß nicht aus\"",
@@ -218,24 +235,6 @@
       "image_title": "Ein Feuerwehrauto an Silvester in Berlin (Archivbild): Wie jedes Jahr werden Angriffe auf Einsatzkräfte befürchtet."
     },
     {
-      "title": "Großspenden an Parteien brechen ein",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598578/bundestag-grossspenden-an-parteien-gingen-2026-stark-zurueck.html",
-      "image_url": "https://images.t-online.de/2026/12/5YjVrZYADoGQ/460x226:2406x1604/fit-in/1920x0/spd-chef-und-bundesfinanzminister-lars-klingbeil-r-mit-bundesinnenminister-alexander-dobrindt-csu-nicht-nur-die-regierungsparteien-erhielten-2026-deutlich-weniger-spenden.jpg",
-      "image_title": "imago images 0890062274"
-    },
-    {
-      "title": "Bundesregierung lässt AfD mit Anfrage abblitzen",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598204/bundesregierung-lehnt-antwort-auf-afd-anfrage-ab.html",
-      "image_url": "https://images.t-online.de/2026/12/JR78SChQGfUX/578x0:2418x1612/fit-in/1920x0/die-afd-bundesvorsitzenden-tino-chrupalla-und-alice-weidel-rechts-die-bundesregierung-hat-eine-kleine-anfrage-der-afd-fraktion-abgewiesen.jpg",
-      "image_title": "Die AfD-Bundesvorsitzenden Tino Chrupalla und Alice Weidel (rechts): Die Bundesregierung hat eine kleine Anfrage der AfD-Fraktion abgewiesen."
-    },
-    {
-      "title": "SPD-Politiker – \"Frau Reiche schützt die Ticket-Mafia\"",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598070/spd-politiker-frau-reiche-schuetzt-die-ticket-mafia-.html",
-      "image_url": "https://images.t-online.de/2026/12/uigrOd7rDsTx/6x0:5895x3930/fit-in/1920x0/bundeswirtschaftsministerin-katherina-reiche-sie-wird-von-der-spd-kritisiert-archivbild.jpg",
-      "image_title": "Bundeswirtschaftsministerin Katherina Reiche: Sie wird von der SPD kritisiert. (Archivbild)"
-    },
-    {
       "title": "Mindestens 15 Tote bei neuen Angriffen Israels in Gaza",
       "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599312/gaza-israelische-luftangriffe-toeten-mindestens-15-menschen.html",
       "image_url": "https://images.t-online.de/2027/01/8ImVIXP02Hyo/0x33:800x533/fit-in/800x0/zerstoerung-im-gazastreifen-trotz-angeblicher-waffenruhe-bombardiert-israel-das-gebiet-immer-weiter.jpg",
@@ -248,6 +247,12 @@
       "image_title": "Grabsteine erinnern an die Toten des Bosnien-Krieges (Symbolbild): Vier mutmaßliche Kriegsverbrecher stehen nun vor Gericht."
     },
     {
+      "title": "Jetzt wird es für Trump unangenehm",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599028/machtwechsel-in-den-usa-fuer-donald-trump-wird-es-unangenehm.html",
+      "image_url": "https://images.t-online.de/2027/01/ks0X05wlCMdb/0x0:1321x881/fit-in/1321x0/us-praesident-donald-trump-ab-sonntag-haben-die-us-demokraten-die-mehrheit-in-beiden-kammern-des-kapitols-inne.jpg",
+      "image_title": "US-Präsident Donald Trump: Ab Sonntag haben die US-Demokraten die Mehrheit in beiden Kammern des Kapitols inne."
+    },
+    {
       "title": "Israel setzt Trumps Friedensrat ein Ultimatum",
       "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598914/israel-droht-trumps-friedensrat-mit-ultimatum.html",
       "image_url": "https://images.t-online.de/2027/01/GqrnEJm00ZTK/2x0:5388x3592/fit-in/1920x0/peace-council-meeting-in-davos-davos-switzerland-january-22-us-president-donald-trump-signs-for-the-gaza-peace-council-during-the-56th-world-economic-forum-in-davos-switzerland-on-january-22-2026-harun-ozalp-anadolu-davos-switzerland-editorial-use-only-please-get-in-touch-for-any-other-usage-publicationxnotxinxturxusaxcanxukxjpnxitaxfraxausxespxbelxkorxrsaxhkgxnzl-copyright-x2026xanadoluxharunxozalpx.jpg",
@@ -256,14 +261,14 @@
     {
       "title": "\"Meine Frau hasst den Kerl fast genauso sehr wie Melania\"",
       "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101598814/ex-trump-mitarbeiter-scaramucci-meine-frau-hasst-den-kerl-.html",
-      "image_url": "https://images.t-online.de/2026/12/vDbJuRuOBimt/0x0:1776x1184/fit-in/1776x0/october-21-2026-washington-district-of-columbia-usa-president-donald-trump-walks-from-the-oval-office-before-departing-the-white-house-for-south-carolina-washington-usa-zumak206-20261021-znp-k206-015-copyright-xmattxkaminskyx.jpg",
-      "image_title": "imago images 0870407802"
+      "image_url": "https://images.t-online.de/2026/12/vDbJuRuOBimt/0x0:1776x1184/fit-in/1776x0/donald-trump-am-weissen-haus-er-soll-sich-fuer-weitere-angriffe-gegen-den-an-entscheiden-haben-archivbild.jpg",
+      "image_title": "Donald Trump am Weißen Haus: Er soll sich für weitere Angriffe gegen den Iran entscheiden haben. (Archivbild)"
     },
     {
-      "title": "Panamas Ex-Präsident zu langer Haft verurteilt",
-      "url": "https://www.t-online.de/nachrichten/ausland/id_101598734/panamas-ex-praesident-martinelli-zu-zehn-jahren-haft-verurteilt.html",
-      "image_url": "https://images.t-online.de/2026/12/MO70mFX4Y9EL/534x40:1395x930/fit-in/1395x0/ricardo-martinelli-ex-praesident-von-panama-spricht-mit-reportern-in-der-naehe-seines-hauses-zu-dpa-panamas-ex-praesident-martinelli-zu-haft-verurteilt.jpg",
-      "image_title": "Ricardo Martinelli"
+      "title": "ISW: Putin könnte Kriegsziel erreichen – in 60 Jahren",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-isw-kiew-zwingt-putin-zu-anpassung-seiner-kriegsziele.html",
+      "image_url": "https://images.t-online.de/authors/2024/09/l7ALZ9aFCRuw/733x129:1814x1814/fit-in/1814x0/jakob-hartung-redakteur-fuer-politik-und-wirtschaft.jpg",
+      "image_title": "Jakob Hartung: Redakteur für Politik und Wirtschaft"
     },
     {
       "title": "Russland soll mit Angriffen auf Satelliten drohen",
@@ -288,12 +293,6 @@
       "url": "https://www.t-online.de/nachrichten/ukraine/id_101593422/falsche-standorte-russische-hacker-sollen-daten-von-fluegen-manipulieren.html",
       "image_url": "https://images.t-online.de/2026/12/HlGDqbVqnGK6/0x0:7605x5070/fit-in/1920x0/tausende-britische-fluege-sollen-falsche-gps-koordinaten-erhalten-haben-archivfoto.jpg",
       "image_title": "imago images 0888178241"
-    },
-    {
-      "title": "Diese Nonnen sammeln Geld für Putins Krieg",
-      "url": "https://www.t-online.de/nachrichten/ukraine/id_101592818/belarus-nonnen-des-st-elisabeth-klosters-sammeln-geld-fuer-putin.html",
-      "image_url": "https://images.t-online.de/2026/12/igqA9D-qYDNZ/74x458:2430x1620/fit-in/1920x0/minsk-region-belarus-january-7-2016-a-choir-of-nuns-sing-during-a-christmas-liturgy-at-svyato-yelisavetinsky-convent-st-elizabeth-convent-the-russian-orthodox-church-celebrates-christmas-according-to-the-julian-calendar-viktor-drachev-tass-publicationxnotxinxrusxsui-ts015066.jpg",
-      "image_title": "imago 68648111"
     }
   ]
 }

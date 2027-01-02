@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:37+00:00",
+  "timestamp": "2027-01-02T02:58:49+00:00",
   "url": "https://www.bild.de/news/mystery-themen/mystery/home-15682164.bild.html",
   "response": {
     "status": 200
@@ -7,7 +7,7 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.bild.de/tracklet.js",
+      "src": "https://cmp2.bild.de/unified/wrapperMessagingWithoutDetection.js",
       "id": null,
       "text": null
     },
@@ -43,7 +43,7 @@
     },
     {
       "type": "module",
-      "src": "https://a.bildstatic.de/assets/index-DiQPUuvt.js",
+      "src": "https://a.bildstatic.de/assets/index-CMx7NSNA.js",
       "id": null,
       "text": null
     }

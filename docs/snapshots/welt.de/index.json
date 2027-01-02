@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:13+00:00",
+  "timestamp": "2027-01-02T02:58:33+00:00",
   "url": "https://www.welt.de",
   "response": {
     "status": 200
@@ -13,7 +13,7 @@
     },
     {
       "type": null,
-      "src": "https://jury.finchdrizzle.com/ns65/Cm4-hd7/zvm7/m4ns/O0I_bQZ6g-0f4be194.js",
+      "src": "https://cod.flaxcreek.pro/k5mp/Gmk-4v2/nm25/mkk5/uN-ThN_y1-fcb226d6.js",
       "id": null,
       "text": null
     },
@@ -32,21 +32,30 @@
   ],
   "articles": [
     {
+      "title": "USA und Israel greifen Iran an – Oberster Führer Chamenei ist Angriffsziel, sagt Trump",
+      "teaser": "Bei einem Angriff auf Iran zielen die USA und Israel auf die Führungsriege des Regimes. Dabei kam eine „Superbombe“ zum Einsatz. Iran beschießt daraufhin Tel Aviv und Jerusalem. Alle Entwicklungen im WELT-Liveticker.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b382d535a25007e0a37461c/f46decf0d47655bfba9be3b122d515a5/ci23x11-w200/1798854652536-afp-e3tl23d-jpg",
+      "image_title": "Demonstrant in Teheran mit Porträt des Obersten Führers Chamenei",
+      "topic": "Iran-Krieg",
+      "author": "Kevin Culina"
+    },
+    {
+      "title": "Die Deutschen sind mit sich zufrieden, aber nicht mit ihrem Land",
+      "teaser": "Vier von fünf Bundesbürgern bewerten Deutschlands wirtschaftliche Lage negativ. Ihre eigenen Finanzen sehen die meisten dagegen positiv. Ökonomen warnen vor Ursachen und Folgen dieser Diskrepanz.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b351bd25a25007e0a371a54/2b020bfe129efc80050de0d55316a558-master/ci23x11-w200/636803896-jpg",
+      "image_title": "Mitarbeiter des Ford-Werks in Köln-Niehl: Der US-Autohersteller kündigte am 1. Dezember 2026 an, die Fahrzeugproduktion einzustellen",
+      "topic": "Exklusive Umfrage",
+      "author": "Klaus Geiger"
+    },
+    {
       "title": "Wo die Pläne der AfD die Grenzen der Verfassung überschreiten – und wo nicht",
-      "teaser": "Der Verfassungsschutz sieht in der Migrationspolitik der AfD Indizien für Bestrebungen der Partei gegen die freiheitlich-demokratische Grundordnung. Doch nicht jede der angeführten Positionen richtet sich gegen Verfassungsprinzipien.",
       "url": "https://www.welt.de/politik/deutschland/plus6b33b5912e7f6136c9ba7ebf/migrationspolitik-wo-die-plaene-der-afd-die-grenzen-der-verfassung-ueberschreiten-und-wo-nicht.html",
       "image_url": "https://images.welt.de/6b33b5912e7f6136c9ba7ebf/f876de6977247c94a100d36fc2abf2b5/ci23x11-w200/583851992-jpg",
       "image_title": "AfD-Chefs Alice Weidel und Tino Chrupalla",
       "topic": "Migrationspolitik",
       "author": "Ricarda Breyton"
-    },
-    {
-      "title": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
-      "teaser": "Der MDR sendet die Neujahrsreden der Ministerpräsidenten aus Sachsen, Thüringen und Sachsen-Anhalt. Doch nur den Auftritt von AfD-Politiker Siegmund begleiten ein Politikwissenschaftler und der Direktor des Senders kritisch.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b37f8b9a11b8fcd31851cf9/f1d096f236be9e91c601af7c108198d5-master/ci23x11-w200/638631337-jpg",
-      "image_title": "Ulrich Siegmund (AfD), Ministerpräsident von Sachsen-Anhalt,",
-      "topic": "Sachsen-Anhalt"
     },
     {
       "title": "„Dann meldet euch doch, wenn ihr wieder trinkt“",
@@ -57,19 +66,21 @@
       "author": "Anja Francesca Richter"
     },
     {
-      "title": "Wie die Fälle zweier Frauen die neuen Asylgrenzverfahren auszubremsen drohen",
-      "url": "https://www.welt.de/politik/deutschland/plus6b369d7f5a25007e0a372f2f/asylpolitik-wie-die-faelle-zweier-frauen-die-neuen-asylgrenzverfahren-auszubremsen-drohen.html",
-      "image_url": "https://images.welt.de/6b369d7f5a25007e0a372f2f/77779b2264ebfc702d66c7b263084327-master/ci23x11-w200/gettyimages-902175950-jpg",
-      "image_title": "Zwei muslimische Frauen (Symbolbild)",
-      "topic": "Asylpolitik",
-      "author": "Ricarda Breyton"
-    },
-    {
       "title": "18 von 20 Punkten! Diese Burgunder-Cuvée von Pfaffmann überzeugt",
       "url": "https://www.welt.de/finanzen/verbraucher/",
       "image_url": "https://images.welt.de/6b377d9cf77ba27546d01544/9b084fb17f73150cbabab6db41ab8749/ci23x11-w200",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Weine im WELT-Kaufberater"
+    },
+    {
+      "title": "Adidas-Chef kritisiert DFB-Vorgehen beim Wechsel zu Nike",
+      "url": "https://www.welt.de/wirtschaft/article6b36845f5a25007e0a372dce/deutsche-nationalmannschaft-adidas-chef-kritisiert-dfb-vorgehen-beim-wechsel-zu-nike.html",
+      "topic": "Fußball-Ausstatter"
+    },
+    {
+      "title": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
+      "url": "https://www.welt.de/politik/deutschland/article6b37f8b9a11b8fcd31851cf9/sachsen-anhalt-wann-gab-es-so-etwas-schon-einmal-mdr-laesst-siegmunds-neujahrsansprache-von-experten-einordnen.html",
+      "topic": "Sachsen-Anhalt"
     },
     {
       "title": "48-Jähriger wird in Silvesternacht von Männergruppe totgeprügelt – Polizei fahndet nach Tätern",
@@ -82,19 +93,9 @@
       "topic": "Silvester-Bilanz"
     },
     {
-      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
-      "url": "https://www.welt.de/politik/ausland/article6b3820ec5a25007e0a374593/krieg-in-nahost-trump-beraet-ueber-iran-us-medien-spekulieren-ueber-aggressive-luftangriffe.html",
-      "topic": "Krieg in Nahost"
-    },
-    {
       "title": "„Orkanartige Böen“ ziehen über Deutschland – Frau in Freiburg unter umgestürztem Baum eingeklemmt",
       "url": "https://www.welt.de/wirtschaft/article6b37ef9b5a25007e0a374358/tief-lotta-orkanartige-boeen-ziehen-ueber-deutschland-frau-in-freiburg-unter-umgestuerztem-baum-eingeklemmt.html",
       "topic": "Tief „Lotta“"
-    },
-    {
-      "title": "Ostsee-Fähre mit 290 Menschen vor dänischer Küste auf Grund gelaufen",
-      "url": "https://www.welt.de/vermischtes/article6b37cfa40547fc4e3fd4c459/faehre-berlin-ostsee-faehre-mit-290-menschen-vor-daenischer-kueste-auf-grund-gelaufen.html",
-      "topic": "Fähre „Berlin“"
     },
     {
       "title": "„Haben gesehen, was passiert, wenn Integration scheitert“ – Rhein fordert „klare Regeln“ für alle",
@@ -132,13 +133,22 @@
       "topic": "Jetzt live"
     },
     {
-      "title": "„Dann entdeckt man immer mehr diese Beschwichtigungslyrik“",
-      "teaser": "Friedrich Merz will zum Jahreswechsel Zuversicht vermitteln. Doch Redenschreiber Christoph Schlegel vermisst Emotionen und konkrete Botschaften. Die Rede klingt für ihn „ein bisschen so: Ich muss das machen, weil wir das jedes Jahr so machen“.",
-      "url": "https://www.welt.de/politik/deutschland/video6b376e3aa11b8fcd31851252/merz-neujahrsansprache-dann-entdeckt-man-immer-mehr-diese-beschwichtigungslyrik.html",
-      "image_url": "https://images.welt.de/6b376e3aa11b8fcd31851252/e6d2f2c6c707138968f0d23db3342a7c/ci16x9-w200/gyi-2311256786-jpg",
+      "title": "„Suchen sich nicht die Reichen raus, denen geht es ums Auto anzünden, um zu zeigen, wir sind hier“",
+      "teaser": "In Berlin gehen zum Jahreswechsel erneut zahlreiche Autos in Flammen auf. GdP-Chef Stephan Weh vermutet Täter aus der linken Szene. Besonders betroffen sind aus seiner Sicht ganz normale Bürger, die auf ihr Fahrzeug angewiesen sind.",
+      "url": "https://www.welt.de/vermischtes/video6b3798140547fc4e3fd4bfa9/silvester-2027-in-berlin-gdp-chef-stephan-weh-vermutet-linksextreme-taeter-hinter-brennenden-autos.html",
+      "image_url": "https://images.welt.de/6b3798140547fc4e3fd4bfa9/1fdcc192664cbcd7e19791f4320d42bb-master/ci16x9-w200/dpa-com-270101-936-184963-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Merz’ Neujahrsansprache",
-      "author": "6 Min"
+      "topic": "Silvester in Berlin",
+      "author": "3 Min"
+    },
+    {
+      "title": "Die Angst vor der großen Jobvernichtung – diese Studie kommt zu einem anderen Ergebnis",
+      "teaser": "Die Angst, am Arbeitsplatz durch Künstliche Intelligenz ersetzt zu werden, ist groß. Doch eine neue KfW-Studie stellt diese Befürchtung infrage. Ausgerechnet dort, wo Unternehmen bereits gezwungen sind, Personal abzubauen, zeigt sich ein erstaunlicher Effekt.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b2b9c4d5a25007e0a368ced/49339c3ecc1b6afb9754208570a20f83-master/ci23x11-w200/dpa-com-20090101-251104-911-015238-jpg",
+      "image_title": "Roboter bei der Vorstellung einer KI-Fabrik von Telekom und Nvidia",
+      "topic": "Künstliche Intelligenz",
+      "author": "Daniel Zwick"
     },
     {
       "title": "„Eine Geldvernichtungsmaschine“ – Das rigorose Ende des Immobilien-Booms an der Nordsee",
@@ -167,13 +177,13 @@
       "author": "Claudia Kade"
     },
     {
-      "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
-      "teaser": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
-      "url": "https://www.welt.de/sport/wintersport/",
-      "image_url": "https://images.welt.de/6b37a351a11b8fcd318516e2/e287cf05f660be55be663bae3d802aef-master/ci23x11-w200/2027-01-01t143908z-1312748087-up1en1114p6zf-rtrmadp-3-ski-jumping-4hill-jpg",
-      "image_title": "Andreas Wellinger fliegt an den Punktrichtern vorbei",
-      "topic": "Vierschanzentournee",
-      "author": "Melanie Haack"
+      "title": "Wie die Fälle zweier Frauen die neuen Asylgrenzverfahren auszubremsen drohen",
+      "teaser": "Das Verfassungsgericht stärkt die Rechte von Asylbewerbern, die direkt vom Flughafen abgeschoben werden sollen. In der Union werden weitreichende Folgen der Entscheidungen befürchtet.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b369d7f5a25007e0a372f2f/asylpolitik-wie-die-faelle-zweier-frauen-die-neuen-asylgrenzverfahren-auszubremsen-drohen.html",
+      "image_url": "https://images.welt.de/6b369d7f5a25007e0a372f2f/77779b2264ebfc702d66c7b263084327-master/ci23x11-w200/gettyimages-902175950-jpg",
+      "image_title": "Zwei muslimische Frauen (Symbolbild)",
+      "topic": "Asylpolitik",
+      "author": "Ricarda Breyton"
     },
     {
       "title": "„Da tut sich etwas an der AfD-Basis“",
@@ -202,15 +212,6 @@
       "author": "Tobias Käufer"
     },
     {
-      "title": "„Suchen sich nicht die Reichen raus, denen geht es ums Auto anzünden, um zu zeigen, wir sind hier“",
-      "teaser": "In Berlin gehen zum Jahreswechsel erneut zahlreiche Autos in Flammen auf. GdP-Chef Stephan Weh vermutet Täter aus der linken Szene. Besonders betroffen sind aus seiner Sicht ganz normale Bürger, die auf ihr Fahrzeug angewiesen sind.",
-      "url": "https://www.welt.de/vermischtes/video6b3798140547fc4e3fd4bfa9/silvester-2027-in-berlin-gdp-chef-stephan-weh-vermutet-linksextreme-taeter-hinter-brennenden-autos.html",
-      "image_url": "https://images.welt.de/6b3798140547fc4e3fd4bfa9/1fdcc192664cbcd7e19791f4320d42bb-master/ci23x11-w200/dpa-com-270101-936-184963-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Silvester in Berlin",
-      "author": "3 Min"
-    },
-    {
       "title": "In Spanien leben, auf deutschem Niveau verdienen – der lange Weg zum Auswandererglück",
       "teaser": "Mit 950 Euro netto im Monat scheiterte Laura Prats Prats beim ersten Versuch, nach Spanien auszuwandern. Heute lebt sie wieder in Barcelona. Wie ihr ein Remote-Job die Rückkehr ermöglichte – und wie sie in die Gehaltsverhandlung ging.",
       "url": "https://www.welt.de/wirtschaft/plus6b116d3d5dd56e60f2c8ba63/auswandern-nach-spanien-wie-laura-mit-einem-remote-job-der-neustart-gelang.html",
@@ -218,15 +219,6 @@
       "image_title": "Collage",
       "topic": "Auswandern nach Spanien",
       "author": "Felix Pasternak"
-    },
-    {
-      "title": "Deutschlands Darts-Star durchbricht die nächste Schallmauer",
-      "teaser": "Die WM ist noch nicht vorbei, aber schon jetzt steht fest, dass Martin Schindler erneut deutsche Darts-Geschichte schreibt. Er klettert in der Weltrangliste unter die besten zehn.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b38154ea11b8fcd31851e37/548e632e2ee1c0b5b7db564328379e31/ci23x11-w200/dpa-com-261230-99-698738-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Martin Schindler",
-      "author": "René Walther"
     },
     {
       "title": "„Wer Deutschland retten will, muss die SPD retten“",
@@ -247,12 +239,13 @@
       "author": "Rouven Chlebna"
     },
     {
-      "title": "„Ich kann nicht richtig lachen“ – Bill Kaulitz zeigt sich nach mehreren Schönheits-OPs",
-      "teaser": "Gleich mehrere Eingriffe ließ der Tokio-Hotel-Sänger vor Weihnachten vornehmen. Nun gibt er auf Instagram einen Einblick in seine Genesung. Welche Operationen er hatte, verrät er nicht.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b378438a11b8fcd31851456/d81063425ea50c548ee7a0679837e198-master/ci23x11-w200/bildschirmfoto-2027-01-01-um-11-57-29-png",
-      "image_title": "Bill Kaulitz zeigt sich nach seiner Schönheits-OP auf Instagram",
-      "topic": "Tokio-Hotel-Musiker"
+      "title": "Deutschlands Darts-Star durchbricht die nächste Schallmauer",
+      "teaser": "Die WM ist noch nicht vorbei, aber schon jetzt steht fest, dass Martin Schindler erneut deutsche Darts-Geschichte schreibt. Er klettert in der Weltrangliste unter die besten zehn.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b38154ea11b8fcd31851e37/548e632e2ee1c0b5b7db564328379e31/ci23x11-w200/dpa-com-261230-99-698738-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Martin Schindler",
+      "author": "René Walther"
     },
     {
       "title": "„Nach zwei Jahren als Privatjet-Stewardess habe ich den Glauben an die Männerwelt verloren“",
@@ -262,6 +255,15 @@
       "image_title": "Luxus von außen, harte Realität an Bord: Katharina Chiao-Li Fuchs bei einem ihrer Einsätze",
       "topic": "Erfahrungen einer Flugbegleiterin",
       "author": "Anna Schem"
+    },
+    {
+      "title": "Littler übersteht echten Härtetest – jetzt bekommt die WM ihr Traumduell",
+      "teaser": "Luke Littler wird im Viertelfinale ganz schön getestet, setzt sich aber in einem hochklassigen Spiel gegen Ex-Weltmeister Rob Cross durch. Jetzt bekommt die Darts-WM ihr vorgezogenes Endspiel.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b3813365118494813acbf83/5b9ca56c76b487eb83fffb7ef552c9e1-master/ci23x11-w200/dpa-com-270101-99-713021-jpg",
+      "image_title": "Luke Littler",
+      "topic": "Halbfinale komplett",
+      "author": "René Walther"
     },
     {
       "title": "Punktlandung",
@@ -339,6 +341,16 @@
       "topic": "Künstliche Intelligenz"
     },
     {
+      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
+      "url": "https://www.welt.de/politik/ausland/article6b3820ec5a25007e0a374593/krieg-in-nahost-trump-beraet-ueber-iran-us-medien-spekulieren-ueber-aggressive-luftangriffe.html",
+      "topic": "Krieg in Nahost"
+    },
+    {
+      "title": "Ostsee-Fähre mit 290 Menschen vor dänischer Küste auf Grund gelaufen",
+      "url": "https://www.welt.de/vermischtes/article6b37cfa40547fc4e3fd4c459/faehre-berlin-ostsee-faehre-mit-290-menschen-vor-daenischer-kueste-auf-grund-gelaufen.html",
+      "topic": "Fähre „Berlin“"
+    },
+    {
       "title": "„Ein Heimzimmer ist die neue Wohnung“ – Laumann will Steuerzahler in die Pflicht nehmen",
       "url": "https://www.welt.de/politik/deutschland/article6b3780c3276c1fdc4cfafaef/pflege-ein-heimzimmer-ist-die-neue-wohnung-laumann-will-steuerzahler-in-die-pflicht-nehmen.html",
       "topic": "Hohe Pflegekosten"
@@ -359,14 +371,21 @@
       "topic": "Silvesternacht"
     },
     {
-      "title": "„Warum ist Merz eigentlich noch im Amt?“ – CDU nimmt Mitgliederplattform nach Angriff vom Netz",
-      "url": "https://www.welt.de/politik/deutschland/article6b379ce30547fc4e3fd4c023/cdu-plus-warum-ist-merz-eigentlich-noch-im-amt-cdu-nimmt-mitgliederplattform-nach-angriff-vom-netz.html",
-      "topic": "„CDU plus“"
+      "title": "„Ich kann nicht richtig lachen“ – Bill Kaulitz zeigt sich nach mehreren Schönheits-OPs",
+      "teaser": "Gleich mehrere Eingriffe ließ der Tokio-Hotel-Sänger vor Weihnachten vornehmen. Nun gibt er auf Instagram einen Einblick in seine Genesung. Welche Operationen er hatte, verrät er nicht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b378438a11b8fcd31851456/d81063425ea50c548ee7a0679837e198-master/ci23x11-w200/bildschirmfoto-2027-01-01-um-11-57-29-png",
+      "image_title": "Bill Kaulitz zeigt sich nach seiner Schönheits-OP auf Instagram",
+      "topic": "Tokio-Hotel-Musiker"
     },
     {
-      "title": "„An Dreistigkeit kaum zu überbieten“ – Land erließ SPD-Ratsfrau bei vollem Gehalt halbe Arbeitszeit",
-      "url": "https://www.welt.de/politik/deutschland/article6b376018d273f7f900ef3bd4/niedersachsen-an-dreistigkeit-kaum-zu-ueberbieten-land-erliess-spd-ratsfrau-bei-vollem-gehalt-halbe-arbeitszeit.html",
-      "topic": "Niedersachsen"
+      "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
+      "teaser": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
+      "url": "https://www.welt.de/sport/wintersport/",
+      "image_url": "https://images.welt.de/6b37a351a11b8fcd318516e2/e287cf05f660be55be663bae3d802aef-master/ci23x11-w200/2027-01-01t143908z-1312748087-up1en1114p6zf-rtrmadp-3-ski-jumping-4hill-jpg",
+      "image_title": "Andreas Wellinger fliegt an den Punktrichtern vorbei",
+      "topic": "Vierschanzentournee",
+      "author": "Melanie Haack"
     },
     {
       "title": "Hotel kündigt kurz vor Jahreswechsel allen Mitarbeitern – ihre Weihnachtsfeier zahlten sie selbst",
@@ -417,24 +436,6 @@
       "image_url": "https://images.welt.de/6b3773c1f77ba27546d01463/1be4c56e51734d14c6e329a446eb8d36-master/ci23x11-w200/599786702-jpg",
       "image_title": "Der Kabarettist und Satiriker Florian Schroder im WDR-Funkhaus in Köln",
       "topic": "ZDF-Satiriker"
-    },
-    {
-      "title": "Diese fünf Städte zählen für Reiseexperten zu den Top-Reisezielen 2027",
-      "teaser": "Wegweisende Architektur, verfallene Küstenforts, spektakuläre Stadtstrände und angesagte Ausgehviertel – diese fünf Städte von Santander bis Busan werden als Trendziele für 2027 gehandelt. Eine davon dürfte selbst erfahrene Reisende überraschen.",
-      "url": "https://www.welt.de/reise/",
-      "image_url": "https://images.welt.de/6b28c8c8b95cbfb855ace269/68ffc205becf782fa0e05f49983b18e0/ci23x11-w200/a05e336f-215e-4bf8-b83d-2a1ab714da7c-srgb",
-      "image_title": "Das Bauhaus in Dessau mit seiner gläsernen Fassade: Der 1925 begonnene Neubau nach den Entwürfen von Walter Gropius wurde 1926 eröffnet",
-      "topic": "Städtetrips im neuen Jahr",
-      "author": "Sönke Krüger"
-    },
-    {
-      "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
-      "teaser": "Man kennt das: Das Konzert des Jahres soll im Sommer sein, doch schon im Winter sind die Karten weg. Wenn Sie eins oder einige der wichtigsten Konzerte nicht verpassen wollen: Hier sind die Spielorte, Termine und Ticketchancen.",
-      "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
-      "image_url": "https://images.welt.de/6b2bdd27e9cfd9da2668f397/74a04a87527ddf596e96b074e40e3df6/ci23x11-w200/gettyimages-1228533089-jpg",
-      "image_title": "Nick Cave kommt ohne die Bad Seeds",
-      "topic": "Tourneen 2027",
-      "author": "Michael Pilz"
     },
     {
       "title": "„Wir sehen, dass binnen vier Wochen 20 bis 30 Prozent des Leberfetts abgebaut wird“",
@@ -797,6 +798,11 @@
       "author": "50 Min"
     },
     {
+      "title": "„Warum ist Merz eigentlich noch im Amt?“ – CDU nimmt Mitgliederplattform nach Angriff vom Netz",
+      "url": "https://www.welt.de/politik/deutschland/article6b379ce30547fc4e3fd4c023/cdu-plus-warum-ist-merz-eigentlich-noch-im-amt-cdu-nimmt-mitgliederplattform-nach-angriff-vom-netz.html",
+      "topic": "„CDU plus“"
+    },
+    {
       "title": "Trump schließt Bodentruppen in Kuba nicht aus – Ex-Präsident Castro meldet sich erstmals zu Wort",
       "url": "https://www.welt.de/politik/ausland/article6b37960b5a25007e0a373c17/kuba-trump-schliesst-bodentruppen-nicht-aus-ex-praesident-castro-meldet-sich-erstmals-zu-wort.html",
       "topic": "Nach US-Angriff"
@@ -817,6 +823,11 @@
       "topic": "Beispiel Norderstedt"
     },
     {
+      "title": "„An Dreistigkeit kaum zu überbieten“ – Land erließ SPD-Ratsfrau bei vollem Gehalt halbe Arbeitszeit",
+      "url": "https://www.welt.de/politik/deutschland/article6b376018d273f7f900ef3bd4/niedersachsen-an-dreistigkeit-kaum-zu-ueberbieten-land-erliess-spd-ratsfrau-bei-vollem-gehalt-halbe-arbeitszeit.html",
+      "topic": "Niedersachsen"
+    },
+    {
       "title": "Trinkwasser, Strom , Parken – für die Hamburger Haushalte wird 2027 vieles teurer",
       "url": "https://www.welt.de/regionales/hamburg/article6b375aeb48556e273145813d/ausblick-2027-trinkwasser-strom-parken-fuer-die-hamburger-haushalte-wird-2027-vieles-teurer.html",
       "topic": "Ausblick 2027"
@@ -835,6 +846,11 @@
       "title": "Russlands Geländegewinne in der Ukraine brechen laut Analyse um mehr als 98 Prozent ein",
       "url": "https://www.welt.de/politik/ausland/article6b3742f7a11b8fcd31850f50/ukraine-krieg-russlands-gelaendegewinne-in-der-ukraine-brechen-um-mehr-als-98-prozent-ein.html",
       "topic": "Institute for the Study of War"
+    },
+    {
+      "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
+      "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
+      "topic": "Tourneen 2027"
     },
     {
       "title": "Löwen brauchen Fingerspitzengefühl, Skorpione dürfen provozieren",
@@ -932,19 +948,84 @@
       "topic": "Berlin-Neukölln"
     },
     {
-      "title": "„Dünnhäutige“ Kunden, Chaos an den Zapfsäulen – Autofahrer befürchten im neuen Jahr Preis-Schock",
-      "url": "https://www.welt.de/politik/deutschland/article6b366b25a11b8fcd318505ef/tankrabatt-endet-duennhaeutige-kunden-chaos-an-den-zapfsaeulen-autofahrer-befuerchten-im-neuen-jahr-preis-schock.html",
-      "topic": "Tankrabatt endet"
+      "title": "BYD wächst trotz Auslandsbooms kaum noch",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b38645e5a25007e0a374746/byd-waechst-trotz-auslandsbooms-kaum-noch.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "„Weiß gar nicht, ob das echt ist“ – 20-jährige Deutsche springt sensationell auf das Podest",
-      "url": "https://www.welt.de/sport/wintersport/article6b366faf5a25007e0a372c5d/vierschanzentournee-weiss-gar-nicht-ob-das-echt-ist-anna-fay-scharfenberg-sensationell-dritte.html",
-      "topic": "Vierschanzentournee"
+      "title": "Landkreistag: Verwaltung braucht mehr Entscheidungsfreiheit",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b3862ba5a25007e0a374740/landkreistag-verwaltung-braucht-mehr-entscheidungsfreiheit.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "„Hier ist eure Heimat“ – Bovenschulte sichert Zuwanderern Solidarität zu",
-      "url": "https://www.welt.de/politik/deutschland/article6b365ac24c0bb151399da25f/bremens-buergermeister-hier-ist-eure-heimat-bovenschulte-sichert-zuwanderern-solidaritaet-zu.html",
-      "topic": "Bremens Bürgermeister"
+      "title": "Weinkönigin: Immer eine Kopfschmerztablette in der Tasche",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b38618ea11b8fcd31852086/weinkoenigin-immer-eine-kopfschmerztablette-in-der-tasche.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Medien: USA haben im Iran «Superbombe» MOAB eingesetzt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b3857b65a25007e0a37470c/medien-usa-haben-im-iran-superbombe-moab-eingesetzt.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "US-Militär bestätigt Einsatz von «Superbombe» MOAB im Iran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/afxline/topthemen/article6b384a96a11b8fcd31852018/us-militaer-bestaetigt-einsatz-von-superbombe-moab-im-iran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "US-Medien: Israelischer Angriff galt Irans oberstem Führer",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b383f195a25007e0a3746a7/us-medien-israelischer-angriff-galt-irans-oberstem-fuehrer.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Israel und USA bestätigen Angriffe auf Ziele im Iran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b383811a11b8fcd31851f87/israel-und-usa-bestaetigen-angriffe-auf-ziele-im-iran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Iran: Vergeltungsangriffe mit Raketen begonnen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b38375d5a25007e0a37466b/iran-vergeltungsangriffe-mit-raketen-begonnen.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Medien: USA und Israel greifen Iran an",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b3832ad5a25007e0a37464e/medien-usa-und-israel-greifen-iran-an.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "CSU will härtere Strafen für Plünderer und Kopftuchverbot",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/Politik__Inland_/article6b3830ce5a25007e0a37463e/csu-will-haertere-strafen-fuer-pluenderer-und-kopftuchverbot.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "56-Jähriger tot in München gefunden - Sohn unter Tatverdacht",
+      "url": "https://www.welt.de/regionales/bayern/article6b382f655a25007e0a374633/56-jaehriger-tot-in-muenchen-gefunden-sohn-unter-tatverdacht.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Was geschah am 2. Januar?",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/kalenderblatt/article6b382f295a25007e0a37462b/was-geschah-am-2-januar.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Berichte: Explosionen in Maschhad und Teheran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b382e75a11b8fcd31851f48/berichte-explosionen-in-maschhad-und-teheran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Berichte: Explosionen in Maschhad und Teheran",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b382d495a25007e0a374616/berichte-explosionen-in-maschhad-und-teheran.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "USA und Israel greifen Iran an",
+      "url": "https://www.welt.de/newsticker/dpa_nt/afxline/topthemen/article6b382d0ea11b8fcd31851f41/usa-und-israel-greifen-iran-an.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Schneefall führt zu Unfällen - Hochwassergefahr an Flüssen",
+      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b382b2e5a25007e0a374603/schneefall-fuehrt-zu-unfaellen-hochwassergefahr-an-fluessen.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Darts-Halbfinale der Lukes: Littler gegen Humphries",
@@ -1014,86 +1095,6 @@
     {
       "title": "E-Scooter-Fahrer stirbt auf Autobahn",
       "url": "https://www.welt.de/regionales/nrw/article6b37dec6a11b8fcd31851bc4/e-scooter-fahrer-stirbt-auf-autobahn.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Fähre läuft auf dem Weg von Dänemark nach Rostock auf Grund",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b37de8a276c1fdc4cfb029d/faehre-laeuft-auf-dem-weg-von-daenemark-nach-rostock-auf-grund.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Mit Waffen in Berlins U-Bahn hantiert - Festnahme",
-      "url": "https://www.welt.de/regionales/berlin/article6b37dcaaa11b8fcd31851b8b/mit-waffen-in-berlins-u-bahn-hantiert-festnahme.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Zahl der Böller-Verletzten steigt - zahlreiche Kinder",
-      "url": "https://www.welt.de/regionales/berlin/article6b37dc6d5a25007e0a37425c/zahl-der-boeller-verletzten-steigt-zahlreiche-kinder.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Sturm in Frankreich: 550.000 Haushalte ohne Strom",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b37d836276c1fdc4cfb0257/sturm-in-frankreich-550-000-haushalte-ohne-strom.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "«Silvester-Heckenschützen» greifen Einsatzkräfte an",
-      "url": "https://www.welt.de/regionales/nrw/article6b37d746a11b8fcd31851b31/silvester-heckenschuetzen-greifen-einsatzkraefte-an.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Kopfüber im Motorraum: Feuerwehr rettet Katze aus Auto",
-      "url": "https://www.welt.de/regionales/bayern/article6b37d70ae6e7b037119a4068/kopfueber-im-motorraum-feuerwehr-rettet-katze-aus-auto.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Große Suche: Vermisster 14-Jähriger wohlbehalten gefunden",
-      "url": "https://www.welt.de/regionales/bayern/article6b37d43a276c1fdc4cfb0215/grosse-suche-vermisster-14-jaehriger-wohlbehalten-gefunden.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Zweistündiger Einsatz der Feuerwehr: Meise in Not befreit",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b37d25a5a25007e0a374190/zweistuendiger-einsatz-der-feuerwehr-meise-in-not-befreit.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "«Tut gut»: Wellingers kleiner Jubel im großen Wind-Chaos",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b37d0f2276c1fdc4cfb01d0/tut-gut-wellingers-kleiner-jubel-im-grossen-wind-chaos.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Waffen und Messer in Silvesternacht an Berliner Bahnhöfen",
-      "url": "https://www.welt.de/regionales/berlin/article6b37cdaa276c1fdc4cfb019f/waffen-und-messer-in-silvesternacht-an-berliner-bahnhoefen.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Kitas im Saarland seit Neujahr kostenfrei",
-      "url": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b37cc7e5a25007e0a374120/kitas-im-saarland-seit-neujahr-kostenfrei.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Schwesig fordert Übergewinnsteuer für günstigeren Sprit",
-      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b37c972276c1fdc4cfb0156/schwesig-fordert-uebergewinnsteuer-fuer-guenstigeren-sprit.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Auto erfasst zwei Fußgänger auf Gehweg - Ein Mensch stirbt",
-      "url": "https://www.welt.de/regionales/berlin/article6b37c53aa11b8fcd318519d4/auto-erfasst-zwei-fussgaenger-auf-gehweg-ein-mensch-stirbt.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "EU und Indonesien bauen Zölle ab",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b37c4fe276c1fdc4cfb00cc/eu-und-indonesien-bauen-zoelle-ab.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Silvester in Baden-Württemberg: Elf Polizisten verletzt",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37c31e276c1fdc4cfb008a/silvester-in-baden-wuerttemberg-elf-polizisten-verletzt.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Feuerwerk in Unterkunft gezündet - Staatsschutz ermittelt",
-      "url": "https://www.welt.de/regionales/baden-wuerttemberg/article6b37c26a276c1fdc4cfb0075/feuerwerk-in-unterkunft-gezuendet-staatsschutz-ermittelt.html",
       "topic": "Newsticker"
     }
   ]

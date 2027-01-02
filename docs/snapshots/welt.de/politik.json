@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:22+00:00",
+  "timestamp": "2027-01-02T02:58:40+00:00",
   "url": "https://www.welt.de/politik/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "USA und Israel greifen Iran an – Ziel sei „Terrorregime“ in Teheran – Explosionen in Dubai",
+      "teaser": "US-Präsident Trump verkündete einen Angriff mit Raketen, Kampfflugzeugen und Drohnen. Der Iran antwortet mit Raketen auf Jerusalem und Tel Aviv. Alle Entwicklungen im WELT-Liveticker.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b382d535a25007e0a37461c/27ae7d4cb0a4d5865f65eabb50e5d379-master/ci23x11-w200/1798847550713-afp-e3te3f6-jpg",
+      "image_title": "Teheran in der Nacht",
+      "topic": "Iran-Krieg",
+      "author": "Kevin Culina"
+    },
     {
       "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
       "teaser": "Donald Trump berät laut US-Medien über neue Angriffe gegen den Iran. Es werde erwartet, dass der Präsident neue aggressive Luftschläge anordnet. Dazu soll er sich auch mit Israels neuem Ministerpräsidenten Gadi Eisenkot abgestimmt haben.",
@@ -129,14 +138,6 @@
       "author": "Michael Bröcker"
     },
     {
-      "title": "„Ein Heimzimmer ist die neue Wohnung“ – Laumann will Steuerzahler in die Pflicht nehmen",
-      "teaser": "NRW-Gesundheitsminister Karl-Josef Laumann will Pflegebedürftige finanziell entlasten. Patientenschützer warnen jedoch, dass ausgerechnet Sozialhilfeempfänger von seinem Vorschlag nicht profitieren würden.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b3780c3276c1fdc4cfafaef/0fbf4d7d9902afe630a790a350d78d6a/ci23x11-w200/dpa-com-261209-936-170390-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Hohe Pflegekosten"
-    },
-    {
       "title": "Wenn auf Trump kein Verlass mehr ist – So rüsten sich US-Verbündete für die Zukunft",
       "teaser": "Weltweit wollen die langjährigen Partner der USA nicht mehr auf Präsident Trump und die Sicherheitsgarantien Washingtons vertrauen. An vier wichtigen Ländern werden die neuen Strategien der Verbündeten deutlich – aber auch ihre Fallstricke.",
       "url": "https://www.welt.de/politik/ausland/plus6b24e154c07b4235d0165354/drahtseilakt-wenn-auf-trump-kein-verlass-mehr-ist-so-ruesten-sich-us-verbuendete-fuer-die-zukunft.html",
@@ -225,6 +226,14 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Europas Rolle",
       "author": "8 Min"
+    },
+    {
+      "title": "„Ein Heimzimmer ist die neue Wohnung“ – Laumann will Steuerzahler in die Pflicht nehmen",
+      "teaser": "NRW-Gesundheitsminister Karl-Josef Laumann will Pflegebedürftige finanziell entlasten. Patientenschützer warnen jedoch, dass ausgerechnet Sozialhilfeempfänger von seinem Vorschlag nicht profitieren würden.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b3780c3276c1fdc4cfafaef/0fbf4d7d9902afe630a790a350d78d6a/ci23x11-w200/dpa-com-261209-936-170390-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Hohe Pflegekosten"
     },
     {
       "title": "„Wegen jedem Furz wird Staat eingeschaltet“ – Schroeder wirft Merz und Habeck „Sprachlosigkeit“ vor",
@@ -417,14 +426,6 @@
       "author": "Uma Sostmann"
     },
     {
-      "title": "„Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt",
-      "teaser": "Sachsen-Anhalts neuer Ministerpräsident bezeichnet die Finanzlage des Bundeslandes als desaströs – und fordert eine Kehrtwende. Seine Regierung muss sich erst beweisen.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b35ceb9a11b8fcd3184fd0a/aea03c2f734a71e7f60b108f8d993c1e/ci23x11-w200/dpa-com-261222-936-181634-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Erste Neujahrsansprache"
-    },
-    {
       "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",
       "teaser": "Eine Woche linear fernsehen: Dafür muss man hart im Nehmen sein – zumal beim Programm von ARD und ZDF. Unsere Autoren wagen es. Und gelangen zu Erkenntnissen wie: Am Ende ist immer Israel schuld. Und man kann auch über Abgründe des Islam berichten, ohne diesen je zu erwähnen.",
       "url": "https://www.welt.de/politik/deutschland/plus256311628/ard-und-zdf-eine-woche-mit-den-oeffentlich-rechtlichen-der-selbstversuch.html",
@@ -432,6 +433,14 @@
       "image_title": "DWOSB_Broder_Mohr_TV_ms",
       "topic": "ARD und ZDF",
       "author": "Henryk M. Broder"
+    },
+    {
+      "title": "„Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt",
+      "teaser": "Sachsen-Anhalts neuer Ministerpräsident bezeichnet die Finanzlage des Bundeslandes als desaströs – und fordert eine Kehrtwende. Seine Regierung muss sich erst beweisen.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b35ceb9a11b8fcd3184fd0a/aea03c2f734a71e7f60b108f8d993c1e/ci23x11-w200/dpa-com-261222-936-181634-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Erste Neujahrsansprache"
     },
     {
       "title": "„Das macht es umso rätselhafter“ – Polens Hoffnung auf Kanzler Merz wurde enttäuscht",
@@ -477,15 +486,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Grausame Verletzungen",
       "author": "Jan Alexander Casper"
-    },
-    {
-      "title": "Veraltete Militär-Lkw, Botschafter-Palais, Politiker-Flüge – die gewaltige Steuergeld-Verschwendung",
-      "teaser": "Der Bundesrechnungshof rügt eine extreme Vergeudung von Steuergeld. Oft fehlt die Planung, manchmal die Kontrolle. Besonders eklatante Fälle machen stutzig.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b2bea085a25007e0a3696ba/6416d77b0a965d8e3ef31627c0a4521c/ci23x11-w200/dwosb-ip-steuergeld-pd-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Bundesrechnungshof schlägt Alarm",
-      "author": "Valentin Weimer"
     }
   ]
 }

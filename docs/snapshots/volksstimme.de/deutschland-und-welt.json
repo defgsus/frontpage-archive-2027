@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:14+00:00",
+  "timestamp": "2027-01-02T02:58:36+00:00",
   "url": "https://www.volksstimme.de/deutschland-und-welt",
   "response": {
     "status": 200
@@ -44,6 +44,34 @@
   ],
   "articles": [
     {
+      "title": "US-Militär bestätigt Einsatz von „Superbombe“ MOAB im Iran",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/us-militar-bestatigt-einsatz-von-superbombe-moab-im-iran-4382672",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/02/28bf3863-5726-487d-8fc4-c0be6927d231.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Trump hat neue Angriffe auf den Iran bestätigt - laut dem US-Militär kam dabei auch die „Superbombe“ MOAB zum Einsatz. (Archivbild)",
+      "topic": "Iran-Krieg"
+    },
+    {
+      "title": "BYD wächst trotz Auslandsbooms kaum noch",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/byd-wachst-trotz-auslandsbooms-kaum-noch-4382676",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/02/d561aa3a-6505-4908-8c29-f11fd95f6937.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Mit kräftigen Zuwächsen im Ausland konnte BYD die Absatzverluste in China ausgleichen. (Archivbild)",
+      "topic": "Autoindustrie"
+    },
+    {
+      "title": "USA und Israel greifen Iran an",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/usa-und-israel-greifen-iran-an-4382669",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/02/96501358-7ac3-48ed-906e-30228f6c7b3c.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Der Iran greift erneut Ziele in Israel an.",
+      "topic": "Iran-Krieg"
+    },
+    {
+      "title": "CSU will härtere Strafen für Plünderer und Kopftuchverbot",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/csu-will-hartere-strafen-fur-plunderer-und-kopftuchverbot-4382670",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/bdd7dc82-c209-4cda-9c16-0ff11aeabef0.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Nachdem es 2026 auch in deutschen Städten wiederholt zu gewalttätigen Protesten und Plünderungen gekommen war, will die CSU die Strafen massiv verschärfen. (Archivbild)",
+      "topic": "Klausur der CSU im Bundestag"
+    },
+    {
       "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
       "url": "https://www.volksstimme.de/deutschland-und-welt/politik/medien-trump-regierung-will-wohl-erneut-zu-iran-beraten-4382665",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/5d17a586-1d25-4830-acd7-68cf4d0dd798.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
@@ -86,6 +114,26 @@
       "topic": "Lohnuntergrenze"
     },
     {
+      "title": "„Schwarzbuch“: Vom Rotlicht-Container zum Tapetenmuseum",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/schwarzbuch-vom-rotlicht-container-zum-tapetenmuseum-4329951",
+      "topic": "Lobbyverband"
+    },
+    {
+      "title": "Neujahrs-Waffenruhe in der Ukraine beendet",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/neujahrs-waffenruhe-in-der-ukraine-beendet-4382428",
+      "topic": "Ukraine-Krieg"
+    },
+    {
+      "title": "Gericht verurteilt Deutschland zu Millionen-Entschädigung",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/gericht-verurteilt-deutschland-zu-millionen-entschadigung-4364924",
+      "topic": "SS-Massaker in Italien"
+    },
+    {
+      "title": "Erste Hürden: Wie Siegmunds AfD-Regierung loslegt",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/erste-hurden-wie-siegmunds-afd-regierung-loslegt-4372676",
+      "topic": "Sachsen-Anhalt"
+    },
+    {
       "title": "CSU fordert automatischen Ausgleich der kalten Progression",
       "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/csu-fordert-automatischen-ausgleich-der-kalten-progression-4382303",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/322b428c-0fe0-4b41-82f5-71594cac506a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
@@ -100,38 +148,11 @@
       "topic": "Cyberkriminalität"
     },
     {
-      "title": "Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/trump-gegen-kanada-geht-der-zollkrieg-in-die-nachste-runde-4382306",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e2697b57-15d4-4541-95a4-d78ecde7fcf8.jpeg?rect=0%2C83%2C2048%2C1152&width=100",
-      "image_title": "Der Handelsstreit zwischen den USA und Kanada ist eskaliert.",
-      "topic": "Handelsstreit eskaliert"
-    },
-    {
       "title": "Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil",
       "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/krankenkassen-zusatzbeitrage-bleiben-insgesamt-stabil-4382332",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/21c9ae1f-07c3-4468-a049-0f28efdef621.jpeg?rect=0%2C73%2C2048%2C1152&width=100",
       "image_title": "Die Zusatzbeiträge der gesetzlichen Krankenkassen bleiben insgesamt stabil.",
       "topic": "Krankenkassen"
-    },
-    {
-      "title": "„Schwarzbuch“: Vom Rotlicht-Container zum Tapetenmuseum",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/schwarzbuch-vom-rotlicht-container-zum-tapetenmuseum-4329951",
-      "topic": "Lobbyverband"
-    },
-    {
-      "title": "TV-Klassiker: \"ZDF-Hitparade\" startete vor 50 Jahren",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/tv-klassiker-zdf-hitparade-startete-vor-50-jahren-950296",
-      "topic": "Jubiläum"
-    },
-    {
-      "title": "Neujahrs-Waffenruhe in der Ukraine beendet",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/neujahrs-waffenruhe-in-der-ukraine-beendet-4382428",
-      "topic": "Ukraine-Krieg"
-    },
-    {
-      "title": "Gericht verurteilt Deutschland zu Millionen-Entschädigung",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/politik/gericht-verurteilt-deutschland-zu-millionen-entschadigung-4364924",
-      "topic": "SS-Massaker in Italien"
     },
     {
       "title": "Gewerkschaft: Grenzkontrollen müssen weitergehen",
@@ -181,27 +202,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/3d29d64c-e0c6-4153-bf52-fb65ddf39d64.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
       "image_title": "Merz: „Seien wir geduldig, wenn die Demokratie Zeit braucht.“",
       "topic": "Bundesregierung"
-    },
-    {
-      "title": "Bundesanwaltschaft ermittelt: Russland hinter Anschlagsplan?",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/bundesanwaltschaft-ermittelt-russland-hinter-anschlagsplan-4381537",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/ee007cc6-5ddf-44ed-a024-5a7dcde0abdc.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Die Ermittler gehen von Russland als Auftraggeber aus. (Archivbild)",
-      "topic": "Rüstungsfirma"
-    },
-    {
-      "title": "Was Karlsruhe zum Rechtsschutz in Asylverfahren sagt",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/was-karlsruhe-zum-rechtsschutz-in-asylverfahren-sagt-4381423",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/b77bc0ed-89d0-4e80-a584-52667298fb4e.jpeg?rect=0%2C131%2C2048%2C1152&width=100",
-      "image_title": "Die Frauen blieben mehrere Monate in der Transitzone des Flughafens. (Symbolbild)",
-      "topic": "Bundesverfassungsgericht"
-    },
-    {
-      "title": "Berlin geht stärker auf Distanz zu US-Schlag gegen Kuba",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/berlin-geht-starker-auf-distanz-zu-us-schlag-gegen-kuba-4381657",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/716bd75b-e190-4022-a7e2-bc449d772837.jpeg?rect=0%2C132%2C2048%2C1152&width=100",
-      "image_title": "Die Bundesregierung sieht keine Hinweise, dass der US-Angriff auf Kuba völkerrechtskonform war. (Archivbild)",
-      "topic": "Internationales"
     },
     {
       "title": "Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
@@ -274,6 +274,13 @@
       "topic": "Drohnenangriff nahe Tripoli"
     },
     {
+      "title": "Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
+      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/trump-gegen-kanada-geht-der-zollkrieg-in-die-nachste-runde-4382306",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/e2697b57-15d4-4541-95a4-d78ecde7fcf8.jpeg?rect=0%2C83%2C2048%2C1152&width=100",
+      "image_title": "Der Handelsstreit zwischen den USA und Kanada ist eskaliert.",
+      "topic": "Handelsstreit eskaliert"
+    },
+    {
       "title": "EU-Genehmigung fehlt: Bei Solaranlagen droht Förderlücke",
       "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/eu-genehmigung-fehlt-bei-solaranlagen-droht-forderlucke-4382454",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/6a227b1e-0595-42e7-91a2-efd3e9e1e9c5.jpeg?rect=0%2C84%2C2048%2C1152&width=100",
@@ -335,13 +342,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/dad66c16-9e7e-4876-8920-4ea8ebb05bb3.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
       "image_title": "Ein neues US-Gesetz soll chinesische Autobauer für Jahre weitgehend vom amerikanischen Markt ausschließen. (Archivbild)",
       "topic": "Handelsstreit"
-    },
-    {
-      "title": "3,80 Euro mehr: Deutschlandticket ab morgen teurer",
-      "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-4382058",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/31/7c9e1034-f2ad-450b-b28c-6eab833ee187.jpeg?rect=0%2C126%2C2048%2C1152&width=100",
-      "image_title": "Das Deutschlandticket kostet vom 1. Januar an rund 6 Prozent mehr. (Archivbild)",
-      "topic": "Nahverkehr"
     }
   ]
 }

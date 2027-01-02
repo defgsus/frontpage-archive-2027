@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:28+00:00",
+  "timestamp": "2027-01-02T02:58:43+00:00",
   "url": "https://www.welt.de/sport/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Littler übersteht echten Härtetest – jetzt bekommt die WM ihr Traumduell",
+      "teaser": "Luke Littler wird im Viertelfinale ganz schön getestet, setzt sich aber in einem hochklassigen Spiel gegen Ex-Weltmeister Rob Cross durch. Jetzt bekommt die Darts-WM ihr vorgezogenes Endspiel.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b3813365118494813acbf83/5b9ca56c76b487eb83fffb7ef552c9e1-master/ci23x11-w200/dpa-com-270101-99-713021-jpg",
+      "image_title": "Luke Littler",
+      "topic": "Halbfinale komplett",
+      "author": "René Walther"
+    },
     {
       "title": "Deutschlands Darts-Star durchbricht die nächste Schallmauer",
       "teaser": "Die WM ist noch nicht vorbei, aber schon jetzt steht fest, dass Martin Schindler erneut deutsche Darts-Geschichte schreibt. Er klettert in der Weltrangliste unter die besten zehn.",
@@ -58,15 +67,6 @@
       "image_title": "Uli Hoeneß (l.) im Jahr 2007 auf der Pressekonferenz, auf der Sebastian Deisler (r.) sein Karriereende bekanntgab",
       "topic": "Bayern-Patron",
       "author": "David Verhoff"
-    },
-    {
-      "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
-      "teaser": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
-      "url": "https://www.welt.de/sport/wintersport/",
-      "image_url": "https://images.welt.de/6b37a351a11b8fcd318516e2/e287cf05f660be55be663bae3d802aef-master/ci23x11-w200/2027-01-01t143908z-1312748087-up1en1114p6zf-rtrmadp-3-ski-jumping-4hill-jpg",
-      "image_title": "Andreas Wellinger fliegt an den Punktrichtern vorbei",
-      "topic": "Vierschanzentournee",
-      "author": "Melanie Haack"
     },
     {
       "title": "Klarer Sieg für Draisaitl und die Oilers gegen Sturms Boston Bruins",
@@ -291,6 +291,15 @@
       "author": "Matthias Marburg"
     },
     {
+      "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
+      "teaser": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
+      "url": "https://www.welt.de/sport/wintersport/",
+      "image_url": "https://images.welt.de/6b37a351a11b8fcd318516e2/e287cf05f660be55be663bae3d802aef-master/ci23x11-w200/2027-01-01t143908z-1312748087-up1en1114p6zf-rtrmadp-3-ski-jumping-4hill-jpg",
+      "image_title": "Andreas Wellinger fliegt an den Punktrichtern vorbei",
+      "topic": "Vierschanzentournee",
+      "author": "Melanie Haack"
+    },
+    {
       "title": "Anderson trinkt aus der Flasche seines Gegners, wenig später fliegt er aus der WM",
       "teaser": "Gary Anderson rauschte bislang durch die Darts-WM. Im Viertelfinale gegen Ross Smith ist aber Endstation. Dem Schotten passiert im Spiel eine kuriose Verwechslung.",
       "url": "https://www.welt.de/sport/darts/",
@@ -489,15 +498,6 @@
       "author": "Carli Underberg"
     },
     {
-      "title": "Diese ungewöhnliche Konstellation zeigt, welch große Chance zwei Deutsche verpasst haben",
-      "teaser": "Das Favoritensterben bei der Darts-WM hat verrückte Folgen. Im Halbfinale wird jemand stehen, mit dem niemand gerechnet hat. Zwei ausgeschiedene Deutsche dürften sich mit Blick auf den Turnierbaum noch mehr ärgern.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b34262e5a25007e0a3709ac/fe0a7925661431097fcf371bb88311b0/ci23x11-w200/gyi-2312142766-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Max Hopp & Niko Springer",
-      "author": "Luca Wiecek"
-    },
-    {
       "title": "Fitness-Killer Feiertage – Um in Form zu bleiben, braucht es nicht viel",
       "teaser": "Muskeln und Ausdauer verschwinden nicht über Nacht. Aber ab wann? Und wie bleibe ich halbwegs fit über die Feiertage sowie im Urlaub? Ein Sportwissenschaftler gibt Antworten.",
       "url": "https://www.welt.de/sport/fitness/plus6b1e76bf8324fcf23b742c21/fitness-an-weihnachten-so-wenig-training-reicht-aus-um-ihre-muskeln-zu-erhalten.html",
@@ -668,6 +668,11 @@
       "author": "46 Sek"
     },
     {
+      "title": "Diese ungewöhnliche Konstellation zeigt, welch große Chance zwei Deutsche verpasst haben",
+      "url": "https://www.welt.de/sport/darts/article6b34262e5a25007e0a3709ac/darts-wm-kuriose-konstellation-zwei-deutsche-haben-grosse-chance-verpasst.html",
+      "topic": "Max Hopp & Niko Springer"
+    },
+    {
       "title": "Das Märchen der besten Frau endet – erst im vierten Satz kommt Greaves auf die Anzeigetafel",
       "url": "https://www.welt.de/sport/darts/article6b342022a11b8fcd3184e2ec/darts-wm-das-maerchen-der-besten-frau-endet-beau-greaves-verliert-zehn-legs-in-folge.html",
       "topic": "Überragender Rob Cross"
@@ -813,9 +818,9 @@
       "topic": "Berti Vogts"
     },
     {
-      "title": "Historischer Sieg – Jetzt stellt Greaves die Erfolge von Sherrock endgültig in den Schatten",
-      "url": "https://www.welt.de/sport/darts/article6b318ec4a11b8fcd3184b166/darts-wm-historischer-sieg-greaves-stellt-sherrocks-erfolge-endgueltig-in-den-schatten.html",
-      "topic": "Beste Frau"
+      "title": "Darts-Halbfinale der Lukes: Littler gegen Humphries",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3828225a25007e0a3745e0/darts-halbfinale-der-lukes-littler-gegen-humphries.html",
+      "topic": "Newsticker"
     },
     {
       "title": "«Tut gut»: Wellingers kleiner Jubel im großen Wind-Chaos",
@@ -960,11 +965,6 @@
     {
       "title": "Status quo der Skispringer: «Scheiße»",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b332f7aa11b8fcd3184ccee/status-quo-der-skispringer-scheisse.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Niederlage im Halbfinale: Zverev verliert gegen Djokovic",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b32c85aa11b8fcd3184caae/niederlage-im-halbfinale-zverev-verliert-gegen-djokovic.html",
       "topic": "Newsticker"
     },
     {

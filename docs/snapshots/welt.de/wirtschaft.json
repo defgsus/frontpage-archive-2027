@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:25+00:00",
+  "timestamp": "2027-01-02T02:58:41+00:00",
   "url": "https://www.welt.de/wirtschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "Die Deutschen sind mit sich zufrieden, aber nicht mit ihrem Land",
+      "teaser": "Vier von fünf Bundesbürgern bewerten Deutschlands wirtschaftliche Lage negativ. Ihre eigenen Finanzen sehen die meisten dagegen positiv. Ökonomen warnen vor Ursachen und Folgen dieser Diskrepanz.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b351bd25a25007e0a371a54/2b020bfe129efc80050de0d55316a558-master/ci23x11-w200/636803896-jpg",
+      "image_title": "Mitarbeiter des Ford-Werks in Köln-Niehl: Der US-Autohersteller kündigte am 1. Dezember 2026 an, die Fahrzeugproduktion einzustellen",
+      "topic": "Exklusive Umfrage",
+      "author": "Klaus Geiger"
+    },
+    {
+      "title": "Adidas-Chef kritisiert DFB-Vorgehen beim Wechsel zu Nike",
+      "teaser": "Der Deutsche Fußball-Bund wechselt vom Ausrüster Adidas zum US-Konkurrenten Nike. Nun äußert der Adidas-Chef Björn Gulden erhebliche Zweifel am Vorgehen des DFB. Das Vorgehen sei „seltsam“ gewesen.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b36845f5a25007e0a372dce/94cea854b52fe2066d1b3ad32eb5a036-master/ci23x11-w200/dpa-com-261223-935-1826768-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Fußball-Ausstatter",
+      "author": "Steffen Fründt"
+    },
+    {
+      "title": "Die Angst vor der großen Jobvernichtung – diese Studie kommt zu einem anderen Ergebnis",
+      "teaser": "Die Angst, am Arbeitsplatz durch Künstliche Intelligenz ersetzt zu werden, ist groß. Doch eine neue KfW-Studie stellt diese Befürchtung infrage. Ausgerechnet dort, wo Unternehmen bereits gezwungen sind, Personal abzubauen, zeigt sich ein erstaunlicher Effekt.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b2b9c4d5a25007e0a368ced/49339c3ecc1b6afb9754208570a20f83-master/ci23x11-w200/dpa-com-20090101-251104-911-015238-jpg",
+      "image_title": "Roboter bei der Vorstellung einer KI-Fabrik von Telekom und Nvidia",
+      "topic": "Künstliche Intelligenz",
+      "author": "Daniel Zwick"
+    },
     {
       "title": "„Orkanartige Böen“ ziehen über Deutschland – Frau in Freiburg unter umgestürztem Baum eingeklemmt",
       "teaser": "Der DWD warnt für Süddeutschland vor „schweren Sturmböen“ sowie „Unwetter durch orkanartige Böen“. Der Höhepunkt wird in der Nacht auf Samstag erwartet. Rund um Freiburg blockieren umgestürzte Bäume mehrere Straßen und Gleise. Es gibt erste Verletzte.",
@@ -59,32 +86,6 @@
       "image_title": "Lichtspuren von dutzenden Satelliten über der Atacama-Wüste in Nordchile: „Sternbilder kann man dann nicht mehr erkennen.“",
       "topic": "Raumfahrt",
       "author": "Benedikt Fuest"
-    },
-    {
-      "title": "Tankstellen erhöhen pünktlich um Mitternacht – Spitpreise steigen zum Jahreswechsel drastisch an",
-      "teaser": "Schon kurz nach Mitternacht und dem Wegfall des Tankrabatts stiegen die Preise für Diesel und Benzin an deutschen Tankstellen dramatisch an. Die nächsten Tage könnten entscheidend für den weiteren Verlauf sein.",
-      "url": "https://www.welt.de/wirtschaft/",
-      "image_url": "https://images.welt.de/6b36f7495a25007e0a3732eb/7926d7c9a182f701a186580b8fe136b5/ci23x11-w200/dpa-com-261231-936-184893-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Ende des Tankrabatts"
-    },
-    {
-      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
-      "teaser": "Noch vor wenigen Jahren konnten sich junge Akademiker ihre Arbeitgeber aussuchen. Inzwischen fürchten selbst Studenten einer deutschen Spitzenuniversität um ihren Berufseinstieg. Eine exklusive Umfrage zeigt, wie grundlegend sich ihre Prioritäten verschoben haben.",
-      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
-      "image_url": "https://images.welt.de/6b2bdcbfe9cfd9da2668f37a/522597e27d03ccdfa0b44628d347c83f-master/ci23x11-w200/gettyimages-1938282145-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Karriere",
-      "author": "Inga Michler"
-    },
-    {
-      "title": "Dieser Satz ist im Vorstellungsgespräch ein absolutes No-Go",
-      "teaser": "Wer einen neuen Job sucht, muss sich gegen zahlreiche Konkurrenten durchsetzen. Ein Karriere-Experte erklärt, welche Fehler Bewerber unbedingt vermeiden sollten und wie sie ihre Chancen mit einfachen Tricks deutlich verbessern.",
-      "url": "https://www.welt.de/wirtschaft/plus6b211e7e0a225cf940a827b6/karriere-experte-dieser-satz-ist-im-vorstellungsgespraech-ein-absolutes-no-go.html",
-      "image_url": "https://images.welt.de/6b211e7e0a225cf940a827b6/d2e25271b81ba6ec4d17c545630353dd-master/ci23x11-w200/gettyimages-2170470504-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Karriere-Experte",
-      "author": "Felix Seifert"
     },
     {
       "title": "Ohne Sicherheit keine KI",
@@ -288,6 +289,21 @@
       "author": "Hendrikje Rudnick"
     },
     {
+      "title": "Tankstellen erhöhen pünktlich um Mitternacht – Spitpreise steigen zum Jahreswechsel drastisch an",
+      "url": "https://www.welt.de/wirtschaft/article6b36f7495a25007e0a3732eb/tankrabatt-ende-tankstellen-erhoehen-puenktlich-um-mitternacht-spitpreise-steigen-zum-jahreswechsel-drastisch-an.html",
+      "topic": "Ende des Tankrabatts"
+    },
+    {
+      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
+      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
+      "topic": "Karriere"
+    },
+    {
+      "title": "Dieser Satz ist im Vorstellungsgespräch ein absolutes No-Go",
+      "url": "https://www.welt.de/wirtschaft/plus6b211e7e0a225cf940a827b6/karriere-experte-dieser-satz-ist-im-vorstellungsgespraech-ein-absolutes-no-go.html",
+      "topic": "Karriere-Experte"
+    },
+    {
       "title": "„Die Jungen haben nicht begriffen, was die Stunde geschlagen hat“",
       "url": "https://www.welt.de/wirtschaft/plus6b290c84cb4650fa248ac9c6/die-jungen-haben-nicht-begriffen-was-die-stunde-geschlagen-hat-warnt-der-oekonom-hans-werner-sinn.html",
       "topic": "Ökonom Hans-Werner Sinn"
@@ -423,19 +439,9 @@
       "topic": "20 Milliarden Euro"
     },
     {
-      "title": "Jetzt beginnt die nächste Verkaufswelle im deutschen Mittelstand",
-      "url": "https://www.welt.de/wirtschaft/plus6aedf803320931eb80f5c96b/deutschlands-unternehmen-warum-immer-mehr-familienunternehmen-verkauft-werden.html",
-      "topic": "Unternehmensnachfolge"
-    },
-    {
-      "title": "„24 weitere Monate Geduldsprobe“ – Deutsche Bahn schwört Kunden auf harte Zeiten ein",
-      "url": "https://www.welt.de/wirtschaft/article6b31cf4da11b8fcd3184b22a/deutsche-bahn-24-weitere-monate-geduldsprobe-unternehmen-schwoert-kunden-auf-harte-zeiten-ein.html",
-      "topic": "Baustellen und Verspätungen"
-    },
-    {
-      "title": "Nahles sieht Erfolge beim Jobturbo – Zahl der Flüchtlinge in Grundsicherung sinkt",
-      "url": "https://www.welt.de/wirtschaft/article6b313ff65a25007e0a36d455/buergergeld-reform-nahles-sieht-erfolge-beim-jobturbo-zahl-der-fluechtlinge-in-grundsicherung-sinkt.html",
-      "topic": "Bürgergeld-Reform"
+      "title": "BYD wächst trotz Auslandsbooms kaum noch",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b38645e5a25007e0a374746/byd-waechst-trotz-auslandsbooms-kaum-noch.html",
+      "topic": "Newsticker"
     },
     {
       "title": "EU und Indonesien bauen Zölle ab",
@@ -583,11 +589,6 @@
       "topic": "Newsticker"
     },
     {
-      "title": "Verbraucherzentralen: Keine Eile bei neuen Vorsorgedepots",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b346d0ea11b8fcd3184e4b3/verbraucherzentralen-keine-eile-bei-neuen-vorsorgedepots.html",
-      "topic": "Newsticker"
-    },
-    {
       "title": "Der große Abschied vom Billigfliegen – Warum Eurowings jetzt auf eine neue Formel setzt",
       "teaser": "Während Ryanair auf niedrige Kosten setzt, investiert Eurowings in mehr Komfort. Im Interview erklärt Chef Max Kownatzki, warum sich weniger Sitzplätze trotzdem rechnen und weshalb Fliegen bald teurer wird.",
       "url": "https://www.welt.de/wirtschaft/plus6b2623357d9347410472d20c/eurowings-verabschiedet-sich-vom-billigfliegen-das-ist-die-neue-strategie.html",
@@ -604,6 +605,15 @@
       "image_title": "Hermann Bühlbecker ist seit 50 Jahren Chef der Lambertz-Gruppe",
       "topic": "Lambertz-Chef Bühlbecker",
       "author": "Justus Enninga"
+    },
+    {
+      "title": "Jetzt beginnt die nächste Verkaufswelle im deutschen Mittelstand",
+      "teaser": "Hunderttausende deutsche Unternehmen stehen in den kommenden Jahren ohne Nachfolger da. Der Verkauf an einen kapitalstarken Investor ist oft die einzige Überlebenschance. Ein prominentes Beispiel zeigt, wie es funktionieren kann.",
+      "url": "https://www.welt.de/wirtschaft/plus6aedf803320931eb80f5c96b/deutschlands-unternehmen-warum-immer-mehr-familienunternehmen-verkauft-werden.html",
+      "image_url": "https://images.welt.de/6aedf803320931eb80f5c96b/3117d6a0bb5aad718fcd9395ed5c8b43/ci23x11-w200/633925174-jpg",
+      "image_title": "ARCHIV - 23.06.2022, Baden-Württemberg, Mulfingen: Ein Mitarbeiter des Elektromotoren- und Ventilatorenherstellers EBM-Papst, arbeitet in der Produktion an einem Ventilator. Die EBM-Papst Gruppe hat bei einer Pressekonferenz die Zahlen des Geschäftsjahrs 2021/2022 präsentiert. (zu dpa: «Ausländische Käufer übernehmen reihenweise deutsche Firmen») Foto: Christoph Schmidt/dpa +++ dpa-Bildfunk +++",
+      "topic": "Unternehmensnachfolge",
+      "author": "Carsten Dierig"
     },
     {
       "title": "Wenn Uhlenhaut mit dem 300 SLR in Stuttgart zur Arbeit fuhr, „hat man das gehört, definitiv“",
@@ -631,15 +641,6 @@
       "image_title": "dpatopbilder - 13.11.2025, Berlin: Abgeordnete gehen durch den Verbindungstunntel zwischen dem Reichstagsgebäude und Paul-Löbe-Haus. Bis in die späte Nacht tagt der Bundestag. Darüberhinaus findet auch die Haushaltsbereinigungssitzung statt. Foto: Kay Nietfeld/dpa +++ dpa-Bildfunk +++",
       "topic": "Öffentlicher Dienst",
       "author": "Felix Seifert"
-    },
-    {
-      "title": "Der Niedergang einer Weinlegende",
-      "teaser": "Die Nachfrage nach schweren Rotweinen bricht ein, Winzer roden ihre Reben, traditionsreiche Weingüter verlieren dramatisch an Wert. Um zu überleben, müssen die Winzer mit jenen Traditionen brechen, die ihren Ruhm einst begründeten.",
-      "url": "https://www.welt.de/wirtschaft/plus6b2ba2ec756b1eb7ae8ac847/bordeaux-in-der-krise-der-niedergang-einer-rotwein-legende.html",
-      "image_url": "https://images.welt.de/6b2ba2ec756b1eb7ae8ac847/72293df9713ae9d5779cdf129d97ec8a-master/ci23x11-w200/gettyimages-138513910-jpg",
-      "image_title": "Weinreben im Winter in Bordeaux von Schnee umgeben: ein seltenes Ereignis",
-      "topic": "Bordeaux",
-      "author": "Tobias Kaiser"
     }
   ]
 }

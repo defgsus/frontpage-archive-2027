@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:29:24+00:00",
+  "timestamp": "2027-01-02T02:58:40+00:00",
   "url": "https://www.spiegel.de/plus/",
   "response": {
     "status": 200
@@ -38,10 +38,16 @@
   ],
   "articles": [
     {
+      "title": "live •Krieg in Nahost USA und Israel greifen Iran mit Raketen und Drohnen an",
+      "teaser": "Donald Trump hat einen gemeinsamen Militäreinsatz der USA und Israels gegen Iran verkündet. Aus mehreren Städten werden Explosionen gemeldet, Iran hat mit Vergeltungsschlägen begonnen. Die Entwicklungen in der Liveanalyse.",
+      "url": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/d5de96c0-f8f4-4769-84d8-3afa3b507409_w488_r1.5_fpx66.67_fpy50.jpg",
+      "image_title": "USA und Israel greifen Iran mit Raketen und Drohnen an - Abedin Taherkenareh / EPA"
+    },
+    {
       "title": "Schwarz-Rot unter Druck Das wird 2027 in Deutschland politisch wichtig",
       "teaser": "Der strapazierten Koalition droht bereits neuer Streit. In fünf Bundesländern wird gewählt. Und die EU könnte einen Rechtsruck erleben. Was das Politikjahr für Deutschland bringen könnte. Von Felix Keßler und Paul-Anton Krüger",
       "url": "https://www.spiegel.de/politik/deutschland/politik-das-wird-2027-fuer-deutschland-wichtig-a-9b2511df-d77b-4410-b76d-47db6bb02aac",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/ab1c1777-8b40-445b-9a8a-e95fd645e9c0_w488_r1.5_fpx39.34_fpy45.jpg",
       "image_title": "Das wird 2027 in Deutschland politisch wichtig - Michele Tantussi / Getty Images",
       "author": "Felix Keßler und Paul-Anton Krüger"
     },
@@ -161,11 +167,6 @@
       "teaser": "Forscher haben die Lebenszufriedenheit der Deutschen vermessen. Finden Sie hier heraus, wie Sie selbst dabei abschneiden und was Sie von glücklichen Menschen lernen können. Von Theresa Eingartner und Tom Kern",
       "url": "https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche-a-15f458d7-81e0-4ce9-9bf2-7d4b785ba9b8",
       "author": "Theresa Eingartner und Tom Kern"
-    },
-    {
-      "title": "Zuversicht für 2027 Wie Menschen seelische Krisen überstehen – und was dabei helfen kann",
-      "teaser": "Ob jemand aus einem Tief schnell zurück ins Leben findet, hängt von der inneren Widerstandskraft ab. Es ist eine Stärke, die sich trainieren lässt. Zwei Frauen und ein Mann erzählen, wie sie einen Schicksalsschlag bewältigt haben. Die SPIEGEL-Titelstory von Maik Großekathöfer",
-      "url": "https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307"
     }
   ]
 }
