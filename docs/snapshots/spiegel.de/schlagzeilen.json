@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:37+00:00",
+  "timestamp": "2027-01-02T09:52:19+00:00",
   "url": "https://www.spiegel.de/schlagzeilen/",
   "response": {
     "status": 200
@@ -38,19 +38,99 @@
   ],
   "articles": [
     {
-      "title": "Kampf gegen Guerillagruppen Dutzende Tote bei Luftangriff auf mutmaßliche Drogenbande in Kolumbien",
-      "url": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0"
+      "title": "Aufflammende Kämpfe in Nahost Trump kann jede Schlacht gewinnen. Und diesen Krieg trotzdem verlieren Von Mathieu von Rohr",
+      "url": "https://www.spiegel.de/ausland/irankrieg-trump-kann-jede-schlacht-gewinnen-und-diesen-krieg-trotzdem-verlieren-a-d7c1f8e3-3e56-43c8-adce-963d05c00ef7"
     },
     {
-      "title": "live •Krieg in Nahost USA und Israel greifen Iran mit Raketen und Drohnen an",
-      "url": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2"
+      "title": "Tokio-Hotel-Star Bill Kaulitz zeigt sich nach Schönheits-OPs",
+      "url": "https://www.spiegel.de/panorama/leute/bill-kaulitz-tokio-hotel-star-postet-foto-nach-mehreren-schoenheits-ops-a-55613872-1192-43d7-a2ee-fb5befa4dae7"
+    },
+    {
+      "title": "Zeitgemäßer Einsatz von KI Prompten Sie noch immer wie vor zwei Jahren? So holen Sie mehr aus ChatGPT und Co. heraus Von Markus Böhm",
+      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-so-holen-sie-mehr-aus-chatgpt-und-co-heraus-a-fe007eab-58c9-4fa3-a1de-37ac5b1e01db"
+    },
+    {
+      "title": "meinung •Klimajournalismus Der SPIEGEL-Titel von 1986 war ein Einschnitt. Warum verspielte die Politik den Vorsprung? Von Joachim Wille 10.28 Uhr • Panorama • 4 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/klimawandel-vom-spiegel-titelbild-1986-zum-verlorenen-vorsprung-beim-klima-a-742d18ea-b4e4-4ee5-8f31-766e9322e164",
+      "image_title": "Joachim Wille"
+    },
+    {
+      "title": "Trash-Ikone Kader Loth »Ich habe das nie so empfunden, dass ich ausgelacht wurde« Von Carola Padtberg und Anja Rützel",
+      "url": "https://www.spiegel.de/kultur/kader-loth-ich-lehne-mich-zurueck-und-beobachte-wie-die-anderen-ueber-leichen-gehen-a-2d5ad798-85dc-4746-ada7-e165fd8e77f8"
+    },
+    {
+      "title": "live •Krieg in Nahost Erneute Angriffe auf Iran – US-Botschaften in Riad und Bagdad von Drohnen getroffen",
+      "url": "https://www.spiegel.de/ausland/iran-krieg-us-botschaften-in-riad-und-bagdad-von-drohnen-getroffen-a-4bb66704-85ac-4a66-bd6b-31d50d623df2"
+    },
+    {
+      "title": "Angriff gegen Iran Was kann die amerikanische Superbombe GBU-43/B ausrichten? Von Martin Schlak",
+      "url": "https://www.spiegel.de/wissenschaft/technik/iran-krieg-was-kann-die-amerikanische-superbombe-gbu-43-b-ausrichten-a-40cb942e-edfc-467e-98d5-c3c0d150a42e"
+    },
+    {
+      "title": "Gleichstellung im Topmanagement Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/gleichstellung-frauenanteil-in-dax-vorstaenden-erreicht-rekordhoch-a-417468b9-2804-461c-b506-34bfb8a4f301"
+    },
+    {
+      "title": "Inside Austria: Die Lage Warum 2027 die Regierung in Wien platzen könnte Von Oliver Das Gupta 09.29 Uhr • Ausland • 4 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/ausland/oesterreich-warum-2027-die-regierung-in-wien-platzen-koennte-a-e03d1448-7e3f-42cb-aee5-b56f095cb118",
+      "image_title": "Oliver Das Gupta"
+    },
+    {
+      "title": "meinung •Eskalation am Golf Trump wiederholt einen Fehler aus dem Vietnamkrieg Von Maximilian Popp 09.13 Uhr • Ausland • 3 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/ausland/donald-trump-wiederholt-in-iran-einen-fehler-aus-dem-vietnamkrieg-a-87eee627-d478-46f1-aa4e-b46c21ecb29e",
+      "image_title": "Maximilian Popp"
+    },
+    {
+      "title": "Neue Angriffswelle Trump wünscht sich »Friede auf Erden«. Dann fliegen Raketen, Drohnen und die größte konventionelle Bombe auf Iran Von Britta Kollenbroich",
+      "url": "https://www.spiegel.de/ausland/usa-warum-donald-trump-den-krieg-mit-iran-jetzt-eskaliert-a-4a708130-b43c-4139-81d4-a4f16c5e9f38"
+    },
+    {
+      "title": "Fitness-Coaching So gelingt Ihnen wirklich der Einstieg in den Sport – auch ohne Schweiß Von Jörg Römer",
+      "url": "https://www.spiegel.de/fitness/fitness-trotz-wenig-zeit-sanfter-einstieg-mit-sportsnacks-spiegel-coaching-folge-1-a-f9721e71-5c52-41ad-86c3-e478cd0851b2"
+    },
+    {
+      "title": "Thronfolge Wie Königshäuser immer wieder neue Kniffe finden, um ihre Macht zu legitimieren Von Rafaela von Bredow und Eva-Maria Schnurr",
+      "url": "https://www.spiegel.de/geschichte/wie-koenigshaeuser-immer-wieder-neue-kniffe-finden-um-ihre-macht-zu-legimitieren-a-afa3654a-478d-4fb4-bae1-681da4cbd9dd"
+    },
+    {
+      "title": "Krimi-Vote Wie gefiel Ihnen der Schützenfest-»Tatort« mit Kommissarin Lindholm?",
+      "url": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-schuetzenfest-mit-maria-furtwaengler-a-a7542ce9-b2c7-4ef2-9594-571ba6687fe9"
+    },
+    {
+      "title": "Können diese Teile das Chaos in Ihrer Handtasche beenden? Von Daniel Haas",
+      "url": "https://www.spiegel.de/stil/bag-charms-wie-anhaenger-fuer-mehr-ordnung-in-der-handtasche-sorgen-a-1c6098c7-03fa-4ff3-8e1f-c08686034a6d"
+    },
+    {
+      "title": "Grünenchefin Dröge wirft Merz »Gestümper« im Kanzleramt vor",
+      "url": "https://www.spiegel.de/politik/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f"
+    },
+    {
+      "title": "Die Lage am Morgen Der Trump des Jahres 2027 wird noch einmal gefährlicher Von Susanne Beyer 06.21 Uhr • Politik • 7 Min Zur Merkliste hinzufügen",
+      "url": "https://www.spiegel.de/politik/deutschland/news-angriff-auf-iran-neuer-us-kongress-laura-dahlmeier-a-79d10a69-e11a-42a2-b749-59bec4e01dcf",
+      "image_title": "Susanne Beyer"
+    },
+    {
+      "title": "Wetterchaos in den USA Überschwemmungen und Schlammlawinen in Kalifornien",
+      "url": "https://www.spiegel.de/panorama/ueberschwemmungen-und-schlammlawinen-in-kalifornien-a-53988739-59fc-48d1-9b24-5b1188a51092"
+    },
+    {
+      "title": "Ausflüge Ist die Skihalle der bessere Skiurlaub? Von Florian Gathmann",
+      "url": "https://www.spiegel.de/reise/deutschland/skihalle-alpincenter-hamburg-wittenburg-mein-selbstversuch-als-outdoor-fahrer-a-a10bd450-af0a-4c95-b864-15a3baa59deb"
+    },
+    {
+      "title": "Tipps von einer Insiderin So kommen Sie günstig an Hotelzimmer Von Philipp Laage Schick",
+      "url": "https://www.spiegel.de/reise/hotels-so-kommen-sie-mit-insidertipps-guenstiger-an-zimmer-a-fc3288ea-1763-4123-b85c-567cd40591f2"
+    },
+    {
+      "title": "Kampf gegen Guerillagruppen Dutzende Tote bei Luftangriff auf mutmaßliche Drogenbande in Kolumbien",
+      "url": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0"
     },
     {
       "title": "Revanche gegen Humphries? Darts-Wunderkind Luke Littler erneut im Halbfinale",
       "url": "https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd"
     },
     {
-      "title": "Informationen des »Wall Street Journal« USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+      "title": "Informationen des »Wall Street Journals« USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
       "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5"
     },
     {
@@ -548,12 +628,12 @@
       "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e"
     },
     {
-      "title": "Brandkatastrophe Crans-Montana »Ich sehe wieder ein wenig Licht« Von Birgit Großekathöfer",
-      "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6"
-    },
-    {
       "title": "Ein Jahr nach der Katastrophe von Crans-Montana Arthur schrieb »Ich habe dich lieb«. Dann ging er nicht mehr ans Telefon Von Zoé Kammermann",
       "url": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486"
+    },
+    {
+      "title": "Brandkatastrophe Crans-Montana »Ich sehe wieder ein wenig Licht« Von Birgit Großekathöfer",
+      "url": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6"
     },
     {
       "title": "Neuer Jahresbericht Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
@@ -841,101 +921,6 @@
     {
       "title": "Darts-WM Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel",
       "url": "https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f"
-    },
-    {
-      "title": "Neue US-Vermögensstudie Womit der Millionär nebenan sein Geld verdient Von Katharina Kort",
-      "url": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468"
-    },
-    {
-      "title": "meinung •Zukunft der Koalition Schwesig und Merz könnten sich gut ergänzen Von Susanne Beyer 30. Dezember, 09.32 Uhr • Politik • 4 Min Zur Merkliste hinzufügen",
-      "url": "https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22",
-      "image_title": "Susanne Beyer"
-    },
-    {
-      "title": "Eingestürztes Haus in Leverkusen Letzte vermisste Person tot geborgen, Wohnungstür des Tatverdächtigen entdeckt",
-      "url": "https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d"
-    },
-    {
-      "title": "Sicherheitsbedenken bei digitaler Brieftasche d-you Die App sollte Deutschlands Digitaldurchbruch sein – jetzt können Sie damit nicht mal ein Konto eröffnen Von Torsten Kleinz",
-      "url": "https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c"
-    },
-    {
-      "title": "Tochter der Schauspiellegende »Eine fast überirdische Ausstrahlung« – wie Francesca Eastwood sich an ihren Vater erinnert",
-      "url": "https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f"
-    },
-    {
-      "title": "Nabu-Auszeichnung »Dinosaurier des Jahres« – Bundesregierung erhält Negativpreis für ihre Energiepolitik",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4"
-    },
-    {
-      "title": "Nach russischem Angriff Ukraine meldet mehr als 220 eingeschlossene Bergleute",
-      "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b"
-    },
-    {
-      "title": "Warnungen vor russischer Atomwaffe im All Nato will Moskau im Weltraum »einen Schritt voraus« bleiben",
-      "url": "https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5"
-    },
-    {
-      "title": "Neue Abhängigkeit von Trump Was der Stopp russischer Gasimporte für die EU bedeutet Von Benedikt Müller-Arnold und Stefan Schultz",
-      "url": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94"
-    },
-    {
-      "title": "Rechtsextremismus Wie AfD-Anhänger uns Journalistinnen und Journalisten attackieren Von Ann-Katrin Müller",
-      "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de"
-    },
-    {
-      "title": "Im Trash-TV wurde 2026 emsig kopuliert, aber nirgendwo so folgenreich wie bei »Prominent verwandt«. Was macht einen guten Fernsehbums aus? Von Anja Rützel",
-      "url": "https://www.spiegel.de/kultur/tv/im-trash-tv-wurde-2026-emsig-kopuliert-aber-nirgendwo-so-folgenreich-wie-bei-prominent-verwandt-was-macht-einen-guten-fernsehbums-aus-a-ab3ae91d-04a3-427e-94f7-7900b2a112fc"
-    },
-    {
-      "title": "Panische Tiere »Silvester ist für Pferde wie eine Schlacht« Von Fiona Ehlers",
-      "url": "https://www.spiegel.de/panorama/gesellschaft/boellerverbot-silvester-ist-fuer-pferde-wie-eine-schlacht-a-17a3c8a2-e4d2-4060-8752-50dbc0f38e32"
-    },
-    {
-      "title": "In schwierigen Zeiten Womit wir die Hoffnung ins neue Jahr retten? Mit diesem Sänger Von Markus Deggerich 30. Dezember, 07.09 Uhr • Familie • 7 Min Zur Merkliste hinzufügen",
-      "url": "https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011",
-      "image_title": "Markus Deggerich"
-    },
-    {
-      "title": "Umweltfreundlich unterwegs Das ändert sich 2027 für Bahnreisende und Radfahrer Von Jürgen Pander",
-      "url": "https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f"
-    },
-    {
-      "title": "Rennfahrerin Hannelore Werner »Die Männer sind in ihrer Ehre gekränkt, wenn eine Frau sie überholt« Von Nina Golombek",
-      "url": "https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2"
-    },
-    {
-      "title": "Klage zu kostenpflichtigen Beiträgen Richter sieht in Premiumzugang zu Trump-Posts mögliche Verfassungsverletzung",
-      "url": "https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung-a-b5970762-fda0-479b-93f7-924e8cfb5ed0"
-    },
-    {
-      "title": "Klammer Staat Wirtschaftsweiser hält höhere Steuern für kaum vermeidbar",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151"
-    },
-    {
-      "title": "Sicherheitsbedenken US-Behörde weitet Untersuchung von Teslas Türgriffen aus",
-      "url": "https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f"
-    },
-    {
-      "title": "»Gefährlicher Präzedenzfall« Trump gibt nach dem Angriff auf Kuba ein Dinner für seine lateinamerikanischen Freunde. Doch der Kontinent ist gespalten Von Jens Glüsing und Britta Kollenbroich",
-      "url": "https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22"
-    },
-    {
-      "title": "Die Lage am Morgen Brachte das Wahlgeheimnis AfD-Mann Siegmund an die Macht? Von Sebastian Fischer 30. Dezember, 05.37 Uhr • Politik • 7 Min Zur Merkliste hinzufügen",
-      "url": "https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637",
-      "image_title": "Sebastian Fischer"
-    },
-    {
-      "title": "Stress mit dem Nachlass »In jeder Erbengemeinschaft mit Immobilien schlummert eine Zeitbombe« Von Matthias Kaufmann",
-      "url": "https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6"
-    },
-    {
-      "title": "Vorsorge Notfallordner – diese Dokumente sollten Sie immer parat haben Von Matthias Kaufmann",
-      "url": "https://www.spiegel.de/wirtschaft/service/vorsorge-welche-dokumente-in-ihren-notfallordner-gehoeren-a-5cd83c97-7e06-4748-8e1f-0b0f4a78f315"
-    },
-    {
-      "title": "Unglück in Leverkusen Letzter Vermisster tot aus eingestürztem Haus geborgen",
-      "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555"
     }
   ]
 }

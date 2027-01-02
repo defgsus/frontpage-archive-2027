@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:53+00:00",
+  "timestamp": "2027-01-02T09:52:34+00:00",
   "url": "https://www.spiegel.de/netzwelt/",
   "response": {
     "status": 200
@@ -37,6 +37,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "Zeitgemäßer Einsatz von KI Prompten Sie noch immer wie vor zwei Jahren? So holen Sie mehr aus ChatGPT und Co. heraus",
+      "teaser": "Die KI-Welt wandelt sich ständig. Hier erklärt Experte Ethan Mollick, wie und wofür er KI heutzutage einsetzt – und wofür nicht. Einer seiner Tipps: Suchen Sie sich Ihren »Otter, der im Flugzeug WLAN benutzt«. Von Markus Böhm",
+      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-so-holen-sie-mehr-aus-chatgpt-und-co-heraus-a-fe007eab-58c9-4fa3-a1de-37ac5b1e01db",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/252450c1-db6d-41c1-ba30-bffe273060cc_w488_r1.5_fpx49_fpy40.jpg",
+      "image_title": "Prompten Sie noch immer wie vor zwei Jahren? So holen Sie mehr aus ChatGPT und Co. heraus - Luis Alvarez / Digital Vision / Getty Images",
+      "author": "Markus Böhm"
+    },
     {
       "title": "Marcant, Parshad, Ben Berndt Für diese zehn Internetstars war es ein besonderes Jahr",
       "teaser": "Es geht um Themen wie die AfD, digitale Gewalt und den Kampf gegen den inneren Schweinehund: Content-Creator haben 2026 viele Debatten geprägt. Fünf Frauen und fünf Männer, die Sie kennen sollten. Von Markus Böhm und Pascal Mühle",
@@ -157,12 +165,6 @@
       "teaser": "Es gibt ein Gaming jenseits der Blockbuster: Hier stellt unser Indiegame-Experte zehn Titel unabhängiger Entwicklerstudios vor, die Ihr Geld und Ihre Zeit garantiert wert sind. Von Rainer Sigl",
       "url": "https://www.spiegel.de/netzwelt/gadgets/die-besten-indiespiele-2026-das-sind-die-gaming-geheimtipps-des-jahres-a-1b1d25a4-2dd1-4185-a8f1-f04d1af2c84e",
       "author": "Rainer Sigl"
-    },
-    {
-      "title": "Neues Video zu Weihnachten Das missmutige Einhorn Charlie ist zurück – mit einer Botschaft an junge trans Menschen",
-      "teaser": "Das YouTube-Video »Charlie the Unicorn« begeisterte Millionen Menschen weltweit. Nun kehrt das lethargische und zynische Einhorn zurück – und spricht plötzlich von Liebe und der Schönheit des Sonnenaufgangs.",
-      "url": "https://www.spiegel.de/netzwelt/charlie-the-unicorn-zynisches-einhorn-sendet-botschaft-an-junge-trans-menschen-a-0941ac91-c7b8-4118-a91b-05a9f39395c5",
-      "image_title": "Das missmutige Einhorn Charlie ist zurück – mit einer Botschaft an junge trans Menschen - @filmcow / youtube"
     }
   ]
 }

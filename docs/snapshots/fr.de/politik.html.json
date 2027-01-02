@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:34+00:00",
+  "timestamp": "2027-01-02T09:52:14+00:00",
   "url": "https://www.fr.de/politik/",
   "response": {
     "status": 200
@@ -92,27 +92,69 @@
   ],
   "articles": [
     {
+      "title": "Iran-Krieg: USA und Israel starten erneut massive Angriffe – Iran droht mit „vernichtender Antwort“",
+      "url": "https://www.fr.de/politik/iran-krieg-usa-und-israel-starten-erneut-massive-angriffe-zr-94661608.html",
+      "image_url": "https://www.fr.de/asset/teheran-0bs7d2cfkmojkbecjog0pbh.webp",
+      "image_title": "Teheran"
+    },
+    {
+      "title": "Gezielter Schlag gegen Chamenei? Berichte nach Angriff auf Iran – Trump äußert sich",
+      "url": "https://www.fr.de/politik/modschtaba-chamenei-getoetet-berichte-ueber-angriff-auf-iran-zr-94661680.html",
+      "image_url": "https://www.fr.de/asset/so-begann-der-nahost-krieg-ein-gezielter-luftschlag-traf-den-gebaeudekomplex-in-dem-sich-unter-anderem-irans-oberster-fuehrer-ali-chamenei-sicher-ag1gvbeilb7pjnuizuwa5bt.webp",
+      "image_title": "So begann der Nahost-Krieg: Ein gezielter Luftschlag traf den Gebäudekomplex, in dem sich unter anderem Irans Oberster Führer Ali Chamenei sicher wähnte."
+    },
+    {
+      "title": "Stärkste nicht-atomare Waffe: USA werfen „Mutter aller Bomben“ auf Farsi Island",
+      "url": "https://www.fr.de/politik/usa-werfen-mutter-aller-bomben-auf-farsi-island-im-iran-ab-zr-94661630.html",
+      "image_url": "https://www.fr.de/asset/mehr-als-neun-meter-lang-und-55-tonnen-schwer-die-amerikanische-fliegerbombe-massive-ordnance-air-blast-moab-14pso4rnob0vywdi18bwa20.webp",
+      "image_title": "Mehr als neun Meter lang und 9,55 Tonnen schwer: die amerikanische Fliegerbombe Massive Ordnance Air Blast (MOAB)."
+    },
+    {
+      "title": "US-Demokraten drängen wegen neuer Iran-Angriffe auf Amtsenthebung von Donald Trump",
+      "url": "https://www.fr.de/politik/amtsenthebung-von-donald-trump-us-demokraten-planen-vorstoss-zr-94661631.html",
+      "image_url": "https://www.fr.de/asset/donald-trump-usa-republikaner-legislatur-amtszeit-zustimmung-ablehnung-umfrage-30zjol5e5ho5ng4k1rfpcs.webp",
+      "image_title": "Zum Zeitpunkt seiner Vereidigung lag die Zustimmung des Republikaners höher als zu Beginn seiner ersten Amtszeit. Nun jedoch erhält sie einen ersten Dämpfer."
+    },
+    {
+      "title": "Ukraine-Krieg aktuell: Nach Waffenruhe – Drohnen- und Raketenalarm in der Nacht, neue Feuerpause geplant",
+      "teaser": "Nach dem Ende der Neujahrs-Waffenruhe heulten in der Ukraine die Sirenen. Drohnen und Raketen in der Nacht – Die aktuelle Lage im Ukraine-Krieg.",
+      "url": "https://www.fr.de/politik/ukraine-news-drohnenalarm-nach-waffenruhe-neue-pause-geplant-zr-94661616.html",
+      "image_url": "https://www.fr.de/asset/symbolfoto-eine-ukrainische-brigade-uebt-den-einsatz-zur-drohnenabwehr-dwn4q60l1d1t2bmvl2eg4ac.webp",
+      "image_title": "Symbolfoto: Eine ukrainische Brigade übt den Einsatz zur Drohnenabwehr."
+    },
+    {
+      "title": "„So schnell wie möglich“: Greene fordert Rauswurf von Trump",
+      "teaser": "Auf Konfrontationskurs: Marjorie Taylor Greene wirft Donald Trump nach den Kuba-Angriffen vor, sich auf einem „weltweiten Kriegspfad“ zu befinden.",
+      "url": "https://www.fr.de/politik/marjorie-taylor-greene-fordert-parteiausschluss-von-donald-trump-zr-94661614.html",
+      "image_url": "https://www.fr.de/asset/marjorie-taylor-greene-und-donald-trump-fxd1pj527s8pnpwahpbqlfs.webp",
+      "image_title": "Marjorie Taylor Greene und Donald Trump"
+    },
+    {
       "title": "Hacker-Angriffe auf Kühlregale in ganz Europa: Die Spuren führen nach Russland und Deutschland",
+      "teaser": "Eine 23-jährige Russin soll Hacker-Software mitentwickelt haben, die Kühlgeräte in Supermärkten auf 80°C heizte. Die Polizei bittet jetzt um Hinweise.",
       "url": "https://www.fr.de/politik/hacker-angriffe-auf-supermarkt-kuehlregale-spuren-fuehren-nach-russland-zr-94661493.html",
-      "image_url": "https://www.fr.de/asset/olga-evstratova-auf-drei-vom-bundeskrimalamt-veroeffentlichten-fotos-14pso4rno0ivywdi84be120.webp",
+      "image_url": "https://www.fr.de/asset/olga-evstratova-auf-drei-vom-bundeskrimalamt-veroeffentlichten-fotos-fxd1pj527g6pnpwahpbqlfs.webp",
       "image_title": "Olga Evstratova auf drei vom Bundeskrimalamt veröffentlichten Fotos."
     },
     {
       "title": "Ukraine-Krieg: Russlands Vormarsch bricht um 98 Prozent ein – ISW meldet hohe Verluste",
+      "teaser": "Trotz massiver Verluste gewinnt Russland in der Ukraine netto kaum noch Boden. Daten des ISW zeigen für 2026 einen Einbruch der Geländegewinne um über 98 Prozent.",
       "url": "https://www.fr.de/politik/ukraine-krieg-russlands-vormarsch-bricht-um-98-prozent-ein-zr-94661490.html",
-      "image_url": "https://www.fr.de/asset/ein-ukrainischer-soldat-geht-eine-strasse-in-der-frontstadt-kostjantyniwka-entlang-dem-schauplatz-schwerer-kaempfe-in-donezk-iaortokxb17oczkxixbewcb.webp",
+      "image_url": "https://www.fr.de/asset/ein-ukrainischer-soldat-geht-eine-strasse-in-der-frontstadt-kostjantyniwka-entlang-dem-schauplatz-schwerer-kaempfe-in-donezk-neie8mb4gpejy3flizhtjqu.webp",
       "image_title": "Ein ukrainischer Soldat geht eine Straße in der Frontstadt Kostjantyniwka entlang, dem Schauplatz schwerer Kämpfe in Donezk."
     },
     {
       "title": "Machtwechsel im US-Kongress: Wie sich Trumps Republikaner beim Gerrymandering verrechneten",
+      "teaser": "Die „blaue Welle“ schwappt zum Jahresbeginn in die US-Hauptstadt: Die Demokraten übernehmen die Mehrheiten im Kongress. Analysen zeigen, dass der Wechsel noch stärker hätte ausfallen können.",
       "url": "https://www.fr.de/politik/gerrymandering-gescheitert-republikaner-verlieren-trotz-wahlbezirks-tricks-94661401.html",
-      "image_url": "https://www.fr.de/asset/im-november-herrschte-bei-den-anhaengerinnen-der-us-demokraten-feierstimmung-neie8mb4g65jy3flanhrsqu.webp",
+      "image_url": "https://www.fr.de/asset/im-november-herrschte-bei-den-anhaengerinnen-der-us-demokraten-feierstimmung-dwn4q60l1fet2bmvl2eg4ac.webp",
       "image_title": "Im November herrschte bei den Anhängerinnen der US-Demokraten Feierstimmung."
     },
     {
       "title": "US-Kongress so jung wie seit acht Legislaturperioden nicht – doch wer sind die Jüngsten?",
+      "teaser": "Das mittlere Alter der Hausabgeordneten sinkt auf 56 Jahre. Zwei der drei Zwanziger-Abgeordneten stehen für den maximalen politischen Kontrast.",
       "url": "https://www.fr.de/politik/us-kongress-so-jung-wie-seit-acht-legislaturperioden-nicht-doch-wer-sind-die-juengsten-94661376.html",
-      "image_url": "https://www.fr.de/asset/us-demokratin-melat-kiros-aus-dem-linken-lager-punktet-mit-israel-kritik-skqk8boyk2tqs8p6ri7rjxw.webp",
+      "image_url": "https://www.fr.de/asset/us-demokratin-melat-kiros-aus-dem-linken-lager-punktet-mit-israel-kritik-0bs7d2cfkwtjrbec1mgxebh.webp",
       "image_title": "US-Demokratin Melat Kiros aus dem linken Lager punktet mit Israel-Kritik."
     },
     {
@@ -158,46 +200,16 @@
       "image_title": "US-Präsident Trump"
     },
     {
-      "title": "Ukraine-Krieg aktuell: Neujahrs-Waffenruhe wankt – Tausende Angriffe gemeldet",
-      "teaser": "News zum Ukraine-Krieg: Trotz Neujahrs-Waffenruhe meldet Kiew tausende und Moskau hunderte Verstöße und Angriffe.",
-      "url": "https://www.fr.de/politik/ukraine-news-tausende-verstoesse-gegen-neujahrs-waffenruhe-zr-94660723.html",
-      "image_url": "https://www.fr.de/asset/symbolfoto-eine-ukrainische-brigade-uebt-den-einsatz-zur-drohnenabwehr-0bs7d2c0224jkbec1mgxebh.webp",
-      "image_title": "Symbolfoto: Eine ukrainische Brigade übt den Einsatz zur Drohnenabwehr."
+      "title": "Trump bombt wieder: Demokraten wollen ihm im Iran-Krieg „jedes verfügbare Mittel“ entgegensetzen",
+      "url": "https://www.fr.de/politik/demokraten-wollen-trump-bei-neuen-iran-angriffen-mit-jedem-verfassungsmaessigen-mittel-stoppen-zr-94661648.html",
+      "image_url": "https://www.fr.de/asset/der-druck-auf-den-us-praesidenten-steigt-welche-optionen-hat-trump-in-der-meerenge-von-hormus-0bs7d2cfl3qjkbec1mgxebh.webp",
+      "image_title": "Der Druck auf den US-Präsidenten steigt. Welche Optionen hat Trump in der Meerenge von Hormus?"
     },
     {
-      "title": "Iran-Krieg: Israel in erhöhter Alarmbereitschaft – aber Trump dementiert neue Angriffe",
-      "teaser": "US-Präsident Donald Trump berät in Mar-a-Lago über Militärschläge gegen den Iran. In Israel wächst die Sorge vor einer neuen Eskalation.",
-      "url": "https://www.fr.de/politik/trump-erwaegt-neue-us-militaerschlaege-gegen-den-iran-zr-94660207.html",
-      "image_url": "https://www.fr.de/asset/israelischer-ministerpraesident-eisenkot-trifft-us-praesident-trump-gm4yj3fa5u60m5i64p8x5on.webp",
-      "image_title": "Israelischer Ministerpräsident Eisenkot trifft US-Präsident Trump"
-    },
-    {
-      "title": "Russischer Kommandant warnt Rekruten im Ukraine-Krieg – „Du wirst zwei Wochen überleben“",
-      "teaser": "Ein russischer Soldat schildert in einem Video drastische Verluste und mangelnde Vorbereitung an der Front. Westliche Schätzungen stützen das Bild hoher Opferzahlen.",
-      "url": "https://www.fr.de/politik/verluste-im-ukraine-krieg-nur-zwei-wochen-lebenserwartung-94660709.html",
-      "image_url": "https://www.fr.de/asset/ein-russischer-soldat-schildert-verlust-szenen-im-ukraine-krieg-7crlua3g0x9vxuoxc2f41bd.webp",
-      "image_title": "Ein russischer Soldat schildert Verlust-Szenen im Ukraine-Krieg."
-    },
-    {
-      "title": "Merz geht angeschlagen ins neue Jahr: Rente und Steuern spalten die Koalition",
-      "teaser": "Merz startet unter Druck ins neue Jahr: Koalitionsstreit über Rente und Steuern, fünf Landtagswahlen und eine neue SPD-Spitze belasten den Kanzler.",
-      "url": "https://www.fr.de/politik/merz-2027-rente-steuern-und-wahlen-belasten-die-koalition-zr-94660706.html",
-      "image_url": "https://www.fr.de/asset/bundeskanzler-friedrich-merz-cdu-bei-einer-pressekonferenz-in-berlin-miyfxo4unnb1vdakw4ai9us.webp",
-      "image_title": "Bundeskanzler Friedrich Merz (CDU) bei einer Pressekonferenz in Berlin."
-    },
-    {
-      "title": "Putins Neujahrsansprache: Lob für Soldaten im Ukraine-Krieg – „werden gemeinsam siegen“",
-      "teaser": "Wladimir Putin wendet sich zum Jahreswechsel an Russland. Die TV-Ansprache läuft über elf Zeitzonen. Der Präsident spricht über den Ukraine-Krieg.",
-      "url": "https://www.fr.de/politik/putin-haelt-heute-seine-traditionelle-neujahrsansprache-zr-94660395.html",
-      "image_url": "https://www.fr.de/asset/wladimir-putin-bei-einer-ansprache-symbolbild-fxd1pj5zho3pnpwahpbqlfs.webp",
-      "image_title": "Wladimir Putin bei einer Ansprache (Symbolbild)."
-    },
-    {
-      "title": "Wenn Parlamente nicht repräsentativ sind",
-      "teaser": "Arbeiterinnen und Arbeiter sind kaum im Bundestag vertreten. Das macht sich die AfD zunutze. Ein Gastbeitrag von Rainer Kilb",
-      "url": "https://www.fr.de/politik/gastbeitrag-wenn-parlamente-nicht-repraesentativ-sind-94660566.html",
-      "image_url": "https://www.fr.de/asset/plenardebatte-im-deutschen-bundestag-ueber-rentenpolitische-antraege-yo667ciu39sgiy6nf3v7dbj.webp",
-      "image_title": "Plenardebatte im Deutschen Bundestag über rentenpolitische Anträge."
+      "title": "Iran-Krieg flammt nach US-Angriffen wieder auf – Teheran droht mit „vernichtender Antwort“",
+      "url": "https://www.fr.de/politik/iran-krieg-flammt-wieder-auf-oberster-fuehrer-im-visier-zr-94661609.html",
+      "image_url": "https://www.fr.de/asset/einsatz-der-us-waffe-moab-im-iran-krieg-eraics0iye1zq5aozs051b6.webp",
+      "image_title": "Einsatz der US-Waffe MOAB im Iran-Krieg"
     },
     {
       "title": "Trump spricht von Drohnengefahr für Mar-a-Lago – Experten zweifeln an Reichweite",
@@ -240,18 +252,6 @@
       "url": "https://www.fr.de/politik/trump-hebt-zoelle-auf-kanadische-autos-und-teile-auf-35-prozent-an-zr-94660955.html",
       "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-symbolbild-0bs7d2on3djkbec1mgxebh.webp",
       "image_title": "US-Präsident Donald Trump (Symbolbild)."
-    },
-    {
-      "title": "Nach US-Angriff auf Kuba: Panzer in Havanna – Trump rechnet mit Castro-Ende",
-      "url": "https://www.fr.de/politik/kuba-ruestet-nach-us-angriff-auf-panzer-in-havanna-trump-droht-zr-94660940.html",
-      "image_url": "https://www.fr.de/asset/ein-bewaffnetes-militaerfahrzeug-und-ein-soldat-stehen-am-rande-des-revolutionsplatzes-in-havanna-wache-skqk8boyuvlqk8p6bx725xw.webp",
-      "image_title": "Ein bewaffnetes Militärfahrzeug und ein Soldat stehen am Rande des Revolutionsplatzes in Havanna Wache."
-    },
-    {
-      "title": "Trump drückt aufs Tempo: Silvester-Sitzung soll Baupläne in Washington voranbringen",
-      "url": "https://www.fr.de/politik/washington-kommission-beraet-trumps-bauplaene-noch-an-silvester-zr-94660936.html",
-      "image_url": "https://www.fr.de/asset/us-praesident-donald-trump-u3v2lo6fng8p0jeoxnl7ut8.webp",
-      "image_title": "US-Präsident Donald Trump."
     }
   ]
 }

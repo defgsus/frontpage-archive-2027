@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:41+00:00",
+  "timestamp": "2027-01-02T09:52:28+00:00",
   "url": "https://www.faz.net/aktuell/feuilleton/",
   "response": {
     "status": 200
@@ -38,51 +38,51 @@
   ],
   "articles": [
     {
+      "title": "„Prinzessin Mononoke“: Das Mädchen, das bei den Wölfen aufwuchs",
+      "teaser": "Vor 30 Jahren kam „Prinzessin Mononoke“ in Japan ins Kino, als teuerster Anime seiner Zeit. Seine Botschaft war zwiespältig: In der Eisenhütte finden Ausgestoßene Arbeit und Schutz, während ihre Öfen den Wald vernichten.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/hayao-miyazakis-prinzessin-mononoke-nach-30-jahren-freiheit-am-schmelzofen-accg-201606214.html"
+    },
+    {
+      "title": "TV-Serie „The Audacity“: Die Hyperkapitalisten bringen uns noch alle um",
+      "teaser": "Die Serie „The Audacity“ bringt auf den Punkt, was in den Köpfen der Tech-Bros aus dem Silicon Valley vorgeht. Der Weltuntergang ist bei ihnen eingepreist. Hauptsache, sie haben es gut. Eine bitterböse Farce.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/irre-tech-bosse-serie-the-audacity-bei-magenta-tv-accg-201814416.html",
+      "image_url": "https://media0.faz.net/image/w1200/331ced61b3d2/w6921h3893x288y319/202612/c271fcd0-5340-45e2-853a-862e7a3e7b3e/schmieden-plaene-zach.webp",
+      "image_title": "Schmieden Pläne: Zach Galifianakis (l.) und Billy Magnussen in „The Audacity“."
+    },
+    {
+      "title": "Lilly Lucas: Aus dem Alltag einer New-Adult-Autorin",
+      "teaser": "New Adult ist eines der umsatzstärksten Genres der Buchbranche. Was bedeutet es, hier erfolgreich zu sein? Ein Blick in den Alltag der Autorin Lilly Lucas.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/aus-dem-alltag-der-new-adult-autorin-lilly-lucas-accg-201723423.html",
+      "image_url": "https://media0.faz.net/image/w1200/3d999d4a4156/w3936h2214x0y266/202611/d10dbfaf-d348-4b8f-8def-6ea15e552703/lilly-lucas-bei-einer-kleinen.webp",
+      "image_title": "Lilly Lucas bei einer kleinen Signierstunde ihrer Bücher in der Würzburger Filiale von Hugendubel."
+    },
+    {
+      "title": "Eine Welt ohne Beethoven: „Für solche Schweine spiele ich nicht“",
+      "teaser": "Es ist wieder Beethoven-Jahr: 1827 starb der Komponist. Wie würde die Welt ohne diesen unbotmäßigen, dominanten, zugleich aber empfindsamen und intelligenten Mann aussehen? Auftakt zu einer Serie.",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/eine-welt-ohne-beethoven-nichts-zum-nebenbeihoeren-accg-201762741.html",
+      "image_url": "https://media0.faz.net/image/w1200/f966b6c27387/w3000h1687x0y313/202612/fa01ac6d-d06e-41ee-a195-0f594ffd6940/zum-aufblicken-denkmal-fuer.webp",
+      "image_title": "Zum Aufblicken: Denkmal für Ludwig van Beethoven in Bonn"
+    },
+    {
       "title": "Stendhal-Syndrom: Im Museum gewesen, in Tränen ausgebrochen",
       "teaser": "Herzklopfen, Angst, Weinkrämpfe: In Florenz kapitulieren manche Reisende vor der Schönheit der Kunst. Bernd Stiegler erkundet die Vorgeschichte eines Phänomens, die bei geküssten Andachtsbildern beginnt.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/kunstbetrachter-werden-ohnmaechtig-bernd-stiegler-ueber-das-stendhal-syndrom-accg-201698036.html"
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/kunstbetrachter-werden-ohnmaechtig-bernd-stiegler-ueber-das-stendhal-syndrom-accg-201698036.html",
+      "image_url": "https://media0.faz.net/image/w1100/3ec7c847f94c/w4960h2790x0y886/202612/25bdf2ae-b30b-4da8-8d48-a2629b6cc5d6/seine-pathetischen-malereien.webp",
+      "image_title": "Seine pathetischen Malereien brachten auch Denis Diderot zum Weinen: „Der Gelähmte“ (1763) von Jean-Baptiste Greuze."
     },
     {
       "title": "Was kommt 2027: Couturier der Emanzipation",
       "teaser": "Yves Saint Laurent stellte mit seiner Mode immer wieder traditionelle Vorstellungen des Weiblichen infrage. 2027 eröffnet endlich wieder das Musée Yves Saint Laurent in Paris.",
       "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/das-musee-yves-saint-laurent-in-paris-eroeffnet-wieder-accg-201796720.html",
-      "image_url": "https://media0.faz.net/image/w1200/6ba0c39c47c7/w7301h4107x0y414/202408/43601.0.497752872/der-modeschoepfer-yves-saint.webp",
+      "image_url": "https://media0.faz.net/image/w1100/6ba0c39c47c7/w7301h4107x0y414/202408/43601.0.497752872/der-modeschoepfer-yves-saint.webp",
       "image_title": "Der Modeschöpfer Yves Saint Laurent bei einer Modenschau in Paris."
     },
     {
       "title": "Hackerangriff: Möglicher KI-GAU bei Google",
       "teaser": "Zu Weihnachten gab es einen Hackerangriff auf zwei KI-Modelle von Google. Was dabei erbeutet wurde, verrät der Konzern nicht wirklich. Und das macht die Sache beunruhigend.",
       "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/ki-hack-bei-google-koennte-ein-gau-sein-201819718.html",
-      "image_url": "https://media0.faz.net/image/w1200/855f4143bab0/w4673h2629x0y241/202609/43601.0.2568780021/eine-saeule-mit-der-abkuerzung.webp",
+      "image_url": "https://media0.faz.net/image/w1100/855f4143bab0/w4673h2629x0y241/202609/43601.0.2568780021/eine-saeule-mit-der-abkuerzung.webp",
       "image_title": "Eine Säule mit der Abkürzung AI (Artificial Intelligence - Künstliche Intelligenz) bei einem Pavillon auf der Entwicklerkonferenz Google I/O im Mai 2026."
-    },
-    {
-      "title": "Russlands Armee: „Niemand glaubt an den Heldentod fürs Vaterland, alle wissen, dass Menschen für Geld sterben“",
-      "teaser": "Der Tod als Wirtschaftsfaktor: Der russische Ökonom Wladislaw Inosemzew darüber, wie hohe Prämien Männer an die Ukraine-Front locken und weshalb die russische Gesellschaft trotz hoher Todeszahlen weiterhin schweigt.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/wladislaw-inosemzew-zu-russlands-soldaten-niemand-glaubt-an-den-heldentod-accg-201763154.html",
-      "image_url": "https://media0.faz.net/image/w1200/8cb11020e26b/w4847h2726x0y418/202609/43601.0.2534698007/statt-des.webp",
-      "image_title": "Statt des Einberufungsbescheids: Werbeplakat der russischen Streitkräfte in Moskau, August 2026"
-    },
-    {
-      "title": "„Tatort“ aus Hannover: Die Kommissarin will nicht schießen",
-      "teaser": "Im „Tatort: Schützenfest“ stirbt eine Frau, die vor einem Anschlag in Hannover warnte. Kommissarin Lindholm ermittelt gegen die Zeit und arbeitet die Themen Waffenbesitz, Tradition und Zeitenwende ab. Das ist mühsam.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/tatort-schuetzenfest-mit-furtwaengler-in-der-ard-201813489.html",
-      "image_url": "https://media0.faz.net/image/w1100/7330b4258947/w4134h2325x0y36/202612/1303002d-6717-4eb1-9e5f-ede6bb0bc11e/droht-ein-anschlag-auf-das.webp",
-      "image_title": "Droht ein Anschlag auf das Schützenfest? Charlotte Lindholm (Maria Furtwängler) in Sorge."
-    },
-    {
-      "title": "Nachruf auf Bora Ćosić: 94 Jahre und 800 Meter",
-      "teaser": "Bora Ćosić, Autor des furiosen Romans „Die Rolle meiner Familie in der Weltrevolution“, war einer der vielseitigsten Schriftsteller seiner Zeit. Nun ist er in Zagreb gestorben.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/jugoslawischer-weltautor-bora-osi-gestorben-accg-201819030.html",
-      "image_url": "https://media0.faz.net/image/w1100/7d9f286d409f/w1705h959x336y596/200607/431.0.68797175/bora-osi-1932-bis-2026.webp",
-      "image_title": "Bora Ćosić (1932 bis 2026)"
-    },
-    {
-      "title": "Ki in Serien: Neurotische Mädchen, vom Teufel besessen",
-      "teaser": "Die Netflix-Serie „The Body“ über ein Tanzteam einer katholischen Highschool entstand mithilfe von KI. Ihr Erfolg ist aber echten Kreativen zu verdanken. Warum es sich dennoch lohnt, sich in Mustererkennung zu schulen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/erfolgreiche-netflix-serie-the-body-mit-ki-erstellt-accg-201798634.html",
-      "image_url": "https://media0.faz.net/image/w1100/844a49151530/w3600h2025x0y77/202612/cc4fce00-2cbd-4166-84df-107c393d3c1b/ganz-bestimmt-beste.webp",
-      "image_title": "Ganz bestimmt beste Freundinnen: Kristina Bogic als Anya und Sara Boustany als Elise in „The Body“."
     },
     {
       "title": "Deutsches Design Museum: Wo Berlin eine Form von Gegenwart fand",
@@ -155,18 +155,18 @@
       "image_title": "Andreas Platthaus"
     },
     {
-      "title": "Was kommt 2027?: Man kann es auch übertreiben mit den Jubiläen",
-      "teaser": "Hundert Jahre Gabriel García Márquez, 60 Jahre „Hundert Jahre Einsamkeit“. Und andere Gründe, diesen Kolumbianer zu feiern.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/die-jubilaeen-der-familie-garcia-marquez-accg-201784432.html",
-      "image_url": "https://media0.faz.net/image/w880/e9f7a5e124d1/w2984h1678x0y256/200702/431.0.67100012/gabriel-garc-a-marquez-mit.webp",
-      "image_title": "Gabriel García Marquez mit einer Kopie seines Buchs auf dem Kopf"
+      "title": "Russlands Armee: „Niemand glaubt an den Heldentod fürs Vaterland, alle wissen, dass Menschen für Geld sterben“",
+      "teaser": "Der Tod als Wirtschaftsfaktor: Der russische Ökonom Wladislaw Inosemzew darüber, wie hohe Prämien Männer an die Ukraine-Front locken und weshalb die russische Gesellschaft trotz hoher Todeszahlen weiterhin schweigt.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/wladislaw-inosemzew-zu-russlands-soldaten-niemand-glaubt-an-den-heldentod-accg-201763154.html",
+      "image_url": "https://media0.faz.net/image/w880/8cb11020e26b/w4847h2726x0y418/202609/43601.0.2534698007/statt-des.webp",
+      "image_title": "Statt des Einberufungsbescheids: Werbeplakat der russischen Streitkräfte in Moskau, August 2026"
     },
     {
-      "title": "Brief aus Istanbul: Mustafas Geschichte",
-      "teaser": "Können die Menschen in der Türkei 2027 auf Gutes hoffen? Das Regime Erdoǧans ist zuletzt noch strenger geworden. Das Beispiel des Journalisten Mustafa Balcı zeigt es. Er trug mit Recherchen zur Aufklärung des Fondsskandals bei. Und ging in Haft.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-istanbul/brief-aus-istanbul-der-mut-des-journalisten-mustafa-balc-accg-201815544.html",
-      "image_url": "https://media0.faz.net/image/w880/760a7e4c8b87/w787h443x0y28/202612/0b231fc8-cf02-405f-acec-037f08cf1278/seine-persoenliche-freiheit.webp",
-      "image_title": "Seine persönliche Freiheit hat er nach 49 Tagen in Gewahrsam wieder, doch sein Arbeitsplatz ist nicht mehr frei: Der Journalist Mustafa Balcı hatte mit seinen Recherchen zur Aufklärung des Fondsskandals beigetragen."
+      "title": "„Tatort“ aus Hannover: Die Kommissarin will nicht schießen",
+      "teaser": "Im „Tatort: Schützenfest“ stirbt eine Frau, die vor einem Anschlag in Hannover warnte. Kommissarin Lindholm ermittelt gegen die Zeit und arbeitet die Themen Waffenbesitz, Tradition und Zeitenwende ab. Das ist mühsam.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/tatort-schuetzenfest-mit-furtwaengler-in-der-ard-201813489.html",
+      "image_url": "https://media0.faz.net/image/w880/7330b4258947/w4134h2325x0y36/202612/1303002d-6717-4eb1-9e5f-ede6bb0bc11e/droht-ein-anschlag-auf-das.webp",
+      "image_title": "Droht ein Anschlag auf das Schützenfest? Charlotte Lindholm (Maria Furtwängler) in Sorge."
     },
     {
       "title": "KI-Beweis: „Die Mathematik wird nie wieder dieselbe sein“",
@@ -218,31 +218,38 @@
       "image_title": "Selbst das Ende ist nicht das Ende: Hinterm Horizont geht’s weiter"
     },
     {
+      "title": "Nachruf auf Bora Ćosić: 94 Jahre und 800 Meter",
+      "teaser": "Bora Ćosić, Autor des furiosen Romans „Die Rolle meiner Familie in der Weltrevolution“, war einer der vielseitigsten Schriftsteller seiner Zeit. Nun ist er in Zagreb gestorben.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/jugoslawischer-weltautor-bora-osi-gestorben-accg-201819030.html",
+      "image_url": "https://media0.faz.net/image/w920/93eaceb0bcae/w2048h877x0y695/200607/431.0.68797175/bora-osi-1932-bis-2026.webp",
+      "image_title": "Bora Ćosić (1932 bis 2026)"
+    },
+    {
+      "title": "Was kommt 2027?: Man kann es auch übertreiben mit den Jubiläen",
+      "teaser": "Hundert Jahre Gabriel García Márquez, 60 Jahre „Hundert Jahre Einsamkeit“. Und andere Gründe, diesen Kolumbianer zu feiern.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/die-jubilaeen-der-familie-garcia-marquez-accg-201784432.html",
+      "image_url": "https://media0.faz.net/image/w1100/e9f7a5e124d1/w2984h1678x0y256/200702/431.0.67100012/gabriel-garc-a-marquez-mit.webp",
+      "image_title": "Gabriel García Marquez mit einer Kopie seines Buchs auf dem Kopf"
+    },
+    {
       "title": "Clever-Hans-Effekt: Das Pferd, das scheinbar rechnen konnte",
       "teaser": "Von klugen Antworten schließen wir rasch auf einen denkenden Geist. Reto U. Schneider zeigt am Fall eines berühmten Pferdes, wie sehr Erwartungen täuschen können. Der Clever-Hans-Effekt trifft auch auf KI zu.",
       "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ki-und-der-clever-hans-effekt-das-pferd-das-rechnen-konnte-accg-201259420.html",
-      "image_url": "https://media0.faz.net/image/w920/1bb37187f394/w4542h1946x0y376/202503/43601.0.913015414/das-scheinbar-rechnende-pferd.webp",
+      "image_url": "https://media0.faz.net/image/w1100/fc332a825ac9/w4542h2555x0y142/202503/43601.0.913015414/das-scheinbar-rechnende-pferd.webp",
       "image_title": "Das scheinbar rechnende Pferd: Wilhelm von Osten mit dem klugen Hans"
     },
     {
-      "title": "Historie der Freiheit: Wie Shopping unsere Idee von Freiheit prägt",
-      "teaser": "Speisekarten, Stimmzettel, Partnersuche: Ständig muss man zwischen Optionen wählen. Die Historikerin Sophia Rosenfeld argumentiert, daraus sei ein leerer Freiheitsbegriff entstanden. Und der gefährde die Demokratie.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/sophia-rosenfeld-wie-das-shopping-unsere-idee-von-freiheit-praegt-201154057.html",
-      "image_url": "https://media0.faz.net/image/w1100/cf694ec36ca0/w5635h3170x0y294/202210/43600.0.1248665980/shopping-war-schnell-weiblich.webp",
-      "image_title": "„Shopping“ war schnell weiblich konnotiert und wurde mit Eigenschaften wie Neugier, Oberflächlichkeit oder Launenhaftigkeit verbunden."
-    },
-    {
-      "title": "Hermann Lübbe 100: Flughöhe der Aufklärung",
-      "teaser": "Gängigen Übertreibungen entgegenzutreten, ist die Maxime eines Philosophen, der seinen Kollegen regelmäßig zuvorkam, mit Skepsis und Empirie: Hermann Lübbe wird einhundert Jahre alt.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/hermann-luebbe-zum-hundertsten-geburtstag-accg-201816162.html",
-      "image_url": "https://media0.faz.net/image/w1100/9480da8518a7/w6027h3390x0y430/201312/431.0.40707194/hermann-luebbe-2013-im.webp",
-      "image_title": "Hermann Lübbe 2013 im Treppenhaus des abgerissenen Redaktionsgebäudes der F.A.Z. in der Hellerhofstraße"
+      "title": "Ki in Serien: Neurotische Mädchen, vom Teufel besessen",
+      "teaser": "Die Netflix-Serie „The Body“ über ein Tanzteam einer katholischen Highschool entstand mithilfe von KI. Ihr Erfolg ist aber echten Kreativen zu verdanken. Warum es sich dennoch lohnt, sich in Mustererkennung zu schulen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/erfolgreiche-netflix-serie-the-body-mit-ki-erstellt-accg-201798634.html",
+      "image_url": "https://media0.faz.net/image/w920/6623f546143b/w3600h1542x0y318/202612/cc4fce00-2cbd-4166-84df-107c393d3c1b/ganz-bestimmt-beste.webp",
+      "image_title": "Ganz bestimmt beste Freundinnen: Kristina Bogic als Anya und Sara Boustany als Elise in „The Body“."
     },
     {
       "title": "Sender von ARD und ZDF: Kinderkanal Kika wird 30 Jahre alt – und steht vor dem Umbruch",
       "teaser": "Vor 30 Jahren wurde der Kinderkanal Kika ins Leben gerufen. Er ist eine Erfolgsgeschichte von ARD und ZDF. Zum Jubiläum steht dem Kika indes ein Umbruch ins Haus. Er wird digital.",
       "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/jubilaeum-kinderkanal-kika-wird-30-jahre-alt-accg-201813001.html",
-      "image_url": "https://media0.faz.net/image/w920/4381368b4a0c/w6144h2633x0y326/202612/d0eb2a44-9de7-4bf3-a084-67777f6249de/ihn-duerften-die-meisten-wohl.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c9227bf020ee/w6144h3456x0y503/202612/d0eb2a44-9de7-4bf3-a084-67777f6249de/ihn-duerften-die-meisten-wohl.webp",
       "image_title": "Ihn dürften die meisten wohl kennen: Bernd, das Brot ist eine Aushängefigur des Kinderkanals Kika."
     },
     {
@@ -251,13 +258,6 @@
       "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html",
       "image_url": "https://media0.faz.net/image/w1100/0d6d55214395/w2785h1567x116y37/202405/43601.0.315990709/sie-kehren-mit-einer-zweiten.webp",
       "image_title": "Sie kehren mit einer zweiten Staffel zurück: Sunnyi Melles, Mark Ivanir, Mike Burstyn, Eleanor Reissa, Saffron Marni Coomber und Aaron Altaras (v. l.) als „Die Zweiflers“."
-    },
-    {
-      "title": "Silvester mit Anke Engelke: „Scheiß auf die Klunker“",
-      "teaser": "Wer braucht Juwelen, wenn man Familie hat? Anke Engelke und Michael Ostrowski bringen uns mit einer durchgeknallten Komödie wieder grandios über den Jahreswechsel.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/zwillingszoff-anke-engelkes-silvesterfilm-in-der-ard-201771725.html",
-      "image_url": "https://media0.faz.net/image/w1100/4b3eeaefe93e/w3877h2181x257y397/202612/6054aade-29c3-4c64-9d80-e3843e1b057f/im-hotelzimmer-geht-es-rund.webp",
-      "image_title": "Im Hotelzimmer geht es rund: Anke Engelke (r.) und Maraam Tarraf in „Eine halbe Stunde ist viel Zeit – Der Diebstahl“."
     },
     {
       "title": "F.A.Z.-Jahresrückblick: Das sind die Pop-Alben des Jahres 2026",
@@ -323,10 +323,17 @@
       "image_title": "Eines der Toplose: Pokal in Form eines Schiffs, Georg Müllner, Nürnberg, 1625/1629, Taxe 70.000 bis 100.000 Euro"
     },
     {
+      "title": "Brief aus Istanbul: Mustafas Geschichte",
+      "teaser": "Können die Menschen in der Türkei 2027 auf Gutes hoffen? Das Regime Erdoǧans ist zuletzt noch strenger geworden. Das Beispiel des Journalisten Mustafa Balcı zeigt es. Er trug mit Recherchen zur Aufklärung des Fondsskandals bei. Und ging in Haft.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-istanbul/brief-aus-istanbul-der-mut-des-journalisten-mustafa-balc-accg-201815544.html",
+      "image_url": "https://media0.faz.net/image/w920/7064edb3effb/w787h337x0y79/202612/0b231fc8-cf02-405f-acec-037f08cf1278/seine-persoenliche-freiheit.webp",
+      "image_title": "Seine persönliche Freiheit hat er nach 49 Tagen in Gewahrsam wieder, doch sein Arbeitsplatz ist nicht mehr frei: Der Journalist Mustafa Balcı hatte mit seinen Recherchen zur Aufklärung des Fondsskandals beigetragen."
+    },
+    {
       "title": "Brief aus dem Krieg: Ich wünschte, ich würde mich verlieben",
       "teaser": "Fast ein Jahr lang erzählte unsere iranische Autorin unter Pseudonym jede Woche von ihrem Leben mit und aus dem Irankrieg. Nun erscheint ihr Brief zum vorerst letzten Mal.",
       "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/iranische-autorin-schreibt-letzten-brief-aus-dem-krieg-201811928.html",
-      "image_url": "https://media0.faz.net/image/w920/a181e02903f7/w6000h2571x0y1357/202611/6ce83879-b4b0-4ae8-8855-0959a0219e04/sonnenuntergang-und-smog-ueber.webp",
+      "image_url": "https://media0.faz.net/image/w1100/a6aa4ff3e602/w6000h3375x0y313/202611/6ce83879-b4b0-4ae8-8855-0959a0219e04/sonnenuntergang-und-smog-ueber.webp",
       "image_title": "Sonnenuntergang und Smog über Teheran"
     },
     {
@@ -335,13 +342,6 @@
       "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/eine-ads-diagnose-kann-anspornend-sein-201813435.html",
       "image_url": "https://media0.faz.net/image/w1100/b22527e51770/w3000h1687x0y127/201201/431.0.48745399/fuer-manche-eltern-und-kinder.webp",
       "image_title": "Für manche Eltern und Kinder ist eine ADS-Diagnose ein Segen. Endlich erkennen sie eine Ursache für die Abgelenktheit im Schulunterricht."
-    },
-    {
-      "title": "Brief aus dem Irankrieg: Teheran ist jetzt ein anderer Ort",
-      "teaser": "Unsere Autorin musste nach Iran zurückkehren, das ihr fremd geworden ist: Der alte Albtraum aus ihrer Kindheit kehrt zurück, eine neue Angst kommt hinzu.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/brief-aus-dem-iran-krieg-teheran-ist-jetzt-ein-anderer-ort-accg-201798320.html",
-      "image_url": "https://media0.faz.net/image/w1100/40850855e9ee/w4630h2604x0y47/202611/15d9453a-ba1c-4d2c-9353-d7633d25cd81/regen-ueber-teheran-ein-mann.webp",
-      "image_title": "Regen über Teheran: Ein Mann mit Regenschirm geht über den Hauptbasar der Stadt."
     },
     {
       "title": "Neuer „Lucky Luke“: Er ist ein einsamer Kuhhirte, weit weg von zu Hause",

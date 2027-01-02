@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:41+00:00",
+  "timestamp": "2027-01-02T09:52:25+00:00",
   "url": "https://www.welt.de/wirtschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "„Viele Ideen gefährden Arbeitsplätze und Wohlstand“ – Autoindustrie warnt vor AfD",
+      "teaser": "Die Automobilbranche lebe von Fachkräften aus dem Ausland. Die AfD setze wiederum auf Spaltung – und schade der Wirtschaft, sagt VDA-Präsidentin Müller. Die Rechtsaußenpartei sei kein Partner für den Industrieverband.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b3876345a25007e0a3747cf/05cd9addd342a6022cf55da9c22054c0/ci23x11-w200/dpa-com-20090101-260210-935-1142545-jpg",
+      "image_title": "VDA-Präsidentin Hildegard Müller",
+      "topic": "Automobilverband"
+    },
     {
       "title": "Die Deutschen sind mit sich zufrieden, aber nicht mit ihrem Land",
       "teaser": "Vier von fünf Bundesbürgern bewerten Deutschlands wirtschaftliche Lage negativ. Ihre eigenen Finanzen sehen die meisten dagegen positiv. Ökonomen warnen vor Ursachen und Folgen dieser Diskrepanz.",
@@ -77,15 +85,6 @@
       "image_title": "ARCHIV - 25.07.2012, Nordrhein-Westfalen, Köln: Die Fahne der Europäischen Union (EU) spiegelt sich in einer Euro-Münze. (zu dpa: «Bundesbank-Vizepräsidentin: Wir sind größter Euro-Profiteur») Foto: Oliver Berg/dpa +++ dpa-Bildfunk +++",
       "topic": "Währungskrise",
       "author": "Jan Dams"
-    },
-    {
-      "title": "Der große Satelliten-Rausch – Wie der Mensch den Himmel für immer verändert",
-      "teaser": "Rund 17.000 Satelliten kreisen bereits um die Erde. Hunderttausende weitere sind geplant. Neue Technologien versprechen gigantische Geschäfte, doch der Boom birgt gewaltige Risiken.",
-      "url": "https://www.welt.de/wirtschaft/plus6b2f4fe45a25007e0a36b8dc/raumfahrt-der-grosse-satelliten-rausch-wie-der-mensch-den-himmel-fuer-immer-veraendert.html",
-      "image_url": "https://images.welt.de/6b2f4fe45a25007e0a36b8dc/95e0963e93a61d25196369d3b50978c4-master/ci23x11-w200/dpa-com-261205-936-165646-jpg",
-      "image_title": "Lichtspuren von dutzenden Satelliten über der Atacama-Wüste in Nordchile: „Sternbilder kann man dann nicht mehr erkennen.“",
-      "topic": "Raumfahrt",
-      "author": "Benedikt Fuest"
     },
     {
       "title": "Ohne Sicherheit keine KI",
@@ -289,6 +288,11 @@
       "author": "Hendrikje Rudnick"
     },
     {
+      "title": "Der große Satelliten-Rausch – Wie der Mensch den Himmel für immer verändert",
+      "url": "https://www.welt.de/wirtschaft/plus6b2f4fe45a25007e0a36b8dc/raumfahrt-der-grosse-satelliten-rausch-wie-der-mensch-den-himmel-fuer-immer-veraendert.html",
+      "topic": "Raumfahrt"
+    },
+    {
       "title": "Tankstellen erhöhen pünktlich um Mitternacht – Spitpreise steigen zum Jahreswechsel drastisch an",
       "url": "https://www.welt.de/wirtschaft/article6b36f7495a25007e0a3732eb/tankrabatt-ende-tankstellen-erhoehen-puenktlich-um-mitternacht-spitpreise-steigen-zum-jahreswechsel-drastisch-an.html",
       "topic": "Ende des Tankrabatts"
@@ -434,9 +438,14 @@
       "topic": "Rot-grün-rote Regierung"
     },
     {
-      "title": "Deutsche Rüstungsexporte erreichen Rekordwert – Ukraine auf Platz eins, Israel auf Platz sechs",
-      "url": "https://www.welt.de/wirtschaft/article6b3201e95a25007e0a36dc97/deutsche-ruestungsexporte-auf-rekordhoch-mehr-als-20-milliarden-euro-genehmigt.html",
-      "topic": "20 Milliarden Euro"
+      "title": "US-Chipgesetz gegen China tritt in Kraft",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b38c692d034db398dbab353/us-chipgesetz-gegen-china-tritt-in-kraft.html",
+      "topic": "Newsticker"
+    },
+    {
+      "title": "Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3892c6a11b8fcd3185220b/frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch.html",
+      "topic": "Newsticker"
     },
     {
       "title": "BYD wächst trotz Auslandsbooms kaum noch",
@@ -576,16 +585,6 @@
     {
       "title": "Tankrabatt endet: Lieber noch mal vollmachen - und dann?",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34766ea11b8fcd3184e514/tankrabatt-endet-lieber-noch-mal-vollmachen-und-dann.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Bauern besorgt wegen «desaströser Preislage»",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b34757ea11b8fcd3184e4eb/bauern-besorgt-wegen-desastroeser-preislage.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Ex-Ermittlerin Brorhilker will mehr Härte gegen Steuerbetrug",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b3474caa11b8fcd3184e4ce/ex-ermittlerin-brorhilker-will-mehr-haerte-gegen-steuerbetrug.html",
       "topic": "Newsticker"
     },
     {

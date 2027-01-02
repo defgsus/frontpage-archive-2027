@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:43+00:00",
+  "timestamp": "2027-01-02T09:52:24+00:00",
   "url": "https://www.volksstimme.de/blaulicht",
   "response": {
     "status": 200
@@ -44,18 +44,25 @@
   ],
   "articles": [
     {
+      "title": "Brennendes Auto, Dachstuhlbrand und Feuer auf Balkon: So erlebte Stendals Feuerwehr Silvester",
+      "url": "https://www.volksstimme.de/blaulicht/stendal/brennendes-auto-dachstuhlbrand-und-feuer-auf-balkon-so-erlebte-stendals-feuerwehr-silvester-4382494",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/02/6c235789-e895-4190-b35b-727d668343eb.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
+      "image_title": "Am Neujahrsmorgen hatten an der Poststraße in Stendal die Flammen eines brennenden Müllcontainers auf ein Fahrzeug übergegriffen und dies in Brand gesetzt.",
+      "topic": "Zwischen Feuerwerk und Flammen"
+    },
+    {
+      "title": "Unbekannte zerstören in Jerichow Briefkästen mit Feuerwerkskörpern",
+      "url": "https://www.volksstimme.de/blaulicht/genthin/unbekannte-zerstoren-in-jerichow-briefkasten-mit-feuerwerkskorpern-4382611",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/32450dc3-d8ac-417b-a2b7-64547854fede.jpeg?rect=116%2C82%2C3804%2C2536&width=100",
+      "image_title": "Die Polizei ermittelt, nachdem in Jerichow mehrere Briefkästen vermutlich mit Feuerwerkskörpern beschädigt wurden.",
+      "topic": "Polizei ermittelt"
+    },
+    {
       "title": "Zwei Männer in Burg von Unbekannten zusammengeschlagen",
       "url": "https://www.volksstimme.de/blaulicht/burg/zwei-manner-in-burg-von-unbekannten-zusammengeschlagen-4382628",
       "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/c8c4267b-94f4-4cfa-8bf2-cea759595421.jpeg?rect=88%2C67%2C3836%2C2558&width=100",
       "image_title": "Die Polizei in Burg musste in der Silvesternacht eine Schlägerei in der Innenstadt beenden.",
       "topic": "Polizeieinsatz in der Silvesternacht"
-    },
-    {
-      "title": "Brennendes Auto, Dachstuhlbrand und Feuer auf Balkon: So erlebte Stendals Feuerwehr Silvester",
-      "url": "https://www.volksstimme.de/blaulicht/stendal/brennendes-auto-dachstuhlbrand-und-feuer-auf-balkon-so-erlebte-stendals-feuerwehr-silvester-4382494",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/0a09d1e3-05ac-4871-82f8-2e9fa3d508e3.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Am Neujahrsmorgen hatten an der Poststraße in Stendal die Flammen eines brennenden Müllcontainers auf ein Fahrzeug übergegriffen und dies in Brand gesetzt.",
-      "topic": "Zwischen Feuerwerk und Flammen"
     },
     {
       "title": "Fahrradunfall in Magdeburg endet auf Intensivstation",
@@ -140,13 +147,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/24/eefcb4a9-6e7d-46cc-8248-fbb656f6b086.jpeg?rect=0%2C201%2C2031%2C1142&width=100",
       "image_title": "Auf der Autobahn 2 bei Theeßen in Fahrtrichtung Berlin ist es zu einem Unfall gekommen. Ein Sattelzug kam von der Fahrbahn ab.",
       "topic": "Riesenglück bei Theeßen"
-    },
-    {
-      "title": "Dramatische Suchaktion in der Nacht: Vermisste Frau aus Loburg von Hundestaffel und Hubschrauber aufgespürt",
-      "url": "https://www.volksstimme.de/blaulicht/burg/dramatische-suchaktion-in-der-nacht-vermisste-frau-aus-loburg-von-hundestaffel-und-hubschrauber-aufgespurt-4378847",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/23/42224711-714b-4caa-bde6-2a1ebfac433f.jpeg?rect=0%2C208%2C4000%2C2251&width=100",
-      "image_title": "Die Polizei hat im Landkreis Jerichower Land eine großangelegte Suche nach einer vermissten Frau organisiert.",
-      "topic": "Gesuchte ins Krankenhaus eingeliefert"
     },
     {
       "title": "Gasgeruch an der Stendaler Straße in Kalbe",

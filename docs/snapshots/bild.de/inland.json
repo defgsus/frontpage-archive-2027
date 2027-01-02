@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:47+00:00",
+  "timestamp": "2027-01-02T09:52:36+00:00",
   "url": "https://www.bild.de/news/inland/news-inland/home-15665814.bild.html",
   "response": {
     "status": 200
@@ -50,9 +50,15 @@
   ],
   "articles": [
     {
+      "title": "Nach Sturmtief „Lotta“: Jetzt machen Schnee und Frost die Straßen glatt",
+      "url": "https://www.bild.de/news/wetter/nach-sturmtief-lotta-jetzt-machen-schnee-und-frost-die-strassen-glatt-6b37b3d25a25007e0a373f1d",
+      "image_url": "https://images.bild.de/6b37b3d25a25007e0a373f1d/4e0f51afcaafb150650114b038e5f464,e106ddfd?w=656",
+      "image_title": "Nach Sturmtief „Lotta“: Jetzt machen Schnee und Frost die Straßen glatt"
+    },
+    {
       "title": "Wo es in Deutschland jetzt weiß wird: 20 cm Neuschnee! Tief Lotta bringt uns die Winter-Wucht",
       "url": "https://www.bild.de/news/wetter/orkanboeen-bis-130-km-h-neujahrs-sturm-fegt-ueber-deutschland-6b364ec0ef53c0d3c695f3fa",
-      "image_url": "https://images.bild.de/6b364ec0ef53c0d3c695f3fb/9651cfe3f2f1426d8d94dadd7a450a6b,f5775dbd?w=656",
+      "image_url": "https://images.bild.de/6b364ec0ef53c0d3c695f3fb/9651cfe3f2f1426d8d94dadd7a450a6b,f5775dbd?w=320",
       "image_title": "20 cm Neuschnee! Tief Lotta bringt uns die Winter-Wucht"
     },
     {
@@ -76,13 +82,14 @@
     {
       "title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn",
       "url": "https://www.bild.de/regional/berlin/polizei-ermittelt-maenner-protzen-mit-waffen-in-berliner-u-bahn-6b37bf69a11b8fcd3185196c",
-      "image_url": "https://images.bild.de/6b37bf69a11b8fcd3185196d/588616f63dfa6c8b9694b206b20cf1d7,91c34544?w=320",
+      "image_url": "https://images.bild.de/6b37bf69a11b8fcd3185196d/588616f63dfa6c8b9694b206b20cf1d7,91c34544?w=656",
       "image_title": "Polizei ermittelt: Männer protzen mit Waffen in Berliner U-Bahn"
     },
     {
       "title": "93 Millionen im Jackpot am 1. Januar 2027: Haben Sie den Eurojackpot geknackt?",
+      "teaser": "Die Lottozahlen des Eurojackpots vom Freitag, 1. Januar 2027, finden Sie hier.",
       "url": "https://www.bild.de/news/inland/eurojackpot-am-freitag-die-gewinnzahlen-vom-1-1-2027-6b349df95a25007e0a370ca9",
-      "image_url": "https://images.bild.de/6b349df95a25007e0a370ca9/d250d0e943d6183a14c749e0c4e9cc40-square,93545285?w=656",
+      "image_url": "https://images.bild.de/6b349df95a25007e0a370ca9/d250d0e943d6183a14c749e0c4e9cc40-landscape,93545285?w=320",
       "image_title": "Eurojackpot am Freitag: Die Gewinnzahlen vom 1.1.2027"
     },
     {
@@ -210,13 +217,6 @@
       "url": "https://www.bild.de/news/inland/15-deutsche-verraten-was-aus-unseren-guten-vorsaetzen-fuer-2026-wurde-6b300315a11b8fcd31849d59",
       "image_url": "https://images.bild.de/6b300315a11b8fcd31849d59/61bfb3634b1bb8d7f582a74c0d83beaa,f514b8ce?w=320",
       "image_title": "15 Deutsche verraten: Was aus unseren guten Vorsätzen für 2026 wurde"
-    },
-    {
-      "title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an",
-      "teaser": "Ein international tätiges Logistik-Unternehmen steckt in finanziellen Schwierigkeiten.",
-      "url": "https://www.bild.de/regional/bremen/230-mitarbeiter-betroffen-logistikfirma-meldet-insolvenz-an-6b362db9a11b8fcd318501f7",
-      "image_url": "https://images.bild.de/6b362db9a11b8fcd318501f7/2d9c2ad54d478e6e4ef670cc610a8627,174bb3f7?w=320",
-      "image_title": "230 Mitarbeiter betroffen: Logistikfirma meldet Insolvenz an"
     },
     {
       "title": "Erste Autos stecken fest: Tief Lotta bringt den Neujahrs-Schnee",

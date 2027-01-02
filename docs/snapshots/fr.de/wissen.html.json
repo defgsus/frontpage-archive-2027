@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:37+00:00",
+  "timestamp": "2027-01-02T09:52:18+00:00",
   "url": "https://www.fr.de/wissen/",
   "response": {
     "status": 200
@@ -92,27 +92,48 @@
   ],
   "articles": [
     {
+      "title": "Lebensmittel aus Plastikmüll: Bakterien liefern Vitamine und sogar Milchproteine",
+      "url": "https://www.fr.de/wissen/lebensmittel-aus-plastikmuell-bakterien-liefern-vitamine-und-sogar-milchproteine-zr-94657884.html",
+      "image_url": "https://www.fr.de/asset/berg-an-plastikflaschen-r9gua41jutw93jgdnqv9m67.webp",
+      "image_title": "Berg an Plastikflaschen"
+    },
+    {
+      "title": "Beim Streichen der Wohnung können Ewigkeitschemikalien aus der Wandfarbe in die Raumluft gelangen",
+      "url": "https://www.fr.de/wissen/beim-streichen-der-wohnung-koennen-ewigkeitschemikalien-aus-der-wandfarbe-in-die-raumluft-gelangen-zr-94659162.html",
+      "image_url": "https://www.fr.de/asset/junge-frau-streicht-ihr-zimmer-gruen-683k903qi8166rzu7e2dkl5.webp",
+      "image_title": "Junge Frau streicht ihr Zimmer grün"
+    },
+    {
+      "title": "Selbstfahrende Labore: Braucht die Forschung noch Menschen?",
+      "url": "https://www.fr.de/wissen/selbstfahrende-labore-braucht-die-forschung-noch-menschen-zr-94661657.html",
+      "image_url": "https://www.fr.de/asset/ein-humanoider-roboter-nahm-an-einem-wettbewerb-teil-bei-dem-es-um-den-transport-und-die-platzierung-von-chemischen-biologischen-proben-in-einem-4y5scihqig29hdi839ma91s.webp",
+      "image_title": "Ein humanoider Roboter nahm an einem Wettbewerb teil, bei dem es um den Transport und die Platzierung von chemischen (biologischen) Proben in einem chemischen (biologischen) Labor ging."
+    },
+    {
       "title": "Im Mutterleib ist es nicht völlig dunkel – Sonnenlicht kann ihn so hell machen wie eine Mondnacht",
       "url": "https://www.fr.de/wissen/im-mutterleib-ist-es-nicht-voellig-dunkel-sonnenlicht-kann-ihn-so-hell-machen-wie-eine-mondnacht-zr-94659310.html",
-      "image_url": "https://www.fr.de/asset/schwangerer-bauch-im-sonnenlicht-r9gua41j56593jgdnqv9m67.webp",
+      "image_url": "https://www.fr.de/asset/schwangerer-bauch-im-sonnenlicht-qhx9024uf5f0an9jxsmx8jo.webp",
       "image_title": "Schwangerer Bauch im Sonnenlicht"
     },
     {
       "title": "Einsame Menschen erleben die Welt womöglich anders – beim Filmschauen finden Forscher Hinweise",
+      "teaser": "Einsamkeit und Gehirn hängen zusammen. Bei drei von sechs Filmen wechselten die Hirnmuster einsamerer Menschen seltener im Gleichklang.",
       "url": "https://www.fr.de/wissen/einsame-menschen-erleben-die-welt-womoeglich-anders-beim-filmschauen-finden-forscher-hinweise-zr-94660363.html",
-      "image_url": "https://www.fr.de/asset/junnge-frau-sitzt-am-fenster-2tll38d7hvyw8vs64h7hqjk.webp",
+      "image_url": "https://www.fr.de/asset/junnge-frau-sitzt-am-fenster-vz2kxp1aql90mgi4qx4s92g.webp",
       "image_title": "Junnge Frau sitzt am Fenster"
     },
     {
       "title": "Ein 71-Jähriger zeigt Schlaganfall-Symptome – die Ursache ist eine Infektion aus dem Zahnbereich",
+      "teaser": "Eine robotergestützte Operation hilft dem Patienten. Freiburger Mediziner warnen vor unbemerkten Zahnentzündungen.",
       "url": "https://www.fr.de/wissen/ein-71-jaehriger-zeigt-schlaganfall-symptome-die-ursache-ist-eine-infektion-aus-dem-zahnbereich-zr-94660494.html",
-      "image_url": "https://www.fr.de/asset/aelterer-mann-beim-zahnarzt-fxd1pj5zh5epnpwam2bzrfs.webp",
+      "image_url": "https://www.fr.de/asset/aelterer-mann-beim-zahnarzt-tqf7nf36q3toljcuo2rogcu.webp",
       "image_title": "Älterer Mann beim Zahnarzt"
     },
     {
       "title": "Ein Darmbakterium bremst die Fettaufnahme – und schützt Mäuse selbst bei fettreicher Ernährung vor Übergewicht",
+      "teaser": "Ein einzelnes Darmbakterium verändert bei Mäusen die Fettverarbeitung im Dünndarm und erhält dessen schützende Schleimschicht.",
       "url": "https://www.fr.de/wissen/ein-darmbakterium-bremst-die-fettaufnahme-schuetzt-maeuse-fettreicher-ernaehrung-vor-uebergewicht-zr-94659304.html",
-      "image_url": "https://www.fr.de/asset/hand-nimmt-ein-stueck-pizza-tqf7nf36ehcoljcuxprsjcu.webp",
+      "image_url": "https://www.fr.de/asset/hand-nimmt-ein-stueck-pizza-zst0ydqr2yxwris8z9oeyg1.webp",
       "image_title": "Hand nimmt ein Stück Pizza"
     },
     {
@@ -179,29 +200,26 @@
       "image_title": "Windpark bei Sonnenuntergang"
     },
     {
+      "title": "Längeres Leben dank Semaglutid? Diese neue Mäusestudie sorgt für Aufsehen unter Forschern weltweit",
+      "url": "https://www.fr.de/wissen/glp-medikamente-und-altern-bremsen-ozempic-co-die-uhr-zr-94657818.html"
+    },
+    {
       "title": "Gefahren durch Feuerwerk an Silvester: Warum selbst Zuschauen böse enden kann",
-      "teaser": "An Silvester das Feuerwerk anschauen, darauf freuen sich viele. Doch auch Zuschauer sollten die Gefahren nicht unterschätzen, sonst riskieren sie schwere Verletzungen.",
       "url": "https://www.fr.de/wissen/gefahren-durch-feuerwerk-an-silvester-warum-selbst-zuschauen-boese-enden-kann-zr-94656123.html",
       "image_url": "https://www.fr.de/asset/blick-auf-das-silvesterfeuerwerk-ueber-salzburg-0bs7d2c0ohtjkbec1mgxebh.webp",
       "image_title": "Blick auf das Silvesterfeuerwerk über Salzburg"
     },
     {
       "title": "Tabletten statt Spritzen: Mikroben aus heißen Schwefelquellen könnten einen Traum der Medizin erfüllen",
-      "teaser": "Mikroben aus heißen Schwefelquellen liefern ungewöhnliche Fettmoleküle, die künftig bei manchen Medikamenten Spritzen überflüssig machen könnten.",
       "url": "https://www.fr.de/wissen/tabletten-statt-spritzen-mikroben-aus-heissen-schwefelquellen-koennten-einen-traum-der-medizin-erfuellen-zr-94656451.html",
       "image_url": "https://www.fr.de/asset/aus-der-getrockneten-biomasse-der-archaeen-gewinnen-fraunhofer-forscher-die-widerstandsfaehigen-fettmolekuele-fuer-neuartige-medikamente-tqf7nf36cz0oljcuo2rogcu.webp",
       "image_title": "Aus der getrockneten Biomasse der Archaeen gewinnen Fraunhofer-Forscher die widerstandsfähigen Fettmoleküle für neuartige Medikamente."
     },
     {
       "title": "Sonnenfinsternis, Planeten-Show und Sternschnuppen: Die großen Himmelsereignisse 2027",
-      "teaser": "Das Himmelsjahr 2027 verspricht spektakuläre kosmische Schauspiele – von einer seltenen Sonnenfinsternis bis zur strahlenden Morgenshow der Planeten.",
       "url": "https://www.fr.de/wissen/sonnenfinsternis-planeten-show-und-sternschnuppen-die-grossen-himmelsereignisse-2027-zr-94660127.html",
       "image_url": "https://www.fr.de/asset/den-blick-zu-den-sternen-gerichtet-das-jahr-2027-haelt-spektakulaere-himmelsereignisse-bereit-iaortokv3f1oczkx5rbdbcb.webp",
       "image_title": "Den Blick zu den Sternen gerichtet: Das Jahr 2027 hält spektakuläre Himmelsereignisse bereit."
-    },
-    {
-      "title": "Längeres Leben dank Semaglutid? Diese neue Mäusestudie sorgt für Aufsehen unter Forschern weltweit",
-      "url": "https://www.fr.de/wissen/glp-medikamente-und-altern-bremsen-ozempic-co-die-uhr-zr-94657818.html"
     },
     {
       "title": "Wie Tauben einander vor Gefahr warnen",
@@ -232,24 +250,6 @@
       "url": "https://www.fr.de/wissen/der-weltweite-hunger-nach-sand-und-kies-bedroht-die-tierwelt-forscher-zeigen-einen-moeglichen-ausweg-zr-94659298.html",
       "image_url": "https://www.fr.de/asset/offene-oberflaeche-sandgrube-ag1gvbenctvpjnui7tww8bt.webp",
       "image_title": "offene Oberfläche Sandgrube"
-    },
-    {
-      "title": "Täglich Walnüsse: Wie sie auf den Darm wirken",
-      "url": "https://www.fr.de/wissen/taeglich-walnuesse-wie-sie-auf-den-darm-wirken-zr-94659202.html",
-      "image_url": "https://www.fr.de/asset/walnuesse-schalen-lassen-sich-weiterverwenden-iaortokji9woczkx5rbdbcb.webp",
-      "image_title": "Knacken von Walnüssen. Die Schalen lassen sich weiterverwenden."
-    },
-    {
-      "title": "Wenn das Gehirn vorzeitig altert: Forscher entdecken einen natürlichen Schutzschalter",
-      "url": "https://www.fr.de/wissen/wenn-das-gehirn-vorzeitig-altert-forscher-entdecken-einen-natuerlichen-schutzschalter-zr-94659151.html",
-      "image_url": "https://www.fr.de/asset/aerztin-schaut-einen-hirn-scan-an-56ug6p6saujb5ez95p3rc71.webp",
-      "image_title": "Ärztin schaut einen Hirn-Scan an"
-    },
-    {
-      "title": "Jahre vor dem Herzinfarkt: Neue KI deckt verborgene Entzündungen im Routine-CT auf",
-      "url": "https://www.fr.de/wissen/jahre-vor-dem-herzinfarkt-neue-ki-deckt-verborgene-entzuendungen-im-routine-ct-auf-94658948.html",
-      "image_url": "https://www.fr.de/asset/medizintechniker-mit-einem-patienten-am-ct-scanner-lfchk75dn3o4futxcxgx8cu.webp",
-      "image_title": "Medizintechniker mit einem Patienten am CT-Scanner."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:57+00:00",
+  "timestamp": "2027-01-02T09:52:35+00:00",
   "url": "https://www.spiegel.de/thema/leben/",
   "response": {
     "status": 200
@@ -37,6 +37,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "Ausflüge Ist die Skihalle der bessere Skiurlaub?",
+      "teaser": "Ich bin auf langen und extrem steilen Pisten in den Alpen gefahren, ich liebe die Freiheit der Berge. Aber Winterurlaub ist irre teuer. Was ich in einer Halle voller Kunstschnee erlebte ‒ und ob der Ausflug auch was für Sie sein könnte. Von Florian Gathmann",
+      "url": "https://www.spiegel.de/reise/deutschland/skihalle-alpincenter-hamburg-wittenburg-mein-selbstversuch-als-outdoor-fahrer-a-a10bd450-af0a-4c95-b864-15a3baa59deb",
+      "image_title": "Ist die Skihalle der bessere Skiurlaub? - Lotte Weber / DER SPIEGEL",
+      "author": "Florian Gathmann"
+    },
+    {
+      "title": "Tipps von einer Insiderin So kommen Sie günstig an Hotelzimmer",
+      "teaser": "Hotels und Onlineplattformen kämpfen um Gäste, mit unterschiedlichen Preisen, Rabatten und Sonderangeboten. Wer die Mechanismen dahinter versteht, kann bei der Buchung sparen. Eine Expertin erklärt, wie das gelingt. Von Philipp Laage Schick",
+      "url": "https://www.spiegel.de/reise/hotels-so-kommen-sie-mit-insidertipps-guenstiger-an-zimmer-a-fc3288ea-1763-4123-b85c-567cd40591f2",
+      "author": "Philipp Laage Schick"
+    },
     {
       "title": "GENUSS Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten",
       "teaser": "Sie möchten im neuen Jahr kulinarisch die Welt erkunden und sich neue Rezepte erkochen? Dann haben wir die passende Lektüre für Sie: auf nach Taiwan, nach Südafrika und Brasilien!",
@@ -150,19 +163,6 @@
       "teaser": "Schlechte Gewohnheiten lassen sich nur schwer ändern. Psychologieprofessor Lars Schwabe erklärt, wie es trotzdem gelingt. Eine der meistgehörten Podcastfolgen aus unserem Archiv. Ein Podcast von Lenne Kaffka",
       "url": "https://www.spiegel.de/gesundheit/neue-routinen-entwickeln-wie-wir-gewohnheiten-wirklich-veraendern-koennen-a-3bbb0310-fd9e-4c19-8837-c0da94620678",
       "image_title": "Endlich weniger naschen, mehr lesen oder Sport machen - Lubitz + Dorner / plainpicture"
-    },
-    {
-      "title": "Eltern nach der Trennung Welches Betreuungsmodell passt zu Ihrer Familie?",
-      "teaser": "Wenn Eltern sich trennen, betrifft das die ganze Familie. Was Mütter und Väter wissen sollten – für kleine und größere Kinder. Ein Interview von Heike Klovert",
-      "url": "https://www.spiegel.de/familie/eltern-nach-der-trennung-welches-betreuungsmodell-passt-zu-ihrer-familie-a-ad3720c5-194a-4c77-b8da-29da1453fcc2",
-      "image_title": "Welches Betreuungsmodell passt zu Ihrer Familie? - Pietrek; Sibylle / plainpicture"
-    },
-    {
-      "title": "Ozempic und Co. Wenn alle schlank sein können, was bedeutet Schlankheit dann noch?",
-      "teaser": "Warum wir eine völlig neue Debatte über die Abnehmspritze brauchen. Von Susanne Weingarten",
-      "url": "https://www.spiegel.de/gesundheit/ernaehrung/ozempic-veraendert-ernaehrungsgewohnheiten-mit-wirtschaftlichen-und-sozialen-folgen-a-4e62d0af-1c4b-421a-841b-f933b913897f",
-      "image_title": "Wenn alle schlank sein können, was bedeutet Schlankheit dann noch? - Teresa Suarez / EPA",
-      "author": "Susanne Weingarten"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:36+00:00",
+  "timestamp": "2027-01-02T09:52:17+00:00",
   "url": "https://www.heise.de/newsticker/it/",
   "response": {
     "status": 200
@@ -20,27 +20,26 @@
   ],
   "articles": [
     {
+      "title": "iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+      "teaser": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.",
+      "url": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html",
+      "image_title": "iX-Workshop: Cyberabwehr mit Microsoft Defender XDR"
+    },
+    {
+      "title": "KI-Personal-Trainer: Wie Claude per MCP Fitness-Apps steuert",
+      "teaser": "Über MCP-Konnektoren liest Claude Trainingsdaten direkt aus Apps wie Hevy, Strava oder Garmin Connect und schreibt teils sogar neue Einheiten zurück.",
+      "url": "https://www.heise.de/ratgeber/KI-Personal-Trainer-Wie-Claude-per-MCP-Fitness-Apps-steuert-11532509.html"
+    },
+    {
+      "title": "c’t uplinkEin Jahr Digital Independence Day – live vom 40C3",
+      "teaser": "Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste. Sie berichten uns von davon.",
+      "url": "https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html",
+      "image_title": "Adieu, Big Tech! Keywan vor 40C3 Look"
+    },
+    {
       "title": "Cyberangriff auf französische Ausweisbehörde",
       "teaser": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
       "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
-    },
-    {
-      "title": "Angriff auf Probe: Wann eine Cyber Range mehr beweist als ein Tabletop",
-      "teaser": "Cyber Ranges, abgeschottete IT-Simulationsumgebungen, versprechen realistische Angriffe ohne Risiko für die Produktion zu simulieren.",
-      "url": "https://www.heise.de/hintergrund/Angriff-auf-Probe-Wann-eine-Cyber-Range-mehr-beweist-als-ein-Tabletop-11551230.html",
-      "image_title": ","
-    },
-    {
-      "title": "ClaudeAnthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
-      "teaser": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Anthropic nennt keine Zahl.",
-      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
-      "image_title": "Anthropic Claude Logo auf Handy"
-    },
-    {
-      "title": "iX-Workshop: Grundlagen und Prinzipien eines modernen IT-Managements",
-      "teaser": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie.",
-      "url": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html",
-      "image_title": "Strategisches IT-Management entwickeln und umsetzen (iX-Workshop)"
     },
     {
       "title": "HintergrundWarum Coding-Agenten allein die Entwicklung nicht beschleunigen",
@@ -55,6 +54,18 @@
     {
       "title": "HintergrundLeitplanken zur Einführung und Nutzung von Datenprodukten",
       "url": "https://www.heise.de/hintergrund/Leitplanken-zur-Einfuehrung-und-Nutzung-von-Datenprodukten-11563028.html"
+    },
+    {
+      "title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+      "teaser": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+      "image_title": "Anthropic Claude Logo auf Handy"
+    },
+    {
+      "title": "iX-Workshop: Grundlagen und Prinzipien eines modernen IT-Managements",
+      "teaser": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie.",
+      "url": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html",
+      "image_title": "Strategisches IT-Management entwickeln und umsetzen (iX-Workshop)"
     },
     {
       "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
@@ -131,18 +142,6 @@
       "teaser": "Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.",
       "url": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html",
       "image_title": "Große Dekorationen an Traversen auf dem Congress: Der Schriftzug \"40C3\" ist auf stilisierten Platinen angebracht."
-    },
-    {
-      "title": "iX-Workshop: Spurensicherung nach M365-Angriff ‒ Protokolle gezielt auswerten",
-      "teaser": "Lernen Sie, wie Sie mit Angriffen auf Ihre Microsoft-365-Umgebung richtig umgehen, digitale Spuren gezielt sichern und sich vor Angriffen schützen.",
-      "url": "https://www.heise.de/news/iX-Workshop-Spurensicherung-nach-M365-Angriff-Protokolle-gezielt-auswerten-11550495.html",
-      "image_title": "iX-Workshop M365 Forensik und Incident Response: Angriffe erkennen, eindämmen und forensisch untersuchen"
-    },
-    {
-      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
-      "teaser": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
-      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
-      "image_title": "Das Symbol der Google-Gemini-App auf einem Smartphone."
     },
     {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",

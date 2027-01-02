@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:48+00:00",
+  "timestamp": "2027-01-02T09:52:38+00:00",
   "url": "https://www.faz.net/aktuell/wissen/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Psychologie: Bin ich wichtig für dich?",
+      "teaser": "Menschen profitieren ein Leben lang davon, wenn sie als Kind spüren, dass sie etwas zählen. Psychologen erklären dies mit dem Konzept vom Mattering. Demnach ist nicht nur Lob gemeint.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/warum-kinder-spueren-muessen-dass-sie-uns-wichtig-sind-mattering-ist-nicht-nur-lob-accg-201763761.html"
+    },
+    {
       "title": "Mathe-Apokalypse 2026: Wie KI die Mathematik zu einer anderen Wissenschaft machte",
       "teaser": "Das Jahr 2026 hat in der Mathematik keinen Stein auf dem anderen gelassen. Die altehrwürdige Wissenschaft muss sich nun völlig neu erfinden.",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/wie-ki-die-mathematik-fuer-immer-veraendert-hat-accg-201809400.html"
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/wie-ki-die-mathematik-fuer-immer-veraendert-hat-accg-201809400.html",
+      "image_url": "https://media0.faz.net/image/w1200/0d55278fe750/w3000h1687x0y154/202501/43601.0.793588917/eine-mathematische-formel.webp",
+      "image_title": "Eine mathematische Formel steht im Institut für Mathematik an der Universität Zürich an der Tafel."
     },
     {
       "title": "Neujahrsvorsätze: Nehmen Sie sich was vor!",
@@ -60,7 +67,7 @@
       "title": "Jugendliche: PISA-Schock und psychische Probleme",
       "teaser": "Werden Schüler schlauer, wenn sie mithilfe eines persönlichen KI-Tutors am Computer lernen? Erste Ergebnisse liegen nun vor.",
       "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/pisa-studie-im-ki-zeitalter-schueler-ohne-chatbots-lernen-besser-accg-201805004.html",
-      "image_url": "https://media0.faz.net/image/w1200/3e4b7420c4ae/w6000h3375x0y313/202509/43601.0.1598099897/tablets-gehoeren-zum.webp",
+      "image_url": "https://media0.faz.net/image/w1100/3e4b7420c4ae/w6000h3375x0y313/202509/43601.0.1598099897/tablets-gehoeren-zum.webp",
       "image_title": "Tablets gehören zum Lernalltag von Schülerinnen und Schülern dazu - und auf vielen ist auch eine KI installiert."
     },
     {
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/schwindel-ursachen-warnsignale-und-wann-er-gut-behandelbar-ist-accg-201815110.html",
       "image_url": "https://media0.faz.net/image/w1100/0330b8848bc6/w4000h2250x0y209/e46a317e-1b3c-4f27-afec-2bca4933834d-AV_Kreisel_231221.jpg/ploetzlich-dreht-sich-alles.webp",
       "image_title": "Plötzlich dreht sich alles? Jeder Dritte erlebt einmal eine Schwindelepisode."
-    },
-    {
-      "title": "FAZ+Anfänge des Zündelns: Seit wir am Feuer sitzen",
-      "teaser": "Kaum eine Erfindung war folgenreicher als das gezielte Entfachen von Flammen. Neuen Funden zufolge waren Angehörige unserer Gattung schon früh dazu imstande.",
-      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zaehmung-des-feuers-welche-menschen-das-zuendeln-erfanden-accg-110810844.html",
-      "image_url": "https://media0.faz.net/image/w1100/5a6e3edaa887/w3600h2025x0y338/201805/431.0.19938120/feuer-verbindet.webp",
-      "image_title": "Feuer verbindet."
     },
     {
       "title": "Zwischen den Jahren: An den Geburtstagen der Götter bleibt man besser faul",
@@ -155,18 +155,18 @@
       "image_title": "Ulf von Rauchhaupt"
     },
     {
+      "title": "FAZ+Anfänge des Zündelns: Seit wir am Feuer sitzen",
+      "teaser": "Kaum eine Erfindung war folgenreicher als das gezielte Entfachen von Flammen. Neuen Funden zufolge waren Angehörige unserer Gattung schon früh dazu imstande.",
+      "url": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/zaehmung-des-feuers-welche-menschen-das-zuendeln-erfanden-accg-110810844.html",
+      "image_url": "https://media0.faz.net/image/w880/5a6e3edaa887/w3600h2025x0y338/201805/431.0.19938120/feuer-verbindet.webp",
+      "image_title": "Feuer verbindet."
+    },
+    {
       "title": "FAZ+Theologie und Gesellschaft: Der Tod des Kulturprotestantismus",
       "teaser": "Durch Anpassung der kirchlichen Botschaft an die bürgerliche Leitkultur wollten protestantische Theologen die Eliten und das Volk missionieren. Das Projekt war akademisch erfolgreich und ist praktisch gescheitert.",
       "url": "https://www.faz.net/aktuell/wissen/geist-soziales/der-kulturprotestantismus-ist-tot-accg-201710531.html",
       "image_url": "https://media0.faz.net/image/w880/4998ce3343c9/w5698h3205x0y146/202612/7074577c-695d-433d-ae9c-6b5f9072c6c8/den-historischen-hintergrund.webp",
       "image_title": "Den historischen Hintergrund darf man nach Belieben ergänzen: Die Krippe im Berliner Dom legt den Kulturprotestantismus als Universalismus aus."
-    },
-    {
-      "title": "Cyberangriffe: Ist nichts mehr sicher?",
-      "teaser": "Die Zeiten, in denen es online noch sicher war, sind vorbei. Das zeigten diverse Vorfälle in diesem Jahr. Doch es gibt auch eine gute Seite der neuen KI-Welt.",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-cyberangriffe-wie-openai-agenten-die-digitale-sicherheit-erschuettern-accg-201806897.html",
-      "image_url": "https://media0.faz.net/image/w880/4f90cc481572/w4300h2419x0y313/202609/43601.0.2590090696/openai-chef-sam-altman-nimmt.webp",
-      "image_title": "OpenAI-Chef Sam Altman nimmt an einer UN-Sicherheitssitzung nach dem Huggingface-Vorfall teil."
     },
     {
       "title": "Hirnforschung: „Ich bin für eine Altersbeschränkung von KI“",
@@ -197,11 +197,11 @@
       "image_title": "Mit einem Augenscan lässt sich eine altersbedingte Makuladegeneration (AMD) gut diagnostizieren."
     },
     {
-      "title": "Psychologie: Bin ich wichtig für dich?",
-      "teaser": "Menschen profitieren ein Leben lang davon, wenn sie als Kind spüren, dass sie etwas zählen. Psychologen erklären dies mit dem Konzept vom Mattering. Demnach ist nicht nur Lob gemeint.",
-      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/mattering-warum-kinder-spueren-muessen-dass-sie-zaehlen-accg-201763761.html",
-      "image_url": "https://media0.faz.net/image/w1100/298191416a65/w6401h3601x0y333/202603/43601.0.1900802151/es-gehoert-nicht-viel-dazu.webp",
-      "image_title": "Es gehört nicht viel dazu, Kindern das Gefühl zu geben, wichtig zu sein."
+      "title": "FAZ+Psychologie: Drei Zutaten für das Heimatgefühl",
+      "teaser": "Ein Umzug dauert nur wenige Tage. Doch bis wir in den neuen vier Wänden heimisch sind, vergehen oft Jahre. Experten erforschen, worauf es ankommt.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/umzug-und-heimatgefuehl-wie-man-es-schafft-sich-ueberall-schnell-wieder-zu-hause-zu-fuehlen-201775431.html",
+      "image_url": "https://media0.faz.net/image/w1100/08136ba7bb78/w3000h1687x0y2/202612/5129713b-398c-43e2-82fe-aee99fc613ae/es-mache-fuer-das-zuhause.webp",
+      "image_title": "Es mache für das Zuhause-Gefühl einen großen Unterschied, ob man in eine möblierte Wohnung einzieht oder diese selber einrichten kann, erklärt eine Expertin."
     },
     {
       "title": "Symptome, Prognose, Therapie: Was man über Lungenkrebs wissen muss",
@@ -309,23 +309,23 @@
       "image_title": "Phantasie oder Beobachtung? Forscher fordern, van Goghs „Sternennacht“ neu zu bewerten."
     },
     {
+      "title": "Cyberangriffe: Ist nichts mehr sicher?",
+      "teaser": "Die Zeiten, in denen es online noch sicher war, sind vorbei. Das zeigten diverse Vorfälle in diesem Jahr. Doch es gibt auch eine gute Seite der neuen KI-Welt.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-cyberangriffe-wie-openai-agenten-die-digitale-sicherheit-erschuettern-accg-201806897.html",
+      "image_url": "https://media0.faz.net/image/w920/5d063cad2565/w4300h1842x0y64/202609/43601.0.2590090696/openai-chef-sam-altman-nimmt.webp",
+      "image_title": "OpenAI-Chef Sam Altman nimmt an einer UN-Sicherheitssitzung nach dem Huggingface-Vorfall teil."
+    },
+    {
       "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
       "teaser": "Öffnen",
       "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-als-beziehungsratgeber-chatbots-sind-bei-streits-nicht-unparteiisch-201785428.html",
-      "image_url": "https://media0.faz.net/image/w920/23297cf9242f/w3403h1458x0y81/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
+      "image_url": "https://media0.faz.net/image/w1100/0e9c743205fb/w2884h1622x260y0/202612/35eac696-1d55-404e-9d0a-6f28ab8cef1e/8ondedmlgjri.webp"
     },
     {
       "title": "Silvesterrätsel 2026: Leiden Sie an Computernostalgie?",
       "teaser": "Öffnen",
       "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/klick-silvesterraetsel-2026-201738410.html",
       "image_url": "https://media0.faz.net/image/w1100/5053dd702d11/w6532h3674x0y57/202612/12944549-a647-418c-afa0-470509f4f0b1/knum6djkqltj.webp"
-    },
-    {
-      "title": "Mathematik und KI: KI-Modell von OpenAI beweist unter anderem die Schanuel- und die ABC-Vermutung",
-      "teaser": "KI-Firmen überbieten sich im Lösen wichtiger mathematischer Probleme. Nun trifft es unter anderem eine prominente Vermutung aus der Zahlentheorie, um die seit Jahren ein mathematisches Drama tobt.",
-      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-und-mathematik-wie-openai-mit-anthropic-gleichzieht-accg-201774521.html",
-      "image_url": "https://media0.faz.net/image/w1100/0dd18ce65f20/w4368h2457x182y0/202612/110ad7cb-1af8-4ada-bcf1-2e534bb62022/kein-kinderkram-die-sogenannte.webp",
-      "image_title": "Kein Kinderkram: Die sogenannte ABC-Vermutung spaltet seit 14 Jahren die Mathematiker."
     },
     {
       "title": "Griechenland: Gewaltiges Mosaik aus Zeiten Alexanders des Großen freigelegt",

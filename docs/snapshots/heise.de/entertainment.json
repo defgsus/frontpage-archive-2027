@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:41+00:00",
+  "timestamp": "2027-01-02T09:52:23+00:00",
   "url": "https://www.heise.de/newsticker/entertainment/",
   "response": {
     "status": 200
@@ -20,9 +20,15 @@
   ],
   "articles": [
     {
-      "title": "VideoreportageDIY-Wärmepumpe: Wie man als Hobby-Handwerker 10.000 Euro spart",
-      "teaser": "Wie ein Hausbesitzer seine Wärmepumpe selbst einbaute, 10.000 Euro sparte und welche Hürden er dabei meistern musste – ein Videobeitrag.",
-      "url": "https://www.heise.de/hintergrund/DIY-Waermepumpe-Wie-man-als-Hobby-Handwerker-10-000-Euro-spart-11199114.html"
+      "title": "So entsteht eine Ultra-Nixie-Uhr",
+      "teaser": "Symbiose aus Alt und Neu: Aus 50 IN-12-Nixie-Röhren entsteht eine Uhr mit ESP32-S3, WLAN und Weboberfläche. Vom Schaltplan zur fertigen Nixie-Uhr.",
+      "url": "https://www.heise.de/ratgeber/So-entsteht-eine-Ultra-Nixie-Uhr-11536660.html",
+      "image_title": ","
+    },
+    {
+      "title": "Speed Racer im 4K-HeimkinotestWie eine neue KI den Farbenrausch aufbrezelte",
+      "teaser": "Wie gut sieht das bunte Manga-Spektatel der Matrix-Macher nach der Restauration mit SamurAI und extremen Fabraumerweiterung aus?",
+      "url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html"
     },
     {
       "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
@@ -37,10 +43,13 @@
       "image_title": "Auf einem blauen Hintergrund liegen vier Holzwürfel mit den Ziffern 2, 0, 2 und 7, darüber der Text LOADING..."
     },
     {
-      "title": "Tipp: Kabelgebundene EarPods nutzen",
-      "teaser": "Es müssen nicht immer teure AirPods sein. Mit den EarPods bietet Apple kostengünstige Ohrhörer mit Strippe an. Diese Modelle gibt es.",
-      "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
-      "image_title": "EarPods von Apple"
+      "title": "RatgeberSo entsteht eine Ultra-Nixie-Uhr",
+      "url": "https://www.heise.de/ratgeber/So-entsteht-eine-Ultra-Nixie-Uhr-11536660.html",
+      "image_title": ","
+    },
+    {
+      "title": "TestsSpeed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+      "url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html"
     },
     {
       "title": "TestsTatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
@@ -48,19 +57,15 @@
       "image_title": "Mein Onkel"
     },
     {
-      "title": "TestsEin Gehäuse, drei Objektive: So gut ist Canons Vollformat-Set für Aufsteiger",
-      "url": "https://www.heise.de/tests/Ein-Gehaeuse-drei-Objektive-So-gut-ist-Canons-Vollformat-Set-fuer-Aufsteiger-11564204.html",
-      "image_title": "Auf einer Kommode steht eine kleine Kameratasche, davor eine Kamera mit Objektiv und zwei weitere Optiken daneben."
-    },
-    {
-      "title": "RatgeberSchall und Rauch: Mit welchen Geräten man besondere Filmeffekte erzielt",
-      "url": "https://www.heise.de/ratgeber/Schall-und-Rauch-Mit-welchen-Geraeten-man-besondere-Filmeffekte-erzielt-11536336.html",
-      "image_title": "Din.grondu"
-    },
-    {
       "title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
       "teaser": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen.",
       "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "Tipp: Kabelgebundene EarPods nutzen",
+      "teaser": "Es müssen nicht immer teure AirPods sein. Mit den EarPods bietet Apple kostengünstige Ohrhörer mit Strippe an. Diese Modelle gibt es.",
+      "url": "https://www.heise.de/ratgeber/Tipp-Kabelgebundene-EarPods-nutzen-11571971.html",
+      "image_title": "EarPods von Apple"
     },
     {
       "title": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5",
@@ -138,11 +143,6 @@
       "teaser": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden.",
       "url": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html",
       "image_title": "Abstrakte Digitalgrafik mit einem Weihnachtsbaum und leuchtenden Kugeln auf dunklem Grund."
-    },
-    {
-      "title": "USB-Handwärmer Gaiatop HW-16 im Test: Hunden und Avocados wärmen die Hände",
-      "teaser": "Die Akku-Handwärmer von Gaiatop sehen aus wie fröhliche Hunde. Hinter dem verspielten Design steckt ausgewachsene Technik. Wir haben sie getestet.",
-      "url": "https://www.heise.de/bestenlisten/testbericht/usb-handwaermer-gaiatop-hw-16-im-test-hunden-und-avocados-waermen-die-haende/52ts8ng?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
     },
     {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",

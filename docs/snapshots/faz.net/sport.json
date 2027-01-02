@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:44+00:00",
+  "timestamp": "2027-01-02T09:52:32+00:00",
   "url": "https://www.faz.net/aktuell/sport/",
   "response": {
     "status": 200
@@ -38,51 +38,51 @@
   ],
   "articles": [
     {
+      "title": "Spaniens Weltmeister: Kein Schuss, ein Tor, Dani Olmo",
+      "teaser": "Er braucht den Ball nicht zu berühren, um einen Treffer zu erzielen: Das schönste Tor des Fußballjahres 2026 ist nicht genug gewürdigt worden – passt damit aber zu seinem Schöpfer.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/kein-schuss-ein-tor-dani-olmo-vom-fc-barcelona-und-das-tor-des-jahres-201814074.html"
+    },
+    {
+      "title": "FAZ+Stefan Schlett: Ein Leben voller Grenzgänge",
+      "teaser": "Der Extremsport-Pionier Stefan Schlett hat in mehr als 100 verschiedenen Ländern 725 Marathon- oder Ultrarennen bestritten. Hinter ihm liegen wahnwitzige Wettkämpfe mit unglaublichen Strapazen.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/extremsportler-stefan-schlett-absolviert-725-marathon-und-ultrarennen-accg-201810669.html",
+      "image_url": "https://media0.faz.net/image/w1200/e22b3f61f82d/w699h393x12y143/202612/bb1bba16-8cf7-4775-9c0e-72edfd1896af/die-welt-wurde-zu-meinem.webp",
+      "image_title": "„Die Welt wurde zu meinem Spielball“ – Stefan Schlett in Bolivien"
+    },
+    {
+      "title": "Dahlmeier im ZDF: Warnungen vor dem Aufstieg ausgeblendet",
+      "teaser": "Eineinhalb Jahre nach dem Tod von Laura Dahlmeier am Laila Peak zeigt das ZDF ein Porträt der Olympiasiegerin. Die Botschaft von Familie und Freunden kann eine Schwäche des Films nicht kaschieren.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/laura-dahlmeier-zdf-doku-blendet-warnungen-vor-aufstieg-aus-201819301.html",
+      "image_url": "https://media0.faz.net/image/w1200/8f41e05ba6b3/w5802h3264x0y422/202612/19e7d8bb-f8d6-462d-aead-12b18e582074/auf-den-spuren-der-tochter.webp",
+      "image_title": "Auf den Spuren der Tochter: Mutter Susi Dahlmeier, hier im „Laura Dahlmeier Park“ von Garmisch-Partenkirchen, reist nach Pakistan zu dem Berg, an dem Laura ihr Leben verlor."
+    },
+    {
+      "title": "WM in London: Darts-Halbfinale der Lukes: Littler gegen Humphries",
+      "teaser": "Luke Littler nimmt Kurs auf seinen dritten WM-Titel. Doch nun wartet der einzige Gegner, der ihn im Londoner Darts-Palast bislang besiegen konnte.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/darts-halbfinale-der-lukes-littler-gegen-humphries-accg-201820581.html",
+      "image_url": "https://media0.faz.net/image/w1200/70b1eb053ddc/w3892h2189x0y115/202701/473278c3-e2d9-40f5-8f33-ae5ada92aa36/titelverteidiger-luke-littler.webp",
+      "image_title": "Titelverteidiger Luke Littler hat die bislang größte Hürde bei der Darts-WM gemeistert."
+    },
+    {
       "title": "Nach Trainingsunfall: Brasilianischer Fußball-Profi gestorben",
       "teaser": "Bei einem Zusammenprall im Training verletzte sich Arthur Sales schwer. Jetzt, rund zwei Wochen später, ist der Spieler der Mamelodi Sundows aus Südafrika verstorben.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/arthur-sales-mit-24-jahren-gestorben-fussballprofi-erliegt-verletzungen-accg-201820197.html"
+      "url": "https://www.faz.net/aktuell/sport/fussball/arthur-sales-mit-24-jahren-gestorben-fussballprofi-erliegt-verletzungen-accg-201820197.html",
+      "image_url": "https://media0.faz.net/image/w1100/c48221d21855/w3558h2001x0y0/202612/84b43663-1f6a-45fe-9bf4-f14ad2fbac5a/arthur-sales-rechts-im.webp",
+      "image_title": "Arthur Sales (rechts) im Zweikampf mit Willian Pacho von Paris Saint German beim Intercontinental Cup in Qatar im Dezember 2026"
     },
     {
       "title": "Vierschanzentournee: „Ein großer Step nach vorn“",
       "teaser": "Viel Wind und lange Wartezeiten wirbeln das Neujahrsspringen der Vierschanzentournee durcheinander. Andreas Wellinger sorgt nach dem schwachen Auftakt seines Teams für einen Lichtblick.",
       "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-viel-wind-und-ein-lichtblick-beim-neujahrsspringen-accg-201820080.html",
-      "image_url": "https://media0.faz.net/image/w1200/d6012ee818e6/w5742h3230x0y0/202701/3c5017fc-0df5-4274-a495-5433f074780e/andreas-wellinger-gelingt-ein.webp",
+      "image_url": "https://media0.faz.net/image/w1100/d6012ee818e6/w5742h3230x0y0/202701/3c5017fc-0df5-4274-a495-5433f074780e/andreas-wellinger-gelingt-ein.webp",
       "image_title": "Andreas Wellinger gelingt ein guter Sprung – der sich als besonders wichtig entpuppt."
     },
     {
       "title": "Vierschanzentournee: Sie hat den (Hand-)Dreh raus",
       "teaser": "Als große Außenseiterin springt Anna-Fay Scharfenberg bei der zweiten Station der Vierschanzentournee aufs Podium. Entscheidend dafür ist eine simple Frage an ihren Trainer.",
       "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-springt-bei-vierschanzentournee-aufs-podium-accg-201819453.html",
-      "image_url": "https://media0.faz.net/image/w1200/52fde1c303aa/w2969h1670x198y213/202701/6cf00efd-ea5b-4293-bad6-daabd8f1d682/darf-ich-die-haende-im-flug.webp",
+      "image_url": "https://media0.faz.net/image/w1100/52fde1c303aa/w2969h1670x198y213/202701/6cf00efd-ea5b-4293-bad6-daabd8f1d682/darf-ich-die-haende-im-flug.webp",
       "image_title": "„Darf ich die Hände im Flug drehen?“: Seitdem Anna-Fay Scharfenberg ihrem Trainer diese Frage gestellt hat, läuft es für sie bei der Vierschanzentournee."
-    },
-    {
-      "title": "Transferticker: „Sehr seltsam. Ich weiß nicht, wo er ist“: Rätselraten in Hull",
-      "teaser": "Englischer Klub vermisst ausgeliehenen Spieler +++ Neuzugang in Darmstadt +++ Hoeneß würde gerne mit Kompany verlängern +++ Talent JJ Gabriel wechselt zu Real Madrid +++ alle Infos im Transferticker.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-hull-city-vermisst-robinio-vaz-faz-18134600.html",
-      "image_url": "https://media0.faz.net/image/w1200/c37b21f44513/w3654h2055x262y222/202701/b1736740-f107-4e30-8a3f-2e0bc4c9ece3/wo-ist-robinio-vaz-jedenfalls.webp",
-      "image_title": "Wo ist Robinio Vaz? Jedenfalls nicht im englischen Hull."
-    },
-    {
-      "title": "Eintracht Frankfurt: Mehr Freiburg wagen",
-      "teaser": "Zum Jahresstart 2027 liegen die Frankfurter in der Bundesliga auf Platz acht: Warum es für die Eintracht nur ein Katzensprung sein könnte, in dieser Saison einen europäischen Wettbewerb zu erreichen.",
-      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-als-spitzenteam-mehr-sc-freiburg-wagen-accg-201808694.html",
-      "image_url": "https://media0.faz.net/image/w1100/c999837804c8/w1485h835x325y173/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
-      "image_title": "Stabilitätsfaktor: Trainer Adi Hütter gelingt es mehr und mehr, das Potential seines Teams zu wecken."
-    },
-    {
-      "title": "Unglück in Brasilien: Santos-Torwart gestorben: Ehefrau schildert Bootsunfall",
-      "teaser": "Ein Bootsausflug mit Freunden und Familie endet mit einem großen Unglück. Jetzt spricht die Ehefrau des gestorbenen Torwarts Diógenes Vinícius da Silva über den tödlichen Unfall und erhebt Vorwürfe.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/frau-von-fc-santos-torwart-schildert-bootsunglueck-in-brasilien-accg-201819258.html",
-      "image_url": "https://media0.faz.net/image/w1100/c9165009b99d/w1209h680x0y180/202612/17056810-3ef2-43d5-9c94-4649eb33b4f3/sicherheitskraefte-im-wasser.webp",
-      "image_title": "Sicherheitskräfte im Wasser direkt an der Küste (Das Bild wurde am 30. Dezember veröffentlicht.)"
-    },
-    {
-      "title": "FC Bayern München: Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
-      "teaser": "Wie geht es weiter mit Nationalspieler Jamal Musiala? Das schwierige Thema wird den FC Bayern auch 2027 begleiten. Ehrenpräsident Uli Hoeneß äußert sich nun noch einmal zum „Dilemma“ für den Verein.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-ueber-fall-jamal-musiala-beim-fc-bayern-muenchen-accg-201818836.html",
-      "image_url": "https://media0.faz.net/image/w1100/b0443f0d5745/w5802h3264x258y885/202701/f2b81743-731c-4c88-8a4e-26f7f8ec2c2f/wir-werden-jamal-mit-aller.webp",
-      "image_title": "„Wir werden Jamal mit aller Kraft unterstützen, aber wir müssen auch die Situation des Vereins betrachten“: Uli Hoeneß"
     },
     {
       "title": "Sport im Jahr 2026: Der Mensch, die KI und der Spiegeleffekt",
@@ -153,18 +153,18 @@
       "image_title": "Tammo Blomberg"
     },
     {
-      "title": "Von NBA bis Formel 1: Das ist neu im Sportjahr 2027 - nicht nur beim DFB",
-      "teaser": "Ein emotionaler Ausrüsterwechsel, erstmals eine WM der Fußballerinnen in Südamerika, eine Premiere bei den Leichtathletik-Weltmeisterschaften und vieles mehr. Das gibt es Neues im Sportjahr 2027.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-jahr-2027-das-ist-neu-im-fussball-in-der-formel-1-und-im-handball-accg-201815214.html",
-      "image_url": "https://media0.faz.net/image/w880/5ca85a7e99a7/w5258h2958x163y601/202612/ece6d956-2d3d-438f-b969-a19cba8d570b/im-neuen-jahr-muss-sich.webp",
-      "image_title": "Im neuen Jahr muss sich Jürgen Klopp eine neue Kappe suchen."
+      "title": "Transferticker: „Sehr seltsam. Ich weiß nicht, wo er ist“: Rätselraten in Hull",
+      "teaser": "Englischer Klub vermisst ausgeliehenen Spieler +++ Neuzugang in Darmstadt +++ Hoeneß würde gerne mit Kompany verlängern +++ Talent JJ Gabriel wechselt zu Real Madrid +++ alle Infos im Transferticker.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-hull-city-vermisst-robinio-vaz-faz-18134600.html",
+      "image_url": "https://media0.faz.net/image/w880/c37b21f44513/w3654h2055x262y222/202701/b1736740-f107-4e30-8a3f-2e0bc4c9ece3/wo-ist-robinio-vaz-jedenfalls.webp",
+      "image_title": "Wo ist Robinio Vaz? Jedenfalls nicht im englischen Hull."
     },
     {
-      "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
-      "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
-      "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
-      "image_url": "https://media0.faz.net/image/w880/7d3b9e122b4e/w3000h1687x0y287/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
-      "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
+      "title": "Eintracht Frankfurt: Mehr Freiburg wagen",
+      "teaser": "Zum Jahresstart 2027 liegen die Frankfurter in der Bundesliga auf Platz acht: Warum es für die Eintracht nur ein Katzensprung sein könnte, in dieser Saison einen europäischen Wettbewerb zu erreichen.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-als-spitzenteam-mehr-sc-freiburg-wagen-accg-201808694.html",
+      "image_url": "https://media0.faz.net/image/w880/c999837804c8/w1485h835x325y173/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
+      "image_title": "Stabilitätsfaktor: Trainer Adi Hütter gelingt es mehr und mehr, das Potential seines Teams zu wecken."
     },
     {
       "title": "FAZ+Boklöv im Interview: „Ich bin der wahrscheinlich teuerste Athlet der Geschichte“",
@@ -195,10 +195,24 @@
       "image_title": "In Frankfurt gab es ein Kreisligaspiel wie bei „Captain Tsubasa“."
     },
     {
+      "title": "Unglück in Brasilien: Santos-Torwart gestorben: Ehefrau schildert Bootsunfall",
+      "teaser": "Ein Bootsausflug mit Freunden und Familie endet mit einem großen Unglück. Jetzt spricht die Ehefrau des gestorbenen Torwarts Diógenes Vinícius da Silva über den tödlichen Unfall und erhebt Vorwürfe.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/frau-von-fc-santos-torwart-schildert-bootsunglueck-in-brasilien-accg-201819258.html",
+      "image_url": "https://media0.faz.net/image/w1200/c9165009b99d/w1209h680x0y180/202612/17056810-3ef2-43d5-9c94-4649eb33b4f3/sicherheitskraefte-im-wasser.webp",
+      "image_title": "Sicherheitskräfte im Wasser direkt an der Küste (Das Bild wurde am 30. Dezember veröffentlicht.)"
+    },
+    {
+      "title": "FC Bayern München: Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
+      "teaser": "Wie geht es weiter mit Nationalspieler Jamal Musiala? Das schwierige Thema wird den FC Bayern auch 2027 begleiten. Ehrenpräsident Uli Hoeneß äußert sich nun noch einmal zum „Dilemma“ für den Verein.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-ueber-fall-jamal-musiala-beim-fc-bayern-muenchen-accg-201818836.html",
+      "image_url": "https://media0.faz.net/image/w1100/b0443f0d5745/w5802h3264x258y885/202701/f2b81743-731c-4c88-8a4e-26f7f8ec2c2f/wir-werden-jamal-mit-aller.webp",
+      "image_title": "„Wir werden Jamal mit aller Kraft unterstützen, aber wir müssen auch die Situation des Vereins betrachten“: Uli Hoeneß"
+    },
+    {
       "title": "Eklat nach WM-Finale: Paredes schlägt zu und wird dennoch Fußballer des Jahres",
       "teaser": "Weltweite Berühmtheit erlangt der Argentinier Leandro Paredes, als er nach dem WM-Finale auf spanische Gegner einschlägt und dann lange gesperrt wird. Dennoch wird er in Südamerika nun ausgezeichnet.",
       "url": "https://www.faz.net/aktuell/sport/fussball/leandro-paredes-fussballer-des-jahres-nach-eklat-im-wm-finale-2026-accg-201817986.html",
-      "image_url": "https://media0.faz.net/image/w1200/5780e11ff83f/w2258h1270x1071y324/202607/43601.0.2352586249/nach-dem-wm-finale-schlaegt.webp",
+      "image_url": "https://media0.faz.net/image/w1100/5780e11ff83f/w2258h1270x1071y324/202607/43601.0.2352586249/nach-dem-wm-finale-schlaegt.webp",
       "image_title": "Nach dem WM-Finale schlägt der Argentinien Leandro Paredes (Nummer 5) Gavi aus Spanien."
     },
     {
@@ -209,24 +223,17 @@
       "image_title": "„Heute habe ich einen neuen Traum: wieder auf dem Platz zu stehen. Und dafür werde ich weiter alles geben“: Lars Bünning"
     },
     {
-      "title": "Buch über Showmaster: Hans Rosenthal und sein Leben mit dem Fußball",
-      "teaser": "Hans Rosenthal war einer der beliebtesten TV-Moderatoren. Weniger bekannt ist sein Engagement im Fußball, etwa als Präsident von Tennis Borussia Berlin. Ein Buch widmet sich nun dieser Leidenschaft.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/hans-rosenthal-und-der-fussball-buch-ueber-eine-deutsch-juedische-geschichte-accg-201677540.html",
-      "image_url": "https://media0.faz.net/image/w1100/57de779c7181/w2131h1199x131y505/202512/43601.0.1548290229/hans-rosenthal-im-jahr-1978-in.webp",
-      "image_title": "Hans Rosenthal im Jahr 1978 in der populären Sendung „Dalli Dalli“. Weniger bekannt war sein lebenslanges Engagement im Fußball."
-    },
-    {
-      "title": "2:1 gegen Fulham: Tabellenführer Arsenal bleibt in der Premier League souverän",
-      "teaser": "Der FC Arsenal dreht gegen Fulham einen frühen Rückstand. Der frühere deutsche Nationaltorhüter Bernd Leno zieht mit seinem 269. Einsatz in der Premier-League an Dietmar Hamann vorbei.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/tabellenfuehrer-arsenal-bleibt-in-der-premier-league-souveraen-201816922.html",
-      "image_url": "https://media0.faz.net/image/w1100/d1797c461f0a/w3607h2029x0y97/202612/2f0801f6-5c3d-48b2-b1b7-d89987cb87e9/kai-havertz-mit-der-vorlage.webp",
-      "image_title": "Kai Havertz mit der Vorlage zum Siegtreffer vorbei an Bernd Leno"
+      "title": "Von NBA bis Formel 1: Das ist neu im Sportjahr 2027 - nicht nur beim DFB",
+      "teaser": "Ein emotionaler Ausrüsterwechsel, erstmals eine WM der Fußballerinnen in Südamerika, eine Premiere bei den Leichtathletik-Weltmeisterschaften und vieles mehr. Das gibt es Neues im Sportjahr 2027.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-jahr-2027-das-ist-neu-im-fussball-in-der-formel-1-und-im-handball-accg-201815214.html",
+      "image_url": "https://media0.faz.net/image/w1200/5ca85a7e99a7/w5258h2958x163y601/202612/ece6d956-2d3d-438f-b969-a19cba8d570b/im-neuen-jahr-muss-sich.webp",
+      "image_title": "Im neuen Jahr muss sich Jürgen Klopp eine neue Kappe suchen."
     },
     {
       "title": "FAZ+Remco Evenepoel: „Ich bin ein geborener Gewinner und werde mich auch so verhalten“",
       "teaser": "Radstar Remco Evenepoel spricht im Interview über seine prägenden Anfänge im Fußball, sein schwieriges Verhältnis zu seinen Landsleuten und das Pech, sich mit Tadej Pogačar messen zu müssen.",
       "url": "https://www.faz.net/aktuell/sport/mehr-sport/radsport-star-remco-evenepoel-im-interview-ueber-sich-und-tadej-pogaar-accg-201796803.html",
-      "image_url": "https://media0.faz.net/image/w1200/8ec07f1fab19/w5416h3047x0y564/hotfolder/picture-alliance/81fb9f1d-ed12-409e-9c6e-361db1ae34d4-609467357.jpg/fuehlt-sich-in-belgien-nicht.webp",
+      "image_url": "https://media0.faz.net/image/w1100/8ec07f1fab19/w5416h3047x0y564/hotfolder/picture-alliance/81fb9f1d-ed12-409e-9c6e-361db1ae34d4-609467357.jpg/fuehlt-sich-in-belgien-nicht.webp",
       "image_title": "Fühlt sich in Belgien nicht genug wertgeschätzt: Remco Evenepoel"
     },
     {
@@ -242,13 +249,6 @@
       "url": "https://www.faz.net/aktuell/sport/mehr-sport/sydney-hobart-regatta-bci-origami-holt-tattersall-trophaee-im-segeln-accg-201817396.html",
       "image_url": "https://media0.faz.net/image/w1100/076517a4397d/w2854h1605x1622y2395/202612/8e4c5a3a-d731-4982-a21d-08859be8d2b6/die-bci-origami-sichert-sich.webp",
       "image_title": "Die „BCI Origami“ sichert sich den Gesamtsieg bei der 81. Ausgabe von Sydney–Hobart."
-    },
-    {
-      "title": "Six Kings Slam: „Leute, bitte beendet diese Debatte“: Djokovic stärkt Zverev",
-      "teaser": "Der Six Kings Slam ist nur ein Showturnier, allerdings mit einer erstklassigen Besetzung. Alexander Zverev kassiert gleich zwei Niederlagen gegen Topspieler – und das ist für ihn ein Problem.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-bei-six-kings-slam-debatte-um-tennis-nummer-eins-accg-201817256.html",
-      "image_url": "https://media0.faz.net/image/w1100/9afe1278d0ca/w4144h2331x0y263/202612/1a3b5bc5-0041-41db-a468-424b7c5f4e10/alexander-zverev-verlor-in.webp",
-      "image_title": "Alexander Zverev verlor in Saudi-Arabien das Spiel um Platz drei."
     },
     {
       "title": "WM im eigenen Land: Der deutsche Handball hat Lust auf mehr",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:54+00:00",
+  "timestamp": "2027-01-02T09:52:35+00:00",
   "url": "https://www.spiegel.de/kultur/",
   "response": {
     "status": 200
@@ -37,6 +37,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "Trash-Ikone Kader Loth »Ich habe das nie so empfunden, dass ich ausgelacht wurde«",
+      "teaser": "Kader Loth ist die Grande Dame des deutschen Trashfernsehens. Hier erzählt sie von persönlichen Fehden, Küssen bei »Temptation Island VIP« – und wie man mehr als 20 Jahre Reality-TV überlebt. Ein SPIEGEL-Gespräch von Carola Padtberg und Anja Rützel",
+      "url": "https://www.spiegel.de/kultur/kader-loth-ich-lehne-mich-zurueck-und-beobachte-wie-die-anderen-ueber-leichen-gehen-a-2d5ad798-85dc-4746-ada7-e165fd8e77f8",
+      "image_title": "»Ich habe das nie so empfunden, dass ich ausgelacht wurde« - Julia Steinigeweg / DER SPIEGEL"
+    },
+    {
+      "title": "Krimi-Vote Wie gefiel Ihnen der Schützenfest-»Tatort« mit Kommissarin Lindholm?",
+      "teaser": "Eine Polizistin, die nicht mit ihrer Pistole trainieren will. Ein Sportschütze, der ein Attentat plant. Der »Tatort« mit Maria Furtwängler entwickelte sich nach schwierigem Start zu einem starken Drama. Oder sind Sie anderer Meinung?",
+      "url": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-schuetzenfest-mit-maria-furtwaengler-a-a7542ce9-b2c7-4ef2-9594-571ba6687fe9",
+      "image_title": "Wie gefiel Ihnen der Schützenfest-»Tatort« mit Kommissarin Lindholm? - Frizzi Kurkhaus / NDR"
+    },
     {
       "title": "Der Schnellcheck zum Lindholm-»Tatort« Kinder an die Waffen, heut feiern wir Schützenfest!",
       "teaser": "Schießstand im Hobbykeller, Alphamännchen mit kurzer Lunte: Kommissarin Lindholm ermittelt unter Sportschützen. Ein Aufreger-»Tatort«, der am stärksten wirkt, wenn er am leisesten ist. Von Christian Buß",
@@ -148,20 +160,6 @@
       "teaser": "Da hält nicht mal »Game of Thrones« mit: Mit der »Harry Potter«-Adaption übertrumpft sich der Streamer HBO bei den Abrufzahlen offenbar selbst. Auf dem schwierigen Serienmarkt kann das Haus diesen Erfolg gut gebrauchen.",
       "url": "https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d",
       "image_title": "46,8 Millionen sehen »Harry Potter« in den ersten drei Tagen - HBO"
-    },
-    {
-      "title": "Diese Joachim-Fest-Biografie erzählt meisterhaft vom Wesen des Konservatismus. Ist es das Sachbuch des Jahres?",
-      "teaser": "Von Tobias Rapp",
-      "url": "https://www.spiegel.de/kultur/joachim-fest-biografie-von-franz-walter-ist-dies-das-sachbuch-des-jahres-a-50dbaa76-0068-42d0-bbb8-aff36a7c8d5f",
-      "image_title": "Diese Joachim-Fest-Biografie erzählt meisterhaft vom Wesen des Konservatismus. Ist es das Sachbuch des Jahres? - Alberto Cristofari / Contasto / laif",
-      "author": "Tobias Rapp"
-    },
-    {
-      "title": "Pferdesport-Sechsteiler im ZDF Das Schicksal ist ein wiehernder Verräter",
-      "teaser": "Bestsellerautorin Juli Zeh hat an einer rosshaarsträubenden Schmonzette mitgeschrieben: An zwei Abenden zeigt das ZDF »Die falsche Tochter« – ein hochmoralisches Herzschmerzdrama um Pferde (gut) und Menschen (oft gemein). Von Wolfgang Höbel",
-      "url": "https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9",
-      "image_title": "Das Schicksal ist ein wiehernder Verräter - Krzysztof Wiktor / ZDF",
-      "author": "Wolfgang Höbel"
     }
   ]
 }

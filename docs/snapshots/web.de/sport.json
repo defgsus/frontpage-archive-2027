@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:43+00:00",
+  "timestamp": "2027-01-02T09:52:28+00:00",
   "url": "https://web.de/magazine/sport/",
   "response": {
     "status": 200
@@ -38,10 +38,22 @@
   ],
   "articles": [
     {
-      "title": "Nachwuchs statt Routinier: Paschke muss Tournee verlassen",
-      "url": "https://web.de/magazine/sport/wintersport/nachwuchs-routinier-paschke-tournee-verlassen-43105728",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/730/43105730,pd=1,f=responsive169-w950/vierschanzentournee-oberstdorf.jpg"
+      "title": "Diógenes-Witwe erhebt schwere Vorwürfe gegen Bootskapitän",
+      "url": "https://web.de/magazine/sport/fussball/international/diogenes-witwe-erhebt-schwere-vorwuerfe-bootskapitaen-43106476",
+      "topic": "Santos-Profi ertrunken",
+      "image_url": "https://i0.web.de/image/486/43106486,pd=1,f=responsive169-w950/diogenes-vinicius-silva-tragischen-bootsunfall-ums.jpg"
+    },
+    {
+      "title": "Skisprung-Trainer in Garmisch-Partenkirchen: \"Dachte, ich sterbe\"",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/skisprung-trainer-garmisch-partenkirchen-dachte-sterbe-43106440",
+      "topic": "Chaotisches Neujahrsspringen",
+      "image_url": "https://i0.web.de/image/468/43106468,pd=1,f=responsive169-w450/neujahrsspringen-garmisch-partenkirchen-herrschten.jpg"
+    },
+    {
+      "title": "Wintersport am Wochenende: Hier live verfolgen",
+      "url": "https://web.de/magazine/sport/wintersport/ski-alpin-skispringen-biathlon-wochenende-live-ticker-42961116",
+      "topic": "Live-Ticker Viele Highlights",
+      "image_url": "https://i0.web.de/image/716/42972716,pd=1,f=responsive169-w450.jpg"
     },
     {
       "title": "Ex-Herthaner Davie Selke soll Unions Offensive ankurbeln",
@@ -80,12 +92,6 @@
       "image_url": "https://i0.web.de/image/480/43104480,pd=1,f=responsive169-w450/uli-hoeness.jpg"
     },
     {
-      "title": "\"Bock\" auf mehr: Darum geht's im ersten ganzen Klopp-Jahr",
-      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/bock-gehts-klopp-jahr-43104442",
-      "topic": "DFB-Elf",
-      "image_url": "https://i0.web.de/image/444/43104444,pd=1,f=responsive169-w450/juergen-klopp.jpg"
-    },
-    {
       "title": "Der HSV zieht rote Linien, die niemand fürchtet",
       "url": "https://web.de/magazine/sport/fussball/bundesliga/hsv-rote-linien-fuerchtet-43099958",
       "topic": "Kolumne 1,35 Millionen Strafe",
@@ -108,12 +114,6 @@
       "url": "https://web.de/magazine/sport/videos/fussball/bundesliga/fc-bayern/fc-bayern-kaempft-millionen-olise-43100656",
       "topic": "Video Droht ein Wechsel?",
       "image_url": "https://i0.web.de/image/658/43100658,pd=1,f=responsive169-w450/bayern-kaempft-millionen-olise.jpg"
-    },
-    {
-      "title": "Liebesglück bei Influencerin und BVB-Profi",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/liebesglueck-influencerin-bvb-profi-43097222",
-      "topic": "Bundesliga",
-      "image_url": "https://i0.web.de/image/224/43097224,pd=1,f=responsive169-w450/alexander-meyer.jpg"
     },
     {
       "title": "Was dieser Sieg ganz deutlich zeigt",
@@ -146,6 +146,12 @@
       "image_url": "https://i0.web.de/image/192/43041192,pd=1,f=responsive169-w450/luis-enrique-fc-bayern-rueckendeckung.jpg"
     },
     {
+      "title": "\"Bock\" auf mehr: Darum geht's im ersten ganzen Klopp-Jahr",
+      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/bock-gehts-klopp-jahr-43104442",
+      "topic": "DFB-Elf",
+      "image_url": "https://i0.web.de/image/444/43104444,pd=1,f=responsive169-w450/juergen-klopp.jpg"
+    },
+    {
       "title": "Verliert der DFB das nächste Talent? Italien wirbt um Bundesliga-Shootingstar",
       "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/verliert-dfb-naechste-talent-italien-wirbt-bundesliga-shootingstar-43099442",
       "topic": "Fünf Bundesliga-Tore",
@@ -170,40 +176,34 @@
       "image_url": "https://i0.web.de/image/754/43081754,pd=7,f=responsive169-w450/dfb-trikots-adidas.jpg"
     },
     {
-      "title": "Wie Klopp mit Beckenbauer Kontakt hielt",
-      "url": "https://web.de/magazine/sport/fussball/nationalmannschaft/klopp-beckenbauer-kontakt-hielt-43081502",
-      "topic": "Würdigung des Kaisers",
-      "image_url": "https://i0.web.de/image/300/43082300,pd=2,f=responsive169-w450.jpg"
+      "title": "Eine außergewöhnliche Hommage an das Leben",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/kritik-dahlmeier-doku-zdf-hommage-leben-43106348",
+      "topic": "Kritik ZDF-Doku über Laura Dahlmeier",
+      "image_url": "https://i0.web.de/image/352/43106352,pd=2,f=responsive169-w450.jpg"
     },
     {
-      "title": "Chaotisches Neujahrsspringen abgebrochen",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/dsv-lichtblick-garmisch-chaotisches-neujahrsspringen-abgebrochen-43105528",
-      "topic": "DSV-Lichtblick in Garmisch",
-      "image_url": "https://i0.web.de/image/540/43105540,pd=5,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
+      "title": "Routinier fliegt aus deutschem Tournee-Kader",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/vierschanzentournee-routinier-pius-paschke-fliegt-deutschem-kader-43105728",
+      "topic": "Youngster rückt nach",
+      "image_url": "https://i0.web.de/image/730/43105730,pd=2,f=responsive169-w450/vierschanzentournee-oberstdorf.jpg"
     },
     {
-      "title": "Starke Winde angekündigt: Neujahrsspringen beginnt früher",
-      "url": "https://web.de/magazine/sport/wintersport/starke-winde-angekuendigt-neujahrsspringen-beginnt-frueher-43105066",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/068/43105068,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
+      "title": "\"Echt hart\": Frauen-Tournee bringt Männer um den Schlaf",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/echt-hart-frauen-tournee-bringt-maenner-schlaf-43106098",
+      "topic": "Lange Tage für Springer",
+      "image_url": "https://i0.web.de/image/100/43106100,pd=3,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
     },
     {
-      "title": "Fotofinish: Gimmler verpasst Podest zum Tour-Auftakt knapp",
-      "url": "https://web.de/magazine/sport/wintersport/fotofinish-gimmler-verpasst-podest-tour-auftakt-knapp-43104942",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/944/43104944,pd=1,f=responsive169-w450/laura-gimmler.jpg"
+      "title": "Sven Hannawald findet klare Worte zu historisch schlechtem Tournee-Auftakt",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/vierschanzentournee-sven-hannawald-analysiert-historisch-schlechten-dsv-auftakt-43102398",
+      "topic": "Saison der DSV-Adler",
+      "image_url": "https://i0.web.de/image/434/43102434,pd=1,f=responsive169-w450.jpg"
     },
     {
-      "title": "Im TV statt Klopp: Skisprung-Talent verzückt und weint",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/tv-klopp-skisprung-talent-verzueckt-weint-43103988",
-      "topic": "Skispringen",
-      "image_url": "https://i0.web.de/image/990/43103990,pd=1,f=responsive169-w450/vierschanzentournee-garmisch-partenkirchen.jpg"
-    },
-    {
-      "title": "Wann und wo läuft die Vierschanzentournee 2026/27 im TV?",
-      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee-202627-tv-43028352",
-      "topic": "Wintersport",
-      "image_url": "https://i0.web.de/image/450/43028450,pd=2,f=responsive169-w450/vierschanzentournee.jpg"
+      "title": "Unveröffentlichte Aufnahmen: Familie nimmt Abschied von Laura Dahlmeier",
+      "url": "https://web.de/magazine/sport/wintersport/biathlon/unveroeffentlichte-aufnahmen-familie-abschied-laura-dahlmeier-43106204",
+      "topic": "ZDF-Doku",
+      "image_url": "https://i0.web.de/image/206/43106206,pd=2,f=responsive169-w450/laura-dahlmeier.jpg"
     },
     {
       "title": "Tennisstar Sabalenka heuert Federers Ex-Trainer an",
@@ -272,16 +272,16 @@
       "image_url": "https://i0.web.de/image/802/43091802,pd=1,f=responsive169-w450/mick-schumacher.jpg"
     },
     {
+      "title": "\"Meine Behinderung ist auch ein Geschenk\"",
+      "url": "https://web.de/magazine/sport/mehr-sport/para-schwimmer-josia-topf-behinderung-geschenk-43076408",
+      "topic": "Para-Star Josia Topf",
+      "image_url": "https://i0.web.de/image/108/43099108,pd=2,f=responsive169-w450.jpg"
+    },
+    {
       "title": "Bengals sichern sich Playoff-Ticket nach Silvester-Thriller",
       "url": "https://web.de/magazine/sport/mehr-sport/bengals-sichern-playoff-ticket-silvester-thriller-43104038",
       "topic": "Sport",
       "image_url": "https://i0.web.de/image/040/43104040,pd=1,f=responsive169-w450/cincinnati-bengals-baltimore-ravens.jpg"
-    },
-    {
-      "title": "\"Meine Behinderung ist auch ein Geschenk\"",
-      "url": "https://web.de/magazine/sport/mehr-sport/behinderung-geschenk-43076408",
-      "topic": "Para-Star Josia Topf",
-      "image_url": "https://i0.web.de/image/108/43099108,pd=2,f=responsive169-w450.jpg"
     },
     {
       "title": "Todesfall in Japan: Darf so ein Sport olympisch werden?",

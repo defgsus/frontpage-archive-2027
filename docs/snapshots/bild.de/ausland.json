@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:48+00:00",
+  "timestamp": "2027-01-02T09:52:36+00:00",
   "url": "https://www.bild.de/news/ausland/news-ausland/home-15681774.bild.html",
   "response": {
     "status": 200
@@ -50,40 +50,68 @@
   ],
   "articles": [
     {
+      "title": "Fünf Verletzte: Flugzeug rutscht mit Nase über Landebahn",
+      "url": "https://www.bild.de/news/ausland/jetblue-airbus-landet-auf-nase-fuenf-passagiere-in-klinik-6b38b764a11b8fcd31852434",
+      "image_url": "https://images.bild.de/6b38b764a11b8fcd31852434/1f787a4587c865d2203a36a2850d3d3a,d5f949c7?w=656",
+      "image_title": "JetBlue-Airbus landet auf Nase: Fünf Passagiere in Klinik"
+    },
+    {
+      "title": "Rekord-Unwetter: Hollywood unter Wasser!",
+      "url": "https://www.bild.de/news/ausland/rekord-unwetter-trifft-kalifornien-hollywood-unter-wasser-6b38919f5a25007e0a3748ee",
+      "image_url": "https://images.bild.de/6b38919f5a25007e0a3748ee/84d62d95363bdda0a5ddf2c57254dbbb-miniSquare,ea105d08?w=320",
+      "image_title": "Rekord-Unwetter: Hollywood unter Wasser!"
+    },
+    {
+      "title": "Im weltberühmten MoMA: Anti-Israel-Protest! Mann beschmiert van Gogh",
+      "url": "https://www.bild.de/news/ausland/anti-israel-protest-im-moma-mann-attackiert-van-gogh-gemaelde-mit-farbe-6b389163aab48ad0a3b91704",
+      "image_url": "https://images.bild.de/6b389163aab48ad0a3b91704/9faeb2c968dd82fe8a702e2f622c19cc,1ffc7f0c?w=320",
+      "image_title": "Anti-Israel-Protest im MoMa: Mann attackiert van Gogh-Gemälde mit Farbe"
+    },
+    {
+      "title": "Brutaler Mord an Roma-Mädchen (9): Galt der Kopfschuss gar nicht Barbara (†9)?",
+      "url": "https://www.bild.de/news/ausland/brutaler-mord-an-roma-maedchen-9-vater-glaubt-er-wollte-mich-toeten-nicht-meine-tochter-6b37d1a2a11b8fcd31851ac5",
+      "image_url": "https://images.bild.de/6b37d1a2a11b8fcd31851ac6/45ee63a4529118de15bd9bc38cf32ed2,b49b1466?w=320",
+      "image_title": "Brutaler Mord an Roma-Mädchen (9): Vater glaubt: „Er wollte mich töten, nicht meine Tochter“"
+    },
+    {
       "title": "Mehrere Verletzte: Heftige Explosion in New York",
       "url": "https://www.bild.de/news/ausland/auto-explodiert-acht-verletzte-in-new-york-6b3804c759102246564739e7",
-      "image_url": "https://images.bild.de/6b3804c759102246564739e7/520049c2f2fd3f30c6a4b8a803e97250,c1726170?w=656",
+      "image_url": "https://images.bild.de/6b3804c759102246564739e7/6dca5b7cffb4654645a3281f2b2a3cdb,cd28f051?w=320",
       "image_title": "Heftige Explosion in New York! Mehrere Verletzte"
     },
     {
       "title": "Ein Jahr nach dem Inferno von Crans-Montana: Ich schreibe meiner toten Tochter noch immer Nachrichten",
       "url": "https://www.bild.de/news/ausland/crans-montana-nadia-schreibt-ihrer-tochter-immer-noch-nachrichten-6b2b98cc5a25007e0a368bf7",
-      "image_url": "https://images.bild.de/6b2b98cc5a25007e0a368bf8/a622883b81d40c43512f4f060a5bdb29,419b53cb?w=320",
+      "image_url": "https://images.bild.de/6b2b98cc5a25007e0a368bf8/a622883b81d40c43512f4f060a5bdb29,419b53cb?w=656",
       "image_title": "Crans-Montana: Nadia schreibt ihrer Tochter immer noch Nachrichten"
     },
     {
       "title": "Gedenkfeier: Die unheilbaren Narben von Crans-Montana",
+      "teaser": "Ein Jahr nach dem verheerenden Brand kämpfen Überlebende mit Schmerzen und Schuldgefühlen.",
       "url": "https://www.bild.de/news/ausland/crans-montana-bewegende-gedenkfeier-ein-jahr-nach-der-feuer-katastrophe-mit-41-toten-6b37a034a11b8fcd31851691",
-      "image_url": "https://images.bild.de/6b37a034a11b8fcd31851692/303cf3a693f53cc9e1f476bd4b4811f9,47d02844?w=320",
+      "image_url": "https://images.bild.de/6b37a034a11b8fcd31851691/a3f7a04c0f74ca86203f4dd87b216cad-landscape,f4f20cf5?w=320",
       "image_title": "Crans-Montana: Bewegende Gedenkfeier ein Jahr nach der Feuer-Katastrophe mit 41 Toten"
     },
     {
-      "title": "Das Inferno von Crans-Montana: Schon 6 Jahre vorher warnten Bar-Chefs vor dem Schaumstoff",
+      "title": "Das Inferno von Crans-Montana: Schon 6 Jahre vorher warnten sie vor Schaumstoff",
+      "teaser": "Nach dem Brand mit 41 Toten droht den Barbetreibern eine Anklage wegen Mordes",
       "url": "https://www.bild.de/news/ausland/crans-montana-warnungen-vor-schaumstoff-schon-6-jahre-vor-dem-inferno-6b2ba9085a25007e0a368ef9",
-      "image_url": "https://images.bild.de/6b2ba9085a25007e0a368efa/8cd2273ffdbc6d92aad4ae66bf1cbfcb,33cbde71?w=320",
+      "image_url": "https://images.bild.de/6b2ba9085a25007e0a368ef9/9dfa8eb416eba484ba860a99b4a9cd50-landscape,257932b6?w=320",
       "image_title": "Crans-Montana: Warnungen vor Schaumstoff schon 6 Jahre vor dem Inferno"
     },
     {
-      "title": "Live-Ticker: Reul: „Silvester-Heckenschützen“ wollten Kampfzone",
+      "title": "Live-Ticker: „Silvester-Heckenschützen“ wollten Kampfzone",
+      "teaser": "Zum Jahreswechsel waren Tausende Einsatzkräfte im Großeinsatz.",
       "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
-      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e6/24c675d6a597313c888456bb8b442b64,55ef391e?w=320",
+      "image_url": "https://images.bild.de/6b350c6da11b8fcd3184f2e5/7650d5192d0b02fb7f937d092d55413a,e12b56b2?w=320",
       "image_title": "Live-Ticker: „Silvester-Heckenschützen“ wollten Kampfzone"
     },
     {
-      "title": "Drei Anklagepunkte nach Streit mit Uber-Fahrer: Körperverletzung! Kiefer Sutherland droht Gefängnis",
+      "title": "Nach Streit mit Uber-Fahrer: Körperverletzung! Kiefer Sutherland droht Gefängnis",
+      "teaser": "Drei Anklagepunkte gegen Hollywood-Star Kiefer Sutherland.",
       "url": "https://www.bild.de/unterhaltung/film-kino/drei-anklagepunkte-nach-streit-mit-uber-fahrer-kiefer-sutherland-droht-gefaengnis-6b3787e7276c1fdc4cfafb8b",
-      "image_url": "https://images.bild.de/6b3787e7276c1fdc4cfafb8b/3cf2429f3fcdcbc3249f4b9a92ac7ccf,6498385b?w=656",
-      "image_title": "Drei Anklagepunkte nach Streit mit Uber-Fahrer: Körperverletzung! Kiefer Sutherland droht Gefängnis"
+      "image_url": "https://images.bild.de/6b3787e7276c1fdc4cfafb8b/f3335019e10fa42f643e968f4a95a225,704ec73c?w=320",
+      "image_title": "Nach Streit mit Uber-Fahrer: Körperverletzung! Kiefer Sutherland droht Gefängnis"
     },
     {
       "title": "Böller, Bellen und Bibbern: Hunde-Horror an Silvester trotz 1200 km Fahrt",
@@ -191,32 +219,10 @@
       "image_title": "Deutscher bietet Grenzbeamten 50 Euro und muss 7800 Euro Strafe zahlen"
     },
     {
-      "title": "BILD-Doku! Champagner. Funken. Feuerhölle.: Die Todesnacht in Crans-Montana",
-      "teaser": "In der Silvesternacht wird eine Party im Schweizer Nobel-Skiort Crans-Montana zur Feuerhölle.",
-      "url": "https://www.bild.de/news/ausland/exklusive-bild-doku-champagner-funken-feuerhoelle-die-todesnacht-in-crans-montana-6b227337f68742fe093f1b53",
-      "image_url": "https://images.bild.de/6b227337f68742fe093f1b53/dcb23a4b6eeb45cd84d6859da24b1253,79ec60e0?w=320",
-      "image_title": "BILD-Doku! Champagner. Funken. Feuerhölle.: Die Todesnacht in Crans-Montana"
-    },
-    {
-      "title": "Max lebt in Vatikanstadt: Sieben Menschen kümmern sich um diesen Papst-Welpen",
-      "teaser": "Chow-Chow Max darf trotz Tierhaltungsverbots im Vatikan im Haushalt Leos XIV. bleiben.",
-      "url": "https://www.bild.de/news/ausland/sieben-menschen-kuemmern-sich-um-diesen-kleinen-papst-welpen-6b33a4dfa11b8fcd3184d892",
-      "image_url": "https://images.bild.de/6b33a4dfa11b8fcd3184d892/822d8a3c344ca00d5908c4a8023c138e-landscape,a86f4cb0?w=320",
-      "image_title": "Sieben Menschen kümmern sich um diesen kleinen Papst-Welpen"
-    },
-    {
-      "title": "Ausgepackt, enttäuscht, ausgestellt: Hier landen die hässlichsten Weihnachtsgeschenke",
-      "teaser": "Wohin mit den Geschenken, die niemand haben will? Hier bekommen Sie einen Platz.",
-      "url": "https://www.bild.de/news/ausland/ausgepackt-enttaeuscht-ausgestellt-hier-landen-die-haesslichsten-weihnachtsgeschenke-6b338d7d5d6457bfe9640c98",
-      "image_url": "https://images.bild.de/6b338d7d5d6457bfe9640c98/ec02d423119ccf4efc0b82d4ed922e6f,13965076?w=320",
-      "image_title": "Ausgepackt, enttäuscht, ausgestellt: Hier landen die hässlichsten Weihnachtsgeschenke"
-    },
-    {
-      "title": "Was passiert mit den Millionen?: Rekordgewinn im Lotto seit Monaten nicht abgeholt",
-      "teaser": "Stellen Sie sich vor, Sie haben den Lotto-Jackpot geknackt, aber wissen gar nichts davon.",
-      "url": "https://www.bild.de/news/ausland/lotto-rekordgewinn-glueckspilz-meldet-sich-seit-monaten-nicht-6b323f16d4ca574e749cc0e0",
-      "image_url": "https://images.bild.de/6b323f16d4ca574e749cc0e0/ca8b8e1086102ca67eb58217ec66939e,e1ba6575?w=320",
-      "image_title": "Lotto-Rekordgewinn: Glückspilz meldet sich seit Monaten nicht"
+      "title": "Neujahrssturm in Kalifornien: Flut legt Los Angeles lahm",
+      "url": "https://www.bild.de/news/ausland/neujahrssturm-in-kalifornien-flut-legt-los-angeles-lahm-6b389685aab48ad0a3b9172f",
+      "image_url": "https://images.bild.de/6b389685aab48ad0a3b9172f/835e3667a84523bff2594efd6939f96f,2e2ee89c?w=320",
+      "image_title": "Neujahrssturm in Kalifornien: Flut legt Los Angeles lahm"
     },
     {
       "title": "Helfer auf Autobahn überfahren: Tödlicher Unfall am Silvesterabend",
@@ -229,12 +235,6 @@
       "url": "https://www.bild.de/news/ausland/panik-im-strassburger-muenster-mann-loest-mit-allahu-akbar-rufen-grosseinsatz-aus-6b3697d01d7a486efc5e7326",
       "image_url": "https://images.bild.de/6b3697d01d7a486efc5e7326/cf9b4185db1e1ec8b07e247b3b99d290,e62d80f8?w=320",
       "image_title": "Panik im Straßburger Münster: Mann löst mit „Allahu Akbar“-Rufen Großeinsatz aus"
-    },
-    {
-      "title": "Mutter rettete ihr das Leben: Schauspielerin kriegt Stromschlag unter der Dusche",
-      "url": "https://www.bild.de/news/ausland/mutter-rettete-ihr-das-leben-schauspielerin-kriegt-stromschlag-unter-der-dusche-6b3672efa11b8fcd3185066f",
-      "image_url": "https://images.bild.de/6b3672efa11b8fcd3185066f/2e7b80b65a750a407704039c2dc14f9d,f21914b6?w=320",
-      "image_title": "Mutter rettete ihr das Leben: Schauspielerin kriegt Stromschlag unter der Dusche"
     }
   ]
 }

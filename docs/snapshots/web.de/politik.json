@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:40+00:00",
+  "timestamp": "2027-01-02T09:52:24+00:00",
   "url": "https://web.de/magazine/politik/",
   "response": {
     "status": 200
@@ -38,22 +38,40 @@
   ],
   "articles": [
     {
-      "title": "US-Militär bestätigt Einsatz von \"Superbombe\" MOAB im Iran",
-      "url": "https://web.de/magazine/politik/us-politik/eisenkot-duerfen-bedrohungen-iran-hinnehmen-43105924",
-      "topic": "US-Politik",
-      "image_url": "https://i0.web.de/image/968/43105968,pd=1,f=responsive169-w950/us-praesident-donald-trump.jpg"
+      "title": "Trumps Eskalation im Iran-Krieg: Warum gerade jetzt?",
+      "url": "https://web.de/magazine/politik/us-politik/trumps-eskalation-iran-krieg-gerade-43106086",
+      "topic": "Schwerer Angriff",
+      "image_url": "https://i0.web.de/image/452/43106452,pd=1,f=responsive169-w950/donald-trump.jpg"
     },
     {
-      "title": "Israel und USA bestätigen Angriffe auf Ziele im Iran - Teheran reagiert",
-      "url": "https://web.de/magazine/politik/us-politik/israel-usa-bestaetigen-angriffe-ziele-iran-teheran-43105822",
-      "topic": "Explosionen in Israel",
-      "image_url": "https://i0.web.de/image/854/43105854,pd=4,f=responsive169-w450/teheran.jpg"
+      "title": "Israelischer Militärsprecher: Chamenei war Ziel von Angriffen",
+      "url": "https://web.de/magazine/politik/nahostkonflikt/israelischer-militaersprecher-chamenei-ziel-angriffen-43106304",
+      "topic": "Live-Blog Krieg in Nahost",
+      "image_url": "https://i0.web.de/image/498/43106498,pd=3,f=responsive169-w450/iran-krieg-teheran.jpg"
     },
     {
-      "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
-      "url": "https://web.de/magazine/politik/us-politik/medien-trump-regierung-iran-beraten-43105750",
-      "topic": "US-Politik",
-      "image_url": "https://i0.web.de/image/752/43105752,pd=1,f=responsive169-w450/us-praesident-donald-trump.jpg"
+      "title": "Selenskyj: Russland macht, was es will",
+      "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-russland-43106390",
+      "topic": "Luftalarm nach Waffenruhe",
+      "image_url": "https://i0.web.de/image/462/43106462,pd=1,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Ärztepräsident kritisiert Druck auf Patienten bei Selbstzahlerleistungen",
+      "url": "https://web.de/magazine/politik/videos/inland/aerztepraesident-kritisiert-druck-patienten-selbstzahlerleistungen-43105912",
+      "topic": "Video Kostenpflichtige Vorsorge",
+      "image_url": "https://i0.web.de/image/914/43105914,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "CSU will Randale härter bestrafen",
+      "url": "https://web.de/magazine/politik/videos/inland/csu-randalierer-haerteren-strafen-rechnen-43105928",
+      "topic": "Video Plünderungen & Ausschreitungen",
+      "image_url": "https://i0.web.de/image/930/43105930,pd=3,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Personalausweis auf dem Handy - was die \"d-you\"-App bringt",
+      "url": "https://web.de/magazine/politik/inland/personalausweis-handy-d-you-app-bringt-43106050",
+      "topic": "Inland",
+      "image_url": "https://i0.web.de/image/052/43106052,pd=1,f=responsive169-w450/digitalminister-karsten-wildberger.jpg"
     },
     {
       "title": "Mehrfach die gleiche Nachricht mit Merz-Kritik: Partei geht von Angriff aus",
@@ -72,24 +90,6 @@
       "url": "https://web.de/magazine/politik/inland/krankenkassen-zusatzbeitraege-insgesamt-stabil-43103702",
       "topic": "Inland",
       "image_url": "https://i0.web.de/image/976/43104976,pd=1,f=responsive169-w450/krankenversicherungskarten.jpg"
-    },
-    {
-      "title": "Großspenden an Parteien gehen stark zurück",
-      "url": "https://web.de/magazine/politik/inland/grossspenden-parteien-stark-zurueck-43102552",
-      "topic": "Inland",
-      "image_url": "https://i0.web.de/image/554/43102554,pd=1,f=responsive169-w450/parteispenden.jpg"
-    },
-    {
-      "title": "Neuer Tankrabatt? Miersch bezieht klar Stellung",
-      "url": "https://web.de/magazine/politik/inland/tankrabatt-miersch-bezieht-stellung-43101768",
-      "topic": "Steigende Spritpreise",
-      "image_url": "https://i0.web.de/image/850/43101850,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "In sie setzt die SPD riesige Hoffnung – doch ihr Erfolgsrezept birgt ein Dilemma",
-      "url": "https://web.de/magazine/politik/inland/spd-riesige-hoffnung-erfolgsrezept-birgt-dilemma-43068226",
-      "topic": "Porträt Manuela Schwesig",
-      "image_url": "https://i0.web.de/image/390/43068390,pd=9,f=responsive169-w450.jpg"
     },
     {
       "title": "Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
@@ -128,6 +128,30 @@
       "image_url": "https://i0.web.de/image/534/43101534,pd=2,f=responsive169-w450.jpg"
     },
     {
+      "title": "Ex-Trump-Berater: \"Meine Frau hasst den Kerl\"",
+      "url": "https://web.de/magazine/politik/videos/us-politik/ex-trump-berater-packt-hasst-kerl-43103772",
+      "topic": "Video Von Trump distanziert",
+      "image_url": "https://i0.web.de/image/774/43103774,pd=2,f=responsive169-w450.jpg"
+    },
+    {
+      "title": "Trump hält Tod von Irans oberstem Führer für möglich",
+      "url": "https://web.de/magazine/politik/us-politik/eisenkot-duerfen-bedrohungen-iran-hinnehmen-43105924",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/044/43106044,pd=1,f=responsive169-w450/us-praesident-donald-trump.jpg"
+    },
+    {
+      "title": "Israel und USA bestätigen Angriffe auf Ziele im Iran - Teheran reagiert",
+      "url": "https://web.de/magazine/politik/us-politik/israel-usa-bestaetigen-angriffe-ziele-iran-teheran-43105822",
+      "topic": "Explosionen in Israel",
+      "image_url": "https://i0.web.de/image/854/43105854,pd=4,f=responsive169-w450/teheran.jpg"
+    },
+    {
+      "title": "Medien: Trump-Regierung will wohl erneut zu Iran beraten",
+      "url": "https://web.de/magazine/politik/us-politik/medien-trump-regierung-iran-beraten-43105750",
+      "topic": "US-Politik",
+      "image_url": "https://i0.web.de/image/752/43105752,pd=1,f=responsive169-w450/us-praesident-donald-trump.jpg"
+    },
+    {
       "title": "War die \"Donroe-Doktrin\" der Grund für den US-Angriff auf Kuba?",
       "url": "https://web.de/magazine/politik/us-politik/donroe-doktrin-grund-us-angriff-kuba-43085298",
       "topic": "Analyse \"Hinterhof Lateinamerika\"",
@@ -140,28 +164,16 @@
       "image_url": "https://i0.web.de/image/008/43105008,pd=1,f=responsive169-w450/silvesterfeier-us-praesident-trump.jpg"
     },
     {
-      "title": "Plan für Todesstrafen scheitert vor Gericht",
-      "url": "https://web.de/magazine/politik/us-politik/kalifornien-plan-todesstrafen-scheitert-gericht-43104844",
-      "topic": "Vorhaben gestoppt",
-      "image_url": "https://i0.web.de/image/846/43104846,pd=2,f=responsive169-w450/gouverneur-kalifornien-gavin-newsom.jpg"
+      "title": "EU will Käfighaltung von Hühnern abschaffen",
+      "url": "https://web.de/magazine/politik/videos/eu-kaefighaltung-huehnern-abschaffen-43105804",
+      "topic": "Video Zwölf Jahre Übergangsfrist",
+      "image_url": "https://i0.web.de/image/806/43105806,pd=3,f=responsive169-w450.jpg"
     },
     {
-      "title": "Ex-Trump-Berater: \"Meine Frau hasst den Kerl\"",
-      "url": "https://web.de/magazine/politik/videos/us-politik/ex-trump-berater-hasst-kerl-43103772",
-      "topic": "Video Von Trump distanziert",
-      "image_url": "https://i0.web.de/image/774/43103774,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
-      "url": "https://web.de/magazine/politik/us-politik/trump-lee-zeldin-amtierenden-un-botschafter-43103532",
-      "topic": "US-Politik",
-      "image_url": "https://i0.web.de/image/534/43103534,pd=1,f=responsive169-w450/lee-zeldin.jpg"
-    },
-    {
-      "title": "Trump verbietet Import chinesischer Autos – bis 2042",
-      "url": "https://web.de/magazine/politik/us-politik/trump-verbietet-import-chinesischer-autos-2042-43102638",
-      "topic": "Neues Gesetz",
-      "image_url": "https://i0.web.de/image/636/43102636,pd=2,f=responsive169-w450/us-praesident-trump.jpg"
+      "title": "China will KI-Systeme bei Kontrollverlust abschalten können",
+      "url": "https://web.de/magazine/politik/videos/china-risiken-kuenstlicher-intelligenz-eindaemmen-43105810",
+      "topic": "Video Neue Sicherheitsauflagen",
+      "image_url": "https://i0.web.de/image/812/43105812,pd=3,f=responsive169-w450.jpg"
     },
     {
       "title": "CDU-Innenminister mit Vorschlag: Wohngeld soll Heimbewohner entlasten",
@@ -180,24 +192,6 @@
       "url": "https://web.de/magazine/politik/videos/kim-jong-un-sichert-putin-moegliche-unterstuetzung-43101544",
       "topic": "Video Zum neuen Jahr",
       "image_url": "https://i0.web.de/image/546/43101546,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Russische Angriffswelle trifft Ukraine",
-      "url": "https://web.de/magazine/politik/videos/russland-krieg-ukraine/russische-angriffswelle-trifft-ukraine-43099860",
-      "topic": "Video Kurz vor Feuerpause",
-      "image_url": "https://i0.web.de/image/862/43099862,pd=1,f=responsive169-w450/kurz-feuerpause-russische-angriffswelle-trifft-ukr.jpg"
-    },
-    {
-      "title": "In einem entscheidenden Punkt widerspricht Außenminister Rubio seinem Chef Trump",
-      "url": "https://web.de/magazine/politik/videos/us-politik/entscheidenden-punkt-widerspricht-aussenminister-rubio-chef-trump-43097968",
-      "topic": "Video US-Angriff auf Kuba",
-      "image_url": "https://i0.web.de/image/970/43097970,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Trump bestätigt Gespräche mit Kuba",
-      "url": "https://web.de/magazine/politik/videos/us-politik/trump-bestaetigt-gespraeche-kuba-43097962",
-      "topic": "Video Nach Militärschlag",
-      "image_url": "https://i0.web.de/image/964/43097964,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

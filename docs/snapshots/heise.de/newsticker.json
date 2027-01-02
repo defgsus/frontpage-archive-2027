@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:45+00:00",
+  "timestamp": "2027-01-02T09:52:27+00:00",
   "url": "https://www.heise.de/newsticker/",
   "response": {
     "status": 200
@@ -25,6 +25,31 @@
     }
   ],
   "articles": [
+    {
+      "title": "Quad Lock, Fidlock & Co.: Modulare Smartphone-Halterungen im Vergleich",
+      "url": "https://www.heise.de/tests/Quad-Lock-Fidlock-Co-Modulare-Smartphone-Halterungen-im-Vergleich-10640564.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
+    {
+      "title": "iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+      "url": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
+    },
+    {
+      "title": "KI-Personal-Trainer: Wie Claude per MCP Fitness-Apps steuert",
+      "url": "https://www.heise.de/ratgeber/KI-Personal-Trainer-Wie-Claude-per-MCP-Fitness-Apps-steuert-11532509.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
+    {
+      "title": "Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink",
+      "url": "https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html",
+      "image_url": "https://www.heise.de/_content-astro/heroicons-video-camera-heiseblau-700.DjV8fHVb.svg"
+    },
+    {
+      "title": "Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+      "url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html",
+      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
+    },
     {
       "title": "Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €",
       "url": "https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9#id-16-15-xiaomi-mi-scooter-pro-2"
@@ -63,30 +88,6 @@
       "title": "Datensouveränität als zentrales Architekturkriterium",
       "url": "https://www.heise.de/hintergrund/Datensouveraenitaet-als-zentrales-Architekturkriterium-11553025.html",
       "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
-    },
-    {
-      "title": "Leuchtgalerie, Supercar und V12-Motor: Drei Lego-Alternativen im Praxistest",
-      "url": "https://www.heise.de/tests/Leuchtgalerie-Supercar-und-V12-Motor-Drei-Lego-Alternativen-im-Praxistest-11497115.html",
-      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
-    },
-    {
-      "title": "iX-Workshop: Grundlagen und Prinzipien eines modernen IT-Managements",
-      "url": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html"
-    },
-    {
-      "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
-      "url": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html",
-      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
-    },
-    {
-      "title": "DIY-Wärmepumpe: Wie man als Hobby-Handwerker 10.000 Euro spart",
-      "url": "https://www.heise.de/hintergrund/DIY-Waermepumpe-Wie-man-als-Hobby-Handwerker-10-000-Euro-spart-11199114.html",
-      "image_url": "https://www.heise.de/_content-astro/heise_plus_blue.DdQBsvjd.svg"
-    },
-    {
-      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
-      "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html",
-      "image_url": "https://www.heise.de/_content-astro/heroicons-chat-bubble-oval-left-heiseblau-700.CAHb7e9G.svg"
     }
   ]
 }

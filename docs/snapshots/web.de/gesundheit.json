@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:33+00:00",
+  "timestamp": "2027-01-02T09:52:13+00:00",
   "url": "https://web.de/magazine/gesundheit/",
   "response": {
     "status": 200
@@ -37,6 +37,12 @@
     }
   ],
   "articles": [
+    {
+      "title": "Longevity-Tipp: Urlaub in der Natur: Raus aus dem Alltag, ab ins Grüne",
+      "url": "https://web.de/magazine/gesundheit/longevity-tipp-urlaub-natur-raus-alltag-gruene-43106354",
+      "topic": "Runner’s World",
+      "image_url": "https://i0.web.de/image/356/43106356,pd=1,f=responsive169-w300.jpg"
+    },
     {
       "title": "Berliner Neujahrslauf: 4.474 Laufbegeisterte begrüßen das neue Jahr",
       "url": "https://web.de/magazine/gesundheit/berliner-neujahrslauf-4474-laufbegeisterte-begruessen-jahr-43105746",
@@ -330,12 +336,6 @@
       "url": "https://web.de/magazine/gesundheit/nimbus-bestnoten-minuspunkt-asics-gel-nimbus-29-test-43077122",
       "topic": "Runner’s World",
       "image_url": "https://i0.web.de/image/124/43077124,pd=1,f=responsive169-w300.jpg"
-    },
-    {
-      "title": "Wie gefährlich ist das MERS-Coronavirus?",
-      "url": "https://web.de/magazine/gesundheit/gefaehrlich-mers-coronavirus-43074988",
-      "topic": "Wichtige Fragen und Antworten",
-      "image_url": "https://i0.web.de/image/076/43075076,pd=1,f=responsive169-w300/virale-atemwegsinfektion-vri-3d-illustration.jpg"
     }
   ]
 }

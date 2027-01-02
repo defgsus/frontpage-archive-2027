@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:44+00:00",
+  "timestamp": "2027-01-02T09:52:26+00:00",
   "url": "https://www.spiegel.de/politik/",
   "response": {
     "status": 200
@@ -38,10 +38,22 @@
   ],
   "articles": [
     {
+      "title": "Grünenchefin Dröge wirft Merz »Gestümper« im Kanzleramt vor",
+      "teaser": "Die Co-Fraktionschefin der Grünen hält Merz für den Falschen im Kanzleramt – und würde ihm gern eine Weiterbildung empfehlen. Sie spekuliert aber nicht auf vorgezogene Neuwahlen.",
+      "url": "https://www.spiegel.de/politik/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/6efb4a9c-a306-42fc-85fe-48069c2f51b8_w488_r1.5_fpx33.34_fpy50.jpg",
+      "image_title": "Dröge wirft Merz »Gestümper« im Kanzleramt vor - Sebastian Gollno / dpa"
+    },
+    {
+      "title": "Die Lage am Morgen Der Trump des Jahres 2027 wird noch einmal gefährlicher Von Susanne Beyer",
+      "teaser": "USA und Israel greifen Iran an. Der neue US-Kongress konstituiert sich. 2027 wird ein Schicksalsjahr für Europa. Das ist die Lage am Samstagmorgen.",
+      "url": "https://www.spiegel.de/politik/deutschland/news-angriff-auf-iran-neuer-us-kongress-laura-dahlmeier-a-79d10a69-e11a-42a2-b749-59bec4e01dcf",
+      "image_title": "Der Trump des Jahres 2027 wird noch einmal gefährlicher - DER SPIEGEL"
+    },
+    {
       "title": "Schwarz-Rot unter Druck Das wird 2027 in Deutschland politisch wichtig",
       "teaser": "Der strapazierten Koalition droht bereits neuer Streit. In fünf Bundesländern wird gewählt. Und die EU könnte einen Rechtsruck erleben. Was das Politikjahr für Deutschland bringen könnte. Von Felix Keßler und Paul-Anton Krüger",
       "url": "https://www.spiegel.de/politik/deutschland/politik-das-wird-2027-fuer-deutschland-wichtig-a-9b2511df-d77b-4410-b76d-47db6bb02aac",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/ab1c1777-8b40-445b-9a8a-e95fd645e9c0_w488_r1.5_fpx39.34_fpy45.jpg",
       "image_title": "Das wird 2027 in Deutschland politisch wichtig - Michele Tantussi / Getty Images",
       "author": "Felix Keßler und Paul-Anton Krüger"
     },
@@ -149,18 +161,6 @@
       "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de",
       "image_title": "Wie AfD-Anhänger uns Journalistinnen und Journalisten attackieren - Rafael Heygster / DER SPIEGEL",
       "author": "Ann-Katrin Müller"
-    },
-    {
-      "title": "Die Lage am Morgen Brachte das Wahlgeheimnis AfD-Mann Siegmund an die Macht? Von Sebastian Fischer",
-      "teaser": "Politiker debattieren über die verdeckte Wahl von Regierungschefs. Der US-Kongress knöpft sich bald die KI-Revolution vor. Donald Trumps größter Kuba-Fehler liegt in Asien. Das ist die Lage am Mittwochmorgen.",
-      "url": "https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637",
-      "image_title": "Brachte das Wahlgeheimnis AfD-Mann Siegmund an die Macht? - Hendrik Schmidt / dpa"
-    },
-    {
-      "title": "Verbot dynamischer Ticketpreise Linke will Eventim zerschlagen",
-      "teaser": "Sind Konzerte hoch gefragt, steigen die Ticketpreise. Die Linke will diese Praxis verbieten und den Weiterverkauf von Eintrittskarten begrenzen. Fraktionschefin Reichinnek kritisiert besonders den Anbieter Eventim.",
-      "url": "https://www.spiegel.de/politik/deutschland/eventim-linke-fordert-verbot-dynamischer-ticketpreise-a-f291b18d-235b-411f-982c-029ff7db61cf",
-      "image_title": "Linke will Eventim zerschlagen - Christoph Soeder / dpa"
     }
   ]
 }

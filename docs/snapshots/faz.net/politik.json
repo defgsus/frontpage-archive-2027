@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:34+00:00",
+  "timestamp": "2027-01-02T09:52:18+00:00",
   "url": "https://www.faz.net/aktuell/politik/",
   "response": {
     "status": 200
@@ -38,28 +38,28 @@
   ],
   "articles": [
     {
-      "title": "Deutsche Inschriften: Unter dem Putz kommt das alte Breslau zum Vorschein",
-      "teaser": "1945 sollten in Polen alle deutschen Spuren verschwinden. Nun werden sie wieder ans Tageslicht geholt. Der jungen Generation geht es auch darum, die Wurzeln ihrer Heimat zu entdecken.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/inschriften-polen-entdeckt-die-spuren-deutscher-vergangenheit-201787889.html"
+      "title": "Krieg mit Iran: Wieder ist der Oberste Führer im Visier",
+      "teaser": "Die USA hoffen, Modschtaba Khamenei und weitere Anführer Irans getötet zu haben. Doch das Regime präsentiert sich durchhaltefähig – und schlägt zurück.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/khamenei-getoetet-was-die-usa-und-israel-in-iran-erreichen-wollen-accg-201820563.html"
     },
     {
-      "title": "Deutschland Liveblog: CDU geht von Cyberangriff auf internes Portal aus",
-      "teaser": "Serviceplattform für CDU-Mitglieder vorübergehend abgeschaltet +++ Deutlich weniger Großspenden für Parteien im vergangenen Jahr +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-internes-cdu-portal-offline-partei-geht-von-angriff-aus-faz-110093143.html",
-      "image_url": "https://media0.faz.net/image/w1200/86751231969e/w5211h2931x740y1056/202612/ace7254f-e322-419d-b4a0-240af4ebd53f/die-cdu-parteizentrale-in.webp",
-      "image_title": "Die CDU-Parteizentrale in Berlin im November"
+      "title": "Deutschland Liveblog: Grünen-Fraktionsvorsitzende wirft Merz „Gestümper“ vor",
+      "teaser": "Katharina Dröge: Kanzler agiert dilettantisch +++ CDU geht von Cyberangriff auf internes Portal aus – Serviceplattform für CDU-Mitglieder vorübergehend abgeschaltet +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-gruenen-fraktionsvorsitzende-droege-wirft-merz-gestuemper-im-kanzleramt-vor-faz-110093143.html",
+      "image_url": "https://media0.faz.net/image/w1200/d812e7bfb566/w6000h3375x0y386/202701/12dbe993-3b2a-4a16-88ca-357a07961b95/die-fraktionsvorsitzende-der.webp",
+      "image_title": "Die Fraktionsvorsitzende der Grünen, Katharina Dröge, hat Bundeskanzler Friedrich Merz (CDU) vorgeworfen, er agiere als Regierungschef dilettantisch."
     },
     {
-      "title": "Liveblog Ukrainekrieg: Kiew und Moskau melden Verstöße gegen Feuerpause",
-      "teaser": "Ukraine spricht von sechs getöteten Zivilisten +++ Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“ +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-kiew-und-moskau-melden-verstoesse-gegen-feuerpause-faz-110683325.html",
+      "title": "Liveblog Ukrainekrieg: Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
+      "teaser": "Kiew meldet während Waffenruhe sechs getöteten Zivilisten +++ Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“ +++ EU-Importverbot für russisches Flüssiggas in Kraft getreten +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-erster-luftalarm-nach-neujahrs-waffenruhe-in-der-ukraine-faz-110683325.html",
       "image_url": "https://media0.faz.net/image/w1200/625181326b29/w5553h3124x0y578/202612/2b7bcf60-d3ed-4c97-ba6b-73459a3c95d1/ein-mann-legt-am.webp",
-      "image_title": "Ein Mann legt am Silvesterabend Blumen ab am Gedenkort für im Krieg gegen Russland gefallene Soldaten auf dem Kiewer Unabhängigkeitsplatz"
+      "image_title": "Ein Mann legt am Silvesterabend Blumen ab am Gedenkort für im Krieg gegen Russland gefallene Soldaten auf dem Kiewer Unabhängigkeitsplatz."
     },
     {
-      "title": "Liveblog Ukrainekrieg: Kiew und Moskau melden Verstöße gegen Feuerpause",
-      "teaser": "Ukraine spricht von sechs getöteten Zivilisten +++ Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“ +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-kiew-und-moskau-melden-verstoesse-gegen-feuerpause-faz-110683325.html"
+      "title": "Liveblog Ukrainekrieg: Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
+      "teaser": "Kiew meldet während Waffenruhe sechs getöteten Zivilisten +++ Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“ +++ EU-Importverbot für russisches Flüssiggas in Kraft getreten +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-erster-luftalarm-nach-neujahrs-waffenruhe-in-der-ukraine-faz-110683325.html"
     },
     {
       "title": "USA unter Trump: US-Geheimdienste: Kuba hat Drohnenkapazitäten ausgebaut",
@@ -74,58 +74,72 @@
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-geheimdienste-kuba-hat-drohnenkapazitaeten-ausgebaut-faz-19444916.html"
     },
     {
-      "title": "Liveblog Nahost: USA und Israel greifen Iran an",
-      "teaser": "Trump: Haben Iran mit Raketen und Drohnenangriffen getroffen, Angriffe dauern an +++ Iran: Vergeltungsangriffe mit Raketen begonnen +++ Israelische Armee meldet Angriffe aus Iran +++ Kuwait, Dubai, Irak und Saudi-Arabien melden Raketenangriffe +++ Iranische Staatsmedien melden erste Tote, Explosionen in Städten +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
-      "image_url": "https://media0.faz.net/image/w1200/826fcf931544/w6000h3375x0y469/202701/4c9bbdf0-a4cf-4410-8a11-4a7f4153f709/die-iranische-hauptstadt.webp",
-      "image_title": "Die iranische Hauptstadt Teheran in der Nacht zu Freitag."
+      "title": "Liveblog Nahost: USA und Israel greifen Iran an – US-Botschaften in Riad und Bagdad getroffen",
+      "teaser": "Trump: Haben Iran mit Raketen und Drohnen getroffen +++ US-Geheimdienste werfen Teheran Entwicklung chemischer Waffen und Mordpläne vor +++ Bundesregierung beruft Sicherheitskabinett ein +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-us-krieg-mit-iran-us-botschaften-in-riad-und-bagdad-getroffen-faz-200583539.html",
+      "image_url": "https://media0.faz.net/image/w1200/2453b0a1446b/w6000h3375x0y0/202701/0510c893-f747-4ba7-8ff0-a661691a725b/blick-von-der-terrasse-des-al.webp",
+      "image_title": "Blick von der Terrasse des Al Faisaliah Towers auf die Innenstadt von Riad (Archivbild)"
     },
     {
-      "title": "Liveblog Nahost: USA und Israel greifen Iran an",
-      "teaser": "Trump: Haben Iran mit Raketen und Drohnenangriffen getroffen, Angriffe dauern an +++ Iran: Vergeltungsangriffe mit Raketen begonnen +++ Israelische Armee meldet Angriffe aus Iran +++ Kuwait, Dubai, Irak und Saudi-Arabien melden Raketenangriffe +++ Iranische Staatsmedien melden erste Tote, Explosionen in Städten +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html"
+      "title": "Liveblog Nahost: USA und Israel greifen Iran an – US-Botschaften in Riad und Bagdad getroffen",
+      "teaser": "Trump: Haben Iran mit Raketen und Drohnen getroffen +++ US-Geheimdienste werfen Teheran Entwicklung chemischer Waffen und Mordpläne vor +++ Bundesregierung beruft Sicherheitskabinett ein +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-us-krieg-mit-iran-us-botschaften-in-riad-und-bagdad-getroffen-faz-200583539.html"
+    },
+    {
+      "title": "„Mutter aller Bomben“: Die MOAB wird von Satelliten ins Ziel gesteuert",
+      "teaser": "Das US-Militär wirft offenbar seine stärkste nicht-atomare Bombe über einer iranischen Insel ab. Die „Superbombe“ wiegt mit ihrer Hülle 9.500 Kilogramm.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/iran-krieg-us-militaer-wirft-mutter-aller-bomben-auf-iranische-insel-ab-accg-201820615.html",
+      "image_url": "https://media0.faz.net/image/w1200/37b72673c290/w572h322x0y60/201704/431.0.25319900/ein-archivbild-der-gbu-43-b.webp",
+      "image_title": "Ein Archivbild der GBU-43/B"
+    },
+    {
+      "title": "Angriff vor MItternacht: Irankrieg flammt wieder auf – Oberster Führer im Visier",
+      "teaser": "Nach Monaten relativer Ruhe greifen die USA und Israel wieder massiv Ziele in Iran an. Das Schicksal des obersten Führers Moshtaba Khamenei ist ungewiss – und Teheran schlägt zurück. Der Überblick",
+      "url": "https://www.faz.net/aktuell/politik/ausland/irankrieg-flammt-wieder-auf-oberster-fuehrer-im-visier-accg-201820559.html",
+      "image_url": "https://media0.faz.net/image/w1200/05e053a386c2/w8192h4608x0y428/202701/1943e89b-2c47-45e5-8e64-608d8d4c60ba/in-tel-aviv-waren-ueber-nacht.webp",
+      "image_title": "In Tel Aviv waren über Nacht die Abfangraketen im Einsatz, um iranische Geschosse unschädlich zu machen."
+    },
+    {
+      "title": "Vor allem Polizisten: Mehr als 10.000 Bundesbedienstete haben Nebenjobs",
+      "teaser": "Wie viele Bundesbedienstete bei Ministerien und Polizeibehörden haben neben ihrer eigentlichen Arbeit noch eine Nebentätigkeit? Der Linken-Politiker Dietmar Bartsch hat nachgefragt.",
+      "url": "https://www.faz.net/aktuell/politik/inland/mehr-als-10-000-bundesbedienstete-haben-nebenjobs-accg-201820552.html",
+      "image_url": "https://media0.faz.net/image/w1200/95366ff41236/w5219h2936x0y334/202612/58ac972e-eee5-4534-bc4d-293b14a75248/beamte-der-bundespolizei.webp",
+      "image_title": "Beamte der Bundespolizei führen an einem Gate am Flughafen eine Einreisekontrolle durch – und viele jobben nebenbei."
+    },
+    {
+      "title": "Timing für Angriff: Warum kommt Trumps Eskalation im Irankrieg jetzt?",
+      "teaser": "Seit Monaten scheint ein diplomatischer Durchbruch zwischen Washington und Teheran in weiter Ferne – und die Angriffe auf Handelsschiffe nehmen zu. Warum folgt ausgerechnet jetzt die Offensive?",
+      "url": "https://www.faz.net/aktuell/politik/ausland/warum-kommt-trumps-eskalation-im-irankrieg-jetzt-accg-201820532.html",
+      "image_url": "https://media0.faz.net/image/w1100/f17f2daaee49/w3335h1876x11y0/202701/31ed1bea-5e38-474a-95cf-e0f410f60b32/das-israelische-militaer.webp",
+      "image_title": "Das israelische Militär stellte diese Aufnahme in der Nacht zur Verfügung. Sie soll einen Angriff auf eine iranische Militäranlage zeigen."
+    },
+    {
+      "title": "Wetterchaos: Überschwemmungen und Schlammlawinen in Kalifornien",
+      "teaser": "Vom Wetterphänomen El Niño verstärkte Winterstürme haben an der US-Westküste lebensbedrohliche Sturzfluten ausgelöst.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/ueberschwemmungen-und-schlammlawinen-in-kalifornien-accg-201820526.html",
+      "image_url": "https://media0.faz.net/image/w1100/4456d2727ee5/w11660h6559x0y651/202701/78237d55-0fac-4faf-81e5-14b71d24b88c/im-kalifornischen-santa.webp",
+      "image_title": "Im kalifornischen Santa Clarita wurden Wohnwagen von den Fluten mitgerissen."
+    },
+    {
+      "title": "Deutsche Inschriften: Unter dem Putz kommt das alte Breslau zum Vorschein",
+      "teaser": "1945 sollten in Polen alle deutschen Spuren verschwinden. Nun werden sie wieder ans Tageslicht geholt. Der jungen Generation geht es auch darum, die Wurzeln ihrer Heimat zu entdecken.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/inschriften-polen-entdeckt-die-spuren-deutscher-vergangenheit-201787889.html",
+      "image_url": "https://media0.faz.net/image/w1100/82f65c5f7b4b/w4844h2725x0y306/0e7479eb-3f50-48ec-8808-49cb9b0d8ecd-261204_PIL_Breslau_24.jpg/blick-auf-eine.webp",
+      "image_title": "Blick auf eine Fassadenbeschriftung in deutscher Sprache in Breslau im Dezember"
     },
     {
       "title": "Mord in Ungarn: Richtige Reaktion auf eine Gewalttat",
       "teaser": "Nach dem Mord an einem neun Jahre alten Roma-Mädchen in Ungarn setzt die Regierung von Péter Magyar ein wichtiges politisches Zeichen.",
       "url": "https://www.faz.net/aktuell/politik/ausland/mord-in-ungarn-peter-magyars-richtige-reaktion-201819537.html",
-      "image_url": "https://media0.faz.net/image/w1200/7c5a590c32f4/w2048h1152x0y159/202612/c6de5a3d-8a7c-4990-94cf-17237354c1dd/ungarns-ministerpraesident-p.webp",
-      "image_title": "Ungarns Ministerpräsident Péter Magyar legt am 31. Januar vor dem Haus der Familie des Mordopfers Blumen nieder."
-    },
-    {
-      "title": "Gitanas Nausėda: Euro-Optimist aus bitterer Erfahrung",
-      "teaser": "Litauens Präsident Gitanas Nausėda wirbt für Europa, weil er sowjetische Besatzung seines Landes erlebt hat. Nun übernimmt sein Land die EU-Ratspräsidentschaft.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/gitanas-nauseda-wirbt-fuer-europa-accg-201768251.html",
-      "image_url": "https://media0.faz.net/image/w1200/977f2a826a96/w6000h3375x0y313/202611/f7b92398-6642-4ef6-aef5-544a9ae4c5dc/litauens-praesident-gitanas.webp",
-      "image_title": "Litauens Präsident Gitanas Nausėda"
-    },
-    {
-      "title": "Neuer UN-Botschafter: Ein Loyalist für Trump in New York",
-      "teaser": "Trump wurde auf Lee Zeldin aufmerksam, als der ihn im ersten Amtsenthebungsverfahren verteidigte. Seither ist der EPA-Chef treuer Weggefährte des Präsidenten – und nun auch UN-Botschafter.",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/wer-ist-donald-trumps-neuer-un-botschafter-lee-zeldin-accg-201819345.html",
-      "image_url": "https://media0.faz.net/image/w1200/8afdf047d048/w5616h3159x0y336/202612/2a5f3bed-a8d2-4089-b26e-55e3b68678a5/lee-zeldin-chef-der-us.webp",
-      "image_title": "Lee Zeldin, Chef der US-Umweltschutzbehörde EPA, bei einem Termin mit Präsident Donald Trump im Oval Office am 21. Mai"
+      "image_url": "https://media0.faz.net/image/w100/ad56129402a8/w499h499x174y94/201911/1.6467800/reinhard-veser.webp",
+      "image_title": "Reinhard Veser"
     },
     {
       "title": "Bundeswehr zieht ab: Wieder eine gescheiterte UN-Mission",
       "teaser": "Das Ende der Unifil-Mission in Südlibanon bestätigt eine alte Einsicht: Friedensmissionen haben keinen Erfolg, wenn die Konfliktparteien nicht mitspielen.",
       "url": "https://www.faz.net/aktuell/politik/ausland/unifil-mission-in-libanon-gescheitert-was-das-fuer-berlin-bedeutet-201819415.html",
-      "image_url": "https://media0.faz.net/image/w1100/5dfe2b2c603a/w5500h3094x0y0/202612/7d8e86cb-8ef3-4811-af59-412606c9a57a/soldaten-der-unifil-truppe-am.webp",
-      "image_title": "Soldaten der Unifil-Truppe am 16. Dezember in Schebaa im Südosten Libanons"
-    },
-    {
-      "title": "Entsetzen in Ungarn: Neun Jahre altes Roma-Mädchen getötet",
-      "teaser": "In Ungarn ist ein Mädchen aus einer Roma-Familie mutmaßlich von einem Nachbarn erschossen worden. Ministerpräsident Magyar reiste an den Tatort und versprach den Roma Schutz.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/roma-maedchen-in-ungarn-erschossen-peter-magyar-reist-zum-tatort-accg-201819418.html",
-      "image_url": "https://media0.faz.net/image/w1100/5c9f4821ad94/w5807h3266x290y830/202612/05ecc556-af87-461a-8da9-b6af35539876/blumen-und-kerzen-vor-dem-haus.webp",
-      "image_title": "Blumen und Kerzen vor dem Haus der Familie des neunjährigen Roma-Mädchens im ungarischen Zalaszentbalazs"
-    },
-    {
-      "title": "Kult um Anführer: Chinas Sehnsucht nach dem starken Mann",
-      "teaser": "Junge Chinesen wenden sich inmitten der kriselnden Wirtschaft wieder dem kommunistischen Führer zu. Die Partei pflegt das Andenken – und hat Sorge davor.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/warum-mao-in-china-mehr-verehrt-wird-denn-je-accg-201758470.html",
-      "image_url": "https://media0.faz.net/image/w1100/008d8401554b/w6192h3483x0y593/202609/43601.0.2529508526/besucher-gedenken-am-8.webp",
-      "image_title": "Besucher gedenken am 8. September 2026 in Shaoshan Mao Tse-tungs"
+      "image_url": "https://media0.faz.net/image/w100/be1bd9113910/w328h328x419y144/201905/1.6185113/nikolas-busse.webp",
+      "image_title": "Nikolas Busse"
     },
     {
       "title": "Angriff auf Kuba: Trump findet immer einen Schuldigen, er selbst ist es nie",
@@ -184,32 +198,18 @@
       "image_title": "Tatjana Heid"
     },
     {
-      "title": "Bundeskanzlerwahl: Geheim ist besser",
-      "teaser": "Dass Merz erst im zweiten Wahlgang die absolute Mehrheit erhielt, ist noch kein Grund, die geheime Wahl des Kanzlers abzuschaffen.",
-      "url": "https://www.faz.net/aktuell/politik/inland/wahl-des-bundeskanzlers-geheim-ist-besser-201812860.html",
-      "image_url": "https://media0.faz.net/image/w100/66e1069ad8de/w466h466x272y61/201812/1.5934605/thomas-jansen.webp",
-      "image_title": "Thomas Jansen"
+      "title": "Gitanas Nausėda: Euro-Optimist aus bitterer Erfahrung",
+      "teaser": "Litauens Präsident Gitanas Nausėda wirbt für Europa, weil er sowjetische Besatzung seines Landes erlebt hat. Nun übernimmt sein Land die EU-Ratspräsidentschaft.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/gitanas-nauseda-wirbt-fuer-europa-accg-201768251.html",
+      "image_url": "https://media0.faz.net/image/w880/977f2a826a96/w6000h3375x0y313/202611/f7b92398-6642-4ef6-aef5-544a9ae4c5dc/litauens-praesident-gitanas.webp",
+      "image_title": "Litauens Präsident Gitanas Nausėda"
     },
     {
-      "title": "Nach dem US-Angriff: Der Eiertanz der AfD um Kuba",
-      "teaser": "Die Bundesregierung hat verhalten kritisch auf den amerikanischen Angriff auf Kuba reagiert. Nur die AfD zeigt mal wieder, dass ihr Deutschlands vitale Interessen egal sind.",
-      "url": "https://www.faz.net/aktuell/politik/inland/afd-und-der-us-angriff-auf-kuba-ein-eiertanz-gegen-deutsche-interessen-201812792.html",
-      "image_url": "https://media0.faz.net/image/w100/477d59537053/w491h491x214y101/201805/1.5611254/stephan-loewenstein.webp",
-      "image_title": "Stephan Löwenstein"
-    },
-    {
-      "title": "Fraktur: Warum Sie im neuen Jahr ins Gym gehen sollten",
-      "teaser": "Krafttraining ist angeblich nicht nur gut für den Körper, sondern auch für den Geist. Allerdings lässt der Fall des größten politischen Posers daran zweifeln.",
-      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-warum-sie-ins-gym-gehen-sollten-accg-201817472.html",
-      "image_url": "https://media0.faz.net/image/w880/f85653ba36ac/w1897h1067x836y542/201705/43600.0.1400616734/ein-kraftprotz-dem-sollte-man.webp",
-      "image_title": "Ein Kraftprotz: Dem sollte man lieber den letzten Spind überlassen. Aber Trump auch Kuba?"
-    },
-    {
-      "title": "Griechenland: Social-Media-Verbot für unter 15-Jährige tritt in Kraft",
-      "teaser": "Bürger sollen Konten von Kindern melden, Tech-Unternehmen die betreffenden Profile löschen. Doch wie geht Griechenland gegen Konzerne vor, die im Ausland sitzen?",
-      "url": "https://www.faz.net/aktuell/politik/ausland/social-media-verbot-fuer-unter-15-jaehrige-in-griechenland-accg-201818812.html",
-      "image_url": "https://media0.faz.net/image/w880/80c85a363713/w3600h2025x0y199/202701/bced71a7-ea42-4e38-b8d3-6b16b4996dc2/symbolbild-ein.webp",
-      "image_title": "Symbolbild: ein Smartphonedisplay mit Symbolen von Social-Media-Apps, darunter Facebook, Instagram, YouTube und WhatsApp."
+      "title": "Neuer UN-Botschafter: Ein Loyalist für Trump in New York",
+      "teaser": "Trump wurde auf Lee Zeldin aufmerksam, als der ihn im ersten Amtsenthebungsverfahren verteidigte. Seither ist der EPA-Chef treuer Weggefährte des Präsidenten – und nun auch UN-Botschafter.",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/wer-ist-donald-trumps-neuer-un-botschafter-lee-zeldin-accg-201819345.html",
+      "image_url": "https://media0.faz.net/image/w880/8afdf047d048/w5616h3159x0y336/202612/2a5f3bed-a8d2-4089-b26e-55e3b68678a5/lee-zeldin-chef-der-us.webp",
+      "image_title": "Lee Zeldin, Chef der US-Umweltschutzbehörde EPA, bei einem Termin mit Präsident Donald Trump im Oval Office am 21. Mai"
     },
     {
       "title": "Marschflugkörper: „Putin hat sich nicht entschuldigt, er hat eine Drohung ausgesprochen“",
@@ -268,25 +268,25 @@
       "image_title": "Zum Jahreswechsel 2024/2025 gehen in Berlin Feuerwerkskörper hinter der Oberbaumbrücke in den Nachthimmel hoch."
     },
     {
-      "title": "Kuba: Militär patrouilliert nach US-Angriffen auf Havannas Straßen",
-      "teaser": "Nach den US-Angriffen bezieht Kubas Militär auf Havannas Straßen Stellung. Kubas Präsident hält das Land in Alarmbereitschaft und fordert einen Dialog mit den USA.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/kuba-militaer-patrouilliert-nach-us-angriffen-in-havanna-accg-201818759.html",
-      "image_url": "https://media0.faz.net/image/w920/4b55a11911d3/w5806h2488x0y635/202612/e85dff4f-d898-4f08-aada-0f0203919211/ein-bewaffnetes.webp",
-      "image_title": "Ein bewaffnetes Militärfahrzeug und ein Soldat stehen am 31. Dezember 2026 am Rande des Revolutionsplatzes in Havanna Wache"
+      "title": "Entsetzen in Ungarn: Neun Jahre altes Roma-Mädchen getötet",
+      "teaser": "In Ungarn ist ein Mädchen aus einer Roma-Familie mutmaßlich von einem Nachbarn erschossen worden. Ministerpräsident Magyar reiste an den Tatort und versprach den Roma Schutz.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/roma-maedchen-in-ungarn-erschossen-peter-magyar-reist-zum-tatort-accg-201819418.html",
+      "image_url": "https://media0.faz.net/image/w920/56e501a51675/w6144h2633x0y1397/202612/05ecc556-af87-461a-8da9-b6af35539876/blumen-und-kerzen-vor-dem-haus.webp",
+      "image_title": "Blumen und Kerzen vor dem Haus der Familie des neunjährigen Roma-Mädchens im ungarischen Zalaszentbalazs"
     },
     {
-      "title": "Grenze zu Afghanistan: Mindestens 18 Soldaten bei Angriff in Pakistan getötet",
-      "teaser": "Die Gewalt in Pakistan nimmt zu, besonders in den Grenzprovinzen zu Afghanistan. Nun meldet das Militär schwere Verluste bei mehreren Einsätzen – was hinter der Eskalation steckt.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/mindestens-18-soldaten-bei-angriff-in-pakistan-getoetet-accg-201818638.html",
-      "image_url": "https://media0.faz.net/image/w1100/e46ad06758bc/w5447h3064x4y0/202612/3b7df7b5-d92e-4333-8fea-a111f31d5b29/begraebnis-eines-bei-einem.webp",
-      "image_title": "Begräbnis eines bei einem Angriff umgekommenen pakistanischen Soldaten: In den vergangenen Monaten hat die Gewalt in Pakistan zugenommen."
+      "title": "Kult um Anführer: Chinas Sehnsucht nach dem starken Mann",
+      "teaser": "Junge Chinesen wenden sich inmitten der kriselnden Wirtschaft wieder dem kommunistischen Führer zu. Die Partei pflegt das Andenken – und hat Sorge davor.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/warum-mao-in-china-mehr-verehrt-wird-denn-je-accg-201758470.html",
+      "image_url": "https://media0.faz.net/image/w1100/008d8401554b/w6192h3483x0y593/202609/43601.0.2529508526/besucher-gedenken-am-8.webp",
+      "image_title": "Besucher gedenken am 8. September 2026 in Shaoshan Mao Tse-tungs"
     },
     {
-      "title": "Landflucht in Spanien: Ein Bäcker auf Rädern, sonst nichts",
-      "teaser": "Sogar Lappland ist dichter besiedelt als das bergige Zentrum Spaniens. Findige Bürgermeister versuchen, ihre Dörfer vor dem Aussterben zu bewahren.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/spanien-wie-buergermeister-ihre-sterbenden-doerfer-retten-201781054.html",
-      "image_url": "https://media0.faz.net/image/w1100/ddf9f268518c/w1024h576x0y148/202612/5898a722-6856-45bc-b014-b7727ec8c05c/fast-ausgestorben-blick-ueber.webp",
-      "image_title": "Fast ausgestorben: Blick über La Cierva."
+      "title": "Griechenland: Social-Media-Verbot für unter 15-Jährige tritt in Kraft",
+      "teaser": "Bürger sollen Konten von Kindern melden, Tech-Unternehmen die betreffenden Profile löschen. Doch wie geht Griechenland gegen Konzerne vor, die im Ausland sitzen?",
+      "url": "https://www.faz.net/aktuell/politik/ausland/social-media-verbot-fuer-unter-15-jaehrige-in-griechenland-accg-201818812.html",
+      "image_url": "https://media0.faz.net/image/w1100/80c85a363713/w3600h2025x0y199/202701/bced71a7-ea42-4e38-b8d3-6b16b4996dc2/symbolbild-ein.webp",
+      "image_title": "Symbolbild: ein Smartphonedisplay mit Symbolen von Social-Media-Apps, darunter Facebook, Instagram, YouTube und WhatsApp."
     },
     {
       "title": "Rodríguez Castro: Der Gesprächspartner sagt viel aus über Kubas Machtsystem",
@@ -331,10 +331,17 @@
       "image_title": "Ukrainische Langstreckendrohnen des Typs An-196 Ljutyj an einem ungenannten Ort in der Ukraine"
     },
     {
+      "title": "Fraktur: Warum Sie im neuen Jahr ins Gym gehen sollten",
+      "teaser": "Krafttraining ist angeblich nicht nur gut für den Körper, sondern auch für den Geist. Allerdings lässt der Fall des größten politischen Posers daran zweifeln.",
+      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-warum-sie-ins-gym-gehen-sollten-accg-201817472.html",
+      "image_url": "https://media0.faz.net/image/w920/0efe3511f797/w2318h993x550y556/201705/43600.0.1400616734/ein-kraftprotz-dem-sollte-man.webp",
+      "image_title": "Ein Kraftprotz: Dem sollte man lieber den letzten Spind überlassen. Aber Trump auch Kuba?"
+    },
+    {
       "title": "Fraktur: Wenn Schwesig mit Merz Schlitten fährt",
       "teaser": "Gott sei Dank ist bald Weihnachten. Und noch Zeit, um Geschenke zu besorgen. Aber eigentlich hatten wir in diesem Jahr schon genug schöne Bescherungen.",
       "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-die-gefahren-die-auf-weihnachtsfeiern-lauern-accg-201788726.html",
-      "image_url": "https://media0.faz.net/image/w920/c9ab09bb96d2/w4793h2054x158y731/202011/43600.0.1401007998/das-wird-lustig-selbst-wenn.webp",
+      "image_url": "https://media0.faz.net/image/w1100/d3d560c35faa/w4327h2434x360y650/202011/43600.0.1401007998/das-wird-lustig-selbst-wenn.webp",
       "image_title": "Das wird lustig, selbst wenn dann auch noch Heil mit von der Rutschpartie ist."
     },
     {
@@ -343,13 +350,6 @@
       "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-wer-kann-schwesig-noch-aufhalten-accg-201766642.html",
       "image_url": "https://media0.faz.net/image/w1100/e5720e70093a/w2473h1391x1033y1173/202612/913366c3-b310-4bd0-8e80-0e24b5c94c4c/die-gruenen-wollen-uns-nicht.webp",
       "image_title": "Die Grünen wollen uns „nicht mehr auf den Sack gehen“. Was haben die bloß geraucht?"
-    },
-    {
-      "title": "Fraktur: Wo bleibt die Warnung vor „Dinner for One“?",
-      "teaser": "Manche meinen, die ARD übertreibe es mit ihren Mahnungen zum Schutz der Jugend vor gefährlichen Sendungen wie denen von Loriot. Sie sollte aber auch die Erziehung der Alten nicht vernachlässigen.",
-      "url": "https://www.faz.net/aktuell/politik/fraktur/fraktur-wo-bleibt-die-warnung-vor-dinner-for-one-201743887.html",
-      "image_url": "https://media0.faz.net/image/w1100/6316c192cb62/w819h461x237y318/202612/ff14f7ff-1786-403b-bd5d-02dace047484/dem-butler-an-die-waesche.webp",
-      "image_title": "Dem Butler an die Wäsche gehen wie Miss Sophie? Das geht gar nicht mehr!"
     },
     {
       "title": "Gershkovichs Bericht: Ein Journalist als Putins Geisel",

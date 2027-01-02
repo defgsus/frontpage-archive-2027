@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:48+00:00",
+  "timestamp": "2027-01-02T09:52:37+00:00",
   "url": "https://www.faz.net/aktuell/technik-motor/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Zelda Ocarina of time: Spiel mir die Zauberflöte",
+      "teaser": "Nach fast 30 Jahren erstrahlt „The Legend of Zelda: Ocarina of Time“ auf Nintendos Switch 2 in neuem Glanz. Mit prächtiger Aufmachung, orchestralen Soundeffekten und viel Nostalgie. Ein Wiedersehen, das sich lohnt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/digital/zelda-ocarina-of-time-im-test-accg-201796582.html"
+    },
+    {
       "title": "FAZ+Biathlon-Handschuhe: Was ein Schießgefühl",
       "teaser": "Biathleten brauchen Fingerlinge mit Feingefühl am Abzug. Kinetixx sagt: Kriegen wir hin.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/biathlon-handschuhe-fuer-spitzensportler-von-kinetixx-accg-201780856.html"
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/biathlon-handschuhe-fuer-spitzensportler-von-kinetixx-accg-201780856.html",
+      "image_url": "https://media0.faz.net/image/w1200/0dd19d7b1cb3/w6869h3864x732y1588/202612/9506751c-5438-4115-8e16-42a517faa7d3/massanfertigung-der-biathlon.webp",
+      "image_title": "Maßanfertigung: der Biathlon-Handschuh für den Franzosen Quentin Fillon Maillet"
     },
     {
       "title": "Fünf am Freitag: Erleuchtung zum neuen Jahr",
@@ -49,17 +56,17 @@
       "image_url": "https://media0.faz.net/image/w1200/514def87446c/w3840h2160x0y400/202612/aa8ac8dc-308a-4d23-abae-a155e9d59847/s-bgbeiurvaf.webp"
     },
     {
-      "title": "FAZ+Votivschiffe: Segel setzen in der Kirche",
-      "teaser": "Kirchenschiffsmodelle haben in Norddeutschland eine jahrhundertalte Tradition. Eine Spurensuche in Schwarz-Weiß.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/votivschiffe-in-kirchen-eine-norddeutsche-tradition-accg-201795134.html",
-      "image_url": "https://media0.faz.net/image/w1200/29ce510401b0/w3000h1687x0y656/202612/d18f8f3f-0550-41db-9662-7d7c37349614/segelschiff-vor-orgel.webp",
-      "image_title": "Segelschiff vor Orgel: Katharinenkirche in Middelhagen auf Rügen"
-    },
-    {
       "title": "Der F.A.Z.-Autoticker: Fahrtenschreiber",
       "teaser": "Lotus Esprit kehrt als Kleinserie zurück ++ Saab-Fahrer müssen Airbag-Rückruf selbst bezahlen ++ ZF will Abrollgeräusche mit Gegenschall dämpfen",
       "url": "https://www.faz.net/aktuell/technik-motor/auto-liveticker-neues-infotainment-fuer-porsche-faz-18137164.html",
       "image_url": "https://media0.faz.net/image/w1200/6a3620dffed8/w1600h900x0y0/202204/1.7951806/pp-1-7951806.webp"
+    },
+    {
+      "title": "FAZ+Votivschiffe: Segel setzen in der Kirche",
+      "teaser": "Kirchenschiffsmodelle haben in Norddeutschland eine jahrhundertalte Tradition. Eine Spurensuche in Schwarz-Weiß.",
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/votivschiffe-in-kirchen-eine-norddeutsche-tradition-accg-201795134.html",
+      "image_url": "https://media0.faz.net/image/w1100/29ce510401b0/w3000h1687x0y656/202612/d18f8f3f-0550-41db-9662-7d7c37349614/segelschiff-vor-orgel.webp",
+      "image_title": "Segelschiff vor Orgel: Katharinenkirche in Middelhagen auf Rügen"
     },
     {
       "title": "Testbilanz 2026: Währung Strom",
@@ -74,13 +81,6 @@
       "url": "https://www.faz.net/aktuell/technik-motor/technik/das-sind-die-besten-glaeser-fuer-spirituosen-accg-201797249.html",
       "image_url": "https://media0.faz.net/image/w1100/ce1b843eca59/w4000h2250x0y165/9ccf31b9-698f-4ea5-9c07-34831e3acb92-AV_Glaeser_171216_13.jpg/vier-nach-vier-eisch-riedel.webp",
       "image_title": "Vier nach vier: Eisch, Riedel, Zalto und Josephinenhütte"
-    },
-    {
-      "title": "Microlino legt nach: Das SUVli vom Zürisee",
-      "teaser": "Monteverdi? Da war doch mal was! In den 1970ern die vornehme Alternative zum edlen Range Rover, wird das Luxus-SUV zum Paten für den vermutlich kleinsten Geländewagen der Welt.",
-      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/microverdi-mini-suv-fuer-anfang-2028-geplant-accg-201781822.html",
-      "image_url": "https://media0.faz.net/image/w1100/950bf9743423/w4448h2502x923y312/202612/0e1e4676-f143-4012-84c5-98eeebae13dc/reiche-ernte-microlino-plant.webp",
-      "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
     },
     {
       "title": "Crashtest ohne Sinn: Euro Ndepp",
@@ -111,11 +111,11 @@
       "image_title": "Idyll: So stellen wir uns das vor. So ist es auch, wenn man ein paar Hinweise bedenkt."
     },
     {
-      "title": "FAZ+Uhr von Patek Philippe: Eine geht noch",
-      "teaser": "Patek Philippe hat mit einer Grand Complication im sportiven Look einen Zeitmesser geschaffen, der jede Uhrensammlung adelt und manche final krönt. Sofern Geld nicht so die vorderste Rolle spielt.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/patek-philippe-grand-complication-die-ultimative-exit-uhr-fuer-353-000-euro-accg-201773566.html",
-      "image_url": "https://media0.faz.net/image/w1100/e92c892e5e55/w3840h2160x0y360/202612/94aeaad4-91f1-4d5e-9af6-bc9b051f602c/bereichert-die-sammlung-patek.webp",
-      "image_title": "Bereichert die Sammlung: Patek Philippe Grand Complication"
+      "title": "Microlino legt nach: Das SUVli vom Zürisee",
+      "teaser": "Monteverdi? Da war doch mal was! In den 1970ern die vornehme Alternative zum edlen Range Rover, wird das Luxus-SUV zum Paten für den vermutlich kleinsten Geländewagen der Welt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/microverdi-mini-suv-fuer-anfang-2028-geplant-accg-201781822.html",
+      "image_url": "https://media0.faz.net/image/w1100/950bf9743423/w4448h2502x923y312/202612/0e1e4676-f143-4012-84c5-98eeebae13dc/reiche-ernte-microlino-plant.webp",
+      "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
     },
     {
       "title": "FAZ+Fans in Kalifornien: Die Opel-Gang aus Orange County",
@@ -146,10 +146,17 @@
       "image_title": "Ein starkes Team: Unsere Elf des Jahres 2026"
     },
     {
+      "title": "Microlino legt nach: Das SUVli vom Zürisee",
+      "teaser": "Monteverdi? Da war doch mal was! In den 1970ern die vornehme Alternative zum edlen Range Rover, wird das Luxus-SUV zum Paten für den vermutlich kleinsten Geländewagen der Welt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/microverdi-mini-suv-fuer-anfang-2028-geplant-accg-201781822.html",
+      "image_url": "https://media0.faz.net/image/w920/0a33a43f0135/w4718h2021x581y642/202612/0e1e4676-f143-4012-84c5-98eeebae13dc/reiche-ernte-microlino-plant.webp",
+      "image_title": "Reiche Ernte? Microlino plant einen Geländewagen für die Westentasche."
+    },
+    {
       "title": "FAZ+Im Test: DS NumÉro 7: Fern au weh",
       "teaser": "DS meldet sich mit Numéro 7 und frischem Schwung zurück. Die Franzosen offerieren ein wohltemperiertes SUV. Mit Schwächen in der Technik.",
       "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/ds-numero-7-im-test-schickes-suv-mit-wenig-reichweite-accg-201775596.html",
-      "image_url": "https://media0.faz.net/image/w920/317687ef8ef9/w3988h1709x979y1606/202612/04204e22-73f8-43e4-aaf1-3b7fac508944/ungeplanter-zwischenstopp-auf.webp",
+      "image_url": "https://media0.faz.net/image/w1100/101afea54f59/w3419h1923x1004y1484/202612/04204e22-73f8-43e4-aaf1-3b7fac508944/ungeplanter-zwischenstopp-auf.webp",
       "image_title": "Ungeplanter Zwischenstopp: Auf der Autobahn steigt der Verbrauch beträchtlich."
     },
     {
@@ -158,13 +165,6 @@
       "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/geprueft-subaru-uncharted-der-schoenere-toyota-c-hr-accg-201760755.html",
       "image_url": "https://media0.faz.net/image/w1100/af78ec57ed51/w7243h4074x357y1200/202612/f30fc120-8d01-4c17-b700-12dbbbf73a62/seltener-und-womoeglich.webp",
       "image_title": "Seltener und womöglich schöner: Subaru Uncahrted auf Basis des Toyota C-HR+"
-    },
-    {
-      "title": "FAZ+Test: Mercedes VLE: Van es mehr sein soll",
-      "teaser": "Mit dem VLE adelt Mercedes-Benz den Van zur elektrischen Grand Limousine für bis zu acht Personen. Viel Platz, kultivierter Fahrkomfort und flottes Laden gefallen, vermeidbare Mängel passen aber nicht zum teuren Anspruch.",
-      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/vanfact-wie-viel-limousine-im-mercedes-benz-vle-steckt-201760109.html",
-      "image_url": "https://media0.faz.net/image/w1100/b414e30a8811/w1404h790x55y97/202612/61327bea-11c4-48c7-80c5-b6e29c107a8a/van-der-fahrt-der-mercedes-vle.webp",
-      "image_title": "Van der Fahrt: Der Mercedes VLE 300 will das Nutzfahrzeuggenre hinter sich lassen."
     },
     {
       "title": "FAZ+Kaminöfen: Warme Gedanken",

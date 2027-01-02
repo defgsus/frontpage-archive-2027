@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:46+00:00",
+  "timestamp": "2027-01-02T09:52:28+00:00",
   "url": "https://www.heise.de/plus/",
   "response": {
     "status": 200
@@ -51,6 +51,17 @@
       "title": "NewsMobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
       "teaser": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
       "url": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html"
+    },
+    {
+      "title": "So entsteht eine Ultra-Nixie-Uhr",
+      "teaser": "Symbiose aus Alt und Neu: Aus 50 IN-12-Nixie-Röhren entsteht eine Uhr mit ESP32-S3, WLAN und Weboberfläche. Vom Schaltplan zur fertigen Nixie-Uhr.",
+      "url": "https://www.heise.de/ratgeber/So-entsteht-eine-Ultra-Nixie-Uhr-11536660.html",
+      "image_title": ","
+    },
+    {
+      "title": "Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+      "teaser": "Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?",
+      "url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html"
     },
     {
       "title": "c’t-Story: Oma, es ist so weit!",
@@ -129,18 +140,6 @@
       "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
     },
     {
-      "title": "Speicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
-      "teaser": "Hersteller von Speicherchips machen das Geschäft ihres Lebens. Ein erheblicher Teil der Einnahmen fließt an Investoren und in neue Werke.",
-      "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
-      "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
-    },
-    {
-      "title": "DMAIC für KI-Agenten: Warum statistische Qualitätssicherung an Grenzen stößt",
-      "teaser": "Ein Praxisbericht über den Versuch, KI-Agenten mit dem DMAIC-Ansatz aus dem Qualitätsmanagement systematisch zu verbessern – und warum das an Grenzen stößt.",
-      "url": "https://www.heise.de/hintergrund/DMAIC-fuer-KI-Agenten-Warum-statistische-Qualitaetssicherung-an-Grenzen-stoesst-11567882.html",
-      "image_title": "Abstrakte Darstellung eines neuronalen Netzes, das binäre Eingaben verarbeitet und in Programmcode überführt."
-    },
-    {
       "title": "Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?",
       "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html",
       "image_title": "Hyundai Ioniq 3 Prime"
@@ -153,6 +152,18 @@
     {
       "title": "E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
       "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html"
+    },
+    {
+      "title": "Speicherboom: Wohin das Geld der Speicherchip-Riesen fließt",
+      "teaser": "Hersteller von Speicherchips machen das Geschäft ihres Lebens. Ein erheblicher Teil der Einnahmen fließt an Investoren und in neue Werke.",
+      "url": "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html",
+      "image_title": "Ein vergoldetes RAM-Modul auf einem roten Kissen"
+    },
+    {
+      "title": "DMAIC für KI-Agenten: Warum statistische Qualitätssicherung an Grenzen stößt",
+      "teaser": "Ein Praxisbericht über den Versuch, KI-Agenten mit dem DMAIC-Ansatz aus dem Qualitätsmanagement systematisch zu verbessern – und warum das an Grenzen stößt.",
+      "url": "https://www.heise.de/hintergrund/DMAIC-fuer-KI-Agenten-Warum-statistische-Qualitaetssicherung-an-Grenzen-stoesst-11567882.html",
+      "image_title": "Abstrakte Darstellung eines neuronalen Netzes, das binäre Eingaben verarbeitet und in Programmcode überführt."
     },
     {
       "title": "UpdateWie der CCC zur größten Hackerparty Europas wurde",
@@ -226,17 +237,6 @@
       "teaser": "Neues Jahr, neue Vorsätze: Doch warum fällt es so schwer, sie durchzuhalten – und was lässt sich dagegen tun? Hilfe verschafft ein Blick in die Wissenschaft.",
       "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
       "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
-    },
-    {
-      "title": "SmartDNS: Schnelleres Internet mit schlauer Namensauflösung",
-      "teaser": "Die ideale DNS-Antwort lenkt Clients zur schnellsten Quelle, Adblocking gibts auf Wunsch dazu. SmartDNS läuft unter Linux, Windows WSL und OpenWrt.",
-      "url": "https://www.heise.de/ratgeber/SmartDNS-Schnelleres-Internet-mit-schlauer-Namensaufloesung-11530811.html",
-      "image_title": "Ein Mann steht an einem Empfangstresen und deutet auf einen Server"
-    },
-    {
-      "title": "Home Assistant: So gelingt Ihr Einstieg mit der Smart-Home-Zentrale für 160 Euro",
-      "teaser": "Mit Home Assistant lässt sich ein lokales, herstellerunabhängiges Smart Home aufbauen. Wir zeigen Hardware, Einrichtung und die erste Automation.",
-      "url": "https://www.heise.de/ratgeber/Home-Assistant-So-gelingt-Ihr-Einstieg-mit-der-Smart-Home-Zentrale-fuer-160-Euro-11524200.html"
     },
     {
       "title": "Heizung, Strom, FörderungPlanungsleitfaden für 2027",
@@ -316,6 +316,10 @@
       "image_title": "Elektroauto an der heimischen Wallbox"
     },
     {
+      "title": "Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+      "url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html"
+    },
+    {
       "title": "c’t-Story: Oma, es ist so weit!",
       "url": "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html"
     },
@@ -323,11 +327,6 @@
       "title": "Bit-Rauschen: Intel plant starken Start ins Jahr 2027",
       "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
       "image_title": "Aufmacher Kolumne Bit-Rauschen"
-    },
-    {
-      "title": "Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
-      "url": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html",
-      "image_title": "Mein Onkel"
     },
     {
       "title": "Backup to the Future: So nutzen Sie Apples Time Capsule trotz macOS 27",
@@ -345,19 +344,18 @@
       "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
     },
     {
+      "title": "SmartDNS: Schnelleres Internet mit schlauer Namensauflösung",
+      "url": "https://www.heise.de/ratgeber/SmartDNS-Schnelleres-Internet-mit-schlauer-Namensaufloesung-11530811.html",
+      "image_title": "Ein Mann steht an einem Empfangstresen und deutet auf einen Server"
+    },
+    {
+      "title": "Home Assistant: So gelingt Ihr Einstieg mit der Smart-Home-Zentrale für 160 Euro",
+      "url": "https://www.heise.de/ratgeber/Home-Assistant-So-gelingt-Ihr-Einstieg-mit-der-Smart-Home-Zentrale-fuer-160-Euro-11524200.html"
+    },
+    {
       "title": "Vom Morsefunk zum Remote-Betrieb: So krempelt Digitaltechnik den Amateurfunk um",
       "url": "https://www.heise.de/hintergrund/Vom-Morsefunk-zum-Remote-Betrieb-So-krempelt-Digitaltechnik-den-Amateurfunk-um-11507930.html",
       "image_title": "Konzentrische Kreise aus digitalen Ziffern auf blauem Hintergrund"
-    },
-    {
-      "title": "Gespräche mit lokaler KI führen: So schaffen Sie die Software-Basis",
-      "url": "https://www.heise.de/ratgeber/Gespraeche-mit-lokaler-KI-fuehren-So-schaffen-Sie-die-Software-Basis-11534898.html",
-      "image_title": ","
-    },
-    {
-      "title": "KI-Jahresrückblick 2026KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
-      "url": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html",
-      "image_title": "Eine lokale KI, dargstellt als kleiner Roboter, hebt mit einer Rakete von einer Grafikkarte ab."
     },
     {
       "title": "Beweisassistent Lean: Ein Beispiel zeigt, wie er funktioniert",

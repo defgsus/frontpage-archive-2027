@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:40+00:00",
+  "timestamp": "2027-01-02T09:52:20+00:00",
   "url": "https://www.volksstimme.de/kultur",
   "response": {
     "status": 200
@@ -43,6 +43,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Akustiker: „Elphi“-Klang wird dank Staub immer besser",
+      "url": "https://www.volksstimme.de/kultur/akustiker-elphi-klang-wird-dank-staub-immer-besser-4382691",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/02/2c432631-317f-47fa-9ff7-21678f805a68.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "Das Konzerthaus mit der markanten Welle ist längst ein Wahrzeichen der Stadt geworden. (Archivbild)",
+      "topic": "Konzerthaus an der Elbe"
+    },
     {
       "title": "„Spiegel“: Adenauer hatte Affäre mit Nachbarstochter",
       "url": "https://www.volksstimme.de/kultur/buch/spiegel-adenauer-hatte-affare-mit-nachbarstochter-4382581",
@@ -93,13 +100,6 @@
       "topic": "Moderatorin"
     },
     {
-      "title": "Baltische Sender boykottieren Wiener Neujahrskonzert",
-      "url": "https://www.volksstimme.de/kultur/baltische-sender-boykottieren-wiener-neujahrskonzert-4381917",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/30/54ae7b04-6328-4b6e-8a32-ad6d9ef533b1.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Das Wiener Neujahrskonzert soll unter der Leitung von Tugan Sokhiev stattfinden.",
-      "topic": "Solidarität mit Ukraine"
-    },
-    {
       "title": "Bei \"Elefant, Tiger & Co.\" verkündet: Beliebter Tierpfleger verlässt den Zoo in Leipzig",
       "url": "https://www.volksstimme.de/kultur/tv-und-streaming/zoo-leipzig-tierpfleger-abschied-hirmer-elefant-tiger-co-etc-mdr-4220748",
       "topic": "Nach 20 Jahren"
@@ -115,9 +115,9 @@
       "topic": "Streaming"
     },
     {
-      "title": "Ein Berliner für das Schauspielhaus",
-      "url": "https://www.volksstimme.de/kultur/ein-berliner-fur-das-schauspielhaus-997887",
-      "topic": "Theater"
+      "title": "\"Hat mich beschäftigt\": So ist das Verhältnis zwischen Horst Lichter und Johann Lafer heute",
+      "url": "https://www.volksstimme.de/kultur/tv-und-streaming/horst-lichter-johann-lafer-bares-fuer-rares-streit-tv-4257457",
+      "topic": "Streit mit \"Bares für Rares\"-Star?"
     },
     {
       "title": "Harry Potter: Rowling verteidigt Essiedu gegen Rassismus",

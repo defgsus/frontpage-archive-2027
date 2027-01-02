@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:38+00:00",
+  "timestamp": "2027-01-02T09:52:24+00:00",
   "url": "https://www.faz.net/aktuell/wirtschaft/",
   "response": {
     "status": 200
@@ -38,51 +38,58 @@
   ],
   "articles": [
     {
-      "title": "Hyperloop bekommt Teststrecke: Mit 1000 Stundenkilometern durch Deutschland",
+      "title": "Hyperloop bekommt Teststrecke: Mit 1000 Kilometern in der Stunde durch Deutschland",
       "teaser": "Elon Musk hat eine Idee aufgegriffen: Menschen werden in einer Art Rohrpost durchs Land geschossen. Jetzt lässt die Bundesregierung das testen.",
       "url": "https://www.faz.net/aktuell/wirtschaft/hyperloop-in-deutschland-bundesregierung-plant-teststrecke-fuer-1000-km-h-accg-201677937.html"
+    },
+    {
+      "title": "Regionale Wirtschaftsförderung: Strukturschwache Regionen im Rennen um Förder-Milliarden",
+      "teaser": "Das Förderinstrument zur „Verbesserung der regionalen Wirtschaftsstruktur“ wird neu justiert. Gehören die ostdeutschen Flächenländer zu den Verlierern?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/grw-reform-droht-ostdeutschland-weniger-foerderung-ab-2028-accg-201811074.html",
+      "image_url": "https://media0.faz.net/image/w1200/bd2d403e9566/w6144h3456x0y182/202612/3e75a874-c952-4a26-8208-2872c139617c/mit-grw-mitteln-soll-die.webp",
+      "image_title": "Mit GRW-Mitteln soll die Transformation ostdeutscher Raffineriestandorte wie in Schwedt beschleunigt werden."
+    },
+    {
+      "title": "Moderner Staat: Das alles kann die neue digitale Brieftasche",
+      "teaser": "Vom 2. Januar an können die Bürger ihren Personalausweis und Führerschein in der digitalen Brieftasche namens d-you verwahren. Was kann man damit tun?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/personalausweis-und-fuehrerschein-was-die-neue-digitale-brieftasche-d-you-kann-accg-201812786.html",
+      "image_url": "https://media0.faz.net/image/w1200/59f05ef7dc78/w5000h2812x0y260/202611/754403dc-c671-43eb-afa3-b492fe568a6e/bundesdigitalminister-karsten.webp",
+      "image_title": "Bundesdigitalminister Karsten Wildberger (CDU)"
+    },
+    {
+      "title": "Business-Ticker: Angriffe auf Iran treiben Ölpreis",
+      "teaser": "Auslandsgeschäft beschert BYD leichtes Absatzplus im Jahr 2026 +++ Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein +++ alle Neuigkeiten im Unternehmen-Liveblog",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+      "image_url": "https://media0.faz.net/image/w1200/653b7d60429a/w7764h4367x0y404/202612/627162ba-d47a-45b1-a8a8-7f0fe21b41df/schiffe-nahe-der-strasse-von.webp",
+      "image_title": "Schiffe nahe der Straße von Hormus am 31. Dezember"
+    },
+    {
+      "title": "Management: Mehr Frauen im Vorstand, aber weniger an der Spitze",
+      "teaser": "Der Frauenanteil in den Dax-Vorständen erreicht einen neuen Höchststand. Die Zahl der Dax-Chefinnen sinkt, aber auf den wichtigsten Sprungbrettern zur Spitze stehen mehr Frauen denn je.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/frauen-in-dax-vorstaenden-auf-rekordhoch-aber-seltener-an-der-spitze-accg-201809830.html",
+      "image_url": "https://media0.faz.net/image/w1100/458565c90334/w7817h4397x0y212/202612/53394c17-9848-4669-84de-84ee1d6bb53e/mehr-als-ein-drittel-der.webp",
+      "image_title": "Mehr als ein Drittel der Finanzressorts in Dax-40-Vorständen wird mittlerweile von Frauen geführt: bei Zalando seit dem vergangenen Jahr von Anna Dimitrova"
     },
     {
       "title": "Trotzdem steigen die Preise: Rekord für erneuerbaren Strom in der EU",
       "teaser": "Noch nie haben Sonne und Wind in der EU so viel Elektrizität erzeugt wie 2026. In Deutschland gab es aber keinen Spitzenwert, die Ausbauvorgaben wurden verfehlt.",
       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rekordanteil-erneuerbarer-energien-in-der-eu-aber-deutschland-verfehlt-ausbauziele-accg-201819526.html",
-      "image_url": "https://media0.faz.net/image/w1200/eadc5bd0f849/w3998h2249x0y375/202610/d3ec7f06-ea29-4681-a3ce-f0147e78871d/windkraftanlagen-drehen-sich.webp",
+      "image_url": "https://media0.faz.net/image/w1100/eadc5bd0f849/w3998h2249x0y375/202610/d3ec7f06-ea29-4681-a3ce-f0147e78871d/windkraftanlagen-drehen-sich.webp",
       "image_title": "Windkraftanlagen drehen sich hinter Solaranlagen in Zerbst in Sachsen-Anhalt."
     },
     {
       "title": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
       "teaser": "Ein neues Gesetz sperrt Automarken wie BYD bis 2042 vom amerikanischen Markt aus. Donald Trump verschärft auch den Handelskonflikt mit Kanada.",
       "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html",
-      "image_url": "https://media0.faz.net/image/w1200/706324b5de7c/w3667h2063x0y101/202701/52ceee09-bb0f-4e83-a6c2-a2773a370ccd/verschaerft-die.webp",
+      "image_url": "https://media0.faz.net/image/w1100/706324b5de7c/w3667h2063x0y101/202701/52ceee09-bb0f-4e83-a6c2-a2773a370ccd/verschaerft-die.webp",
       "image_title": "Verschärft die Handelskonflikte: Donald Trump auf einer Silvesterfeier in seinem Privatklub Mar-a-Lago in Florida."
-    },
-    {
-      "title": "Business-Ticker: Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein",
-      "teaser": "BMW und Mercedes rufen in China Hunderttausende Autos zurück +++ China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ alle Neuigkeiten im Unternehmen-Liveblog",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-grossbritannien-fuehrt-generationen-verkaufsverbot-fuer-tabakwaren-ein-faz-200452404.html",
-      "image_url": "https://media0.faz.net/image/w1200/0ac2e9c714a8/w1954h1099x0y112/202007/43600.0.60684063/grossbritannien-hat-am-freitag.webp",
-      "image_title": "Großbritannien hat am Freitag als erstes europäisches Land ein Tabak-Verkaufsverbot für alle am oder nach dem 1. ⁠Januar 2009 Geborenen eingeführt."
-    },
-    {
-      "title": "Volle wartezimmer: „Die Fachärzteschaft ist frustriert, sie glaubt der Politik nichts mehr“",
-      "teaser": "Im Gesundheitswesen muss gespart werden. Der Fachärzte-Verbandschef erwartet deswegen längere Wartezeiten, Praxisschließungen und weniger Umsatz. Und er regt eine Debatte über teure Arzneien mit wenig Wirkung am Lebensende an.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/dirk-heinrich-warnt-spargesetze-kosten-kassenpatienten-30-prozent-ihrer-termine-accg-201818933.html",
-      "image_url": "https://media0.faz.net/image/w1100/04479cac814e/w4512h2538x0y460/202402/43601.0.139362287/volle-wartebereiche-die.webp",
-      "image_title": "Volle Wartebereiche: Die deutschen Fachärzte erwarten, dass sie wegen der neuen Spargesetze im Gesundheitswesen die Terminangebote für Kassenpatienten um bis zu 30 Prozent verringern müssen."
     },
     {
       "title": "Ausufernde Kosten: Die unangenehme Debatte über teure Therapien ist nötig",
       "teaser": "Wie sinnvoll sind teure Therapien auf Kosten der Kassen, wenn sie das Leben kaum verlängern? Darüber muss man reden. Die üblichen Reflexe helfen nicht weiter.",
       "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/gesundheitsreform-warum-die-unangenehme-debatte-ueber-teure-therapien-noetig-ist-201819331.html",
-      "image_url": "https://media0.faz.net/image/w1100/ea5086ddad55/w2000h1125x0y938/202612/3d7567b1-33f1-43e3-8b26-8f4d91f05903/die-alternde-gesellschaft.webp",
-      "image_title": "Die alternde Gesellschaft treibt die Gesundheitskosten in die Höhe."
-    },
-    {
-      "title": "Wichtige Personalien: Diese Namen sollten Sie sich fürs neue Jahr merken",
-      "teaser": "Kann sich Oliver Blume an der Spitze von VW halten? Wie sehr krempelt Manuela Schwesig die SPD um? Diese sieben Persönlichkeiten werden 2027 wichtig.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/von-oliver-blume-bis-manuela-schwesig-diese-sieben-persoenlichkeiten-werden-2027-wichtig-accg-201809604.html",
-      "image_url": "https://media0.faz.net/image/w1100/5ccf4253b0f4/w6144h3456x0y527/202612/f4fcc106-40cf-47bc-b9e5-46377013f170/steht-vor-einem-weiteren.webp",
-      "image_title": "Steht vor einem weiteren schwierigen Jahr: VW-Chef Oliver Blume"
+      "image_url": "https://media0.faz.net/image/w100/9e0eaa327aa0/w432h432x271y73/201406/1.2973535/christian-geinitz.webp",
+      "image_title": "Christian Geinitz"
     },
     {
       "title": "Steuererhöhungen: Politik gegen die Mitte",
@@ -148,13 +155,6 @@
       "image_title": "Stefan Paravicini"
     },
     {
-      "title": "Kampf um Ressourcen: Ohne Naturschutz kein Wirtschaftswachstum",
-      "teaser": "Die Wirtschaft ist auf intakte Ökosysteme angewiesen. Doch die Union scheint ihrem eigenen Bekenntnis zu misstrauen, dass der Schutz natürlicher Ressourcen von zentraler Bedeutung ist.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/naturschutz-und-wirtschaft-warum-intakte-oekosysteme-unverzichtbar-sind-accg-201783547.html",
-      "image_url": "https://media0.faz.net/image/w100/f3048ffb938a/w462h462x240y66/202206/1.8104698/katja-gelinsky.webp",
-      "image_title": "Katja Gelinsky"
-    },
-    {
       "title": "FAZ+Die VW-Story – Folge 6: Endspiel um VW",
       "teaser": "Podcast",
       "url": "https://www.faz.net/podcasts/vw-story/vw-podcast-endspiel-um-volkswagen-stirbt-die-autoindustrie-200888443.html",
@@ -185,18 +185,18 @@
       "url": "https://www.faz.net/podcasts/vw-story/vw-story-als-sich-betriebsraete-luxusreisen-und-prostituierte-vom-konzern-bezahlen-liessen-faz-podcast-200852342.html"
     },
     {
-      "title": "Tierschutz: 40 Jahre bis zum Ende der Käfighaltung",
-      "teaser": "Die EU-Kommission will den Tierschutz in Geflügelbetrieben verbessern. Neue Standards sollen auch für Importe gelten. Aber der Weg ist lang, und es bleiben Lücken.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-plant-kaefigverbot-fuer-legehennen-40-jahre-bis-zum-ziel-accg-201801482.html",
-      "image_url": "https://media0.faz.net/image/w880/92f3df266fe1/w6000h3375x0y625/202612/d35b7fe4-1d83-40dc-89e1-dbb4cb7d0bfb/legehennen-hocken-im-modernen.webp",
-      "image_title": "Legehennen hocken im modernen mobilen Hühnerstall des Biohofs Theiß in Grünberg-Lumda. Tagsüber können sie jederzeit nach draußen auf die Wiesenfläche laufen."
+      "title": "Volle wartezimmer: „Die Fachärzteschaft ist frustriert, sie glaubt der Politik nichts mehr“",
+      "teaser": "Im Gesundheitswesen muss gespart werden. Der Fachärzte-Verbandschef erwartet deswegen längere Wartezeiten, Praxisschließungen und weniger Umsatz. Und er regt eine Debatte über teure Arzneien mit wenig Wirkung am Lebensende an.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/dirk-heinrich-warnt-spargesetze-kosten-kassenpatienten-30-prozent-ihrer-termine-accg-201818933.html",
+      "image_url": "https://media0.faz.net/image/w880/04479cac814e/w4512h2538x0y460/202402/43601.0.139362287/volle-wartebereiche-die.webp",
+      "image_title": "Volle Wartebereiche: Die deutschen Fachärzte erwarten, dass sie wegen der neuen Spargesetze im Gesundheitswesen die Terminangebote für Kassenpatienten um bis zu 30 Prozent verringern müssen."
     },
     {
-      "title": "FAZ+Hohe preise: „Mit diesen Lohnkosten kommt niemand gegen die spanische Tomate an“",
-      "teaser": "Viele Menschen empören sich über höhere Lebensmittelpreise. Zwei Professoren diskutieren, wer sich hier die Taschen füllt – und ob die Macht der Supermärkte zu groß ist.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wer-ist-schuld-an-den-hohen-preisen-fuer-lebensmittel-accg-201795875.html",
-      "image_url": "https://media0.faz.net/image/w880/90dff4510358/w6145h3457x0y545/202612/1ec61e53-fa98-498c-9e86-ee3b2f489e52/ein-supermarktmitarbeiter.webp",
-      "image_title": "Ein Supermarktmitarbeiter sortiert Waren in einem Kühlregal."
+      "title": "Wichtige Personalien: Diese Namen sollten Sie sich fürs neue Jahr merken",
+      "teaser": "Kann sich Oliver Blume an der Spitze von VW halten? Wie sehr krempelt Manuela Schwesig die SPD um? Diese sieben Persönlichkeiten werden 2027 wichtig.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/von-oliver-blume-bis-manuela-schwesig-diese-sieben-persoenlichkeiten-werden-2027-wichtig-accg-201809604.html",
+      "image_url": "https://media0.faz.net/image/w880/5ccf4253b0f4/w6144h3456x0y527/202612/f4fcc106-40cf-47bc-b9e5-46377013f170/steht-vor-einem-weiteren.webp",
+      "image_title": "Steht vor einem weiteren schwierigen Jahr: VW-Chef Oliver Blume"
     },
     {
       "title": "FAZ+Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
@@ -248,10 +248,17 @@
       "image_title": "1"
     },
     {
+      "title": "Tierschutz: 40 Jahre bis zum Ende der Käfighaltung",
+      "teaser": "Die EU-Kommission will den Tierschutz in Geflügelbetrieben verbessern. Neue Standards sollen auch für Importe gelten. Aber der Weg ist lang, und es bleiben Lücken.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-plant-kaefigverbot-fuer-legehennen-40-jahre-bis-zum-ziel-accg-201801482.html",
+      "image_url": "https://media0.faz.net/image/w920/3d83add96c1a/w6000h2571x0y1364/202612/d35b7fe4-1d83-40dc-89e1-dbb4cb7d0bfb/legehennen-hocken-im-modernen.webp",
+      "image_title": "Legehennen hocken im modernen mobilen Hühnerstall des Biohofs Theiß in Grünberg-Lumda. Tagsüber können sie jederzeit nach draußen auf die Wiesenfläche laufen."
+    },
+    {
       "title": "Der große Überblick: Das ändert sich alles 2027",
       "teaser": "Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.",
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
-      "image_url": "https://media0.faz.net/image/w920/aff01f603747/w6000h2571x0y714/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
+      "image_url": "https://media0.faz.net/image/w1100/a81560124d52/w6000h3375x0y313/202612/538fd185-90a1-459b-849f-2b4901f8f8a5/kindergeld-ohne-antrag-eltern.webp",
       "image_title": "Kindergeld ohne Antrag: Eltern sollen vom kommenden Jahr an mit etwas weniger Bürokratie konfrontiert sein."
     },
     {
@@ -262,16 +269,17 @@
       "image_title": "Anstellen bitte: Viele Autofahrer wollen an der Zapfsäule vor dem Jahreswechsel nochmal vom Tankrabatt profitieren."
     },
     {
-      "title": "Des Rätsels Lösung: Das sind die Gewinner des F.A.S-Jahresquiz",
-      "teaser": "Was wissen Sie von 2026? So hat die F.A.S. im großen Jahresquiz gefragt. Tausende Leser haben mitgemacht. Hier sind die Gewinner.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/f-a-s-jahresquiz-2026-das-raetsel-ist-geloest-das-sind-die-gewinner-accg-201797408.html",
-      "image_url": "https://media0.faz.net/image/w1100/3c9b1aa78fda/w2440h1372x586y707/202612/46ee431d-4401-4cf0-a691-85ff81206bd9/sbmlvd7untmr.webp"
+      "title": "FAZ+Hohe preise: „Mit diesen Lohnkosten kommt niemand gegen die spanische Tomate an“",
+      "teaser": "Viele Menschen empören sich über höhere Lebensmittelpreise. Zwei Professoren diskutieren, wer sich hier die Taschen füllt – und ob die Macht der Supermärkte zu groß ist.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wer-ist-schuld-an-den-hohen-preisen-fuer-lebensmittel-accg-201795875.html",
+      "image_url": "https://media0.faz.net/image/w920/8dfa6882ab97/w6145h2633x0y957/202612/1ec61e53-fa98-498c-9e86-ee3b2f489e52/ein-supermarktmitarbeiter.webp",
+      "image_title": "Ein Supermarktmitarbeiter sortiert Waren in einem Kühlregal."
     },
     {
       "title": "„Artificial“: Eine Horrorgeschichte aus dem Silicon Valley",
       "teaser": "OpenAI ist Stoff für einen Kinofilm geworden. „Artificial“ zeichnet ein düsteres Bild von Künstlicher Intelligenz – und stellt Vorstandschef Sam Altman als Antihelden dar, dem nicht zu trauen ist.",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/artificial-eine-horrorgeschichte-aus-dem-silicon-valley-accg-201813076.html",
-      "image_url": "https://media0.faz.net/image/w920/21b74773f1e2/w6000h2571x0y714/202612/163246c5-c698-4a11-a28e-5f6acd950763/gegenpole-andrew-garfield.webp",
+      "image_url": "https://media0.faz.net/image/w1100/7184b680d89f/w6000h3375x0y182/202612/163246c5-c698-4a11-a28e-5f6acd950763/gegenpole-andrew-garfield.webp",
       "image_title": "Gegenpole: Andrew Garfield (links) als Sam Altman und Yura Borisov als Ilya Sutskever"
     },
     {
@@ -280,13 +288,6 @@
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-als-chance-was-deutschland-von-einem-tech-powerhouse-lernen-kann-accg-201811788.html",
       "image_url": "https://media0.faz.net/image/w1100/85eaa88fb184/w6144h3456x0y320/202610/4b8195dc-74b4-42bf-8493-2d4b29bc2a15/volkswagens-mann-in-china-ralf.webp",
       "image_title": "Volkswagens Mann in China: Ralf Brandstätter"
-    },
-    {
-      "title": "Ende von Lufthansa Cityline: Die Kündigung kam zum Fest",
-      "teaser": "Das Aus für den Lufthansa-Betrieb Cityline ist besiegelt. Flugbegleitern, die eine Option nicht annahmen, wurde gekündigt. Auch Cityline-Piloten sind in Sorge – zumal eine Altersteilzeitregelung zum Problem wird.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-cityline-kuendigungen-vor-weihnachten-und-sorgen-der-piloten-201815382.html",
-      "image_url": "https://media0.faz.net/image/w1100/112940a50c61/w4761h2678x382y0/202612/97588a1a-d75b-4fae-968b-8c4afea7bff1/cityline-schliessung-300.webp",
-      "image_title": "Cityline-Schließung: 300 Flugbegleitern, die eine Option nicht annahmen, wird gekündigt."
     },
     {
       "title": "Immobilien vor Gericht: Wiederholtes Feuerwerk auf dem Balkon kann zur Kündigung führen",
@@ -345,11 +346,11 @@
       "image_title": "Ein Stromzähler zeigt in einem Mietshaus die verbrauchten Kilowattstunden an."
     },
     {
-      "title": "FAZ+Furcht vor der Dürre: Geht der Welt das Trinkwasser aus?",
-      "teaser": "Fischer in Brasilien, Rechenzentren in Indien, Landwirte in Karoo: Trotz aller Fortschritte fehlt Trinkwasser in vielen Regionen. Es drohen Dürren und Konflikte.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/trinkwasser-wird-knapp-wie-duerre-und-konflikte-die-welt-bedrohen-accg-201751247.html",
-      "image_url": "https://media0.faz.net/image/w1100/d5dacc3a40d0/w4000h2250x0y209/202612/6047a85d-d02e-48f2-8592-a936dd49de8f/auf-dieser-luftaufnahme-ist.webp",
-      "image_title": "Auf dieser Luftaufnahme ist das Schiff „Comandante Bob“ während der Niedrigwassersaison in den Flüssen des Amazonas bei Anavilhana zu sehen."
+      "title": "Kampf um Ressourcen: Ohne Naturschutz kein Wirtschaftswachstum",
+      "teaser": "Die Wirtschaft ist auf intakte Ökosysteme angewiesen. Doch die Union scheint ihrem eigenen Bekenntnis zu misstrauen, dass der Schutz natürlicher Ressourcen von zentraler Bedeutung ist.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/naturschutz-und-wirtschaft-warum-intakte-oekosysteme-unverzichtbar-sind-accg-201783547.html",
+      "image_url": "https://media0.faz.net/image/w1100/febfdd71714c/w1790h1007x0y153/202604/43601.0.1969158160/damit-es-kuenftig-noch.webp",
+      "image_title": "Damit es künftig noch Eisvögel gibt, reicht es nicht, die Verbindung zur Natur durch Vogelmotive auf den neuen Eurobanknoten durch Vogelmotive zu symbolisieren."
     },
     {
       "title": "Ordnung der Wirtschaft: Die Risiken der Künstlichen Intelligenz einfangen",

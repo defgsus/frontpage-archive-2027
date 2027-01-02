@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:51+00:00",
+  "timestamp": "2027-01-02T09:52:32+00:00",
   "url": "https://www.spiegel.de/wirtschaft/",
   "response": {
     "status": 200
@@ -37,6 +37,12 @@
     }
   ],
   "articles": [
+    {
+      "title": "Gleichstellung im Topmanagement Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+      "teaser": "In den Vorständen der Dax-Konzerne gibt es so viele Frauen wie nie – Männer bleiben jedoch in der Überzahl. In der zweiten Börsenliga sinkt der Frauenanteil in der Chefetage sogar.",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/gleichstellung-frauenanteil-in-dax-vorstaenden-erreicht-rekordhoch-a-417468b9-2804-461c-b506-34bfb8a4f301",
+      "image_title": "Frauenanteil in Dax-Vorständen steigt auf Rekordhoch - Kay Nietfeld / dpa"
+    },
     {
       "title": "Wegen technischer Mängel BMW und Mercedes rufen in China fast 800.000 Autos zurück",
       "teaser": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.",
@@ -154,13 +160,6 @@
       "teaser": "Wer gemeinsam erbt, lernt die Familie kennen – das ist oft zermürbend. Anwältin Verena Höllthaler weiß, was da alles schiefgehen kann und wie Sie heil wieder rauskommen. Ein Interview von Matthias Kaufmann",
       "url": "https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6",
       "image_title": "»In jeder Erbengemeinschaft mit Immobilien schlummert eine Zeitbombe« - Ingrid Michel / plainpicture"
-    },
-    {
-      "title": "Vorsorge Notfallordner – diese Dokumente sollten Sie immer parat haben",
-      "teaser": "Tun Sie sich und Ihrer Familie einen Gefallen: Legen Sie einen Notfallordner an. Jetzt ist die Zeit, darüber zu sprechen. Und hier erfahren Sie, was hineingehört. Von Matthias Kaufmann",
-      "url": "https://www.spiegel.de/wirtschaft/service/vorsorge-welche-dokumente-in-ihren-notfallordner-gehoeren-a-5cd83c97-7e06-4748-8e1f-0b0f4a78f315",
-      "image_title": "Notfallordner – diese Dokumente sollten Sie immer parat haben - Anja Schieben / plainpicture",
-      "author": "Matthias Kaufmann"
     }
   ]
 }

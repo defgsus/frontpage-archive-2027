@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:47+00:00",
+  "timestamp": "2027-01-02T09:52:37+00:00",
   "url": "https://www.faz.net/aktuell/rhein-main/",
   "response": {
     "status": 200
@@ -44,51 +44,51 @@
   ],
   "articles": [
     {
+      "title": "Sorge um Nachwuchs: „Archäologie ist kein Orchideenfach, das eigenen Hobbys nachgeht“",
+      "teaser": "An der Universität in Frankfurt könnte der letzte reguläre Lehrstuhl für Vor- und Frühgeschichte in Hessen wegfallen. Für den Leiter der Landesarchäologie wäre das eine „Katastrophe“.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/uni-frankfurt-droht-hessens-letztem-lehrstuhl-fuer-vor-und-fruehgeschichte-das-aus-accg-201781384.html"
+    },
+    {
+      "title": "Frankfurter Gesichter: Jan-Hendrik Meidinger ist in der neuen, alten Heimat",
+      "teaser": "Jan-Hendrik Meidinger leitet das Hotel Kennedy 89 in Frankfurt. Nach 30 Jahren in Asien erscheint ihm die Stadt am Main ziemlich klein – und ziemlich herausfordernd.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hotel-kennedy-89-in-frankfurt-am-wochenende-viele-zimmer-leer-accg-201801556.html",
+      "image_url": "https://media0.faz.net/image/w1200/14fd03284227/w8256h4644x0y430/202603/43601.0.1850389199/an-seinem-arbeitsplatz.webp",
+      "image_title": "An seinem Arbeitsplatz: Meidinger im Kennedy 89"
+    },
+    {
+      "title": "Warnung vor Hochwasser: Kreis installiert Sensoren, die Daten an die KI liefern",
+      "teaser": "Weil in den nächsten Jahren Starkregenereignisse als Folge des Klimawandels nicht ausgeschlossen sind, treibt der Landkreis Bergstraße sein Frühwarnsystem voran.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/landkreis-bergstrasse-baut-hochwasser-fruehwarnsystem-mit-ki-und-150-sensoren-accg-201811891.html",
+      "image_url": "https://media0.faz.net/image/w1200/6a68d5babbfe/w4472h2516x0y84/202304/43600.0.1666160799/nicht-immer-so-friedlich-die.webp",
+      "image_title": "Nicht immer so friedlich: Die Weschnitz, die vom Odenwald bis zum Rhein durch den Kreis Bergstraße fließt, kann bei Starkregen zur Gefahr werden."
+    },
+    {
+      "title": "Rhein-Main-Liveblog: Mehr Schmierereien an Frankfurter Bahnhöfen",
+      "teaser": "Betrunkener zündelt in Notaufnahme und verletzt Pflegekraft ++++ Bestellung unvollständig: Mann schießt Essenslieferanten mit Pfefferpistole ins Gesicht +++ Dutzende Brände in der Silvesternacht in ganz Hessen +++ Liveblog zu Rhein-Main und Hessen",
+      "url": "https://www.faz.net/aktuell/rhein-main/mehr-schmierereien-an-frankfurter-bahnhoefen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "image_url": "https://media0.faz.net/image/w1200/bb8c0a80f636/w5568h3132x0y290/202701/3c77c6a1-f68d-45ed-9068-737ee2db0d79/die-deutsche-bahn-setzt-mobile.webp",
+      "image_title": "Die Deutsche Bahn setzt mobile Handwerkerteams ein, um Schmierereien in Bahnhöfen entfernen zu lassen."
+    },
+    {
       "title": "Pläne für 2027: Mit Kuckuck und Bargeld durch das neue Jahr",
       "teaser": "Jeden Einkauf mit Kreditkarte zu erledigen, ist nicht immer eine gute Idee. Warum wir im nächsten Jahr wieder mehr bar bezahlen wollen und uns schon auf den nächsten Radurlaub freuen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/plaene-fuer-2027-zurueck-zum-bargeld-und-seltener-ins-uber-accg-201810910.html"
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/plaene-fuer-2027-zurueck-zum-bargeld-und-seltener-ins-uber-accg-201810910.html",
+      "image_url": "https://media0.faz.net/image/w1100/7194b003ef98/w3000h1687x0y0/202005/43600.0.60608160/guenstig-und-entspannend.webp",
+      "image_title": "Günstig und entspannend: Radurlaub in Deutschland"
     },
     {
       "title": "Unheilig: Fans feiern Rückkehr des Grafen",
       "teaser": "Die Band Unheilig wird in der Frankfurter Festhalle umjubelt, als sei sie nie weg gewesen.",
       "url": "https://www.faz.net/aktuell/rhein-main/kultur/unheilig-feiern-rueckkehr-in-der-festhalle-accg-201818877.html",
-      "image_url": "https://media0.faz.net/image/w1200/bc4d84e00c43/w5760h3240x0y300/433a10a2-e56c-449c-9f24-c9e17281e1bf-Unheilig-365.jpg/geboren-um-im-rampenlicht-zu.webp",
+      "image_url": "https://media0.faz.net/image/w1100/bc4d84e00c43/w5760h3240x0y300/433a10a2-e56c-449c-9f24-c9e17281e1bf-Unheilig-365.jpg/geboren-um-im-rampenlicht-zu.webp",
       "image_title": "Geboren, um im Rampenlicht zu stehen: Der Graf, Sänger der Band Unheilig, während des Konzerts in der Frankfurter Festhalle"
     },
     {
-      "title": "Energiepreise 2027: Berlin hat die Stromrechnung gerettet",
-      "teaser": "Wer die Entwicklungen an den Energiemärkten seit Beginn des Irankriegs verfolgt hat, musste das Schlimmste vom eigenen Versorger befürchten. Doch die Preiserhöhungen zum Jahreswechsel fallen glimpflich aus.",
-      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/strom-und-gas-in-frankfurt-und-hessen-wo-es-2027-besonders-teuer-wird-accg-201812181.html",
-      "image_url": "https://media0.faz.net/image/w1200/3b2dbac2e542/w3240h1822x0y335/b78d8e9f-625b-46e8-a419-8f2a6fa46b69-MainovaKraftwerk4-1762450.jpg/das-energiezentrum-frankfurts.webp",
-      "image_title": "Das Energiezentrum Frankfurts: Stromleitungen führen vom neuen Kraftwerk der Mainova in die Stadt."
-    },
-    {
-      "title": "Rhein-Main-Liveblog: Betrunkener zündelt in Notaufnahme und verletzt Pflegekraft",
-      "teaser": "Bestellung unvollständig: Mann schießt Essenslieferanten mit Pfefferpistole ins Gesicht +++ Dutzende Brände in der Silvesternacht in ganz Hessen +++ Leichtes Hochwasser an Neujahr erwartet +++ Liveblog zu Rhein-Main und Hessen",
-      "url": "https://www.faz.net/aktuell/rhein-main/betrunkener-schlaegt-im-weilburger-krankenhaus-eine-pflegekraft-zu-boden-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "image_url": "https://media0.faz.net/image/w1200/e7ee3a3af4f9/w5417h3047x0y282/202610/18b47595-5985-4ec6-8b36-7495991fa425/wegweiser-in-richtung.webp",
-      "image_title": "Wegweiser in Richtung Notaufnahme: Immer häufiger kommt es vor, dass dort Ärzte und Pflegekräfte angegriffen werden."
-    },
-    {
-      "title": "Hessens höchster Berg: Wintersportsaison auf der Wasserkuppe beginnt",
-      "teaser": "Zunächst wird am Samstag nur die Ski- und Rodelarena auf Hessens höchstem Berg geöffnet. Dank Neuschnee und künstlicher Beschneiung sollen bald auch die ersten Skilifte folgen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wintersport-auf-der-wasserkuppe-rodel-und-kinderpiste-oeffnen-am-2-1-2027-accg-201819978.html",
-      "image_url": "https://media0.faz.net/image/w1100/bb366964c88c/w3000h1687x0y156/202601/43601.0.1639550521/laeuft-am-samstag-wieder-an.webp",
-      "image_title": "Läuft am Samstag wieder an: Der Zauberteppich an der Kinderpiste auf der Wasserkuppe"
-    },
-    {
-      "title": "Vorsätze für 2027: Alle könnten etwas abrüsten",
-      "teaser": "Mehr Sport, gewiss, aber auch: mehr Regieren. Einige Vorschläge für gute Vorsätze für das neue Jahr.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gute-vorsaetze-fuer-2027-fuer-frankfurt-abruesten-und-regieren-201812186.html",
-      "image_url": "https://media0.faz.net/image/w1100/0c7d88d5c002/w4660h2621x282y0/59da4eee-b6ef-44d9-83c8-df12a28d1a29-15_20261216_201738457_Skyline_LUBA.jpg/was-bringt-das-neue-jahr-in.webp",
-      "image_title": "Was bringt das neue Jahr in der Region? Die Frankfurter Skyline in der Dämmerung."
-    },
-    {
-      "title": "Jahreswechsel in Hessen: Polizei kontrolliert an Silvester in Frankfurt 2200 Personen",
-      "teaser": "Die Silvesternacht ist ruhiger als in den Vorjahren verlaufen. Dafür waren allein in Frankfurt 1500 Polizisten im Dienst. Vielerorts löste Feuerwerk Brände aus, mehrmals flogen Böller gegen Sicherheitskräfte.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/silvester-in-frankfurt-und-hessen-1500-polizisten-ueber-2000-kontrollen-dutzende-braende-accg-201818352.html",
-      "image_url": "https://media0.faz.net/image/w1100/6cb33789c90c/w7222h4062x2y0/b9866455-3ec9-4a49-b623-6fadc6321ff0-_1VL8614.jpg/die-stadt-feiert-blick-von-der.webp",
-      "image_title": "Die Stadt feiert: Blick von der Alten Brücke auf das Feuerwerk vor der Frankfurter Skyline"
+      "title": "Karneval und Krisen: Was lacht und weint",
+      "teaser": "Kriege und andere Katastrophen machen es nicht leicht, ein Narr zu sein. Warum die Mainzer Fastnachter aber auch in einer unfriedlichen Welt gebraucht werden.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/karneval-und-krisen-mainzer-rosenmontagszug-fehlt-der-biss-201816113.html",
+      "image_url": "https://media0.faz.net/image/w1100/6bd8c3288110/w4000h2250x0y379/6d8df05b-1b2c-4baf-85b7-9b92d47b305b-201775446-LH-Neujahrsumzug-12.jpg/fastnachter-sind-friedliebende.webp",
+      "image_title": "Fastnachter sind friedliebende Streiter: Die beim Neujahrsumzug der Garden in Mainz mitgeführte Kanone sollte also nicht falsch verstanden werden."
     },
     {
       "title": "Spitzensportler: Wenn der Applaus verhallt",
@@ -120,6 +120,13 @@
       "title": "Köpfe des Jahres: Sie haben die hessische Wirtschaft 2026 geprägt",
       "teaser": "Das letzte Jahr mit EZB-Präsidentin Christine Lagarde, die neuen Energiewelten von Thomas Forner und der Umzug von Andreas Widl: Diese Köpfe der Wirtschaft der Rhein-Main-Region sind uns besonders aufgefallen.",
       "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/hessische-wirtschaft-2026-diese-koepfe-haben-das-jahr-gepraegt-accg-201795796.html"
+    },
+    {
+      "title": "Vorsätze für 2027: Alle könnten etwas abrüsten",
+      "teaser": "Mehr Sport, gewiss, aber auch: mehr Regieren. Einige Vorschläge für gute Vorsätze für das neue Jahr.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gute-vorsaetze-fuer-2027-fuer-frankfurt-abruesten-und-regieren-201812186.html",
+      "image_url": "https://media0.faz.net/image/w100/d30400a6698d/w451h451x238y90/201810/1.5852312/manfred-koehler.webp",
+      "image_title": "Manfred Köhler"
     },
     {
       "title": "Neujahrsvorsätze: Yoga für den Kopf",
@@ -185,25 +192,18 @@
       "image_title": "Markus Schug"
     },
     {
-      "title": "Mousonturm: Optimistisch bleiben",
-      "teaser": "Weniger Mittel: Der Frankfurter Mousonturm braucht mindestens 800.000 Euro mehr, haben die Intendanten errechnet. Auch neue Strukturen wären nötig – nicht nur in Frankfurt.",
-      "url": "https://www.faz.net/aktuell/rhein-main/kultur/mousonturm-auch-experimente-brauchen-sicherheit-201808131.html",
-      "image_url": "https://media0.faz.net/image/w100/4232131cf784/w504h504x213y49/201111/1.2906939/eva-maria-magel.webp",
-      "image_title": "Eva-Maria Magel"
+      "title": "Energiepreise 2027: Berlin hat die Stromrechnung gerettet",
+      "teaser": "Wer die Entwicklungen an den Energiemärkten seit Beginn des Irankriegs verfolgt hat, musste das Schlimmste vom eigenen Versorger befürchten. Doch die Preiserhöhungen zum Jahreswechsel fallen glimpflich aus.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/strom-und-gas-in-frankfurt-und-hessen-wo-es-2027-besonders-teuer-wird-accg-201812181.html",
+      "image_url": "https://media0.faz.net/image/w880/3b2dbac2e542/w3240h1822x0y335/b78d8e9f-625b-46e8-a419-8f2a6fa46b69-MainovaKraftwerk4-1762450.jpg/das-energiezentrum-frankfurts.webp",
+      "image_title": "Das Energiezentrum Frankfurts: Stromleitungen führen vom neuen Kraftwerk der Mainova in die Stadt."
     },
     {
-      "title": "Traum von Monte Carlo: Diese Schwestern tragen sich auf Händen und Füßen",
-      "teaser": "Als Kinder von Artisten reisten sie durch die Welt, jetzt sind die Bello-Schwestern selbst auf dem Weg zum Olymp der Zirkuskunst: Sie treten mit ihrer Hand-in-Hand-Artistik beim Festival in Monte Carlo an.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zirkusfestival-von-monte-carlo-2027-drei-schwestern-und-ihr-traum-accg-201793970.html",
-      "image_url": "https://media0.faz.net/image/w880/1cf2e7b0d1af/w8256h4644x0y576/09f57b0a-983c-41aa-a84d-75b9451ff4da-IK_05122026_Zirkus_197.jpg/geben-einander-halt-und.webp",
-      "image_title": "Geben einander Halt und Balance: Die Bello Sisters bei ihrem Auftritt im Frankfurter Weihnachtszirkus"
-    },
-    {
-      "title": "Kontrolle eskaliert: Polizei schießt nach Tankbetrug auf Autofahrer",
-      "teaser": "Ein Fahrer flüchtet über die Autobahn 4, nachdem er beim Tanken nicht bezahlt hat. Die Polizei verfolgt und stellt ihn – dann versucht der Mann noch einmal zu entkommen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/autobahn-a4-polizei-schiesst-nach-tankbetrug-auf-autofahrer-accg-201819327.html",
-      "image_url": "https://media0.faz.net/image/w880/b6714bab9cc3/w6000h3375x0y212/202612/b1076920-a450-4b1e-8c93-9551b5e2e989/einsatz-in-neujahrsnacht-bei.webp",
-      "image_title": "Einsatz in Neujahrsnacht: Bei einer Kontrolle in Osthessen sind zwei Polizisten verletzt worden (Symbolbild)."
+      "title": "Hessens höchster Berg: Wintersportsaison auf der Wasserkuppe beginnt",
+      "teaser": "Zunächst wird am Samstag nur die Ski- und Rodelarena auf Hessens höchstem Berg geöffnet. Dank Neuschnee und künstlicher Beschneiung sollen bald auch die ersten Skilifte folgen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wintersport-auf-der-wasserkuppe-rodel-und-kinderpiste-oeffnen-am-2-1-2027-accg-201819978.html",
+      "image_url": "https://media0.faz.net/image/w880/bb366964c88c/w3000h1687x0y156/202601/43601.0.1639550521/laeuft-am-samstag-wieder-an.webp",
+      "image_title": "Läuft am Samstag wieder an: Der Zauberteppich an der Kinderpiste auf der Wasserkuppe"
     },
     {
       "title": "FAZ+Das Elternhaus räumen: „Kauft nichts für später. Keine Münzen. Keine Sammelteller“",
@@ -220,6 +220,13 @@
       "image_title": "Von sich überzeugt: Michael Scott (Mitte, gespielt von Steve Carell) in der US-Serie „The Office“"
     },
     {
+      "title": "FAZ+Restaurantbewertungen: „Wir kritisieren nicht mehr so viel, weil Gastronomen darunter leiden können“",
+      "teaser": "Food-Content wird in den sozialen Medien besonders oft angeklickt: Influencer haben in der virtuellen Welt die Reichweite, um im echten Leben Tische zu füllen. Ein Erfolgsrezept für alle Restaurants?",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/wie-food-influencer-hype-kreieren-ein-erfolgsrezept-fuer-alle-restaurants-accg-201797283.html",
+      "image_url": "https://media0.faz.net/image/w1100/09ce2dad28b8/w4386h2467x614y137/519ff87d-7762-4743-a31d-0452adc7e530-AV_lebenwiekevin_021227.jpg/mit-essensvideos-erfolgreich.webp",
+      "image_title": "Mit Essensvideos erfolgreich: der Frankfurter Foodinfluencer Kevin Ushky („Lebenwiekevin“, Mitte), sein Cousin und Manager Philip Knuth (rechts) und Freund und Kollege Emmanuel Deku „Tacokaiser“ (links)"
+    },
+    {
       "title": "Stundenlanges Üben: Wie ein Pianist sich zu extrem schweren Stücken motiviert",
       "teaser": "Der Pianist Wigbert Traxler ist Lehrbeauftragter an der Frankfurter Musikhochschule und erarbeitet jedes Jahr horrend schwere Programme. Berühmt zu werden, ist dabei nicht sein Ziel.",
       "url": "https://www.faz.net/aktuell/rhein-main/kultur/wigbert-traxler-der-extrempianist-der-lieber-lehrt-als-beruehmt-wird-accg-201784884.html",
@@ -227,38 +234,38 @@
       "image_title": "Unermüdlicher Arbeiter: Wigbert Traxler in seinem Unterrichtszimmer in der Frankfurter Musikhochschule"
     },
     {
-      "title": "FAZ+Restaurantbewertungen: „Wir kritisieren nicht mehr so viel, weil Gastronomen darunter leiden können“",
-      "teaser": "Food-Content wird in den sozialen Medien besonders oft angeklickt: Influencer haben in der virtuellen Welt die Reichweite, um im echten Leben Tische zu füllen. Ein Erfolgsrezept für alle Restaurants?",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/wie-food-influencer-hype-kreieren-ein-erfolgsrezept-fuer-alle-restaurants-accg-201797283.html",
-      "image_url": "https://media0.faz.net/image/w1100/09ce2dad28b8/w4386h2467x614y137/519ff87d-7762-4743-a31d-0452adc7e530-AV_lebenwiekevin_021227.jpg/mit-essensvideos-erfolgreich.webp",
-      "image_title": "Mit Essensvideos erfolgreich: der Frankfurter Foodinfluencer Kevin Ushky („Lebenwiekevin“, Mitte), sein Cousin und Manager Philip Knuth (rechts) und Freund und Kollege Emmanuel Deku „Tacokaiser“ (links)"
+      "title": "Jahreswechsel in Hessen: Polizei kontrolliert an Silvester in Frankfurt 2200 Personen",
+      "teaser": "Die Silvesternacht ist ruhiger als in den Vorjahren verlaufen. Dafür waren allein in Frankfurt 1500 Polizisten im Dienst. Vielerorts löste Feuerwerk Brände aus, mehrmals flogen Böller gegen Sicherheitskräfte.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/silvester-in-frankfurt-und-hessen-1500-polizisten-ueber-2000-kontrollen-dutzende-braende-accg-201818352.html",
+      "image_url": "https://media0.faz.net/image/w920/8221126349c0/w7224h3096x0y77/b9866455-3ec9-4a49-b623-6fadc6321ff0-_1VL8614.jpg/die-stadt-feiert-blick-von-der.webp",
+      "image_title": "Die Stadt feiert: Blick von der Alten Brücke auf das Feuerwerk vor der Frankfurter Skyline"
+    },
+    {
+      "title": "Traum von Monte Carlo: Diese Schwestern tragen sich auf Händen und Füßen",
+      "teaser": "Als Kinder von Artisten reisten sie durch die Welt, jetzt sind die Bello-Schwestern selbst auf dem Weg zum Olymp der Zirkuskunst: Sie treten mit ihrer Hand-in-Hand-Artistik beim Festival in Monte Carlo an.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/zirkusfestival-von-monte-carlo-2027-drei-schwestern-und-ihr-traum-accg-201793970.html",
+      "image_url": "https://media0.faz.net/image/w1100/1cf2e7b0d1af/w8256h4644x0y576/09f57b0a-983c-41aa-a84d-75b9451ff4da-IK_05122026_Zirkus_197.jpg/geben-einander-halt-und.webp",
+      "image_title": "Geben einander Halt und Balance: Die Bello Sisters bei ihrem Auftritt im Frankfurter Weihnachtszirkus"
     },
     {
       "title": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
       "teaser": "Aus Sorge vor möglichen Ausschreitungen warnte die Bundesinitiative von „Gen Z regelt“ vor den Silvesterprotesten in Frankfurt. Doch die Demonstration bleibt friedlich – mit weit weniger Teilnehmern als erwartet.",
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-100-teilnehmer-bei-silvester-protest-in-frankfurt-201813512.html",
-      "image_url": "https://media0.faz.net/image/w920/3e2f0ddb8335/w7818h3350x0y931/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
+      "image_url": "https://media0.faz.net/image/w1100/6c58b5cd508d/w7818h4398x0y407/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
       "image_title": "Der Demonstrationszug begann am Willy-Brandt-Platz. Gegen 16 Uhr versammelten sich die Demonstranten zu einer Kundgebung."
     },
     {
-      "title": "Euro-Einführung: Um Mitternacht eine neue Währung",
-      "teaser": "Vor einem Vierteljahrhundert wurde der Euro als Bargeld eingeführt und löste die Deutsche Mark ab. In Frankfurt wurde das groß gefeiert.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/25-jahre-euro-bargeld-als-millionaere-ploetzlich-keine-mehr-waren-201812830.html",
-      "image_url": "https://media0.faz.net/image/w1100/2e25a3f93432/w3000h1687x0y0/202112/1.7709780/kopf-und-zahl-silvesterparty.webp",
-      "image_title": "Kopf und Zahl: Silvesterparty auf der Baustelle des Gallileo-Turms"
-    },
-    {
-      "title": "FAZ+Restaurantbewertungen: „Wir kritisieren nicht mehr so viel, weil Gastronomen darunter leiden können“",
-      "teaser": "Food-Content wird in den sozialen Medien besonders oft angeklickt: Influencer haben in der virtuellen Welt die Reichweite, um im echten Leben Tische zu füllen. Ein Erfolgsrezept für alle Restaurants?",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/wie-food-influencer-hype-kreieren-ein-erfolgsrezept-fuer-alle-restaurants-accg-201797283.html",
-      "image_url": "https://media0.faz.net/image/w1100/09ce2dad28b8/w4386h2467x614y137/519ff87d-7762-4743-a31d-0452adc7e530-AV_lebenwiekevin_021227.jpg/mit-essensvideos-erfolgreich.webp",
-      "image_title": "Mit Essensvideos erfolgreich: der Frankfurter Foodinfluencer Kevin Ushky („Lebenwiekevin“, Mitte), sein Cousin und Manager Philip Knuth (rechts) und Freund und Kollege Emmanuel Deku „Tacokaiser“ (links)"
+      "title": "Kontrolle eskaliert: Polizei schießt nach Tankbetrug auf Autofahrer",
+      "teaser": "Ein Fahrer flüchtet über die Autobahn 4, nachdem er beim Tanken nicht bezahlt hat. Die Polizei verfolgt und stellt ihn – dann versucht der Mann noch einmal zu entkommen.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/autobahn-a4-polizei-schiesst-nach-tankbetrug-auf-autofahrer-accg-201819327.html",
+      "image_url": "https://media0.faz.net/image/w920/fb1fc94dfc00/w6000h2571x0y580/202612/b1076920-a450-4b1e-8c93-9551b5e2e989/einsatz-in-neujahrsnacht-bei.webp",
+      "image_title": "Einsatz in Neujahrsnacht: Bei einer Kontrolle in Osthessen sind zwei Polizisten verletzt worden (Symbolbild)."
     },
     {
       "title": "Kloster Eberbach: Aus dem Sternelokal wird ein Café",
       "teaser": "Kloster Eberbach blickt auf ein turbulentes Jahr zurück. Die Generalsanierung ist abgeschlossen, doch den Handwerkern gehen die Aufträge nicht aus. Das geplante Bienenhaus wird dagegen nicht gebaut.",
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/jahresrueckblick-auf-kloster-eberbach-cafe-statt-sternerestaurant-im-pfortenhaus-accg-201802993.html",
-      "image_url": "https://media0.faz.net/image/w920/06c81146a939/w7456h3195x0y670/0d0cb24b-0bb9-4b3b-b37e-35093ccc1114-_1VL7974.jpg/blick-auf-das-kloster-eberbach.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c1f3152c990a/w7456h4194x0y195/0d0cb24b-0bb9-4b3b-b37e-35093ccc1114-_1VL7974.jpg/blick-auf-das-kloster-eberbach.webp",
       "image_title": "Blick auf das Kloster Eberbach, am Mittwoch, den 23.12.2026"
     },
     {
@@ -267,13 +274,6 @@
       "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-will-engagement-mit-ehrenamtskarte-besser-belohnen-accg-201812490.html",
       "image_url": "https://media0.faz.net/image/w1100/d8d586510b1f/w2869h1614x3384y2786/202412/43601.0.734022004/selbst-der-fussball-lebt-noch.webp",
       "image_title": "Selbst der Fußball lebt noch vom Ehrenamt: Die Bundesliga würdigt Engagement einmal im Jahr mit dem Ehrenamtsspieltag."
-    },
-    {
-      "title": "Westerwald: Hessin stirbt an Silvester bei Autounfall",
-      "teaser": "Auf einer Bundesstraße stoßen zwei Autos zusammen. Ein Wagen überschlägt sich, eine 37 Jahre alte Frau kommt ums Leben. In ihrem Fahrzeug sitzen auch zwei Kinder.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html",
-      "image_url": "https://media0.faz.net/image/w1100/041d4ea41398/w5353h3011x0y279/202612/c1891328-01b0-4ae9-926e-ebddd2b4af79/die-beiden-kinder-wurden-mit.webp",
-      "image_title": "Die beiden Kinder wurden mit leichten Verletzungen in ein Krankenhaus transportiert."
     },
     {
       "title": "projekte für 2027: Hier wird in Rhein-Main in diesem Jahr investiert",
@@ -297,10 +297,17 @@
       "image_title": "Führt das aktuell wohl erfolgreichste Start-up-Zentrum Deutschlands: Helmut Schönenberger, Chef der UnternehmerTUM GmbH"
     },
     {
+      "title": "FAZ+Stefan Schlett: Ein Leben voller Grenzgänge",
+      "teaser": "Der Extremsport-Pionier Stefan Schlett hat in mehr als 100 verschiedenen Ländern 725 Marathon- oder Ultrarennen bestritten. Hinter ihm liegen wahnwitzige Wettkämpfe mit unglaublichen Strapazen.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/extremsportler-stefan-schlett-absolviert-725-marathon-und-ultrarennen-accg-201810669.html",
+      "image_url": "https://media0.faz.net/image/w920/02592765de9d/w878h376x0y133/202612/bb1bba16-8cf7-4775-9c0e-72edfd1896af/die-welt-wurde-zu-meinem.webp",
+      "image_title": "„Die Welt wurde zu meinem Spielball“ – Stefan Schlett in Bolivien"
+    },
+    {
       "title": "Eintracht Frankfurt: Mehr Freiburg wagen",
       "teaser": "Zum Jahresstart 2027 liegen die Frankfurter in der Bundesliga auf Platz acht: Warum es für die Eintracht nur ein Katzensprung sein könnte, in dieser Saison einen europäischen Wettbewerb zu erreichen.",
       "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-als-spitzenteam-mehr-sc-freiburg-wagen-accg-201808694.html",
-      "image_url": "https://media0.faz.net/image/w920/9808903cd5fe/w1977h847x116y186/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c999837804c8/w1485h835x325y173/202612/5e215ceb-3be3-4c4c-90e5-338894ef709c/stabilitaetsfaktor-trainer-adi.webp",
       "image_title": "Stabilitätsfaktor: Trainer Adi Hütter gelingt es mehr und mehr, das Potential seines Teams zu wecken."
     },
     {
@@ -309,13 +316,6 @@
       "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/silvester-bleigiessen-bei-eintracht-frankfurt-zurueck-nach-europa-accg-201775571.html",
       "image_url": "https://media0.faz.net/image/w1100/1fc2270b2cd0/w6203h3489x1361y381/202210/43600.0.1202241466/2022-gewinnt-die-eintracht-die.webp",
       "image_title": "2022 gewinnt die Eintracht die Europa League. Spielt sie in der kommenden Saison wieder im Europapokal?"
-    },
-    {
-      "title": "Darmstadt 98: Ist ein Halbjahr auf Platz zwölf „sensationell“?",
-      "teaser": "Mit einem taktischen Kniff und dem Wissen von früher führte Florian Kohfeldt sein Team weg vom letzten Platz. Der Trainer gewährt seltene Einblicke in das Innenleben eines Profiteams.",
-      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/darmstadt-98/darmstadt-98-darum-lief-das-halbjahr-fuer-florian-kohfeldt-sensationell-201812349.html",
-      "image_url": "https://media0.faz.net/image/w1100/822189d0d419/w6144h3456x0y320/202612/e85fa69d-3ffb-4bc0-b84a-0b8f4e43beff/befreiender-sieg-die-lilien.webp",
-      "image_title": "Befreiender Sieg: Die „Lilien“ schlagen Fürth kurz vor Weihnachten."
     },
     {
       "title": "Kabarett in Frankfurt: „Die Käs bleibt in der Familie“",

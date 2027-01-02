@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:45+00:00",
+  "timestamp": "2027-01-02T09:52:30+00:00",
   "url": "https://web.de/magazine/wirtschaft/",
   "response": {
     "status": 200
@@ -38,16 +38,22 @@
   ],
   "articles": [
     {
+      "title": "US-Chipgesetz gegen China tritt in Kraft",
+      "url": "https://web.de/magazine/wirtschaft/us-chipgesetz-china-tritt-kraft-43106526",
+      "topic": "Wirtschaft",
+      "image_url": "https://i0.web.de/image/528/43106528,pd=1,f=responsive169-w950/xi-jinping-donald-trump.jpg"
+    },
+    {
+      "title": "Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+      "url": "https://web.de/magazine/wirtschaft/frauenanteil-dax-vorstaenden-rekordhoch-43106224",
+      "topic": "Wirtschaft",
+      "image_url": "https://i0.web.de/image/226/43106226,pd=1,f=responsive169-w450/symbolbild-unternehmen.jpg"
+    },
+    {
       "title": "BYD wächst trotz Auslandsbooms kaum noch",
       "url": "https://web.de/magazine/wirtschaft/byd-waechst-trotz-auslandsbooms-43105964",
       "topic": "Wirtschaft",
-      "image_url": "https://i0.web.de/image/966/43105966,pd=1,f=responsive169-w950/thailand-exportiert-byd-elektroautos-europa.jpg"
-    },
-    {
-      "title": "2027 beginnt mit zwei Preissprüngen",
-      "url": "https://web.de/magazine/wirtschaft/tanken-teurer-2027-beginnt-preisspruengen-43105364",
-      "topic": "Überraschung zur Mittagsstunde",
-      "image_url": "https://i0.web.de/image/372/43105372,pd=4,f=responsive169-w450/aktuelle-entwicklung-spritpreise-hamburg.jpg"
+      "image_url": "https://i0.web.de/image/966/43105966,pd=1,f=responsive169-w450/thailand-exportiert-byd-elektroautos-europa.jpg"
     },
     {
       "title": "Spritpreise springen um Mitternacht - Reaktion an den Tankstellen",
@@ -84,12 +90,6 @@
       "url": "https://web.de/magazine/wirtschaft/videos/e-auto-boom-deutschland-umweltminister-erwartet-anstieg-43071178",
       "topic": "Video Fast 100.000 Neuzulassungen",
       "image_url": "https://i0.web.de/image/180/43071180,pd=2,f=responsive169-w450.jpg"
-    },
-    {
-      "title": "Techniker Krankenkasse will mit anderer Krankenkasse fusionieren",
-      "url": "https://web.de/magazine/wirtschaft/videos/techniker-krankenkasse-krankenkasse-fusionieren-43069160",
-      "topic": "Video Geplanter Zusammenschluss",
-      "image_url": "https://i0.web.de/image/162/43069162,pd=2,f=responsive169-w450.jpg"
     }
   ]
 }

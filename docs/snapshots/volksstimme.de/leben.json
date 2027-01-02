@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:42+00:00",
+  "timestamp": "2027-01-02T09:52:22+00:00",
   "url": "https://www.volksstimme.de/leben",
   "response": {
     "status": 200
@@ -43,6 +43,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "So saftig, so cremig: Hähnchenbrust in Senf-Sahne-Sauce",
+      "url": "https://www.volksstimme.de/leben/gesundheit/so-saftig-so-cremig-hahnchenbrust-in-senf-sahne-sauce-4382708",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/02/45ca85f0-d26c-411a-bca4-19df9b1e5261.jpeg?rect=0%2C106%2C2048%2C1152&width=100",
+      "image_title": "Bevor das Hähnchenbrustfilet mit der Senf-Sahne-Sauce in den Ofen kommt, wird es in der Pfanne angebraten.",
+      "topic": "Eine Portion Ofenglück"
+    },
     {
       "title": "Aus alt mach neu: Ist zirkuläres Bauen etwas für mich?",
       "url": "https://www.volksstimme.de/leben/haus-und-garten/aus-alt-mach-neu-ist-zirkulares-bauen-etwas-fur-mich-4382423",
@@ -93,11 +100,9 @@
       "topic": "Abschlag auf die Steuer"
     },
     {
-      "title": "Wie Sie 2027 günstig tanken und Sprit sparen",
-      "url": "https://www.volksstimme.de/leben/auto/wie-sie-2027-gunstig-tanken-und-sprit-sparen-4378153",
-      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/28ace072-4d28-4b2f-a210-59899953c49a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "2027 könnte es wieder teurer an der Zapfsäule werden: Tankrabatt sowie 12-Uhr-Regel fallen weg – und Experten glauben nicht, dass der neue Spritpreisdeckel die Preise drückt.",
-      "topic": "Ohne Rabatt und 12-Uhr-Regel"
+      "title": "So saftig, so cremig: Hähnchenbrust in Senf-Sahne-Sauce",
+      "url": "https://www.volksstimme.de/leben/gesundheit/so-saftig-so-cremig-hahnchenbrust-in-senf-sahne-sauce-4382708",
+      "topic": "Eine Portion Ofenglück"
     },
     {
       "title": "Aus alt mach neu: Ist zirkuläres Bauen etwas für mich?",
@@ -115,9 +120,11 @@
       "topic": "Fiktive Abrechnung"
     },
     {
-      "title": "Stark mit Schwäche: Der Mercedes EQA beim TÜV",
-      "url": "https://www.volksstimme.de/leben/auto/stark-mit-schwache-der-mercedes-eqa-beim-tuv-4382374",
-      "topic": "Gebrauchtwagen-Check"
+      "title": "Wie Sie 2027 günstig tanken und Sprit sparen",
+      "url": "https://www.volksstimme.de/leben/auto/wie-sie-2027-gunstig-tanken-und-sprit-sparen-4378153",
+      "image_url": "https://bmg-images.forward-publishing.io/2027/01/01/28ace072-4d28-4b2f-a210-59899953c49a.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
+      "image_title": "2027 könnte es wieder teurer an der Zapfsäule werden: Tankrabatt sowie 12-Uhr-Regel fallen weg – und Experten glauben nicht, dass der neue Spritpreisdeckel die Preise drückt.",
+      "topic": "Ohne Rabatt und 12-Uhr-Regel"
     },
     {
       "title": "2027 wird das große Jahr der kleinen Autos",
@@ -181,13 +188,6 @@
       "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/0a1ccad6-86a5-4549-86a1-41b71e71f8b2.jpeg?rect=0%2C37%2C2048%2C1152&width=100",
       "image_title": "Die Augen fallen fast zu? Das sind eindeutige Zeichen für eine Übermüdung, die Autofahrer berücksichtigen müssen.",
       "topic": "Ermüdung erkennbar?"
-    },
-    {
-      "title": "Gut und günstig: Der Audi Q8 E-tron als Gebrauchter",
-      "url": "https://www.volksstimme.de/leben/auto/gut-und-gunstig-der-audi-q8-e-tron-als-gebrauchter-4379622",
-      "image_url": "https://bmg-images.forward-publishing.io/2026/12/25/afb15bc3-3a3e-494a-ab21-11a28c33e1cd.jpeg?rect=0%2C107%2C2048%2C1152&width=100",
-      "image_title": "Big Boy: Der Q8 E-Tron von Audi bringt immer mindestens gut 2,4 Tonnen auf die Waage - wie wirkt sich das im Alter beim TÜV aus?",
-      "topic": "Gebrauchtwagen-Check"
     },
     {
       "title": "Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:46+00:00",
+  "timestamp": "2027-01-02T09:52:33+00:00",
   "url": "https://www.t-online.de/digital/",
   "response": {
     "status": 200
@@ -62,30 +62,6 @@
     {
       "type": null,
       "src": "https://s.tstat.net/s/paper/_next/static/chunks/729.0cddfe1552534425.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": null,
-      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9930-8672c3162976cd26.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": null,
-      "src": "https://s.tstat.net/s/paper/_next/static/chunks/9601.9e6a03f0a45a3ab2.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": null,
-      "src": "https://s.tstat.net/s/paper/_next/static/chunks/7194.7ab49a3504a63554.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": null,
-      "src": "https://s.tstat.net/s/paper/_next/static/chunks/5718.2788463a7013074e.js",
       "id": null,
       "text": null
     },
@@ -194,9 +170,15 @@
   ],
   "articles": [
     {
+      "title": "Jeder fünfte Windows-PC läuft mit veralteter Version",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101599846/windows-10-jeder-fuenfte-pc-nutzt-alte-version-update-status-pruefen.html",
+      "image_url": "https://images.t-online.de/2027/01/ZbUmoaN1tps0/0x80:2048x1152/fit-in/1920x0/6-5-millionen-windows-computer-laufen-in-deutschland-noch-mit-dem-betriebssystem-windows-10-das-inzwischen-in-die-jahre-gekommen-ist-handout-microsoft.jpg",
+      "image_title": "Microsoft Windows 10"
+    },
+    {
       "title": "Hackerangriff: 350 Millionen iPhones potenziell gefährdet",
       "url": "https://www.t-online.de/digital/aktuelles/id_101599364/hacker-angriff-350-millionen-iphones-potenziell-gefaehrdet-alle-infos.html",
-      "image_url": "https://images.t-online.de/2026/12/p8I5eOmKZTIS/0x293:5626x3165/fit-in/1920x0/apple-s-iphone-17-series-goes-on-sale-in-hong-kong-a-customer-holding-up-two-iphone-air-inside-the-apple-store-in-causeway-bay-on-september-18-2025-in-hong-kong-apple-s-iphone-17-series-goes-on-sale-in-hong-kong-photo-by-vernon-yuen-nexpher-images.jpg",
+      "image_url": "https://images.t-online.de/2026/12/p8I5eOmKZTIS/0x0:5626x3751/fit-in/1920x0/apple-s-iphone-17-series-goes-on-sale-in-hong-kong-a-customer-holding-up-two-iphone-air-inside-the-apple-store-in-causeway-bay-on-september-18-2025-in-hong-kong-apple-s-iphone-17-series-goes-on-sale-in-hong-kong-photo-by-vernon-yuen-nexpher-images.jpg",
       "image_title": "imago images 0834379962"
     },
     {
@@ -234,12 +216,6 @@
       "url": "https://www.t-online.de/digital/aktuelles/id_101597206/zahnarztrechnung-verbraucherschuetzer-warnen-vor-betrug.html",
       "image_url": "https://images.t-online.de/2026/12/hhzu2M2Sgej4/0x3:7360x4907/fit-in/1920x0/zahnarzt-instrumente-und-geldscheine-verbraucherschuetzer-warnen-vor-falschen-zahnarztrechnungen.jpg",
       "image_title": "Zahnarzt-Instrumente und Geldscheine: Verbraucherschützer warnen vor falschen Zahnarztrechnungen."
-    },
-    {
-      "title": "Bank sperrt Konten von Kunden",
-      "url": "https://www.t-online.de/digital/aktuelles/id_101597326/hanseatic-bank-sperrt-konten-das-steckt-hinter-dem-it-notfall.html",
-      "image_url": "https://images.t-online.de/2026/12/o4XH8MewMcTh/0x1:4000x2667/fit-in/1920x0/hanseatic-bank-mobile-app-auf-einem-smartphone-hanseatic-bank-mobile-app-on-a-smartphone-publicationxinxgerxsuixautxhunxonly.jpg",
-      "image_title": "imago images 0888434414"
     },
     {
       "title": "Diese Geschenke kommen garantiert noch pünktlich",

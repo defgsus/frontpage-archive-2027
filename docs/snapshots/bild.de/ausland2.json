@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:51+00:00",
+  "timestamp": "2027-01-02T09:52:39+00:00",
   "url": "https://www.bild.de/politik/ausland/politik-ausland/home-15683414.bild.html",
   "response": {
     "status": 200
@@ -50,21 +50,27 @@
   ],
   "articles": [
     {
-      "title": "Angriffsbefehl kurz vor Machtwechsel: Warum Trump jetzt wieder auf Bomben setzt",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/vor-machtwechsel-im-kongress-warum-trump-im-iran-auf-bomben-setzt-6b385397d13160b543dc0bdc",
-      "image_url": "https://images.bild.de/6b385397d13160b543dc0bdc/5b3c4f2a96019967cf0fcd917de4dfad,6bba56ee?w=656",
-      "image_title": "Vor Machtwechsel im Kongress: Warum Trump im Iran auf Bomben setzt"
+      "title": "Krieg im Nahen Osten: Hat ein Insider den Großangriff auf den Iran verraten?",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/krieg-im-nahen-osten-wer-hat-den-angriff-verraten-tucker-carlson-6b388b07a11b8fcd318521ca",
+      "image_url": "https://images.bild.de/6b388b07a11b8fcd318521cb/0451a0ca76e20eaab3ca4080ae628314,ce1d3551?w=656",
+      "image_title": "Krieg im Nahen Osten: Wer hat den Angriff verraten? Tucker Carlson?"
     },
     {
-      "title": "Modschtaba Chamenei: Irans Ober-Mullah bei Angriffen getötet",
+      "title": "US-Beamter über Angriff auf Ober-Mullah Chamenei: „Wenn er sich in diesem Gebäude befand, ist er tot“",
       "url": "https://www.bild.de/politik/ausland-und-internationales/modschtaba-chamenei-diesen-mann-wollen-die-usa-und-israel-toeten-6b3840a25a25007e0a3746ba",
-      "image_url": "https://images.bild.de/6b3840a25a25007e0a3746ba/ef218dc27f78595c42cb09cae16d0af5-miniSquare,dccbe9e7?w=320",
+      "image_url": "https://images.bild.de/6b3840a25a25007e0a3746bb/2413965586afb6aca6805e563b064a00,31949797?w=320",
       "image_title": "Modschtaba Chamenei: Diesen Mann wollen die USA und Israel töten"
+    },
+    {
+      "title": "Trumps erste Worte nach dem Angriff: „Ich hatte die absolute Pflicht zu handeln“",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/vor-machtwechsel-im-kongress-warum-trump-im-iran-auf-bomben-setzt-6b385397d13160b543dc0bdc",
+      "image_url": "https://images.bild.de/6b385397d13160b543dc0bdc/b3021a4c23a0a2fa2a87676eccdd27d2,7eaf58d1?w=320",
+      "image_title": "Vor Machtwechsel im Kongress: Warum Trump im Iran auf Bomben setzt"
     },
     {
       "title": "Belohnungssystem der Ukraine: Ein getöteter Russe bringt zwölf Punkte",
       "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-armee-fuehrt-belohnungssystem-ein-ein-getoeteter-russe-bringt-zwoelf-punkte-6b2f98145a25007e0a36bcdc",
-      "image_url": "https://images.bild.de/6b2f98145a25007e0a36bcdd/7e36595d33fee37bc44976356533ccc7,d60a166?w=320",
+      "image_url": "https://images.bild.de/6b2f98145a25007e0a36bcdd/6610a1a00c291c8abcfc5bf8452f9a98,6c680c84?w=320",
       "image_title": "Ukraine: Armee arbeitet mit Belohnungssystem – Ein getöteter Russe bringt zwölf Punkte"
     },
     {
@@ -74,15 +80,16 @@
       "image_title": "Schlägt Trump heute Nacht gegen den Iran zu? Hinweise verdichten sich"
     },
     {
-      "title": "Hochzeit überrascht Gäste: Farage heiratet Ferrari",
+      "title": "Silvester-Hochzeit des Brexit-Anführers überrascht alle Gäste: Farage heiratet Ferrari",
       "url": "https://www.bild.de/politik/ausland-und-internationales/ueberraschungshochzeit-an-silvester-farage-heiratet-eine-ferrari-6b37baae5a25007e0a373f9b",
-      "image_url": "https://images.bild.de/6b37baae5a25007e0a373f9b/d12d23105536420f4e8446b643cab1b5,6aacaec7?w=320",
+      "image_url": "https://images.bild.de/6b37baae5a25007e0a373f9b/067ce7230c4df36d8665292b6316ea3d,6aacaec7?w=656",
       "image_title": "Überraschungshochzeit an Silvester: Farage heiratet eine Ferrari"
     },
     {
-      "title": "BILD exklusiv: Enthüllt: Der ganze Irrsinn mit den Palästinenserhilfen",
+      "title": "BILD exklusiv: Der ganze Irrsinn mit den Palästinenserhilfen",
+      "teaser": "EU‑Kommission nennt neue Zahlen über Finanzflüsse aus Europa in palästinensische Gebiete.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/eu-hilfen-fuer-palaestinenser-fast-30-milliarden-euro-seit-1994-6b1a638806dc7895683bb2bf",
-      "image_url": "https://images.bild.de/6b1a638806dc7895683bb2c0/cc52ffb6a08b3279247480836340f824,c5d24dcf?w=656",
+      "image_url": "https://images.bild.de/6b1a638806dc7895683bb2bf/4ff62cb4499c36627e0b375a6f7fdb4c-landscape,37fc596e?w=320",
       "image_title": "EU-Hilfen für Palästinenser: Fast 30 Milliarden Euro seit 1994"
     },
     {
@@ -212,29 +219,22 @@
       "image_title": "Trumps Rechtfertigung: Kuba-Angriff: Was sagen diese Beweise wirklich aus?"
     },
     {
-      "title": "„Größte Herausforderung“ aller Zeiten: Microsofts KI-Chef prophezeit, was KI 2027 ändern wird",
-      "teaser": "Microsofts KI-Chef warnt, dass KI bald klüger sein könnte als jeder Mensch.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/mustafa-suleyman-ki-koennte-menschen-schon-2027-uebertreffen-6b34ea8b05caf6f0d9125bb2",
-      "image_url": "https://images.bild.de/6b34ea8b05caf6f0d9125bb2/bf4bed194b787218c5c1dd2432893fb5-landscape,50caf39b?w=320",
-      "image_title": "Mustafa Suleyman: KI könnte Menschen schon 2027 übertreffen"
+      "title": "USA und Israel greifen den Iran an: Video soll erste Raketen-Einschläge zeigen",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/usa-und-israel-greifen-den-iran-an-video-soll-erste-raketen-einschlaege-zeigen-6b38afcec15c0a1596577691",
+      "image_url": "https://images.bild.de/6b38afcec15c0a1596577691/de410d48d0665969a7e64418e7d3999d-miniSquare,23f557bf?w=320",
+      "image_title": "USA und Israel greifen den Iran an: Video soll erste Raketen-Einschläge zeigen"
     },
     {
-      "title": "Waltz rechtfertigt Kuba-Angriff: „Trump tat nur seine Pflicht“",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/waltz-rechtfertigt-kuba-angriff-trump-tat-nur-seine-pflicht-6b3409bca11b8fcd3184e149",
-      "image_url": "https://images.bild.de/6b3409bca11b8fcd3184e149/9bf97fc320e107e138be96e72055bc22-miniSquare,dcfc1b86?w=320",
-      "image_title": "Waltz rechtfertigt Kuba-Angriff: „Trump tat nur seine Pflicht“"
+      "title": "Jan Philipp Burgard berichtet aus Tel Aviv: „Horror-Nacht!“ Sirenen und laute Detonationen",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/jan-philipp-burgard-berichtet-aus-tel-aviv-horror-nacht-sirenengeheul-und-laute-detonationen-6b389ecda11b8fcd3185229b",
+      "image_url": "https://images.bild.de/6b389ecda11b8fcd3185229b/6e16f73f503a30c66bb0d64541886fe0,b8c4f42c?w=320",
+      "image_title": "Jan Philipp Burgard berichtet aus Tel Aviv: „Horror-Nacht!“ Sirenen und laute Detonationen"
     },
     {
-      "title": "Proteste nach Militärschlag: US-Angriff hinterlässt schwere Zerstörung in Kuba",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/weltweite-proteste-nach-militaerschlag-us-angriff-hinterlaesst-schwere-zerstoerung-in-kuba-6b3360025a25007e0a36f517",
-      "image_url": "https://images.bild.de/6b3360025a25007e0a36f517/8b8027f5a14e8f7ff69b01df4899a426-miniSquare,3949098?w=320",
-      "image_title": "Proteste nach Militärschlag: US-Angriff hinterlässt schwere Zerstörung in Kuba"
-    },
-    {
-      "title": "General erklärt Schlag gegen Kuba: „Um 1.25 Uhr gab Trump den Befehl zum Angriff“",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/general-erklaert-schlag-gegen-kuba-1-25-uhr-gab-trump-den-befehl-zum-angriff-6b32823ac4219ced89dc8132",
-      "image_url": "https://images.bild.de/6b32823ac4219ced89dc8132/fc22a893c693ee41d933dddb0f3b2945,e72c910e?w=320",
-      "image_title": "General erklärt Schlag gegen Kuba: „Um 1.25 Uhr gab Trump den Befehl zum Angriff“"
+      "title": "Luftabwehr über Tel Aviv!: Das filmte unser Reporter aus dem Fenster",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/luftabwehr-ueber-tel-aviv-das-filmte-unser-reporter-aus-dem-fenster-6b38926baab48ad0a3b91711",
+      "image_url": "https://images.bild.de/6b38926baab48ad0a3b91711/b020f94a4b96c9a0f859ab83b84f67db-miniSquare,9970b7bd?w=320",
+      "image_title": "Luftabwehr über Tel Aviv!: Das filmte unser Reporter aus dem Fenster"
     }
   ]
 }

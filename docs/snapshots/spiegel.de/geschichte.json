@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:59:00+00:00",
+  "timestamp": "2027-01-02T09:52:37+00:00",
   "url": "https://www.spiegel.de/geschichte/",
   "response": {
     "status": 200
@@ -37,6 +37,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Thronfolge Wie Königshäuser immer wieder neue Kniffe finden, um ihre Macht zu legitimieren",
+      "teaser": "Monarchien sind eine der ältesten Staatsformen – und haben sich bis heute gehalten. Hier sagt Historikerin Monika Wienfort, wie das gelungen ist und warum Stars wie Taylor Swift ihr Privatleben stärker abschotten als Königinnen. Von Rafaela von Bredow und Eva-Maria Schnurr",
+      "url": "https://www.spiegel.de/geschichte/wie-koenigshaeuser-immer-wieder-neue-kniffe-finden-um-ihre-macht-zu-legimitieren-a-afa3654a-478d-4fb4-bae1-681da4cbd9dd",
+      "image_title": "Wie Königshäuser immer wieder neue Kniffe finden, um ihre Macht zu legitimieren - Sebastian Haslauer / DER SPIEGEL",
+      "author": "Rafaela von Bredow und Eva-Maria Schnurr"
+    },
     {
       "title": "Portugals berühmteste Liebesgeschichte Eine verhängnisvolle Affäre",
       "teaser": "Um eine Staatskrise zu verhindern, ließ König Alfons im Jahr 1355 die Geliebte seines Sohnes töten. Ein blutiges Drama soll seinen Lauf genommen haben. Von Frank Thadeusz",
@@ -164,13 +171,6 @@
       "url": "https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba",
       "image_title": "Gertrud wer? Warum kaum jemand heute die ranghöchste Nationalsozialistin kennt - [M] Knorr + Hirth / SZ Photo / picture alliance",
       "author": "Katja Iken"
-    },
-    {
-      "title": "Neues NS-Recherchetool »Passionierter Offizier, guter Kamerad, steht zur nationalsozialistischen Weltanschauung«",
-      "teaser": "Hunderttausende Offiziere führten die Wehrmacht im Zweiten Weltkrieg. Der SPIEGEL hat nun erstmals einen Teil ihrer Personalakten digital durchsuchbar gemacht. Bundeswehrgeneral a.D. Hans-Lothar Domröse konnte die Akte seines Vaters vorab einsehen. Von Frederik Seeler",
-      "url": "https://www.spiegel.de/geschichte/offiziere-im-zweiten-weltkrieg-was-hans-lothar-domroese-mit-dem-spiegel-tool-ueber-seinen-vater-herausfand-a-4fabee3c-dcd2-46f3-ab1f-ed85abfbfee5",
-      "image_title": "»Passionierter Offizier, guter Kamerad, steht zur nationalsozialistischen Weltanschauung« - Privat; Anja Segermann / DER SPIEGEL",
-      "author": "Frederik Seeler"
     }
   ]
 }

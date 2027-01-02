@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:40+00:00",
+  "timestamp": "2027-01-02T09:52:23+00:00",
   "url": "https://www.welt.de/politik/",
   "response": {
     "status": 200
@@ -26,21 +26,64 @@
   ],
   "articles": [
     {
-      "title": "USA und Israel greifen Iran an – Ziel sei „Terrorregime“ in Teheran – Explosionen in Dubai",
-      "teaser": "US-Präsident Trump verkündete einen Angriff mit Raketen, Kampfflugzeugen und Drohnen. Der Iran antwortet mit Raketen auf Jerusalem und Tel Aviv. Alle Entwicklungen im WELT-Liveticker.",
+      "title": "Reformen dürfen das Leben „nicht schwerer machen“ – SPD-Arbeitnehmerflügel übt Kritik an Kürzungen",
+      "teaser": "Berlins Arbeitssenatorin und AfA-Chefin Cansel Kiziltepe zieht rote Linien bei Sozialkürzungen. „Wer den Sozialstaat schwächt, gefährdet den gesellschaftlichen Zusammenhalt und verspielt Vertrauen.“",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b38bcbac15c0a1596577749/2f4818ef77f3355c729fa26abae0b31e-master/ci23x11-w200/dpa-com-260730-935-1511824-jpg",
+      "image_title": "Cansel Kiziltepe (SPD), Berliner Senatorin für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und Antidiskriminierung",
+      "topic": "Bundesregierung"
+    },
+    {
+      "title": "„Mutter aller Bomben“ – Das sind die Details hinter Trumps „Superbombe“",
+      "teaser": "Die GBU-43 verwüstet mit ihrer Druckwelle ein Gebiet von mehreren Fußballfeldern und dient auch als Mittel psychologischer Kriegsführung. Nun kam die „Mutter aller Bomben“ im Iran-Krieg zum Einsatz.",
       "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b382d535a25007e0a37461c/27ae7d4cb0a4d5865f65eabb50e5d379-master/ci23x11-w200/1798847550713-afp-e3te3f6-jpg",
-      "image_title": "Teheran in der Nacht",
+      "image_url": "https://images.welt.de/6b38b6a7c15c0a15965776f7/3a1d0c14d780e515ea2f9e085653b6b9-master/ci23x11-w200/apdpa-78edec0f2a574e46a5a344dd683ef67e-jpg",
+      "image_title": "Ein X-Post des Regionalkommandos Centcom zeigt den Abwurf der GBU-43",
+      "topic": "Iran-Krieg"
+    },
+    {
+      "title": "Neue Angriffe auf den Iran – Mindestens 20 Tote – US-Botschaft in Riad brennt nach Drohnenangriff",
+      "teaser": "Bei einem Angriff auf Iran zielen die USA und Israel auf die Führungsriege des Regimes. Dabei kam eine „Superbombe“ zum Einsatz. Iran beschießt daraufhin Tel Aviv und Jerusalem. Alle Entwicklungen im WELT-Liveticker.",
+      "url": "https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-neue-angriffe-auf-den-iran-mindestens-20-tote-us-botschaft-in-riad-brennt-nach-drohnenangriff.html",
+      "image_url": "https://images.welt.de/6b382d535a25007e0a37461c/a113c19a24beecc32220fa6c4d276ad0/ci23x11-w200/2027-01-02t033604z-652700111-rc23kpa50umg-rtrmadp-3-iran-crisis-jpg",
+      "image_title": "Demonstrant in Teheran mit Porträt des Obersten Führers Chamenei",
       "topic": "Iran-Krieg",
       "author": "Kevin Culina"
     },
     {
-      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
-      "teaser": "Donald Trump berät laut US-Medien über neue Angriffe gegen den Iran. Es werde erwartet, dass der Präsident neue aggressive Luftschläge anordnet. Dazu soll er sich auch mit Israels neuem Ministerpräsidenten Gadi Eisenkot abgestimmt haben.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b3820ec5a25007e0a374593/fcc36e292c2a8cab4257f784bc0153a7-master/ci23x11-w200/dpa-com-270101-935-1842804-jpg",
-      "image_title": "US-Präsident Donald Trump hört zu, nachdem er auf dem Anwesen Mar-a-Lago an einem Telefonat mit Angehörigen der Streitkräfte teilgenommen hat",
-      "topic": "Krieg in Nahost"
+      "title": "„Unser Staat braucht eine ambitionierte Schlankheitskur“",
+      "teaser": "Druck auf Kanzler Merz: Härteres Durchgreifen gegen Sozialleistungsmissbrauch und eine „Abnehmspritze“ für Behörden – so will die CSU die Regierung zum Sparen antreiben. Es geht auch um die AfD.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b3393b5a4f50cb842f6be8e/beamtenstaat-unser-staat-braucht-eine-ambitionierte-schlankheitskur.html",
+      "image_url": "https://images.welt.de/6b3393b5a4f50cb842f6be8e/13aadb889b34d97e5873aa2b2dcdbb6b-master/ci23x11-w200/636515212-jpg",
+      "image_title": "CSU-Chef Markus Söder",
+      "topic": "Beamtenstaat",
+      "author": "Nikolaus Doll"
+    },
+    {
+      "title": "Die Szenarien für einen „Kanzlertausch“ 2027",
+      "teaser": "NRW-Ministerpräsident Wüst bringt sich als Gegenentwurf zu Merz in Stellung. Doch im Frühjahr entscheidet sich, ob womöglich ein anderer die Pole-Position für die Kanzler-Nachfolge erringt.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b338867a11b8fcd3184d450/krise-der-cdu-die-szenarien-fuer-einen-kanzlertausch-2027.html",
+      "image_url": "https://images.welt.de/6b338867a11b8fcd3184d450/4cfcf581efa905381fdf0939eff4e0b5-master/ci23x11-w200/dwosb-teaser-kronprinzen-cdu-fb-jpg",
+      "image_title": "Collage",
+      "topic": "Krise der CDU",
+      "author": "Ulrich Exner"
+    },
+    {
+      "title": "Das wacklige Kalkül hinter dem Angriff auf den Iran",
+      "teaser": "Die USA und Israel starten in der Nacht einen großangelegten Angriff auf den Iran. Dabei nutzen Trump und Eisenkot eine sensible Zeitlücke. Noch sind einige Fragen offen – auch zu den Zielen.",
+      "url": "https://www.welt.de/politik/ausland/plus6b387ae7a11b8fcd31852139/usa-und-israel-das-wacklige-kalkuel-hinter-dem-angriff-auf-den-iran.html",
+      "image_url": "https://images.welt.de/6b387ae7a11b8fcd31852139/b62aaa08b334bd7682f3b18c087e36c6-master/ci23x11-w200/1797983651810-2311275904-jpg",
+      "image_title": "Israels Premierminister Gadi Eisenkot und US-Präsident Donald Trump",
+      "topic": "USA und Israel",
+      "author": "Daniel-Dylan Böhmer"
+    },
+    {
+      "title": "„Mach doch mal eine Weiterbildung“ – Grünen-Fraktionschefin wirft Merz „Gestümper“ vor",
+      "teaser": "Katharina Dröge geht hart mit dem Bundeskanzler ins Gericht. Sozialkürzungen und Vorwürfe an die Mittelschicht bereiten den Nährboden für Rechtsextremisten, sagt sie. „Das ist Gift in einer verunsicherten Gesellschaft.“",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b38767b5a25007e0a3747da/480a7abd8c076e0f9b40cd0f9e36c907-master/ci23x11-w200/dpa-com-261227-935-1831197-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Katharina Dröge"
     },
     {
       "title": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
@@ -57,23 +100,6 @@
       "image_url": "https://images.welt.de/6b37d7ed5a25007e0a3741fa/3a0cd67d2641c5f02f8f57ad1b69d32e/ci23x11-w200/bildschirmfoto-2027-01-01-um-17-52-03-png",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Hamburg"
-    },
-    {
-      "title": "Rückschlag für Newsom – Oberstes Gericht kippt Umwandlung hunderter Todesurteile in Haftstrafen",
-      "teaser": "Kaliforniens Gouverneur wollte über 500 Todesurteile in lebenslange Haftstrafen umwandeln. Drei Richter stimmten dafür, Newsom hätte die Zustimmung von vier Richtern benötigt.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b37c5aea11b8fcd318519ef/f8d78aaffd190e6f6b5cb052baec479c-master/ci23x11-w200/dpa-com-261223-99-656069-jpg",
-      "image_title": "Der Gouverneur von Kalifornien, Gavin Newsom",
-      "topic": "Kalifornien"
-    },
-    {
-      "title": "Anatomie einer Diktatur und die Frage, wann sie zusammenbricht",
-      "teaser": "Kubas Kommunisten stützen sich auf einen Machtapparat, in dem vieles an die DDR erinnert. Dass das System so viel länger überleben konnte, liegt auch an der Geografie und dem Personenkult rund um die mächtige Familie Castro. Und doch gerät nun etwas ins Rutschen.",
-      "url": "https://www.welt.de/politik/ausland/plus6b378751276c1fdc4cfafb7c/kuba-anatomie-einer-diktatur-und-die-frage-wann-sie-zusammenbricht.html",
-      "image_url": "https://images.welt.de/6b378751276c1fdc4cfafb7c/6612c4c489822e3410add65d820fdb06-master/ci23x11-w200/dpa-com-261230-99-699584-jpg",
-      "image_title": "Polizisten patrouillieren im Bereich um das Kapitol in Havanna zwei Tage nach dem US-Angriff auf die Insel",
-      "topic": "Kuba",
-      "author": "Tobias Käufer"
     },
     {
       "title": "„Einsatzkräfte aus der Deckung angreifen, um danach wegzurennen wie kleine Kinder“",
@@ -111,31 +137,29 @@
       "author": "Kristian Frigelj"
     },
     {
-      "title": "„Haben gesehen, was passiert, wenn Integration scheitert“ – Rhein fordert „klare Regeln“ für alle",
-      "teaser": "In ihren Neujahrsansprachen setzen die Regierungschefs unterschiedliche Akzente: Während einige vor Extremismus und gesellschaftlicher Spaltung warnen, verlangen andere eine Wende in der Migrationspolitik.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b378d610547fc4e3fd4bee0/c24d83e10244cbe32b3a519c4e5b2357/ci23x11-w200/f6cf1d45-5aa1-440d-9fe0-3069961031bc-srgb",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Neujahrsansprachen der Länderchefs",
-      "author": "Anna Kröning"
+      "title": "Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe",
+      "teaser": "Donald Trump berät laut US-Medien über neue Angriffe gegen den Iran. Es werde erwartet, dass der Präsident neue aggressive Luftschläge anordnet. Dazu soll er sich auch mit Israels neuem Ministerpräsidenten Gadi Eisenkot abgestimmt haben.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3820ec5a25007e0a374593/fcc36e292c2a8cab4257f784bc0153a7-master/ci23x11-w200/dpa-com-270101-935-1842804-jpg",
+      "image_title": "US-Präsident Donald Trump hört zu, nachdem er auf dem Anwesen Mar-a-Lago an einem Telefonat mit Angehörigen der Streitkräfte teilgenommen hat",
+      "topic": "Krieg in Nahost"
     },
     {
-      "title": "Wo die Pläne der AfD die Grenzen der Verfassung überschreiten – und wo nicht",
-      "teaser": "Der Verfassungsschutz sieht in der Migrationspolitik der AfD Indizien für Bestrebungen der Partei gegen die freiheitlich-demokratische Grundordnung. Doch nicht jede der angeführten Positionen richtet sich gegen Verfassungsprinzipien.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b33b5912e7f6136c9ba7ebf/migrationspolitik-wo-die-plaene-der-afd-die-grenzen-der-verfassung-ueberschreiten-und-wo-nicht.html",
-      "image_url": "https://images.welt.de/6b33b5912e7f6136c9ba7ebf/f876de6977247c94a100d36fc2abf2b5/ci23x11-w200/583851992-jpg",
-      "image_title": "AfD-Chefs Alice Weidel und Tino Chrupalla",
-      "topic": "Migrationspolitik",
-      "author": "Ricarda Breyton"
+      "title": "Rückschlag für Newsom – Oberstes Gericht kippt Umwandlung hunderter Todesurteile in Haftstrafen",
+      "teaser": "Kaliforniens Gouverneur wollte über 500 Todesurteile in lebenslange Haftstrafen umwandeln. Drei Richter stimmten dafür, Newsom hätte die Zustimmung von vier Richtern benötigt.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b37c5aea11b8fcd318519ef/f8d78aaffd190e6f6b5cb052baec479c-master/ci23x11-w200/dpa-com-261223-99-656069-jpg",
+      "image_title": "Der Gouverneur von Kalifornien, Gavin Newsom",
+      "topic": "Kalifornien"
     },
     {
-      "title": "„Wer Deutschland retten will, muss die SPD retten“",
-      "teaser": "Vom Gastarbeiterkind zu einem der erfolgreichsten Technologieunternehmer Deutschlands: Hakan Koç wirbt im „Politico Deutschland“-Podcast für eine neue Aufstiegskultur und klare Regeln in der Integrationspolitik. Eine besondere Verantwortung sieht er bei der SPD.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b34beea05caf6f0d9125661/hakan-koc-wer-deutschland-retten-will-muss-die-spd-retten.html",
-      "image_url": "https://images.welt.de/6b34beea05caf6f0d9125661/acb018a4ebe754802f23e62676b5c53c-master/ci23x11-w200/portrait-koc-privat-blau-jpg",
-      "image_title": "Hakan Koç",
-      "topic": "Hakan Koç",
-      "author": "Michael Bröcker"
+      "title": "Anatomie einer Diktatur und die Frage, wann sie zusammenbricht",
+      "teaser": "Kubas Kommunisten stützen sich auf einen Machtapparat, in dem vieles an die DDR erinnert. Dass das System so viel länger überleben konnte, liegt auch an der Geografie und dem Personenkult rund um die mächtige Familie Castro. Und doch gerät nun etwas ins Rutschen.",
+      "url": "https://www.welt.de/politik/ausland/plus6b378751276c1fdc4cfafb7c/kuba-anatomie-einer-diktatur-und-die-frage-wann-sie-zusammenbricht.html",
+      "image_url": "https://images.welt.de/6b378751276c1fdc4cfafb7c/6612c4c489822e3410add65d820fdb06-master/ci23x11-w200/dpa-com-261230-99-699584-jpg",
+      "image_title": "Polizisten patrouillieren im Bereich um das Kapitol in Havanna zwei Tage nach dem US-Angriff auf die Insel",
+      "topic": "Kuba",
+      "author": "Tobias Käufer"
     },
     {
       "title": "Wenn auf Trump kein Verlass mehr ist – So rüsten sich US-Verbündete für die Zukunft",
@@ -164,68 +188,69 @@
       "author": "Pavel Lokshin"
     },
     {
-      "title": "Neunjährige vor Augen ihrer Eltern erschossen – Magyar droht Polizei bei Fehlern mit schweren Folgen",
-      "teaser": "Ein neunjähriges Roma-Mädchen ist in Ungarn erschossen worden. Ungarns Ministerpräsident Magyar fährt zum Tatort. Er verlangt schonungslose Aufklärung. Die Ermittler prüfen ein rassistisches Motiv.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b37568ef09c25706872dbd4/4763fd268c35ecaa4d03234b1ebfaa69/ci23x11-w200/dpa-com-261231-936-184654-jpg",
+      "title": "„Viele Israelis hoffen, dass es dieses Mal wirklich ein Ende der nuklearen Bedrohung bedeuten wird“",
+      "url": "https://www.welt.de/politik/ausland/video6b38c1215a25007e0a374bdb/iran-krieg-viele-israelis-hoffen-dass-es-dieses-mal-wirklich-ein-ende-der-nuklearen-bedrohung-bedeuten-wird.html",
+      "image_url": "https://images.welt.de/6b38c1215a25007e0a374bdb/09d7f9202c71f9576ee856b1c8e24035/ci16x9-w200/1798870717019-afp-e3tw6wf-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Entsetzen in Ungarn"
+      "topic": "Iran-Krieg",
+      "author": "6 Min"
     },
     {
-      "title": "Russlands Geländegewinne in der Ukraine brechen laut Analyse um mehr als 98 Prozent ein",
-      "teaser": "Russlands Vormarsch in der Ukraine kommt laut Analyse praktisch zum Erliegen. Seit September holt sich die ukrainische Armee sogar Gelände zurück.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b3742f7a11b8fcd31850f50/29e6bb7a26a03bbf214755af41340fd4/ci23x11-w200/2025-12-01t210722z-1719206279-rc2x7ia9fup4-rtrmadp-3-ukraine-crisis-putin-towns-jpg",
+      "title": "„Wenn die USA ihre Raketen wieder selbst brauchen, dann wird das für die Ukraine Konsequenzen haben“",
+      "url": "https://www.welt.de/politik/ausland/video6b38b3e2a11b8fcd318523fb/iran-krieg-wenn-die-usa-ihre-raketen-wieder-selbst-brauchen-dann-wird-das-fuer-die-ukraine-konsequenzen-haben.html",
+      "image_url": "https://images.welt.de/6b38b3e2a11b8fcd318523fb/b4ef9b2dc067bc22048d724a9e937c1b/ci16x9-w200/wanner-png",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Institute for the Study of War"
+      "topic": "Iran-Krieg",
+      "author": "2 Min"
     },
     {
-      "title": "„Die Löwin ist verwundet, aber sie beißt zurück“ – Selenskyj ruft zu Widerstand gegen Russland auf",
-      "teaser": "In einer Neujahrsansprache spricht der ukrainische Präsident seinen Landsleuten Mut zu. Das von Russland überfallene Land werde sich wehren und den Krieg gegen das „russische Huhn“ gewinnen.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b3731295a25007e0a373517/9df2d84ef8c683101bb5d1ee6980233a-master/ci23x11-w200/dpa-com-261224-935-1828370-jpg",
-      "image_title": "Wolodymyr Selenskyj bei einer Pressekonferenz in Berlin im November",
-      "topic": "Ukraine-Krieg"
-    },
-    {
-      "title": "1,5 Millionen Menschen fordern Böllerverbot in Deutschland",
-      "url": "https://www.welt.de/politik/deutschland/video6b37a564276c1fdc4cfafe00/debatte-um-feuerwerk-1-5-millionen-menschen-fordern-boellerverbot-in-deutschland.html",
-      "image_url": "https://images.welt.de/6b37a564276c1fdc4cfafe00/2abcc48397a84930b75e9f7c637741c4-master/ci16x9-w200/dpa-com-270101-935-1841140-jpg",
+      "title": "„Trump und Eisenkot wollen zeigen, dass sie politisch handlungsfähig sind“",
+      "url": "https://www.welt.de/politik/ausland/video6b38b35aa11b8fcd318523ea/iran-krieg-trump-und-eisenkot-wollen-zeigen-dass-sie-politisch-handlungsfaehig-sind.html",
+      "image_url": "https://images.welt.de/6b38b35aa11b8fcd318523ea/4fe64f1e6dd3d63a55bd774a964033a8/ci16x9-w200/apdpa-338dc8b589554640a0ac24fdddde652b-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Debatte um Feuerwerk",
-      "author": "26 Sek"
-    },
-    {
-      "title": "Trump schließt Einsatz von Bodentruppen in Kuba nicht aus",
-      "url": "https://www.welt.de/politik/ausland/video6b37a7455a25007e0a373dde/nach-us-angriff-trump-schliesst-einsatz-von-bodentruppen-in-kuba-nicht-aus.html",
-      "image_url": "https://images.welt.de/6b37a7455a25007e0a373dde/764b4eebcfae8cec9798bd0d5b8de324/ci16x9-w200/1798769730575-afp-e3rc7y6-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Nach US-Angriff",
-      "author": "30 Sek"
-    },
-    {
-      "title": "CDU schaltet internes Netzwerk nach mutmaßlichem Hackerangriff ab",
-      "url": "https://www.welt.de/politik/deutschland/video6b37a5cd276c1fdc4cfafe19/vorfall-an-silvester-cdu-schaltet-internes-netzwerk-nach-mutmasslichem-hackerangriff-ab.html",
-      "image_url": "https://images.welt.de/6b37a5cd276c1fdc4cfafe19/caca943052445896d4577076692a10f0-master/ci16x9-w200/dpapicture-2-619341760-jbh-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Vorfall an Silvester",
-      "author": "20 Sek"
-    },
-    {
-      "title": "„Das ist einfach ein Stück Abzocke“",
-      "url": "https://www.welt.de/politik/deutschland/video6b378be30547fc4e3fd4becc/spritpreise-2027-tankstellenverband-spricht-nach-ende-des-tankrabatts-von-abzocke-durch-mineraloelkonzerne.html",
-      "image_url": "https://images.welt.de/6b378be30547fc4e3fd4becc/2989f0837dde24d96f9238eb03787db3-master/ci16x9-w200/dpa-com-270101-936-185114-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Spritpreise",
+      "topic": "Iran-Krieg",
       "author": "5 Min"
     },
     {
-      "title": "„Außenpolitisch ist man immer noch ein Zwerg“",
-      "url": "https://www.welt.de/politik/deutschland/video6b377edfa11b8fcd318513a9/ein-zwerg-fdp-politiker-bijan-djir-sarai-kritisiert-europas-schwaeche-gegenueber-den-usa.html",
-      "image_url": "https://images.welt.de/6b377edfa11b8fcd318513a9/c3a3d09d7f11e262a8b32651523ec533-master/ci16x9-w200/pcr1-pgm-10-00-bis-14-00-121177-jpg",
+      "title": "„Diese Angriffe könnten mindestens sieben Tage dauern. Trump will einen Sieg“",
+      "url": "https://www.welt.de/politik/ausland/video6b38a33ac15c0a15965775d3/iran-krieg-diese-angriffe-koennten-mindestens-sieben-tage-dauern-trump-will-einen-sieg.html",
+      "topic": "Iran-Krieg",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Wenn die Entsalzungsanlagen nicht funktionieren, dann sind diese Länder tot“",
+      "url": "https://www.welt.de/politik/ausland/video6b38a719a11b8fcd31852327/iran-krieg-wenn-die-entsalzungsanlagen-nicht-funktionieren-dann-sind-diese-laender-tot.html",
+      "image_url": "https://images.welt.de/6b38a719a11b8fcd31852327/93588e39664435b4424073682b48c7da/ci16x9-w200/apdpa-be7064b0d2f74c95b926bde7bc3d5be9-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Europas Rolle",
-      "author": "8 Min"
+      "topic": "Iran-Krieg",
+      "author": "4 Min"
+    },
+    {
+      "title": "„Haben gesehen, was passiert, wenn Integration scheitert“ – Rhein fordert „klare Regeln“ für alle",
+      "teaser": "In ihren Neujahrsansprachen setzen die Regierungschefs unterschiedliche Akzente: Während einige vor Extremismus und gesellschaftlicher Spaltung warnen, verlangen andere eine Wende in der Migrationspolitik.",
+      "url": "https://www.welt.de/politik/deutschland/",
+      "image_url": "https://images.welt.de/6b378d610547fc4e3fd4bee0/c24d83e10244cbe32b3a519c4e5b2357/ci23x11-w200/f6cf1d45-5aa1-440d-9fe0-3069961031bc-srgb",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Neujahrsansprachen der Länderchefs",
+      "author": "Anna Kröning"
+    },
+    {
+      "title": "Wo die Pläne der AfD die Grenzen der Verfassung überschreiten – und wo nicht",
+      "teaser": "Der Verfassungsschutz sieht in der Migrationspolitik der AfD Indizien für Bestrebungen der Partei gegen die freiheitlich-demokratische Grundordnung. Doch nicht jede der angeführten Positionen richtet sich gegen Verfassungsprinzipien.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b33b5912e7f6136c9ba7ebf/migrationspolitik-wo-die-plaene-der-afd-die-grenzen-der-verfassung-ueberschreiten-und-wo-nicht.html",
+      "image_url": "https://images.welt.de/6b33b5912e7f6136c9ba7ebf/f876de6977247c94a100d36fc2abf2b5/ci23x11-w200/583851992-jpg",
+      "image_title": "AfD-Chefs Alice Weidel und Tino Chrupalla",
+      "topic": "Migrationspolitik",
+      "author": "Ricarda Breyton"
+    },
+    {
+      "title": "„Wer Deutschland retten will, muss die SPD retten“",
+      "teaser": "Vom Gastarbeiterkind zu einem der erfolgreichsten Technologieunternehmer Deutschlands: Hakan Koç wirbt im „Politico Deutschland“-Podcast für eine neue Aufstiegskultur und klare Regeln in der Integrationspolitik. Eine besondere Verantwortung sieht er bei der SPD.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b34beea05caf6f0d9125661/hakan-koc-wer-deutschland-retten-will-muss-die-spd-retten.html",
+      "image_url": "https://images.welt.de/6b34beea05caf6f0d9125661/acb018a4ebe754802f23e62676b5c53c-master/ci23x11-w200/portrait-koc-privat-blau-jpg",
+      "image_title": "Hakan Koç",
+      "topic": "Hakan Koç",
+      "author": "Michael Bröcker"
     },
     {
       "title": "„Ein Heimzimmer ist die neue Wohnung“ – Laumann will Steuerzahler in die Pflicht nehmen",
@@ -250,6 +275,30 @@
       "image_url": "https://images.welt.de/6b376018d273f7f900ef3bd4/dd4d45dae450aa464d18934ec9f876df-master/ci23x11-w200/387416003-jpg",
       "image_title": "Belgin Zaman im Dezember 2022",
       "topic": "Niedersachsen"
+    },
+    {
+      "title": "Neunjährige vor Augen ihrer Eltern erschossen – Magyar droht Polizei bei Fehlern mit schweren Folgen",
+      "teaser": "Ein neunjähriges Roma-Mädchen ist in Ungarn erschossen worden. Ungarns Ministerpräsident Magyar fährt zum Tatort. Er verlangt schonungslose Aufklärung. Die Ermittler prüfen ein rassistisches Motiv.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b37568ef09c25706872dbd4/4763fd268c35ecaa4d03234b1ebfaa69/ci23x11-w200/dpa-com-261231-936-184654-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Entsetzen in Ungarn"
+    },
+    {
+      "title": "Russlands Geländegewinne in der Ukraine brechen laut Analyse um mehr als 98 Prozent ein",
+      "teaser": "Russlands Vormarsch in der Ukraine kommt laut Analyse praktisch zum Erliegen. Seit September holt sich die ukrainische Armee sogar Gelände zurück.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3742f7a11b8fcd31850f50/29e6bb7a26a03bbf214755af41340fd4/ci23x11-w200/2025-12-01t210722z-1719206279-rc2x7ia9fup4-rtrmadp-3-ukraine-crisis-putin-towns-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Institute for the Study of War"
+    },
+    {
+      "title": "„Die Löwin ist verwundet, aber sie beißt zurück“ – Selenskyj ruft zu Widerstand gegen Russland auf",
+      "teaser": "In einer Neujahrsansprache spricht der ukrainische Präsident seinen Landsleuten Mut zu. Das von Russland überfallene Land werde sich wehren und den Krieg gegen das „russische Huhn“ gewinnen.",
+      "url": "https://www.welt.de/politik/ausland/",
+      "image_url": "https://images.welt.de/6b3731295a25007e0a373517/9df2d84ef8c683101bb5d1ee6980233a-master/ci23x11-w200/dpa-com-261224-935-1828370-jpg",
+      "image_title": "Wolodymyr Selenskyj bei einer Pressekonferenz in Berlin im November",
+      "topic": "Ukraine-Krieg"
     },
     {
       "title": "„Kleine Entlastung für die Praxen“ – Kassenärzte wollen telefonische Krankschreibung erhalten",
@@ -373,57 +422,6 @@
       "image_title": "Verwundeter Soldat Mykola Shot",
       "topic": "Ortsbesuch in Lwiw",
       "author": "Florian Sädler"
-    },
-    {
-      "title": "„Das ist knallharter Haifisch-Imperialismus“",
-      "teaser": "Der Politikwissenschaftler Tobias Endler bezweifelt, dass Europa die Kraft zu einer eigenständigen Außenpolitik aufbringt. Im Interview mit WELT erklärt er, warum ausgerechnet Donald Trumps innenpolitische Schwäche für die Europäer zur Gefahr werden könnte.",
-      "url": "https://www.welt.de/politik/ausland/plus6b2469ccc696b5361dcb31b1/us-aussenpolitik-das-ist-knallharter-haifisch-imperialismus.html",
-      "image_url": "https://images.welt.de/6b2469ccc696b5361dcb31b1/a9fbd85666e616b44b4ab019b4072773-master/ci23x11-w200/dpa-com-261223-99-661085-jpg",
-      "image_title": "US-Präsident Donald Trump hält eine Rede auf seinem Anwesen Mar-a-Lago in Florida",
-      "topic": "US-Außenpolitik",
-      "author": "Lara Jäkel"
-    },
-    {
-      "title": "23 Tote bei Busunglück im Osten der Türkei",
-      "teaser": "Bei einem schweren Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Menschen wurden verletzt. Die Straßen- und Wetterverhältnisse könnten zu dem Unfall geführt haben.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35f2c25a25007e0a3723f0/5ef61430d2026b2f83969e189445c8f9/ci23x11-w200/641764813-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Provinz Erzurum"
-    },
-    {
-      "title": "„Diese Ungleichbehandlung ist ungerecht“ – SPD drängt auf Reform der Erbschaftssteuer",
-      "teaser": "Ein Urteil des Bundesverfassungsgerichts zum Erbschaftsteuerrecht steht im kommenden Jahr an. Die SPD hofft auf Rückenwind für ihren Plan, Steuerprivilegien für große Vermögen abzuschaffen.",
-      "url": "https://www.welt.de/politik/deutschland/",
-      "image_url": "https://images.welt.de/6b35e4e85a25007e0a37237d/9f1fe681dde4f0118b231b189ff69d78-master/ci23x11-w200/dpa-com-20090101-260107-935-1061853-jpg",
-      "image_title": "SPD-Fraktionsvize Wiebke Esdar",
-      "topic": "Erbschaftssteuer-Reform"
-    },
-    {
-      "title": "„Als Kirche müssen wir deutlich machen, dass es eine Hierarchie der Werte gibt“",
-      "teaser": "Der katholische Bischof Michael Gerber warnt mit Blick auf die erste AfD-geführte Regierung: Ein „Wert wie der Schutz der Heimat“ dürfe nicht absolut werden. Er wirbt für einen stärkeren Dialog mit der Partei – zieht aber eine klare Grenze.",
-      "url": "https://www.welt.de/politik/deutschland/plus6b23cd852f70ce7336a317a8/katholische-kirche-und-afd-als-kirche-muessen-wir-deutlich-machen-dass-es-eine-hierarchie-der-werte-gibt.html",
-      "image_url": "https://images.welt.de/6b23cd852f70ce7336a317a8/00d0bc9eeee537dce2ef0b57fa4b9001-master/ci23x11-w200/2020bischofmichaelgerberfotojuliasteinbrecht-54-jpg",
-      "image_title": "Michael Gerber ist Bischof von Fulda",
-      "topic": "Katholische Kirche und AfD",
-      "author": "Sabine Menkens"
-    },
-    {
-      "title": "Mindestens eine Affäre – Anwältin soll für China US-Diplomaten umgarnt haben",
-      "teaser": "Der Fall erinnert an die Affäre um Nvidia-Chef Jensen Huang: US-Regierungsvertreter werfen einer chinesischen Anwältin Verbindungen zum Geheimdienst vor. Peking weist die Vorwürfe zurück.",
-      "url": "https://www.welt.de/politik/ausland/",
-      "image_url": "https://images.welt.de/6b35d9d75a25007e0a37231f/78dc14284f66b29f182a915029378c8c-master/ci23x11-w200/dpa-com-261231-935-1839594-jpg",
-      "image_title": "Ein Sicherheitsbeamter hält vor der Botschaft der Vereinigten Staaten in Peking Wache",
-      "topic": "Medienberichte"
-    },
-    {
-      "title": "„Was früher als Hardcore wahrgenommen wurde, gilt heute als Blümchen-Sex“",
-      "teaser": "In der Sexualität stellt Therapeutin Heike Melzer eine „Verrohung“ fest – mit fatalen Folgen für das Beziehungsleben. Männer und Frauen treffe diese Entwicklung auf unterschiedliche Weise. Inzwischen behandele sie auffällig viele Sexualstraftäter.",
-      "url": "https://www.welt.de/politik/deutschland/plus695d261d8dd8bd1bb409883f/beziehung-und-sex-was-frueher-als-hardcore-wahrgenommen-wurde-gilt-heute-als-bluemchen-sex.html",
-      "image_url": "https://images.welt.de/695d261d8dd8bd1bb409883f/6aee21f7955263b5050891321572ef14/ci23x11-w200/dr-med-heike-melzer-gross-jpg",
-      "image_title": "Heike Melzer, Sexualtherapeutin",
-      "topic": "Sexuelle Verrohung",
-      "author": "Uma Sostmann"
     },
     {
       "title": "Eine Woche mit den Öffentlich-Rechtlichen – der Selbstversuch",

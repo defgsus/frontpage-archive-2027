@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:48+00:00",
+  "timestamp": "2027-01-02T09:52:37+00:00",
   "url": "https://www.welt.de/geschichte/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "„Was beklagst du wie ein Weib den Verlust der Stadt, die du als Mann nicht verteidigen konntest?“",
+      "teaser": "Fast neun Monate dauerte die Belagerung Granadas durch die Truppen Isabellas von Kastilien und Ferdinands von Aragón. Als sich im Januar 1492 die Tore öffneten, war der Islam auf der Iberischen Halbinsel Geschichte. Mit weitreichenden Folgen.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6b2a1f00369371d2290f1505/238498797ebb27323b02534941963250-master/ci23x11-w200/107542482-jpg",
+      "image_title": "Granadas Sultan Muhammad XII., genannt Boabdil, übergibt am 2. Januar 1492 die Schlüssel der Stadt an Isabella von Kastilien und Ferdinand von Aragón",
+      "topic": "Eroberung von Granada 1492",
+      "author": "Berthold Seewald"
+    },
     {
       "title": "Schneller und härter – Wenn Terroristinnen Terroristen überstimmen",
       "teaser": "Das Terrorjahr 1977 begann um den Jahreswechsel mit einem Treffen des RAF-„Kollektivs“ am Meer. Wortführer dabei waren eindeutig Frauen, vor allem Verena Becker. Es ging um Mord und andere Schwerstverbrechen.",
@@ -80,15 +89,6 @@
       "author": "Martin Klemrath"
     },
     {
-      "title": "„Viele hatten intime Beziehungen zu ihm, während andere noch um diese Ehre kämpften“",
-      "teaser": "Als „schlechten Spielfilm“ hat Trotzki die stümperhafte Ermordung Rasputins bezeichnet. Wie sich der Untergang des Zarenreichs in der Karriere des sibirischen Wandermönchs spiegelt, beschreibt der britische Bestsellerautor Antony Beevor.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6b224b700a225cf940a83c96/dd4d386fcf842de53fb89fd24ce095b9-master/ci23x11-w200/461729467-jpg",
-      "image_title": "Rasputin umringt von seinen zumeist weiblichen Anhängern",
-      "topic": "Rasputin, Zar & Zarin",
-      "author": "Berthold Seewald"
-    },
-    {
       "title": "„Mehr Wissen ist besser als weniger Wissen“",
       "url": "https://www.welt.de/geschichte/video6b290132fdec6cc8c450d85e/nsdap-mitgliederkartei-mehr-wissen-ist-besser-als-weniger-wissen.html",
       "image_url": "https://images.welt.de/6b290132fdec6cc8c450d85e/72dff451e0cb7d27e891303e2fcfa8f3/ci16x9-w200/sven-jpg",
@@ -127,6 +127,15 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Holocaust-Überlebender",
       "author": "3 Min"
+    },
+    {
+      "title": "„Viele hatten intime Beziehungen zu ihm, während andere noch um diese Ehre kämpften“",
+      "teaser": "Als „schlechten Spielfilm“ hat Trotzki die stümperhafte Ermordung Rasputins bezeichnet. Wie sich der Untergang des Zarenreichs in der Karriere des sibirischen Wandermönchs spiegelt, beschreibt der britische Bestsellerautor Antony Beevor.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6b224b700a225cf940a83c96/dd4d386fcf842de53fb89fd24ce095b9-master/ci23x11-w200/461729467-jpg",
+      "image_title": "Rasputin umringt von seinen zumeist weiblichen Anhängern",
+      "topic": "Rasputin, Zar & Zarin",
+      "author": "Berthold Seewald"
     },
     {
       "title": "„Das Spiel ist fast vorbei“ – Mit dem Rücken zur Wand gelang Washington der Befreiungsschlag",
@@ -197,15 +206,6 @@
       "image_url": "https://images.welt.de/6b1fcd1bf68742fe093ee55b/25376054bd484692088def41bb033d5f-master/ci23x11-w200/whatsapp-image-2026-12-03-at-7-00-20-am-jpg",
       "image_title": "Im Rahmen des Proyecto Arqueológico Holmul haben Archäologen in den Maya-Stätten La Honradez und Chochkitam im Norden Guatemalas über 1.500 Jahre alte Gräber und rituelle Stätten entdeckt.",
       "topic": "Maya-Funde",
-      "author": "Berthold Seewald"
-    },
-    {
-      "title": "„Der größte Verlust, den wir im Pazifik seit Guadalcanal erlitten haben“",
-      "teaser": "Nach ihrem Sieg über die japanische Flotte auf den Philippinen wurde den US-Flugzeugträgern im Dezember 1944 eine „tropische Störung“ gemeldet. Sie wuchs sich unversehens zu einem schweren Taifun aus, der viele Kommandanten überforderte.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6b113f935dd56e60f2c8b313/8ae2331967903247f81f9fc37b2a750d-master/ci23x11-w200/neu-uss-langley-cvl-27-and-battleship-in-typhoon-1944-jpeg",
-      "image_title": "Der Leichte Träger USS „Langley“ (CVL-27) rollt stark während des Taifuns (18. Dezember 1944)",
-      "topic": "Taifun trifft US-Flotte",
       "author": "Berthold Seewald"
     },
     {
@@ -285,6 +285,15 @@
       "image_url": "https://images.welt.de/67dac562fb29e527519650b0/d006055469dbce1a8a566ce7d87cb1f9/ci23x11-w200/chindits-1943-in-burma",
       "image_title": "Chindits 1943 in Burma",
       "topic": "Kommando-Truppen",
+      "author": "Berthold Seewald"
+    },
+    {
+      "title": "„Der größte Verlust, den wir im Pazifik seit Guadalcanal erlitten haben“",
+      "teaser": "Nach ihrem Sieg über die japanische Flotte auf den Philippinen wurde den US-Flugzeugträgern im Dezember 1944 eine „tropische Störung“ gemeldet. Sie wuchs sich unversehens zu einem schweren Taifun aus, der viele Kommandanten überforderte.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6b113f935dd56e60f2c8b313/8ae2331967903247f81f9fc37b2a750d-master/ci23x11-w200/neu-uss-langley-cvl-27-and-battleship-in-typhoon-1944-jpeg",
+      "image_title": "Der Leichte Träger USS „Langley“ (CVL-27) rollt stark während des Taifuns (18. Dezember 1944)",
+      "topic": "Taifun trifft US-Flotte",
       "author": "Berthold Seewald"
     },
     {
@@ -494,15 +503,6 @@
       "author": "Berthold Seewald"
     },
     {
-      "title": "Sie wurde versteigert. „Alle Teile ihres Körpers wurden begutachtet und begrapscht“",
-      "teaser": "Rom – das war nicht nur Macht und Marmor. Das Gros seiner Untertanen fristete eine prekäre Existenz. In den Metropolen waren Hunger und Gewalt an der Tagesordnung. Warum das Imperium dennoch florierte, erklärt der Historiker Michael Sommer.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6af45d65e22aeb948141fd04/0d554e12f87e5b78eefaf4e53d60182a-master/ci23x11-w200/boulanger-gustave-clarence-rudolphe-the-slave-market-jpg",
-      "image_title": "Gustave Boulanger: \"Sklavenmarkt\" (1886)",
-      "topic": "Schmutziges Rom",
-      "author": "Berthold Seewald"
-    },
-    {
       "title": "„Die russische Armee ist noch weniger gut, als man meinte“",
       "teaser": "Als Japan 1904 Russland den Krieg erklärte, erhielt General Kuropatkin den Oberbefehl über die zarischen Truppen. In der Riesenschlacht bei Mukden versuchte er, den Gegner zu stoppen. Seine Niederlage führte in die Revolution.",
       "url": "https://www.welt.de/geschichte/kopf-des-tages/plus237002499/Russisch-Japanischer-Krieg-Japaner-wurden-als-Aeffchen-mit-Schlitzaugen-und-gelber-Haut-dargestellt.html",
@@ -636,6 +636,15 @@
       "author": "Berthold Seewald"
     },
     {
+      "title": "Sie wurde versteigert. „Alle Teile ihres Körpers wurden begutachtet und begrapscht“",
+      "teaser": "Rom – das war nicht nur Macht und Marmor. Das Gros seiner Untertanen fristete eine prekäre Existenz. In den Metropolen waren Hunger und Gewalt an der Tagesordnung. Warum das Imperium dennoch florierte, erklärt der Historiker Michael Sommer.",
+      "url": "https://www.welt.de/geschichte/",
+      "image_url": "https://images.welt.de/6af45d65e22aeb948141fd04/0d554e12f87e5b78eefaf4e53d60182a-master/ci23x11-w200/boulanger-gustave-clarence-rudolphe-the-slave-market-jpg",
+      "image_title": "Gustave Boulanger: \"Sklavenmarkt\" (1886)",
+      "topic": "Schmutziges Rom",
+      "author": "Berthold Seewald"
+    },
+    {
       "title": "Erschoss Adolf Hitler 1931 seine eigene Nichte?",
       "teaser": "Bisher schien der NSDAP-Chef ein Alibi für die Todeszeit seiner zeitweiligen Mitbewohnerin Geli Raubal zu haben. Doch der Coburger Privatforscher Harald Sandner hat zahlreiche Indizien gesammelt, die gegen die gängige Version sprechen.",
       "url": "https://www.welt.de/geschichte/",
@@ -652,15 +661,6 @@
       "image_title": "Feind, Todfeind, Parteifreund: Franz Josef Strauß und Helmut Kohl 1976 in München",
       "topic": "Franz Josef Strauß 1976",
       "author": "Sven-Felix Kellerhoff"
-    },
-    {
-      "title": "Eine blutjunge Prinzessin forderte Caesar und seine Geliebte heraus",
-      "teaser": "Der Palast der Ptolemäer in Alexandria war ein Menschenschlachthaus. Das belegt auch der blutige Machtkampf, den sich Kleopatra mit ihren Geschwistern lieferte. Ausgerechnet eine Teenagerin wurde die gefährlichste Feindin der Königin.",
-      "url": "https://www.welt.de/geschichte/",
-      "image_url": "https://images.welt.de/6af42b39e22aeb948141f728/3ec4c83709ee9babdb49568484f677c9-master/ci23x11-w200/cc17bb0e-8ca2-4a7d-bc41-c1d2ce7d3c9a-srgb",
-      "image_title": "Caesar Restoring Cleopatra to the Throne of Egypt, 1637. Found in the Collection of MusÈe des Beaux-Arts, Lyon. Creator: Cortona, Pietro da (1596-1669). (Photo by © Fine Art Images/Heritage Images via Getty Images)",
-      "topic": "Mörderin Kleopatra",
-      "author": "Berthold Seewald"
     }
   ]
 }

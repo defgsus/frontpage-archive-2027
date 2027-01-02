@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:44+00:00",
+  "timestamp": "2027-01-02T09:52:26+00:00",
   "url": "https://www.heise.de/newsticker/journal/",
   "response": {
     "status": 200
@@ -20,10 +20,16 @@
   ],
   "articles": [
     {
-      "title": "Leuchtgalerie, Supercar und V12-Motor: Drei Lego-Alternativen im Praxistest",
-      "teaser": "Als echter Fan hat man um Plastikklötzchen traditionell einen großen Bogen gemacht, wenn nicht auf jeder Noppe LEGO stand. Ist das noch berechtigt?",
-      "url": "https://www.heise.de/tests/Leuchtgalerie-Supercar-und-V12-Motor-Drei-Lego-Alternativen-im-Praxistest-11497115.html",
-      "image_title": "Ein LEGO Gebäude mit Figuren auf dem Gehweg"
+      "title": "Quad Lock, Fidlock & Co.: Modulare Smartphone-Halterungen im Vergleich",
+      "teaser": "An Fahrrad, Windschutzscheibe oder Stativ: Modulare Hüllensysteme passen Smartphones flexibel an Situationen an. Wir vergleichen vier Anbieter.",
+      "url": "https://www.heise.de/tests/Quad-Lock-Fidlock-Co-Modulare-Smartphone-Halterungen-im-Vergleich-10640564.html",
+      "image_title": "Vier Smartphone-Hüllen nebeneinander auf Kopfsteinpflaster"
+    },
+    {
+      "title": "c’t uplinkEin Jahr Digital Independence Day – live vom 40C3",
+      "teaser": "Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste. Sie berichten uns von davon.",
+      "url": "https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html",
+      "image_title": "Adieu, Big Tech! Keywan vor 40C3 Look"
     },
     {
       "title": "c’t-Story: Oma, es ist so weit!",
@@ -35,12 +41,6 @@
       "teaser": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
       "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html",
       "image_title": "Helfer im Drohnenvisier - Ruben Neugebauer vor Cadus-Bulli"
-    },
-    {
-      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
-      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
-      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
-      "image_title": "KI-Update-Logo"
     },
     {
       "title": "Hintergrundc’t-Story: Oma, es ist so weit!",
@@ -55,6 +55,12 @@
       "title": "MeinungKlimaanlagen-Ausblick 2027: Warum sich frühes Bestellen lohnt",
       "url": "https://www.heise.de/meinung/Klimaanlagen-Ausblick-2027-Warum-sich-fruehes-Bestellen-lohnt-11502059.html",
       "image_title": "Symbolgrafik einer Splitklimaanlagen-Außeneinheit, die Luft in die heiße Wüste bläst."
+    },
+    {
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "teaser": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+      "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html",
+      "image_title": "KI-Update-Logo"
     },
     {
       "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
@@ -135,12 +141,6 @@
       "teaser": "Weniger Bildschirmzeit, mehr rausgehen, endlich rauchfrei – Vorsätze umzusetzen ist schwierig. c’t-Redakteure empfehlen Helfer, mit denen es wirklich klappt.",
       "url": "https://www.heise.de/tests/Gute-Vorsaetze-2027-Diese-Apps-und-Gadgets-haben-uns-geholfen-11532515.html",
       "image_title": "Ein Mensch und ein tierartiges Wesen sitzen an Schreibtischen vor Computern."
-    },
-    {
-      "title": "Gute Vorsätze und warum es so schwierig ist, sie einzuhalten",
-      "teaser": "Neues Jahr, neue Vorsätze: Doch warum fällt es so schwer, sie durchzuhalten – und was lässt sich dagegen tun? Hilfe verschafft ein Blick in die Wissenschaft.",
-      "url": "https://www.heise.de/hintergrund/Gute-Vorsaetze-und-warum-es-so-schwierig-ist-sie-einzuhalten-11532485.html",
-      "image_title": "Ein Mann steht neben einer Tafel und eine Kreatur sitzt auf einem Sofa."
     },
     {
       "title": "NewsBerlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb",

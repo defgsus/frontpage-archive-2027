@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:40+00:00",
+  "timestamp": "2027-01-02T09:52:27+00:00",
   "url": "https://www.faz.net/aktuell/finanzen/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Neues vom Finanzplatz: J.P. Morgan nimmt 2026 von allen Banken am meisten im Kapitalmarktgeschäft ein",
+      "teaser": "Die Deutsche Bank schafft es nicht unter die Top Ten. Außerdem will UniCredit künftig zwei Mitglieder mit Deutschland-Erfahrung im Vorstand haben. Schon gehört, dass …?",
+      "url": "https://www.faz.net/aktuell/finanzen/j-p-morgan-fuehrt-2026-das-investmentbanking-an-deutsche-bank-verpasst-top-10-accg-201814802.html"
+    },
+    {
       "title": "Frühbucher im Vorteil?: Wann sich der Onlinekauf von Skipässen wirklich lohnt",
       "teaser": "Manche Skigebiete belohnen Frühbucher. In der Schweiz spart man am meisten. Aber auch in Deutschland und Österreich gibt es Chancen.",
-      "url": "https://www.faz.net/aktuell/finanzen/skipass-im-vorverkauf-wann-sich-der-online-kauf-in-der-schweiz-wirklich-lohnt-accg-201811041.html"
+      "url": "https://www.faz.net/aktuell/finanzen/skipass-im-vorverkauf-wann-sich-der-online-kauf-in-der-schweiz-wirklich-lohnt-accg-201811041.html",
+      "image_url": "https://media0.faz.net/image/w1200/437f3cadf604/w4500h2531x0y432/202505/43601.0.1005595869/der-skipass-fuer-das.webp",
+      "image_title": "Der Skipass für das „Matterhorn Ski Paradise“ kann 104 Franken am Tag kosten."
     },
     {
       "title": "Nach der Reform: Hat Ihre Stadt sich an der Grundsteuer bereichert?",
@@ -60,7 +67,7 @@
       "title": "Geldpolitik: Der Euro steht vor seinem schwierigsten Test",
       "teaser": "Die Europäische Zentralbank bekommt 2027 eine neue Führung. Sie trifft auf eine hohe Inflation. Doch das wird nicht mal ihr größtes Problem.",
       "url": "https://www.faz.net/aktuell/finanzen/ezb-vor-schwerem-jahr-fuehrungswechsel-inflation-und-frankreichs-schulden-201812419.html",
-      "image_url": "https://media0.faz.net/image/w1200/2afabb5bd9e3/w5921h3331x0y205/12e6d46a-3899-4a5e-9a6c-b94846036f04-201641114_Innenstadt_Nebel_041.jpg/die-euro-skulptur-in-frankfurt.webp",
+      "image_url": "https://media0.faz.net/image/w1100/2afabb5bd9e3/w5921h3331x0y205/12e6d46a-3899-4a5e-9a6c-b94846036f04-201641114_Innenstadt_Nebel_041.jpg/die-euro-skulptur-in-frankfurt.webp",
       "image_title": "Die Euro-Skulptur in Frankfurt am Main"
     },
     {
@@ -81,8 +88,8 @@
       "title": "Investmentbanking: US-Banken enteilt",
       "teaser": "Dank Rekordbörsengängen von SpaceX und Anthropic und vielen Unternehmenskäufen war 2026 ein gutes Jahr für Investmentbanken. An der Deutschen Bank geht der Boom ein Stück weit vorbei.",
       "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/deutsche-bank-abgehaengt-wie-us-banken-das-investmentbanking-dominieren-201815148.html",
-      "image_url": "https://media0.faz.net/image/w1100/5bcc1ec0758f/w8115h4565x0y423/202611/b729e07e-ae80-43a9-810d-3aa77a12a4a5/die-deutsche-bank-hat-2026.webp",
-      "image_title": "Die Deutsche Bank hat 2026 Rekordquartalsergebnisse erzielt. Dennoch ist der Abstand für den Vorstandsvorsitzenden Christian Sewing zu den US-Banken groß."
+      "image_url": "https://media0.faz.net/image/w100/621f01b4c237/w469h469x275y83/201905/1.6185152/hanno-mussler.webp",
+      "image_title": "Hanno Mußler"
     },
     {
       "title": "Vor dem neuen Börsenjahr: Breit streuen bewährt sich",
@@ -146,13 +153,6 @@
       "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-eine-innovation-fuer-europas-souveraenitaet-201789315.html",
       "image_url": "https://media0.faz.net/image/w100/1ed7496617bb/w385h385x313y77/201911/1.6494630/inken-schoenauer.webp",
       "image_title": "Inken Schönauer"
-    },
-    {
-      "title": "Neues vom Finanzplatz: BayernLB besetzt ihre Spitze neu und Talanx wechselt die Form",
-      "teaser": "Die Frage, wer Stephan Winkelmeier an der Spitze der BayernLB folgt, ist entschieden, auch bei der Hannoverschen Lebensversicherung gibt es eine Personalie. Schon gehört, ...",
-      "url": "https://www.faz.net/aktuell/finanzen/bayernlb-andre-haag-folgt-auf-stephan-winkelmeier-als-chef-201787997.html",
-      "image_url": "https://media0.faz.net/image/w100/26bff745b725/w431h431x308y68/202206/1.8104775/archibald-preuschat.webp",
-      "image_title": "Archibald Preuschat"
     },
     {
       "title": "FAZ+Anlagejahr 2026: Was in diesem Jahr aus 100.000 Euro wurde",

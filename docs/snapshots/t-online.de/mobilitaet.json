@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:45+00:00",
+  "timestamp": "2027-01-02T09:52:32+00:00",
   "url": "https://www.t-online.de/mobilitaet/",
   "response": {
     "status": 200
@@ -170,9 +170,21 @@
   ],
   "articles": [
     {
+      "title": "Fast jeder zweite Neuwagen könnte bald elektrisch sein",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101599880/e-auto-boom-vda-erwartet-2027-deutlich-mehr-neue-elektroautos.html",
+      "image_url": "https://images.t-online.de/2027/01/ew1P0M72wyZw/0x428:8192x4608/fit-in/1920x0/elektromobilitaet-auf-deutschlands-strassen-der-stecker-fuer-die-kabelverbindung-von-einer-ladesaeule-zu-elektroautos-electric-mobility-on-germany-s-roads-the-plug-for-connecting-the-cable-from-a-charging-station-to-electric-cars.jpg",
+      "image_title": "imago images 0891688467"
+    },
+    {
+      "title": "VW startet E-Auto für 20.000 Euro",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101479638/vw-2027-mit-diesen-modellen-will-der-volkswagen-kunden-zurueckgewinnen.html",
+      "image_url": "https://images.t-online.de/2025/02/mVPxLaxhWpPq/313x0:3375x2250/fit-in/1920x0/kompakter-angriff-der-vw-tera-soll-in-schwellenlaendern-die-konkurrenz-von-fiat-und-renault-herausfordern.png",
+      "image_title": "Kompakter Angriff: Der VW Tera soll in Schwellenländern die Konkurrenz von Fiat und Renault herausfordern."
+    },
+    {
       "title": "Sprit kostet 20 Prozent mehr",
       "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101599324/spritpreise-steigen-um-20-prozent-adac-meldet-neue-zahlen.html",
-      "image_url": "https://images.t-online.de/2027/01/RtpgCsQEEQeB/0x107:2048x1152/fit-in/1920x0/die-preise-fuer-diesel-super-e10-und-super-sind-nach-mitternacht-an-einer-tankstelle-zu-sehen-waehrend-fahrzeuge-vorbeifahren-langzeitbelichtung-zum-jahreswechsel-endeten-der-tankrabatt-und-die-12-uhr-regel-beim-tanken-zu-dpa-spritpreise-springen-um-mitternacht.jpg",
+      "image_url": "https://images.t-online.de/2027/01/RtpgCsQEEQeB/0x0:2048x1365/fit-in/1920x0/die-preise-fuer-diesel-super-e10-und-super-sind-nach-mitternacht-an-einer-tankstelle-zu-sehen-waehrend-fahrzeuge-vorbeifahren-langzeitbelichtung-zum-jahreswechsel-endeten-der-tankrabatt-und-die-12-uhr-regel-beim-tanken-zu-dpa-spritpreise-springen-um-mitternacht.jpg",
       "image_title": "Tankrabatt und 12-Uhr-Regel beim Tanken enden"
     },
     {
@@ -204,18 +216,6 @@
       "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101598138/deutschlandticket-preis-2027-so-teuer-wird-das-ticket-im-naechsten-jahr.html",
       "image_url": "https://images.t-online.de/2026/12/Lfxodvb6l0A2/0x19:2048x1365/fit-in/1920x0/das-deutschlandticket-kostet-vom-1-januar-an-rund-6-prozent-mehr-archivbild.jpg",
       "image_title": "Deutschlandticket"
-    },
-    {
-      "title": "Urlaub im Wohnmobil 2027: Ist das noch machbar?",
-      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101597518/camping-urlaub-boomt-rekord-nachfrage-macht-plaetze-knapp.html",
-      "image_url": "https://images.t-online.de/2023/01/HOG3XqdU627j/828x591:2339x1559/fit-in/1920x0/ein-sommer-im-wohnmobil-wer-einen-camper-mieten-will-sollte-sich-rechtzeitig-darum-kuemmern.jpg",
-      "image_title": "Ein Sommer im Wohnmobil: Wer einen Camper mieten will, sollte sich rechtzeitig darum kümmern."
-    },
-    {
-      "title": "Millionen Autofahrer können billiger tanken",
-      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101597262/benzin-und-diesel-millionen-autofahrer-koennen-billiger-tanken.html",
-      "image_url": "https://images.t-online.de/2024/06/6ZGYH93eJbr4/30x0:1989x1326/fit-in/1920x0/am-guenstigsten-ist-tanken-nach-wie-vor-abends.jpg",
-      "image_title": "Tanken"
     },
     {
       "title": "Wann zahlt die Versicherung für Böllerschäden am Auto?",
@@ -308,6 +308,12 @@
       "image_title": "imago images 160767102"
     },
     {
+      "title": "Warum Sie noch heute Ihre TÜV-Plakette prüfen sollten",
+      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84927326/tuev-hat-ihre-plakette-diese-farbe-drohen-punkte-und-bussgelder.html",
+      "image_url": "https://images.t-online.de/2025/04/yoRRQAoIYKIX/0x0:4000x2667/fit-in/1920x0/image.jpg",
+      "image_title": "imago images 0814053012"
+    },
+    {
       "title": "Nach Fristende: Wer die Kfz-Versicherung noch kündigen darf",
       "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_82802852/kfz-versicherung-sonderkuendigungsrecht-wer-im-dezember-kuendigen-darf.html",
       "image_url": "https://images.t-online.de/2021/11/82803292v3/150x121:1620x1080/fit-in/1620x0/wechseln-und-geld-sparen-auch-nach-dem-stichtag-30-november-koennen-sie-haeufig-einen-neuen-versicherer-waehlen.jpg",
@@ -318,12 +324,6 @@
       "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84218846/vorsicht-diese-saftige-strafe-droht-mittelspur-nervern.html",
       "image_url": "https://images.t-online.de/2024/06/GYDnmXIJyvOE/0x242:2112x1408/fit-in/1920x0/verkehr-auf-der-autobahn-eine-panne-auf-dem-linken-fahrstreifen-ist-fuer-alle-verkehrsteilnehmer-besonders-gefaehrlich.jpg",
       "image_title": "Verkehr auf der Autobahn: Eine Panne auf dem linken Fahrstreifen ist für alle Verkehrsteilnehmer besonders gefährlich."
-    },
-    {
-      "title": "Diese Verkehrsregel haben Sie vielleicht falsch gelernt",
-      "url": "https://www.t-online.de/mobilitaet/recht-und-verkehr/id_84811818/stvo-diese-verkehrsregel-haben-sie-sicher-falsch-gelernt.html",
-      "image_url": "https://images.t-online.de/2025/01/CVrFA4Zf4YyT/0x0:4000x2667/fit-in/1920x0/links-abbiegen-vor-oder-hinter-dem-entgegenkommenden-linksabbieger.jpg",
-      "image_title": "Links abbiegen: vor oder hinter dem entgegenkommenden Linksabbieger?"
     },
     {
       "title": "Nebellicht kann Bußgelder nach sich ziehen",

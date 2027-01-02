@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:47+00:00",
+  "timestamp": "2027-01-02T09:52:29+00:00",
   "url": "https://www.heise.de/tp/",
   "response": {
     "status": 200
@@ -19,6 +19,12 @@
     }
   ],
   "articles": [
+    {
+      "title": "Herrschaft als Auftrag: Wie Johannes von Salisbury den Staat neu dachte",
+      "teaser": "Der Körper als Bauplan der Macht: Ein Klerikergelehrter fordert Gemeinwohl vor Geburtsrecht. Dafür muss er fliehen. Welche Antwort gibt er auf Tyrannei?",
+      "url": "https://www.heise.de/article/Herrschaft-als-Auftrag-Wie-Johannes-von-Salisbury-den-Staat-neu-dachte-11553547.html",
+      "image_title": "Johannes von Salisbury beim Unterrichten der Philosophie, etwa 1520-1525"
+    },
     {
       "title": "Kreative Kinder in Vor- und Frühgeschichte",
       "teaser": "Vögel aus Ton, Eulen auf Schiefer und Handabdrücke: Spuren von Kinderhänden reichen erstaunlich weit in die Geschichte zurück.",
@@ -125,12 +131,6 @@
       "teaser": "KI-Agenten verfügen über enorme Wissensbestände, ohne je einen Bildungsprozess durchlaufen zu haben. Was bedeutet das für unsere eigene Urteilskraft?",
       "url": "https://www.heise.de/article/Kuenstliche-Intelligenz-Die-Souveraenitaet-der-Ungebildeten-11569843.html",
       "image_title": "Bibliothek in Form eines menschlichen Kopfes, deren Bücherregale auffällige Leerstellen aufweisen."
-    },
-    {
-      "title": "USA und Kuba: Washington will Kontrolle über Häfen, Bergbau und Tourismus",
-      "teaser": "Laut „USA Today“ drängt Washington auf die Übergabe ganzer Wirtschaftszweige. Havanna lehnt ab – doch beim Nickelabbau in Moa ist ein Deal schon weit gediehen.",
-      "url": "https://www.heise.de/article/USA-und-Kuba-Washington-will-Kontrolle-ueber-Haefen-Bergbau-und-Tourismus-11572808.html",
-      "image_title": "Kuba-Flagge mit gebrochener Struktur als Symbol für nationale Krise und Konflikte"
     },
     {
       "title": "Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien",

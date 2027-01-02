@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:46+00:00",
+  "timestamp": "2027-01-02T09:52:34+00:00",
   "url": "https://www.welt.de/kultur/",
   "response": {
     "status": 200
@@ -25,6 +25,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Besinnliche Überlegungen zu sinnloser Zerstörung durch sinnfreie Gruppen",
+      "teaser": "Die Parteien sind mitgemeint: Wer Probleme verschiebt und sich vor Horden feige wegdrückt, wird von einer anderen Partei abserviert, die es anders machen will.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b37c745276c1fdc4cfb0104/immer-nur-aufs-maul-besinnliche-ueberlegungen-zu-sinnloser-zerstoerung-durch-sinnfreie-gruppen.html",
+      "image_url": "https://images.welt.de/6b37c745276c1fdc4cfb0104/4a2cb6c9f438e06ef4cabc1e6fb4f9cf/ci23x11-w200/dwosb-don-alphonso-kli-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Immer nur aufs Maul",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "Die Angst der Werbetexter, Kritiker, Kuratoren und Designer vor dem Absturz",
+      "teaser": "Unter den Kreativen geht die Panik um: Bots können längst viel besser blenden als sie. 1,2 Millionen Arbeitsplätze in Deutschland sind gefährdet. Es ist das Ende einer großen Illusion, die immer auf einer kleinen Lüge aufbaute.",
+      "url": "https://www.welt.de/kultur/plus6b2a341066f4895ef19b8494/kultureller-beschaeftigungsmarkt-die-angst-der-werbetexter-kritiker-kuratoren-und-designer-vor-dem-absturz.html",
+      "image_url": "https://images.welt.de/6b2a341066f4895ef19b8494/64a29b1c6570d9a85360e3df55511dbe-master/ci23x11-w200/gettyimages-1368043619-jpg",
+      "image_title": "Studio photograph of middle-aged man making a face, wearing black glasses on black background. Looks like head is floating. With short, greying hair and stubble.",
+      "topic": "„Kultureller Beschäftigungsmarkt“",
+      "author": "Frank Jöricke"
+    },
     {
       "title": "Schützenkönigin wider Willen",
       "teaser": "Das hätte auch danebengehen können: Der Neujahrs-„Tatort“ mit Maria Furtwängler und Volker Bruch wagt sich auf das größte Schützenfest der Welt. Sehenswert ist er, weil er sich das Erwartbare schenkt.",
@@ -68,24 +86,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Soziale Beziehungen",
       "author": "Nuno Alves"
-    },
-    {
-      "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
-      "teaser": "Man kennt das: Das Konzert des Jahres soll im Sommer sein, doch schon im Winter sind die Karten weg. Wenn Sie eins oder einige der wichtigsten Konzerte nicht verpassen wollen: Hier sind die Spielorte, Termine und Ticketchancen.",
-      "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
-      "image_url": "https://images.welt.de/6b2bdd27e9cfd9da2668f397/74a04a87527ddf596e96b074e40e3df6/ci23x11-w200/gettyimages-1228533089-jpg",
-      "image_title": "Nick Cave kommt ohne die Bad Seeds",
-      "topic": "Tourneen 2027",
-      "author": "Michael Pilz"
-    },
-    {
-      "title": "Seinen Erfolg nannte er einen Lottogewinn. Seitdem gewinnt er ständig",
-      "teaser": "Ein Trottel stolpert in die Kongo-Konferenz, und ausgerechnet Bismarck hält ihn für gerissen: Mit „Afrika“ stand Daniel Kehlmann den Advent über auf Platz eins, noch vor Sebastian Fitzek. Wen er da in Wahrheit porträtiert, verrät ein altes Interview.",
-      "url": "https://www.welt.de/kultur/article6b34f0e85a25007e0a37156c/daniel-kehlmann-warum-afrika-sogar-sebastian-fitzek-schlaegt.html",
-      "image_url": "https://images.welt.de/6b34f0e85a25007e0a37156c/9b0c9539d4974f8167ac23acd4ae22f4-master/ci23x11-w200/526739006-jpg",
-      "image_title": "Kann es sich angeblich auch nicht erklären: Daniel Kehlmann",
-      "topic": "Daniel Kehlmanns „Afrika“",
-      "author": "Jan Küveler"
     },
     {
       "title": "Auf diese Jubilare freuen wir uns 2027",
@@ -331,15 +331,6 @@
       "author": "Don Alphonso"
     },
     {
-      "title": "Wann verliert die Gesellschaft die Geduld mit aktivistischer Wissenschaft?",
-      "teaser": "20 Minuten nach Diskussionsbeginn können an Deutschlands ältester Universität nur noch Polizeikräfte helfen: Nach dem „Tag von Heidelberg“ stellt sich eine zentrale Frage.",
-      "url": "https://www.welt.de/kultur/plus6b22ac3e03a87499c1e43d03/universitaet-heidelberg-wie-ein-auftritt-von-olaf-scholz-zum-streit-um-die-wissenschaftsfreiheit-wurde.html",
-      "image_url": "https://images.welt.de/6b22ac3e03a87499c1e43d03/f622ddac551ea88796b3e4c362b47811-master/ci23x11-w200/gettyimages-93226197-jpg",
-      "image_title": "„We judge you for Palestine“: Universitätsbibliothek Heidelberg",
-      "topic": "Hochschulen",
-      "author": "Michael Sommer"
-    },
-    {
       "title": "Leben wir in einer Computersimulation?",
       "teaser": "Ob uns eine mächtige Intelligenz unsere Existenz bloß vorgaukeln könnte, ist eine dumme Frage – bis die „Königliche Astronomin von Schottland“ sie stellt. Catherine Heymans ist Spezialistin für Dunkle Materie. Und ihre Antworten sind verblüffend.",
       "url": "https://www.welt.de/kultur/plus6b25318a34f03482bf1dac1d/leben-wir-in-einer-computersimulation-dumme-frage-bis-die-koenigliche-astronomin-von-schottland-sie-stellt.html",
@@ -396,6 +387,24 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "„Wetten, dass..?“-Neuauflage",
       "author": "Dennis Sand5 Min"
+    },
+    {
+      "title": "An diese 21 Konzerttermine sollten Sie rechtzeitig denken",
+      "teaser": "Man kennt das: Das Konzert des Jahres soll im Sommer sein, doch schon im Winter sind die Karten weg. Wenn Sie eins oder einige der wichtigsten Konzerte nicht verpassen wollen: Hier sind die Spielorte, Termine und Ticketchancen.",
+      "url": "https://www.welt.de/kultur/plus6b2bdd27e9cfd9da2668f397/tourneen-2027-an-diese-21-konzerttermine-sollten-sie-rechtzeitig-denken.html",
+      "image_url": "https://images.welt.de/6b2bdd27e9cfd9da2668f397/74a04a87527ddf596e96b074e40e3df6/ci23x11-w200/gettyimages-1228533089-jpg",
+      "image_title": "Nick Cave kommt ohne die Bad Seeds",
+      "topic": "Tourneen 2027",
+      "author": "Michael Pilz"
+    },
+    {
+      "title": "Seinen Erfolg nannte er einen Lottogewinn. Seitdem gewinnt er ständig",
+      "teaser": "Ein Trottel stolpert in die Kongo-Konferenz, und ausgerechnet Bismarck hält ihn für gerissen: Mit „Afrika“ stand Daniel Kehlmann den Advent über auf Platz eins, noch vor Sebastian Fitzek. Wen er da in Wahrheit porträtiert, verrät ein altes Interview.",
+      "url": "https://www.welt.de/kultur/article6b34f0e85a25007e0a37156c/daniel-kehlmann-warum-afrika-sogar-sebastian-fitzek-schlaegt.html",
+      "image_url": "https://images.welt.de/6b34f0e85a25007e0a37156c/9b0c9539d4974f8167ac23acd4ae22f4-master/ci23x11-w200/526739006-jpg",
+      "image_title": "Kann es sich angeblich auch nicht erklären: Daniel Kehlmann",
+      "topic": "Daniel Kehlmanns „Afrika“",
+      "author": "Jan Küveler"
     },
     {
       "title": "„Beim Narzissmus hat das Schweigen die Funktion eines doppelten Schwertes“",
@@ -512,24 +521,6 @@
       "author": "Michael Pilz"
     },
     {
-      "title": "Sie waren die Guten",
-      "teaser": "Sie zauselten sich wie ein altes Ehepaar, ohne dass sie was miteinander hatten. Das Wiener „Tatort“-Team verabschiedet sich mit „Dann sind wir Helden“ in den Ruhestand. Warum man Bibi und Moritz vermissen wird.",
-      "url": "https://www.welt.de/kultur/",
-      "image_url": "https://images.welt.de/6b16eed085c5a949b450ca8e/b35d662f0fc58ac273c6b128276f5ec5/ci23x11-w200/2-tatort-dann-sind-wir-helden-jpg",
-      "image_title": "Tatort: Dann sind wir Helden - Bibi Fellner (Adele Neuhauser) und ihr Kollege Moritz Eisner (Harald Krassnitzer)",
-      "topic": "So wird der Wiener „Tatort“",
-      "author": "Elmar Krekeler"
-    },
-    {
-      "title": "Ich habe mir einen Föhn für 400 Euro gekauft und das ist die Psychologie dahinter",
-      "teaser": "Für ein Haus reicht’s eh nicht, also alles egal? Als Mitglied der Gen Z habe ich ein komisches Verhältnis zum Geld. Aber wer braucht schon finanzielle Disziplin, wenn er sich auf den kaputten Wohnungsmarkt berufen kann?",
-      "url": "https://www.welt.de/kultur/plus6b2282390a225cf940a845c3/gen-z-400-euro-fuer-einen-foehn-aber-kein-geld-fuers-eigenheim-was-hinter-diesem-widerspruch-steckt.html",
-      "image_url": "https://images.welt.de/6b2282390a225cf940a845c3/93c08cbb151f4719b89b9ce0e99584c7-master/ci23x11-w200/gettyimages-1139990824-jpg",
-      "image_title": "Ein bisschen Me-Time mit dem Little Treat?",
-      "topic": "Die Gen Z und das Geld",
-      "author": "Veronika Tieschky"
-    },
-    {
       "title": "Jubiläum der „Spot“-Paintings – Damien Hirst gestaltet die WELT",
       "teaser": "Damien Hirst geht es in seinen Werken fast immer um Leben und Tod. Kaum jemand prägte die Populärkultur wie er. Der britische Künstler gestaltete die siebzehnte WELT-Künstlerausgabe, die am 9. Oktober 2026 erscheint.",
       "url": "https://www.welt.de/kultur/",
@@ -575,6 +566,15 @@
       "author": "Marc Reichwein"
     },
     {
+      "title": "Ich habe mir einen Föhn für 400 Euro gekauft und das ist die Psychologie dahinter",
+      "teaser": "Für ein Haus reicht’s eh nicht, also alles egal? Als Mitglied der Gen Z habe ich ein komisches Verhältnis zum Geld. Aber wer braucht schon finanzielle Disziplin, wenn er sich auf den kaputten Wohnungsmarkt berufen kann?",
+      "url": "https://www.welt.de/kultur/plus6b2282390a225cf940a845c3/gen-z-400-euro-fuer-einen-foehn-aber-kein-geld-fuers-eigenheim-was-hinter-diesem-widerspruch-steckt.html",
+      "image_url": "https://images.welt.de/6b2282390a225cf940a845c3/93c08cbb151f4719b89b9ce0e99584c7-master/ci23x11-w200/gettyimages-1139990824-jpg",
+      "image_title": "Ein bisschen Me-Time mit dem Little Treat?",
+      "topic": "Die Gen Z und das Geld",
+      "author": "Veronika Tieschky"
+    },
+    {
       "title": "Dann kam die Rechnung. 300 Euro pro Person",
       "teaser": "Mit der Deutschen Bahn zu fahren, kostet Nerven. Hat man ein Baby dabei, möchte man den zusammengeklappten Kinderwagen manchmal einfach in die Menge werfen. Bericht von einer Horrorfahrt.",
       "url": "https://www.welt.de/kultur/plus6b2a402bfdf90f269f74ba23/deutsche-bahn-familie-reist-mit-baby-im-ice-ploetzlich-werden-300-euro-pro-person-faellig.html",
@@ -600,15 +600,6 @@
       "image_title": "Neurowissenschaftlerin Olga Klimecki Bilder via Olga Klimecki Olga.Klimecki-Lenz@uibk.ac.at",
       "topic": "Neuronen und Nächstenliebe",
       "author": "Jamin Schneider"
-    },
-    {
-      "title": "Harry Potter hat endlich eine Persönlichkeit",
-      "teaser": "Es gab viele Gründe, warum die Neuverfilmung von „Harry Potter“ eine schlechte Idee ist. Nach den ersten beiden Folgen muss man jedoch glücklich feststellen: Die Welt, in der eine ganze Generation aufgewachsen ist, war noch längst nicht auserzählt.",
-      "url": "https://www.welt.de/kultur/",
-      "image_url": "https://images.welt.de/6b2dadfb5a25007e0a36a9ee/f2c8a14840c55de6d1609efc1ce7cfac-master/ci23x11-w200/dpa-com-261221-935-1822260-jpg",
-      "image_title": "Dominic McLaughlin ist in den kommenden zehn Jahren Harry Potter",
-      "topic": "Neue Serie auf HBO",
-      "author": "Elmar Krekeler"
     }
   ]
 }

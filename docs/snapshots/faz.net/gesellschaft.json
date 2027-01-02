@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:45+00:00",
+  "timestamp": "2027-01-02T09:52:34+00:00",
   "url": "https://www.faz.net/aktuell/gesellschaft/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
-      "title": "Sturm „Eric“: 550.000 Haushalte in Frankreich ohne Strom – Eifelturm geschlossen",
-      "teaser": "Sturm „Eric“ trifft Frankreich mit heftigen Böen: Hunderttausende Haushalte sind ohne Strom, viele Züge fahren nicht. Auch ein wichtiges Wahrzeichen ist von Einschränkungen betroffen.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/sturm-eric-in-frankreich-550-000-haushalte-ohne-strom-eiffelturm-geschlossen-accg-201820221.html"
+      "title": "Bei Hofe: Hat Charles tatsächlich in der Kirche geschnarcht?",
+      "teaser": "Eine Lippenleserin enthüllt die Gespräche beim Kirchgang der Königsfamilie, Großherzogin María Teresa ruft zu Solidarität mit den Kubanern auf, und Haakon VIII. lobt die Liebe zu seiner Frau. Unser royaler Wochenrückblick.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/royale-kolumne-hat-charles-tatsaechlich-in-der-kirche-geschnarcht-accg-201819540.html"
+    },
+    {
+      "title": "Sturm „Eric“: 550.000 Haushalte in Frankreich ohne Strom – Eiffelturm geschlossen",
+      "teaser": "Sturm „Eric“ trifft Frankreich mit heftigen Böen: Hunderttausende Haushalte sind ohne Strom, viele Züge fahren nicht. Auch in Süddeutschland sorgte ein Sturm für hunderte Feuerwehreinsätze.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/sturm-eric-in-frankreich-550-000-haushalte-ohne-strom-eiffelturm-geschlossen-accg-201820221.html",
+      "image_url": "https://media0.faz.net/image/w1200/2fc3972cd66a/w4709h2649x0y246/202701/dc90f5dd-26ff-4479-a23a-8eb13c1348f3/eine-ueberflutete-strasse-im.webp",
+      "image_title": "Eine überflutete Straße im Dorf Paillet im Südwesten Frankreichs am 1. Januar 2027."
     },
     {
       "title": "Dänemark: Fähre läuft auf dem Weg nach Rostock auf Grund",
@@ -60,7 +67,7 @@
       "title": "Faszination Eisbaden: Der wirkliche Kick kommt nach dem Abtrocknen",
       "teaser": "Unsere Autorin war ihr Leben lang eine Frostbeule. Bis sie das Baden im winterlichen See für sich entdeckt hat.",
       "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/eisbaden-wie-sich-eine-frostbeule-ans-kalte-wasser-gewoehnt-hat-accg-201704629.html",
-      "image_url": "https://media0.faz.net/image/w1200/bb6920c0ab7d/w3087h1736x0y731/202608/43601.0.2474227310/drei-minuten-im-wintersee.webp",
+      "image_url": "https://media0.faz.net/image/w1100/bb6920c0ab7d/w3087h1736x0y731/202608/43601.0.2474227310/drei-minuten-im-wintersee.webp",
       "image_title": "Drei Minuten im Wintersee machen so high wie drei Stunden Tanzen: Stefanie von Wietersheim an einem zugefrorenen Berliner See Anfang des Jahres"
     },
     {
@@ -76,13 +83,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/traumjobs-fuer-2027-werden-sie-redenschreiber-accg-201751431.html",
       "image_url": "https://media0.faz.net/image/w1100/a331ca0e2563/w6258h3520x0y504/angebote/3988ca64-153d-46b6-a961-303bc94d12c3-imago_st_1031_17110001_0871423900.jpg/eine-demonstration-von-genz-z.webp",
       "image_title": "Eine Demonstration von „Genz Z regelt“ in München am 31. Oktober 2026"
-    },
-    {
-      "title": "Silvester 2026: Ein Armutszeugnis für unsere Gesellschaft",
-      "teaser": "Die ersten Silvesterbilanzen klingen positiver als in den vergangenen Jahren. Doch ohne immer mehr Verbotszonen und massive Polizeipräsenz scheint es nicht zu gehen. Das ist doch keine gute Nachricht.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-warum-die-positive-bilanz-ein-armutszeugnis-ist-201819266.html",
-      "image_url": "https://media0.faz.net/image/w1100/7aaab41cd790/w6144h3456x0y320/202701/0a2dc0ce-929c-41c3-b18c-29d23a75df78/und-wieder-berlin-unweit-der.webp",
-      "image_title": "Und wieder Berlin: Unweit der Frankfurter Allee löscht die Feuerwehr in der Silvesternacht brennende Fahrzeuge."
     },
     {
       "title": "FAZ+Kolumne „Midlife-Crisis“: Als hätte der Sargdeckel auch die Akte der Hoffnung geschlossen",
@@ -109,18 +109,18 @@
       "url": "https://www.faz.net/aktuell/besser-leben/stil/warum-mein-partner-manchmal-der-emotionale-boxsack-ist-accg-201670236.html"
     },
     {
+      "title": "Silvester 2026: Ein Armutszeugnis für unsere Gesellschaft",
+      "teaser": "Die ersten Silvesterbilanzen klingen positiver als in den vergangenen Jahren. Doch ohne immer mehr Verbotszonen und massive Polizeipräsenz scheint es nicht zu gehen. Das ist doch keine gute Nachricht.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-warum-die-positive-bilanz-ein-armutszeugnis-ist-201819266.html",
+      "image_url": "https://media0.faz.net/image/w880/7aaab41cd790/w6144h3456x0y320/202701/0a2dc0ce-929c-41c3-b18c-29d23a75df78/und-wieder-berlin-unweit-der.webp",
+      "image_title": "Und wieder Berlin: Unweit der Frankfurter Allee löscht die Feuerwehr in der Silvesternacht brennende Fahrzeuge."
+    },
+    {
       "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
       "teaser": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Die Berliner Polizei verkündigt mehr als 400 Festnahmen. Zwei Menschen sterben.",
       "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
       "image_url": "https://media0.faz.net/image/w880/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
       "image_title": "Feuerwerk zündet bei der Veranstaltung „Yeah27“ am Brandenburger Tor."
-    },
-    {
-      "title": "Unwetter in Kalifornien: So viel Regen wie seit 81 Jahren nicht",
-      "teaser": "Kalifornien erlebt historisches Nass. In Berkeley regnet es seit 50 Stunden ohne Unterlass. Die Fluten und vor allem Schneemassen könnten langfristig aber sogar gut für den Bundesstaat sein.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-in-kalifornien-so-viel-regen-wie-seit-mehr-als-80-jahren-nicht-accg-201819024.html",
-      "image_url": "https://media0.faz.net/image/w880/78d743f84e4b/w3419h1923x91y0/202612/b45d1228-0c46-4028-be32-607d4bdf3950/ueberflutet-ein-paar-faehrt.webp",
-      "image_title": "Überflutet: Ein Paar fährt auf einem gesperrten Abschnitt der Sanford Road in der Nähe der Laguna de Santa Rosa durch tiefes Hochwasser."
     },
     {
       "title": "FAZ+Ex-Tradwife im Gespräch: „In meinem alten Leben galt Feminismus als teuflisch“",
@@ -193,10 +193,17 @@
       "image_title": "Ein Mann erlag in Berlin seinen bei einem Polizeieinsatz erlittenen Schussverletzungen. (Symbolbild)."
     },
     {
+      "title": "Unwetter in Kalifornien: So viel Regen wie seit 81 Jahren nicht",
+      "teaser": "Kalifornien erlebt historisches Nass. In Berkeley regnet es seit 50 Stunden ohne Unterlass. Die Fluten und vor allem Schneemassen könnten langfristig aber sogar gut für den Bundesstaat sein.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-in-kalifornien-so-viel-regen-wie-seit-mehr-als-80-jahren-nicht-accg-201819024.html",
+      "image_url": "https://media0.faz.net/image/w920/32cc7d70372f/w3600h1542x0y190/202612/b45d1228-0c46-4028-be32-607d4bdf3950/ueberflutet-ein-paar-faehrt.webp",
+      "image_title": "Überflutet: Ein Paar fährt auf einem gesperrten Abschnitt der Sanford Road in der Nähe der Laguna de Santa Rosa durch tiefes Hochwasser."
+    },
+    {
       "title": "Jahrestag: Die Schweiz gedenkt der Brandkatastrophe von Crans-Montana",
       "teaser": "In Crans-Montana wird es nachts still: Dutzende Menschen versammeln sich vor der Bar, in der vergangenes Jahr mehr als 40 Menschen starben. Der Bundespräsident findet tröstende Worte.",
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/die-schweiz-gedenkt-der-brandkatastrophe-von-crans-montana-accg-201818394.html",
-      "image_url": "https://media0.faz.net/image/w920/e0614a5ee82b/w5228h2240x0y621/202701/2552c428-bc18-4e1c-9636-84bb5a611ee8/mitglieder-der-opferfamilien.webp",
+      "image_url": "https://media0.faz.net/image/w1100/c926e8bba5f0/w5228h2941x0y271/202701/2552c428-bc18-4e1c-9636-84bb5a611ee8/mitglieder-der-opferfamilien.webp",
       "image_title": "Mitglieder der Opferfamilien gedachten in der Silvesternacht am Unglücksort den Toten und Verletzten."
     },
     {
@@ -205,13 +212,6 @@
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hagelschauer-auf-a31-mindestens-ein-toter-und-sieben-unfallstellen-in-niedersachsen-accg-201818035.html",
       "image_url": "https://media0.faz.net/image/w1100/4d78cc0c7d45/w6000h3375x0y168/202611/a9b08743-efb0-4eb1-964c-1baa87e3e34e/einsatzkraefte-von-feuerwehr.webp",
       "image_title": "Einsatzkräfte von Feuerwehr und Polizei auf der Autobahn (Symbolbild)"
-    },
-    {
-      "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 31 Tote",
-      "teaser": "Die Region Kaschmir kämpft mit einem heftigen Wintereinbruch. Ein Dorf wurde offenbar komplett unter Schneemassen begraben. Etwa 25 Menschen könnten noch verschüttet sein.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
-      "image_url": "https://media0.faz.net/image/w1100/4afe5390473c/w960h540x0y0/202612/54a8fd68-da88-44c6-a84e-d6463ba41ff7/indische-einsatzkraefte-suchen.webp",
-      "image_title": "Indische Einsatzkräfte suchen mit langen Stäben nach Lawinenverschütteten."
     },
     {
       "title": "FAZ+Arzt über Feuerwerk: „Nach jedem Jahreswechsel zählen wir, wie viele Menschen Finger verloren haben“",

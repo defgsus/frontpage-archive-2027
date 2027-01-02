@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:48+00:00",
+  "timestamp": "2027-01-02T09:52:38+00:00",
   "url": "https://www.welt.de/reise/",
   "response": {
     "status": 200
@@ -25,6 +25,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "„Es ist gesellschaftlich schick, dass man die USA Kacke findet“",
+      "teaser": "Seit Trump wieder im Amt ist, sind ein Drittel weniger Deutsche in die USA gereist. US-Reisen-Unternehmer und Podcaster Timo Kohlenberg über das Leider der Branche, moralische Keulen und die Frage, ob sich die Anti-Stimmung nach Trump wieder drehen lässt.",
+      "url": "https://www.welt.de/reise/plus6ad8d0fe199dc15f1abdc1db/us-reise-experte-timo-kohlenberg-es-ist-gesellschaftlich-schick-dass-man-die-usa-kacke-findet.html",
+      "image_url": "https://images.welt.de/6ad8d0fe199dc15f1abdc1db/66ede169611fbe5c5d7eed88e45b28f0-master/ci23x11-w200/timo-kohlenberg-jpg",
+      "image_title": "Timo Kohlenberg Auto + Huhn",
+      "topic": "Reise-Experte Timo Kohlenberg",
+      "author": "Kira Hanser"
+    },
     {
       "title": "Diese fünf Städte zählen für Reiseexperten zu den Top-Reisezielen 2027",
       "teaser": "Wegweisende Architektur, verfallene Küstenforts, spektakuläre Stadtstrände und angesagte Ausgehviertel – diese fünf Städte von Santander bis Busan werden als Trendziele für 2027 gehandelt. Eine davon dürfte selbst erfahrene Reisende überraschen.",
@@ -78,15 +87,6 @@
       "image_title": "Zulu-Tänzerinnen in KwaZulu-Natal",
       "topic": "Südafrika",
       "author": "Michael Braun Alexander"
-    },
-    {
-      "title": "Wer kann sich Amerikas schönste Nationalparks noch leisten?",
-      "teaser": "Ausgerechnet in elf der beliebtesten US-Nationalparks fällt für ausländische Gruppenreisende eine beliebte Sparmöglichkeit weg. Künftig zahlen sie 100 Dollar extra – pro Person und Park.",
-      "url": "https://www.welt.de/reise/",
-      "image_url": "https://images.welt.de/6b28eab2d2f7b28c0d09f1d9/28c5602adc89dfe49b90433cb2e92d77-master/ci23x11-w200/gettyimages-1194026115-jpg",
-      "image_title": "++ WS Reise US-Nationalparks ++ Grand Canyon",
-      "topic": "Teure US-Reisen",
-      "author": "Kira Hanser"
     },
     {
       "title": "Mit Karacho durch den Eiskanal – was La Plagne außer Skifahren bietet",
@@ -359,6 +359,15 @@
       "author": "Gerhard Fitzthum"
     },
     {
+      "title": "Wer kann sich Amerikas schönste Nationalparks noch leisten?",
+      "teaser": "Ausgerechnet in elf der beliebtesten US-Nationalparks fällt für ausländische Gruppenreisende eine beliebte Sparmöglichkeit weg. Künftig zahlen sie 100 Dollar extra – pro Person und Park.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b28eab2d2f7b28c0d09f1d9/28c5602adc89dfe49b90433cb2e92d77-master/ci23x11-w200/gettyimages-1194026115-jpg",
+      "image_title": "++ WS Reise US-Nationalparks ++ Grand Canyon",
+      "topic": "Teure US-Reisen",
+      "author": "Kira Hanser"
+    },
+    {
       "title": "Zypern: 8 Tage 5-Sterne-Studienreise – antike Hochkultur & Kreuzritter-Erbe ab 249 €",
       "teaser": "Auf Zypern begegnen sich Antike, frühes Christentum und das Erbe der Kreuzritter auf engstem Raum. Zwischen der geteilten Hauptstadt Nikosia, den Ruinen von Salamis und dem Kloster Bellapais erleben Sie eine Insel, deren vielschichtige Geschichte bis heute sichtbar geblieben ist.",
       "url": "https://www.welt.de/reise/studienreisen/article6a71b61b47f8c988ecd6154b/studienreisen-zypern-8-tage-5-sterne-studienreise-antike-hochkultur-kreuzritter-erbe.html",
@@ -401,15 +410,6 @@
       "author": "Tom Nebe"
     },
     {
-      "title": "Fast menschenleer und kaum teurer als die Alpen – der Skiurlaub in Kanada",
-      "teaser": "Wintersportler haben die Alpen hierzulande praktisch vor der Haustür. Dennoch ist ein Skiurlaub in Kanada allein wegen des berühmten Puderschnees für viele ein Traum.",
-      "url": "https://www.welt.de/reise/",
-      "image_url": "https://images.welt.de/6b0d1fcb741a4ef94784d505/c1dfc68e353e6f3cd21e46aecc302558/ci23x11-w200/dpa-com-261125-935-1765347-jpg",
-      "image_title": "Auf dem berühmten kanadischen Pulverschnee fährt jeder eine Klasse besser, sagen lokale Skilehrer",
-      "topic": "Traumhafter Puderschnee",
-      "author": "Bernhard Krieger"
-    },
-    {
       "title": "Urlaubsstress adieu! So planen Sie mit KI ganz entspannt Ihre Reisen",
       "teaser": "Urlaub ist schön, die Planung davor jedoch oft Stress. Der WELT KI-Pass zeigt Ihnen, wie mit KI aus spontanen Ideen ohne Aufwand ein konkreter Plan wird. Inklusive Spartipps sowie Handout mit 50 Prompts, die Sie einfach kopieren und direkt verwenden können.",
       "url": "https://www.welt.de/premium/plus256204340/welt-ki-pass-urlaubsstress-adieu-so-planen-sie-mit-ki-ganz-entspannt-ihre-reisen.html",
@@ -441,6 +441,15 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Lost Places - Folge 132",
       "author": "42 Min"
+    },
+    {
+      "title": "Fast menschenleer und kaum teurer als die Alpen – der Skiurlaub in Kanada",
+      "teaser": "Wintersportler haben die Alpen hierzulande praktisch vor der Haustür. Dennoch ist ein Skiurlaub in Kanada allein wegen des berühmten Puderschnees für viele ein Traum.",
+      "url": "https://www.welt.de/reise/",
+      "image_url": "https://images.welt.de/6b0d1fcb741a4ef94784d505/c1dfc68e353e6f3cd21e46aecc302558/ci23x11-w200/dpa-com-261125-935-1765347-jpg",
+      "image_title": "Auf dem berühmten kanadischen Pulverschnee fährt jeder eine Klasse besser, sagen lokale Skilehrer",
+      "topic": "Traumhafter Puderschnee",
+      "author": "Bernhard Krieger"
     },
     {
       "title": "Nirgendwo ist es karibischer als auf den Seychellen",
@@ -485,15 +494,6 @@
       "image_title": "Bei Strandspaziergängen sind die Reste des Mulberry-Hafens nicht zu übersehen",
       "topic": "D-Day-Projekte 2027",
       "author": "Andreas Drouve"
-    },
-    {
-      "title": "Ich zog für ein besseres Leben nach Italien – deshalb gab ich wieder auf",
-      "teaser": "Landschaft, Essen, Preise, Kultur – es gibt tausend gute Gründe, die für das Land am Mittelmeer sprechen. Vielleicht ist Italien aber zu perfekt für mich. Am Ende verließen wir Bella Italia. Hier erzähle ich, warum.",
-      "url": "https://www.welt.de/reise/plus6aa7da83ff39bd7ec154a3be/italien-ich-wanderte-fuer-ein-besseres-leben-aus-doch-nach-6-monaten-war-ich-zermuerbt.html",
-      "image_url": "https://images.welt.de/6aa7da83ff39bd7ec154a3be/6ca4b6becbbf10c91e1dddd29e34a53d/ci23x11-w200/telemmglpict000447475498-17621720490386-trans-nvbqzqnjv4bqqvzuuqpflyliwib6ntmjwfqcykyvnee4uyvdczomdo0-webp",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Glücklos auswandern",
-      "author": "Annabel Fenwick Elliott"
     }
   ]
 }

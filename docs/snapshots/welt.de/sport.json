@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:43+00:00",
+  "timestamp": "2027-01-02T09:52:28+00:00",
   "url": "https://www.welt.de/sport/",
   "response": {
     "status": 200
@@ -26,6 +26,33 @@
   ],
   "articles": [
     {
+      "title": "Deutscher Star-Springer aus Team geworfen – Sohn von Co-Trainer ersetzt ihn",
+      "teaser": "Der Bundestrainer zieht Konsequenzen. Bei den deutschen Skispringern muss nach dem schlechtesten Auftakt in der 75-jährigen Geschichte der Vierschanzentournee Pius Paschke eine bittere Entscheidung hinnehmen.",
+      "url": "https://www.welt.de/sport/wintersport/",
+      "image_url": "https://images.welt.de/6b38b73ea11b8fcd3185242e/78868a54a09dd946dd3d8a25ade96b3a-master/ci23x11-w200/dpa-com-270101-935-1842792-jpg",
+      "image_title": "Vor zwei Jahren fuhr Pius Paschke noch als Favorit auf den Gesamtsieg zur Vierschanzentournee. In dieser Saison ist er davon ganz weit entfernt",
+      "topic": "Vierschanzentournee",
+      "author": "Kristina Ellwanger"
+    },
+    {
+      "title": "„Zum Glück bin ich kein Fußballnationalspieler geworden“",
+      "teaser": "Weltmeister abseits des Rampenlichts: Fechterin Larissa Eifler und Hockey-Kapitän Tom Grambusch sprechen über Gold ohne Millionen, Mangel an Aufmerksamkeit – und darüber, warum sie ihren Weg noch einmal so wählen würden.",
+      "url": "https://www.welt.de/sport/",
+      "image_url": "https://images.welt.de/6b34c0b7a11b8fcd3184e934/f44a69eecc87868846a6627fcf7a9044-master/ci23x11-w200/dwosb-2er-kombo-eifler-grambusch-jpg",
+      "image_title": "Won Kombo Larissa Eifler (Fechten) + Tom Grambusch (Hockey) GettyImages-2287075787.jpg (Eifler) 625753561.jpg (Grambusch)",
+      "topic": "Eifler und Grambusch",
+      "author": "Gunnar Meinhardt"
+    },
+    {
+      "title": "„Meine Freundin wird mir eine verpassen, wenn ich wieder zu Hause bin“",
+      "teaser": "Ross Smith präsentiert sich nach seinem Einzug ins Halbfinale der Darts-WM bestens gelaunt. Als er auf seine Familie angesprochen wird, liefert er eine überraschende Antwort. Er merkt selbst, dass es zu Hause Ärger geben könnte.",
+      "url": "https://www.welt.de/sport/darts/",
+      "image_url": "https://images.welt.de/6b37e9eda11b8fcd31851c3e/9aef5d3a22c869d8e2b15d713ab0ec4b/ci23x11-w200/dpa-com-270101-99-711846-jpg",
+      "image_title": "Ross Smith trifft im Halbfinale auf seinen Kumpel Ryan Joyce",
+      "topic": "Ross Smith",
+      "author": "René Walther"
+    },
+    {
       "title": "Littler übersteht echten Härtetest – jetzt bekommt die WM ihr Traumduell",
       "teaser": "Luke Littler wird im Viertelfinale ganz schön getestet, setzt sich aber in einem hochklassigen Spiel gegen Ex-Weltmeister Rob Cross durch. Jetzt bekommt die Darts-WM ihr vorgezogenes Endspiel.",
       "url": "https://www.welt.de/sport/darts/",
@@ -44,29 +71,12 @@
       "author": "René Walther"
     },
     {
-      "title": "Davie Selke kehrt in die Bundesliga zurück",
-      "teaser": "Nur Schalke 04 war in der Bundesliga bislang harmloser als Union Berlin. Nun soll Davie Selke der Offensive neues Leben einhauchen. Der Stürmer spielte einst für den Stadtrivalen.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b37fcfba006df248423f9fc/1a747160179484c81eac6d0a48f36be6-master/ci23x11-w200/gyi-2248243249-jpg",
-      "image_title": "Davie Selke tauscht Istanbul gegen Berlin-Köpenick ein",
-      "topic": "Stürmer"
-    },
-    {
-      "title": "Nach Zusammenprall im Training – Fußballprofi stirbt im Alter von 24 Jahren",
-      "teaser": "Arthur Sales zog sich vor knapp zwei Wochen im Training eine schwere Kopfverletzung zu. Nun hat sein Klub Mamelodi Sundowns den Tod des Stürmers bekannt gegeben.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b37d83ea11b8fcd31851b44/306d5c94c31c054d817275392377fb39-master/ci23x11-w200/gettyimages-2309864447-jpg",
-      "image_title": "Arthur Sales",
-      "topic": "Arthur Sales"
-    },
-    {
-      "title": "Hoeneß wollte Deisler treffen – „Als ich auf ihn wartete, tauchte ein Vertrauter von ihm auf“",
-      "teaser": "Sebastian Deisler hatte seine Karriere im Januar 2007 wegen Depressionen beendet. Jetzt erzählt Uli Hoeneß, dass er über 15 Jahre später mit dem Ex-Profi des FC Bayern essen gehen wollte. Doch das Treffen kam nicht zustande.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b37c7a90547fc4e3fd4c3a6/e7378f8180f8f2cc2076280dbfdeaa6f-master/ci23x11-w200/gettyimages-73010172-jpg",
-      "image_title": "Uli Hoeneß (l.) im Jahr 2007 auf der Pressekonferenz, auf der Sebastian Deisler (r.) sein Karriereende bekanntgab",
-      "topic": "Bayern-Patron",
-      "author": "David Verhoff"
+      "title": "Anderson fliegt raus, Smith und Joyce im Halbfinale - Highlights der ersten Session an Tag 18",
+      "url": "https://www.welt.de/sport/video6b38b6c15a25007e0a374b2c/darts-wm-anderson-fliegt-raus-smith-und-joyce-im-halbfinale-highlights-der-ersten-session-an-tag-18.html",
+      "image_url": "https://images.welt.de/6b38b6c15a25007e0a374b2c/6432edb2ea79fcefb82b21c54db61884-master/ci16x9-w200/apdpa-fdfd4c683af4441ebe39b0504c3695c5-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Darts-WM",
+      "author": "16 Min"
     },
     {
       "title": "Klarer Sieg für Draisaitl und die Oilers gegen Sturms Boston Bruins",
@@ -131,14 +141,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Darts-WM",
       "author": "17 Min"
-    },
-    {
-      "title": "Drei Assists – Draisaitl glänzt beim Sieg gegen die Columbus Blue Jackets",
-      "url": "https://www.welt.de/sport/eishockey/video6b323ca9d4ca574e749cc08a/eishockey-nhl-drei-assists-draisaitl-glaenzt-beim-sieg-gegen-die-columbus-blue-jackets.html",
-      "image_url": "https://images.welt.de/6b323ca9d4ca574e749cc08a/84500e6c5603eed63b7d228b14c55e9b-master/ci16x9-w200/apdpa-c0340251673743cfaa4fd324cccce235-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Eishockey, NHL",
-      "author": "1 Min"
     },
     {
       "title": "„Den Menschen sollte bewusst sein, dass sie im besten Land der Welt leben“",
@@ -291,6 +293,31 @@
       "author": "Matthias Marburg"
     },
     {
+      "title": "Davie Selke kehrt in die Bundesliga zurück",
+      "teaser": "Nur Schalke 04 war in der Bundesliga bislang harmloser als Union Berlin. Nun soll Davie Selke der Offensive neues Leben einhauchen. Der Stürmer spielte einst für den Stadtrivalen.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b37fcfba006df248423f9fc/1a747160179484c81eac6d0a48f36be6-master/ci23x11-w200/gyi-2248243249-jpg",
+      "image_title": "Davie Selke tauscht Istanbul gegen Berlin-Köpenick ein",
+      "topic": "Stürmer"
+    },
+    {
+      "title": "Nach Zusammenprall im Training – Fußballprofi stirbt im Alter von 24 Jahren",
+      "teaser": "Arthur Sales zog sich vor knapp zwei Wochen im Training eine schwere Kopfverletzung zu. Nun hat sein Klub Mamelodi Sundowns den Tod des Stürmers bekannt gegeben.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b37d83ea11b8fcd31851b44/306d5c94c31c054d817275392377fb39-master/ci23x11-w200/gettyimages-2309864447-jpg",
+      "image_title": "Arthur Sales",
+      "topic": "Arthur Sales"
+    },
+    {
+      "title": "Hoeneß wollte Deisler treffen – „Als ich auf ihn wartete, tauchte ein Vertrauter von ihm auf“",
+      "teaser": "Sebastian Deisler hatte seine Karriere im Januar 2007 wegen Depressionen beendet. Jetzt erzählt Uli Hoeneß, dass er über 15 Jahre später mit dem Ex-Profi des FC Bayern essen gehen wollte. Doch das Treffen kam nicht zustande.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b37c7a90547fc4e3fd4c3a6/e7378f8180f8f2cc2076280dbfdeaa6f-master/ci23x11-w200/gettyimages-73010172-jpg",
+      "image_title": "Uli Hoeneß (l.) im Jahr 2007 auf der Pressekonferenz, auf der Sebastian Deisler (r.) sein Karriereende bekanntgab",
+      "topic": "Bayern-Patron",
+      "author": "David Verhoff"
+    },
+    {
       "title": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
       "teaser": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
       "url": "https://www.welt.de/sport/wintersport/",
@@ -303,7 +330,7 @@
       "title": "Anderson trinkt aus der Flasche seines Gegners, wenig später fliegt er aus der WM",
       "teaser": "Gary Anderson rauschte bislang durch die Darts-WM. Im Viertelfinale gegen Ross Smith ist aber Endstation. Dem Schotten passiert im Spiel eine kuriose Verwechslung.",
       "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b37832da11b8fcd3185141e/4843574ddac89850139e487dfaddd3de-master/ci23x11-w200/gyi-2312502616-jpg",
+      "image_url": "https://images.welt.de/6b37832da11b8fcd3185141e/a16643d5b4091f380bedc6f16ede6253/ci23x11-w200/gyi-2312502616-jpg",
       "image_title": "LONDON, ENGLAND - JANUARY 01: Ross Smith interacts with Gary Anderson after his victory in the Quarter-Finals during day eighteen of the Paddy Power World Darts Championship at Alexandra Palace on January 01, 2027 in London, England. (Photo by Warren Little/Getty Images)",
       "topic": "Viertelfinale",
       "author": "René Walther"
@@ -470,32 +497,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Titelverteidiger",
       "author": "René Walther"
-    },
-    {
-      "title": "„Alles schläft. Otto wacht“ – Düsseldorfer EG trauert um Klub-Ikone",
-      "teaser": "Otto Schneitberger gilt in der Vereinshistorie der Düsseldorfer EG als größter Spieler. Der ehemalige deutsche Nationalspieler blieb dem Eishockeyklub trotz Angeboten aus der NHL treu. Er machte die DEG zur Marke.",
-      "url": "https://www.welt.de/sport/eishockey/",
-      "image_url": "https://images.welt.de/6b34dc7d05caf6f0d91259b4/335284e3ef66eaac89415a1edcfb0203/ci23x11-w200/dpa-com-261230-99-696366-jpg",
-      "image_title": "ARCHIV - 27.08.2025, Nordrhein-Westfalen, Köln: Der ehemalige Eishockeyspieler und Trainer Otto Schneitberger steht als damaliger Trainer der Düsseldorfer EG bei einem Bundesligaspiel gegen die Kölner Haie an der Bande. Foto: Roth/dpa +++ dpa-Bildfunk +++",
-      "topic": "Otto Schneitberger (†87)"
-    },
-    {
-      "title": "„Wir sind doch nicht im Fußball“ – Skispringer stellen sich hinter den Trainer",
-      "teaser": "Die Konkurrenz springt den Deutschen davon. Auch die nun begonnene Vierschanzentournee belegt das Debakel. Andernorts käme eine Trainerdiskussion auf. Bei den Springern? Mitnichten.",
-      "url": "https://www.welt.de/sport/wintersport/",
-      "image_url": "https://images.welt.de/6b34b1f35a25007e0a370def/c8b10f145e388626c2d9f13f781ad8d1/ci23x11-w200/dpa-com-261229-936-183590-jpg",
-      "image_title": "29.12.2026, Bayern, Oberstdorf: Großschanze, Männer, Probedurchgang Großschanze, Philipp Raimund (Deutschland) im Sprung. Foto: Daniel Karmann/dpa +++ dpa-Bildfunk +++",
-      "topic": "Vierschanzentournee",
-      "author": "Melanie Haack"
-    },
-    {
-      "title": "„VAR-Fehler sind wie ein Crash in einem Ferrari“, sagt die Schiedsrichter-Legende",
-      "teaser": "Im Weltfußball sorgt der Videobeweis immer wieder für Debatten. Jetzt äußert sich der Fifa-Schiedsrichterchef Pierluigi Collina. Der Italiener macht einen besonderen Vergleich. Doch Stars widersprechen ihm.",
-      "url": "https://www.welt.de/sport/fussball/",
-      "image_url": "https://images.welt.de/6b34aff890300480bed20cd3/da0c2589d352d673274fc47437304f17-master/ci23x11-w200/gyi-2312116869-jpg",
-      "image_title": "Der einstige Schiedsrichter Pierluigi Collina beim World Sports Summit in Dubai",
-      "topic": "Videobeweis",
-      "author": "Carli Underberg"
     },
     {
       "title": "Fitness-Killer Feiertage – Um in Form zu bleiben, braucht es nicht viel",
@@ -668,6 +669,21 @@
       "author": "46 Sek"
     },
     {
+      "title": "„Alles schläft. Otto wacht“ – Düsseldorfer EG trauert um Klub-Ikone",
+      "url": "https://www.welt.de/sport/eishockey/article6b34dc7d05caf6f0d91259b4/eishockey-alles-schlaeft-otto-wacht-duesseldorfer-eg-trauert-um-klub-ikone-schneitberger-87.html",
+      "topic": "Otto Schneitberger (†87)"
+    },
+    {
+      "title": "„Wir sind doch nicht im Fußball“ – Skispringer stellen sich hinter den Trainer",
+      "url": "https://www.welt.de/sport/wintersport/article6b34b1f35a25007e0a370def/vierschanzentournee-sind-doch-nicht-im-fussball-skispringer-stellen-sich-hinter-trainer.html",
+      "topic": "Vierschanzentournee"
+    },
+    {
+      "title": "„VAR-Fehler sind wie ein Crash in einem Ferrari“, sagt die Schiedsrichter-Legende",
+      "url": "https://www.welt.de/sport/fussball/article6b34aff890300480bed20cd3/fifa-schiedsrichterchef-var-fehler-sind-wie-ein-crash-in-einem-ferrari-sagt-legende-collina.html",
+      "topic": "Videobeweis"
+    },
+    {
       "title": "Diese ungewöhnliche Konstellation zeigt, welch große Chance zwei Deutsche verpasst haben",
       "url": "https://www.welt.de/sport/darts/article6b34262e5a25007e0a3709ac/darts-wm-kuriose-konstellation-zwei-deutsche-haben-grosse-chance-verpasst.html",
       "topic": "Max Hopp & Niko Springer"
@@ -803,19 +819,19 @@
       "topic": "Hasan Salihamidzic"
     },
     {
-      "title": "„Auch wenn es so traurig ist, es ist ein wunderbarer Ort zum Sterben“, sagt Laura Dahlmeiers Mutter",
-      "url": "https://www.welt.de/sport/wintersport/article6b320d04d4ca574e749cbac3/laura-dahlmeier-auch-wenn-es-so-traurig-ist-es-ist-ein-wunderbarer-ort-zum-sterben-sagt-ihre-mutter.html",
-      "topic": "Abschied am Unglücksort"
+      "title": "Skisprung-Trainer in Garmisch: «Dachte, ich sterbe»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b38bd32a11b8fcd31852487/skisprung-trainer-in-garmisch-dachte-ich-sterbe.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "Der Galaktische",
-      "url": "https://www.welt.de/sport/darts/article6b31841aa11b8fcd3184b0ea/darts-wm-erster-deutscher-neundarter-martin-schindler-der-galaktische.html",
-      "topic": "Martin Schindler"
+      "title": "NBA: Orlando startet mit Niederlage ins neue Jahr",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b389a46a11b8fcd3185225d/nba-orlando-startet-mit-niederlage-ins-neue-jahr.html",
+      "topic": "Newsticker"
     },
     {
-      "title": "„Helmut Kohl war ein echter Freund“",
-      "url": "https://www.welt.de/sport/fussball/article6b2a8bcf5d22e006c25df224/berti-vogts-wird-80-helmut-kohl-war-ein-echter-freund-seine-ungewoehnliche-verbindung-zum-kanzler.html",
-      "topic": "Berti Vogts"
+      "title": "Vor Heim-WM: Handball-Bundestrainer fordert Pünktlichkeit",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b387f165a25007e0a37482c/vor-heim-wm-handball-bundestrainer-fordert-puenktlichkeit.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Darts-Halbfinale der Lukes: Littler gegen Humphries",
@@ -953,19 +969,13 @@
       "topic": "Newsticker"
     },
     {
-      "title": "Formel 1 in Afrika: Ruandas Traum vom Wachstum",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b334ea6a11b8fcd3184cea6/formel-1-in-afrika-ruandas-traum-vom-wachstum.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Trotz gebrochener Rippe: St. Brown spielt bei Detroits Sieg",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b3347d95a25007e0a36f376/trotz-gebrochener-rippe-st-brown-spielt-bei-detroits-sieg.html",
-      "topic": "Newsticker"
-    },
-    {
-      "title": "Status quo der Skispringer: «Scheiße»",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6b332f7aa11b8fcd3184ccee/status-quo-der-skispringer-scheisse.html",
-      "topic": "Newsticker"
+      "title": "„Helmut Kohl war ein echter Freund“",
+      "teaser": "Berti Vogts wird 80. Zum Geburtstag blickt die Fußball-Legende auf ein bewegtes Leben zurück. Er erzählt von seiner Absage an den FC Bayern, einer besonderen Freundschaft und den Anfängen seiner Karriere.",
+      "url": "https://www.welt.de/sport/fussball/",
+      "image_url": "https://images.welt.de/6b2a8bcf5d22e006c25df224/2e38d409601ba626cb4b55dfd26b803d-master/ci23x11-w200/539444768-jpg",
+      "image_title": "Berti Vogts wird am 30. Dezember 80 Jahre alt",
+      "topic": "Berti Vogts",
+      "author": "Torsten Rumpf"
     },
     {
       "title": "Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister",
@@ -1009,15 +1019,6 @@
       "image_title": "Seit Januar 2023 spielt Cristiano Ronaldo für Al-Nassr aus der saudischen Hauptstadt Riad. In der Tabelle liegt der Klub punktgleich mit ­Al-Hilal auf Platz zwei",
       "topic": "Alternder Superstar",
       "author": "Lukas Dombrowski"
-    },
-    {
-      "title": "Neundarter-Wahnsinn – Schindler schreibt Darts-Geschichte",
-      "teaser": "Martin Schindler bringt den Ally Pally zum Beben. Als erstem Deutschen gelingt ihm bei der Darts-WM das perfekte Leg. Er wählt für den historischen Moment einen unfassbar wichtigen Zeitpunkt.",
-      "url": "https://www.welt.de/sport/darts/",
-      "image_url": "https://images.welt.de/6b3179d55a25007e0a36d895/b9e06c23ddada6351d233c0fcbcec5f4/ci23x11-w200/gyi-2311923974-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Sieg gegen Ratajski",
-      "author": "Luca Wiecek"
     }
   ]
 }

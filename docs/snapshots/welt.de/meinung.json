@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:47+00:00",
+  "timestamp": "2027-01-02T09:52:36+00:00",
   "url": "https://www.welt.de/debatte/",
   "response": {
     "status": 200
@@ -25,6 +25,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Was wir den letzten Überlebenden schulden",
+      "teaser": "Die Deutschen können stolz auf die Aufarbeitung ihrer Vergangenheit sein. Doch im Umgang mit den Überlebenden des NS-Terrors in Polen drohen sie moralisch zu versagen. Ein Wunsch für 2027.",
+      "url": "https://www.welt.de/debatte/article6b3783c8276c1fdc4cfafb48/polnische-ns-opfer-was-wir-den-letzten-ueberlebenden-schulden.html",
+      "image_url": "https://images.welt.de/6b3783c8276c1fdc4cfafb48/4486dea1f287f767db4186b9bddfae2e/ci23x11-w200/307521068-jpg",
+      "image_title": "Juli 2022: Der CDU-Vorsitzende Friedrich Merz am Denkmal für den Warschauer Aufstand",
+      "topic": "Polnische NS-Opfer",
+      "author": "Jacques Schuster"
+    },
+    {
+      "title": "Zurück zum Europa der Vaterländer",
+      "teaser": "Die Epoche einer immer größeren EU mit der alles entscheidenden Zentrale in Brüssel geht zu Ende. Die Macht verlagert sich wieder in die europäischen Hauptstädte.",
+      "url": "https://www.welt.de/debatte/plus6b22667d2390cebdff15fb85/zukunft-der-eu-zurueck-zum-europa-der-vaterlaender.html",
+      "image_url": "https://images.welt.de/6b22667d2390cebdff15fb85/d0c77905f9bbd7bd25e04f0d2d2f2667/ci23x11-w200/2673672-jpg",
+      "image_title": "Bundeskanzler Konrad Adenauer gestikuliert am 4. Juli 1963 in Bonn bei einem Gespräch mit dem französischen Staatspräsidenten Charles de Gaulle. De Gaulle war zu einem offiziellen Besuch in die Bundeshauptstadt gekommen.",
+      "topic": "Zukunft der EU",
+      "author": "Dirk Schümer"
+    },
     {
       "title": "Die Europäer wissen nicht, wie gut es ihnen geht",
       "teaser": "Die meisten Europäer sind übellaunig und hadern zunehmend mit der europäischen Idee. Dabei zeigt ein Rückblick auf 1950, was die EU über die Jahrzehnte alles erreicht hat.",
@@ -278,13 +296,13 @@
       "author": "Meltem Seker"
     },
     {
-      "title": "Die Republik der letzten Menschen",
-      "teaser": "Offensichtlich schafft es Deutschland nicht mehr, die großen Fragen zu stellen, geschweige denn sie zu lösen. Kann es sein, dass die liberale Demokratie, der Sozialstaat und die lange Friedensperiode uns gelähmt haben?",
-      "url": "https://www.welt.de/debatte/plus6a99627c240b302c8a837f98/deutschland-in-der-krise-die-republik-der-letzten-menschen.html",
-      "image_url": "https://images.welt.de/6a99627c240b302c8a837f98/29ec34f88ea02f2de8dd544dd1a5be5f/ci23x11-w200/640067758-jpg",
-      "image_title": "Blick ins Reichstagsgebäude",
-      "topic": "Deutschland in der Krise",
-      "author": "Noam Petri"
+      "title": "So lange, bis kein Mann mehr irgendwohin guckt",
+      "teaser": "Ein Fahrgast lässt seinen Blick schweifen, so wie es jeder gelegentlich in der U-Bahn tut. Und dann geschieht das Ungeheure. Wie eine BVG-Kampagne Mobbing gegen Männer verherrlicht.",
+      "url": "https://www.welt.de/debatte/plus6b28fb15d2f7b28c0d09f4bb/u-bahn-kampagne-so-lange-bis-kein-mann-mehr-irgendwohin-guckt.html",
+      "image_url": "https://images.welt.de/6b28fb15d2f7b28c0d09f4bb/037c32be0791021a295ce791940c05f0/ci23x11-w200/bvg-01-jpg",
+      "image_title": "Grundunzufriedenes Gesicht: aus der BVG-Kampagne „Danke, dass du für deine Mitfahrenden einstehst“",
+      "topic": "U-Bahn-Kampagne",
+      "author": "Michael Andrick"
     },
     {
       "title": "Das Szenario für die neue Macht des Donald Trump",
@@ -296,15 +314,6 @@
       "author": "Josef Joffe"
     },
     {
-      "title": "So lange, bis kein Mann mehr irgendwohin guckt",
-      "teaser": "Ein Fahrgast lässt seinen Blick schweifen, so wie es jeder gelegentlich in der U-Bahn tut. Und dann geschieht das Ungeheure. Wie eine BVG-Kampagne Mobbing gegen Männer verherrlicht.",
-      "url": "https://www.welt.de/debatte/plus6b28fb15d2f7b28c0d09f4bb/u-bahn-kampagne-so-lange-bis-kein-mann-mehr-irgendwohin-guckt.html",
-      "image_url": "https://images.welt.de/6b28fb15d2f7b28c0d09f4bb/037c32be0791021a295ce791940c05f0/ci23x11-w200/bvg-01-jpg",
-      "image_title": "Grundunzufriedenes Gesicht: aus der BVG-Kampagne „Danke, dass du für deine Mitfahrenden einstehst“",
-      "topic": "U-Bahn-Kampagne",
-      "author": "Michael Andrick"
-    },
-    {
       "title": "Mit 41 schon 4520 Euro Rente, ab 63 noch zusätzlich 2856 Euro? Wir müssen über das Beamtengesetz reden",
       "teaser": "Während die Bürger länger arbeiten und privat vorsorgen sollen, bekommt eine junge Ex-Bezirksbürgermeisterin ein lebenslanges Ruhegehalt von 4520 Euro. Auffällig ist, dass kaum jemand dieses Gesetz ändern will.",
       "url": "https://www.welt.de/debatte/plus6b2bb4c3756b1eb7ae8acb08/berliner-bezirksbuergermeister-mit-41-schon-4520-euro-rente-ab-63-noch-zusaetzlich-2856-euro-wir-muessen-ueber-das-beamtengesetz-reden.html",
@@ -312,6 +321,15 @@
       "image_title": "Clara Herrmann (Grüne)",
       "topic": "Berliner Bezirksbürgermeister",
       "author": "Alan Posener"
+    },
+    {
+      "title": "Die Republik der letzten Menschen",
+      "teaser": "Offensichtlich schafft es Deutschland nicht mehr, die großen Fragen zu stellen, geschweige denn sie zu lösen. Kann es sein, dass die liberale Demokratie, der Sozialstaat und die lange Friedensperiode uns gelähmt haben?",
+      "url": "https://www.welt.de/debatte/plus6a99627c240b302c8a837f98/deutschland-in-der-krise-die-republik-der-letzten-menschen.html",
+      "image_url": "https://images.welt.de/6a99627c240b302c8a837f98/29ec34f88ea02f2de8dd544dd1a5be5f/ci23x11-w200/640067758-jpg",
+      "image_title": "Blick ins Reichstagsgebäude",
+      "topic": "Deutschland in der Krise",
+      "author": "Noam Petri"
     },
     {
       "title": "Die neuen Euro-Scheine sind ein Zeichen der Schwäche",
@@ -330,24 +348,6 @@
       "image_title": "Geliebtes Feindbild: Benjamin Netanjahu mit Donald Trump und J. D. Vance auf einer Plakatwand in Teheran",
       "topic": "Europa und Israel",
       "author": "Michael Roth"
-    },
-    {
-      "title": "Wie der Sozialneid-Koeffizient unseren Wohlstand beeinflusst",
-      "teaser": "Weltweit prosperieren Länder, in denen reiche Menschen als Vorbilder gelten – etwa Polen oder Vietnam. Die Deutschen dagegen denken negativ über Reichtum. Das hat ökonomische Folgen.",
-      "url": "https://www.welt.de/debatte/plus6abc19b22660ba1a21b06f6c/wirtschaft-was-der-neid-auf-reiche-mit-deutschlands-wohlstand-zu-tun-hat.html",
-      "image_url": "https://images.welt.de/6abc19b22660ba1a21b06f6c/8dcefab78e449455a4f55806b9ecaac6/ci23x11-w200/598395650-jpg",
-      "image_title": "Demonstration der Linken in Berlin gegen „Sozialabbau“",
-      "topic": "Ökonomie",
-      "author": "Rainer Zitelmann"
-    },
-    {
-      "title": "Die Legende vom heidnischen Weihnachtsfest",
-      "teaser": "Oft wird behauptet, das Datum des Weihnachtsfestes habe mit der Wintersonnenwende zu tun. Doch antike Fragmente stützen eine ganz andere Theorie. Sie hat mit der Berechnung der Schwangerschaft Marias zu tun.",
-      "url": "https://www.welt.de/debatte/plus6b26f8df0180ef21a8fc77ab/christentum-ein-uebersehenes-textfragment-wirft-neues-licht-auf-den-ursprung-von-weihnachten.html",
-      "image_url": "https://images.welt.de/6b26f8df0180ef21a8fc77ab/c74e6958d02326b6b846939bda42a5a7/ci23x11-w200/513385592-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Christentum",
-      "author": "Richard Meusers von Wissmann"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:45+00:00",
+  "timestamp": "2027-01-02T09:52:34+00:00",
   "url": "https://www.welt.de/wissenschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "So zerlegten die Vorfahren des Menschen einen zehn Tonnen schweren Elefanten",
+      "teaser": "In Äthiopien entdecken Forscher ein Elefantenskelett und mehr als 500 Steinwerkzeuge. Die Wissenschaftler gewinnen erstaunliche Einblicke in die Evolution des Menschen.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b3223ccc4219ced89dc75a3/4d40c055ac789588f33d7292d5270883/ci23x11-w200/wie-die-ersten-steinwerkzeuge-die-evolution-der-menschlichen-ahne-kopie-jpg",
+      "image_title": "Der Fundort in Äthiopien",
+      "topic": "Vor 2,6 Millionen Jahren"
+    },
     {
       "title": "Wie Sie mit diesen guten Vorsätzen Ihr Gehirn dauerhaft entlasten",
       "teaser": "Ständige Ablenkung, Informationsflut, zu wenig Erholung: Unser Gehirn wird im Alltag oft unnötig belastet. Neurowissenschaftler erklären, welche fünf einfachen Veränderungen helfen und warum die Chancen gut stehen, dass wir sie dauerhaft beibehalten.",
@@ -80,13 +88,13 @@
       "author": "Claudia Ehrenstein"
     },
     {
-      "title": "„Ich wurde versorgt, aber keiner hat mit mir darüber gesprochen, wie es mir geht“",
-      "teaser": "Stirbt ein Kind, schmerzt der Verlust nicht nur Eltern, sondern auch Geschwister. Doch ihre Trauer wird oft übersehen. Experten erklären, was diese Jungen und Mädchen brauchen.",
-      "url": "https://www.welt.de/gesundheit/plus6b3362695a25007e0a36f560/tod-von-geschwistern-viele-kinder-trauern-im-stillen-andere-zeigen-wut-aggression-und-unruhe.html",
-      "image_url": "https://images.welt.de/6b3362695a25007e0a36f560/811a785e4856d56f90b2dd4cac55fcbd/ci23x11-w200/gettyimages-559556463-jpg",
+      "title": "So nutzen Versicherte ihre kostenlosen Zusatzangebote optimal für die Gesundheit aus",
+      "teaser": "Check-up, Krebsfrüherkennung, Fitnesskurs: Gesetzlich Versicherte haben Anspruch auf deutlich mehr Vorsorge, als viele wissen. Dabei haben die meisten Kassen Zusatzangebote, die sie voneinander abheben. WELT zeigt, wo sich ein genauer Blick lohnt.",
+      "url": "https://www.welt.de/gesundheit/plus6b1920a373041aae5831f285/gesundheit-vorsorge-so-nutzen-versicherte-kostenlose-zusatzangebote-optimal-aus.html",
+      "image_url": "https://images.welt.de/6b1920a373041aae5831f285/3ace7d8a4f20d0af0b22f4412343fd3d/ci23x11-w200/gettyimages-2301386666-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Tod von Geschwistern",
-      "author": "Claudia Ehrenstein"
+      "topic": "Gesünder leben",
+      "author": "Sophia Häglsperger"
     },
     {
       "title": "Was ein Monat ohne Alkohol wirklich im Körper verändert",
@@ -124,12 +132,13 @@
       "author": "Lynn Pinders"
     },
     {
-      "title": "Die erheblichen Schwächen des neuen Standard-Bluttests auf Prostatakrebs",
-      "teaser": "Ein Bluttest soll helfen, Prostatakrebs frühzeitig zu erkennen. Doch Männer mit ähnlichen Werten können ein sehr unterschiedliches Krebsrisiko haben. Forscher identifizieren genetische Faktoren, um die Einschätzung zu verbessern.",
-      "url": "https://www.welt.de/wissenschaft/",
-      "image_url": "https://images.welt.de/6b2249ee2390cebdff15f780/b0a82c4775bd83d5d3aa2e747cf0a6cc/ci23x11-w200/gettyimages-909208320-jpg",
-      "image_title": "Prostatakrebs zählt zu den häufigsten Krebserkrankungen bei Männern",
-      "topic": "Früherkennung"
+      "title": "„Ich wurde versorgt, aber keiner hat mit mir darüber gesprochen, wie es mir geht“",
+      "teaser": "Stirbt ein Kind, schmerzt der Verlust nicht nur Eltern, sondern auch Geschwister. Doch ihre Trauer wird oft übersehen. Experten erklären, was diese Jungen und Mädchen brauchen.",
+      "url": "https://www.welt.de/gesundheit/plus6b3362695a25007e0a36f560/tod-von-geschwistern-viele-kinder-trauern-im-stillen-andere-zeigen-wut-aggression-und-unruhe.html",
+      "image_url": "https://images.welt.de/6b3362695a25007e0a36f560/811a785e4856d56f90b2dd4cac55fcbd/ci23x11-w200/gettyimages-559556463-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "topic": "Tod von Geschwistern",
+      "author": "Claudia Ehrenstein"
     },
     {
       "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
@@ -164,14 +173,6 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "topic": "Demenz",
       "author": "Teresa Cramer"
-    },
-    {
-      "title": "China, Russland, USA und Europa – wer im Rennen zum Mond vorn liegt",
-      "teaser": "USA, China, Russland und Europa liefern sich einen neuen Wettlauf zum Mond. Für 2027 stehen ehrgeizige Missionen an. Doch eine einst führende Raumfahrtnation droht, international weiter zurückzufallen.",
-      "url": "https://www.welt.de/wissenschaft/",
-      "image_url": "https://images.welt.de/6b321dfb5a25007e0a36df7b/8289ed52a1805dd2f3ada7d47fe8bdd3-master/ci23x11-w200/1797322169517-afp-d8hu7kk-jpg",
-      "image_title": "Astronauten der Mission „Artemis II“ schossen im April 2026 dieses Foto von dem Mond. Im Hintergrund ist die Erde zu sehen",
-      "topic": "Mondmissionen 2027"
     },
     {
       "title": "Mit zehn Minuten pro Tag zum Experten für Künstliche Intelligenz",
@@ -256,6 +257,14 @@
       "author": "9 Min"
     },
     {
+      "title": "„Versuchen Sie nicht, alle Arten in Ihrer Umgebung auszurotten“",
+      "teaser": "Der Mensch lebt meist unbemerkt mit Käfern, Spinnen und Wanzen unter einem Dach. Forscher haben sich nun das Ökosystem Innenraum genauer angeschaut – mit einem überraschenden Ergebnis.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b34c57705caf6f0d91256d9/668134adaf601933793064bf895e6030/ci23x11-w200/apdpa-49d0a2b9ee3342fabcd3892dad9953a1-jpg",
+      "image_title": "Ökologe Bradley Allf sucht am Boden nach winzigen Lebewesen",
+      "topic": "Tierische Mitbewohner"
+    },
+    {
       "title": "Wie lässt sich verhindern, dass die Depression zurückkehrt?",
       "teaser": "Eine Depression verschwindet nicht von heute auf morgen. Oft bemerkt das Umfeld die ersten Fortschritte sogar früher als die Betroffenen selbst. Zwei Psychiater erklären, welche Anzeichen Hoffnung machen und was für Stabilität sorgt.",
       "url": "https://www.welt.de/gesundheit/",
@@ -296,14 +305,6 @@
       "image_url": "https://images.welt.de/6b3150725a25007e0a36d566/2c40b641c8bfbf5e47621aac9d9ab84b/ci23x11-w200/548820770-jpg",
       "image_title": "Der ehemalige Bundesgesundheitsminister Karl Lauterbach sieht die Skepsis gegenüber staatlichen Maßnahmen als großes Risiko für die nächste Pandemie",
       "topic": "Corona-Aufarbeitung"
-    },
-    {
-      "title": "Krankenhausreform bleibt weitgehend wirkungslos – Krankenkassen üben scharfe Kritik",
-      "teaser": "Spezialisierte Kliniken, bessere Behandlungsqualität und eine moderne Krankenhauslandschaft: Das waren die Ziele der Reform. Doch eine Analyse zeigt, dass sich für die meisten Patienten offenbar wenig ändern wird. Die Krankenkassen sind alarmiert.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b3151d5a11b8fcd3184adbb/d93bc08b2e4b3451c1af87053bbaa1cf-master/ci23x11-w200/dpa-com-261001-935-1648720-jpg",
-      "image_title": "Die Krankenhausreform sollte die medizinische Versorgung grundlegend verbessern. Doch die Krankenkassen kommen zu einem alarmierenden Ergebnis",
-      "topic": "Gesundheitspolitik"
     },
     {
       "title": "Paracetamol hat mögliche negative Auswirkungen auf spätere Fruchtbarkeit",
@@ -374,6 +375,14 @@
       "image_url": "https://images.welt.de/6b191b0473041aae5831efbe/aabe7ef02ac17cf63579c4a42c38a46c/ci23x11-w200/bildschirmfoto-2026-12-09-um-16-33-53-png",
       "image_title": "Welchen Einfluss hätte eine mögliche Abschwächung des atlantischen Strömungssystems AMOC auf das Klima in Europa?",
       "topic": "Klima-Szenario"
+    },
+    {
+      "title": "China, Russland, USA und Europa – wer im Rennen zum Mond vorn liegt",
+      "teaser": "USA, China, Russland und Europa liefern sich einen neuen Wettlauf zum Mond. Für 2027 stehen ehrgeizige Missionen an. Doch eine einst führende Raumfahrtnation droht, international weiter zurückzufallen.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b321dfb5a25007e0a36df7b/8289ed52a1805dd2f3ada7d47fe8bdd3-master/ci23x11-w200/1797322169517-afp-d8hu7kk-jpg",
+      "image_title": "Astronauten der Mission „Artemis II“ schossen im April 2026 dieses Foto von dem Mond. Im Hintergrund ist die Erde zu sehen",
+      "topic": "Mondmissionen 2027"
     },
     {
       "title": "Ein Salzbad soll Wolle strapazierfähiger machen",
@@ -576,14 +585,6 @@
       "author": "Larena Klöckner"
     },
     {
-      "title": "„Ich bin sicher, dass bald jeder intellektuelle Bereich sehr stark von KI dominiert wird“",
-      "teaser": "Innerhalb von nur wenigen Wochen haben KI-Systeme einige der schwersten Mathematik-Probleme der Welt gelöst. Was die Frage aufwirft: Wozu braucht es dann noch Mathematiker – und den menschlichen Intellekt?",
-      "url": "https://www.welt.de/wissenschaft/",
-      "image_url": "https://images.welt.de/6b239ce82864999b0c269ccc/9f3fa1cae70221c60f803fb7a1661186-master/ci23x11-w200/gettyimages-1161025100-jpg",
-      "image_title": "Atom and nucleus, illustration.",
-      "topic": "Mathematik"
-    },
-    {
       "title": "„Das alles sind Zeichen für das späte Stadium einer Erkrankung der Niere“",
       "teaser": "Eine erkrankte Niere wird oft erst bemerkt, wenn die Schädigung fortgeschritten ist. Ein Nierenexperte räumt mit Irrtümern über das lebenswichtige Organ auf und erklärt die Warnzeichen.",
       "url": "https://www.welt.de/gesundheit/",
@@ -637,6 +638,11 @@
       "author": "Julian Aé"
     },
     {
+      "title": "„Ich bin sicher, dass bald jeder intellektuelle Bereich sehr stark von KI dominiert wird“",
+      "url": "https://www.welt.de/wissenschaft/article6b239ce82864999b0c269ccc/mathematik-ich-bin-sehr-sicher-dass-ki-bald-jeden-intellektuellen-bereich-dominiert.html",
+      "topic": "Mathematik"
+    },
+    {
       "title": "Diese Tierchen könnten wohl mehr als 1000 Jahre auf dem Mars überstehen",
       "url": "https://www.welt.de/wissenschaft/article6b23d63c551c32674851f34c/diese-winzigen-tierchen-koennten-mehr-als-1000-jahre-auf-dem-mars-ueberleben.html",
       "topic": "Überlebenskünstler"
@@ -660,6 +666,11 @@
       "title": "„Rote Linie überschritten“ – Auffälliger Wolf soll geschossen werden",
       "url": "https://www.welt.de/wissenschaft/article6b22b96813d9c2a4b2c3e4d8/schwarzwald-rote-linie-ueberschritten-auffaelliger-wolf-soll-geschossen-werden.html",
       "topic": "Schwarzwald"
+    },
+    {
+      "title": "Die erheblichen Schwächen des neuen Standard-Bluttests auf Prostatakrebs",
+      "url": "https://www.welt.de/wissenschaft/article6b2249ee2390cebdff15f780/prostatakrebs-frueherkennung-was-der-psa-wert-allein-nicht-ueber-das-krebsrisiko-verraet.html",
+      "topic": "Früherkennung"
     },
     {
       "title": "Ameisen für 145.000 Euro – Deutscher mit Hunderten Nestern an Flughafen gefasst",
@@ -777,14 +788,9 @@
       "topic": "Dr. Richard Naylor"
     },
     {
-      "title": "„Fantastisch“ – Krebsforscher sieht Durchbrüche bei zwei besonders aggressiven Tumorarten",
-      "url": "https://www.welt.de/gesundheit/plus6b1149fa5dd56e60f2c8b48d/krebs-durchbrueche-bei-zwei-besonders-aggressiven-tumorarten-erwecken-hoffnung.html",
-      "topic": "Zielgerichtete Therapien"
-    },
-    {
-      "title": "„Irgendwann bekämpfen wir unsere Partner. Dabei war das nie der Plan“",
-      "url": "https://www.welt.de/gesundheit/plus6893341225b84e6d4210c563/liebe-irgendwann-bekaempfen-wir-unsere-partner-wie-beziehungen-durch-krisen-wachsen-koennen.html",
-      "topic": "Beziehung oder Trennung"
+      "title": "Polio-Ausrottung in Sicht? Warum es dabei Hürden gibt",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b3869865a25007e0a374770/polio-ausrottung-in-sicht-warum-es-dabei-huerden-gibt.html",
+      "topic": "Newsticker"
     },
     {
       "title": "Zahl der Gewebespenden steigt erneut",
@@ -932,11 +938,6 @@
       "topic": "Newsticker"
     },
     {
-      "title": "Wie Weihnachtsbeleuchtung Tiere und Pflanzen verwirrt",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b29ef5a369371d2290f128e/wie-weihnachtsbeleuchtung-tiere-und-pflanzen-verwirrt.html",
-      "topic": "Newsticker"
-    },
-    {
       "title": "Der Blutdruck liegt unter den Grenzwerten. Trotzdem nehmen die Arterien bereits Schaden",
       "teaser": "Bluthochdruck beginnt in der Medizin erst ab bestimmten Grenzwerten. Doch Forscher haben entdeckt, dass bereits niedrigere Werte mit Schäden an den Arterien zusammenhängen. Auffällig war vor allem ein Faktor.",
       "url": "https://www.welt.de/gesundheit/",
@@ -944,6 +945,15 @@
       "image_title": "xx",
       "topic": "Unterschätztes Risiko",
       "author": "Larena Klöckner"
+    },
+    {
+      "title": "„Irgendwann bekämpfen wir unsere Partner. Dabei war das nie der Plan“",
+      "teaser": "Alltag, Stress, verschiedene Bedürfnisse: Ob eine Beziehung an Krisen wächst oder zerbricht, hängt auch vom eigenen Verhalten ab. Paartherapeut Eric Hegmann erklärt, welche zwei Fehler viele Menschen unbewusst machen und worauf es langfristig wirklich ankommt.",
+      "url": "https://www.welt.de/gesundheit/plus6893341225b84e6d4210c563/liebe-irgendwann-bekaempfen-wir-unsere-partner-wie-beziehungen-durch-krisen-wachsen-koennen.html",
+      "image_url": "https://images.welt.de/6893341225b84e6d4210c563/b0798cd7e92d7f6eefb92ad4dabba65a/ci23x11-w200/gettyimages-1326414208-1-jpg",
+      "image_title": "Couple embracing with a heart shaped balloon in a darker room || Modellfreigabe vorhanden",
+      "topic": "Beziehung oder Trennung",
+      "author": "Louis Polczynski"
     },
     {
       "title": "„Wir kennen kein Mittel, das den Stoffwechsel annähernd so steigert wie die Soleus-Pushups“",
@@ -964,30 +974,21 @@
       "author": "Clara Ott"
     },
     {
+      "title": "„Fantastisch“ – Krebsforscher sieht Durchbrüche bei zwei besonders aggressiven Tumorarten",
+      "teaser": "Sebastian Stintzing erforscht an der Berliner Charité die Entwicklung von Tumoren. Bei Darm- und Pankreaskrebs sieht er riesige Fortschritte in der Therapie. Der Experte hat einen (überlebenswichtigen) Rat an Patienten.",
+      "url": "https://www.welt.de/gesundheit/plus6b1149fa5dd56e60f2c8b48d/krebs-durchbrueche-bei-zwei-besonders-aggressiven-tumorarten-erwecken-hoffnung.html",
+      "image_url": "https://images.welt.de/6b1149fa5dd56e60f2c8b48d/6ca3b62253980deb348cd46ca906fc51-master/ci23x11-w200/stintzing-sbf-0792-1-jpg",
+      "image_title": "Sebastian Stintzing",
+      "topic": "Zielgerichtete Therapien",
+      "author": "Sebastian Stintzing"
+    },
+    {
       "title": "Schnee an Weihnachten? Acht Klimamodelle berechnen die Wahrscheinlichkeit für Deutschland",
       "teaser": "Erleben wir in diesem Jahr weiße Weihnachten? Helge Gößling ist Spezialist für Klimamodelle und hat analysiert, wie wahrscheinlich Schnee an Heiligabend in Deutschland noch ist. Voraussetzung ist eine bestimmte Wetterlage.",
       "url": "https://www.welt.de/wissenschaft/",
       "image_url": "https://images.welt.de/6b1669d45dd56e60f2c906fa/5fa7a45a34769b0d17df9b67379a1cf1-master/ci23x11-w200/dpa-com-261123-936-153680-jpg",
       "image_title": "Rund um den Feldberg (Schwarzwald) waren Ende November rund zehn Zentimeter Schnee gefallen – wie sieht es an Weihnachten in Deutschland aus?",
       "topic": "Historische Daten"
-    },
-    {
-      "title": "Die neuen Durchbrüche bei der Behandlung von Fettlebern",
-      "teaser": "Jeder dritte Deutsche über 40 hat eine Fettleber. Sie wird oft erst spät entdeckt. Zwei neue Studien machen Hoffnung auf einen „grundlegenden Wandel“ in der Therapie. Hepatologe Jörn Schattenberg ordnet die Resultate ein.",
-      "url": "https://www.welt.de/gesundheit/plus6b06a46ecd4642ba2eb17f97/fettleber-wie-ein-neuer-wirkstoff-bereits-bestehende-leberschaeden-rueckgaengig-machen-koennte.html",
-      "image_url": "https://images.welt.de/6b06a46ecd4642ba2eb17f97/79258deb7622e1e31ff3b2f6a5bac7d3/ci23x11-w200/gettyimages-1073069882-jpg",
-      "image_title": "Jeder dritte über 40 hat eine Fettleber",
-      "topic": "Hepatologie",
-      "author": "Lynn Pinders"
-    },
-    {
-      "title": "„Je höher der Wert für Lp(a) ist, desto wichtiger ist ein möglichst niedriges LDL-Cholesterin“",
-      "teaser": "Jeder fünfte Mensch hat einen erhöhten Lp(a)-Spiegel und damit ein höheres Risiko für Herzinfarkte und Schlaganfälle. Ein neues Medikament senkte den Cholesterinwert, aber bietet dennoch keinen Schutz. Nun diskutieren Experten die Ursachen.",
-      "url": "https://www.welt.de/gesundheit/plus6b0802317af5dee5d20ac624/bluttfett-die-beweislage-ist-nicht-so-evident-wie-bei-klassischen-risikofaktoren.html",
-      "image_url": "https://images.welt.de/6b0802317af5dee5d20ac624/1eb35749922e12a95ef2227707b16d75-master/ci23x11-w200/gettyimages-1359398605-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "topic": "Herz und Gefäße",
-      "author": "Gerlinde Felix"
     }
   ]
 }

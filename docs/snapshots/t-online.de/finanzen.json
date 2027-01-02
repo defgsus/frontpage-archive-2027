@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:39+00:00",
+  "timestamp": "2027-01-02T09:52:23+00:00",
   "url": "https://www.t-online.de/finanzen/",
   "response": {
     "status": 200
@@ -176,9 +176,15 @@
   ],
   "articles": [
     {
+      "title": "Eskalation im Iran: Ölpreise steigen deutlich",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101599812/angriff-auf-iran-oelpreise-schiessen-um-acht-prozent-hoch.html",
+      "image_url": "https://images.t-online.de/2025/10/T3iJjy3gjcSL/739x0:2305x1297/fit-in/1920x0/oel-und-erdgasfoerderung-in-katar-symbolbild-die-opec-staaten-koennten-das-angebot-an-oel-auf-dem-weltmarkt-noch-weiter-erhoehen.jpg",
+      "image_title": "Öl- und Erdgasförderung in Katar (Symbolbild): Die Opec+ Staaten könnten das Angebot an Öl auf dem Weltmarkt noch weiter erhöhen."
+    },
+    {
       "title": "Deutscher Glashersteller kämpft ums Überleben",
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101599578/insolvenz-bei-glaskoch-firma-hinter-leonardo-glaesern-muss-sich-sanieren.html",
-      "image_url": "https://images.t-online.de/2027/01/F4SOtAjepBfE/0x253:3504x1971/fit-in/1920x0/glaswaren-von-leonardo-auf-einer-messe.jpg",
+      "image_url": "https://images.t-online.de/2027/01/F4SOtAjepBfE/0x0:3504x2336/fit-in/1920x0/glaswaren-von-leonardo-auf-einer-messe.jpg",
       "image_title": "Glaswaren von Leonardo auf einer Messe: Die Firma hinter der bekannten Marke aus Bad Driburg-Herste muss sich sanieren. (Archivfoto)"
     },
     {
@@ -204,12 +210,6 @@
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598656/gucci-mutterkonzern-kering-zerstoert-zehntausende-luxusartikel-.html",
       "image_url": "https://images.t-online.de/2026/12/A36reoJnH3Hm/0x0:4200x2800/fit-in/1920x0/gucci-filiale-in-shanghai.jpg",
       "image_title": "imago images 0891633593"
-    },
-    {
-      "title": "Logistikfirma Hansa Meyer meldet Insolvenz an",
-      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598296/insolvenz-an-heiligabend-logistikfirma-mit-230-mitarbeitern-ist-insolvent.html",
-      "image_url": "https://images.t-online.de/2026/12/SrWJCmaTJLty/1871x959:3252x2168/fit-in/1920x0/ein-schwerlasttransport-in-kiel-symbolbild-das-logistikunternehmen-hansa-meyer-hat-an-heiligabend-insolvenz-angemeldet.jpg",
-      "image_title": "Ein Schwerlasttransport in Kiel (Symbolbild): Das Logistikunternehmen Hansa Meyer hat an Heiligabend Insolvenz angemeldet."
     },
     {
       "title": "DAX Top Aktien heute",
@@ -269,10 +269,16 @@
       "url": "https://www.t-online.de/finanzen/boerse/etf/portfolios/dividenden-etfs/0"
     },
     {
-      "title": "Für diese Riester-Sparer ist es zu spät",
-      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569526/altersvorsorgedepot-fuer-diese-riester-sparer-ist-der-wechsel-moeglich.html",
+      "title": "Diese Riester-Regel fürs Eigenheim fällt weg",
+      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569658/wohn-riester-laesst-sich-der-vertrag-ins-altersvorsorgedepot-uebertragen-.html",
       "image_url": "https://images.t-online.de/authors/2024/02/3bbtPXrTy2Ll/284x0:1700x1700/fit-in/1700x0/image.jpg",
       "image_title": "Christine Holthoff"
+    },
+    {
+      "title": "Für diese Riester-Sparer ist es zu spät",
+      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569526/altersvorsorgedepot-fuer-diese-riester-sparer-ist-der-wechsel-moeglich.html",
+      "image_url": "https://images.t-online.de/2025/10/qtWlQsCxpHjQ/99x66:1924x1283/fit-in/1920x0/rentnerin-und-enkelin-pruefen-unterlagen-bleibt-man-unter-dem-grundfreibetrag-sind-auch-zinsen-ueber-1000-euro-steuerfrei.jpg",
+      "image_title": "Rentnerin und Enkelin prüfen Unterlagen: Bleibt man unter dem Grundfreibetrag, sind auch Zinsen über 1.000 Euro steuerfrei."
     },
     {
       "title": "Altersvorsorgedepot: Können auch Rentner noch einsteigen?",
@@ -281,28 +287,22 @@
       "image_title": "Rentnerin kalkuliert ihre Finanzen: Riester wird abgelöst, der Kampf um die Kunden beginnt."
     },
     {
-      "title": "Kurz vor der Rente: Soll ich zum Riester-Nachfolger wechseln?",
-      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101568828/altersvorsorgedepot-vor-der-rente-eine-recht-kennen-riester-sparer-kaum.html",
-      "image_url": "https://images.t-online.de/2026/12/ft4efvfQ-SLr/0x0:2121x1414/fit-in/1920x0/aeltere-frau-prueft-ihre-finanzen-ob-sich-der-wechsel-ins-altersvorsorgedepot-kurz-vor-der-rente-lohnt-haengt-vom-alten-vertrag-ab.jpg",
-      "image_title": "Ältere Frau prüft ihre Finanzen: Ob sich der Wechsel ins Altersvorsorgedepot kurz vor der Rente lohnt, hängt vom alten Vertrag ab."
-    },
-    {
-      "title": "Das ändert sich bei der Steuererklärung",
-      "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_101582218/steuererklaerung-2026-welche-regeln-sie-ab-2027-kennen-muessen.html",
+      "title": "Kindergeld 2027: Das sind die Auszahlungstermine",
+      "url": "https://www.t-online.de/finanzen/ratgeber/leben/kinder/id_100564680/kindergeld-2027-auszahlungstermine-tabelle-zeigt-die-genauen-tage.html",
       "image_url": "https://images.t-online.de/authors/2024/02/3bbtPXrTy2Ll/284x0:1700x1700/fit-in/1700x0/image.jpg",
       "image_title": "Christine Holthoff"
     },
     {
-      "title": "Diesen Rentnern drohen Einschnitte ab Januar 2027",
-      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101437238/rente-2027-krankengeld-trick-wo-rentner-mit-einschnitten-rechnen-muessen.html",
-      "image_url": "https://images.t-online.de/2026/09/1B5hYblhn6c0/0x0:2048x1365/fit-in/1920x0/wer-weiterarbeitet-sollte-rechnen-neue-regeln-treffen-arbeitende-rentner-mit-teilrente-beim-krankengeld-gibt-s-einschnitte.jpg",
-      "image_title": "Ein älterer Mann arbeitet in einer Autowerkstatt"
+      "title": "Das ändert sich 2027 bei der Betriebsrente",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/betrieblichealtersvorsorge/id_101592318/betriebsrente-und-teilrente-2027-diese-neuen-regeln-gelten-bei-der-rente.html",
+      "image_url": "https://images.t-online.de/2026/12/WGk7SbVols5A/391x1:1664x1109/fit-in/1664x0/aelterer-mann-blickt-zufrieden-die-betriebsrente-wird-2027-flexibler-und-attraktiver.jpg",
+      "image_title": "Älterer Mann blickt zufrieden: Die Betriebsrente wird 2027 flexibler und attraktiver."
     },
     {
-      "title": "Ab Januar sollten diese Minijobber ihren Lohnzettel prüfen",
-      "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101596176/minijob-2027-mindestlohn-steigt-auf-14-60-euro-lohnzettel-pruefen.html",
-      "image_url": "https://images.t-online.de/2026/12/31mxn1yrLpv0/0x0:5568x3712/fit-in/1920x0/asylant-asylbewerber-fluechtling-farbiger-mann-schwarzer-auslaendischer-arbeiter-arbeitnehmer-kuechenhilfe-in-der-gastronomie-aushilfe-minijobber-jobber-1-euro-job-minijob.jpg",
-      "image_title": "imago 73647023"
+      "title": "Das ändert sich bei der Steuererklärung",
+      "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_101582218/steuererklaerung-2026-welche-regeln-sie-ab-2027-kennen-muessen.html",
+      "image_url": "https://images.t-online.de/2026/12/UjAbl8wnL3Lo/0x1:2120x1413/fit-in/1920x0/eine-frau-notiert-etwas-symbolbild-fuer-die-steuererklaerung-2026-gelten-einige-neue-regeln.jpg",
+      "image_title": "Eine Frau notiert etwas (Symbolbild): Für die Steuererklärung 2026 gelten einige neue Regeln."
     },
     {
       "title": "Postbank Hotline – so erreichen Sie Ihr Kreditinstitut",

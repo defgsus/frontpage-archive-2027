@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:52+00:00",
+  "timestamp": "2027-01-02T09:52:32+00:00",
   "url": "https://www.spiegel.de/wissenschaft/",
   "response": {
     "status": 200
@@ -38,10 +38,17 @@
   ],
   "articles": [
     {
+      "title": "Angriff gegen Iran Was kann die amerikanische Superbombe GBU-43/B ausrichten?",
+      "teaser": "Sie wird auch »Mutter aller Bomben« genannt: Beim Angriff gegen Iran haben die USA ihren stärksten konventionellen Sprengkörper eingesetzt. Was hinter der Waffe steckt. Von Martin Schlak",
+      "url": "https://www.spiegel.de/wissenschaft/technik/iran-krieg-was-kann-die-amerikanische-superbombe-gbu-43-b-ausrichten-a-40cb942e-edfc-467e-98d5-c3c0d150a42e",
+      "image_url": "https://cdn.prod.www.spiegel.de/images/6b3a81ca-17ab-4b83-b1a2-148c81bcc3cb_w488_r1.5_fpx65_fpy31.jpg",
+      "image_title": "Was kann die amerikanische Superbombe GBU-43/B ausrichten? - Courtesy photo",
+      "author": "Martin Schlak"
+    },
+    {
       "title": "Horrordiagnose Zirrhose Was schützt die Leber vor Alkoholschäden?",
       "teaser": "Viele Menschen haben eine erstaunlich widerstandsfähige Leber. Offenbar wurden ihnen bestimmte Trinker-Gene in die Wiege gelegt. Oder sie achten auf ihre Ernährung. Von Jörg Blech",
       "url": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc",
-      "image_url": "https://cdn.prod.www.spiegel.de/images/5ec2e38a-125d-4dbf-8e2d-d92dbdea9a3c_w488_r1.5_fpx74_fpy18.jpg",
       "image_title": "Was schützt die Leber vor Alkoholschäden? - Oleksandra Troian / Moment / Getty Images",
       "author": "Jörg Blech"
     },
@@ -156,12 +163,6 @@
       "teaser": "Wer sich auf Social-Media- oder Videoplattformen bewegt, sieht ständig KI-generierte Werbespots für Produkte, die es so nicht gibt. Drop-Slop heißt das. Die Technologie wird zum Turbolader für sinnlosen Konsumwahn.",
       "url": "https://www.spiegel.de/wissenschaft/mensch/drop-slop-warum-das-netz-jetzt-voller-ki-generierter-werbung-fuer-angebliche-wunderprodukte-ist-a-3e8407c9-b222-459f-b541-1329e7eedfdd",
       "image_title": "Warum das Netz jetzt voller KI-generierter Werbung für angebliche Wunderprodukte ist - We Are / Digital Vision / Getty Images"
-    },
-    {
-      "title": "Wie gleichberechtigte Elternschaft gelingen kann »Es geht darum, dass die Väter den Müttern den Rücken freihalten«",
-      "teaser": "Wenn das Baby weint, kann der Vater oft nicht viel ausrichten. Psychologin Fabienne Becker-Stoll erklärt, wie Eltern mit diesem Ungleichgewicht umgehen können und welche Rolle das Stillen dabei spielt. Interview von Anika Freier",
-      "url": "https://www.spiegel.de/wissenschaft/mensch/wie-kann-gleichberechtigte-elternschaft-gelingen-a-540f9c9a-9af2-44f5-a083-c8500bfc791b",
-      "image_title": "»Es geht darum, dass die Väter den Müttern den Rücken freihalten« - Stephanie Uhlenbrock / plainpicture"
     }
   ]
 }

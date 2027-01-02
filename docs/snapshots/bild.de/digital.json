@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:45+00:00",
+  "timestamp": "2027-01-02T09:52:31+00:00",
   "url": "https://www.bild.de/digital/startseite/digital/digital-home-15479358.bild.html",
   "response": {
     "status": 200
@@ -50,16 +50,16 @@
   ],
   "articles": [
     {
-      "title": "So startet es jeder: Google Chrome hat ein geheimes Dino-Spiel!",
-      "url": "https://www.bild.de/leben-wissen/digital/chrome-dino-so-spielen-sie-den-t-rex-auch-mit-internet-6b34ea045a25007e0a371432",
-      "image_url": "https://images.bild.de/6b34ea045a25007e0a371432/d8591a5f5a6e2060a490bb4ed7e201c2,b8677ddd?w=656",
-      "image_title": "Chrome-Dino spielen! So startet das geheime Spiel"
+      "title": "Farblabor: Können Sie alle Farben richtig sortieren?",
+      "url": "https://www.bild.de/leben-wissen/digital/bei-diesem-farbenspiel-kann-ein-falscher-zug-alles-durcheinanderbringen-6b1907dee1dfb4489f2da45b",
+      "image_url": "https://images.bild.de/6b1907dee1dfb4489f2da45b/c446790c05856d4cf8e8bf76a30dbb18,cc98fec?w=656",
+      "image_title": "Bei diesem Farbenspiel kann ein falscher Zug alles durcheinanderbringen"
     },
     {
-      "title": "Wort!x: Können Sie das Wort in 6 Versuchen erraten?",
-      "url": "https://www.bild.de/leben-wissen/digital/woerterraetsel-finden-sie-das-gesuchte-wort-in-nur-sechs-versuchen-6b1928ed73041aae5831f453",
-      "image_url": "https://images.bild.de/6b1928ed73041aae5831f453/df361639a1006971c292ce685b8a6055,1949fd47?w=320",
-      "image_title": "Wörterrätsel: Finden Sie das gesuchte Wort in nur sechs Versuchen?"
+      "title": "3D-Rundgang: Virtuelle Zeitreise in Apples erste Büros",
+      "url": "https://www.bild.de/leben-wissen/digital/apple-virtuelle-zeitreise-in-jobs-erste-bueros-6b33a218a4f50cb842f6c0af",
+      "image_url": "https://images.bild.de/6b33a218a4f50cb842f6c0af/93b9ee3000833b49fa6aa4c3282e9ec2,9487ade4?w=320",
+      "image_title": "Apple: Virtuelle Zeitreise in Jobs’ erste Büros"
     },
     {
       "title": "WhatsApp, Insta, TikTok : So erkennen Sie, wer Sie blockiert hat",
@@ -67,16 +67,16 @@
       "image_url": "https://images.bild.de/67f5001802a01f6aa2713365/08341605dde14135195981b50869f3bc,e24cacf4?w=320"
     },
     {
+      "title": "So startet es jeder: Google Chrome hat ein geheimes Dino-Spiel!",
+      "url": "https://www.bild.de/leben-wissen/digital/chrome-dino-so-spielen-sie-den-t-rex-auch-mit-internet-6b34ea045a25007e0a371432"
+    },
+    {
+      "title": "Wort!x: Können Sie das gesuchte Wort in nur sechs Versuchen erraten?",
+      "url": "https://www.bild.de/leben-wissen/digital/woerterraetsel-finden-sie-das-gesuchte-wort-in-nur-sechs-versuchen-6b1928ed73041aae5831f453"
+    },
+    {
       "title": "Neues Verfahren: Google wappnet Android gegen Quantencomputer",
       "url": "https://www.bild.de/leben-wissen/digital/google-plant-android-update-zum-schutz-vor-quantencomputern-6b36197a5a25007e0a372682"
-    },
-    {
-      "title": "Zeit, Geld und Nerven sparen: Rechnungen prüfen, Verträge kündigen – die KI macht's!",
-      "url": "https://www.bild.de/leben-wissen/digital/100-ki-prompts-so-sparen-sie-im-alltag-zeit-geld-und-nerven-sofort-6af5ee3fd2f851d14ad019f2"
-    },
-    {
-      "title": "Fake-Rezensionen: „Wasserfall“ sorgt für Ärger bei Google",
-      "url": "https://www.bild.de/leben-wissen/digital/levenshulme-wasserfall-google-bewertungen-locken-touristen-zur-pfuetze-6b3614635a25007e0a372616"
     },
     {
       "title": "Telekommunikation und Unterhaltungselektronik: Computer BILD TV",
@@ -184,9 +184,16 @@
       "image_title": "Blitzer-Apps: Bundesrat fordert Verbot – Verkehrsexperte Lenhart warnt davor"
     },
     {
+      "title": "Zeit, Geld und Nerven sparen: Rechnungen prüfen, Verträge kündigen – die KI macht's!",
+      "url": "https://www.bild.de/leben-wissen/digital/100-ki-prompts-so-sparen-sie-im-alltag-zeit-geld-und-nerven-sofort-6af5ee3fd2f851d14ad019f2",
+      "image_url": "https://images.bild.de/6af5ee3fd2f851d14ad019f3/a4e14d4c52400e851755643d342e5f2d,160c9dcc?w=656",
+      "image_title": "100 KI-Prompts: So sparen Sie im Alltag Zeit, Geld und Nerven – sofort"
+    },
+    {
       "title": "Fake-Profile, Betrug und Kontosperren: Facebook lehnt Ihre Beschwerde ab? Das hilft!",
+      "teaser": "Unabhängige Prüfer widersprechen drei von vier Social-Media-Entscheidungen.",
       "url": "https://www.bild.de/leben-wissen/digital/instagram-co-so-wehren-sie-sich-gegen-falsche-entscheidungen-6b12885ed08af517bfabd23a",
-      "image_url": "https://images.bild.de/6b12885ed08af517bfabd23a/8fc595cfb4bba3d8e223f87c5e79d05e,a66bd8e1?w=656",
+      "image_url": "https://images.bild.de/6b12885ed08af517bfabd23a/4e2710286b5cd0fe6564f018666e72bc,a66bd8e1?w=320",
       "image_title": "Instagram & Co.: So wehren Sie sich gegen falsche Entscheidungen"
     },
     {
@@ -216,13 +223,6 @@
       "url": "https://www.bild.de/leben-wissen/digital/phishing-erkennen-diese-warnsignale-schuetzen-vor-betrug-per-e-mail-6af2f2c5d7afd5ab8c0518f1",
       "image_url": "https://images.bild.de/6af2f2c5d7afd5ab8c0518f1/d9008914d1aa5e6d700f77bcb38fbb39,fc7c2bd5?w=320",
       "image_title": "Phishing erkennen: Diese Warnsignale schützen vor Betrug per E-Mail"
-    },
-    {
-      "title": "Plötzlich 50 Grad statt Tiefkühlkost: Können Hacker auch meinen Kühlschrank übernehmen?",
-      "teaser": "Nach der Angriffswelle auf Supermärkte: So schützen Sie sich zu Hause.",
-      "url": "https://www.bild.de/leben-wissen/digital/cyber-angriff-auf-supermaerkte-kann-mein-kuehlschrank-gehackt-werden-6aeadcf9edb44911fb21e9aa",
-      "image_url": "https://images.bild.de/6aeadcf9edb44911fb21e9aa/eab1abe74c3b6517cbdd2afe5b2d86fb,3b5eea8c?w=320",
-      "image_title": "Cyber-Angriff auf Supermärkte: Kann mein Kühlschrank gehackt werden?"
     },
     {
       "title": "Für Chrome, Firefox, Edge & Safari: Der Browser wird zur Bundesliga-Zentrale!",

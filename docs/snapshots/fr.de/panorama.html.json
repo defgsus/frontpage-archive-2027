@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:38+00:00",
+  "timestamp": "2027-01-02T09:52:19+00:00",
   "url": "https://www.fr.de/panorama/",
   "response": {
     "status": 200
@@ -92,27 +92,69 @@
   ],
   "articles": [
     {
+      "title": "Anti-Trump-Baggersee im Video: So kam der «Lake Ontario» nach Lahr",
+      "url": "https://www.fr.de/panorama/video-von-lake-ontario-in-lahr-baggersee-antwortet-auf-trump-zr-94661592.html",
+      "image_url": "https://www.fr.de/asset/lahr-ein-schild-mit-der-aufschrift-lake-ontario-h2ju8yxwf2ipu3qv1rf5x1t.webp",
+      "image_title": "Lahr: Ein Schild mit der Aufschrift „Lake Ontario“"
+    },
+    {
+      "title": "Luftraum über Golfregion gesperrt: Flugstopps nach Iran-Angriff",
+      "url": "https://www.fr.de/panorama/angriffe-auf-iran-us-krieg-flugstopps-und-explosionen-in-dubai-zr-94661691.html",
+      "image_url": "https://www.fr.de/asset/passagiere-am-flughafen-frankfurt-muessen-sich-bei-reisen-nach-dubai-auf-geaenderte-routen-und-flugstreichungen-einstellen-cd9420mpzw6dwcy5084frvu.webp",
+      "image_title": "Passagiere am Flughafen Frankfurt müssen sich bei Reisen nach Dubai auf geänderte Routen und Flugstreichungen einstellen."
+    },
+    {
+      "title": "Sturm löst mehr als 1.000 Einsätze in Baden-Württemberg aus",
+      "url": "https://www.fr.de/panorama/sturm-loest-mehr-als-einsaetze-in-baden-wuerttemberg-aus-zr-94661674.html",
+      "image_url": "https://www.fr.de/asset/feuerwehr-im-einsatz-mit-blaulicht-vz2kxp9h26c0mgi4d64032g.webp",
+      "image_title": "Feuerwehr im Einsatz mit Blaulicht"
+    },
+    {
+      "title": "Im Netz der Spinne: Wie Kokain im Hafen von Valencia umgeschlagen wurde",
+      "url": "https://www.fr.de/panorama/im-netz-der-spinne-wie-kokain-im-hafen-von-valencia-umgeschlagen-wurde-zr-94661663.html",
+      "image_url": "https://www.fr.de/asset/container-im-hafen-von-valencia-miyfxo4e8v61vdak78a43us.webp",
+      "image_title": "Container im Hafen von Valencia"
+    },
+    {
+      "title": "„AADDA-Syndrom“: Expertin warnt vor verbreitetem Erziehungsfehler",
+      "teaser": "Viele Eltern nutzen Tablets für kleine Kinder, um sich den stressigen Alltag zu erleichtern. Eine Professorin für Medienpädagogik erklärt die Gefahren, die damit einhergehen.",
+      "url": "https://www.fr.de/panorama/aadda-syndrom-expertin-warnt-vor-verbreitetem-erziehungsfehler-94657603.html",
+      "image_url": "https://www.fr.de/asset/kleines-kind-r9gua4trj493jgdc5vzk67.webp",
+      "image_title": "Kleines Kind"
+    },
+    {
       "title": "Scandlines-Fähre „Berlin“ läuft vor Gedser auf Grund: Rund 290 Menschen an Bord",
+      "teaser": "Eine Ostsee-Fähre der Reederei Scandlines ist kurz nach dem Auslaufen aus Gedser auf Grund gelaufen. Rund 290 Menschen befanden sich an Bord des Schiffes.",
       "url": "https://www.fr.de/panorama/faehre-berlin-laeuft-vor-gedser-auf-grund-290-an-bord-zr-94661569.html",
-      "image_url": "https://www.fr.de/asset/bei-einer-fahrt-mit-der-berlin-gab-es-einen-zwischenfall-archivbild-jl7g16kb7efy06jiyclhvxc.webp",
+      "image_url": "https://www.fr.de/asset/bei-einer-fahrt-mit-der-berlin-gab-es-einen-zwischenfall-archivbild-8p0zery7v3e5r4os4si17rb.webp",
       "image_title": "Bei einer Fahrt mit der „Berlin“ gab es einen Zwischenfall. (Archivbild)"
     },
     {
+      "title": "Kölnerin guckt aus dem Fenster und erschreckt sich",
+      "teaser": "Sie wohnt oben in einem Hochhaus, hat einen herrlichen Blick. Doch kurz nach Heiligabend der Schock! „Plötzlich schaute eine Drohne in unsere Wohnung“, schilderte die Kölnerin auf Facebook.",
+      "url": "https://www.fr.de/panorama/koelnerin-filmt-drohne-am-fenster-anwalt-klaert-rechtslage-auf-zr-94658603.html",
+      "image_url": "https://www.fr.de/asset/eine-koelnerin-fuehlte-sich-durch-drohnen-in-ihrer-privatsphaere-gestoert-laut-anwalt-ist-das-fliegen-vor-wohnungen-rechtlich-unzulaessig-und-8p0zery7v9n5r4os4si17rb.webp",
+      "image_title": "Eine Kölnerin fühlte sich durch Drohnen in ihrer Privatsphäre gestört. Laut Anwalt ist das Fliegen vor Wohnungen rechtlich unzulässig und sanktionierbar."
+    },
+    {
       "title": "Sturm „Eric“ trifft Frankreich: Warnstufe Rot – Stromausfall in 400.000 Haushalten",
+      "teaser": "Heftige Sturmböen, extremer Starkregen und Stromausfälle: Sturmtief „Eric“ fegt über Frankreich. In Teilen des Landes wurde höchste Alarmstufe ausgerufen.",
       "url": "https://www.fr.de/panorama/sturm-eric-in-frankreich-warnstufe-rot-eiffelturm-geschlossen-zr-94661548.html",
-      "image_url": "https://www.fr.de/asset/wetter-in-frankreich-tqf7nf34s5moljcuxprsjcu.webp",
+      "image_url": "https://www.fr.de/asset/wetter-in-frankreich-zst0ydq3se9wris8z9oeyg1.webp",
       "image_title": "Wetter in Frankreich"
     },
     {
       "title": "Louie Pérez nach Schlaganfall gestorben: Radio- und Tanzflächen-Hit seiner Band kennt fast jeder",
+      "teaser": "Die Musikwelt trauert um einen renommierten Musiker, der im Alter von 73 Jahren gestorben ist. Seine Band hatte in den 80ern einen großen Hit.",
       "url": "https://www.fr.de/panorama/louie-perez-ist-tot-los-lobos-gruender-la-bamba-gestorben-zr-94661544.html",
-      "image_url": "https://www.fr.de/asset/louie-erez-bei-einem-los-lobos-konzert-2018-in-oslo-vz2kxp1l4k10mgi4d64032g.webp",
+      "image_url": "https://www.fr.de/asset/louie-erez-bei-einem-los-lobos-konzert-2018-in-oslo-u3v2loxovgxp0jkoxnl7ut8.webp",
       "image_title": "Louie Pérez bei einem Los-Lobos-Konzert 2018 in Oslo"
     },
     {
       "title": "Mindestens 60 Tote nach Lawinen in Kaschmir – Suche nach Vermissten läuft weiter",
+      "teaser": "Nach verheerenden Lawinenabgängen sind mindestens 60 Menschen gestorben. Rettungsteams suchen nach Vermissten.",
       "url": "https://www.fr.de/panorama/mindestens-60-tote-nach-lawinen-suche-nach-vermissten-laeuft-weiter-zr-94661543.html",
-      "image_url": "https://www.fr.de/asset/ein-hubschrauber-ist-im-einsatz-nach-einer-gewaltigen-lawine-2tll38dvxtrw8vs64h7hqjk.webp",
+      "image_url": "https://www.fr.de/asset/ein-hubschrauber-ist-im-einsatz-nach-einer-gewaltigen-lawine-vz2kxp1l4kw0mgi4qx4s92g.webp",
       "image_title": "Ein Hubschrauber ist im Einsatz nach einer gewaltigen Lawine."
     },
     {
@@ -158,43 +200,31 @@
       "image_title": "Zwei Frauen gehen in London an einem Graffiti mit der Botschaft „Dein Glück ist mehr wert als Geld“ vorbei."
     },
     {
-      "title": "Silvester-Bilanz in Deutschland: Böller landet in Kinderwagen, Rettungskräfte gezielt attackiert",
-      "teaser": "Deutschland ist weitgehend friedlich ins neue Jahr 2027 gestartet. Dennoch gab es zahlreiche Festnahmen, Verletzte und hunderte Brände in Großstädten.",
-      "url": "https://www.fr.de/panorama/silvester-2027-bilanz-der-polizei-zu-festnahmen-und-verletzten-toter-deutschland-zr-94660717.html",
-      "image_url": "https://www.fr.de/asset/es-kam-zu-zahlreichen-festnahmen-in-der-silvesternacht-dieses-foto-entstand-in-berlin-symbolbild-u3v2loxovk9p0jkoxnl7ut8.webp",
-      "image_title": "Es kam zu zahlreichen Festnahmen in der Silvesternacht. Dieses Foto entstand in Berlin (Symbolbild)."
-    },
-    {
       "title": "Silvesternacht in Leipzig: Aufnahmen zeigen Angriffe auf Einsatzkräfte",
-      "teaser": "Polizeibeamte in Einsatzausrüstung stehen in der Leipziger Straße, während Leipzigs Silvesternacht an mehreren Orten eskaliert. Nach Polizeiangaben griffen Unbekannte Einsatzkräfte mit Flaschen, Steinen und Pyrotechnik an.",
       "url": "https://www.fr.de/panorama/silvesternacht-in-leipzig-angriffe-auf-polizei-und-mehrere-verletzte-zr-94661291.html",
       "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-silvesternacht-in-leipzig-angriffe-auf-polizei-und-mehrere-verletzte-56ug6p6c0chb5ez95p3rc71.webp",
       "image_title": "Vorschaubild zum Video: Silvesternacht in Leipzig: Angriffe auf Polizei und mehrere Verletzte"
     },
     {
       "title": "Silvestermüll in Berlin: Im Video erklärt die BSR ihren Neujahrs-Einsatz",
-      "teaser": "Die Berliner Stadtreinigung hat am Neujahrstag ihren Großeinsatz nach der Silvesternacht gestartet. Sebastian Harnisch von der BSR sagt, 400 Beschäftigte und 180 Fahrzeuge seien seit den frühen Morgenstunden im Einsatz.",
       "url": "https://www.fr.de/panorama/berlin-nach-silvester-bsr-startet-grosseinsatz-zur-muellbeseitigung-zr-94661264.html",
       "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-das-grosse-aufraeumen-stadtreinigung-ist-in-berlin-unterwegs-neie8mb4gisjy3flizhtjqu.webp",
       "image_title": "Vorschaubild zum Video: Das große Aufräumen: Stadtreinigung ist in Berlin unterwegs"
     },
     {
       "title": "Silvesternacht 2027: Aufnahmen zeigen Einsätze und Festnahmen in Deutschland",
-      "teaser": "Polizei und Rettungskräfte ziehen am Freitag eine erste Bilanz der Silvesternacht in Deutschland. Bundesweit gab es Verletzte, Festnahmen und Brände, auch wenn viele Behörden zunächst von einer überwiegend friedlichen Nacht sprachen.",
       "url": "https://www.fr.de/panorama/silvesternacht-in-deutschland-verletzte-festnahmen-und-erste-bilanz-zr-94661252.html",
       "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-silvesternacht-in-deutschland-zahlreiche-verletzte-und-festnahmen-jl7g16kb7oiy06jinkl2sxc.webp",
       "image_title": "Vorschaubild zum Video: Silvesternacht in Deutschland: Zahlreiche Verletzte und Festnahmen"
     },
     {
       "title": "Großbritannien verbietet Tabakverkauf für nach 2008 Geborene",
-      "teaser": "Der „Tobacco and Vapes Act 2026“ macht den Verkauf von Tabakprodukten an diese Altersgruppe illegal. Gesundheitsministerin Yvette Cooper will Sucht stoppen, bevor sie beginnt.",
       "url": "https://www.fr.de/panorama/grossbritannien-verbietet-tabakverkauf-fuer-nach-2008-geborene-zr-94661143.html",
       "image_url": "https://www.fr.de/asset/rauchverbotsschild-w7edab7acb9r0bf3t6dbl1z.webp",
       "image_title": "Rauchverbotsschild"
     },
     {
       "title": "Gute Vorsätze brauchen mehr als Willenskraft: Wie Gewohnheiten im Alltag wachsen",
-      "teaser": "Eine Studie von Psychologin Phillippa Lally aus dem Jahr 2010 ergab, dass sich die Automatisierung nach durchschnittlich 66 Tagen stabilisierte.",
       "url": "https://www.fr.de/panorama/neujahrsvorsaetze-durchhalten-was-nach-einem-verpassten-tag-hilft-zr-94661129.html",
       "image_url": "https://www.fr.de/asset/von-der-notiz-zur-gewohnheit-mit-den-richtigen-strategien-lassen-sich-neujahrsvorsaetze-erfolgreich-umsetzen-o18phczvqnu33r0ag61u5bi.webp",
       "image_title": "Von der Notiz zur Gewohnheit: Mit den richtigen Strategien lassen sich Neujahrsvorsätze erfolgreich umsetzen."
@@ -222,36 +252,6 @@
       "url": "https://www.fr.de/panorama/bremen-feuerwerk-setzt-terrasse-eines-mehrfamilienhauses-in-brand-zr-94660921.html",
       "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-feuerwerk-setzt-terrasse-eines-bremer-mehrfamilienhauses-in-brand-jl7g16kb8xoy06jinkl2sxc.webp",
       "image_title": "Vorschaubild zum Video: Feuerwerk setzt Terrasse eines Bremer Mehrfamilienhauses in Brand"
-    },
-    {
-      "title": "Silvester in Osnabrück: Aufnahmen zeigen die Arbeit der Leitstelle nachts",
-      "url": "https://www.fr.de/panorama/osnabrueck-so-bereiten-sich-leitstelle-und-feuerwehr-auf-silvester-vor-zr-94660907.html",
-      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-wie-sich-feuerwehr-und-leitstelle-auf-silvester-vorbereiten-skqk8boyuenqk8p6bx725xw.webp",
-      "image_title": "Vorschaubild zum Video: Wie sich Feuerwehr und Leitstelle auf Silvester vorbereiten"
-    },
-    {
-      "title": "Plötzlich „Hangxiety“: Was hinter der Angst steckt, sich am Vorabend blamiert zu haben",
-      "url": "https://www.fr.de/panorama/ploetzlich-hangxiety-was-hinter-der-angst-steckt-sich-am-vorabend-blamiert-zu-haben-94660687.html",
-      "image_url": "https://www.fr.de/asset/mann-kopfschmerzen-bett-krankheit-todesursache-alkohol-9nmork172d1ed3qj56rbsi5.webp",
-      "image_title": "Ein Mann liegt mit Kopfschmerzen im Bett"
-    },
-    {
-      "title": "Video: Sydney startet mit Rekordfeuerwerk ins neue Jahr",
-      "url": "https://www.fr.de/panorama/sydney-begruesst-2027-mit-groesstem-silvesterfeuerwerk-seiner-geschichte-zr-94660879.html",
-      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-sydney-begruesst-2027-mit-groesstem-feuerwerk-seiner-geschichte-h2ju8yxwvlrpu3qv0nfjt1t.webp",
-      "image_title": "Vorschaubild zum Video: Sydney begrüßt 2027 mit größtem Feuerwerk seiner Geschichte"
-    },
-    {
-      "title": "Fast drei Euro an der A29: Aufnahmen zeigen den Preisschock zum Jahreswechsel",
-      "url": "https://www.fr.de/panorama/kraftstoffpreise-steigen-zum-jahreswechsel-deutlich-an-zr-94660875.html",
-      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-puenktlich-zum-jahreswechsel-sind-die-kraftstoffpreise-an-den-tankstellen-in-der-region-massiv-angest-miyfxo4eb241vdakw4ai9us.webp",
-      "image_title": "Vorschaubild zum Video: Pünktlich zum Jahreswechsel sind die Kraftstoffpreise an den Tankstellen in der Region massiv angest"
-    },
-    {
-      "title": "Bengalos und Raketen: Aufnahmen zeigen Jugendprotest in Hamburgs Nacht",
-      "url": "https://www.fr.de/panorama/jugendprotest-an-silvester-in-hamburg-mit-bengalos-und-pyrotechnik-zr-94660866.html",
-      "image_url": "https://www.fr.de/asset/vorschaubild-zum-video-bengalos-raketen-und-knallkoerper-jugendprotest-an-silvester-in-hamburg-buk2a8bpcnu6schkec8ye6a.webp",
-      "image_title": "Vorschaubild zum Video: Bengalos, Raketen und Knallkörper: Jugendprotest an Silvester in Hamburg"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:58:46+00:00",
+  "timestamp": "2027-01-02T09:52:35+00:00",
   "url": "https://www.faz.net/aktuell/stil/",
   "response": {
     "status": 200
@@ -38,6 +38,20 @@
   ],
   "articles": [
     {
+      "title": "FAZ+Psychologie: Bin ich wichtig für dich?",
+      "teaser": "Menschen profitieren ein Leben lang davon, wenn sie als Kind spüren, dass sie etwas zählen. Psychologen erklären dies mit dem Konzept vom Mattering. Demnach ist nicht nur Lob gemeint.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/warum-kinder-spueren-muessen-dass-sie-uns-wichtig-sind-mattering-ist-nicht-nur-lob-accg-201763761.html",
+      "image_url": "https://media0.faz.net/image/w1000/9849fd7b1b6d/w2845h4267x1778y0/202603/43601.0.1900802151/es-gehoert-nicht-viel-dazu.webp",
+      "image_title": "Es gehört nicht viel dazu, Kindern das Gefühl zu geben, wichtig zu sein."
+    },
+    {
+      "title": "FAZ+Trennungen: Kann man gehen und doch bleiben?",
+      "teaser": "Lass uns gute Freunde bleiben: Das sagen sich viele Paare bei einer Trennung. Leichter gesagt als getan. Es gibt aber Wege, wie man es hinbekommt.",
+      "url": "https://www.faz.net/aktuell/besser-leben/liebe/nach-der-trennung-freunde-bleiben-wie-das-fuer-paare-wirklich-klappt-accg-201270617.html",
+      "image_url": "https://media0.faz.net/image/w1000/82fb58d4981d/w1807h2710x162y185/202612/4bf780c8-67ce-42af-b7c8-cef320efe979/kann-naehe-noch-funktionieren.webp",
+      "image_title": "Kann Nähe noch funktionieren, wenn die Liebe endet?"
+    },
+    {
       "title": "Faszination Eisbaden: Der wirkliche Kick kommt nach dem Abtrocknen",
       "teaser": "Unsere Autorin war ihr Leben lang eine Frostbeule. Bis sie das Baden im winterlichen See für sich entdeckt hat.",
       "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/eisbaden-wie-sich-eine-frostbeule-ans-kalte-wasser-gewoehnt-hat-accg-201704629.html",
@@ -48,7 +62,7 @@
       "title": "FAZ+Stress in der Arbeitswelt: Bitte mehr Tiefgang",
       "teaser": "Alle hetzen durch die Transformation, Austausch erfolgt bestenfalls flüchtig und gefühlt werden Beziehungen am Arbeitsplatz banaler. Dabei wünschen sich viele weniger Oberflächlichkeit. Gibt es einen Ausweg?",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/zwingen-uns-ki-soziale-medien-und-dauerstress-zur-oberflaechlichkeit-was-dagegen-helfen-kann-accg-201776957.html",
-      "image_url": "https://media0.faz.net/image/w1000/ef2335b3392e/w2069h3104x2183y0/202612/90a5b08c-7668-4a0b-b1b5-9b8a6a1efc0d/viele-menschen-sind-auf-der.webp",
+      "image_url": "https://media0.faz.net/image/w900/ab37c6666792/w3104h3104x1054y0/202612/90a5b08c-7668-4a0b-b1b5-9b8a6a1efc0d/viele-menschen-sind-auf-der.webp",
       "image_title": "Viele Menschen sind auf der Suche nach Tiefgang und Entschleunigung."
     },
     {
@@ -62,14 +76,14 @@
       "title": "FAZ+Mehr Fitness: Das steckt hinter dem plyometrischen Training der Sportstars",
       "teaser": "Nach Plätzchen, Braten und Raclette beginnt im neuen Jahr wieder die Zeit der Selbstoptimierung. Nicht nur Sportstars setzen auf plyometrisches Training. Was steckt dahinter? Und wo lauern Gefahren?",
       "url": "https://www.faz.net/aktuell/sport/sport-tipps/plyometrisches-training-was-steckt-hinter-der-methode-von-mbappe-und-zverev-accg-201813296.html",
-      "image_url": "https://media0.faz.net/image/w900/a7dd2c696b53/w2000h2000x940y0/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
+      "image_url": "https://media0.faz.net/image/w1000/d9337cad66bd/w1333h2000x1165y0/202512/43601.0.1582362001/explosive-ganzkoerperuebung.webp",
       "image_title": "Explosive Ganzkörperübung: Die Burpees verbinden Liegestütz, Kniebeuge und Strecksprung. Beim Hyrox gehören diese zum Wettkampf."
     },
     {
       "title": "Diane von Fürstenberg: Das Wickelkleid hält sie jung",
       "teaser": "Diane von Fürstenberg, die Tochter einer Holocaust-Überlebenden, wurde zur größten amerikanischen Modemacherin. Mit einer genialen Idee. Heute wird die Designerin 80 Jahre alt.",
       "url": "https://www.faz.net/aktuell/besser-leben/stil/diane-von-fuerstenberg-wird-80-die-frau-mit-dem-wickelkleid-accg-201816971.html",
-      "image_url": "https://media0.faz.net/image/w1000/37bedd29e91f/w1309h1964x1400y0/200910/431.0.57099840/ueber-den-daechern-von.webp",
+      "image_url": "https://media0.faz.net/image/w850/37bedd29e91f/w1309h1964x1400y0/200910/431.0.57099840/ueber-den-daechern-von.webp",
       "image_title": "Über den Dächern von Manhattan: Diane von Fürstenberg 2009 zu Hause"
     },
     {
@@ -83,14 +97,14 @@
       "title": "Umfrage: Frauen wollen Klarheit vor dem Sex – Männer weniger",
       "teaser": "Wie sieht es mit der Verhütung aus? Und treffen wir noch andere Menschen? Solche Themen möchten Frauen besprechen, bevor es ins Bett geht. Die meisten Männer können darauf verzichten.",
       "url": "https://www.faz.net/aktuell/besser-leben/liebe/verhuetung-grenzen-exklusivitaet-was-frauen-vor-dem-sex-besprechen-wollen-accg-201817257.html",
-      "image_url": "https://media0.faz.net/image/w850/f8166d5e110c/w2836h4254x1654y0/202612/5acb6651-bf16-44f0-8201-27fa051de427/als-am-wichtigsten-bewerten.webp",
+      "image_url": "https://media0.faz.net/image/w1000/f8166d5e110c/w2836h4254x1654y0/202612/5acb6651-bf16-44f0-8201-27fa051de427/als-am-wichtigsten-bewerten.webp",
       "image_title": "Als am wichtigsten bewerten beide Geschlechter die Themen sexuelle Wünsche und persönliche Grenzen."
     },
     {
       "title": "Neue Bars in Frankfurt: Betreutes Absacken am Main",
       "teaser": "In Frankfurt gibt es jede Menge Bars. Auch viele unabhängige Bartender prägen mit ihren Lokalen die lebendige Szene. Im vergangenen Jahr sind diese fünf empfehlenswerten Locations dazugekommen.",
       "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/die-besten-neuen-cocktail-bars-in-frankfurt-201785328.html",
-      "image_url": "https://media0.faz.net/image/w1000/e7be30af0ce8/w3670h5504x2231y0/006b3e35-6da2-48b2-ba3b-b155f437a50c-IK_03122026_Junto-s_114.jpg/stadt-der-guten-drinks.webp",
+      "image_url": "https://media0.faz.net/image/w900/448c8848e76c/w5505h5504x494y0/006b3e35-6da2-48b2-ba3b-b155f437a50c-IK_03122026_Junto-s_114.jpg/stadt-der-guten-drinks.webp",
       "image_title": "Stadt der guten Drinks: Frankfurt ist noch immer die heimliche Bar-Hauptstadt der Republik"
     },
     {
@@ -104,29 +118,15 @@
       "title": "FAZ+Die Karrierefrage: Wie stocke ich meine Arbeitszeit auf?",
       "teaser": "Steigende Lebenshaltungskosten oder das Ende einer Lebensphase: Viele, die in Teilzeit arbeiten, wollen ihre Stunden erhöhen. Aber der Arbeitgeber spielt nicht mit. Wie es trotzdem klappen kann.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/nach-elternzeit-oder-reduzierung-wie-stocke-ich-arbeitszeit-wieder-auf-201798854.html",
-      "image_url": "https://media0.faz.net/image/w900/7bcce7612716/w3520h3520x983y0/202612/9c38419b-b201-4002-be5b-01c61a6665b9/wieder-mehr-stunden-arbeiten.webp",
+      "image_url": "https://media0.faz.net/image/w1000/36c7591e7833/w2347h3520x1941y0/202612/9c38419b-b201-4002-be5b-01c61a6665b9/wieder-mehr-stunden-arbeiten.webp",
       "image_title": "Wieder mehr Stunden arbeiten – das zu erreichen, kann von gut platzierten Argumenten abhängen"
     },
     {
       "title": "Chronik: Das waren die F.A.Z.-Titelbilder des Jahres 2026",
       "teaser": "Proteste, Wahlen und Kriegsfolgen. Wir blicken auf ein bewegendes Jahr 2026 mit einer Auswahl der Titelbilder der Frankfurter Allgemeinen Zeitung.",
       "url": "https://www.faz.net/aktuell/besser-leben/stil/f-a-z-titelbilder-2026-das-jahr-von-trump-merz-und-der-afd-accg-201783789.html",
-      "image_url": "https://media0.faz.net/image/w1000/8e3550dc6454/w1731h2596x1082y0/202602/43601.0.1765609230/verbotener-protest-von-den.webp",
+      "image_url": "https://media0.faz.net/image/w850/8e3550dc6454/w1731h2596x1082y0/202602/43601.0.1765609230/verbotener-protest-von-den.webp",
       "image_title": "Verbotener Protest: Von den Olympischen Winterspielen wurde Wladyslaw Heraskewytsch ausgeschlossen, auf die Titelseite vom 13. Februar hat er es geschafft."
-    },
-    {
-      "title": "FAZ+Kolumne „Midlife Crisis“: Es kommt kein neuer Hund ins Haus, hatte ich mir geschworen",
-      "teaser": "Drei Monate hat es gedauert, bis unsere Kolumnistin nach dem Tod ihres alten Hundes einen neuen Begleiter bei sich aufgenommen hat. Sie hat das Gefühl: Nur er kann ihr über den Verlust hinweghelfen. Entgegen all ihrer Vorsätze.",
-      "url": "https://www.faz.net/aktuell/besser-leben/psychologie/nach-dem-tod-meines-hundes-hilft-nur-ein-neuer-hund-ueber-den-verlust-hinweg-accg-201812620.html",
-      "image_url": "https://media0.faz.net/image/w1000/71eeccc829e6/w2668h4002x1765y0/202507/43601.0.1172800678/im-sommer-ging-stefanie-de.webp",
-      "image_title": "Im Sommer ging Stefanie de Velasco noch mit ihrem Hund Pinsel durch ihren Berliner Kiez, jetzt ist Lupe ihr Begleiter. Stefanie de Velasco schreibt Romane und Essays – und die Kolumne „Midlife Crisis“ auf FAZ.NET."
-    },
-    {
-      "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
-      "teaser": "Seit einem Jahr besitzt unser Autor einen Racletteofen. Es war Liebe auf den ersten Schwenk. Das Gerät beschert ihm kulinarische Auszeiten im Alltag – nicht nur zwischen den Jahren.",
-      "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
-      "image_url": "https://media0.faz.net/image/w850/156d0f2b0ff4/w2422h3632x962y0/202610/e226ed27-b5e3-43ac-b0cf-02e5248411cc/eine-ofenbarung-ein.webp",
-      "image_title": "Eine „Ofenbarung“: ein eingespanntes Stück Käse"
     },
     {
       "title": "FAZ+KI-Modelle im Test: Wem gibt die KI in Beziehungsstreits recht?",
@@ -156,6 +156,13 @@
       "image_title": "Weihnachten ist ohnehin ein Moment für große Gefühle – also ideal für den Antrag."
     },
     {
+      "title": "FAZ+Kolumne „Midlife Crisis“: Es kommt kein neuer Hund ins Haus, hatte ich mir geschworen",
+      "teaser": "Drei Monate hat es gedauert, bis unsere Kolumnistin nach dem Tod ihres alten Hundes einen neuen Begleiter bei sich aufgenommen hat. Sie hat das Gefühl: Nur er kann ihr über den Verlust hinweghelfen. Entgegen all ihrer Vorsätze.",
+      "url": "https://www.faz.net/aktuell/besser-leben/psychologie/nach-dem-tod-meines-hundes-hilft-nur-ein-neuer-hund-ueber-den-verlust-hinweg-accg-201812620.html",
+      "image_url": "https://media0.faz.net/image/w1000/71eeccc829e6/w2668h4002x1765y0/202507/43601.0.1172800678/im-sommer-ging-stefanie-de.webp",
+      "image_title": "Im Sommer ging Stefanie de Velasco noch mit ihrem Hund Pinsel durch ihren Berliner Kiez, jetzt ist Lupe ihr Begleiter. Stefanie de Velasco schreibt Romane und Essays – und die Kolumne „Midlife Crisis“ auf FAZ.NET."
+    },
+    {
       "title": "FAZ+Tyrann auf Führungsebene: Woran erkenne ich einen schlechten Chef?",
       "teaser": "Wutausbrüche, Entscheidungsunfähigkeit und großes Ego: Coachin Daniela Elsner über die verschiedenen Typen schlechter Chefs und Taktiken, mit ihnen umzugehen.",
       "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/woran-erkenne-ich-einen-schlechten-chef-und-wie-gehe-ich-damit-um-accg-201681694.html",
@@ -173,14 +180,7 @@
       "title": "FAZ+Neue Toupets: „Wie würde es sich anfühlen, wieder Haare zu haben?“",
       "teaser": "Öffnen",
       "url": "https://www.faz.net/aktuell/besser-leben/stil/toupets-heute-viele-anbieter-erfinden-sie-neu-sind-sie-jetzt-weniger-peinlich-201710545.html",
-      "image_url": "https://media0.faz.net/image/w1000/ecbdc0430ec9/w3750h5625x1289y0/2daf383c-c951-45f2-ab9b-5c4f0b4f9fc6-3_Haarsysteme.jpg/xp4r3jn-ml5i.webp"
-    },
-    {
-      "title": "Arbeiten ohne Ablenkung: Wieso ich meinem Macbook das Internet genommen habe",
-      "teaser": "Der Job unserer Autorin ist es, zu schreiben. Doch die modernen Geräte machen es ihr so schwer, konzentriert zu arbeiten, dass sie einen drastischen Schritt geht. Seitdem weiß sie wieder, was Fokus ist.",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/writer-deck-wieso-ich-meinem-macbook-die-wlan-karte-ausgebaut-habe-accg-201683355.html",
-      "image_url": "https://media0.faz.net/image/w850/7cb21fc6e4a5/w770h1155x442y0/202611/6cbeeb57-e507-41f2-b331-71c818e5ee32/keine-ablenkung-auch-nicht.webp",
-      "image_title": "Keine Ablenkung, auch nicht virtuell: So sieht der optimale Arbeitsort für Schriftsteller aus."
+      "image_url": "https://media0.faz.net/image/w850/ecbdc0430ec9/w3750h5625x1289y0/2daf383c-c951-45f2-ab9b-5c4f0b4f9fc6-3_Haarsysteme.jpg/xp4r3jn-ml5i.webp"
     },
     {
       "title": "FAZ+Psychologie: Drei Zutaten für das Heimatgefühl",
@@ -211,6 +211,13 @@
       "image_title": "An Weihnachten kommen Menschen nur in die Notaufnahme, wenn sie wirklich müssen."
     },
     {
+      "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
+      "teaser": "Seit einem Jahr besitzt unser Autor einen Racletteofen. Es war Liebe auf den ersten Schwenk. Das Gerät beschert ihm kulinarische Auszeiten im Alltag – nicht nur zwischen den Jahren.",
+      "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
+      "image_url": "https://media0.faz.net/image/w1000/156d0f2b0ff4/w2422h3632x962y0/202610/e226ed27-b5e3-43ac-b0cf-02e5248411cc/eine-ofenbarung-ein.webp",
+      "image_title": "Eine „Ofenbarung“: ein eingespanntes Stück Käse"
+    },
+    {
       "title": "FAZ+Nahrungsergänzung: „Vor manchen Dosierungen muss man Angst haben“",
       "teaser": "Nahrungsergänzungsmittel boomen. Der Nährstoffexperte Martin Smollich erklärt im Gespräch, worauf man achten sollte, von welchen Präparaten er seinen Patienten abrät – und was für fast jeden sinnvoll ist.",
       "url": "https://www.faz.net/aktuell/besser-leben/essen/nahrungsergaenzungsmittel-experte-martin-smollich-warnt-vor-gefaehrlichen-dosierungen-accg-201758779.html",
@@ -228,15 +235,8 @@
       "title": "FAZ+Reife Leistung: Warum die Weine von Günther Jauch keine Sympathieträger sind – aber trotzdem grandios",
       "teaser": "An Mosel, Saar und Ruwer werden Weine erzeugt, die zu den spektakulärsten der Welt zählen. Das gilt auch für das Weingut von Othegraven von Günther Jauch und seiner Frau Thea Sihler.",
       "url": "https://www.faz.net/aktuell/besser-leben/essen/warum-guenther-jauchs-weine-keine-sympathietraeger-sind-aber-trotzdem-grandios-accg-201725783.html",
-      "image_url": "https://media0.faz.net/image/w1000/1e809f03307d/w1332h1998x593y0/202608/43601.0.2490797720/tv-moderator-und.webp",
+      "image_url": "https://media0.faz.net/image/w850/1e809f03307d/w1332h1998x593y0/202608/43601.0.2490797720/tv-moderator-und.webp",
       "image_title": "TV-Moderator und Weingutsbesitzer: Günther Jauch"
-    },
-    {
-      "title": "So isst Politik: Driving Home with Cookies",
-      "teaser": "Selbst im Regierungsviertel kehrt Weihnachtsruhe ein. Viele fahren nach Hause. Glücklich, wer im Reisegepäck noch einen dienstlichen Keks findet.",
-      "url": "https://www.faz.net/aktuell/besser-leben/essen/so-isst-politik-stollen-kekse-und-die-reise-nach-hause-accg-201798270.html",
-      "image_url": "https://media0.faz.net/image/w850/d72a3f074e32/w2016h3024x1721y0/202612/cefd5d62-d4d0-4f61-be8b-c1909d5af866/fernzug-mit-geschlossenem.webp",
-      "image_title": "Fernzug mit geschlossenem Bordbistro: aber schöner Aussicht"
     },
     {
       "title": "Kinder als Techniker: Updates und ein Salat aus HDMI-Kabeln? Papa, ich rette dich!",
@@ -316,10 +316,11 @@
       "image_title": "Ein verdächtiges Paar? Marlene Dietrich und Jean Gabin im Juli 1943 im Nachtclub „El Morocco“ in New York"
     },
     {
-      "title": "Jürgen Michaelsen für Dior: „Er fragte: Was suchen Sie in Paris? Ich sagte: das Glück!“",
-      "teaser": "Öffnen",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/wie-juergen-michaelsen-von-christian-dior-einen-neuen-namen-bekam-201760356.html",
-      "image_url": "https://media0.faz.net/image/w850/a2a53bee0c35/w2950h4425x0y0/202003/43600.0.1400916347/4360001400916347.webp"
+      "title": "Arbeiten ohne Ablenkung: Wieso ich meinem Macbook das Internet genommen habe",
+      "teaser": "Der Job unserer Autorin ist es, zu schreiben. Doch die modernen Geräte machen es ihr so schwer, konzentriert zu arbeiten, dass sie einen drastischen Schritt geht. Seitdem weiß sie wieder, was Fokus ist.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/writer-deck-wieso-ich-meinem-macbook-die-wlan-karte-ausgebaut-habe-accg-201683355.html",
+      "image_url": "https://media0.faz.net/image/w850/7cb21fc6e4a5/w770h1155x442y0/202611/6cbeeb57-e507-41f2-b331-71c818e5ee32/keine-ablenkung-auch-nicht.webp",
+      "image_title": "Keine Ablenkung, auch nicht virtuell: So sieht der optimale Arbeitsort für Schriftsteller aus."
     }
   ]
 }
